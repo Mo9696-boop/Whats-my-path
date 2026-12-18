@@ -8,55 +8,124 @@
     {
       "id": "location",
       "type": "country",
-      "required": true
+      "required": true,
+      "step": 1,
+      "prompt": {
+        "en": "Where are you currently located?"
+      },
+      "sub": {
+        "en": "Your location shapes which opportunities, ecosystems, and pathways are most accessible to you."
+      }
     },
     {
       "id": "edu",
       "type": "single",
       "optionsRef": "edu",
-      "required": true
+      "required": true,
+      "step": 2,
+      "prompt": {
+        "en": "Where are you right now?"
+      },
+      "sub": {
+        "en": "This shapes the entire analysis that follows. Be honest - there is no right answer here."
+      }
     },
     {
       "id": "field",
       "type": "single",
       "optionsRef": "field",
-      "required": true
+      "required": true,
+      "step": 3,
+      "prompt": {
+        "en": "What is your research field?"
+      },
+      "sub": {
+        "en": "This makes your results significantly more specific. A life sciences PhD and a physics PhD have genuinely different career landscapes - and your analysis should reflect that."
+      }
     },
     {
       "id": "satisfaction",
       "type": "single",
       "optionsRef": "satisfaction",
-      "required": true
+      "required": true,
+      "step": 4,
+      "prompt": {
+        "en": "How do you honestly feel about your current path?"
+      },
+      "sub": {
+        "en": "This is the most revealing question in the whole assessment. Answer what you actually feel - not what you think you should feel."
+      }
     },
     {
       "id": "goals",
       "type": "multi",
       "optionsRef": "goals",
-      "required": true
+      "required": true,
+      "step": 5,
+      "prompt": {
+        "en": "What directions genuinely interest you?"
+      },
+      "sub": {
+        "en": "Select all that apply - including academic paths, further studies, or postdocs. The more you select, the richer your results. There are no wrong answers."
+      }
     },
     {
       "id": "cats",
       "type": "multi",
       "optionsRef": "cats",
-      "required": true
+      "required": true,
+      "step": 6,
+      "prompt": {
+        "en": "What genuinely energizes you?"
+      },
+      "sub": {
+        "en": "Not what your CV says you are good at - what you would actually choose to spend your time doing, given real freedom to choose."
+      }
     },
     {
       "id": "values",
       "type": "multi",
       "optionsRef": "values",
-      "required": true
+      "required": true,
+      "step": 7,
+      "prompt": {
+        "en": "What matters most to you at work?"
+      },
+      "sub": {
+        "en": "Select everything that genuinely matters - not what sounds admirable, but what you would actually trade for if you had to make a real choice."
+      }
     },
     {
       "id": "workstyle",
       "type": "single",
       "optionsRef": "workstyle",
-      "required": true
+      "required": true,
+      "step": 8,
+      "title": {
+        "en": "Finally - how do you work and relate to risk?"
+      },
+      "prompt": {
+        "en": "How do you work best?"
+      },
+      "sub": {
+        "en": "Two quick things. These shape both your profile type and the honest assessment in your results."
+      }
     },
     {
       "id": "risk",
       "type": "single",
       "optionsRef": "risk",
-      "required": true
+      "required": true,
+      "step": 8,
+      "title": {
+        "en": "Finally - how do you work and relate to risk?"
+      },
+      "prompt": {
+        "en": "Your relationship with uncertainty and risk?"
+      },
+      "sub": {
+        "en": "Two quick things. These shape both your profile type and the honest assessment in your results."
+      }
     }
   ]
 }

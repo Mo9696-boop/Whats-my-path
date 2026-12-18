@@ -180,7 +180,38 @@ const options = {
   risk: opt(val('RISK')),
 };
 
-const q = (id, type) => (type === 'country' ? { id, type, required: true } : { id, type, optionsRef: id, required: true });
+// Question copy: read from the legacy step renderers' source (Function.toString), never typed by hand.
+const stepFns = {
+  location: 'locationHTML',
+  edu: 'eduHTML',
+  field: 'fieldHTML',
+  satisfaction: 'satHTML',
+  goals: 'goalHTML',
+  cats: 'skillsHTML',
+  values: 'valuesHTML',
+  workstyle: 'workRiskHTML',
+  risk: 'workRiskHTML',
+};
+function must(src, re, what) {
+  const m = src.match(re);
+  if (!m) throw new Error(`legacy marker not found: ${what}`);
+  return m[1].trim();
+}
+function copyFor(id) {
+  const src = fnSrc(stepFns[id]);
+  const step = Number(must(src, /Question (\d+) of 8/, `${id} step number`));
+  const h2 = must(src, /<h2 class="st">([^<]+)<\/h2>/, `${id} h2`);
+  const sub = must(src, /<p class="ss">([^<]+)<\/p>/, `${id} subtitle`);
+  if (stepFns[id] !== 'workRiskHTML') return { step, prompt: { en: h2 }, sub: { en: sub } };
+  // screen 8 holds two questions: each uses its own label as prompt, the h2 is the shared screen title
+  const labels = [...src.matchAll(/<div class="combo-lbl">([^<]+)<\/div>/g)].map((m) => m[1].trim());
+  if (labels.length !== 2) throw new Error('legacy marker not found: screen 8 combo labels');
+  return { step, title: { en: h2 }, prompt: { en: labels[id === 'workstyle' ? 0 : 1] }, sub: { en: sub } };
+}
+const q = (id, type) =>
+  type === 'country'
+    ? { id, type, required: true, ...copyFor(id) }
+    : { id, type, optionsRef: id, required: true, ...copyFor(id) };
 const quiz = {
   id: 'diagnostic',
   version: 1,

@@ -54,7 +54,48 @@ describe('GET /api/content/:quiz', () => {
   });
 });
 
+describe('content completeness', () => {
+  it('carries category sub/icon/colors and question copy', async () => {
+    const body = await jbody(content(get('/api/content/diagnostic'), depsWith(), { quiz: 'diagnostic' }));
+    for (const k of body.categories) {
+      expect(typeof k.sub).toBe('string');
+      expect(k.icon_svg).toContain('<');
+      expect(Object.keys(k.colors).sort()).toEqual(['bg', 'light', 'mid', 'text']);
+    }
+    const qs = body.quiz.questions;
+    for (const q of qs) {
+      expect(typeof q.prompt).toBe('string');
+      expect(q.prompt.length).toBeGreaterThan(0);
+      expect(Number.isInteger(q.step)).toBe(true);
+    }
+    expect(qs.map((q: { step: number }) => q.step)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 8]);
+    expect(qs[0].prompt).toBe('Where are you currently located?');
+    expect(qs[7].title).toBe(qs[8].title);
+    expect(qs[7].prompt).not.toBe(qs[8].prompt);
+  });
+
+  it.each(['en', 'fr'])('has no unresolved I18n objects (lang=%s)', async (lang) => {
+    const body = await jbody(content(get(`/api/content/diagnostic?lang=${lang}`), depsWith(), { quiz: 'diagnostic' }));
+    const walk = (v: unknown, path: string) => {
+      if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${path}[${i}]`));
+      else if (v && typeof v === 'object') {
+        expect('en' in v, `unresolved I18n at ${path}`).toBe(false);
+        for (const [k, x] of Object.entries(v)) walk(x, `${path}.${k}`);
+      }
+    };
+    walk(body, '$');
+  });
+});
+
 describe('GET /api/careers', () => {
+  it('503s uncached when content is unavailable', async () => {
+    const d = depsWith();
+    d.db = { ...d.db, loadContent: async () => null };
+    const res = await careersList(get('/api/careers'), d, {});
+    expect(res.status).toBe(503);
+    expect(res.headers.get('cache-control')).toBe('no-store');
+  });
+
   it('lists published careers as {id,title,sector,description}', async () => {
     const id = loadSeedContent().careers[0].id;
     const res = await careersList(get('/api/careers'), depsWith(id), {});

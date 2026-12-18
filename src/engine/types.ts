@@ -37,6 +37,10 @@ export interface QuizQuestion {
   type: 'single' | 'multi' | 'country';
   optionsRef?: string;
   required: true;
+  step: number; // 1-based screen the question appears on; workstyle and risk share the last screen
+  prompt: I18n;
+  sub?: I18n; // screen subtitle
+  title?: I18n; // screen title, only where the prompt is a sub-label (shared screen)
 }
 
 export interface Quiz {
@@ -49,7 +53,13 @@ export interface Quiz {
 export interface Content {
   quiz: Quiz;
   options: Record<string, { id: string; label: I18n; desc?: I18n }[]>;
-  categories: { id: string; label: I18n }[];
+  categories: {
+    id: string;
+    label: I18n;
+    sub: I18n;
+    icon_svg: string;
+    colors: { bg: string; light: string; text: string; mid: string };
+  }[];
   profileTypes: ProfileType[];
   careers: Career[];
 }

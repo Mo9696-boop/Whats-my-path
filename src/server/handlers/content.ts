@@ -44,9 +44,25 @@ export async function content(req: Request, deps: Deps, params: Params): Promise
 
   return json(
     {
-      quiz: { id: c.quiz.id, version: c.quiz.version, title: t(c.quiz.title, lang), questions: c.quiz.questions },
+      quiz: {
+        id: c.quiz.id,
+        version: c.quiz.version,
+        title: t(c.quiz.title, lang),
+        questions: c.quiz.questions.map(({ prompt, sub, title, ...q }) => ({
+          ...q,
+          prompt: t(prompt, lang),
+          ...(sub ? { sub: t(sub, lang) } : {}),
+          ...(title ? { title: t(title, lang) } : {}),
+        })),
+      },
       options,
-      categories: c.categories.map((k) => ({ id: k.id, label: t(k.label, lang) })),
+      categories: c.categories.map((k) => ({
+        id: k.id,
+        label: t(k.label, lang),
+        sub: t(k.sub, lang),
+        icon_svg: k.icon_svg,
+        colors: k.colors,
+      })),
       profileTypes: c.profileTypes.map((p) => ({
         id: p.id,
         name: t(p.name, lang),
@@ -67,7 +83,8 @@ export async function careersList(req: Request, deps: Deps, _params: Params): Pr
   const lang = parseLang(new URL(req.url));
   // the public list is quiz-independent; the only quiz is the diagnostic
   const c = await deps.db.loadContent('diagnostic');
-  const list = (c?.careers ?? [])
+  if (!c) return error('unavailable', 'content unavailable', 503);
+  const list = c.careers
     .filter((j) => j.published)
     .map((j) => ({ id: j.id, title: t(j.title, lang), sector: j.sector, description: t(j.description, lang) }));
   return json(list, 200, CACHE_SECONDS);
