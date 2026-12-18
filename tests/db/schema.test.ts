@@ -62,15 +62,32 @@ describe.skipIf(!url)('database schema (local Supabase)', () => {
 
   describe('anon key', () => {
     for (const table of TABLES) {
-      it(`reads nothing from ${table}`, async () => {
+      it(`is denied reading ${table}`, async () => {
         // the table must exist (service role can query it) for the anon check to mean anything
         const svc = await admin.from(table).select('*').limit(1);
         expect(svc.error).toBeNull();
         const { data, error } = await anon.from(table).select('*').limit(1);
-        // RLS with no policies yields 0 rows; a revoked grant yields an error. Either is fine.
-        expect(error !== null || (data ?? []).length === 0).toBe(true);
+        // grants are revoked, so this must be a permission error, not merely 0 rows via RLS
+        expect(error?.code).toBe('42501');
+        expect(data).toBeNull();
       });
     }
+
+    it('cannot update or delete a submission', async () => {
+      const sub = await insertSubmission({ free_text: 'original' });
+      expect(sub.error).toBeNull();
+      const id = sub.data!.id;
+      created.push(id);
+
+      const upd = await anon.from('submissions').update({ free_text: 'tampered' }).eq('id', id);
+      expect(upd.error).not.toBeNull();
+      const del = await anon.from('submissions').delete().eq('id', id);
+      expect(del.error).not.toBeNull();
+
+      const row = await admin.from('submissions').select('free_text').eq('id', id).single();
+      expect(row.error).toBeNull();
+      expect(row.data!.free_text).toBe('original');
+    });
 
     it('cannot insert a submission', async () => {
       const { error } = await anon.from('submissions').insert({
@@ -94,13 +111,17 @@ describe.skipIf(!url)('database schema (local Supabase)', () => {
 
   describe('service key', () => {
     it('reads anon-hidden rows and counts them via stats_counts', async () => {
-      const { data, error } = await insertSubmission();
+      // unique bucket so rows from other tests in this file don't change the count
+      const eduBucket = `zz_test_edu_${token()}`;
+      const { data, error } = await insertSubmission({
+        answers: { edu: eduBucket, goals: ['academia', 'industry'] },
+      });
       expect(error).toBeNull();
       created.push(data!.id);
 
       const edu = await admin.rpc('stats_counts', { dim: 'edu' });
       expect(edu.error).toBeNull();
-      expect(edu.data).toContainEqual({ bucket: 'zz_test_edu', n: 1 });
+      expect(edu.data).toContainEqual({ bucket: eduBucket, n: 1 });
 
       const goals = await admin.rpc('stats_counts', { dim: 'goals' });
       expect(goals.error).toBeNull();

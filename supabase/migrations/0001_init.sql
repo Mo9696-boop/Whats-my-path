@@ -127,6 +127,16 @@ alter table email_signups enable row level security;
 alter table ai_usage      enable row level security;
 alter table rate_limits   enable row level security;
 
+-- ---------------------------------------------------------------- privileges
+-- Defence in depth: Supabase grants anon/authenticated full table rights and EXECUTE on new
+-- functions by default. Remove them so RLS is not the only barrier, now and for future objects.
+
+revoke all on all tables in schema public from anon, authenticated;
+revoke all on all sequences in schema public from anon, authenticated;
+alter default privileges in schema public revoke all on tables from anon, authenticated;
+alter default privileges in schema public revoke all on sequences from anon, authenticated;
+alter default privileges in schema public revoke execute on functions from public, anon, authenticated;
+
 -- ---------------------------------------------------------------- stats
 
 -- Raw counts per bucket for one dimension. Server-only: small-bucket suppression
