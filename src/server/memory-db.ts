@@ -67,7 +67,7 @@ export function memoryDb(seed: Content): MemoryDb {
           throw new DbError('db.insertSubmission: duplicate token', UNIQUE_VIOLATION);
         }
       }
-      if (row.free_text !== null && row.free_text.length > 600) throw new DbError('db.insertSubmission: free_text too long', CHECK_VIOLATION);
+      if (row.free_text !== null && [...row.free_text].length > 600) throw new DbError('db.insertSubmission: free_text too long', CHECK_VIOLATION);
       const full: SubmissionRow = {
         ...clone(row),
         id: crypto.randomUUID(),
