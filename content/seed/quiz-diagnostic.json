@@ -1,0 +1,62 @@
+{
+  "id": "diagnostic",
+  "version": 1,
+  "title": {
+    "en": "What's My Path?"
+  },
+  "questions": [
+    {
+      "id": "location",
+      "type": "country",
+      "required": true
+    },
+    {
+      "id": "edu",
+      "type": "single",
+      "optionsRef": "edu",
+      "required": true
+    },
+    {
+      "id": "field",
+      "type": "single",
+      "optionsRef": "field",
+      "required": true
+    },
+    {
+      "id": "satisfaction",
+      "type": "single",
+      "optionsRef": "satisfaction",
+      "required": true
+    },
+    {
+      "id": "goals",
+      "type": "multi",
+      "optionsRef": "goals",
+      "required": true
+    },
+    {
+      "id": "cats",
+      "type": "multi",
+      "optionsRef": "cats",
+      "required": true
+    },
+    {
+      "id": "values",
+      "type": "multi",
+      "optionsRef": "values",
+      "required": true
+    },
+    {
+      "id": "workstyle",
+      "type": "single",
+      "optionsRef": "workstyle",
+      "required": true
+    },
+    {
+      "id": "risk",
+      "type": "single",
+      "optionsRef": "risk",
+      "required": true
+    }
+  ]
+}

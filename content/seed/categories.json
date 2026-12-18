@@ -1,0 +1,146 @@
+[
+  {
+    "id": "bench",
+    "label": {
+      "en": "Hands-on at the bench"
+    },
+    "sub": {
+      "en": "Lab work, assays, instruments, protocols"
+    },
+    "icon_svg": "<path d=\"M9 3h6M9 3v6l-4 6.5A2 2 0 006.7 19H17.3a2 2 0 001.7-3.5L15 9V3\"/><line x1=\"6.5\" y1=\"13.5\" x2=\"17.5\" y2=\"13.5\"/>",
+    "colors": {
+      "bg": "#1D9E75",
+      "light": "#E1F5EE",
+      "text": "#085041",
+      "mid": "#9FE1CB"
+    }
+  },
+  {
+    "id": "design",
+    "label": {
+      "en": "Designing smarter studies"
+    },
+    "sub": {
+      "en": "Study protocols, methods, hypotheses"
+    },
+    "icon_svg": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"16.5 7.5 11 10.5 8 16 13.5 13\"/>",
+    "colors": {
+      "bg": "#378ADD",
+      "light": "#E6F1FB",
+      "text": "#0C447C",
+      "mid": "#B5D4F4"
+    }
+  },
+  {
+    "id": "data",
+    "label": {
+      "en": "Turning data into insight"
+    },
+    "sub": {
+      "en": "Statistics, modeling, visualization"
+    },
+    "icon_svg": "<rect x=\"3\" y=\"13\" width=\"4\" height=\"8\" rx=\"1\"/><rect x=\"10\" y=\"8\" width=\"4\" height=\"13\" rx=\"1\"/><rect x=\"17\" y=\"4\" width=\"4\" height=\"17\" rx=\"1\"/>",
+    "colors": {
+      "bg": "#7F77DD",
+      "light": "#EEEDFE",
+      "text": "#3C3489",
+      "mid": "#CECBF6"
+    }
+  },
+  {
+    "id": "synthesis",
+    "label": {
+      "en": "Connecting ideas across fields"
+    },
+    "sub": {
+      "en": "Reviews, synthesis, knowledge mapping"
+    },
+    "icon_svg": "<path d=\"M4 19.5A2.5 2.5 0 016.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z\"/>",
+    "colors": {
+      "bg": "#BA7517",
+      "light": "#FAEEDA",
+      "text": "#633806",
+      "mid": "#FAC775"
+    }
+  },
+  {
+    "id": "writing",
+    "label": {
+      "en": "Writing that moves ideas forward"
+    },
+    "sub": {
+      "en": "Papers, grants, regulatory documents"
+    },
+    "icon_svg": "<path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4z\"/>",
+    "colors": {
+      "bg": "#D85A30",
+      "light": "#FAECE7",
+      "text": "#4A1B0C",
+      "mid": "#F5C4B3"
+    }
+  },
+  {
+    "id": "ops",
+    "label": {
+      "en": "Keeping research on track"
+    },
+    "sub": {
+      "en": "Compliance, coordination, oversight"
+    },
+    "icon_svg": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z\"/>",
+    "colors": {
+      "bg": "#639922",
+      "light": "#EAF3DE",
+      "text": "#173404",
+      "mid": "#C0DD97"
+    }
+  },
+  {
+    "id": "communication",
+    "label": {
+      "en": "Making science land"
+    },
+    "sub": {
+      "en": "Outreach, education, media, translation"
+    },
+    "icon_svg": "<path d=\"M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z\"/>",
+    "colors": {
+      "bg": "#D4537E",
+      "light": "#FBEAF0",
+      "text": "#4B1528",
+      "mid": "#F4C0D1"
+    }
+  },
+  {
+    "id": "partnerships",
+    "label": {
+      "en": "Opening doors & building bridges"
+    },
+    "sub": {
+      "en": "Partnerships, stakeholder & client relations"
+    },
+    "icon_svg": "<circle cx=\"12\" cy=\"5\" r=\"2\"/><circle cx=\"5\" cy=\"19\" r=\"2\"/><circle cx=\"19\" cy=\"19\" r=\"2\"/><line x1=\"12\" y1=\"7\" x2=\"5\" y2=\"17\"/><line x1=\"12\" y1=\"7\" x2=\"19\" y2=\"17\"/><line x1=\"5\" y1=\"19\" x2=\"19\" y2=\"19\"/>",
+    "colors": {
+      "bg": "#534AB7",
+      "light": "#EEEDFE",
+      "text": "#26215C",
+      "mid": "#AFA9EC"
+    }
+  },
+  {
+    "id": "strategy",
+    "label": {
+      "en": "Seeing the bigger picture"
+    },
+    "sub": {
+      "en": "Consulting, investment, strategic synthesis"
+    },
+    "icon_svg": "<polyline points=\"22 12 18 12 15 21 9 3 6 12 2 12\"/>",
+    "colors": {
+      "bg": "#888780",
+      "light": "#F1EFE8",
+      "text": "#2C2C2A",
+      "mid": "#D3D1C7"
+    }
+  }
+]

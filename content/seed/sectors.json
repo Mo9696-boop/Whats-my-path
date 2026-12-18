@@ -1,0 +1,90 @@
+[
+  {
+    "id": "Academia",
+    "label": {
+      "en": "Academia"
+    },
+    "colors": {
+      "bg": "#378ADD",
+      "light": "#E6F1FB",
+      "text": "#0C447C"
+    }
+  },
+  {
+    "id": "Industry",
+    "label": {
+      "en": "Industry"
+    },
+    "colors": {
+      "bg": "#1D9E75",
+      "light": "#E1F5EE",
+      "text": "#085041"
+    }
+  },
+  {
+    "id": "Pharma / CRO",
+    "label": {
+      "en": "Pharma / CRO"
+    },
+    "colors": {
+      "bg": "#7F77DD",
+      "light": "#EEEDFE",
+      "text": "#3C3489"
+    }
+  },
+  {
+    "id": "Consulting",
+    "label": {
+      "en": "Consulting"
+    },
+    "colors": {
+      "bg": "#BA7517",
+      "light": "#FAEEDA",
+      "text": "#633806"
+    }
+  },
+  {
+    "id": "Policy & Gov.",
+    "label": {
+      "en": "Policy & Gov."
+    },
+    "colors": {
+      "bg": "#D85A30",
+      "light": "#FAECE7",
+      "text": "#4A1B0C"
+    }
+  },
+  {
+    "id": "Communication",
+    "label": {
+      "en": "Communication"
+    },
+    "colors": {
+      "bg": "#D4537E",
+      "light": "#FBEAF0",
+      "text": "#4B1528"
+    }
+  },
+  {
+    "id": "Finance & VC",
+    "label": {
+      "en": "Finance & VC"
+    },
+    "colors": {
+      "bg": "#639922",
+      "light": "#EAF3DE",
+      "text": "#173404"
+    }
+  },
+  {
+    "id": "Operations",
+    "label": {
+      "en": "Operations"
+    },
+    "colors": {
+      "bg": "#888780",
+      "light": "#F1EFE8",
+      "text": "#2C2C2A"
+    }
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "deep_scientist",
+    "name": {
+      "en": "The Deep Scientist"
+    },
+    "tagline": {
+      "en": "Built for depth, driven by curiosity"
+    },
+    "description": {
+      "en": "Your scientific identity is inseparable from closeness to the work - experiments, hypotheses, and the patient accumulation of evidence. You do your best thinking with focused, uninterrupted time and genuine intellectual freedom. That is not a limitation. It is the profile of researchers who generate the foundational ideas that everyone else builds on."
+    },
+    "color": "#1D9E75"
+  },
+  {
+    "id": "data_thinker",
+    "name": {
+      "en": "The Data Thinker"
+    },
+    "tagline": {
+      "en": "Where complexity becomes clarity"
+    },
+    "description": {
+      "en": "You see patterns where others see noise. Given complex, messy data, you do not get overwhelmed - you get curious. The ability to transform quantitative complexity into actionable insight is one of the most commercially valuable capabilities a researcher can carry out of academic training."
+    },
+    "color": "#7F77DD"
+  },
+  {
+    "id": "storyteller",
+    "name": {
+      "en": "The Science Storyteller"
+    },
+    "tagline": {
+      "en": "The rare researcher who can make it land"
+    },
+    "description": {
+      "en": "You have something genuinely rare: the ability to make complex science not just understandable but compelling - to funders who need to prioritize it, patients who need to understand it, and publics who need to trust it. That translation layer is where enormous amounts of scientific and societal value get created."
+    },
+    "color": "#D4537E"
+  },
+  {
+    "id": "strategic_mind",
+    "name": {
+      "en": "The Strategic Mind"
+    },
+    "tagline": {
+      "en": "Science meets business at the highest level"
+    },
+    "description": {
+      "en": "You zoom out naturally. Competitive landscapes, resource allocation, long-term implications of today's decisions - these are the problems that genuinely interest you. That is not a diversion from science. It is a different and equally sophisticated form of scientific thinking applied to organizations instead of experiments."
+    },
+    "color": "#BA7517"
+  },
+  {
+    "id": "bridge_builder",
+    "name": {
+      "en": "The Bridge Builder"
+    },
+    "tagline": {
+      "en": "Connections that create real value"
+    },
+    "description": {
+      "en": "You connect people, organizations, and ideas that would not have connected without you. Your value is not only what you know - it is what becomes possible when you are in the room. Scientific partnerships, licensing deals, collaborative consortia: these rarely happen on their own. They happen because someone with your instincts made them happen."
+    },
+    "color": "#378ADD"
+  },
+  {
+    "id": "knowledge_architect",
+    "name": {
+      "en": "The Knowledge Architect"
+    },
+    "tagline": {
+      "en": "Building frameworks others rely on"
+    },
+    "description": {
+      "en": "You read broadly and synthesize deeply. Given a complex scientific landscape, you do not just summarize it - you map it, identify the gaps, and build frameworks that others can genuinely use. That is the foundation of outstanding scientific writing, rigorous policy analysis, and the kind of intellectual consulting that commands serious respect."
+    },
+    "color": "#639922"
+  },
+  {
+    "id": "entrepreneur",
+    "name": {
+      "en": "The Science Entrepreneur"
+    },
+    "tagline": {
+      "en": "Risk is fuel, not obstacle"
+    },
+    "description": {
+      "en": "You build things. Risk energizes rather than paralyzes you - you see opportunity where others see uncertainty. You are comfortable moving before all the information is in, and you understand intuitively that the biggest cost is often inaction. In a world that desperately needs founders who understand the science, that profile is genuinely rare."
+    },
+    "color": "#D85A30"
+  },
+  {
+    "id": "research_orchestrator",
+    "name": {
+      "en": "The Research Orchestrator"
+    },
+    "tagline": {
+      "en": "Science, organized and led"
+    },
+    "description": {
+      "en": "You orchestrate. Whether in academia or industry, your natural role is organizing people, resources, and timelines around scientific goals - and making sure the outcome is greater than the sum of its parts. Research managers, laboratory directors, and R&D program leaders: that is where your profile consistently produces its greatest impact."
+    },
+    "color": "#534AB7"
+  }
+]

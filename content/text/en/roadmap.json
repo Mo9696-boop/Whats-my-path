@@ -1,0 +1,245 @@
+{
+  "field_labels": {
+    "life_sci": "Life Sciences",
+    "medicine": "Clinical Research",
+    "chemistry": "Chemistry",
+    "physics": "Physics & Engineering",
+    "cs_data": "Computer Science & Data",
+    "env_sci": "Environmental Sciences",
+    "social": "Social Sciences",
+    "math": "Mathematics",
+    "other": "Interdisciplinary"
+  },
+  "field_name_default": "your field",
+  "edu_names": {
+    "ms": "Master's student",
+    "mg": "Master's graduate",
+    "ps": "PhD student",
+    "pg": "PhD graduate",
+    "pd": "Postdoc"
+  },
+  "edu_name_default": "researcher",
+  "target_roles": [
+    {
+      "goal": "consulting",
+      "text": "management consultant / scientific advisor"
+    },
+    {
+      "goal": "rd",
+      "text": "industry R&D scientist / research engineer"
+    },
+    {
+      "goal": "startup",
+      "text": "startup founder / early-stage scientist"
+    },
+    {
+      "goal": "policy",
+      "text": "science policy analyst / advisor"
+    },
+    {
+      "goal": "postdoc",
+      "text": "strategic postdoctoral researcher"
+    },
+    {
+      "goal": "academia",
+      "text": "PI / academic researcher"
+    },
+    {
+      "goal": "industry",
+      "text": "industry scientist / product specialist"
+    }
+  ],
+  "target_roles_default": "researcher transitioning to industry",
+  "target_sectors": [
+    {
+      "goal": "consulting",
+      "text": "life sciences consulting, strategy & advisory firms"
+    },
+    {
+      "goal": "rd",
+      "text": "biotech, pharma, medtech, and materials companies"
+    },
+    {
+      "goal": "startup",
+      "text": "early-stage startups, deep-tech ventures, and incubators"
+    },
+    {
+      "goal": "policy",
+      "text": "government bodies, think tanks, and NGOs"
+    },
+    {
+      "goal": "academia",
+      "text": "universities, institutes, and research hospitals"
+    }
+  ],
+  "target_sectors_default": "industry, biotech, consulting, and applied research organizations",
+  "exec_summary": {
+    "deep_scientist": "You have genuine depth — the kind that takes years to build and cannot be faked. The problem is depth alone does not get you hired in 90 days. What will get you hired is learning to market that depth like a product: headline first, evidence second, business impact always. You have been trained to go deep before you claim anything. Industry moves in the opposite direction. Stop perfecting and start shipping your story.",
+    "data_thinker": "Your quantitative profile is one of the most commercially transferable combinations that comes out of research. The market wants exactly what you have — but it cannot see it yet because you are still describing yourself in academic language. The switch from \"I developed statistical models for gene expression analysis\" to \"I built predictive tools that cut experimental time by 30%\" is not dishonest. It is translation. Start translating immediately.",
+    "storyteller": "You know how to make ideas land. That is rare in science and worth real money in the right context. The risk for people with your profile is spending too much time crafting the perfect message and not enough time sending it to enough people. Momentum beats perfection here. You need volume — 25 outreaches a week minimum — and your writing ability is the unfair advantage that will make those messages actually get replies.",
+    "strategic_mind": "You see the system clearly. You understand how research translates to value, how organizations make decisions, how to read a competitive landscape. The gap is that nobody outside your network knows this yet. Your job in the next 90 days is not to think harder — it is to make your strategic thinking visible: through writing, through conversations, through applications that demonstrate you understand the business context, not just the science.",
+    "bridge_builder": "You build relationships that other people cannot. That is a genuine superpower in tech transfer, business development, and scientific partnerships. The challenge: these roles are rarely posted publicly, and they almost always get filled through the very networks you are good at building. Stop applying cold. Start activating every warm connection you have and building new ones deliberately. Your entire strategy must be relationship-first.",
+    "knowledge_architect": "You synthesize and structure knowledge better than almost anyone in a research environment. The organizations that need this — regulatory bodies, strategy firms, scientific publishers, policy shops — are not always where researchers look. Your job in month one is discovery: map the full landscape of places where your synthesis ability has commercial or institutional value, then target them with the precision you would apply to a literature review.",
+    "entrepreneur": "You are wired for building. The question is not whether you should start something — it is whether right now is the moment to do it versus joining something early that gives you the learning and network to build more effectively later. Either path requires the same first 30 days: intense market validation, honest financial planning, and more conversations with people doing what you want to do than feels comfortable.",
+    "research_orchestrator": "You run things. Your instinct is to coordinate, systematize, and make programs function better than they would without you. The titles you should be targeting — research program manager, R&D director, lab director — are almost never filled through job boards. They are filled through reputation. Your 90-day strategy must be reputation-first: every conversation, every piece of writing, every introduction is a deposit in the credibility account that eventually produces an offer."
+  },
+  "exec_summary_default": "You are at a genuine inflection point. The skills you have built in research are real and rare — but they are invisible to most hiring managers until you translate them into their language. The next 90 days are not about working harder. They are about working differently: targeting with precision, communicating with impact, and building relationships before you need them.",
+  "mindset_shifts": {
+    "deep_scientist": [
+      "<strong>Speed beats perfection.</strong> You will never feel ready. Send the imperfect version. Fix it based on feedback.",
+      "<strong>You are a product, not a paper.</strong> Learn to pitch your value in 30 seconds before you explain your methodology.",
+      "<strong>Rejection is data, not verdict.</strong> Track it, analyze it, and use it to improve your targeting."
+    ],
+    "data_thinker": [
+      "<strong>Translate everything.</strong> No academic jargon in any application, profile, or conversation. Business outcomes only.",
+      "<strong>Your skills are rare outside academia.</strong> Stop underselling. Start stating your value with the confidence your track record earns.",
+      "<strong>Volume is a strategy.</strong> 15 tailored applications a week is not spam — it is the minimum viable search."
+    ],
+    "storyteller": [
+      "<strong>Distribution matters as much as quality.</strong> A good story nobody reads is worth nothing. Send it. Post it. Say it out loud.",
+      "<strong>Metrics anchor credibility.</strong> Every story needs a number. \"Improved\" means nothing. \"Reduced by 40%\" opens doors.",
+      "<strong>Consistency compounds.</strong> Two LinkedIn posts a week for 12 weeks builds more momentum than one perfect post."
+    ],
+    "strategic_mind": [
+      "<strong>Visibility first, depth second.</strong> Nobody will ask for your analysis if they do not know you exist.",
+      "<strong>Choose a lane.</strong> Strategic generalists do not get hired. Strategic specialists in a specific domain do.",
+      "<strong>Decisions require action.</strong> You can analyze indefinitely. At some point, you must commit and execute."
+    ],
+    "bridge_builder": [
+      "<strong>Relationships are the pipeline.</strong> Stop treating networking as supplementary. It is the primary strategy.",
+      "<strong>Ask clearly.</strong> Vague relationship-building produces vague outcomes. Ask for specific things in every conversation.",
+      "<strong>Follow through is everything.</strong> One thoughtful follow-up is worth ten new contacts."
+    ],
+    "knowledge_architect": [
+      "<strong>Publish your thinking.</strong> A synthesis that lives in your head has no market value. Put it where people can find it.",
+      "<strong>Niche expertise commands premium.</strong> Stop being broadly knowledgeable. Become the person for one specific domain.",
+      "<strong>Make it useful, not complete.</strong> A concise, actionable insight beats a comprehensive review every time."
+    ],
+    "entrepreneur": [
+      "<strong>Validate before you build.</strong> Talk to 10 potential customers before writing a single line of code or filing any IP.",
+      "<strong>Revenue is the only real signal.</strong> Everything else is a proxy. Get to a paying customer as fast as possible.",
+      "<strong>Your scientific credibility is leverage.</strong> Use it deliberately to open doors that pure business founders cannot."
+    ],
+    "research_orchestrator": [
+      "<strong>Lead before you have the title.</strong> Start coordinating things now. The title follows the demonstrated capability.",
+      "<strong>Systems thinking is the product.</strong> Document everything you build. It becomes your portfolio.",
+      "<strong>Internal reputation travels.</strong> Every project you make run smoother is a reference in your next career conversation."
+    ]
+  },
+  "mindset_shifts_default": [
+    "<strong>Translation is not simplification.</strong> Learn to speak the language of your target industry without losing precision.",
+    "<strong>Network first, apply second.</strong> Referred candidates get screened at 4x the rate of cold applications.",
+    "<strong>Execution beats planning.</strong> A slightly imperfect CV sent today beats a perfect one sent in three weeks."
+  ],
+  "delusions": {
+    "ps": [
+      "<em>\"My publication record will speak for itself.\"</em> — Hiring managers do not read papers. They read bullet points.",
+      "<em>\"I need to finish my PhD before I can start exploring.\"</em> — The best transitions are planned 18 months before submission.",
+      "<em>\"Industry will just see that I am smart.\"</em> — Smart is the baseline. Industry hires for specific, demonstrated impact."
+    ],
+    "pg": [
+      "<em>\"My PhD is enough of a differentiator.\"</em> — Every shortlist has three PhDs. The differentiator is how you explain what yours enabled.",
+      "<em>\"I will network once I have a job.\"</em> — You get the job through the network. Not after.",
+      "<em>\"The right role will find me.\"</em> — It will not. You have to go find it."
+    ],
+    "pd": [
+      "<em>\"One more paper will make me more competitive.\"</em> — After a postdoc, another publication rarely changes the hiring outcome. Your network and communication do.",
+      "<em>\"I am too specialized to switch now.\"</em> — Specialization is an asset when framed correctly. It only becomes a constraint when you believe it does.",
+      "<em>\"Consulting/industry is a step down.\"</em> — This is academia's narrative, not the real world's. It is simply a different track with different rewards."
+    ],
+    "ms": [
+      "<em>\"I need more credentials before applying.\"</em> — You do not. You need more targeted outreach.",
+      "<em>\"Graduate school is the safe option.\"</em> — Graduate school is a bet. Make it deliberately.",
+      "<em>\"I am not ready for industry yet.\"</em> — Industry hires based on demonstrated thinking, not completion certificates."
+    ],
+    "mg": [
+      "<em>\"I need a PhD to be taken seriously in research.\"</em> — Dozens of high-impact roles do not require one.",
+      "<em>\"My thesis topic limits my options.\"</em> — Your research process is transferable. Your thesis topic is one line on a CV.",
+      "<em>\"I should wait until I have clarity before reaching out.\"</em> — Conversations create clarity. Waiting destroys it."
+    ]
+  },
+  "delusions_default": [
+    "<em>\"Credentials will do the work for me.\"</em> — They will get you read. They will not get you hired.",
+    "<em>\"The perfect role is out there waiting.\"</em> — Roles are built through relationships as often as they are posted on job boards.",
+    "<em>\"I will start properly next month.\"</em> — Stop waiting. The 90 days starts today."
+  ],
+  "review_questions": {
+    "deep_scientist": [
+      "Did I translate my science into impact language in every message I sent this week — or did I slip back into academic framing?",
+      "What is my App→Screen rate this week? What pattern connects the successful ones?",
+      "Did I send at least 25 outreach messages? If not, what stopped me — and is that a real constraint or an excuse?",
+      "What is one scientific achievement I have not yet converted into a business impact story? Do it now.",
+      "What will I do differently next week, and what is the specific first action I will take on Monday before 10am?"
+    ],
+    "data_thinker": [
+      "Did I quantify every claim in my resume and outreach this week — or did I use vague language?",
+      "Which of my applications produced a screen? What keyword/framing pattern explains it?",
+      "Did I send 25 outreach messages? If not, identify the specific hour I will add back next week.",
+      "What new data skill or tool am I showcasing this week that I was not last week?",
+      "What is my pipeline conversion rate this week, and what is one intervention to improve it by 20%?"
+    ],
+    "storyteller": [
+      "Did I publish at least 2 posts this week? Did they generate engagement — and if not, what is the hypothesis for why not?",
+      "What is one story I have been telling badly this week? Rewrite it in 3 sentences right now.",
+      "Did I send my follow-up messages at exactly 5 days after the original — or did I let them slip?",
+      "What is the most compelling thing I said in any conversation this week? How do I systematize it?",
+      "What is one person I should have messaged this week but did not? Message them now."
+    ],
+    "strategic_mind": [
+      "Did I make any decisions this week — or just gather more information?",
+      "What is my current hypothesis about which sector / role cluster has the highest ROI for my effort?",
+      "Did I position my strategic thinking explicitly in at least 3 outreach messages this week?",
+      "What is one piece of industry intelligence I gathered this week that changed my targeting?",
+      "What is the single highest-leverage action I can take in the next 48 hours?"
+    ],
+    "bridge_builder": [
+      "How many new connections did I make this week, and how many of those have a clear next step attached?",
+      "Did I ask clearly for what I wanted in every conversation — or did I leave the ask vague?",
+      "Which relationship from this week has the highest potential and what is my follow-up plan?",
+      "Did I introduce at least one person to another person this week? (Giving builds credibility.)",
+      "What is one conversation I should have had this week but avoided? Have it before Wednesday."
+    ]
+  },
+  "review_questions_default": [
+    "Did I hit my KPI targets this week? What is the specific cause of any shortfall?",
+    "What is one thing I did this week that I will definitely repeat next week?",
+    "What is one thing I will stop doing because it produced no results?",
+    "Which conversation this week generated the most genuine momentum?",
+    "What is my first action on Monday morning — written down right now?"
+  ],
+  "final_note": {
+    "deep_scientist": "Here is the truth about people with your profile: you are going to be tempted to spend Month 1 perfecting your resume, building a beautiful spreadsheet, and reading about career transitions instead of actually making them. That is not preparation — that is avoidance dressed up as work. Your depth is real. Your instinct to earn the right to claim things before you say them is admirable in science and lethal in a job search. In the next 48 hours, you need to do exactly two things: send 5 outreach messages today, and publish one post on LinkedIn tomorrow. Not when the resume is ready. Now.",
+    "data_thinker": "You have one specific problem: you believe that good data will win the argument. It will not. Hiring is a human decision made under time pressure by people who are not reading your methodology. They are reading your first line. If your first line does not immediately signal what problem you solve and what outcome you produce, you are invisible — regardless of how good the rest is. Your next 48 hours: open your LinkedIn profile right now and rewrite your headline. Then open your resume and rewrite the first bullet point of every position. Start there. The rest follows.",
+    "storyteller": "Your trap is this: you are so good at crafting the message that you will spend the entire 90 days crafting and not enough time sending. Quality is not the bottleneck. Volume is. You need 25 outreach messages a week, minimum. Some of them will be imperfect. Send them anyway. In the next 48 hours: draft 10 outreach messages using Template 1 from this guide. Personalize the first 5. Send all 10 today. Track who replies. Iterate tomorrow.",
+    "strategic_mind": "You can see the whole board clearly. That is not the problem. The problem is that seeing clearly can become a substitute for moving. You have been building the perfect strategy in your head instead of running the experiment in real life. Strategies that never get tested are just sophisticated procrastination. In the next 48 hours: choose your top 3 target roles right now, identify 10 companies for each, and send your first 5 outreach messages before you go to bed tonight.",
+    "bridge_builder": "You know how to build relationships. What you are probably not doing is building them intentionally enough, fast enough, with a clear enough ask attached to each one. Relationships without asks are social — not strategic. In the next 48 hours: write out a list of your 10 warmest professional contacts. For each one, write one specific thing you are asking for — an introduction, a referral, a 15-minute call. Send those messages today. Not next week. Today.",
+    "knowledge_architect": "You are going to be tempted to spend the first month building a perfect knowledge map of your target industry before you reach out to anyone. Do not. The map is never complete enough, and waiting for completeness is how researchers lose months. Imperfect action beats perfect analysis every time in a job search. In the next 48 hours: pick the one sector you find most interesting, identify 10 companies in it, and send 3 outreach messages today using Template 1. You will learn more from those 3 messages than from any amount of additional research.",
+    "entrepreneur": "Your risk is moving so fast in your head that you stop talking to real people. Every founder who failed at the idea stage failed because they validated with themselves instead of with the market. In the next 48 hours: identify 5 people who are 3–5 years ahead of you on the path you are considering. Write them a short, specific message asking for 20 minutes. Not to pitch. Not to network. To understand what they know now that they wished they had known when they were where you are.",
+    "research_orchestrator": "You are a natural leader — but here is the thing about leaders in a job search: they wait too long for permission. You are probably waiting to feel more ready, more credentialed, more certain before you put yourself forward for leadership roles. Stop. The leadership track is self-selected, not assigned. In the next 48 hours: update your LinkedIn headline to include the word \"lead\" or \"director\" or \"manager\" next to your field. Then write down 5 organizations where you could immediately add value as a program leader. Message one of them today."
+  },
+  "final_note_default": "Stop reading. Start doing. In the next 48 hours, you need exactly three things: your LinkedIn headline updated, 5 outreach messages sent, and your tracker open and running. Everything else is secondary. The researchers who land roles in 90 days are not the most qualified — they are the ones who started the fastest and adjusted the most ruthlessly. That clock started when you finished this assessment.",
+  "linkedin_items": [
+    "Rewrite headline: <strong>[Target Role] | {fieldName} | [1 impact statement]</strong> — no job titles, no \"PhD candidate\"",
+    "Replace \"About\" section: open with a problem you solve, not your education history. End with a clear call-to-action",
+    "Upload a banner that signals your domain — a lab image, a data visualization, or a branded graphic",
+    "Optimize your Featured section: pin your best paper reframe, a portfolio piece, or a short post with 500+ reactions",
+    "Set your Open To Work settings to recruiters-only, with your 3 target job titles and location preference"
+  ],
+  "tracker_items": [
+    "Create a Google Sheet with tabs: Applications · Outreach · Conversations · Companies · Weekly KPIs",
+    "Add columns: Company | Role | JD Link | Date | Resume Version | Status | Next Step | Notes",
+    "Set up a \"Weekly Summary\" tab with running totals for each KPI metric"
+  ],
+  "non_negotiables": [
+    "3 hours per day, phone-free, timer-enforced. No exceptions on weekdays.",
+    "Every session starts with the tracker open. Log before you start; log when you finish.",
+    "Send something every single day — an application, an outreach message, a follow-up, or a post. Zero output days compound into zero results.",
+    "You are not allowed to spend more than 20 minutes per session on resume editing unless you are applying that day."
+  ],
+  "templates": {
+    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper] and it directly connects to what I have been focused on — [1 sentence on your research area].\n\nI am a {eduName} in {fieldName} exploring {targetRoles} roles. I would value a 15-minute conversation about your path into [their role] and what you wish you had known.\n\nWould any time next week work?\n\nBest,\n[Your name]",
+    "followup": "Hi [Name],\n\nFollowing up on my message from last week — I realize your inbox is busy.\n\nIn case it helps: I recently [1 specific achievement in plain language]. I am actively exploring {targetRoles} opportunities and your experience at [Company] seemed like exactly the right perspective.\n\nHappy to make this easier — a quick 10-minute call or a question answered over message works for me.\n\nThank you,\n[Your name]",
+    "referral": "Hi [Name],\n\nHope things are going well. I am actively targeting {targetRoles} roles in {targetSectors} and would love your help.\n\nDo you know anyone at [Company] or in [sector] who might be open to a brief conversation? I am not asking you to vouch for me — just an introduction if it feels natural.\n\nHappy to do the same for anyone in your network.\n\nThanks so much,\n[Your name]",
+    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today — I genuinely enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nIt reinforced my interest in [specific aspect of the role / company challenge]. Based on what you described, I believe my background in [specific skill] directly addresses [their challenge].\n\nLooking forward to the next steps.\n\nBest,\n[Your name]"
+  }
+}
