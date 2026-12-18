@@ -135,7 +135,12 @@ revoke all on all tables in schema public from anon, authenticated;
 revoke all on all sequences in schema public from anon, authenticated;
 alter default privileges in schema public revoke all on tables from anon, authenticated;
 alter default privileges in schema public revoke all on sequences from anon, authenticated;
-alter default privileges in schema public revoke execute on functions from public, anon, authenticated;
+-- Functions: PUBLIC's EXECUTE comes from the global (not schema-level) implicit default, so it
+-- must be revoked globally; the schema-level entry Supabase adds for anon/authenticated is
+-- revoked separately. service_role keeps EXECUTE on new functions.
+alter default privileges for role postgres revoke execute on functions from public;
+alter default privileges for role postgres in schema public revoke execute on functions from anon, authenticated;
+alter default privileges for role postgres grant execute on functions to service_role;
 
 -- ---------------------------------------------------------------- stats
 

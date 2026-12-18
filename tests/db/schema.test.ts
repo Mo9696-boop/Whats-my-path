@@ -1,5 +1,6 @@
 import { describe, it, expect, afterAll } from 'vitest';
 import { randomBytes } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { createClient } from '@supabase/supabase-js';
 
 const url = process.env.SUPABASE_TEST_URL;
@@ -18,6 +19,15 @@ const TABLES = [
   'options',
   'sectors',
 ];
+
+// DDL can't go through supabase-js, so privilege-default checks run psql inside the local
+// Supabase db container (name from supabase/config.jsonc project_id; overridable).
+const dbContainer = process.env.SUPABASE_TEST_DB_CONTAINER ?? 'supabase_db_whats_my_path';
+const psql = (sql: string) =>
+  execFileSync('docker', ['exec', '-i', dbContainer, 'psql', '-U', 'postgres', '-tA', '-v', 'ON_ERROR_STOP=1'], {
+    input: sql,
+    encoding: 'utf8',
+  });
 
 const opts = { auth: { persistSession: false, autoRefreshToken: false } };
 const token = () => randomBytes(24).toString('base64url');
@@ -106,6 +116,21 @@ describe.skipIf(!url)('database schema (local Supabase)', () => {
       const { data, error } = await anon.rpc('stats_counts', { dim: 'edu' });
       expect(error).not.toBeNull();
       expect(data).toBeNull();
+    });
+  });
+
+  describe('default privileges', () => {
+    it('a new public function is not executable by anon/authenticated, but is by service_role', () => {
+      const out = psql(`
+        begin;
+        create function public.zz_default_acl_probe() returns int language sql as 'select 1';
+        select has_function_privilege('anon', 'public.zz_default_acl_probe()', 'execute'),
+               has_function_privilege('authenticated', 'public.zz_default_acl_probe()', 'execute'),
+               has_function_privilege('service_role', 'public.zz_default_acl_probe()', 'execute');
+        rollback;
+      `);
+      const row = out.split(/\r?\n/).find((l) => /^[tf]\|[tf]\|[tf]$/.test(l.trim()));
+      expect(row?.trim()).toBe('f|f|t');
     });
   });
 
