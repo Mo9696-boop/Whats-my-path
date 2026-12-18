@@ -1,0 +1,168 @@
+import type { Content, Lang } from '../engine/types';
+import { AI_CLAIM_TTL_MS, type Db, type SubmissionRow } from './db';
+
+// In-memory Db for tests and local dev. Mirrors the Supabase implementation's semantics,
+// including the database constraints the API layer relies on.
+
+interface EmailRow {
+  email: string;
+  consent_text: string;
+  consent_at: string;
+  lang: Lang;
+  submission_id: string | null;
+  unsubscribe_token: string;
+  unsubscribed_at: string | null;
+}
+
+const clone = <T>(v: T): T => structuredClone(v);
+const SCALAR_DIMS = ['field', 'edu', 'satisfaction', 'location'] as const;
+const ARRAY_DIMS = ['goals', 'cats'] as const;
+
+export function memoryDb(seed: Content): Db {
+  const content = clone(seed);
+  const submissions = new Map<string, SubmissionRow>();
+  const emails: EmailRow[] = [];
+  const aiUsage: { submission_id: string }[] = [];
+  let rateLimits: { bucket: string; key_hash: string; at: number }[] = [];
+
+  const byPublic = (t: string) => [...submissions.values()].find((s) => s.public_token === t);
+
+  return {
+    async loadContent(quizId) {
+      if (content.quiz.id !== quizId) return null;
+      const c = clone(content);
+      c.careers = c.careers.filter((j) => j.published);
+      return c;
+    },
+
+    async getCareer(id) {
+      const j = content.careers.find((c) => c.id === id && c.published);
+      return j ? clone(j) : null;
+    },
+
+    async insertSubmission(row) {
+      for (const s of submissions.values()) {
+        if (s.public_token === row.public_token || s.delete_token === row.delete_token) {
+          throw new Error('db.insertSubmission: duplicate token');
+        }
+      }
+      if (row.free_text !== null && row.free_text.length > 600) throw new Error('db.insertSubmission: free_text too long');
+      const full: SubmissionRow = {
+        ...clone(row),
+        id: crypto.randomUUID(),
+        analysis_source: 'template',
+        analysis: null,
+        ai_started_at: null,
+        created_at: new Date().toISOString(),
+      };
+      submissions.set(full.id, full);
+      return clone(full);
+    },
+
+    async getSubmissionByPublicToken(token) {
+      const s = byPublic(token);
+      return s ? clone(s) : null;
+    },
+
+    async deleteSubmissionByDeleteToken(token) {
+      const s = [...submissions.values()].find((x) => x.delete_token === token);
+      if (!s) return false;
+      submissions.delete(s.id);
+      for (let i = emails.length - 1; i >= 0; i--) if (emails[i].submission_id === s.id) emails.splice(i, 1);
+      for (let i = aiUsage.length - 1; i >= 0; i--) if (aiUsage[i].submission_id === s.id) aiUsage.splice(i, 1);
+      return true;
+    },
+
+    async claimAiGeneration(id, now) {
+      // no await between check and write: atomic with respect to other callers
+      const s = submissions.get(id);
+      if (!s || s.analysis !== null) return false;
+      if (s.ai_started_at !== null && Date.parse(s.ai_started_at) >= now.getTime() - AI_CLAIM_TTL_MS) return false;
+      s.ai_started_at = now.toISOString();
+      return true;
+    },
+
+    async saveAiAnalysis(id, analysis) {
+      const s = submissions.get(id);
+      if (!s) return;
+      s.analysis = clone(analysis);
+      s.analysis_source = 'ai';
+    },
+
+    async logAiUsage(u) {
+      aiUsage.push(clone(u));
+    },
+
+    async statsCounts(dim) {
+      const counts = new Map<string, number>();
+      const add = (b: unknown) => {
+        if (typeof b === 'string') counts.set(b, (counts.get(b) ?? 0) + 1);
+      };
+      const all = [...submissions.values()];
+      if (dim === 'profile') all.forEach((s) => add(s.profile_type));
+      else if ((SCALAR_DIMS as readonly string[]).includes(dim))
+        all.forEach((s) => add((s.answers as unknown as Record<string, unknown>)[dim]));
+      else if ((ARRAY_DIMS as readonly string[]).includes(dim))
+        all.forEach((s) => {
+          const v = (s.answers as unknown as Record<string, unknown>)[dim];
+          if (Array.isArray(v)) v.forEach(add);
+        });
+      else throw new Error(`db.statsCounts: unknown dimension ${dim}`);
+      return [...counts].map(([bucket, n]) => ({ bucket, n }));
+    },
+
+    async upsertEmail(e) {
+      const email = e.email.trim().toLowerCase();
+      if (emails.some((x) => x.email === email)) return 'exists';
+      if (emails.some((x) => x.unsubscribe_token === e.unsubscribe_token)) throw new Error('db.upsertEmail: duplicate token');
+      emails.push({
+        email,
+        consent_text: e.consent_text,
+        consent_at: new Date().toISOString(),
+        lang: e.lang,
+        submission_id: e.submission_id,
+        unsubscribe_token: e.unsubscribe_token,
+        unsubscribed_at: null,
+      });
+      return 'created';
+    },
+
+    async unsubscribe(token) {
+      const row = emails.find((x) => x.unsubscribe_token === token);
+      if (!row) return false;
+      row.unsubscribed_at ??= new Date().toISOString();
+      return true;
+    },
+
+    async eraseEmail(token) {
+      const i = emails.findIndex((x) => x.unsubscribe_token === token);
+      if (i < 0) return false;
+      emails.splice(i, 1);
+      return true;
+    },
+
+    async rateLimitHit(bucket, keyHash, windowSec) {
+      const at = Date.now();
+      rateLimits.push({ bucket, key_hash: keyHash, at });
+      const since = at - windowSec * 1000;
+      return rateLimits.filter((r) => r.bucket === bucket && r.key_hash === keyHash && r.at > since).length;
+    },
+
+    async purgeRateLimits(olderThan) {
+      rateLimits = rateLimits.filter((r) => r.at >= olderThan.getTime());
+    },
+
+    async anonymizeFreeText(olderThan) {
+      let n = 0;
+      for (const s of submissions.values()) {
+        if (s.free_text !== null && Date.parse(s.created_at) < olderThan.getTime()) {
+          s.free_text = null;
+          n++;
+        }
+      }
+      return n;
+    },
+
+    async ping() {},
+  };
+}

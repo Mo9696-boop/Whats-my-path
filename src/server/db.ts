@@ -1,0 +1,258 @@
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import type {
+  AnalysisSections,
+  Answers,
+  Career,
+  Content,
+  Lang,
+  ProfileType,
+  Quiz,
+  ResultSnapshot,
+  ScoredCareer,
+} from '../engine/types';
+import type { Env } from './env';
+
+export interface SubmissionRow {
+  id: string;
+  public_token: string;
+  delete_token: string;
+  quiz_id: string;
+  quiz_version: number;
+  answers: Answers;
+  free_text: string | null;
+  profile_type: string;
+  career_scores: ScoredCareer[];
+  result_snapshot: ResultSnapshot;
+  analysis_source: 'template' | 'ai';
+  analysis: AnalysisSections | null;
+  ai_started_at: string | null;
+  lang: Lang;
+  created_at: string;
+}
+
+export type NewSubmission = Omit<SubmissionRow, 'id' | 'created_at' | 'analysis' | 'analysis_source' | 'ai_started_at'>;
+
+export interface Db {
+  loadContent(quizId: string): Promise<Content | null>;
+  getCareer(id: string): Promise<Career | null>;
+  insertSubmission(row: NewSubmission): Promise<SubmissionRow>;
+  getSubmissionByPublicToken(token: string): Promise<SubmissionRow | null>;
+  deleteSubmissionByDeleteToken(token: string): Promise<boolean>; // cascades email + ai_usage
+  claimAiGeneration(id: string, now: Date): Promise<boolean>; // sets ai_started_at only if analysis is null and (ai_started_at is null or older than 2 min); true if this caller won
+  saveAiAnalysis(id: string, analysis: AnalysisSections): Promise<void>; // analysis_source='ai'
+  logAiUsage(u: { submission_id: string; model: string; input_tokens: number; output_tokens: number; ok: boolean }): Promise<void>;
+  statsCounts(dim: string): Promise<{ bucket: string; n: number }[]>;
+  upsertEmail(e: {
+    email: string;
+    consent_text: string;
+    lang: Lang;
+    submission_id: string | null;
+    unsubscribe_token: string;
+  }): Promise<'created' | 'exists'>;
+  unsubscribe(token: string): Promise<boolean>;
+  eraseEmail(token: string): Promise<boolean>;
+  rateLimitHit(bucket: string, keyHash: string, windowSec: number): Promise<number>; // inserts a hit, returns hits in window including this one
+  purgeRateLimits(olderThan: Date): Promise<void>;
+  anonymizeFreeText(olderThan: Date): Promise<number>; // sets free_text = null on submissions created before olderThan
+  ping(): Promise<void>;
+}
+
+/** An AI claim older than this may be retaken (the first attempt is presumed dead). */
+export const AI_CLAIM_TTL_MS = 2 * 60_000;
+
+const SUBMISSION_COLS =
+  'id,public_token,delete_token,quiz_id,quiz_version,answers,free_text,profile_type,career_scores,result_snapshot,analysis_source,analysis,ai_started_at,lang,created_at';
+const CAREER_COLS = 'id,sector,categories,goals,min_stage,title,description,published';
+
+type Res<T> = { data: T | null; error: { message: string; code?: string } | null };
+
+/** Unwraps a result that may legitimately carry no data (maybeSingle, writes without select). */
+function maybe<T>(res: Res<T>, what: string): T | null {
+  if (res.error) throw new Error(`db.${what}: ${res.error.message}${res.error.code ? ` (${res.error.code})` : ''}`);
+  return res.data;
+}
+
+/** Unwraps a result that must carry data. */
+function check<T>(res: Res<T>, what: string): T {
+  const data = maybe(res, what);
+  if (data === null) throw new Error(`db.${what}: no data returned`);
+  return data;
+}
+
+// Postgres returns timestamptz as '2026-12-18T10:00:00.123+00:00'; normalise to ISO-8601 'Z' form
+// so both implementations produce identical rows.
+const iso = (t: string | null): string | null => (t === null ? null : new Date(t).toISOString());
+
+function toSubmission(r: Record<string, unknown>): SubmissionRow {
+  return {
+    ...(r as unknown as SubmissionRow),
+    ai_started_at: iso(r.ai_started_at as string | null),
+    created_at: iso(r.created_at as string)!,
+  };
+}
+
+export function supabaseDb(env: Env): Db {
+  const sb: SupabaseClient = createClient(env.SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+
+  return {
+    async loadContent(quizId) {
+      const quizRes = await sb
+        .from('quizzes')
+        .select('id,version,title,definition')
+        .eq('id', quizId)
+        .order('version', { ascending: false })
+        .limit(1);
+      const quizRows = check(quizRes, 'loadContent.quiz');
+      if (!quizRows.length) return null;
+      const q = quizRows[0];
+
+      const [opts, cats, types, careers] = await Promise.all([
+        sb.from('options').select('set_id,id,label,descr').order('set_id').order('sort').order('id'),
+        sb.from('categories').select('id,label,sub,icon_svg,colors').order('sort').order('id'),
+        sb.from('profile_types').select('id,name,tagline,description,color').order('sort').order('id'),
+        sb.from('careers').select(CAREER_COLS).eq('published', true).order('sort').order('id'),
+      ]);
+
+      const options: Content['options'] = {};
+      for (const o of check(opts, 'loadContent.options')) {
+        (options[o.set_id] ??= []).push(o.descr === null ? { id: o.id, label: o.label } : { id: o.id, label: o.label, desc: o.descr });
+      }
+
+      const quiz: Quiz = { id: q.id, version: q.version, title: q.title, questions: q.definition };
+      return {
+        quiz,
+        options,
+        categories: check(cats, 'loadContent.categories'),
+        profileTypes: check(types, 'loadContent.profileTypes') as ProfileType[],
+        careers: check(careers, 'loadContent.careers') as Career[],
+      };
+    },
+
+    async getCareer(id) {
+      const res = await sb.from('careers').select(CAREER_COLS).eq('id', id).eq('published', true).maybeSingle();
+      return maybe(res, 'getCareer') as Career | null;
+    },
+
+    async insertSubmission(row) {
+      const res = await sb.from('submissions').insert(row).select(SUBMISSION_COLS).single();
+      return toSubmission(check(res, 'insertSubmission'));
+    },
+
+    async getSubmissionByPublicToken(token) {
+      const res = await sb.from('submissions').select(SUBMISSION_COLS).eq('public_token', token).maybeSingle();
+      const r = maybe(res, 'getSubmissionByPublicToken');
+      return r ? toSubmission(r) : null;
+    },
+
+    async deleteSubmissionByDeleteToken(token) {
+      // email_signups and ai_usage rows go with it via ON DELETE CASCADE
+      const res = await sb.from('submissions').delete().eq('delete_token', token).select('id');
+      return check(res, 'deleteSubmissionByDeleteToken').length > 0;
+    },
+
+    async claimAiGeneration(id, now) {
+      // One conditional UPDATE … RETURNING: under concurrency Postgres row-locks and re-checks the
+      // WHERE clause, so only one caller sees the row come back.
+      const stale = new Date(now.getTime() - AI_CLAIM_TTL_MS).toISOString();
+      const res = await sb
+        .from('submissions')
+        .update({ ai_started_at: now.toISOString() })
+        .eq('id', id)
+        .is('analysis', null)
+        .or(`ai_started_at.is.null,ai_started_at.lt."${stale}"`)
+        .select('id');
+      return check(res, 'claimAiGeneration').length === 1;
+    },
+
+    async saveAiAnalysis(id, analysis) {
+      const res = await sb.from('submissions').update({ analysis, analysis_source: 'ai' }).eq('id', id);
+      maybe(res, 'saveAiAnalysis');
+    },
+
+    async logAiUsage(u) {
+      maybe(await sb.from('ai_usage').insert(u), 'logAiUsage');
+    },
+
+    async statsCounts(dim) {
+      const res = await sb.rpc('stats_counts', { dim });
+      const rows = check(res, 'statsCounts') as { bucket: string; n: number | string }[];
+      return rows.map((r) => ({ bucket: r.bucket, n: Number(r.n) }));
+    },
+
+    async upsertEmail(e) {
+      // INSERT … ON CONFLICT (email) DO NOTHING RETURNING id: a row back means we created it.
+      const res = await sb
+        .from('email_signups')
+        .upsert(
+          {
+            email: e.email.trim().toLowerCase(),
+            consent_text: e.consent_text,
+            consent_at: new Date().toISOString(),
+            lang: e.lang,
+            submission_id: e.submission_id,
+            unsubscribe_token: e.unsubscribe_token,
+          },
+          { onConflict: 'email', ignoreDuplicates: true },
+        )
+        .select('id');
+      return check(res, 'upsertEmail').length ? 'created' : 'exists';
+    },
+
+    async unsubscribe(token) {
+      // keep the first unsubscribe time; a repeat click on a valid link still succeeds
+      const upd = await sb
+        .from('email_signups')
+        .update({ unsubscribed_at: new Date().toISOString() })
+        .eq('unsubscribe_token', token)
+        .is('unsubscribed_at', null)
+        .select('id');
+      if (check(upd, 'unsubscribe').length) return true;
+      const found = await sb.from('email_signups').select('id').eq('unsubscribe_token', token).maybeSingle();
+      return maybe(found, 'unsubscribe.lookup') !== null;
+    },
+
+    async eraseEmail(token) {
+      const res = await sb.from('email_signups').delete().eq('unsubscribe_token', token).select('id');
+      return check(res, 'eraseEmail').length > 0;
+    },
+
+    async rateLimitHit(bucket, keyHash, windowSec) {
+      const ins = await sb
+        .from('rate_limits')
+        .insert({ bucket, key_hash: keyHash })
+        .select('created_at')
+        .single();
+      // measure the window against the database clock (the hit's own timestamp), not ours
+      const at = Date.parse(check(ins, 'rateLimitHit.insert').created_at);
+      const since = new Date(at - windowSec * 1000).toISOString();
+      const res = await sb
+        .from('rate_limits')
+        .select('*', { count: 'exact', head: true })
+        .eq('bucket', bucket)
+        .eq('key_hash', keyHash)
+        .gt('created_at', since);
+      maybe(res, 'rateLimitHit.count');
+      return res.count ?? 0;
+    },
+
+    async purgeRateLimits(olderThan) {
+      maybe(await sb.from('rate_limits').delete().lt('created_at', olderThan.toISOString()), 'purgeRateLimits');
+    },
+
+    async anonymizeFreeText(olderThan) {
+      const res = await sb
+        .from('submissions')
+        .update({ free_text: null })
+        .lt('created_at', olderThan.toISOString())
+        .not('free_text', 'is', null)
+        .select('id');
+      return check(res, 'anonymizeFreeText').length;
+    },
+
+    async ping() {
+      maybe(await sb.from('quizzes').select('id', { head: true, count: 'exact' }).limit(1), 'ping');
+    },
+  };
+}
