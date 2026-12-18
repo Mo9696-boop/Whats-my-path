@@ -1,0 +1,105 @@
+import type { AnalysisSections, Content, Lang } from '../../engine/types';
+import { t } from '../../engine/i18n';
+import { DbError, FK_VIOLATION, type SubmissionRow } from '../db';
+import { error, json } from '../http';
+import { isTokenShaped } from '../tokens';
+import { rateLimit } from '../ratelimit';
+import { TOP_CAREERS } from '../ai/prompt';
+import type { AiInput } from '../ai/provider';
+import type { Deps } from './deps';
+import type { Params } from './content';
+
+const AI_LIMIT_PER_HOUR = 3;
+
+const notFound = () => error('not_found', 'result not found', 404);
+const reply = (analysis_source: 'template' | 'ai', analysis: AnalysisSections) => json({ analysis_source, analysis });
+
+/** Any non-provider failure (a DbError) becomes a generic JSON 500; provider failures never reach here. */
+async function guarded(run: () => Promise<Response>): Promise<Response> {
+  try {
+    return await run();
+  } catch {
+    return error('internal', 'Something went wrong', 500);
+  }
+}
+
+function regionName(code: string, lang: Lang): string {
+  try {
+    return new Intl.DisplayNames([lang], { type: 'region' }).of(code) ?? code;
+  } catch {
+    return code;
+  }
+}
+
+/** Stored answers as human labels in the submission's language, so the model sees words, not ids. */
+export function answersLabels(row: SubmissionRow, content: Content | null): Record<string, string | string[]> {
+  const out: Record<string, string | string[]> = {};
+  const questions = content?.quiz.questions ?? [];
+  for (const [key, value] of Object.entries(row.answers)) {
+    const q = questions.find((x) => x.id === key);
+    const opts = q?.optionsRef ? (content?.options[q.optionsRef] ?? []) : [];
+    const label = (id: string) => {
+      if (key === 'location') return regionName(id, row.lang);
+      const o = opts.find((x) => x.id === id);
+      return o ? t(o.label, row.lang) : id;
+    };
+    out[key] = Array.isArray(value) ? value.map(label) : label(value);
+  }
+  return out;
+}
+
+/** A deleted submission (FK violation) has nothing to log; any other db error propagates. */
+async function logUsage(deps: Deps, u: Parameters<Deps['db']['logAiUsage']>[0]): Promise<void> {
+  try {
+    await deps.db.logAiUsage(u);
+  } catch (e) {
+    if (e instanceof DbError && e.code === FK_VIOLATION) return;
+    throw e;
+  }
+}
+
+export function generateAnalysis(req: Request, deps: Deps, params: Params): Promise<Response> {
+  return guarded(() => generateAnalysisInner(req, deps, params));
+}
+
+async function generateAnalysisInner(req: Request, deps: Deps, params: Params): Promise<Response> {
+  const token = typeof params.token === 'string' && isTokenShaped(params.token) ? params.token : null;
+  if (!token) return notFound();
+  const row = await deps.db.getSubmissionByPublicToken(token);
+  if (!row) return notFound();
+  if (row.analysis) return reply(row.analysis_source, row.analysis);
+
+  const template = () => reply('template', row.result_snapshot.analysis);
+  const ai = deps.ai;
+  if (!row.free_text || !ai) return template();
+  if (!(await rateLimit(deps, req, 'ai', AI_LIMIT_PER_HOUR))) return template();
+
+  const input: AiInput = {
+    lang: row.lang,
+    profile: row.result_snapshot.profile,
+    topCareers: row.result_snapshot.careers.slice(0, TOP_CAREERS),
+    answersLabels: answersLabels(row, await deps.db.loadContent(row.quiz_id)),
+    freeText: row.free_text,
+  };
+
+  // one generation per submission: a concurrent or repeated click loses the claim and gets the template
+  if (!(await deps.db.claimAiGeneration(row.id, deps.now()))) return template();
+
+  let result: Awaited<ReturnType<typeof ai.generate>>;
+  try {
+    result = await ai.generate(input);
+  } catch {
+    await logUsage(deps, { submission_id: row.id, model: ai.model, input_tokens: 0, output_tokens: 0, ok: false });
+    return template();
+  }
+
+  await deps.db.saveAiAnalysis(row.id, result.sections);
+  await logUsage(deps, {
+    submission_id: row.id,
+    model: ai.model,
+    input_tokens: result.inputTokens,
+    output_tokens: result.outputTokens,
+    ok: true,
+  });
+  return reply('ai', result.sections);
+}
