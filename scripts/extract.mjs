@@ -261,9 +261,233 @@ const analysis = {
   },
 };
 
-// ── roadmap text (the separable tables; Task 6 ports the rest, pinned by roadmapText) ──
-// Template placeholders use {name} for the legacy variable of the same name.
+// ── roadmap text (all of buildRoadmapHTML's visible text, pinned by roadmapText) ──
+// Template placeholders use {name} for the legacy variable of the same name
+// (`type.name` → {typeName}); inline ternaries become named placeholders whose
+// branches live in `choices`. HTML is converted by md(): <strong> → **, <em> dropped.
 const sRoad = fnSrc('buildRoadmapHTML');
+
+const skipWs = (src, i) => {
+  while (/\s/.test(src[i])) i += 1;
+  return i;
+};
+
+// Splits `src` at top-level commas (literals and brackets are skipped whole).
+function splitTop(src) {
+  const parts = [];
+  let i = 0;
+  let from = 0;
+  while (i < src.length) {
+    const ch = src[i];
+    if (ch === "'" || ch === '"' || ch === '`') i = scanLiteral(src, i);
+    else if (ch === '(' || ch === '[' || ch === '{') i = scanBalanced(src, i);
+    else if (ch === ',') {
+      parts.push(src.slice(from, i).trim());
+      from = i += 1;
+    } else i += 1;
+  }
+  parts.push(src.slice(from).trim());
+  return parts;
+}
+
+// Argument sources of the call whose text starts with `marker` (ending in "(").
+function callArgs(src, marker) {
+  const at = src.indexOf(marker);
+  if (at < 0 || src.indexOf(marker, at + 1) >= 0) throw new Error(`call marker not unique: ${marker}`);
+  const open = at + marker.length - 1;
+  return splitTop(src.slice(open + 1, scanBalanced(src, open) - 1));
+}
+
+// Source of the expression after `marker`, up to its top-level ";".
+function exprAfter(src, marker) {
+  const at = src.indexOf(marker);
+  if (at < 0) throw new Error(`marker not found: ${marker}`);
+  const start = at + marker.length;
+  let i = start;
+  while (src[i] !== ';') {
+    const ch = src[i];
+    if (ch === "'" || ch === '"' || ch === '`') i = scanLiteral(src, i);
+    else if (ch === '(' || ch === '[' || ch === '{') i = scanBalanced(src, i);
+    else i += 1;
+  }
+  return src.slice(start, i).trim();
+}
+
+// `hasGoal('a')||hasCat('b')||e==='ps'||type.id==='x'` → { goals, cats, edu, profiles } (any match).
+function cond(src) {
+  const when = {};
+  const kinds = [
+    [/^hasGoal\('(\w+)'\)$/, 'goals'],
+    [/^hasCat\('(\w+)'\)$/, 'cats'],
+    [/^e==='(\w+)'$/, 'edu'],
+    [/^type\.id==='(\w+)'$/, 'profiles'],
+  ];
+  for (const atom of src.split('||')) {
+    const kind = kinds.find(([re]) => re.test(atom.trim()));
+    if (!kind) throw new Error(`unsupported condition: ${atom}`);
+    (when[kind[1]] ??= []).push(atom.trim().match(kind[0])[1]);
+  }
+  return when;
+}
+
+// `c1?lit:c2?lit:lit` → { rules: [{ when, text }], fallback }
+function chain(expr) {
+  const rules = [];
+  let i = 0;
+  for (;;) {
+    i = skipWs(expr, i);
+    if ("'\"`".includes(expr[i])) {
+      const end = scanLiteral(expr, i);
+      if (expr.slice(end).trim()) throw new Error(`trailing text in chain: ${expr.slice(end)}`);
+      return { rules, fallback: tpl(expr.slice(i, end)) };
+    }
+    const q = expr.indexOf('?', i);
+    const when = cond(expr.slice(i, q));
+    const s = skipWs(expr, q + 1);
+    const end = scanLiteral(expr, s);
+    rules.push({ when, text: tpl(expr.slice(s, end)) });
+    i = skipWs(expr, end);
+    if (expr[i] !== ':') throw new Error(`expected ":" in chain at ${expr.slice(i, i + 30)}`);
+    i += 1;
+  }
+}
+
+// String/template literal source → string with {placeholders}. Ternaries take the next
+// name from `names` (mutated) and are recorded in `choices`.
+const choices = {};
+function tpl(lit, names = []) {
+  if (lit[0] !== '`') return evalLiteral(lit);
+  let out = '`';
+  let i = 1;
+  while (i < lit.length - 1) {
+    if (lit[i] === '\\') {
+      out += lit.slice(i, i + 2);
+      i += 2;
+    } else if (lit[i] === '$' && lit[i + 1] === '{') {
+      const close = scanBalanced(lit, i + 1);
+      const expr = lit.slice(i + 2, close - 1);
+      let name;
+      if (/^\w+$/.test(expr)) name = expr;
+      else if (expr === 'type.name') name = 'typeName';
+      else {
+        name = names.shift();
+        if (!name) throw new Error(`unnamed expression in template: ${expr}`);
+        choices[name] = chain(expr);
+      }
+      out += `{${name}}`;
+      i = close;
+    } else out += lit[i++];
+  }
+  return evalLiteral(out + '`');
+}
+const tplAll = (lit, names) => {
+  const queue = [...names];
+  const s = tpl(lit, queue);
+  if (queue.length) throw new Error(`unused choice names: ${queue}`);
+  return s;
+};
+
+// HTML fragment → text with **bold**; <em> is dropped; entities decoded.
+const ENT = { lt: '<', gt: '>', amp: '&', quot: '"' };
+function md(html) {
+  const s = html.replace(/<\/?strong>/g, '**').replace(/<\/?em>/g, '');
+  if (/<\/?[a-z]/i.test(s)) throw new Error(`unexpected markup: ${s}`);
+  return s.replace(/&(#\d+|lt|gt|amp|quot);/g, (_, e) => (e[0] === '#' ? String.fromCodePoint(+e.slice(1)) : ENT[e]));
+}
+const lines = (html) => html.split('<br>').map(md);
+const mdDeep = (v) =>
+  typeof v === 'string' ? md(v) : Array.isArray(v) ? v.map(mdDeep) : v && typeof v === 'object'
+    ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, mdDeep(x)])) : v;
+
+// The text node starting with `prefix` (after a ">"), up to the next tag.
+function node(src, prefix) {
+  const at = src.indexOf('>' + prefix);
+  if (at < 0 || src.indexOf('>' + prefix, at + 1) >= 0) throw new Error(`text node not unique: ${prefix}`);
+  return md(tpl('`' + src.slice(at + 1, src.indexOf('<', at + 1)) + '`'));
+}
+
+const table = (html) =>
+  [...html.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((r) => [...r[1].matchAll(/<t[hd]>([\s\S]*?)<\/t[hd]>/g)].map((c) => md(c[1])));
+const oneLiteral = (src, marker) => tpl(literalAfter(src, marker).text);
+
+const weekChoices = { 6: ['w6_drill'], 7: ['w7_drill'], 10: ['w10_research'], 11: ['w11_research'], 12: ['w12_relationships'] };
+const weeks = Array.from({ length: 12 }, (_, k) => {
+  const n = k + 1;
+  const names = [...(weekChoices[n] ?? [])];
+  const hours = callArgs(sRoad, `const w${n}days=dop(`).map((d) => lines(tpl(d, names)));
+  if (names.length) throw new Error(`week ${n}: unused choice names ${names}`);
+  const [num, objective, kpi, days, triggers, outcome] = callArgs(sRoad, `const w${n}=week(`);
+  if (Number(num) !== n) throw new Error(`week ${n}: num ${num}`);
+  if (!new RegExp(`^w${n}days(\\+microPrompts)?$`).test(days)) throw new Error(`week ${n}: days ${days}`);
+  return {
+    num: n,
+    objective: evalLiteral(objective),
+    kpi: evalLiteral(kpi),
+    hours,
+    micro_prompts: days.endsWith('+microPrompts'),
+    triggers: lines(tpl(triggers)),
+    outcome: md(tpl(outcome)),
+  };
+});
+
+const secCalls = [...sRoad.matchAll(/sec\(('[^']*'),\s*('[^']*'|`[^`]*`)/g)].map((m) => ({
+  eyebrow: evalLiteral(m[1]),
+  title: tpl(m[2]),
+}));
+if (secCalls.length !== 10) throw new Error(`expected 10 sections, got ${secCalls.length}`);
+const hourLabelsAt = sRoad.indexOf("[['");
+const hourLabels = evalLiteral(sRoad.slice(hourLabelsAt, scanLiteral(sRoad, hourLabelsAt)), { h1: '', h2: '', h3: '' }).map((x) => x[1]);
+const trackerLit = literalAfter(sRoad, 'const kpiTracker=').text;
+const templateLabels = [...sRoad.matchAll(/tBox\(('[^']*'),\w+\)/g)].map((m) => evalLiteral(m[1]));
+if (templateLabels.length !== 4) throw new Error('expected 4 template boxes');
+
+const roadmapStructure = {
+  sections: secCalls,
+  headings: {
+    mindset_shifts: node(sRoad, '3 Critical'),
+    delusions: node(sRoad, '3 Delusions'),
+    linkedin: node(sRoad, 'LinkedIn Overhaul'),
+    resume: node(sRoad, 'Resume / CV'),
+    tracker: node(sRoad, 'Tracker Setup'),
+    non_negotiables: node(sRoad, 'Non-Negotiable'),
+    week_title: node(sRoad, 'Week ${num}'),
+    week_kpi: node(sRoad, 'KPI: '),
+    week_toggle: node(sRoad, '&#8964;'),
+    triggers: node(sRoad, 'Correction Triggers'),
+    outcome: node(sRoad, 'Expected Outcome'),
+    micro_prompts: node(sRoad, '⚡'),
+    kpi_tracker: node(sRoad, '5. Weekly'),
+  },
+  markers: { check: node(sRoad, '✓'), warn: node(sRoad, '⚠') },
+  month_intros: [node(sRoad, 'Click any week'), node(sRoad, 'The machine is running'), node(sRoad, 'Never stop the pipeline until')],
+  hour_labels: hourLabels,
+  resume_items: (() => {
+    const names = ['cv_level', 'cv_version_a', 'cv_version_b'];
+    const items = splitTop(literalAfter(sRoad, 'const resumeItems=').text.slice(1, -1)).map((l) => md(tpl(l, names)));
+    if (names.length) throw new Error(`resume items: unused choice names ${names}`);
+    return items;
+  })(),
+  focus: {
+    interview: chain(exprAfter(sRoad, 'const interviewFocus=')),
+    portfolio: chain(exprAfter(sRoad, 'const portfolioFocus=')),
+    referral: chain(exprAfter(sRoad, 'const referralFocus=')),
+  },
+  micro_prompts: {
+    labels: [node(sRoad, 'Prompt A'), node(sRoad, 'Prompt B'), node(sRoad, 'Prompt C')],
+    a: chain(exprAfter(sRoad, 'const mp1=')),
+    b: oneLiteral(sRoad, 'const mp2='),
+    c: tplAll(literalAfter(sRoad, 'const mp3=').text, ['mp3_a', 'mp3_b', 'mp3_c']),
+  },
+  weeks,
+  pillars: table(evalLiteral(literalAfter(sRoad, 'const pillarsTable=').text)),
+  kpi_dashboard: table(oneLiteral(sRoad, 'const kpiDash=')),
+  kpi_tracker: {
+    header: table(trackerLit.slice(1, trackerLit.indexOf('${')))[0],
+    row: table(oneLiteral(sRoad, '.map(w=>'))[0],
+  },
+  template_labels: templateLabels,
+  choices,
+};
 const ph = { fieldName: '{fieldName}', eduName: '{eduName}', targetRoles: '{targetRoles}', targetSectors: '{targetSectors}' };
 const mws = (marker) => mapWithFallback(sRoad, marker, ph);
 const eduNames = mapWithFallback(sRoad, 'const eduName=');
@@ -275,7 +499,7 @@ const finalNote = mws('const finalNote=');
 const targetRoles = goalChain(sRoad, 'const targetRoles=');
 const targetSectors = goalChain(sRoad, 'const targetSectors=');
 
-const roadmap = {
+const roadmap = mdDeep({
   field_labels: evalAfter(sRoad, 'const fl='),
   field_name_default: pick(sRoad, 'your field', true),
   edu_names: eduNames.map,
@@ -303,7 +527,8 @@ const roadmap = {
     referral: evalLiteral(literalAfter(sRoad, 'const referralMsg=').text, ph),
     thank_you: evalLiteral(literalAfter(sRoad, 'const thankYouMsg=').text, ph),
   },
-};
+  ...roadmapStructure,
+});
 
 // ── countries (static ISO 3166-1 alpha-2 list, validated against Intl) ─────
 const countries = `AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ
