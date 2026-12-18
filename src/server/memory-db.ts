@@ -1,5 +1,14 @@
 import type { Content, Lang } from '../engine/types';
-import { AI_CLAIM_TTL_MS, type Db, type SubmissionRow } from './db';
+import {
+  AI_CLAIM_TTL_MS,
+  CHECK_VIOLATION,
+  DbError,
+  FK_VIOLATION,
+  INVALID_PARAMETER,
+  UNIQUE_VIOLATION,
+  type Db,
+  type SubmissionRow,
+} from './db';
 
 // In-memory Db for tests and local dev. Mirrors the Supabase implementation's semantics,
 // including the database constraints the API layer relies on.
@@ -18,12 +27,24 @@ const clone = <T>(v: T): T => structuredClone(v);
 const SCALAR_DIMS = ['field', 'edu', 'satisfaction', 'location'] as const;
 const ARRAY_DIMS = ['goals', 'cats'] as const;
 
-export function memoryDb(seed: Content): Db {
+/** memoryDb plus test-only inspection of state the Db interface doesn't expose. */
+export interface MemoryDb extends Db {
+  inspectAiUsageCount(submissionId: string): number;
+}
+
+export function memoryDb(seed: Content): MemoryDb {
   const content = clone(seed);
   const submissions = new Map<string, SubmissionRow>();
   const emails: EmailRow[] = [];
   const aiUsage: { submission_id: string }[] = [];
   let rateLimits: { bucket: string; key_hash: string; at: number }[] = [];
+
+  // mirrors the submission_id foreign keys on ai_usage and email_signups
+  const requireSubmission = (id: string | null, what: string) => {
+    if (id !== null && !submissions.has(id)) {
+      throw new DbError(`db.${what}: submission ${id} does not exist (${FK_VIOLATION})`, FK_VIOLATION);
+    }
+  };
 
   const byPublic = (t: string) => [...submissions.values()].find((s) => s.public_token === t);
 
@@ -43,10 +64,10 @@ export function memoryDb(seed: Content): Db {
     async insertSubmission(row) {
       for (const s of submissions.values()) {
         if (s.public_token === row.public_token || s.delete_token === row.delete_token) {
-          throw new Error('db.insertSubmission: duplicate token');
+          throw new DbError('db.insertSubmission: duplicate token', UNIQUE_VIOLATION);
         }
       }
-      if (row.free_text !== null && row.free_text.length > 600) throw new Error('db.insertSubmission: free_text too long');
+      if (row.free_text !== null && row.free_text.length > 600) throw new DbError('db.insertSubmission: free_text too long', CHECK_VIOLATION);
       const full: SubmissionRow = {
         ...clone(row),
         id: crypto.randomUUID(),
@@ -90,6 +111,7 @@ export function memoryDb(seed: Content): Db {
     },
 
     async logAiUsage(u) {
+      requireSubmission(u.submission_id, 'logAiUsage');
       aiUsage.push(clone(u));
     },
 
@@ -107,14 +129,15 @@ export function memoryDb(seed: Content): Db {
           const v = (s.answers as unknown as Record<string, unknown>)[dim];
           if (Array.isArray(v)) v.forEach(add);
         });
-      else throw new Error(`db.statsCounts: unknown dimension ${dim}`);
+      else throw new DbError(`db.statsCounts: unknown dimension ${dim}`, INVALID_PARAMETER);
       return [...counts].map(([bucket, n]) => ({ bucket, n }));
     },
 
     async upsertEmail(e) {
       const email = e.email.trim().toLowerCase();
       if (emails.some((x) => x.email === email)) return 'exists';
-      if (emails.some((x) => x.unsubscribe_token === e.unsubscribe_token)) throw new Error('db.upsertEmail: duplicate token');
+      requireSubmission(e.submission_id, 'upsertEmail');
+      if (emails.some((x) => x.unsubscribe_token === e.unsubscribe_token)) throw new DbError('db.upsertEmail: duplicate token', UNIQUE_VIOLATION);
       emails.push({
         email,
         consent_text: e.consent_text,
@@ -164,5 +187,9 @@ export function memoryDb(seed: Content): Db {
     },
 
     async ping() {},
+
+    inspectAiUsageCount(submissionId) {
+      return aiUsage.filter((u) => u.submission_id === submissionId).length;
+    },
   };
 }

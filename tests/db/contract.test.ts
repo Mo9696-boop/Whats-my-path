@@ -2,13 +2,14 @@ import { describe, it, expect, afterAll } from 'vitest';
 import { randomBytes } from 'node:crypto';
 import { createClient } from '@supabase/supabase-js';
 import type { Db, SubmissionRow } from '../../src/server/db';
-import { supabaseDb } from '../../src/server/db';
-import { memoryDb } from '../../src/server/memory-db';
+import { supabaseDb, FK_VIOLATION } from '../../src/server/db';
+import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { loadSeedContent } from '../helpers/content';
 import type { Answers, ResultSnapshot } from '../../src/engine/types';
 
 const url = process.env.SUPABASE_TEST_URL;
 const serviceKey = process.env.SUPABASE_TEST_SERVICE_KEY;
+if (url && !serviceKey) throw new Error('SUPABASE_TEST_URL is set but SUPABASE_TEST_SERVICE_KEY is not');
 
 const token = () => randomBytes(24).toString('base64url');
 
@@ -48,6 +49,8 @@ interface Impl {
   cleanupRateLimits: (keyHashes: string[]) => Promise<void>;
   /** Removes email rows not tied to a submission. */
   cleanupEmails: (tokens: string[]) => Promise<void>;
+  /** ai_usage rows for a submission (not readable through the Db interface). */
+  aiUsageCount: (db: Db, submissionId: string) => Promise<number>;
 }
 
 const impls: Impl[] = [
@@ -56,17 +59,19 @@ const impls: Impl[] = [
     make: () => memoryDb(loadSeedContent()),
     cleanupRateLimits: async () => {},
     cleanupEmails: async () => {},
+    aiUsageCount: async (db, id) => (db as MemoryDb).inspectAiUsageCount(id),
   },
 ];
 
 if (url) {
-  const admin = createClient(url, serviceKey!, { auth: { persistSession: false, autoRefreshToken: false } });
+  const key: string = serviceKey!; // checked above
+  const admin = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
   impls.push({
     name: 'supabaseDb',
     make: () =>
       supabaseDb({
         SUPABASE_URL: url,
-        SUPABASE_SERVICE_ROLE_KEY: serviceKey!,
+        SUPABASE_SERVICE_ROLE_KEY: key,
         AI_API_KEY: '',
         AI_PROVIDER: '',
         AI_MODEL: '',
@@ -78,6 +83,14 @@ if (url) {
     },
     cleanupEmails: async (tokens) => {
       if (tokens.length) await admin.from('email_signups').delete().in('unsubscribe_token', tokens);
+    },
+    aiUsageCount: async (_db, id) => {
+      const { count, error } = await admin
+        .from('ai_usage')
+        .select('*', { count: 'exact', head: true })
+        .eq('submission_id', id);
+      if (error) throw new Error(error.message);
+      return count ?? 0;
     },
   });
 }
@@ -145,16 +158,37 @@ describe.each(impls)('Db contract: $name', (impl) => {
     expect(await db.getSubmissionByPublicToken(row.public_token)).toBeNull();
   });
 
-  it('deleting a submission removes its email signup', async () => {
+  it('deleting a submission removes its email signup and ai_usage', async () => {
     const row = await insert();
     const unsubscribe_token = token();
     emailTokens.push(unsubscribe_token);
     const email = `zz-test-${token().toLowerCase()}@example.com`;
     await db.upsertEmail({ email, consent_text: 'c', lang: 'en', submission_id: row.id, unsubscribe_token });
     await db.logAiUsage({ submission_id: row.id, model: 'm', input_tokens: 1, output_tokens: 2, ok: true });
+    expect(await impl.aiUsageCount(db, row.id)).toBe(1);
     expect(await db.deleteSubmissionByDeleteToken(row.delete_token)).toBe(true);
     // the signup is gone, so its token no longer resolves
     expect(await db.eraseEmail(unsubscribe_token)).toBe(false);
+    expect(await impl.aiUsageCount(db, row.id)).toBe(0);
+  });
+
+  it('logAiUsage / upsertEmail for a deleted submission reject with a foreign-key error', async () => {
+    const row = await insert();
+    expect(await db.deleteSubmissionByDeleteToken(row.delete_token)).toBe(true);
+    const fk = expect.objectContaining({ code: FK_VIOLATION });
+    await expect(
+      db.logAiUsage({ submission_id: row.id, model: 'm', input_tokens: 1, output_tokens: 1, ok: true }),
+    ).rejects.toEqual(fk);
+    const t = token();
+    emailTokens.push(t);
+    const email = `zz-test-${token().toLowerCase()}@example.com`;
+    await expect(
+      db.upsertEmail({ email, consent_text: 'c', lang: 'en', submission_id: row.id, unsubscribe_token: t }),
+    ).rejects.toEqual(fk);
+    // nothing was stored: the same address can still sign up without a submission
+    expect(await db.upsertEmail({ email, consent_text: 'c', lang: 'en', submission_id: null, unsubscribe_token: t })).toBe(
+      'created',
+    );
   });
 
   it('claimAiGeneration: two parallel claims → exactly one wins', async () => {

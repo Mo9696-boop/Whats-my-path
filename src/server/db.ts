@@ -64,18 +64,38 @@ const SUBMISSION_COLS =
   'id,public_token,delete_token,quiz_id,quiz_version,answers,free_text,profile_type,career_scores,result_snapshot,analysis_source,analysis,ai_started_at,lang,created_at';
 const CAREER_COLS = 'id,sector,categories,goals,min_stage,title,description,published';
 
+/** Postgres SQLSTATE codes surfaced on DbError.code by both implementations. */
+export const FK_VIOLATION = '23503';
+export const UNIQUE_VIOLATION = '23505';
+export const CHECK_VIOLATION = '23514';
+export const INVALID_PARAMETER = '22023';
+
+/** Error thrown by every Db implementation; code is the Postgres SQLSTATE when there is one. */
+export class DbError extends Error {
+  constructor(
+    message: string,
+    readonly code?: string,
+  ) {
+    super(message);
+    this.name = 'DbError';
+  }
+}
+
 type Res<T> = { data: T | null; error: { message: string; code?: string } | null };
 
 /** Unwraps a result that may legitimately carry no data (maybeSingle, writes without select). */
 function maybe<T>(res: Res<T>, what: string): T | null {
-  if (res.error) throw new Error(`db.${what}: ${res.error.message}${res.error.code ? ` (${res.error.code})` : ''}`);
+  if (res.error) {
+    const { message, code } = res.error;
+    throw new DbError(`db.${what}: ${message}${code ? ` (${code})` : ''}`, code || undefined);
+  }
   return res.data;
 }
 
 /** Unwraps a result that must carry data. */
 function check<T>(res: Res<T>, what: string): T {
   const data = maybe(res, what);
-  if (data === null) throw new Error(`db.${what}: no data returned`);
+  if (data === null) throw new DbError(`db.${what}: no data returned`);
   return data;
 }
 
