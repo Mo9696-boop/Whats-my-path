@@ -6,7 +6,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadLegacy, stateLiteral, htmlToText } from './legacy-harness.mjs';
+import { loadLegacy, stateLiteral, visibleText } from './legacy-harness.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const L = loadLegacy();
@@ -337,7 +337,7 @@ const golden = answerSets.map((set) => {
     careerFit: r('getCareerFit(getProfileType())'),
     challenge: r('getChallenge()'),
     nextSteps: r('getNextSteps(getProfileType())'),
-    roadmapText: htmlToText(r('buildRoadmapHTML()')),
+    roadmapText: visibleText(r('buildRoadmapHTML()')),
   };
 });
 

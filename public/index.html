@@ -1226,7 +1226,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
 
   const portfolioFocus=hasCat('communication')||hasCat('writing')?'science communication samples (articles, posts, explainers)':hasCat('data')?'a data project or visualization portfolio (GitHub, Kaggle, or personal site)':hasCat('strategy')?'a competitive landscape analysis or strategic memo in your target domain':hasCat('bench')?'a 1-page "Research Impact" document translating your experimental work into business outcomes':'a 1-page impact brief summarizing your 3 most transferable projects';
 
-  const referralFocus=hasGoal('consulting')?'alumni from top consulting firms with a science background':hasGoal('startup')?'founders and early employees at ${fieldName}-adjacent startups':hasGoal('policy')?'science policy fellows and government science advisors':'senior scientists and R&D leads in your target companies';
+  const referralFocus=hasGoal('consulting')?'alumni from top consulting firms with a science background':hasGoal('startup')?`founders and early employees at ${fieldName}-adjacent startups`:hasGoal('policy')?'science policy fellows and government science advisors':'senior scientists and R&D leads in your target companies';
 
   // ── WEEK 5 ───────────────────────────────────────────────
   const w5days=dop(

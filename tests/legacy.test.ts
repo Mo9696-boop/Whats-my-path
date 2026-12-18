@@ -50,7 +50,24 @@ describe('legacy harness', () => {
     }
   });
 
-  it('answer sets cover every profile type, every edu value, "open" and an empty score list', () => {
+  it('visibleText drops style/script blocks, strips tags, decodes entities, keeps dashes', () => {
+    expect(
+      harness.visibleText(
+        '<style>@media(x){a{b:c}}</style><p>a &lt; b &amp;&amp; c&nbsp;&gt;\n d</p><script>x()</script>&#39;&quot;&#8212;&#x41; —',
+      ),
+    ).toBe('a < b && c > d \'"—A —');
+  });
+
+  it('answer sets are reachable in the real UI (single answers set, at least one of each multi)', () => {
+    for (const s of answerSets) {
+      for (const k of ['edu', 'field', 'satisfaction', 'workstyle', 'risk'] as const) expect(s[k]).toBeTruthy();
+      expect(s.goals.length).toBeGreaterThan(0);
+      expect(s.cats.length).toBeGreaterThan(0);
+      expect(s.values.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('answer sets cover every profile type, every edu value, "open" and a near-empty score list', () => {
     const winners = new Set(
       answerSets.map((s) => legacy.run(harness.stateLiteral(s), 'getProfileType().id')),
     );
@@ -59,7 +76,8 @@ describe('legacy harness', () => {
     expect(answerSets.some((s) => s.goals.includes('open'))).toBe(true);
     expect(
       answerSets.some(
-        (s) => legacy.run(harness.stateLiteral(s), 'scoreJobs().length') === 0,
+        // 9 is the fewest reachable matches (single 'bench' category)
+        (s) => legacy.run(harness.stateLiteral(s), 'scoreJobs().length') === 9,
       ),
     ).toBe(true);
     expect(answerSets.some((s) => s.values.length === 8)).toBe(true);
@@ -104,6 +122,16 @@ describe('extracted content', () => {
         ['careerFit', 'challenge', 'id', 'nextSteps', 'opening', 'profileId', 'roadmapText', 'scores', 'strengths'].sort(),
       );
     }
+  });
+
+  it('roadmapText is visible text with the field name interpolated', () => {
+    const golden = readJson<{ id: string; roadmapText: string }[]>('tests/fixtures/legacy.json');
+    for (const g of golden) {
+      expect(g.roadmapText).not.toMatch(/<\/?[a-z]|&(lt|gt|amp|quot|nbsp|#\d+);|\$\{|@media/);
+    }
+    expect(golden.find((g) => g.id === 'set-07')!.roadmapText).toContain(
+      'founders and early employees at Chemistry-adjacent startups',
+    );
   });
 
   it('analysis.json opening map reproduces the golden openings', () => {

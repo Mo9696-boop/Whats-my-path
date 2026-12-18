@@ -16,4 +16,4 @@ export interface Legacy {
 export function legacySource(): string;
 export function loadLegacy(): Legacy;
 export function stateLiteral(set: LegacyAnswerSet): string;
-export function htmlToText(html: string): string;
+export function visibleText(html: string): string;

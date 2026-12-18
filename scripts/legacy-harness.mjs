@@ -62,7 +62,27 @@ export function stateLiteral(set) {
     `workstyle:${j(set.workstyle)},risk:${j(set.risk)},shareOpen:false,filter:'All',dir:1,loading:false}`;
 }
 
-/** Normalisation used for roadmapText fixtures: tags -> space, whitespace collapsed, trimmed. Entities kept. */
-export function htmlToText(html) {
-  return html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const ENTITIES = { lt: '<', gt: '>', amp: '&', quot: '"', '#39': "'", nbsp: '\u00a0' };
+
+/**
+ * The text a user sees for an HTML fragment (used for roadmapText fixtures):
+ * 1. drop <style>…</style> and <script>…</script> blocks entirely;
+ * 2. replace every remaining tag with a space;
+ * 3. decode entities in one pass: &lt; &gt; &amp; &quot; &#39; &nbsp; and numeric &#N; / &#xH;;
+ * 4. collapse all whitespace (including the decoded nbsp) to single spaces and trim.
+ * Characters such as "—" are kept as they are.
+ */
+export function visibleText(html) {
+  return html
+    .replace(/<(style|script)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&(#x[0-9a-f]+|#[0-9]+|lt|gt|amp|quot|nbsp);/gi, (m, e) => {
+      const k = e.toLowerCase();
+      if (k in ENTITIES) return ENTITIES[k];
+      if (k.startsWith('#x')) return String.fromCodePoint(parseInt(k.slice(2), 16));
+      if (k.startsWith('#')) return String.fromCodePoint(parseInt(k.slice(1), 10));
+      return m;
+    })
+    .replace(/\s+/g, ' ')
+    .trim();
 }
