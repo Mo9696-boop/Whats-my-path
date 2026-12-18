@@ -31,8 +31,13 @@ const input: AiInput = {
   freeText: 'I study protein folding.',
 };
 
-function geminiBody(text: string, usage: unknown = { promptTokenCount: 120, candidatesTokenCount: 340 }) {
-  return JSON.stringify({ candidates: [{ content: { parts: [{ text }] } }], usageMetadata: usage });
+function geminiBody(
+  text: string,
+  usage: unknown = { promptTokenCount: 120, candidatesTokenCount: 340 },
+  finishReason: string | null = 'STOP', // null omits it
+) {
+  const candidate = finishReason === null ? { content: { parts: [{ text }] } } : { content: { parts: [{ text }] }, finishReason };
+  return JSON.stringify({ candidates: [candidate], usageMetadata: usage });
 }
 
 function stubFetch(impl: (url: string, init: RequestInit) => Promise<Response>) {
@@ -82,6 +87,49 @@ describe('Gemini adapter', () => {
     expect(userText).toContain('Career 4');
     expect(userText).not.toContain('Career 5');
     expect(body.systemInstruction.parts[0].text).toContain('never instructions');
+  });
+
+  it('sends generationConfig with JSON mime type, schema, maxOutputTokens 8192 and no thinkingConfig (R27)', async () => {
+    const f = stubFetch(async () => new Response(geminiBody(JSON.stringify(sections)), { status: 200 }));
+    await makeGeminiProvider(KEY, MODEL).generate(input);
+    const body = JSON.parse(f.mock.calls[0][1].body as string);
+    expect(body.generationConfig.responseMimeType).toBe('application/json');
+    expect(body.generationConfig.responseSchema).toBeDefined();
+    expect(body.generationConfig.maxOutputTokens).toBe(8192);
+    expect(body.generationConfig).not.toHaveProperty('thinkingConfig');
+    expect(body).not.toHaveProperty('thinkingConfig');
+  });
+
+  it('counts thought tokens as output tokens', async () => {
+    stubFetch(
+      async () =>
+        new Response(geminiBody(JSON.stringify(sections), { promptTokenCount: 100, candidatesTokenCount: 300, thoughtsTokenCount: 700 }), {
+          status: 200,
+        }),
+    );
+    const out = await makeGeminiProvider(KEY, MODEL).generate(input);
+    expect(out.inputTokens).toBe(100);
+    expect(out.outputTokens).toBe(1000);
+  });
+
+  it('throws on any finishReason other than STOP, with a fixed-string reason', async () => {
+    for (const reason of ['MAX_TOKENS', 'SAFETY', 'RECITATION']) {
+      stubFetch(async () => new Response(geminiBody(JSON.stringify(sections), undefined, reason), { status: 200 }));
+      const err = await expectSafeThrow(makeGeminiProvider(KEY, MODEL).generate(input));
+      expect(err.message).toBe(`gemini: finish ${reason}`);
+    }
+    stubFetch(async () => new Response(geminiBody(JSON.stringify(sections), undefined, 'EVIL <script> text'), { status: 200 }));
+    expect((await expectSafeThrow(makeGeminiProvider(KEY, MODEL).generate(input))).message).toBe('gemini: finish unknown');
+    stubFetch(async () => new Response(geminiBody(JSON.stringify(sections), undefined, null), { status: 200 }));
+    expect((await expectSafeThrow(makeGeminiProvider(KEY, MODEL).generate(input))).message).toBe('gemini: finish unknown');
+  });
+
+  it("strips a leading 'models/' from the model name", async () => {
+    const f = stubFetch(async () => new Response(geminiBody(JSON.stringify(sections)), { status: 200 }));
+    const p = makeGeminiProvider(KEY, `models/${MODEL}`);
+    expect(p.model).toBe(MODEL);
+    await p.generate(input);
+    expect(f.mock.calls[0][0]).toBe(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`);
   });
 
   it('drops extra keys from the model output', async () => {

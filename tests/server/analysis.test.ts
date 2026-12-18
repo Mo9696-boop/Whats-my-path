@@ -215,8 +215,22 @@ describe('POST /api/results/:token/analysis', () => {
     expect(res.status).toBe(200);
   });
 
-  it('a non-FK logAiUsage failure is a JSON 500 (db error, not provider)', async () => {
+  it('after a successful save, any logAiUsage failure still returns 200 ai (best-effort logging)', async () => {
     const deps = makeDeps(fakeProvider());
+    vi.spyOn(deps.db, 'logAiUsage').mockRejectedValue(new DbError('db.logAiUsage: boom', '08006'));
+    const sub = await createSubmission(deps);
+    const res = await call(deps, sub.public_token);
+    expect(res.status).toBe(200);
+    expect(await jbody(res)).toEqual({ analysis_source: 'ai', analysis: aiSections });
+    expect((await deps.db.getSubmissionByPublicToken(sub.public_token))!.analysis).toEqual(aiSections);
+  });
+
+  it('on the provider-failure path, a non-FK logAiUsage failure is a JSON 500 (db error, not provider)', async () => {
+    const deps = makeDeps(
+      fakeProvider(async () => {
+        throw new Error('fail');
+      }),
+    );
     vi.spyOn(deps.db, 'logAiUsage').mockRejectedValue(new DbError('db.logAiUsage: boom', '08006'));
     const sub = await createSubmission(deps);
     const res = await call(deps, sub.public_token);

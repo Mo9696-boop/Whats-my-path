@@ -19,12 +19,18 @@ const sectionsSchema = z.object({
 
 const envelopeSchema = z.object({
   candidates: z
-    .array(z.object({ content: z.object({ parts: z.array(z.object({ text: z.string() })).min(1) }) }))
+    .array(
+      z.object({
+        content: z.object({ parts: z.array(z.object({ text: z.string() })).min(1) }),
+        finishReason: z.string().optional(),
+      }),
+    )
     .min(1),
   usageMetadata: z
     .object({
       promptTokenCount: z.number().int().nonnegative().optional(),
       candidatesTokenCount: z.number().int().nonnegative().optional(),
+      thoughtsTokenCount: z.number().int().nonnegative().optional(),
     })
     .optional(),
 });
@@ -45,17 +51,34 @@ export const RESPONSE_SCHEMA = {
   propertyOrdering: ['opening', 'strengths', 'careerFit', 'challenge', 'nextSteps'],
 } as const;
 
+/** Known non-STOP finish reasons; anything else is reported as 'unknown' (never echo response text). */
+const FINISH_REASONS = new Set([
+  'FINISH_REASON_UNSPECIFIED',
+  'MAX_TOKENS',
+  'SAFETY',
+  'RECITATION',
+  'LANGUAGE',
+  'OTHER',
+  'BLOCKLIST',
+  'PROHIBITED_CONTENT',
+  'SPII',
+  'MALFORMED_FUNCTION_CALL',
+  'IMAGE_SAFETY',
+]);
+
 // Error messages are fixed strings: never the API key, never the response body.
 const fail = (what: string): never => {
   throw new Error(`gemini: ${what}`);
 };
 
 export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GEMINI_TIMEOUT_MS): AiProvider {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  // accept AI_MODEL given as 'models/gemini-…' as well as 'gemini-…'
+  const modelId = model.replace(/^models\//, '');
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:generateContent`;
 
   return {
     name: 'gemini',
-    model,
+    model: modelId,
     async generate(input: AiInput) {
       const { system, user } = buildPrompt(input);
       const body = JSON.stringify({
@@ -65,7 +88,8 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
           responseMimeType: 'application/json',
           responseSchema: RESPONSE_SCHEMA,
           temperature: 0.7,
-          maxOutputTokens: 2048,
+          // room for 2.5-family thinking tokens, which count against this limit (ruling R27: no thinkingConfig)
+          maxOutputTokens: 8192,
         },
       });
 
@@ -98,6 +122,9 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
       const env = envelopeSchema.safeParse(envelope);
       if (!env.success) return fail('unexpected response shape');
 
+      const reason = env.data.candidates[0].finishReason;
+      if (reason !== 'STOP') return fail(`finish ${reason !== undefined && FINISH_REASONS.has(reason) ? reason : 'unknown'}`);
+
       let parsed: unknown;
       try {
         parsed = JSON.parse(env.data.candidates[0].content.parts.map((p) => p.text).join(''));
@@ -110,7 +137,8 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
       return {
         sections: sections.data,
         inputTokens: env.data.usageMetadata?.promptTokenCount ?? 0,
-        outputTokens: env.data.usageMetadata?.candidatesTokenCount ?? 0,
+        // thought tokens are billed as output but excluded from candidatesTokenCount
+        outputTokens: (env.data.usageMetadata?.candidatesTokenCount ?? 0) + (env.data.usageMetadata?.thoughtsTokenCount ?? 0),
       };
     },
   };

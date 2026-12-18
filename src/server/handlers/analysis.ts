@@ -94,12 +94,17 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
   }
 
   await deps.db.saveAiAnalysis(row.id, result.sections);
-  await logUsage(deps, {
-    submission_id: row.id,
-    model: ai.model,
-    input_tokens: result.inputTokens,
-    output_tokens: result.outputTokens,
-    ok: true,
-  });
+  // the analysis is saved: usage logging is best-effort and must not turn this into a 500
+  try {
+    await logUsage(deps, {
+      submission_id: row.id,
+      model: ai.model,
+      input_tokens: result.inputTokens,
+      output_tokens: result.outputTokens,
+      ok: true,
+    });
+  } catch {
+    /* ignored */
+  }
   return reply('ai', result.sections);
 }
