@@ -34,6 +34,7 @@ const ARRAY_DIMS = ['goals', 'cats'] as const;
 /** memoryDb plus test-only inspection of state the Db interface doesn't expose. */
 export interface MemoryDb extends Db {
   inspectAiUsageCount(submissionId: string): number;
+  inspectEmails(): { email: string; submission_id: string | null; unsubscribed: boolean; unsubscribe_token: string }[];
 }
 
 export function memoryDb(seed: Content): MemoryDb {
@@ -197,6 +198,10 @@ export function memoryDb(seed: Content): MemoryDb {
     },
 
     async ping() {},
+
+    inspectEmails() {
+      return emails.map((e) => ({ email: e.email, submission_id: e.submission_id, unsubscribed: e.unsubscribed_at !== null, unsubscribe_token: e.unsubscribe_token }));
+    },
 
     inspectAiUsageCount(submissionId) {
       return aiUsage.filter((u) => u.submission_id === submissionId).length;
