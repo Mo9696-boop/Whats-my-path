@@ -7,56 +7,105 @@ import { loadSeedContent } from '../helpers/content';
 import type { Deps } from '../../src/server/handlers/deps';
 import type { NewSubmission } from '../../src/server/db';
 
+type Row = { bucket: string; n: number };
+const key = (o: unknown) => JSON.stringify(o);
+const numbersIn = (v: unknown, out: number[] = []): number[] => {
+  if (typeof v === 'number') out.push(v);
+  else if (v && typeof v === 'object') Object.values(v).forEach((x) => numbersIn(x, out));
+  return out;
+};
+
+/** All tables over `universe` (each bucket absent or n in 1..max), at most `maxBuckets` present. */
+function tables(universe: string[], max: number, maxBuckets: number): Row[][] {
+  const out: Row[][] = [];
+  const rec = (i: number, cur: Row[]) => {
+    if (i === universe.length) {
+      out.push(cur);
+      return;
+    }
+    rec(i + 1, cur);
+    if (cur.length < maxBuckets) for (let n = 1; n <= max; n++) rec(i + 1, [...cur, { bucket: universe[i], n }]);
+  };
+  rec(0, []);
+  return out;
+}
+const valueOf = (t: Row[], b: string) => t.find((r) => r.bucket === b)?.n ?? 0;
+
 describe('suppress', () => {
-  it('hides a lone small bucket and the smallest visible one so it cannot be differenced', () => {
-    expect(suppress([{ bucket: 'a', n: 4 }, { bucket: 'b', n: 5 }])).toEqual({
-      total: 9,
-      buckets: { a: '<5', b: 'hidden' },
+  it('omits buckets below 5 and rounds everything else to multiples of 5', () => {
+    expect(suppress([{ bucket: 'a', n: 4 }, { bucket: 'b', n: 5 }, { bucket: 'c', n: 7 }, { bucket: 'd', n: 8 }, { bucket: 'e', n: 12 }, { bucket: 'f', n: 13 }])).toEqual({
+      total: 50,
+      buckets: { b: 5, c: 5, d: 10, e: 10, f: 15 },
     });
   });
 
   it('suppresses a total below the minimum', () => {
-    expect(suppress([{ bucket: 'a', n: 3 }])).toEqual({ total: '<5', buckets: { a: '<5' } });
-  });
-
-  it('adds no secondary hiding when the suppressed sum is already >= min', () => {
-    expect(suppress([{ bucket: 'a', n: 3 }, { bucket: 'b', n: 3 }, { bucket: 'c', n: 10 }])).toEqual({
-      total: 16,
-      buckets: { a: '<5', b: '<5', c: 10 },
-    });
-  });
-
-  it('adds no secondary hiding when nothing is suppressed', () => {
-    expect(suppress([{ bucket: 'a', n: 5 }, { bucket: 'b', n: 7 }])).toEqual({ total: 12, buckets: { a: 5, b: 7 } });
-  });
-
-  it('hides the smallest visible bucket, ties broken alphabetically', () => {
-    expect(suppress([{ bucket: 'z', n: 1 }, { bucket: 'y', n: 6 }, { bucket: 'x', n: 6 }, { bucket: 'w', n: 9 }])).toEqual({
-      total: 22,
-      buckets: { z: '<5', y: 6, x: 'hidden', w: 9 },
-    });
-  });
-
-  it('handles empty input', () => {
+    expect(suppress([{ bucket: 'a', n: 3 }])).toEqual({ total: '<5', buckets: {} });
     expect(suppress([])).toEqual({ total: '<5', buckets: {} });
   });
 
-  it('never leaves exactly one non-numeric bucket beside a numeric total (property)', () => {
+  it('no longer pins the reviewer counterexamples to one value', () => {
+    expect(suppress([{ bucket: 'a', n: 1 }, { bucket: 'b', n: 5 }])).toEqual({ total: 5, buckets: { b: 5 } });
+    expect(suppress([{ bucket: 'a', n: 4 }, { bucket: 'b', n: 5 }, { bucket: 'c', n: 5 }])).toEqual({
+      total: 15,
+      buckets: { b: 5, c: 5 },
+    });
+  });
+
+  it('every output number is a multiple of 5 and >= 5, with no key for n < 5 (property)', () => {
     let seed = 12345;
     const rnd = () => (seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff;
     for (let i = 0; i < 3000; i++) {
       const k = 1 + Math.floor(rnd() * 6);
-      const rows = Array.from({ length: k }, (_, j) => ({ bucket: `b${j}`, n: 1 + Math.floor(rnd() * 12) }));
+      const rows = Array.from({ length: k }, (_, j) => ({ bucket: `b${j}`, n: 1 + Math.floor(rnd() * 30) }));
       const out = suppress(rows);
-      const hidden = Object.values(out.buckets).filter((v) => typeof v !== 'number');
-      if (typeof out.total === 'number' && hidden.length > 0) {
-        expect(hidden.length).toBeGreaterThanOrEqual(2);
-        const visible = Object.values(out.buckets).reduce<number>((s, v) => s + (typeof v === 'number' ? v : 0), 0);
-        expect(out.total - visible).toBeGreaterThanOrEqual(5);
+      for (const n of numbersIn(out)) {
+        expect(n % 5).toBe(0);
+        expect(n).toBeGreaterThanOrEqual(5);
       }
-      for (const v of Object.values(out.buckets)) if (typeof v === 'number') expect(v).toBeGreaterThanOrEqual(5);
+      for (const r of rows) expect(r.bucket in out.buckets).toBe(r.n >= 5);
     }
   });
+
+  it('omitted buckets are never pinned to one value (brute force, single dimension)', () => {
+    const universe = ['a', 'b', 'c', 'd']; // the attacker cannot know how many other small buckets exist
+    const groups = new Map<string, Row[][]>();
+    for (const t of tables(universe, 12, 4)) {
+      const k = key(suppress(t));
+      groups.set(k, [...(groups.get(k) ?? []), t]);
+    }
+    for (const [k, group] of groups) {
+      const out = JSON.parse(k) as ReturnType<typeof suppress>;
+      for (const b of universe.filter((u) => !(u in out.buckets))) {
+        const values = new Set(group.map((t) => valueOf(t, b)));
+        expect(values.size, `${k} bucket ${b}`).toBeGreaterThan(1);
+      }
+    }
+  });
+
+  it('omitted goal buckets are never pinned given the profile total as an upper bound (brute force, cross-dimension)', () => {
+    const profiles = tables(['p', 'q'], 10, 2).filter((t) => t.length > 0);
+    const goalTables = tables(['a', 'b', 'c', 'd'], 10, 4);
+    const groups = new Map<string, { goals: Row[] }[]>();
+    for (const p of profiles) {
+      const N = p.reduce((s, r) => s + r.n, 0);
+      const po = suppress(p);
+      for (const g of goalTables) {
+        if (g.some((r) => r.n > N)) continue; // a multi-select bucket cannot exceed the respondent count
+        const k = key([po, suppress(g)]);
+        groups.set(k, [...(groups.get(k) ?? []), { goals: g }]);
+      }
+    }
+    for (const [k, group] of groups) {
+      const [, go] = JSON.parse(k) as [unknown, ReturnType<typeof suppress>];
+      for (const b of ['a', 'b', 'c', 'd'].filter((u) => !(u in go.buckets))) {
+        const values = new Set(group.map((x) => valueOf(x.goals, b)));
+        // Residual corner: with both profile buckets omitted, N is bounded tightly and every other count at
+        // its extreme can force an omitted bucket to exactly 4. Anything else must stay ambiguous.
+        if (values.size === 1) expect([...values], `${k} bucket ${b}`).toEqual([4]);
+      }
+    }
+  }, 60_000);
 });
 
 function seededDeps(): { deps: Deps } {
@@ -101,9 +150,9 @@ describe('GET /api/stats', () => {
     expect(res.headers.get('cache-control')).toBe('public, max-age=900');
     const b = await body(res);
     expect(Object.keys(b).sort()).toEqual(['field', 'goals', 'profile']);
-    expect(b.profile).toEqual({ total: 8, buckets: { p1: 'hidden', p2: '<5' } });
+    expect(b.profile).toEqual({ total: 10, buckets: { p1: 5 } });
     expect(b.goals.total).toBe(10);
-    expect(b.goals.buckets.g2).toBe('<5');
+    expect('g2' in b.goals.buckets).toBe(false);
   });
 
   it('never exposes a number below 5 anywhere in the body', async () => {

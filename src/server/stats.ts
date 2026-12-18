@@ -1,33 +1,22 @@
-export type StatValue = number | '<5' | 'hidden';
 export interface Suppressed {
   total: number | '<5';
-  buckets: Record<string, StatValue>;
+  buckets: Record<string, number>;
 }
 
+/** Nearest multiple of `step`, ties (remainder >= ceil(step/2)) rounding up: 5-7 -> 5, 8-12 -> 10. */
+const roundTo = (n: number, step: number) => (n % step >= Math.ceil(step / 2) ? n - (n % step) + step : n - (n % step));
+
 /**
- * Small-cell suppression for community stats.
- * Primary: any bucket with n < min becomes '<5'.
- * Secondary: if the suppressed buckets sum to fewer than min (but > 0), a lone small bucket could be
- * recovered as total - visible, so the smallest visible bucket (ties: alphabetical) is hidden too.
- * It has n >= min, so the hidden group sums to >= min and no single value is recoverable.
+ * Re-identification-safe counts. Buckets with n < min are omitted entirely (no key, no label), and every
+ * published number is rounded to a multiple of `min`, so neither differencing against the total nor
+ * bounds from other dimensions can pin an omitted bucket to one value. Output numbers are all >= min.
  */
 export function suppress(rows: { bucket: string; n: number }[], min = 5): Suppressed {
-  const sum = rows.reduce((s, r) => s + r.n, 0);
-  const buckets: Record<string, StatValue> = {};
-  let suppressedSum = 0;
-  const visible: { bucket: string; n: number }[] = [];
+  const buckets: Record<string, number> = {};
+  let sum = 0;
   for (const r of rows) {
-    if (r.n < min) {
-      buckets[r.bucket] = '<5';
-      suppressedSum += r.n;
-    } else {
-      buckets[r.bucket] = r.n;
-      visible.push(r);
-    }
+    sum += r.n;
+    if (r.n >= min) buckets[r.bucket] = roundTo(r.n, min);
   }
-  if (suppressedSum > 0 && suppressedSum < min && visible.length > 0) {
-    visible.sort((a, b) => a.n - b.n || (a.bucket < b.bucket ? -1 : a.bucket > b.bucket ? 1 : 0));
-    buckets[visible[0].bucket] = 'hidden';
-  }
-  return { total: sum < min ? '<5' : sum, buckets };
+  return { total: sum < min ? (`<${min}` as '<5') : roundTo(sum, min), buckets };
 }
