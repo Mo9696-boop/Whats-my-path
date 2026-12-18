@@ -12,6 +12,7 @@ export async function rateLimit(
   bucket: 'submit' | 'ai' | 'email',
   limitPerHour: number,
 ): Promise<boolean> {
+  if (!deps.env.RATE_LIMIT_SALT) throw new Error('RATE_LIMIT_SALT is not set');
   const ip = req.headers.get('CF-Connecting-IP') ?? 'unknown';
   const keyHash = await sha256Hex(ip + deps.env.RATE_LIMIT_SALT);
   const hits = await deps.db.rateLimitHit(bucket, keyHash, 3600);
