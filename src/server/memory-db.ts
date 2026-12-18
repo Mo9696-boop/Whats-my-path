@@ -6,6 +6,10 @@ import {
   FK_VIOLATION,
   INVALID_PARAMETER,
   UNIQUE_VIOLATION,
+  UNTRANSLATABLE_CHARACTER,
+  INVALID_JSON_BODY,
+  hasNul,
+  hasLoneSurrogate,
   type Db,
   type SubmissionRow,
 } from './db';
@@ -66,6 +70,12 @@ export function memoryDb(seed: Content): MemoryDb {
         if (s.public_token === row.public_token || s.delete_token === row.delete_token) {
           throw new DbError('db.insertSubmission: duplicate token', UNIQUE_VIOLATION);
         }
+      }
+      if (row.free_text !== null && hasNul(row.free_text)) {
+        throw new DbError('db.insertSubmission: unsupported Unicode escape sequence', UNTRANSLATABLE_CHARACTER);
+      }
+      if (row.free_text !== null && hasLoneSurrogate(row.free_text)) {
+        throw new DbError('db.insertSubmission: Empty or invalid json', INVALID_JSON_BODY);
       }
       if (row.free_text !== null && [...row.free_text].length > 600) throw new DbError('db.insertSubmission: free_text too long', CHECK_VIOLATION);
       const full: SubmissionRow = {

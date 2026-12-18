@@ -69,6 +69,17 @@ export const FK_VIOLATION = '23503';
 export const UNIQUE_VIOLATION = '23505';
 export const CHECK_VIOLATION = '23514';
 export const INVALID_PARAMETER = '22023';
+/** Postgres text cannot hold U+0000 (verified on local Supabase: insert fails 22P05). */
+export const UNTRANSLATABLE_CHARACTER = '22P05';
+/** PostgREST rejects a body with a lone UTF-16 surrogate as invalid JSON (verified on local Supabase). */
+export const INVALID_JSON_BODY = 'PGRST102';
+
+export const hasNul = (s: string): boolean => s.includes('\u0000');
+export const hasLoneSurrogate = (s: string): boolean =>
+  /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/.test(s);
+
+/** True if s can be stored in a text column through PostgREST: no NUL and well-formed UTF-16. */
+export const isStorableText = (s: string): boolean => !hasNul(s) && !hasLoneSurrogate(s);
 
 /** Error thrown by every Db implementation; code is the Postgres SQLSTATE when there is one. */
 export class DbError extends Error {

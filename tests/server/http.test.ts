@@ -78,8 +78,9 @@ describe('json/error/parseLang', () => {
   });
   it('parseLang', () => {
     expect(parseLang(new URL('http://x/?lang=fr'))).toBe('fr');
-    expect(parseLang(new URL('http://x/?lang=de'))).toBe('en');
-    expect(parseLang(new URL('http://x/'))).toBe('en');
+    expect(parseLang(new URL('http://x/?lang=en'))).toBe('en');
+    expect(parseLang(new URL('http://x/?lang=de'))).toBe('fr');
+    expect(parseLang(new URL('http://x/'))).toBe('fr');
   });
 });
 

@@ -4,6 +4,7 @@ import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { submit, getResult, deleteResult } from '../../src/server/handlers/submissions';
 import { pickProfileType } from '../../src/engine/profile';
 import { isTokenShaped, newToken } from '../../src/server/tokens';
+import { DbError, INVALID_JSON_BODY, UNTRANSLATABLE_CHARACTER } from '../../src/server/db';
 import type { Answers, AnalysisSections } from '../../src/engine/types';
 import type { Deps } from '../../src/server/handlers/deps';
 import { loadSeedContent } from '../helpers/content';
@@ -67,11 +68,13 @@ describe('POST /api/submissions', () => {
     expect(row!.result_snapshot).toEqual(body.result);
   });
 
-  it('defaults lang to en and honours fr', async () => {
+  it('defaults lang to fr and honours en', async () => {
     const deps = makeDeps();
     const { lang: _l, ...noLang } = goodBody();
-    expect((await jbody(submit(post(noLang), deps))).result.lang).toBe('en');
-    expect((await jbody(submit(post(goodBody({ lang: 'fr' })), deps))).result.lang).toBe('fr');
+    const a = await jbody(submit(post(noLang), deps));
+    expect(a.result.lang).toBe('fr');
+    expect((await deps.db.getSubmissionByPublicToken(a.public_token))!.lang).toBe('fr');
+    expect((await jbody(submit(post(goodBody({ lang: 'en' })), deps))).result.lang).toBe('en');
   });
 
   it('trims free_text, stores empty as null, and sets ai_available only when AI is enabled', async () => {
@@ -111,6 +114,9 @@ describe('POST /api/submissions', () => {
     ['answers missing', { quiz: 'diagnostic', lang: 'en' }],
     ['free_text of 601 chars', goodBody({ free_text: 'a'.repeat(601) })],
     ['free_text not a string', goodBody({ free_text: 42 })],
+    ['free_text containing NUL', goodBody({ free_text: 'a\u0000b' })],
+    ['free_text with a lone high surrogate', goodBody({ free_text: 'a\ud83d' })],
+    ['free_text with a lone low surrogate', goodBody({ free_text: '\ude00b' })],
     ['unknown quiz', goodBody({ quiz: 'other' })],
     ['quiz missing', { lang: 'en', answers: valid }],
     ['bad lang', goodBody({ lang: 'de' })],
@@ -159,6 +165,45 @@ describe('POST /api/submissions', () => {
     const deps = makeDeps();
     for (let i = 0; i < 10; i++) await submit(post(null, '9.9.9.9'), deps);
     expect((await submit(post(null, '9.9.9.9'), deps)).status).toBe(429);
+  });
+});
+
+describe('database failures', () => {
+  const failing = (method: 'insertSubmission' | 'getSubmissionByPublicToken' | 'deleteSubmissionByDeleteToken' | 'loadContent') => {
+    const deps = makeDeps();
+    (deps.db as unknown as Record<string, unknown>)[method] = async () => {
+      throw new DbError('db.secret: connection to 10.0.0.1 refused', '08006');
+    };
+    return deps;
+  };
+  const expect500 = async (res: Response) => {
+    expect(res.status).toBe(500);
+    expect(res.headers.get('cache-control')).toBe('no-store');
+    const text = await res.text();
+    expect(JSON.parse(text).error.code).toBe('internal');
+    expect(text).not.toContain('secret');
+    expect(text).not.toContain('10.0.0.1');
+  };
+  it('returns a JSON 500 without the DbError message', async () => {
+    await expect500(await submit(post(goodBody()), failing('insertSubmission')));
+    await expect500(await submit(post(goodBody()), failing('loadContent')));
+    await expect500(await getResult(get('/'), failing('getSubmissionByPublicToken'), { token: newToken() }));
+    await expect500(await deleteResult(postDel('/'), failing('deleteSubmissionByDeleteToken'), { token: newToken() }));
+  });
+});
+
+describe('memoryDb mirrors Postgres text rules', () => {
+  it.each([
+    ['NUL', 'a\u0000b', UNTRANSLATABLE_CHARACTER],
+    ['lone surrogate', 'a\ud83d', INVALID_JSON_BODY],
+  ])('rejects free_text with %s as %s, like local Supabase', async (_n, text, code) => {
+    const deps = makeDeps();
+    const ok = await jbody(submit(post(goodBody()), deps));
+    const row = (await deps.db.getSubmissionByPublicToken(ok.public_token))!;
+    const { id: _i, created_at: _c, analysis: _a, analysis_source: _s, ai_started_at: _t, ...base } = row;
+    await expect(
+      deps.db.insertSubmission({ ...base, public_token: newToken(), delete_token: newToken(), free_text: text }),
+    ).rejects.toMatchObject({ code });
   });
 });
 

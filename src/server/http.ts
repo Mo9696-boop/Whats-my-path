@@ -43,6 +43,7 @@ export async function readJson(req: Request, maxBytes = 16_384): Promise<unknown
   }
 }
 
+/** lang query param; anything other than 'en' (including absent) is French, the platform default. */
 export function parseLang(url: URL): Lang {
-  return url.searchParams.get('lang') === 'fr' ? 'fr' : 'en';
+  return url.searchParams.get('lang') === 'en' ? 'en' : 'fr';
 }

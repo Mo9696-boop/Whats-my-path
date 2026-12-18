@@ -32,7 +32,7 @@ describe('GET /api/content/:quiz', () => {
 
   it('falls back to English for lang=fr when no French text exists', async () => {
     const d = depsWith();
-    const en = await jbody(content(get('/api/content/diagnostic'), d, { quiz: 'diagnostic' }));
+    const en = await jbody(content(get('/api/content/diagnostic?lang=en'), d, { quiz: 'diagnostic' }));
     const fr = await jbody(content(get('/api/content/diagnostic?lang=fr'), d, { quiz: 'diagnostic' }));
     expect(fr.careers[0].title).toBe(en.careers[0].title);
   });
