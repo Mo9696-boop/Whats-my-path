@@ -7,10 +7,11 @@ export interface Env {
   AI_MODEL: string;
   AI_ENABLED: string;
   RATE_LIMIT_SALT: string;
+  DEV: string; // 'true' only in local development (.dev.vars); enables the fake AI provider
 }
 
 const REQUIRED = ['SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY', 'RATE_LIMIT_SALT'] as const;
-const OPTIONAL = ['AI_API_KEY', 'AI_PROVIDER', 'AI_MODEL', 'AI_ENABLED'] as const;
+const OPTIONAL = ['AI_API_KEY', 'AI_PROVIDER', 'AI_MODEL', 'AI_ENABLED', 'DEV'] as const;
 
 /** Reads Env from a bindings/process.env-like object. Throws naming (only) the missing variables. */
 export function readEnv(source: Record<string, unknown>): Env {

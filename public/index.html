@@ -413,8 +413,81 @@ const JOBS=[
 ];
 const SECTORS=[...new Set(JOBS.map(j=>j.s))];
 const KEYS='ABCDEFGHIJ';
-let state={step:-1,location:null,edu:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,shareOpen:false,filter:'All',dir:1,loading:false};
-const cl=id=>CATS.find(c=>c.id===id)?.t||id;
+const FREE_STEP=8,RESULT_STEP=9; // steps 0-7: the 8 questions; 8: optional free text; 9: results
+// Tokens live only in this in-memory state: never in localStorage, sessionStorage or cookies.
+function freshState(){return{step:-1,location:null,country:null,edu:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',shareOpen:false,filter:'All',dir:1,loading:false,
+  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,analysis:null,analysisSource:'template',aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false};}
+let state=freshState();
+
+// ── ENGINE CONNECTION ────────────────────────────────────
+// TODO(French phase): pick the language from the page/user. The server defaults to 'fr' (R21), so this English UI sends 'en' explicitly.
+const LANG='en';
+const LOC_CODES={france:'FR',germany:'DE',uk:'GB',usa:'US'};
+const CONSENT_TEXT="I agree to receive occasional updates from L'Après-Thèse. I can unsubscribe at any time.";
+let content=null; // GET /api/content/diagnostic: labels, colors and countries (R11: labels resolved at render time)
+
+// Every server or data string goes through esc() (or textContent) before it reaches the DOM (R10/R27).
+function esc(v){return String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+// The only markup built from data: **x** -> <strong>x</strong>, applied after escaping (roadmap text).
+function rich(v){return esc(v).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');}
+function safeColor(c,fb){return typeof c==='string'&&/^#[0-9a-fA-F]{3,8}$/.test(c)?c:fb;}
+
+async function api(method,path,body,timeoutMs=20000){
+  const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),timeoutMs);
+  try{
+    const r=await fetch(path,{method,headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,signal:ctl.signal,credentials:'same-origin'});
+    let data=null;try{data=await r.json();}catch{}
+    return{status:r.status,data};
+  }catch{return{status:0,data:null};}
+  finally{clearTimeout(t);}
+}
+
+let contentReq=null;
+function loadContent(){
+  if(content)return Promise.resolve(content);
+  if(!contentReq)contentReq=api('GET',`/api/content/diagnostic?lang=${LANG}`).then(r=>{
+    if(r.status===200&&r.data&&Array.isArray(r.data.countries)&&Array.isArray(r.data.categories))content=r.data;
+    contentReq=null;return content;});
+  return contentReq;
+}
+
+function catInfo(id){
+  const k=content?.categories?.find(c=>c.id===id);
+  const p=CPAL[id]||{bg:'#888',light:'#eee',text:'#333',mid:'#ccc'};
+  const kc=(k&&k.colors)||{};
+  return{label:k?.label||CATS.find(c=>c.id===id)?.t||id,colors:{bg:safeColor(kc.bg,p.bg),light:safeColor(kc.light,p.light),text:safeColor(kc.text,p.text),mid:safeColor(kc.mid,p.mid)}};
+}
+function optLabel(set,id,fallback){return content?.options?.[set]?.find(o=>o.id===id)?.label||fallback?.find(o=>o.id===id)?.l||id;}
+function profileLabel(id){return content?.profileTypes?.find(p=>p.id===id)?.name||id;}
+
+function countryOptions(){
+  if(!content)return[];
+  let dn=null;try{dn=new Intl.DisplayNames([LANG],{type:'region'});}catch{}
+  const name=c=>{try{return(dn&&dn.of(c))||c;}catch{return c;}};
+  return content.countries.filter(c=>/^[A-Z]{2}$/.test(c)).map(c=>({code:c,name:name(c)})).sort((a,b)=>a.name.localeCompare(b.name,LANG));
+}
+const locationReady=()=>!!state.location&&(state.location!=='other'||!!state.country);
+
+function answers(){return{location:LOC_CODES[state.location]||state.country,edu:state.edu,field:state.field,satisfaction:state.satisfaction,goals:[...state.goals],cats:[...state.cats],values:[...state.values],workstyle:state.workstyle,risk:state.risk};}
+
+async function submitResult(){
+  const ft=state.freeText.trim();
+  const r=await api('POST','/api/submissions',{quiz:'diagnostic',lang:LANG,answers:answers(),...(ft?{free_text:ft}:{})});
+  return r.status===201&&r.data&&r.data.result&&typeof r.data.public_token==='string'?r.data:null;
+}
+
+function isAnalysis(a){return!!a&&['opening','strengths','careerFit','challenge'].every(k=>typeof a[k]==='string')&&Array.isArray(a.nextSteps)&&a.nextSteps.every(s=>typeof s==='string');}
+
+// Fallback only (the API could not save): the legacy in-browser engine, shaped like a server snapshot.
+function legacySnapshot(){
+  const t=getProfileType();
+  return{profile:{id:t.id,name:t.name,tagline:t.tagline,description:t.desc,color:t.col},
+    careers:scoreJobs().map(j=>({id:'',title:j.t,sector:j.s,description:j.d,score:j.score,matchedCategories:j.mc})),
+    analysis:{opening:getOpening(),strengths:getStrengths(),careerFit:getCareerFit(t),challenge:getChallenge(),nextSteps:getNextSteps(t)},
+    roadmap:null};
+}
+const resultSnap=()=>state.result||legacySnapshot();
+const clearResultParam=()=>{if(location.search)history.replaceState(null,'',location.pathname);};
 const svgA=`<svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>`;
 const svgB=`<svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>`;
 
@@ -557,14 +630,21 @@ function scoreJobs(){
 }
 
 function renderProg(){
-  if(state.step<0||state.loading){document.getElementById('progbar').innerHTML='';return;}
+  if(state.step<0||state.loading||state.view){document.getElementById('progbar').innerHTML='';return;}
+  if(state.step===FREE_STEP){
+    document.getElementById('progbar').innerHTML=`<div class="prog-wrap">
+    <div class="prog-info"><span class="prog-label">Your research</span>
+    <span style="font-size:12px;color:var(--color-text-secondary);font-weight:600">Question 9 of 9 (optional)</span></div>
+    <div class="prog-steps">${Array.from({length:9},(_,i)=>`<div class="ps${i<8?' done':' active'}"></div>`).join('')}</div>
+  </div>`;return;}
   const total=8;
+  const step=state.step===RESULT_STEP?8:state.step;
   const labels=['Location','Background','Your field','Current state','Directions','Strengths','Values','How you work'];
-  const cur=Math.min(state.step,total-1);
+  const cur=Math.min(step,total-1);
   document.getElementById('progbar').innerHTML=`<div class="prog-wrap">
     <div class="prog-info"><span class="prog-label">${labels[cur]||'Results'}</span>
-    <span style="font-size:12px;color:var(--color-text-secondary);font-weight:600">Question ${Math.min(state.step+1,total)} of ${total}</span></div>
-    <div class="prog-steps">${Array.from({length:total},(_,i)=>`<div class="ps${i<state.step?' done':i===state.step?' active':''}"></div>`).join('')}</div>
+    <span style="font-size:12px;color:var(--color-text-secondary);font-weight:600">Question ${Math.min(step+1,total)} of ${total}</span></div>
+    <div class="prog-steps">${Array.from({length:total},(_,i)=>`<div class="ps${i<step?' done':i===step?' active':''}"></div>`).join('')}</div>
   </div>`;}
 
 function mq(arr,rev){const d=[...arr,...arr].map(t=>`<span class="mpill">${t}</span>`).join('');return`<div class="mq-row"><div class="mq-track${rev?' rev':''}">${d}</div></div>`;}
@@ -612,10 +692,13 @@ function locationHTML(){
     <div class="opt${state.location===loc.id?' sel':''}" data-loc="${loc.id}" style="display:flex;align-items:center;gap:12px;color:#e8f4ff">
       <span style="font-size:22px;line-height:1">${loc.flag}</span>
       <span style="color:#e8f4ff;font-size:15px;font-weight:500">${loc.l}</span>
-      ${loc.id==='other'?`<input id="loc-other-input" type="text" placeholder="Please specify your country" onclick="event.stopPropagation()" oninput="state.locationOther=this.value" value="${state.locationOther||''}" style="margin-left:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:6px 12px;color:#e8f4ff;font-size:13px;font-family:inherit;flex:1;min-width:0">`:``}
+      ${loc.id==='other'?`<select id="loc-other-select" aria-label="Your country" onclick="event.stopPropagation()" style="margin-left:8px;background:#0c1a2c;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:6px 12px;color:#e8f4ff;font-size:13px;font-family:inherit;flex:1;min-width:0;color-scheme:dark">
+        <option value="">${content?'Choose your country':'Loading countries...'}</option>
+        ${countryOptions().map(o=>`<option value="${esc(o.code)}"${state.country===o.code?' selected':''}>${esc(o.name)}</option>`).join('')}
+      </select>`:``}
     </div>`).join('')}
   </div>
-  <div class="btnrow"><button class="btn btn-p" id="nxt" ${!state.location?'disabled':''}>Continue ${svgA}</button></div>
+  <div class="btnrow"><button class="btn btn-p" id="nxt" ${!locationReady()?'disabled':''}>Continue ${svgA}</button></div>
 </div>`;}
 
 function eduHTML(){return`<div class="step${state.dir<0?' back':''}">
@@ -680,66 +763,62 @@ function workRiskHTML(){
   <p class="ss">Two quick things. These shape both your profile type and the honest assessment in your results.</p>
   <div style="margin-bottom:1.75rem"><div class="combo-lbl">How do you work best?</div>${optList(WORKSTYLE,'ws',state.workstyle)}</div>
   <div><div class="combo-lbl">Your relationship with uncertainty and risk?</div>${optList(RISK,'rk',state.risk)}</div>
-  <div class="btnrow" style="margin-top:1.5rem"><button class="btn" id="bck">${svgB} Back</button><button class="btn btn-p" id="nxt" ${!ok?'disabled':''}>Build my career map ${svgA}</button></div>
+  <div class="btnrow" style="margin-top:1.5rem"><button class="btn" id="bck">${svgB} Back</button><button class="btn btn-p" id="nxt" ${!ok?'disabled':''}>Continue ${svgA}</button></div>
 </div>`;}
 
-// ── DATA COLLECTION ──────────────────────────────────────
-let wmpNum=null,wmpFdotClicks=0;
-let roadmapState={status:null,content:'',error:null};
+function freeTextHTML(){return`<div class="step${state.dir<0?' back':''}">
+  <div class="step-ey">Optional</div><h2 class="st">Describe your research in two lines (optional)</h2>
+  <p class="ss">A short description helps us write a more personal analysis. You can skip this step.</p>
+  <textarea id="free-text" maxlength="600" rows="4" placeholder="For example: I study how soil microbes respond to drought, using field sampling and sequencing." style="width:100%;background:rgba(255,255,255,.04);border:1px solid var(--b1);border-radius:12px;padding:14px 16px;color:var(--color-text-primary);font-size:15px;font-family:'DM Sans',sans-serif;line-height:1.6;resize:vertical;outline:none"></textarea>
+  <div style="display:flex;justify-content:space-between;gap:16px;margin-top:.5rem;align-items:flex-start">
+    <p id="ai-notice" style="font-size:12px;color:var(--color-text-secondary);line-height:1.55;max-width:520px">If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis. Leave out names and confidential details.</p>
+    <span id="free-count" style="font-size:12px;color:var(--color-text-secondary);font-weight:600;flex-shrink:0">${state.freeText.length} / 600</span>
+  </div>
+  <div class="btnrow"><button class="btn" id="bck">${svgB} Back</button><div style="display:flex;gap:8px"><button class="btn" id="skip-btn">Skip</button><button class="btn btn-p" id="nxt">Build my career map ${svgA}</button></div></div>
+</div>`;}
 
-async function saveStats(){
-  try{
-    const type=getProfileType();
-    const getN=async k=>{try{const r=await window.storage.get(k,true);return parseInt(r?.value||'0')||0;}catch{return 0;}};
-    const getJ=async k=>{try{const r=await window.storage.get(k,true);return JSON.parse(r?.value||'{}');}catch{return{};}};
-    const total=(await getN('wmp:total'))+1;
-    await window.storage.set('wmp:total',String(total),true);
-    wmpNum=total;
-    const profiles=await getJ('wmp:profiles');profiles[type.id]=(profiles[type.id]||0)+1;
-    await window.storage.set('wmp:profiles',JSON.stringify(profiles),true);
-    const fields=await getJ('wmp:fields');if(state.field){fields[state.field]=(fields[state.field]||0)+1;await window.storage.set('wmp:fields',JSON.stringify(fields),true);}
-    const edu=await getJ('wmp:edu');edu[state.edu]=(edu[state.edu]||0)+1;await window.storage.set('wmp:edu',JSON.stringify(edu),true);
-    const goals=await getJ('wmp:goals');[...state.goals].forEach(g=>{goals[g]=(goals[g]||0)+1;});await window.storage.set('wmp:goals',JSON.stringify(goals),true);
-    const sat=await getJ('wmp:sat');sat[state.satisfaction]=(sat[state.satisfaction]||0)+1;await window.storage.set('wmp:sat',JSON.stringify(sat),true);
-    const cats=await getJ('wmp:cats');[...state.cats].forEach(c=>{cats[c]=(cats[c]||0)+1;});await window.storage.set('wmp:cats',JSON.stringify(cats),true);
-  }catch(e){console.error('Stats save error:',e);}
-}
+// ── STATS (GET /api/stats: counts rounded to multiples of 5, groups under 5 omitted, total may be "<5") ──
+let wmpFdotClicks=0;
+let roadmapState={status:null,content:'',error:null};
+const STAT_DIMS=['profile','field','edu','goals','cats','satisfaction'];
 
 async function loadAllStats(){
-  const getN=async k=>{try{const r=await window.storage.get(k,true);return parseInt(r?.value||'0')||0;}catch{return 0;}};
-  const getJ=async k=>{try{const r=await window.storage.get(k,true);return JSON.parse(r?.value||'{}');}catch{return{};}};
-  const[total,profiles,fields,edu,goals,sat,cats]=await Promise.all(['wmp:total','wmp:profiles','wmp:fields','wmp:edu','wmp:goals','wmp:sat','wmp:cats'].map((k,i)=>i===0?getN(k):getJ(k)));
-  return{total,profiles,fields,edu,goals,sat,cats};
+  const r=await api('GET',`/api/stats?dims=${STAT_DIMS.join(',')}`);
+  return r.status===200&&r.data&&typeof r.data==='object'?r.data:null;
 }
 
-function sortedEntries(obj){return Object.entries(obj).sort((a,b)=>b[1]-a[1]);}
+function sortedEntries(obj){return Object.entries(obj||{}).filter(([,v])=>typeof v==='number').sort((a,b)=>b[1]-a[1]);}
 function bar(n,max){return`<div style="height:5px;border-radius:3px;background:var(--color-border-tertiary);margin-top:4px"><div style="height:100%;width:${max?Math.round((n/max)*100):0}%;background:#1D9E75;border-radius:3px;transition:width .5s ease"></div></div>`;}
+const approx=v=>v==='<5'?'&lt;5':typeof v==='number'?`≈${v}`:'0';
 
 async function showDashboard(){
-  const s=await loadAllStats();
-  const pnames={deep_scientist:'The Deep Scientist',data_thinker:'The Data Thinker',storyteller:'The Science Storyteller',strategic_mind:'The Strategic Mind',bridge_builder:'The Bridge Builder',knowledge_architect:'The Knowledge Architect',entrepreneur:'The Science Entrepreneur',research_orchestrator:'The Research Orchestrator'};
-  const section=(title,entries,labelFn)=>`
+  const[s]=await Promise.all([loadAllStats(),loadContent()]);
+  const section=(title,dim,labelFn)=>{
+    const entries=sortedEntries(s?.[dim]?.buckets);
+    return`
     <div style="padding:20px;background:var(--color-background-secondary);border-radius:14px;border:1px solid var(--color-border-tertiary)">
       <div class="analysis-ey">${title}</div>
-      ${entries.length?entries.map(([k,v])=>`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:var(--color-text-primary);font-weight:600">${labelFn(k)}</span><span style="color:var(--color-text-secondary);font-weight:600">${v} (${s.total?Math.round(v/s.total*100):0}%)</span></div>${bar(v,entries[0]?.[1])}</div>`).join(''):'<p style="font-size:13px;color:var(--color-text-secondary)">No data yet</p>'}
-    </div>`;
+      ${entries.length?entries.map(([k,v])=>`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:var(--color-text-primary);font-weight:600">${esc(labelFn(k))}</span><span style="color:var(--color-text-secondary);font-weight:600">${approx(v)}</span></div>${bar(v,entries[0]?.[1])}</div>`).join(''):'<p style="font-size:13px;color:var(--color-text-secondary)">No data yet</p>'}
+    </div>`;};
+  const heading=s?`${approx(s.profile?.total)} researchers have completed this assessment`:'Statistics are unavailable right now';
   document.getElementById('progbar').innerHTML='';
   document.getElementById('app').innerHTML=`<div class="step">
     <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:2rem;gap:12px">
       <div>
         <div class="step-ey">Private data dashboard</div>
-        <h2 class="st" style="font-size:28px">${s.total} researchers have completed this assessment</h2>
+        <h2 class="st" style="font-size:28px">${heading}</h2>
       </div>
       <button class="btn" onclick="state.step=7;render()" style="flex-shrink:0">Back</button>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:2rem">
-      ${section('Profile types',sortedEntries(s.profiles),k=>pnames[k]||k)}
-      ${section('Research fields',sortedEntries(s.fields),k=>FIELDS.find(f=>f.id===k)?.l||k)}
-      ${section('Education levels',sortedEntries(s.edu),k=>EDU.find(e=>e.id===k)?.l||k)}
-      ${section('Career directions',sortedEntries(s.goals),k=>GOALS.find(g=>g.id===k)?.l||k)}
-      ${section('Skill areas',sortedEntries(s.cats),k=>CATS.find(c=>c.id===k)?.t||k)}
-      ${section('Current state of mind',sortedEntries(s.sat),k=>SATISFACTION.find(x=>x.id===k)?.l||k)}
+      ${section('Profile types','profile',profileLabel)}
+      ${section('Research fields','field',k=>optLabel('field',k,FIELDS))}
+      ${section('Education levels','edu',k=>optLabel('edu',k,EDU))}
+      ${section('Career directions','goals',k=>optLabel('goals',k,GOALS))}
+      ${section('Skill areas','cats',k=>catInfo(k).label)}
+      ${section('Current state of mind','satisfaction',k=>optLabel('satisfaction',k,SATISFACTION))}
     </div>
+    <p style="font-size:12px;color:var(--color-text-secondary);text-align:center;margin-bottom:.5rem">Numbers are rounded to the nearest 5, and groups smaller than 5 are hidden.</p>
     <p style="font-size:11px;color:var(--color-text-secondary);text-align:center;font-style:italic">All data is anonymous. Access this dashboard by clicking the green dot in the footer 5 times.</p>
   </div>`;}
 
@@ -757,75 +836,194 @@ function loadingHTML(){return`<div class="loading-screen">
   <div class="load-bar-wrap"><div class="load-bar" id="load-bar"></div></div>
 </div>`;}
 
-function startLoading(){
+let loadingRun=false;
+// Saves the answers (POST /api/submissions) while the animation runs; the animation lasts until the response.
+async function startLoading(){
+  if(loadingRun)return;loadingRun=true;
   let i=0,pct=0;
   const mi=setInterval(()=>{i=Math.min(i+1,MSGS.length-1);const el=document.getElementById('load-msg');if(el)el.textContent=MSGS[i];},380);
   const bi=setInterval(()=>{pct=Math.min(pct+4,94);const el=document.getElementById('load-bar');if(el)el.style.width=pct+'%';},80);
-  setTimeout(async()=>{
-    clearInterval(mi);clearInterval(bi);
-    const el=document.getElementById('load-bar');if(el)el.style.width='100%';
-    await saveStats();
-    try{
-      const type=getProfileType();
-      const payload=JSON.stringify({
-          timestamp:new Date().toISOString(),
-          profile:type.name,
-          location:state.location==='other'?(state.locationOther||'other'):state.location||'',
-          field:state.field||'not specified',
-          edu:state.edu||'',
-          satisfaction:state.satisfaction||'',
-          goals:[...state.goals].join(', '),
-          cats:[...state.cats].join(', '),
-          risk:state.risk||''
-        });
-      fetch('https://script.google.com/macros/s/AKfycbw4sXJxXNTLIB71PK3cY8RB4eaApgncxkZzlgt79uYmuQ0aPT_szEOiCLnAZ-KOVoBqcg/exec',{
-        method:'POST',
-        mode:'no-cors',
-        headers:{'Content-Type':'text/plain'},
-        body:payload
-      });
-    }catch(err){console.log('Analytics error:',err);}
-    setTimeout(()=>{state.loading=false;render();},200);
-  },2400);
+  const[saved]=await Promise.all([submitResult(),loadContent(),new Promise(r=>setTimeout(r,2400))]);
+  clearInterval(mi);clearInterval(bi);
+  const el=document.getElementById('load-bar');if(el)el.style.width='100%';
+  if(saved){
+    state.result=saved.result;state.publicToken=saved.public_token;state.deleteToken=saved.delete_token||null;
+    state.aiAvailable=saved.ai_available===true;state.saveError=false;
+  }else{state.result=null;state.saveError=true;}
+  setTimeout(()=>{loadingRun=false;state.loading=false;render();},200);
 }
+
+// ── PRIVATE LINK (?r=<public_token>) ─────────────────────
+async function openResult(tok){
+  state.view='fetching';render();
+  const[r]=await Promise.all([api('GET',`/api/results/${encodeURIComponent(tok)}`),loadContent()]);
+  if(r.status===200&&r.data&&r.data.result){
+    state.view=null;state.result=r.data.result;state.publicToken=tok;state.step=RESULT_STEP;
+    if(isAnalysis(r.data.analysis)){state.analysis=r.data.analysis;state.analysisSource=r.data.analysis_source==='ai'?'ai':'template';}
+    state.aiAvailable=r.data.ai_available===true;
+  }else state.view=r.status===404?'missing':'loadError';
+  render();
+}
+
+function viewHTML(){
+  if(state.view==='fetching')return`<div class="loading-screen"><div class="spin-wrap"><div class="spin-ring"></div><div class="spin-inner"></div></div><div class="load-title">Opening your result...</div></div>`;
+  const missing=state.view==='missing';
+  return`<div class="loading-screen">
+    <div class="load-title">${missing?'This result no longer exists':'Could not load this result'}</div>
+    <div class="load-msg">${missing?'It may have been deleted. You can take the assessment again.':'Please check your connection and reload the page, or start a new assessment.'}</div>
+    <div style="margin-top:2rem"><button class="hero-cta" id="start-btn">Start my assessment ${svgA}</button></div>
+  </div>`;}
 
 function animateNum(id,target){const el=document.getElementById(id);if(!el)return;let n=0;const s=Math.max(1,Math.ceil(target/28));const t=setInterval(()=>{n=Math.min(n+s,target);el.textContent=n;if(n>=target)clearInterval(t);},28);}
 
+const privateLink=()=>`${location.origin}/?r=${encodeURIComponent(state.publicToken||'')}`;
+
 function copyLink(){
-  navigator.clipboard.writeText(window.location.href).then(()=>{
-    const btn=document.getElementById('copy-btn');if(btn){btn.textContent='Copied!';setTimeout(()=>{if(btn)btn.textContent='Copy link';},2000);}
-  }).catch(()=>{});
+  const btn=document.getElementById('copy-btn');
+  navigator.clipboard.writeText(privateLink()).then(()=>{
+    if(btn){btn.textContent='Copied!';setTimeout(()=>{if(btn)btn.textContent='Copy link';},2000);}
+  }).catch(()=>{const c=document.getElementById('private-link');if(c)getSelection().selectAllChildren(c);if(btn)btn.textContent='Selected - press Ctrl+C';});
 }
 
-function resultsHTML(){
-  const type=getProfileType();
-  const all=scoreJobs();
-  const shown=state.filter==='All'?all:all.filter(j=>j.s===state.filter);
-  const cnames=[...state.cats].map(cl);
+async function deleteMyResult(){
+  if(!state.deleteToken)return;
+  if(!confirm('Delete your result permanently? Your private link will stop working. This cannot be undone.'))return;
+  const btn=document.getElementById('delete-btn');if(btn){btn.disabled=true;btn.textContent='Deleting...';}
+  const r=await api('POST',`/api/delete/${encodeURIComponent(state.deleteToken)}`);
+  if(r.status===200||r.status===404){restart();return;} // 404: already deleted
+  if(btn){btn.disabled=false;btn.textContent='Delete my result';}
+  alert('Could not delete your result right now. Please try again.');
+}
+
+async function writeAnalysis(){
+  if(!state.publicToken||state.aiBusy)return;
+  state.aiBusy=true;state.aiMsg='';refreshAnalysis();
+  const r=await api('POST',`/api/results/${encodeURIComponent(state.publicToken)}/analysis`,undefined,90000);
+  state.aiBusy=false;
+  if(r.status===200&&r.data&&isAnalysis(r.data.analysis)){
+    state.analysis=r.data.analysis;state.analysisSource=r.data.analysis_source==='ai'?'ai':'template';state.aiAvailable=false;
+    if(state.analysisSource!=='ai')state.aiMsg='A personal analysis is not available right now, so your standard analysis is shown.';
+  }else state.aiMsg='Could not write your analysis right now. Please try again later.';
+  refreshAnalysis();
+}
+
+// Analysis text (template or AI) is plain text: escaped, never inserted as markup (R27).
+function analysisTopHTML(an){
+  return`<div id="an-top">
+  ${state.result&&(state.aiAvailable||state.aiMsg)?`<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:1.75rem">
+    ${state.aiAvailable?`<button class="btn btn-p" id="ai-btn"${state.aiBusy?' disabled':''}>${state.aiBusy?'Writing your analysis...':'Write my personal analysis'}</button>`:''}
+    ${state.aiMsg?`<span style="font-size:13px;color:var(--color-text-secondary)">${esc(state.aiMsg)}</span>`:''}
+  </div>`:''}
+  ${state.result&&state.analysisSource==='ai'?`<div class="roadmap-badge" style="margin-bottom:1.25rem"><div class="roadmap-eyebrow-dot"></div>Personal analysis</div>`:''}
+  <div class="analysis-block">
+    <div class="analysis-ey">Where you are coming from</div>
+    <p class="analysis-para">${esc(an.opening)}</p>
+  </div>
+  <div class="analysis-block">
+    <div class="analysis-ey">What makes you distinctly you</div>
+    <p class="analysis-para">${esc(an.strengths)}</p>
+  </div>
+  <div class="analysis-block">
+    <div class="analysis-ey">Why these career paths fit your profile</div>
+    <p class="analysis-para">${esc(an.careerFit)}</p>
+  </div></div>`;}
+
+function analysisBottomHTML(an){
+  return`<div id="an-bottom">
+  <div class="challenge-card">
+    <div class="challenge-title">
+      <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:#BA7517;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      An honest heads up
+    </div>
+    <p class="challenge-para">${esc(an.challenge)}</p>
+  </div>
+
+  <div class="analysis-block">
+    <div class="analysis-ey">Your next concrete moves</div>
+    <div class="steps-list">${an.nextSteps.map((s,i)=>`<div class="step-item"><div class="step-num">${i+1}</div><div class="step-text">${esc(s)}</div></div>`).join('')}</div>
+  </div></div>`;}
+
+// Replaces only the analysis blocks, so open career cards and roadmap weeks stay as they are.
+function refreshAnalysis(){
+  const an=state.analysis||resultSnap().analysis;
+  const top=document.getElementById('an-top'),bottom=document.getElementById('an-bottom');
+  if(top)top.outerHTML=analysisTopHTML(an).replace(/—/g,' - ');
+  if(bottom)bottom.outerHTML=analysisBottomHTML(an).replace(/—/g,' - ');
+  const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);
+}
+
+function emailHTML(){
+  if(state.emailDone)return`<div class="email-section" id="email-box"><div class="email-success">Thank you. You are on the list.</div></div>`;
+  return`<div class="email-section" id="email-box">
+  <h3>Stay in touch</h3>
+  <p>Occasional updates from L'Après-Thèse: new career paths, resources and tools for researchers.</p>
+  <form id="email-form" novalidate>
+    <div class="email-row"><input type="email" id="email-input" placeholder="you@example.com" autocomplete="email" maxlength="254" required aria-label="Email address"><button class="btn btn-p" type="submit" id="email-btn">Subscribe</button></div>
+    <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden"><label>Website <input type="text" id="email-website" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <label style="display:flex;gap:9px;align-items:flex-start;max-width:420px;margin:.875rem auto 0;text-align:left;font-size:12px;color:var(--color-text-secondary);line-height:1.5;cursor:pointer"><input type="checkbox" id="email-consent" required style="margin-top:2px;flex-shrink:0"><span>${esc(CONSENT_TEXT)}</span></label>
+    <p class="email-small"><a href="/privacy.html" style="color:var(--ac2)">Privacy policy</a></p>
+    <p class="email-small" id="email-msg" role="status" style="opacity:1"></p>
+  </form></div>`;}
+
+async function submitEmail(e){
+  e.preventDefault();
+  const msg=t=>{const m=document.getElementById('email-msg');if(m)m.textContent=t;};
+  const email=document.getElementById('email-input').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg('Please enter a valid email address.');return;}
+  if(!document.getElementById('email-consent').checked){msg('Please tick the box to agree to receive updates.');return;}
+  const btn=document.getElementById('email-btn');btn.disabled=true;msg('');
+  const body={email,consent:true,consent_text:CONSENT_TEXT,lang:LANG,website:document.getElementById('email-website').value};
+  if(state.publicToken)body.public_token=state.publicToken;
+  const r=await api('POST','/api/emails',body);
+  btn.disabled=false;
+  if(r.status===200){state.emailDone=true;document.getElementById('email-box').outerHTML=emailHTML();return;}
+  msg(r.status===429?'Too many attempts. Please try again later.':r.status===400?'Please check your email address.':'Could not sign you up right now. Please try again later.');
+}
+
+function resultHeaderHTML(){
+  if(state.saveError)return`<div class="rm-error" style="margin-bottom:1.5rem">Could not save, showing your result anyway</div>`;
+  if(!state.publicToken)return'';
+  return`<div style="padding:14px 16px;background:var(--color-background-secondary);border-radius:12px;border:1px solid var(--color-border-tertiary);margin-bottom:1.5rem">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <span style="font-size:13px;color:var(--color-text-primary);font-weight:700">Your private link</span>
+      <code id="private-link" style="font-size:12px;padding:6px 10px;background:var(--color-background-primary);border-radius:8px;border:1px solid var(--color-border-tertiary);color:var(--color-text-secondary);user-select:all;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(privateLink())}</code>
+      <button class="btn" id="copy-btn">Copy link</button>
+      ${state.deleteToken?`<button class="btn" id="delete-btn">Delete my result</button>`:''}
+    </div>
+    <p style="font-size:12px;color:var(--color-text-secondary);margin-top:.5rem">Anyone with this link can see this result.</p>
+  </div>`;}
+
+function resultsHTML(snap){
+  const type=snap.profile;
+  const pcol=safeColor(type.color,'#1D9E75');
+  const an=state.analysis||snap.analysis;
+  const all=Array.isArray(snap.careers)?snap.careers:[];
+  const shown=state.filter==='All'?all:all.filter(j=>j.sector===state.filter);
+  const known=!!state.edu; // the answers are in memory (not when opened from a private link)
+  const cats=known?[...state.cats]:[...new Set(all.flatMap(j=>j.matchedCategories||[]))];
   const glabels=[...state.goals].map(id=>GOALS.find(g=>g.id===id)?.l).filter(Boolean).join(' · ');
   const elabel=EDU.find(e=>e.id===state.edu)?.l||'';
   const fieldLabel=FIELDS.find(f=>f.id===state.field)?.l||'';
-  const steps=getNextSteps(type);
-  const opening=getOpening();
-  const strengths=getStrengths();
-  const careerFit=getCareerFit(type);
-  const challenge=getChallenge();
+  const sectors=[...new Set(all.map(j=>j.sector))].sort((a,b)=>{const ia=SECTORS.indexOf(a),ib=SECTORS.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib);});
+  const pill=(cid,cls)=>{const c=catInfo(cid);return`<span class="${cls}" style="${cls?'':'font-size:11px;padding:2px 9px;border-radius:20px;font-weight:600;'}background:${c.colors.light};color:${c.colors.text};border:1px solid ${c.colors.mid}">${esc(c.label)}</span>`;};
   return`<div class="step${state.dir<0?' back':''}">
 
-  <div class="profile-card" style="background:${type.col}">
+  ${resultHeaderHTML()}
+
+  <div class="profile-card" style="background:${pcol}">
     <div class="profile-label" style="color:rgba(255,255,255,.65)">Your researcher profile</div>
-    <div class="profile-name" style="color:white">${type.name}</div>
-    <div class="profile-tagline" style="color:rgba(255,255,255,.8)">${type.tagline}</div>
-    <div class="profile-desc" style="color:rgba(255,255,255,.76)">${type.desc}</div>
+    <div class="profile-name" style="color:white">${esc(type.name)}</div>
+    <div class="profile-tagline" style="color:rgba(255,255,255,.8)">${esc(type.tagline)}</div>
+    <div class="profile-desc" style="color:rgba(255,255,255,.76)">${esc(type.description)}</div>
   </div>
 
   ${state.shareOpen?`
   <div class="share-section">
-    <div class="share-card" style="background:${type.col}">
+    <div class="share-card" style="background:${pcol}">
       <div style="font-size:10px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px">My researcher profile · whatsmypath</div>
-      <div style="font-size:30px;font-weight:700;color:white;margin-bottom:.4rem;letter-spacing:-.5px">${type.name}</div>
-      <div style="font-size:15px;color:rgba(255,255,255,.8);margin-bottom:1rem">${type.tagline}</div>
-      <div style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.65">${type.desc}</div>
+      <div style="font-size:30px;font-weight:700;color:white;margin-bottom:.4rem;letter-spacing:-.5px">${esc(type.name)}</div>
+      <div style="font-size:15px;color:rgba(255,255,255,.8);margin-bottom:1rem">${esc(type.tagline)}</div>
+      <div style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.65">${esc(type.description)}</div>
       <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.15);font-size:12px;color:rgba(255,255,255,.45)">by Mohamad AL HAJJ, PhD - whatsmypath</div>
     </div>
     <div class="share-actions" style="flex-direction:column;align-items:flex-start;gap:8px">
@@ -837,74 +1035,52 @@ function resultsHTML(){
   </div>`:`
 `}
 
-  ${wmpNum?`<div style="display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--color-background-secondary);border-radius:12px;border:1px solid var(--color-border-tertiary);margin-bottom:1.5rem"><div style="width:8px;height:8px;border-radius:50%;background:#1D9E75;flex-shrink:0"></div><span style="font-size:13px;color:var(--color-text-secondary)">You are researcher <strong style="color:var(--color-text-primary)">#${wmpNum}</strong> to complete this assessment</span></div>`:''}
-  <div class="analysis-block">
-    <div class="analysis-ey">Where you are coming from</div>
-    <p class="analysis-para">${opening}</p>
-  </div>
-  <div class="analysis-block">
-    <div class="analysis-ey">What makes you distinctly you</div>
-    <p class="analysis-para">${strengths}</p>
-  </div>
-  <div class="analysis-block">
-    <div class="analysis-ey">Why these career paths fit your profile</div>
-    <p class="analysis-para">${careerFit}</p>
-  </div>
+  ${analysisTopHTML(an)}
 
   <div class="res-hero">
     <div class="res-top">
       <div class="res-left"><div class="res-count" id="res-count">0</div><div class="res-count-lbl">matching paths</div></div>
       <div class="res-right">
         <div class="res-phdr">Your profile snapshot</div>
-        <div class="res-pline"><strong>${elabel}</strong> · ${fieldLabel} · ${glabels}</div>
-        <div class="rpill-wrap">${cnames.map(n=>`<span class="rpill">${n}</span>`).join('')}</div>
+        ${known?`<div class="res-pline"><strong>${esc(elabel)}</strong> · ${esc(fieldLabel)} · ${esc(glabels)}</div>`:''}
+        <div class="rpill-wrap">${cats.map(c=>`<span class="rpill">${esc(catInfo(c).label)}</span>`).join('')}</div>
       </div>
     </div>
   </div>
 
   <div class="frow">
     <button class="fc on" data-f="All" style="background:#1D9E75">All (${all.length})</button>
-    ${SECTORS.filter(s=>all.some(j=>j.s===s)).map(s=>{const col=SC[s]||['#888','#eee','#333'];const cnt=all.filter(j=>j.s===s).length;const on=state.filter===s;return`<button class="fc${on?' on':''}" data-f="${s}" style="${on?`background:${col[0]}`:`color:${col[0]};border-color:${col[0]}55`}">${s} (${cnt})</button>`;}).join('')}
+    ${sectors.map(s=>{const col=SC[s]||['#888','#eee','#333'];const cnt=all.filter(j=>j.sector===s).length;const on=state.filter===s;return`<button class="fc${on?' on':''}" data-f="${esc(s)}" style="${on?`background:${col[0]}`:`color:${col[0]};border-color:${col[0]}55`}">${esc(s)} (${cnt})</button>`;}).join('')}
   </div>
 
   <div class="jlist">${shown.map((j,i)=>{
-    const col=SC[j.s]||['#888','#eee','#333'];const isTop=i===0&&state.filter==='All';
+    const col=SC[j.sector]||['#888','#eee','#333'];const isTop=i===0&&state.filter==='All';const mc=j.matchedCategories||[];
     return`<div class="jc${isTop?' top-match':''}" style="animation-delay:${i*14}ms">
       ${isTop?`<div class="top-badge">Top match</div>`:''}
       <div class="jc-row"><div class="jc-side" style="background:${col[0]}"></div>
       <div class="jc-inner">
         <div class="jc-head" onclick="tog(this)">
           <div class="jc-left">
-            <div class="jc-title">${j.t}</div>
-            <div class="jc-meta"><span class="stag" style="background:${col[1]};color:${col[2]}">${j.s}</span>
-            ${j.mc.slice(0,2).map(cid=>{const p=CPAL[cid]||{light:'#E1F5EE',text:'#0F6E56',mid:'#9FE1CB'};return`<span style="font-size:11px;padding:2px 9px;border-radius:20px;background:${p.light};color:${p.text};border:1px solid ${p.mid};font-weight:600">${cl(cid)}</span>`;}).join('')}</div>
+            <div class="jc-title">${esc(j.title)}</div>
+            <div class="jc-meta"><span class="stag" style="background:${col[1]};color:${col[2]}">${esc(j.sector)}</span>
+            ${mc.slice(0,2).map(cid=>pill(cid,'')).join('')}</div>
           </div>
-          <div style="display:flex;align-items:center;gap:8px">${ring(j.score)}<div class="chv">&#8964;</div></div>
+          <div style="display:flex;align-items:center;gap:8px">${ring(Math.round(Number(j.score))||0)}<div class="chv">&#8964;</div></div>
         </div>
         <div class="jb"><div class="jb-in">
-          <p class="jb-desc">${j.d}</p>
-          ${j.mc.length?`<div class="jb-match-lbl">Why it fits you</div><div class="jb-pills">${j.mc.map(cid=>{const p=CPAL[cid]||{light:'#E1F5EE',text:'#0F6E56',mid:'#9FE1CB'};return`<span class="jb-pill" style="background:${p.light};color:${p.text};border:1px solid ${p.mid}">${cl(cid)}</span>`;}).join('')}</div>`:''}
+          <p class="jb-desc">${esc(j.description)}</p>
+          ${mc.length?`<div class="jb-match-lbl">Why it fits you</div><div class="jb-pills">${mc.map(cid=>pill(cid,'jb-pill')).join('')}</div>`:''}
         </div></div>
       </div></div>
     </div>`;
   }).join('')}</div>
 
-  <div class="challenge-card">
-    <div class="challenge-title">
-      <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:#BA7517;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-      An honest heads up
-    </div>
-    <p class="challenge-para">${challenge}</p>
-  </div>
-
-  <div class="analysis-block">
-    <div class="analysis-ey">Your next concrete moves</div>
-    <div class="steps-list">${steps.map((s,i)=>`<div class="step-item"><div class="step-num">${i+1}</div><div class="step-text">${s}</div></div>`).join('')}</div>
-  </div>
+  ${analysisBottomHTML(an)}
 
   <div class="divider"></div>
   ${roadmapHTML(type)}
   <div class="divider"></div>
+  ${emailHTML()}
   <div class="restart-row"><button class="btn" onclick="restart()">Start over</button></div>
 </div>`;}
 
@@ -917,7 +1093,7 @@ function roadmapHTML(type){
         <div class="roadmap-teaser-ring rtr2"></div>
         <div class="roadmap-eyebrow"><div class="roadmap-eyebrow-dot"></div>AI Career Coach · Free</div>
         <h3>Your personalized <span>90-Day Strategy</span> to land a job offer</h3>
-        <p class="roadmap-teaser-sub">Based on your profile as <strong style="color:rgba(255,255,255,.8)">${type.name}</strong>, Claude will build you a brutally honest, execution-ready plan — with daily 3-hour blocks, KPIs, templates, and correction triggers.</p>
+        <p class="roadmap-teaser-sub">Based on your profile as <strong style="color:rgba(255,255,255,.8)">${esc(type.name)}</strong>, Claude will build you a brutally honest, execution-ready plan — with daily 3-hour blocks, KPIs, templates, and correction triggers.</p>
         <div class="roadmap-pillars">${pillars.map(p=>`<span class="roadmap-pillar">${p}</span>`).join('')}</div>
         <button class="roadmap-cta" id="roadmap-btn">
           <svg viewBox="0 0 24 24"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
@@ -934,7 +1110,7 @@ function roadmapHTML(type){
         <div style="width:20px;height:20px;border-radius:50%;background:#1D9E75;display:flex;align-items:center;justify-content:center;flex-shrink:0">
           <svg viewBox="0 0 12 12" style="width:10px;height:10px;stroke:white;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round"><polyline points="2 6 5 9 10 3"/></svg>
         </div>
-        <span style="font-size:13px;color:var(--color-text-secondary)">${s}</span>
+        <span style="font-size:13px;color:var(--color-text-secondary)">${esc(s)}</span>
       </div>`).join('');
     const currentLabel=roadmapState.currentLabel||'Initializing...';
     return`<div class="roadmap-loading">
@@ -942,15 +1118,15 @@ function roadmapHTML(type){
         <div class="spin-ring"></div><div class="spin-inner"></div>
       </div>
       <div class="roadmap-loading-title">Building your 90-day strategy</div>
-      <div style="font-size:13px;color:#1D9E75;font-weight:600;margin:.5rem 0 1.5rem;min-height:20px">${currentLabel}</div>
+      <div style="font-size:13px;color:#1D9E75;font-weight:600;margin:.5rem 0 1.5rem;min-height:20px">${esc(currentLabel)}</div>
       <div class="roadmap-progress-bar" style="margin-bottom:1.5rem"><div class="roadmap-progress-fill" style="width:${prog}%"></div></div>
       <div style="display:flex;flex-direction:column;gap:8px;text-align:left;max-width:340px;margin:0 auto;min-height:120px">${stepsHTML}</div>
     </div>`;
   }
   if(roadmapState.status==='error'){
-    return`<div class="rm-error"><strong>Something went wrong.</strong> ${roadmapState.error||'Please try again.'}<br><br><button class="btn" onclick="roadmapState={status:null,content:'',error:null};render()">Try again</button></div>`;
+    return`<div class="rm-error"><strong>Something went wrong.</strong> ${esc(roadmapState.error||'Please try again.')}<br><br><button class="btn" onclick="roadmapState={status:null,content:'',error:null};render()">Try again</button></div>`;
   }
-  // done — content is already HTML
+  // done — content is HTML built by buildRoadmapHTML (escaped server text) or legacyRoadmapHTML (constants only)
   return`<div class="roadmap-section">
     <div class="roadmap-badge"><div class="roadmap-eyebrow-dot"></div>Your 90-Day Strategy</div>
     <div class="rm-body" id="rm-content">${roadmapState.content}</div>
@@ -1001,9 +1177,9 @@ function mdToHTML(md){
 }
 
 function generateRoadmap(){
-  const type=getProfileType();
+  const type=resultSnap().profile;
   const fieldLabels={life_sci:'Life Sciences',medicine:'Clinical Research',chemistry:'Chemistry',physics:'Physics & Engineering',cs_data:'Computer Science & Data',env_sci:'Environmental Sciences',social:'Social Sciences',math:'Mathematics',other:'Interdisciplinary'};
-  const fn=fieldLabels[state.field]||'your field';
+  const fn=fieldLabels[state.field]||'your field'; // answers are not in memory when opened from a private link
 
   // Staged steps — each has a label shown while running + a done message
   const stages=[
@@ -1051,7 +1227,7 @@ function generateRoadmap(){
     roadmapState.currentLabel='Done!';
     render();
     setTimeout(()=>{
-      const html=buildRoadmapHTML();
+      const html=state.result?buildRoadmapHTML(state.result.roadmap&&state.result.roadmap.sections):legacyRoadmapHTML();
       roadmapState={status:'done',content:html,error:null};
       render();
       requestAnimationFrame(()=>{
@@ -1062,7 +1238,90 @@ function generateRoadmap(){
   },totalDuration+100);
 }
 
-function buildRoadmapHTML(){
+// Renders the snapshot roadmap (RoadmapSection[]) with the legacy look. Every string is escaped by
+// rich() (only **x** becomes <strong>). Structure (src/engine/roadmap.ts): flat sections; a numbered
+// part ("NN — Eyebrow") has its heading as a **bold** first paragraph; "week-N" opens a week card
+// (paragraphs: KPI line, "⌄") followed by week-N-hour-K, -micro-prompts, -triggers, -outcome;
+// table sections hold tab-joined rows, header row first; marked items start with "✓ " or "⚠ ".
+function buildRoadmapHTML(sections){
+  const S=(Array.isArray(sections)?sections:[]).filter(s=>s&&typeof s.id==='string').map(s=>({
+    id:s.id,title:String(s.title??''),
+    paragraphs:Array.isArray(s.paragraphs)?s.paragraphs.map(String):[],
+    items:Array.isArray(s.items)?s.items.map(String):[]}));
+  const isPart=s=>/^\d+\s*—/.test(s.title);
+  const label=t=>`<div style="font-size:12px;font-weight:700;color:var(--color-text-primary);margin-bottom:.5rem">${rich(t)}</div>`;
+  const paras=(ps,style='font-size:14px;color:var(--color-text-secondary);line-height:1.8;margin-bottom:.875rem')=>ps.map(p=>`<p style="${style}">${rich(p)}</p>`).join('');
+  const table=rows=>{const[h,...b]=rows.map(r=>r.split('\t'));return`<table><thead><tr>${h.map(c=>`<th>${rich(c)}</th>`).join('')}</tr></thead><tbody>${b.map(r=>`<tr>${r.map(c=>`<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;};
+  const ul=items=>`<ul style="padding-left:1.25rem;margin:0 0 1rem">${items.map(i=>`<li style="font-size:14px;color:var(--color-text-secondary);line-height:1.72;margin-bottom:.35rem">${rich(i)}</li>`).join('')}</ul>`;
+  const marked=(items,mark,color,extra)=>`<ul style="list-style:none;padding:0;margin:0 0 1rem">${items.map(i=>`<li style="display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--color-text-secondary);line-height:1.65;margin-bottom:.5rem;padding:8px 10px;border-radius:8px;${extra}background:var(--color-background-secondary)"><span style="color:${color};font-weight:700;flex-shrink:0">${esc(mark)}</span><span>${rich(i.slice(mark.length+1))}</span></li>`).join('')}</ul>`;
+  const allStart=(items,m)=>items.length>0&&items.every(i=>i.startsWith(m+' '));
+  const list=items=>{
+    if(!items.length)return'';
+    if(items.some(i=>i.includes('\t')))return table(items);
+    if(allStart(items,'✓'))return marked(items,'✓','#1D9E75','');
+    if(allStart(items,'⚠'))return marked(items,'⚠','#D85A30','border-left:3px solid #D85A30;');
+    return ul(items);
+  };
+  const box=(inner)=>`<div style="font-size:13px;color:var(--color-text-secondary);line-height:1.7;padding:14px 16px;background:var(--color-background-secondary);border-radius:10px;border:1px solid var(--color-border-tertiary);white-space:pre-wrap;font-family:inherit">${inner}</div>`;
+  const generic=s=>{
+    if(/^template-\d+$/.test(s.id))return`<div style="margin-bottom:1.25rem">${label(s.title)}${box(s.paragraphs.map(rich).join('\n\n'))}</div>`;
+    return`<div style="margin-bottom:1.25rem">${s.title?label(s.title):''}${paras(s.paragraphs)}${list(s.items)}</div>`;
+  };
+  const week=(w,kids)=>{
+    const kpi=w.paragraphs[0]||'',chev=w.paragraphs[1]||'⌄';
+    const hours=kids.filter(k=>/-hour-\d+$/.test(k.id));
+    const micro=kids.find(k=>k.id.endsWith('-micro-prompts'));
+    const trig=kids.find(k=>k.id.endsWith('-triggers'));
+    const outc=kids.find(k=>k.id.endsWith('-outcome'));
+    const rest=kids.filter(k=>!hours.includes(k)&&k!==micro&&k!==trig&&k!==outc);
+    const grid=hours.length?`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:1rem 0">${hours.map(h=>`
+<div style="padding:14px;border:1.5px solid var(--color-border-tertiary);border-radius:12px">
+<div style="font-size:10px;font-weight:700;color:#1D9E75;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px">${rich(h.title)}</div>
+<div style="font-size:12px;color:var(--color-text-secondary);line-height:1.6">${h.items.map(rich).join('<br>')}</div>
+</div>`).join('')}</div>`:'';
+    const microBox=micro?`<div style="margin:1rem 0;padding:16px 18px;background:var(--color-background-secondary);border:1px solid var(--color-border-tertiary);border-radius:12px">
+<div style="font-size:11px;font-weight:700;color:#7F77DD;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.875rem">${rich(micro.title)}</div>
+${micro.items.map(i=>`<div style="font-size:12px;color:var(--color-text-secondary);line-height:1.6;margin-bottom:.875rem">${rich(i)}</div>`).join('')}</div>`:'';
+    const trigBox=trig?`<div style="margin-top:1.25rem;padding:14px 16px;background:var(--color-background-secondary);border-radius:12px;border-left:3px solid #BA7517">
+<div style="font-size:11px;font-weight:700;color:#BA7517;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.5rem">${rich(trig.title)}</div>
+<div style="font-size:13px;color:var(--color-text-secondary);line-height:1.65">${trig.items.map(rich).join('<br>')}</div></div>`:'';
+    const outBox=outc?`<div style="margin-top:.875rem;padding:12px 16px;background:rgba(19,196,122,.08);border-radius:10px">
+<div style="font-size:11px;font-weight:700;color:#085041;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.4rem">${rich(outc.title)}</div>
+<div style="font-size:13px;color:#0F6E56;line-height:1.65">${outc.paragraphs.map(rich).join('<br>')}</div></div>`:'';
+    return`<div class="rm-week">
+<div class="rm-week-head" onclick="this.nextElementSibling.classList.toggle('open')">
+  <div class="rm-week-title">${rich(w.title)}</div>
+  <div style="display:flex;align-items:center;gap:10px"><div class="rm-week-badge">${rich(kpi)}</div><div class="chv">${esc(chev)}</div></div>
+</div>
+<div class="rm-week-body">
+<div style="padding:1.25rem 0 .5rem">${grid}${microBox}${rest.map(generic).join('')}${trigBox}${outBox}
+</div></div></div>`;
+  };
+  const partHTML=(part,kids)=>{
+    let ps=part?part.paragraphs:[];let h2='';
+    if(ps.length&&/^\*\*[^*]+\*\*$/.test(ps[0])){h2=ps[0].slice(2,-2);ps=ps.slice(1);}
+    let body='';
+    if(part&&part.id==='final-coaching-note')body=`<div style="padding:20px 24px;border-radius:14px;background:rgba(4,14,26,.95);border:1px solid rgba(19,196,122,.2);border-left:4px solid #13c47a">${paras(ps,"font-size:15px;color:rgba(232,244,255,.78);line-height:1.82;margin:0;font-family:'DM Sans',sans-serif")}</div>`;
+    else if(part&&part.id==='weekly-review')body=paras(ps)+`<div style="padding:16px 18px;background:var(--color-background-secondary);border-radius:12px;border:1px solid var(--color-border-tertiary)">${part.items.map((q,i)=>`<div style="display:flex;gap:12px;margin-bottom:.875rem;align-items:flex-start"><div style="width:24px;height:24px;border-radius:50%;background:#1D9E75;color:white;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px">${i+1}</div><div style="font-size:14px;color:var(--color-text-secondary);line-height:1.65">${rich(q.replace(/^\d+\s+/,''))}</div></div>`).join('')}</div>`;
+    else body=(part&&/^executive-summary$/.test(part.id)?paras(ps,'font-size:15px;color:var(--color-text-secondary);line-height:1.82;margin-bottom:1.25rem'):paras(ps))+(part?list(part.items):'');
+    for(let i=0;i<kids.length;i++){
+      const k=kids[i];
+      if(/^week-\d+$/.test(k.id)){const sub=[];while(i+1<kids.length&&kids[i+1].id.startsWith(k.id+'-'))sub.push(kids[++i]);body+=week(k,sub);}
+      else body+=generic(k);
+    }
+    if(!part)return body;
+    return`<div style="margin-bottom:2.25rem">
+<div style="font-size:10px;font-weight:700;color:#1D9E75;text-transform:uppercase;letter-spacing:.12em;display:flex;align-items:center;gap:8px;margin-bottom:.625rem"><span style="width:16px;height:2px;background:#1D9E75;border-radius:1px;display:inline-block"></span>${rich(part.title)}</div>
+${h2?`<h2 style="font-size:20px;font-weight:700;color:var(--color-text-primary);margin-bottom:1rem;letter-spacing:-.35px;padding-bottom:.5rem;border-bottom:2px solid #1D9E75">${rich(h2)}</h2>`:''}
+${body}</div>`;
+  };
+  const blocks=[];let cur=null;
+  for(const s of S){if(isPart(s)){cur={part:s,kids:[]};blocks.push(cur);}else{if(!cur){cur={part:null,kids:[]};blocks.push(cur);}cur.kids.push(s);}}
+  return blocks.map(b=>partHTML(b.part,b.kids)).join('');
+}
+
+// Fallback only (the API could not save): the legacy in-browser roadmap. Built from constants and answer ids only.
+function legacyRoadmapHTML(){
   const type=getProfileType();
   const e=state.edu, f=state.field, r=state.risk, ws=state.workstyle;
   const goals=[...state.goals], cats=[...state.cats], vals=[...state.values];
@@ -1421,12 +1680,14 @@ ${body}</div>`;
 }
 
 function tog(head){const jb=head.closest('.jc-inner').querySelector('.jb');const chv=head.querySelector('.chv');if(jb)jb.classList.toggle('open');if(chv)chv.classList.toggle('open');}
-function restart(){state={step:-1,location:null,edu:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,shareOpen:false,filter:'All',dir:1,loading:false};roadmapState={status:null,content:'',error:null};render();}
+function restart(){clearResultParam();state=freshState();roadmapState={status:null,content:'',error:null};render();}
 
 function render(){
   renderProg();
   const a=document.getElementById('app');
-  if(state.step<0)a.innerHTML=heroHTML();
+  let count=null;
+  if(state.view)a.innerHTML=viewHTML();
+  else if(state.step<0)a.innerHTML=heroHTML();
   else if(state.loading){a.innerHTML=loadingHTML();startLoading();}
   else if(state.step===0)a.innerHTML=locationHTML();
   else if(state.step===1)a.innerHTML=eduHTML();
@@ -1436,15 +1697,19 @@ function render(){
   else if(state.step===5)a.innerHTML=skillsHTML();
   else if(state.step===6)a.innerHTML=valuesHTML();
   else if(state.step===7)a.innerHTML=workRiskHTML();
-  else{a.innerHTML=resultsHTML();requestAnimationFrame(()=>animateNum('res-count',scoreJobs().length));}
+  else if(state.step===FREE_STEP)a.innerHTML=freeTextHTML();
+  else{const snap=resultSnap();count=Array.isArray(snap.careers)?snap.careers.length:0;a.innerHTML=resultsHTML(snap);requestAnimationFrame(()=>animateNum('res-count',count));}
   a.innerHTML=a.innerHTML.replace(/—/g,' - ');
   bind();
-  if(state.step===8)document.querySelectorAll('.jc').forEach((el,i)=>{el.style.animationDelay=`${i*13}ms`;});
+  if(state.step===RESULT_STEP&&!state.view)document.querySelectorAll('.jc').forEach((el,i)=>{el.style.animationDelay=`${i*13}ms`;});
 }
 
+function submitQuiz(){state.loading=true;state.step=RESULT_STEP;render();}
+
 function bind(){
-  const s=document.getElementById('start-btn');if(s)s.addEventListener('click',()=>{state.dir=1;state.step=0;render();});
-  document.querySelectorAll('[data-loc]').forEach(el=>el.addEventListener('click',()=>{state.location=el.dataset.loc;render();setTimeout(()=>{const inp=document.getElementById('loc-other-input');if(inp){inp.value=state.locationOther||'';inp.focus();}},50);}));
+  const s=document.getElementById('start-btn');if(s)s.addEventListener('click',()=>{clearResultParam();state.view=null;state.dir=1;state.step=0;render();});
+  document.querySelectorAll('[data-loc]').forEach(el=>el.addEventListener('click',()=>{state.location=el.dataset.loc;render();if(state.location==='other')setTimeout(()=>{const sel=document.getElementById('loc-other-select');if(sel)sel.focus();},50);}));
+  const sel=document.getElementById('loc-other-select');if(sel)sel.addEventListener('change',()=>{state.location='other';state.country=sel.value||null;render();});
   document.querySelectorAll('[data-edu]').forEach(el=>el.addEventListener('click',()=>{state.edu=el.dataset.edu;render();}));
   document.querySelectorAll('[data-field]').forEach(el=>el.addEventListener('click',()=>{state.field=el.dataset.field;render();}));
   document.querySelectorAll('[data-sat]').forEach(el=>el.addEventListener('click',()=>{state.satisfaction=el.dataset.sat;render();}));
@@ -1454,13 +1719,21 @@ function bind(){
   document.querySelectorAll('[data-ws]').forEach(el=>el.addEventListener('click',()=>{state.workstyle=el.dataset.ws;render();}));
   document.querySelectorAll('[data-rk]').forEach(el=>el.addEventListener('click',()=>{state.risk=el.dataset.rk;render();}));
   document.querySelectorAll('[data-f]').forEach(el=>el.addEventListener('click',()=>{state.filter=el.dataset.f;render();}));
-  const n=document.getElementById('nxt');if(n)n.addEventListener('click',()=>{if(state.step===7){state.loading=true;state.step=8;}else{state.dir=1;state.step++;}render();});
+  const ta=document.getElementById('free-text');
+  if(ta){ta.value=state.freeText;ta.addEventListener('input',()=>{state.freeText=ta.value;const c=document.getElementById('free-count');if(c)c.textContent=`${ta.value.length} / 600`;});}
+  const sk=document.getElementById('skip-btn');if(sk)sk.addEventListener('click',()=>{state.freeText='';submitQuiz();});
+  const n=document.getElementById('nxt');if(n)n.addEventListener('click',()=>{if(state.step===FREE_STEP)submitQuiz();else{state.dir=1;state.step++;render();}});
   const b=document.getElementById('bck');if(b)b.addEventListener('click',()=>{state.dir=-1;state.step--;render();});
   const rm=document.getElementById('roadmap-btn');if(rm)rm.addEventListener('click',()=>generateRoadmap());
+  const cp=document.getElementById('copy-btn');if(cp)cp.addEventListener('click',copyLink);
+  const del=document.getElementById('delete-btn');if(del)del.addEventListener('click',deleteMyResult);
+  const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);
+  const ef=document.getElementById('email-form');if(ef)ef.addEventListener('submit',submitEmail);
 }
 
 document.addEventListener('keydown',e=>{
-  if(state.step<0||state.step>7)return;
+  if(state.view||state.step<0||state.step>7)return;
+  if(e.target&&e.target.closest&&e.target.closest('input,select,textarea'))return;
   const multiSteps={4:GOALS,5:null,6:VALUES};
   const singleMaps={0:['france','germany','uk','usa','other'].map(id=>({id})),1:EDU,2:FIELDS,3:SATISFACTION};
   if(singleMaps[state.step]){
@@ -1473,7 +1746,7 @@ document.addEventListener('keydown',e=>{
       else if(state.step===3)state.satisfaction=items[idx].id;
       render();return;
     }
-    if(e.key==='Enter'&&[state.location,state.edu,state.field,state.satisfaction][state.step]){state.dir=1;state.step++;render();}
+    if(e.key==='Enter'&&[locationReady(),state.edu,state.field,state.satisfaction][state.step]){state.dir=1;state.step++;render();}
   } else if(state.step===4){
     const idx=KEYS.toLowerCase().indexOf(e.key.toLowerCase());
     if(idx>=0&&idx<GOALS.length){const id=GOALS[idx].id;state.goals.has(id)?state.goals.delete(id):state.goals.add(id);render();return;}
@@ -1485,8 +1758,13 @@ document.addEventListener('keydown',e=>{
     if(idx>=0&&idx<VALUES.length){const id=VALUES[idx].id;state.values.has(id)?state.values.delete(id):state.values.add(id);render();return;}
     if(e.key==='Enter'&&state.values.size>0){state.dir=1;state.step++;render();}
   } else if(state.step===7){
-    if(e.key==='Enter'&&state.workstyle&&state.risk){state.loading=true;state.step=8;render();}
+    if(e.key==='Enter'&&state.workstyle&&state.risk){state.dir=1;state.step=FREE_STEP;render();}
   }
 });
-render();
+
+const initialToken=new URLSearchParams(location.search).get('r');
+if(initialToken)openResult(initialToken);
+else render();
+// Countries for the "Other" select; re-render only if the user is on that screen.
+loadContent().then(()=>{if(content&&state.step===0&&!state.loading&&!state.view)render();});
 </script>

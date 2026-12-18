@@ -91,7 +91,7 @@ describe('rateLimit', () => {
     now: () => new Date(),
     env: {
       SUPABASE_URL: '', SUPABASE_SERVICE_ROLE_KEY: '', AI_API_KEY: '', AI_PROVIDER: '', AI_MODEL: '', AI_ENABLED: '',
-      RATE_LIMIT_SALT: 'salt',
+      RATE_LIMIT_SALT: 'salt', DEV: '',
     },
   });
   const req = (ip: string) => new Request('http://x/', { headers: { 'CF-Connecting-IP': ip } });

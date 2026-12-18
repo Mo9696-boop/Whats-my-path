@@ -77,6 +77,7 @@ if (url) {
         AI_MODEL: '',
         AI_ENABLED: '',
         RATE_LIMIT_SALT: 'test',
+        DEV: '',
       }),
     cleanupRateLimits: async (keys) => {
       if (keys.length) await admin.from('rate_limits').delete().in('key_hash', keys);

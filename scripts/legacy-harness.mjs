@@ -1,15 +1,16 @@
-// Runs the legacy inline <script> of public/index.html in a Node vm so its
-// functions can be called directly. The legacy code is the spec: do not edit it here.
+// Runs the legacy inline <script> in a Node vm so its functions can be called directly.
+// The legacy code is the spec: do not edit it here. It is a verbatim copy of public/index.html
+// before Task 17 connected the page to the engine (git show 855cb42:public/index.html).
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-const INDEX_HTML = new URL('../public/index.html', import.meta.url);
+const INDEX_HTML = new URL('../tests/fixtures/legacy-index.html', import.meta.url);
 
-/** Returns the source of the single inline <script> in public/index.html. */
+/** Returns the source of the single inline <script> in the frozen legacy page. */
 export function legacySource() {
   const html = readFileSync(INDEX_HTML, 'utf8');
   const match = html.match(/<script>([\s\S]*?)<\/script>/);
-  if (!match) throw new Error('inline <script> not found in public/index.html');
+  if (!match) throw new Error('inline <script> not found in the legacy page');
   return match[1];
 }
 
