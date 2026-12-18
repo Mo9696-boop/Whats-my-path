@@ -1,0 +1,40 @@
+{
+  "name": "apres-these",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "dev": "wrangler pages dev public",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mo9696-boop/Whats-my-path.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mo9696-boop/Whats-my-path/issues"
+  },
+  "homepage": "https://github.com/Mo9696-boop/Whats-my-path#readme",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "supabase": "^3.7.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0",
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1"
+  },
+  "private": true
+}

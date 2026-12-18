@@ -1,2 +1,6 @@
 .superpowers/
 .impeccable/
+node_modules
+.dev.vars
+.wrangler
+supabase/.temp
