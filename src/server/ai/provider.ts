@@ -3,6 +3,7 @@ import type { Env } from '../env';
 import { makeGeminiProvider } from './gemini';
 import { makeFakeProvider } from './fake';
 import { makeMistralProvider } from './mistral';
+import { makeWorkersAiProvider, type AiBinding } from './workers-ai';
 
 export interface AiInput {
   lang: Lang;
@@ -19,7 +20,8 @@ export interface AiProvider {
   generate(input: AiInput): Promise<{ sections: AnalysisSections; inputTokens: number; outputTokens: number; model?: string }>;
 }
 
-function makeOne(provider: string, key: string, model: string): AiProvider | null {
+function makeOne(provider: string, key: string, model: string, binding?: AiBinding): AiProvider | null {
+  if (provider === 'workers-ai') return binding && model ? makeWorkersAiProvider(binding, model) : null;
   if (!key || !model) return null;
   if (provider === 'gemini') return makeGeminiProvider(key, model);
   if (provider === 'mistral') return makeMistralProvider(key, model);
@@ -50,11 +52,12 @@ export function makeChainProvider(primary: AiProvider, backup: AiProvider): AiPr
  * AI_FALLBACK_API_KEY, AI_FALLBACK_MODEL). With both, the backup answers when the primary fails.
  * Local development only: AI_PROVIDER==='fake' with DEV==='true' gives a fixed, offline provider.
  */
-export function makeAiProvider(env: Env): AiProvider | null {
+/** `binding` is the Pages Workers AI binding (env.AI), used when a provider is 'workers-ai'. */
+export function makeAiProvider(env: Env, binding?: AiBinding): AiProvider | null {
   if (env.AI_ENABLED === 'true' && env.AI_PROVIDER === 'fake' && env.DEV === 'true') return makeFakeProvider();
   if (env.AI_ENABLED !== 'true') return null;
-  const primary = makeOne(env.AI_PROVIDER, env.AI_API_KEY, env.AI_MODEL);
-  const backup = makeOne(env.AI_FALLBACK_PROVIDER, env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL);
+  const primary = makeOne(env.AI_PROVIDER, env.AI_API_KEY, env.AI_MODEL, binding);
+  const backup = makeOne(env.AI_FALLBACK_PROVIDER, env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL, binding);
   if (primary && backup) return makeChainProvider(primary, backup);
   return primary ?? backup;
 }

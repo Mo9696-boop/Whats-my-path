@@ -6,7 +6,7 @@ export interface Env {
   AI_PROVIDER: string;
   AI_MODEL: string;
   AI_ENABLED: string;
-  AI_FALLBACK_PROVIDER: string; // optional backup AI, e.g. 'mistral'
+  AI_FALLBACK_PROVIDER: string; // optional backup AI: 'workers-ai' (no key) or 'mistral'
   AI_FALLBACK_API_KEY: string;
   AI_FALLBACK_MODEL: string;
   RATE_LIMIT_SALT: string;
