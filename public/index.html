@@ -279,6 +279,14 @@ footer{border-top:1px solid var(--line);background:rgba(246,248,243,.92)}
 .foot-in{max-width:780px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:center;font-size:13.5px;color:var(--ink2)}
 .foot-in strong{color:var(--ink)}
 .foot-in a{color:var(--route);font-weight:600;text-underline-offset:3px}
+.foot-in a.fname{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.foot-in a.fname:hover{text-decoration-color:var(--ink)}
+.li-cta{flex-basis:100%;display:flex;justify-content:center;margin-bottom:6px}
+.foot-in a.li-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-weight:600;font-size:14px;text-decoration:none;transition:border-color .15s,transform .15s}
+.foot-in a.li-btn:hover{border-color:#0A66C2;transform:translateY(-1px)}
+.li-in{width:28px;height:28px;border-radius:50%;background:#0A66C2;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 14px/1 'DM Sans',sans-serif;letter-spacing:-.3px}
+.li-btn small{display:block;font-weight:400;font-size:12px;color:var(--ink2);line-height:1.2}
+@media (prefers-reduced-motion:reduce){.foot-in a.li-btn{transition:none}.foot-in a.li-btn:hover{transform:none}}
 .fdot{width:8px;height:8px;border-radius:50%;background:var(--route);border:0;cursor:pointer;padding:0}
 
 @media (max-width:560px){
@@ -421,7 +429,7 @@ fr:{
   docTitle:"L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs",
   metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 8 questions, une analyse écrite de ce qui vous correspond vraiment, parmi cinquante métiers que j'ai cartographiés.",
   langGroup:'Langue',skipToContent:'Aller au contenu',
-  toolBy:'Un outil conçu par',title:'docteur en oncologie',privacy:'Confidentialité',
+  toolBy:'Un outil conçu par',liCta:'Une question\u00a0? Écrivez-moi sur LinkedIn',liSub:'Échangeons sur votre parcours',title:'docteur en oncologie',privacy:'Confidentialité',
   skipIntro:"Passer l'introduction",introNext:'Suite',introStart:'Commencer le diagnostic',
   introNote:'Gratuit · environ 7 minutes · sans inscription',
   introStats:[['50','métiers cartographiés'],['8','questions'],['7 min','gratuit, sans compte']],
@@ -505,7 +513,7 @@ en:{
   docTitle:"L'Après-Thèse · Free career assessment for researchers",
   metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 8 questions and a written analysis of where you actually fit, among 50 careers I mapped.",
   langGroup:'Language',skipToContent:'Skip to content',
-  toolBy:'A tool by',title:'PhD in oncology',privacy:'Privacy',
+  toolBy:'A tool by',liCta:'A question? Message me on LinkedIn',liSub:"Let's talk about your path",title:'PhD in oncology',privacy:'Privacy',
   skipIntro:'Skip intro',introNext:'Next',introStart:'Start the assessment',
   introNote:'Free · about 7 minutes · no sign-up',
   introStats:[['50','careers mapped'],['8','questions'],['7 min','free, no account']],
@@ -1777,10 +1785,11 @@ function restart(){clearResultParam();state=freshState();roadmapState={status:nu
 function footerHTML(){
   return`<div class="foot-in">
     <button type="button" class="fdot" id="fdot" tabindex="-1" aria-hidden="true"></button>
-    <span>${tt('toolBy')} <strong>Mohamad AL HAJJ</strong>, ${tt('title')}</span>
+    <div class="li-cta"><a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener"><span class="li-in" aria-hidden="true">in</span><span>${tt('liCta')}<small>${tt('liSub')}</small></span></a></div>
+    <span>${tt('toolBy')} <a class="fname" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, ${tt('title')}</span>
     <span aria-hidden="true">·</span><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" target="_blank" rel="noopener">Academia to Industry</a>
-    <span aria-hidden="true">·</span><a href="https://www.linkedin.com/newsletters/la-valorisation-7425136874228314112/" target="_blank" rel="noopener">La Valorisation</a>
-    <span aria-hidden="true">·</span><a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">CVLab</a>
+    <span aria-hidden="true">·</span><a href="https://lavalorisation.com/" target="_blank" rel="noopener">La Valorisation</a>
+    <span aria-hidden="true">·</span><a href="https://lavalorisation.com/cvlab" target="_blank" rel="noopener">CVLab</a>
     <span aria-hidden="true">·</span><a href="/privacy.html">${tt('privacy')}</a>
   </div>`;}
 function renderChrome(){
