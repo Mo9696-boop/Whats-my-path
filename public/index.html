@@ -1,5 +1,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="A free career assessment for researchers. 8 honest questions. A full written analysis of where you actually fit. 80+ career paths mapped by Mohamad AL HAJJ PhD.">
 <meta property="og:title" content="What's my path? - Career assessment for researchers">
 <meta property="og:description" content="Most researchers know 3 career options. I mapped 80+. Take 7 minutes and find out where you actually fit.">
@@ -472,7 +473,7 @@ function answers(){return{location:LOC_CODES[state.location]||state.country,edu:
 
 async function submitResult(){
   const ft=state.freeText.trim();
-  const r=await api('POST','/api/submissions',{quiz:'diagnostic',lang:LANG,answers:answers(),...(ft?{free_text:ft}:{})});
+  const r=await api('POST','/api/submissions',{quiz:'diagnostic',lang:LANG,answers:answers(),...(ft?{free_text:ft}:{})},30000);
   return r.status===201&&r.data&&r.data.result&&typeof r.data.public_token==='string'?r.data:null;
 }
 
@@ -771,7 +772,7 @@ function freeTextHTML(){return`<div class="step${state.dir<0?' back':''}">
   <p class="ss">A short description helps us write a more personal analysis. You can skip this step.</p>
   <textarea id="free-text" maxlength="600" rows="4" placeholder="For example: I study how soil microbes respond to drought, using field sampling and sequencing." style="width:100%;background:rgba(255,255,255,.04);border:1px solid var(--b1);border-radius:12px;padding:14px 16px;color:var(--color-text-primary);font-size:15px;font-family:'DM Sans',sans-serif;line-height:1.6;resize:vertical;outline:none"></textarea>
   <div style="display:flex;justify-content:space-between;gap:16px;margin-top:.5rem;align-items:flex-start">
-    <p id="ai-notice" style="font-size:12px;color:var(--color-text-secondary);line-height:1.55;max-width:520px">If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis. Leave out names and confidential details.</p>
+    <p id="ai-notice" style="font-size:12px;color:var(--color-text-secondary);line-height:1.55;max-width:520px">If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis. Google may use this text to improve its products. Leave out names and confidential details. <span lang="fr">Si vous écrivez quelque chose ici, le texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse. Google peut utiliser ce texte pour améliorer ses produits. Évitez les noms et les détails confidentiels.</span> <a href="/privacy.html" target="_blank" rel="noopener" style="color:inherit">Privacy / Confidentialité</a></p>
     <span id="free-count" style="font-size:12px;color:var(--color-text-secondary);font-weight:600;flex-shrink:0">${state.freeText.length} / 600</span>
   </div>
   <div class="btnrow"><button class="btn" id="bck">${svgB} Back</button><div style="display:flex;gap:8px"><button class="btn" id="skip-btn">Skip</button><button class="btn btn-p" id="nxt">Build my career map ${svgA}</button></div></div>
@@ -854,7 +855,9 @@ async function startLoading(){
 }
 
 // ── PRIVATE LINK (?r=<public_token>) ─────────────────────
+function isResultToken(s){return typeof s==='string'&&/^[A-Za-z0-9_-]{43}$/.test(s);} // same shape as src/server/tokens.ts
 async function openResult(tok){
+  if(!isResultToken(tok)){state.view='missing';render();return;} // never fetch a malformed ?r= value
   state.view='fetching';render();
   const[r]=await Promise.all([api('GET',`/api/results/${encodeURIComponent(tok)}`),loadContent()]);
   if(r.status===200&&r.data&&r.data.result){

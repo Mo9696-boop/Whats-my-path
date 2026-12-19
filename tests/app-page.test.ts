@@ -99,3 +99,49 @@ describe('fallback rendering is the legacy engine', () => {
     expect(page).not.toMatch(/window\.storage|script\.google\.com/);
   });
 });
+
+describe('hardening (Task 18)', () => {
+  const html = readFileSync('public/index.html', 'utf8');
+  const isResultToken = (v: unknown): boolean => {
+    const c = vm.createContext({});
+    vm.runInContext(fnSource(page, 'isResultToken'), c);
+    return vm.runInContext('isResultToken', c)(v);
+  };
+
+  it('accepts only the 43-char server token shape for ?r=', () => {
+    expect(isResultToken('A'.repeat(43))).toBe(true);
+    expect(isResultToken('a-_Z09'.repeat(7) + 'a')).toBe(true);
+    expect(isResultToken('A'.repeat(42))).toBe(false);
+    expect(isResultToken('A'.repeat(44))).toBe(false);
+    expect(isResultToken('../' + 'A'.repeat(40))).toBe(false);
+    expect(isResultToken('A'.repeat(42) + '\n')).toBe(false);
+    expect(isResultToken(null)).toBe(false);
+  });
+
+  it('checks the token before fetching and shows the "no longer exists" view when invalid', () => {
+    const open = fnSource(page, 'openResult');
+    expect(open.indexOf('isResultToken(tok)')).toBeGreaterThan(-1);
+    expect(open.indexOf('isResultToken(tok)')).toBeLessThan(open.indexOf("api('GET'"));
+    expect(open).toContain("state.view='missing'");
+  });
+
+  it('sets an explicit Referrer-Policy on both pages and in _headers', () => {
+    const meta = '<meta name="referrer" content="strict-origin-when-cross-origin">';
+    expect(html).toContain(meta);
+    expect(readFileSync('public/privacy.html', 'utf8')).toContain(meta);
+    const headers = readFileSync('public/_headers', 'utf8');
+    expect(headers).toMatch(/^\/\*\s*$/m);
+    expect(headers).toContain('Referrer-Policy: strict-origin-when-cross-origin');
+    expect(headers).toContain('X-Content-Type-Options: nosniff');
+  });
+
+  it('gives the save request 30 s', () => {
+    expect(html).toMatch(/api\('POST','\/api\/submissions',\{[^\n]*\},30000\)/);
+  });
+
+  it('shows the conservative AI notice (Google may use the text) on the free-text step', () => {
+    const step = fnSource(page, 'freeTextHTML');
+    expect(step).toContain('improve its products');
+    expect(step).toContain("/privacy.html");
+  });
+});
