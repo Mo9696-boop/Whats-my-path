@@ -31,6 +31,13 @@ const esc = (v: unknown): string => vm.runInContext('esc', ctx)(v);
 const rich = (v: unknown): string => vm.runInContext('rich', ctx)(v);
 const roadmapHTML = (s: RoadmapSection[]): string => vm.runInContext('buildRoadmapHTML', ctx)(s);
 
+/** The UI string table ({ fr, en }) of the page, evaluated on its own. */
+const uiSrc = page.slice(page.indexOf('const UI={'), page.indexOf('\n}};', page.indexOf('const UI={')) + 3);
+const ui = vm.runInContext(`(${uiSrc.slice('const UI='.length)})`, vm.createContext({}));
+/** Source text of one language of the UI table. */
+const uiPart = (lang: 'fr' | 'en'): string =>
+  lang === 'fr' ? uiSrc.slice(uiSrc.indexOf('\nfr:{'), uiSrc.indexOf('\nen:{')) : uiSrc.slice(uiSrc.indexOf('\nen:{'));
+
 const answerSets = JSON.parse(readFileSync('tests/fixtures/answer-sets.json', 'utf8')) as Record<string, unknown>[];
 
 function snapshotFor(set: Record<string, unknown>) {
@@ -151,7 +158,9 @@ describe('hardening (Task 18)', () => {
     const block = (path: string) => headers.split(/\n\s*\n/).find((b) => b.startsWith(path + '\n')) ?? '';
     expect(block('/*')).toContain('X-Frame-Options: DENY');
     expect(block('/*')).toContain("Content-Security-Policy: frame-ancestors 'none'");
-    expect(block('/fonts/*')).toContain('Cache-Control: public, max-age=31536000, immutable');
+    expect(block('/fonts/*.woff2')).toContain('Cache-Control: public, max-age=31536000, immutable');
+    // the stylesheet itself is not immutable: it is versioned with ?v= in the pages instead
+    expect(block('/fonts/*')).toBe('');
   });
 
   it('sets an explicit Referrer-Policy on both pages and in _headers', () => {
@@ -168,7 +177,7 @@ describe('hardening (Task 18)', () => {
     for (const f of ['public/index.html', 'public/privacy.html']) {
       const t = readFileSync(f, 'utf8');
       expect(t, f).not.toMatch(/googleapis|gstatic/);
-      expect(t, f).toContain('/fonts/fonts.css');
+      expect(t, f).toContain('/fonts/fonts.css?v=2');
     }
     expect(readFileSync('public/fonts/fonts.css', 'utf8')).not.toMatch(/https?:/);
   });
@@ -177,9 +186,76 @@ describe('hardening (Task 18)', () => {
     expect(html).toMatch(/api\('POST','\/api\/submissions',\{[^\n]*\},30000\)/);
   });
 
-  it('shows the conservative AI notice (Google may use the text) on the free-text step', () => {
+  it('shows the conservative AI notice (Google may use the text), in both languages, on the free-text step', () => {
     const step = fnSource(page, 'freeTextHTML');
-    expect(step).toContain('improve its products');
-    expect(step).toContain("/privacy.html");
+    expect(step).toContain("tt('aiNotice')");
+    expect(step).toContain('/privacy.html');
+    expect(ui.en.aiNotice).toContain('improve its products');
+    expect(ui.fr.aiNotice).toContain('améliorer ses produits');
+  });
+});
+
+describe('language and copy (French by default, FR/EN switch)', () => {
+  it('defaults to French; only a stored "en" switches to English', () => {
+    const run = (stored: string | null, throws = false) => {
+      const c = vm.createContext({
+        localStorage: { getItem: (k: string) => { if (throws) throw new Error('blocked'); return k === 'lang' ? stored : null; } },
+      });
+      vm.runInContext(fnSource(page, 'initialLang'), c);
+      return vm.runInContext('initialLang', c)();
+    };
+    expect(run(null)).toBe('fr');
+    expect(run('fr')).toBe('fr');
+    expect(run('en')).toBe('en');
+    expect(run('de')).toBe('fr');
+    expect(run('en', true)).toBe('fr');
+    expect(page).toMatch(/^let LANG=initialLang\(\);$/m);
+    expect(readFileSync('public/index.html', 'utf8')).toMatch(/^<html lang="fr">$/m);
+  });
+
+  it('persists the language only: localStorage key "lang", no other storage, no cookies', () => {
+    const sets = [...page.matchAll(/localStorage\.setItem\(([^,]+),/g)].map((m) => m[1]);
+    const gets = [...page.matchAll(/localStorage\.getItem\(([^)]+)\)/g)].map((m) => m[1]);
+    expect(sets).toEqual(["'lang'"]);
+    expect(gets).toEqual(["'lang'"]);
+    expect(page.replace(/^\s*\/\/.*$/gm, '')).not.toMatch(/sessionStorage|document\.cookie|localStorage\.(removeItem|clear|key)|localStorage\[/);
+    // the switch stores the language and re-renders; nothing token-related goes near storage
+    const setLang = fnSource(page, 'setLang');
+    expect(setLang).toContain("localStorage.setItem('lang',l)");
+    expect(setLang).not.toMatch(/token/i);
+  });
+
+  it('sends the current language to the API (content, submissions, emails, analysis, stats)', () => {
+    expect(page).toContain('/api/content/diagnostic?lang=${l}');
+    expect(page).toMatch(/api\('POST','\/api\/submissions',\{quiz:'diagnostic',lang:LANG,/);
+    expect(fnSource(page, 'submitEmail')).toContain('consent_text:t(\'consent\'),lang:LANG');
+    expect(fnSource(page, 'writeAnalysis')).toContain('/analysis?lang=${LANG}');
+    expect(fnSource(page, 'loadAllStats')).toContain('&lang=${LANG}');
+  });
+
+  it('has the same UI keys in both languages', () => {
+    expect(Object.keys(ui.fr).sort()).toEqual(Object.keys(ui.en).sort());
+    expect(Object.keys(ui.fr.intro).sort()).toEqual(Object.keys(ui.en.intro).sort());
+  });
+
+  it('speaks in the first person singular: no author "nous" / "we" in the UI strings', () => {
+    expect(uiPart('fr')).not.toMatch(/\b(nous|nos|notre|nôtre|nôtres)\b/i);
+    expect(uiPart('en')).not.toMatch(/\b(we|our|ours|us)\b|\blet'?s\b/i);
+    expect(ui.fr.intro.no2.text).toContain("J'en ai cartographié");
+    expect(ui.en.intro.no2.text).toContain('I mapped');
+  });
+
+  it('says 50 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
+    for (const f of ['public/index.html', 'public/privacy.html']) {
+      const t = readFileSync(f, 'utf8');
+      expect(t, f).not.toContain('80+');
+      expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
+    }
+    expect(uiPart('fr')).toContain('cinquante');
+    expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://apres-these.pages.dev/">');
+  });
+
+  it('writes French without the point médian', () => {
+    expect(uiPart('fr')).not.toContain('·e');
   });
 });
