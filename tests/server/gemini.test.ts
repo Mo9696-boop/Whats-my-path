@@ -195,7 +195,7 @@ describe('Gemini adapter', () => {
     expect(err.message).toMatch(/timeout/);
   });
 
-  it('defaults to a 20 s timeout', async () => {
+  it('defaults to a 50 s timeout', async () => {
     vi.useFakeTimers();
     try {
       let aborted = false;
@@ -209,7 +209,7 @@ describe('Gemini adapter', () => {
           }),
       );
       const p = makeGeminiProvider(KEY, MODEL).generate(input).catch((e: Error) => e);
-      await vi.advanceTimersByTimeAsync(19_999);
+      await vi.advanceTimersByTimeAsync(49_999);
       expect(aborted).toBe(false);
       await vi.advanceTimersByTimeAsync(1);
       expect(aborted).toBe(true);
