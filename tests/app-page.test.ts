@@ -245,13 +245,15 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(ui.en.intro.no2.text).toContain('I mapped');
   });
 
-  it('says 50 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
+  it('says 80 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
     for (const f of ['public/index.html', 'public/privacy.html']) {
       const t = readFileSync(f, 'utf8');
       expect(t, f).not.toContain('80+');
       expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
     }
-    expect(uiPart('fr')).toContain('cinquante');
+    expect(uiPart('fr')).toContain('quatre-vingts');
+    expect(uiPart('fr')).not.toContain('cinquante');
+    expect(uiPart('en')).toContain('I mapped [[80]].');
     expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://apres-these.pages.dev/">');
   });
 

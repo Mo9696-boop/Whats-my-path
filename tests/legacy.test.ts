@@ -26,6 +26,8 @@ const PROFILE_IDS = [
 ];
 
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T;
+// careers.json starts with the 50 careers of the legacy engine; later additions come after them.
+const LEGACY_CAREER_COUNT = 50;
 const answerSets = readJson<AnswerSet[]>('tests/fixtures/answer-sets.json');
 
 describe('legacy harness', () => {
@@ -38,8 +40,24 @@ describe('legacy harness', () => {
   });
 
   it('exposes the legacy content arrays', () => {
+    // The legacy in-browser fallback keeps the original 50 careers; careers.json has grown to 80
+    // (the 30 additions are appended after the original 50, checked in the next test).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
+  });
+
+  it('the first 50 careers are the legacy JOBS list, unchanged and in order', () => {
+    // Parity with the legacy engine is scoped to the original 50: the 30 careers added later
+    // are appended after them and have no legacy counterpart.
+    type C = { id: string; sector: string; categories: string[]; goals: string[]; min_stage: number; title: { en: string }; description: { en: string } };
+    const careers = readJson<C[]>('content/seed/careers.json').slice(0, LEGACY_CAREER_COUNT);
+    type Job = { t: string; s: string; c: string[]; g: string[]; e: number; d: string };
+    const jobs = JSON.parse(legacy.run('null', 'JSON.stringify(JOBS)') as string) as Job[];
+    const slug = (s: string) =>
+      s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    expect(careers.map((c) => [c.id, c.sector, c.categories, c.goals, c.min_stage, c.title.en, c.description.en])).toEqual(
+      jobs.map((j) => [slug(j.t), j.s, j.c, j.g, j.e, j.t, j.d]),
+    );
   });
 
   it('picks one of the 8 profile types for every answer set', () => {
@@ -85,10 +103,10 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has 50 careers with unique slug ids', () => {
+  it('careers.json has 80 careers with unique slug ids', () => {
     const careers = readJson<{ id: string; title: { en: string } }[]>('content/seed/careers.json');
-    expect(careers).toHaveLength(50);
-    expect(new Set(careers.map((c) => c.id)).size).toBe(50);
+    expect(careers).toHaveLength(80);
+    expect(new Set(careers.map((c) => c.id)).size).toBe(80);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
 
