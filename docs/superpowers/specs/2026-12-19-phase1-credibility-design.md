@@ -28,7 +28,7 @@ Free, no account, no paid funnel or coaching, zero running cost, one maintainer.
 1. **Results order:** profile → top 5 → « Vos 3 prochaines actions » → analysis → 10 other paths → roadmap → email/share → private link and delete in a small box at the bottom.
 2. **Community stats** hidden until at least 200 submissions in the shown group.
 3. **Consistency:** the question count shown everywhere matches the real flow (count the optional free text as optional); the free-text privacy note names Google (Gemini) and, as backup, Cloudflare (Workers AI), matching privacy.html; the EN switch shows profile name/description and career titles/descriptions in English (content already exists in the seeds); the Q6 help text matches what is on screen; tap targets ≥ 44 px in the footer and the language switch.
-4. **Méthode et auteur page** (`/methode`, FR/EN): who I am (docteur en oncologie, my own transition, in first person), how the result is computed in plain words, what it is not (not a validated psychometric test), sources policy, last update date. Linked from footer and results.
+4. **Méthode et auteur page** (`/methode`, FR/EN): who I am (docteur en oncologie, in first person; owner removed any mention of his own transition), how the result is computed in plain words, what it is not (not a validated psychometric test), sources policy, last update date. Linked from footer and results.
 5. **Visibility:** real `robots.txt` and `sitemap.xml` (home, methode, privacy); unknown paths return a real 404 page instead of the SPA; a global `og:image` (1200×630 PNG, the prism logo and the site promise) and `twitter:card` `summary_large_image`; the LinkedIn share button shares the site URL with a proper preview.
 
 ## Out of scope for phase 1
