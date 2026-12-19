@@ -71,9 +71,9 @@ Why the keep-alive worker matters: Supabase pauses free projects after about a w
 5. Open `/privacy.html` and confirm your name and contact email are shown.
 6. After this first real use, check the API's CPU time: Cloudflare dashboard > Workers & Pages > `apres-these` > **Functions** (metrics / CPU time). The free plan allows **10 ms of CPU per request**; a cold start was measured at about 14 ms in testing, so an occasional request over the limit can happen. If many requests fail with CPU-limit errors, tell the developer.
 
-## 5. Switch the old GitHub Pages site off
+## 5. The old GitHub Pages address
 
-Only after step 4 passes: GitHub repository **Settings > Pages > Source: None**.
+The old address (`mo9696-boop.github.io/Whats-my-path/`) now serves only `index.html` at the repository root, which redirects visitors to `https://apres-these.pages.dev/`, so old shared links keep working. If you ever move to your own domain, change the address in that file. To switch the old address off entirely instead: GitHub repository **Settings > Pages > Source: None**.
 
 ## 6. Where to see your data
 
