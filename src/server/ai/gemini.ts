@@ -3,6 +3,7 @@ import type { AnalysisSections } from '../../engine/types';
 import type { AiInput, AiProvider } from './provider';
 import { buildPrompt } from './prompt';
 
+const RETRY_PAUSE_MS = 1_500;
 export const GEMINI_TIMEOUT_MS = 50_000; // newer flash models think longer; + Mistral 25s stays under the 90s client wait and the 2-min claim TTL
 const SECTION_MAX = 2000;
 
@@ -93,19 +94,24 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
         },
       });
 
+      // One overall deadline; a transient 500/503 (model overloaded) is retried once after a short pause.
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
-      let status: number;
-      let raw: string;
+      let status = 0;
+      let raw = '';
       try {
-        const res = await fetch(url, {
-          method: 'POST',
-          headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-          body,
-          signal: controller.signal,
-        });
-        status = res.status;
-        raw = await res.text();
+        for (let attempt = 0; attempt < 2; attempt++) {
+          if (attempt > 0) await new Promise((r) => setTimeout(r, RETRY_PAUSE_MS));
+          const res = await fetch(url, {
+            method: 'POST',
+            headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+            body,
+            signal: controller.signal,
+          });
+          status = res.status;
+          raw = await res.text();
+          if (status !== 500 && status !== 503) break;
+        }
       } catch {
         return fail(controller.signal.aborted ? 'timeout' : 'request failed');
       } finally {

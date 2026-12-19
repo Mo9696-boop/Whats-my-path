@@ -261,3 +261,22 @@ describe('buildPrompt', () => {
     expect(user).toContain('Industry, R&D');
   });
 });
+
+describe('Gemini transient errors', () => {
+  it('retries once on 503 and succeeds', async () => {
+    const ok = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ opening: 'a', strengths: 'b', careerFit: 'c', challenge: 'd', nextSteps: ['e'] }) }] }, finishReason: 'STOP' }], usageMetadata: { promptTokenCount: 1, candidatesTokenCount: 2 } });
+    const f = vi.fn().mockResolvedValueOnce(new Response('busy', { status: 503 })).mockResolvedValueOnce(new Response(ok));
+    vi.stubGlobal('fetch', f);
+    const r = await makeGeminiProvider('k', 'gemini-flash-latest').generate(input);
+    expect(f).toHaveBeenCalledTimes(2);
+    expect(r.sections.opening).toBe('a');
+    vi.unstubAllGlobals();
+  });
+  it('does not retry a 429 quota error', async () => {
+    const f = vi.fn().mockResolvedValue(new Response('quota', { status: 429 }));
+    vi.stubGlobal('fetch', f);
+    await expect(makeGeminiProvider('k', 'm').generate(input)).rejects.toThrow('gemini: http 429');
+    expect(f).toHaveBeenCalledTimes(1);
+    vi.unstubAllGlobals();
+  });
+});
