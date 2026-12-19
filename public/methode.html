@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Méthode et auteur · L'Après-Thèse</title>
+<meta name="description" content="Qui a conçu L'Après-Thèse, comment le diagnostic classe les métiers, ce qu'il n'est pas, et d'où viennent les informations.">
+<meta property="og:title" content="Méthode et auteur · L'Après-Thèse">
+<meta property="og:description" content="Comment le diagnostic de carrière gratuit pour les chercheurs calcule votre résultat, et par qui il a été conçu.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/methode">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/methode">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:1.25rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="back" href="/">&larr; L'Après-Thèse</a>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<h1>Méthode et auteur</h1>
+<p>Cette page explique qui a conçu L'Après-Thèse, comment votre résultat est calculé, ce qu'il ne faut pas lui demander, et d'où viennent les informations.</p>
+
+<h2>Qui je suis</h2>
+<p>Je m'appelle <strong>Mohamad AL HAJJ</strong>, je suis docteur en oncologie. Après ma thèse, j'ai moi-même fait la transition hors du laboratoire. J'ai conçu et développé cet outil seul, pour celles et ceux qui se posent les mêmes questions que moi à l'époque. Il est gratuit, sans compte et sans publicité.</p>
+
+<h2>Comment votre résultat est calculé</h2>
+<p>Le calcul est simple et déterministe : les mêmes réponses donnent toujours le même résultat. Aucune IA n'intervient dans le classement des métiers. Pour chacun des quatre-vingts métiers du catalogue, j'additionne des points :</p>
+<ul>
+<li><strong>Ce qui vous donne de l'énergie</strong> (3 choix au plus) : c'est le poids le plus lourd. Plus vos choix recoupent les activités principales d'un métier, plus il monte. Le calcul ne favorise pas les métiers qui n'ont qu'une seule activité.</li>
+<li><strong>Votre domaine de recherche</strong> : chaque métier indique les disciplines d'où l'on y accède habituellement, ou qu'il est ouvert à toutes. Un métier qui correspond à votre domaine gagne des points ; un métier propre à d'autres disciplines en perd beaucoup. Si vous avez choisi « Autre / interdisciplinaire », aucun métier n'est pénalisé.</li>
+<li><strong>Vos directions</strong> (3 choix au plus) : un métier qui correspond à l'une des directions qui vous intéressent reçoit un bonus net.</li>
+<li><strong>Votre étape</strong> (master, doctorat, docteur, postdoc) : un métier qui demande plus d'expérience que vous n'en avez perd quelques points, sans être exclu.</li>
+<li><strong>Vos valeurs</strong> (3 choix au plus) : elles ajoutent un petit bonus aux secteurs qui y répondent le mieux, par exemple la recherche publique pour la liberté intellectuelle.</li>
+</ul>
+<p>Les métiers sont ensuite classés. Je vous montre les 5 premiers, puis jusqu'à 10 autres pistes. Plutôt qu'un pourcentage, qui donnerait une fausse impression de précision, chaque métier reçoit un niveau : « Très bon choix », « Bon choix » ou « À explorer ». En cas d'égalité, le métier qui correspond à vos directions passe devant, puis celui qui répond à vos valeurs.</p>
+<p>Votre <strong>type de profil</strong> vient de ce qui vous donne de l'énergie, de vos valeurs, de votre façon de travailler et de votre rapport au risque. Votre <strong>échéance</strong> (fin de thèse ou de contrat) fixe le rythme du plan sur 90 jours : exploration, préparation ou recherche active. Votre <strong>pays</strong> sert à proposer des ressources françaises quand vous êtes en France.</p>
+<p>Le texte libre, si vous le remplissez, ne change pas le classement. Il sert seulement, si vous le demandez, à rédiger une analyse personnelle par IA (voir la page <a href="/privacy">Confidentialité</a>).</p>
+
+<h2>Ce que cet outil n'est pas</h2>
+<ul>
+<li>Ce n'est <strong>pas un test psychométrique validé</strong>. Les questions et les pondérations viennent de mon expérience et de ma connaissance des métiers, pas d'une étude scientifique.</li>
+<li>Ce n'est ni un conseil d'orientation individuel, ni une promesse d'embauche. C'est une carte pour savoir où regarder en premier.</li>
+<li>« À explorer » ne veut pas dire « non » : c'est une piste qui demande plus de vérifications de votre part.</li>
+</ul>
+
+<h2>Sources et chiffres</h2>
+<ul>
+<li>Je m'appuie uniquement sur des sources publiques, en particulier les sites officiels des organismes cités (par exemple l'ABG, l'APEC, France Travail ou les organismes de recherche).</li>
+<li>Je ne publie aucun chiffre que je ne peux pas sourcer : pas de salaire, de taux d'embauche ni de statistique inventés. Quand une source manque, je décris le mécanisme sans chiffre.</li>
+<li>Les chiffres de la communauté, quand ils apparaissent, viennent des diagnostics faits sur ce site. Ils sont arrondis et ne s'affichent qu'au-delà de 200 réponses.</li>
+<li>Une erreur, un métier mal décrit ou une source à proposer ? <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Écrivez-moi sur LinkedIn</a>.</li>
+</ul>
+<a class="cta" href="/">Faire le diagnostic</a>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Method and author</h1>
+<p>This page explains who built L'Après-Thèse, how your result is computed, what not to expect from it, and where the information comes from.</p>
+
+<h2>Who I am</h2>
+<p>My name is <strong>Mohamad AL HAJJ</strong> and I hold a PhD in oncology. After my PhD, I made the move out of the lab myself. I designed and built this tool on my own, for people asking the questions I was asking back then. It is free, with no account and no ads.</p>
+
+<h2>How your result is computed</h2>
+<p>The calculation is simple and deterministic: the same answers always give the same result. No AI is involved in ranking the careers. For each of the 80 careers in the catalogue, I add up points:</p>
+<ul>
+<li><strong>What energizes you</strong> (3 choices at most): this weighs the most. The more your choices overlap with a career's main activities, the higher it ranks. The calculation does not favour careers that have a single activity.</li>
+<li><strong>Your research field</strong>: each career lists the disciplines people usually come from, or says it is open to all. A career that matches your field gains points; a career specific to other disciplines loses many. If you chose "Other / Interdisciplinary", no career is penalised.</li>
+<li><strong>Your directions</strong> (3 choices at most): a career that matches one of the directions you picked gets a clear bonus.</li>
+<li><strong>Your stage</strong> (Master's, PhD, PhD graduate, postdoc): a career that asks for more experience than you have loses a few points, without being excluded.</li>
+<li><strong>Your values</strong> (3 choices at most): they add a small bonus to the sectors that fit them best, for example public research for intellectual freedom.</li>
+</ul>
+<p>The careers are then ranked. I show you the top 5, then up to 10 more paths. Instead of a percentage, which would suggest a precision that is not there, each career gets a level: "Very good fit", "Good fit" or "Worth exploring". On a tie, the career that matches your directions comes first, then the one that fits your values.</p>
+<p>Your <strong>profile type</strong> comes from what energizes you, your values, how you work and how you relate to risk. Your <strong>timeline</strong> (end of your PhD or contract) sets the pace of the 90-day plan: exploration, preparation or active search. Your <strong>country</strong> is used to suggest French resources when you are in France.</p>
+<p>The free text, if you fill it in, does not change the ranking. It is only used, if you ask for it, to write a personal analysis with AI (see the <a href="/privacy">Privacy</a> page).</p>
+
+<h2>What this tool is not</h2>
+<ul>
+<li>It is <strong>not a validated psychometric test</strong>. The questions and weights come from my experience and my knowledge of these careers, not from a scientific study.</li>
+<li>It is neither individual career counselling nor a promise of a job. It is a map of where to look first.</li>
+<li>"Worth exploring" does not mean "no": it is a path that needs more checking on your side.</li>
+</ul>
+
+<h2>Sources and figures</h2>
+<ul>
+<li>I rely on public sources only, in particular the official websites of the organisations mentioned (for example ABG, APEC, France Travail or the research organisations).</li>
+<li>I publish no figure I cannot source: no invented salary, hiring rate or statistic. When a source is missing, I describe the mechanism without a figure.</li>
+<li>Community figures, when they appear, come from the assessments taken on this site. They are rounded and only shown above 200 answers.</li>
+<li>A mistake, a career described badly or a source to suggest? <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Message me on LinkedIn</a>.</li>
+</ul>
+<a class="cta" href="/">Take the assessment</a>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/privacy" id="privacy-link">Confidentialité</a>
+</footer>
+<script>
+// French by default; the choice is shared with the app (localStorage key 'lang'). Without JavaScript both languages show.
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    document.getElementById('fr').hidden=l!=='fr';document.getElementById('en').hidden=l!=='en';
+    document.title=l==='fr'?"Méthode et auteur · L'Après-Thèse":"Method and author · L'Après-Thèse";
+    document.getElementById('privacy-link').textContent=l==='fr'?'Confidentialité':'Privacy';
+    var bs=document.querySelectorAll('[data-lang]');for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-lang')===l));
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>
