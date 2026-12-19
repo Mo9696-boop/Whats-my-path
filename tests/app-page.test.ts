@@ -135,6 +135,15 @@ describe('hardening (Task 18)', () => {
     expect(headers).toContain('X-Content-Type-Options: nosniff');
   });
 
+  it('loads no resource from Google fonts (fonts are self-hosted)', () => {
+    for (const f of ['public/index.html', 'public/privacy.html']) {
+      const t = readFileSync(f, 'utf8');
+      expect(t, f).not.toMatch(/googleapis|gstatic/);
+      expect(t, f).toContain('/fonts/fonts.css');
+    }
+    expect(readFileSync('public/fonts/fonts.css', 'utf8')).not.toMatch(/https?:/);
+  });
+
   it('gives the save request 30 s', () => {
     expect(html).toMatch(/api\('POST','\/api\/submissions',\{[^\n]*\},30000\)/);
   });

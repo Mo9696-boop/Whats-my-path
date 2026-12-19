@@ -10,13 +10,19 @@ Keep these values private (never paste them in a chat, an email or a public file
 
 Open `public/privacy.html` and replace every placeholder with your real details: `[NOM DU RESPONSABLE]`, `[CONTACT NAME]`, `[ADRESSE DE CONTACT]`, `[CONTACT EMAIL]` (the French and English versions each have one of each; search the file for `[`). The page tells people to write to this address to erase their email, so it must be an address you read. Do not go live while a `[...]` is left. You may want a lawyer or your institution's data-protection officer to read the page: it is written in good faith but is not legal advice.
 
+## 0b. Get the code and install it
+
+1. On the repository page `github.com/Mo9696-boop/Whats-my-path`, click **Code > Download ZIP** and unzip it (or, if you know git, `git clone`). Open a terminal in that folder.
+2. Install Node.js (the **LTS** version) from nodejs.org if `node -v` shows nothing.
+3. Run `npm install` once in the folder. This also installs the Supabase and Cloudflare command-line tools used below (they are listed in `package.json`, so `npx supabase` and `npx wrangler` use those exact versions).
+
 ## 1. Supabase (the database)
 
 1. Go to supabase.com, sign up (no card), click **New project**.
 2. Pick a name, a database password (save it in your password manager), and the region **Europe: Frankfurt or Paris**. Choose the **Free** plan.
 3. When the project is ready: **Project Settings > API**. Copy the **Project URL** and the **service_role** key (click "Reveal"). The service role key is a secret.
-4. Link the project from your terminal: `npx supabase login`, then `npx supabase link` and choose your project.
-5. Create all the tables: `npx supabase db push`. This applies **all** migration files in `supabase/migrations/`, in order. Say yes when asked.
+4. Link the project from your terminal: `npx supabase login`, then `npx supabase link` and choose your project. It may ask for the database password from step 2.
+5. Create all the tables: `npx supabase db push`. This applies **all** migration files in `supabase/migrations/`, in order. Say yes when asked (it may ask for the database password again).
 6. Load the careers content (replace the two values; keep the quotes):
    - PowerShell: `$env:SUPABASE_URL="https://xxxx.supabase.co"; $env:SUPABASE_SERVICE_ROLE_KEY="..."; npx tsx scripts/seed.ts`
    - Git Bash: `SUPABASE_URL="https://xxxx.supabase.co" SUPABASE_SERVICE_ROLE_KEY="..." npx tsx scripts/seed.ts`
@@ -36,8 +42,8 @@ The site works without AI (it writes the analysis from templates). Do this step 
 ## 3. Cloudflare (hosting)
 
 1. Go to dash.cloudflare.com and sign up (no card needed for Pages and Workers free plans).
-2. **Workers & Pages > Create > Pages > Connect to Git.** Authorize GitHub and pick the repository `Mo9696-boop/Whats-my-path`.
-3. Build settings: framework **None**, build command **empty**, output directory **`public`**. Save and deploy. The branch to deploy is the one you have merged for production.
+2. **Workers & Pages > Create > Pages > Connect to Git.** Authorize GitHub and pick the repository `Mo9696-boop/Whats-my-path`. Name the project `apres-these` (it matches the `name` in `wrangler.toml`).
+3. Build settings: framework **None**, build command **`npm ci`**, output directory **`public`**. The build command is not empty on purpose: the site's API (in `functions/`) imports npm packages, and reports on Cloudflare's docs tracker and in community threads say that with an empty build command the install step can be skipped and the API then fails to build. Running `npm ci` guarantees the packages are installed either way. Save and deploy. The branch to deploy is the one you have merged for production.
 4. In the Pages project: **Settings > Variables and Secrets**. Add these as **Secrets** (names exactly as written):
    - `SUPABASE_URL`: the Project URL from step 1
    - `SUPABASE_SERVICE_ROLE_KEY`: the service_role key from step 1
@@ -48,7 +54,7 @@ The site works without AI (it writes the analysis from templates). Do this step 
    - `AI_API_KEY`: the Google key from step 2
 
    Leave `DEV` unset: it is only for local development. If you skip AI, you can leave the four `AI_*` secrets out. Redeploy after changing secrets (Deployments > Retry, or push a commit).
-5. Deploy the daily keep-alive worker: `npx wrangler login`, then `npx wrangler deploy -c workers/keepalive/wrangler.toml`, then set its two secrets: `npx wrangler secret put SUPABASE_URL -c workers/keepalive/wrangler.toml` and `npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY -c workers/keepalive/wrangler.toml` (paste each value when asked).
+5. Deploy the daily keep-alive worker: `npx wrangler login`, then `npx wrangler deploy -c workers/keepalive/wrangler.toml`, (it may ask you to register a free `workers.dev` subdomain: accept), then set its two secrets: `npx wrangler secret put SUPABASE_URL -c workers/keepalive/wrangler.toml` and `npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY -c workers/keepalive/wrangler.toml` (paste each value when asked).
 
 Why the keep-alive worker matters: Supabase pauses free projects after about a week without activity. This worker pings the database every day so it never pauses, deletes anti-abuse rows older than 24 hours, and anonymises free text older than 24 months. If it fails, Cloudflare shows the run as failed (Workers & Pages > the worker > Logs).
 
@@ -56,8 +62,8 @@ Why the keep-alive worker matters: Supabase pauses free projects after about a w
 
 1. Open `https://<project>.pages.dev` (the address Cloudflare shows).
 2. Complete the quiz and reach the results.
-3. Open the private link in a new tab: your result appears.
-4. Click **Delete my result**, then reload the private link: it must say the result no longer exists.
+3. Copy the private link and open it in a new tab: your result appears. (The **Delete my result** button does not show there.)
+4. Go back to the first tab (the results screen) and click **Delete my result**, then reload the private-link tab: it should say the result no longer exists.
 5. Open `/privacy.html` and confirm no `[...]` placeholder is left.
 
 ## 5. Switch the old GitHub Pages site off
@@ -68,7 +74,8 @@ Only after step 4 passes: GitHub repository **Settings > Pages > Source: None**.
 
 - Supabase dashboard > **Table editor**: `submissions` (results), `email_signups` (emails), `ai_usage` (AI calls).
 - To export emails: Table editor > `email_signups` > **Export > CSV**. Only contact people who have consented and have not unsubscribed (`unsubscribed_at` is empty).
-- To erase someone's email on request: delete their row in `email_signups`. To delete a result someone could not delete themselves, delete its row in `submissions` (the linked email and AI usage rows go with it).
+- To erase someone's email on request: delete their row in `email_signups`.
+- To delete a result on request: ask the person for their private link (it ends with `?r=` followed by a code). In the Table editor open `submissions`, filter the `public_token` column by that code, and delete the row. The linked email and AI usage rows are deleted with it.
 
 ## 7. Free-tier limits to watch
 
