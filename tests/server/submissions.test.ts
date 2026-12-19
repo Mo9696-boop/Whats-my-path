@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { submit, getResult, deleteResult } from '../../src/server/handlers/submissions';
 import { pickProfileType } from '../../src/engine/profile';
@@ -8,6 +8,9 @@ import { DbError, INVALID_JSON_BODY, UNTRANSLATABLE_CHARACTER } from '../../src/
 import type { Answers, AnalysisSections } from '../../src/engine/types';
 import type { Deps } from '../../src/server/handlers/deps';
 import { loadSeedContent } from '../helpers/content';
+import { resetMemos } from '../../src/server/memo';
+import { makeDeps as makeRealDeps } from '../../src/server/make-deps';
+import type { AiProvider } from '../../src/server/ai/provider';
 
 const sets: Record<string, unknown>[] = JSON.parse(
   readFileSync(new URL('../fixtures/answer-sets.json', import.meta.url), 'utf8'),
@@ -15,10 +18,19 @@ const sets: Record<string, unknown>[] = JSON.parse(
 const { id: _id, ...valid } = sets[0];
 const answers = valid as unknown as Answers;
 
+// a configured provider; submissions never call it, only its presence matters (ai_available)
+const stubAi: AiProvider = {
+  name: 'stub',
+  model: 'stub-model',
+  generate: async () => {
+    throw new Error('not called');
+  },
+};
+
 function makeDeps(aiEnabled = 'false'): Deps & { db: MemoryDb } {
   return {
     db: memoryDb(loadSeedContent()),
-    ai: null,
+    ai: aiEnabled === 'true' ? stubAi : null,
     env: { RATE_LIMIT_SALT: 'test-salt', AI_ENABLED: aiEnabled } as Deps['env'],
     now: () => new Date(),
   };
@@ -89,6 +101,23 @@ describe('POST /api/submissions', () => {
 
     const off = makeDeps('false');
     expect((await jbody(submit(post(goodBody({ free_text: 'hello' })), off))).ai_available).toBe(false);
+  });
+
+  it('ai_available follows the built provider: AI_ENABLED=true without AI_MODEL is false', async () => {
+    const base = {
+      SUPABASE_URL: 'http://127.0.0.1:1',
+      SUPABASE_SERVICE_ROLE_KEY: 'k',
+      RATE_LIMIT_SALT: 's',
+      AI_ENABLED: 'true',
+      AI_PROVIDER: 'gemini',
+      AI_API_KEY: 'key',
+    };
+    const noModel = { ...makeRealDeps(base), db: memoryDb(loadSeedContent()) };
+    expect(noModel.ai).toBeNull();
+    expect((await jbody(submit(post(goodBody({ free_text: 'hello' })), noModel))).ai_available).toBe(false);
+
+    const withModel = { ...makeRealDeps({ ...base, AI_MODEL: 'm' }), db: memoryDb(loadSeedContent()) };
+    expect((await jbody(submit(post(goodBody({ free_text: 'hello' })), withModel))).ai_available).toBe(true);
   });
 
   it('accepts free_text of exactly 600 characters, counted as code points like the database', async () => {
@@ -170,6 +199,7 @@ describe('POST /api/submissions', () => {
 
 describe('database failures', () => {
   const failing = (method: 'insertSubmission' | 'getSubmissionByPublicToken' | 'deleteSubmissionByDeleteToken' | 'loadContent') => {
+    resetMemos(); // content may already be memoized by an earlier call in the same test
     const deps = makeDeps();
     (deps.db as unknown as Record<string, unknown>)[method] = async () => {
       throw new DbError('db.secret: connection to 10.0.0.1 refused', '08006');
@@ -189,6 +219,32 @@ describe('database failures', () => {
     await expect500(await submit(post(goodBody()), failing('loadContent')));
     await expect500(await getResult(get('/'), failing('getSubmissionByPublicToken'), { token: newToken() }));
     await expect500(await deleteResult(postDel('/'), failing('deleteSubmissionByDeleteToken'), { token: newToken() }));
+  });
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it('logs a fixed label and the db code only: never the message or input values', async () => {
+    const spy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    await submit(post(goodBody({ free_text: 'my private words' })), failing('insertSubmission'));
+    await getResult(get('/'), failing('getSubmissionByPublicToken'), { token: newToken() });
+    await deleteResult(postDel('/'), failing('deleteSubmissionByDeleteToken'), { token: newToken() });
+    expect(spy).toHaveBeenCalledTimes(3);
+    const logged = JSON.stringify(spy.mock.calls);
+    for (const label of ['submissions.submit', 'submissions.get', 'submissions.delete']) expect(logged).toContain(label);
+    expect(logged).toContain('08006');
+    expect(logged).not.toContain('secret');
+    expect(logged).not.toContain('10.0.0.1');
+    expect(logged).not.toContain('my private words');
+  });
+
+  it('logs only the error name for a non-db error', async () => {
+    const spy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const deps = makeDeps();
+    deps.db.insertSubmission = async () => {
+      throw new TypeError('boom at user@example.org');
+    };
+    expect((await submit(post(goodBody()), deps)).status).toBe(500);
+    expect(spy.mock.calls).toEqual([['[submissions.submit] failed:', 'TypeError']]);
   });
 });
 

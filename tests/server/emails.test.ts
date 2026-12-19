@@ -46,7 +46,7 @@ async function makeSubmission(deps: Deps) {
   const res = await submit(
     new Request('http://x/api/submissions', {
       method: 'POST',
-      headers: { 'CF-Connecting-IP': freshIp() },
+      headers: { 'content-type': 'application/json', 'CF-Connecting-IP': freshIp() },
       body: JSON.stringify({ quiz: 'diagnostic', answers: valid }),
     }),
     deps,

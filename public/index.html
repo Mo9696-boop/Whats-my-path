@@ -434,7 +434,8 @@ function safeColor(c,fb){return typeof c==='string'&&/^#[0-9a-fA-F]{3,8}$/.test(
 async function api(method,path,body,timeoutMs=20000){
   const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),timeoutMs);
   try{
-    const r=await fetch(path,{method,headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,signal:ctl.signal,credentials:'same-origin'});
+    // every POST is JSON, bodyless ones included: the server requires it (and a cross-site page cannot send it without preflight)
+    const r=await fetch(path,{method,headers:method!=='GET'?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,signal:ctl.signal,credentials:'same-origin'});
     let data=null;try{data=await r.json();}catch{}
     return{status:r.status,data};
   }catch{return{status:0,data:null};}

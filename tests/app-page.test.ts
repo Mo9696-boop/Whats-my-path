@@ -125,6 +125,35 @@ describe('hardening (Task 18)', () => {
     expect(open).toContain("state.view='missing'");
   });
 
+  it('api() sends Content-Type: application/json on every POST, bodyless ones included, and not on GET', async () => {
+    const calls: { method: string; headers: Record<string, string> }[] = [];
+    const vctx = vm.createContext({
+      AbortController,
+      setTimeout,
+      clearTimeout,
+      fetch: async (_p: string, init: { method: string; headers: Record<string, string> }) => {
+        calls.push({ method: init.method, headers: init.headers });
+        return { status: 200, json: async () => ({}) };
+      },
+    });
+    vm.runInContext(fnSource(page, 'api'), vctx);
+    const api = vm.runInContext('api', vctx);
+    await api('POST', '/api/delete/x');
+    await api('POST', '/api/results/x/analysis', undefined, 90000);
+    await api('POST', '/api/submissions', { a: 1 });
+    await api('GET', '/api/stats?dims=profile');
+    expect(calls.slice(0, 3).map((c) => c.headers['Content-Type'])).toEqual(['application/json', 'application/json', 'application/json']);
+    expect(calls[3].headers['Content-Type']).toBeUndefined();
+  });
+
+  it('forbids framing and caches the self-hosted fonts immutably in _headers', () => {
+    const headers = readFileSync('public/_headers', 'utf8');
+    const block = (path: string) => headers.split(/\n\s*\n/).find((b) => b.startsWith(path + '\n')) ?? '';
+    expect(block('/*')).toContain('X-Frame-Options: DENY');
+    expect(block('/*')).toContain("Content-Security-Policy: frame-ancestors 'none'");
+    expect(block('/fonts/*')).toContain('Cache-Control: public, max-age=31536000, immutable');
+  });
+
   it('sets an explicit Referrer-Policy on both pages and in _headers', () => {
     const meta = '<meta name="referrer" content="strict-origin-when-cross-origin">';
     expect(html).toContain(meta);

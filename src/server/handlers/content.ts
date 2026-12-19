@@ -1,7 +1,8 @@
 import type { Career, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
 import countries from '../../../content/countries.json';
-import { error, json, parseLang } from '../http';
+import { error, guarded, json, parseLang } from '../http';
+import { loadContentCached } from '../memo';
 import type { Deps } from './deps';
 
 export type Params = Record<string, string | string[] | undefined>;
@@ -26,10 +27,14 @@ const careerView = (c: Career, lang: Lang) => ({
 
 const notFound = (what: string) => error('not_found', `${what} not found`, 404);
 
-export async function content(req: Request, deps: Deps, params: Params): Promise<Response> {
+export function content(req: Request, deps: Deps, params: Params): Promise<Response> {
+  return guarded('content.quiz', () => contentInner(req, deps, params));
+}
+
+async function contentInner(req: Request, deps: Deps, params: Params): Promise<Response> {
   const quizId = paramId(params, 'quiz');
   if (!quizId) return notFound('quiz');
-  const c = await deps.db.loadContent(quizId);
+  const c = await loadContentCached(deps, quizId);
   if (!c) return notFound('quiz');
   const lang = parseLang(new URL(req.url));
 
@@ -79,10 +84,14 @@ export async function content(req: Request, deps: Deps, params: Params): Promise
   );
 }
 
-export async function careersList(req: Request, deps: Deps, _params: Params): Promise<Response> {
+export function careersList(req: Request, deps: Deps, params: Params): Promise<Response> {
+  return guarded('content.careers', () => careersListInner(req, deps, params));
+}
+
+async function careersListInner(req: Request, deps: Deps, _params: Params): Promise<Response> {
   const lang = parseLang(new URL(req.url));
   // the public list is quiz-independent; the only quiz is the diagnostic
-  const c = await deps.db.loadContent('diagnostic');
+  const c = await loadContentCached(deps, 'diagnostic');
   if (!c) return error('unavailable', 'content unavailable', 503);
   const list = c.careers
     .filter((j) => j.published)
@@ -90,7 +99,11 @@ export async function careersList(req: Request, deps: Deps, _params: Params): Pr
   return json(list, 200, CACHE_SECONDS);
 }
 
-export async function careerById(req: Request, deps: Deps, params: Params): Promise<Response> {
+export function careerById(req: Request, deps: Deps, params: Params): Promise<Response> {
+  return guarded('content.career', () => careerByIdInner(req, deps, params));
+}
+
+async function careerByIdInner(req: Request, deps: Deps, params: Params): Promise<Response> {
   const id = paramId(params, 'id');
   if (!id) return notFound('career');
   const c = await deps.db.getCareer(id);

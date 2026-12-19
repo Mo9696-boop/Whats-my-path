@@ -97,6 +97,8 @@ describe('POST /api/results/:token/analysis', () => {
     expect(Array.isArray(input.answersLabels.goals)).toBe(true);
     expect(input.answersLabels.goals).not.toContain('academia'); // labels, not ids
     expect(input.answersLabels.location).toBe('France');
+    // 'cats' resolves from content.categories, not content.options
+    expect(input.answersLabels.cats).toEqual(['Hands-on at the bench', 'Designing smarter studies']);
     const serialized = JSON.stringify(input);
     expect(serialized).not.toContain(sub.public_token);
     expect(serialized).not.toContain(sub.delete_token);

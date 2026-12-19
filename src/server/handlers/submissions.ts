@@ -2,10 +2,11 @@ import type { Lang } from '../../engine/types';
 import { validateAnswers } from '../../engine/validate';
 import { buildResult } from '../../engine/result';
 import countries from '../../../content/countries.json';
-import { error, json, readJson } from '../http';
+import { error, forbiddenOrigin, guarded, json, readJson, unsupportedMediaType } from '../http';
 import { isTokenShaped, newToken } from '../tokens';
 import { isStorableText } from '../db';
 import { rateLimit } from '../ratelimit';
+import { loadContentCached } from '../memo';
 import type { Deps } from './deps';
 import type { Params } from './content';
 
@@ -17,15 +18,6 @@ const BODY_KEYS = new Set(['quiz', 'lang', 'answers', 'free_text']);
 const invalid = () => error('invalid_answers', 'submission is invalid', 400);
 const notFound = () => error('not_found', 'result not found', 404);
 
-/** Any thrown error (DbError included) becomes a generic JSON 500; its message is never sent to the client. */
-async function guarded(run: () => Promise<Response>): Promise<Response> {
-  try {
-    return await run();
-  } catch {
-    return error('internal', 'Something went wrong', 500);
-  }
-}
-
 const isPlainObject = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v);
 
@@ -34,13 +26,16 @@ function paramToken(params: Params): string | null {
   return typeof v === 'string' && isTokenShaped(v) ? v : null;
 }
 
-const aiEnabled = (deps: Deps) => deps.env.AI_ENABLED === 'true';
+// AI is available only when a provider was actually built (AI_ENABLED alone is not enough: key/model may be missing)
+const aiEnabled = (deps: Deps) => deps.ai !== null;
 
 export function submit(req: Request, deps: Deps): Promise<Response> {
-  return guarded(() => submitInner(req, deps));
+  return guarded('submissions.submit', () => submitInner(req, deps));
 }
 
 async function submitInner(req: Request, deps: Deps): Promise<Response> {
+  const refused = forbiddenOrigin(req) ?? unsupportedMediaType(req);
+  if (refused) return refused;
   // rate limit first: a 429 must not depend on whether the body is valid
   if (!(await rateLimit(deps, req, 'submit', SUBMIT_LIMIT_PER_HOUR))) {
     return error('rate_limited', 'too many submissions, try again later', 429);
@@ -66,7 +61,7 @@ async function submitInner(req: Request, deps: Deps): Promise<Response> {
     freeText = trimmed === '' ? null : trimmed;
   }
 
-  const content = await deps.db.loadContent(body.quiz);
+  const content = await loadContentCached(deps, body.quiz);
   if (!content) return error('unavailable', 'content unavailable', 503);
 
   const v = validateAnswers(body.answers, content, countries);
@@ -98,7 +93,7 @@ async function submitInner(req: Request, deps: Deps): Promise<Response> {
 }
 
 export function getResult(req: Request, deps: Deps, params: Params): Promise<Response> {
-  return guarded(() => getResultInner(req, deps, params));
+  return guarded('submissions.get', () => getResultInner(req, deps, params));
 }
 
 async function getResultInner(_req: Request, deps: Deps, params: Params): Promise<Response> {
@@ -116,10 +111,12 @@ async function getResultInner(_req: Request, deps: Deps, params: Params): Promis
 }
 
 export function deleteResult(req: Request, deps: Deps, params: Params): Promise<Response> {
-  return guarded(() => deleteResultInner(req, deps, params));
+  return guarded('submissions.delete', () => deleteResultInner(req, deps, params));
 }
 
-async function deleteResultInner(_req: Request, deps: Deps, params: Params): Promise<Response> {
+async function deleteResultInner(req: Request, deps: Deps, params: Params): Promise<Response> {
+  const refused = forbiddenOrigin(req);
+  if (refused) return refused;
   const token = paramToken(params);
   if (!token) return notFound();
   if (!(await deps.db.deleteSubmissionByDeleteToken(token))) return notFound();

@@ -1,9 +1,10 @@
 import type { AnalysisSections, Content, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
 import { DbError, FK_VIOLATION, type SubmissionRow } from '../db';
-import { error, json } from '../http';
+import { error, forbiddenOrigin, guarded, json } from '../http';
 import { isTokenShaped } from '../tokens';
 import { rateLimit } from '../ratelimit';
+import { loadContentCached } from '../memo';
 import { TOP_CAREERS } from '../ai/prompt';
 import type { AiInput } from '../ai/provider';
 import type { Deps } from './deps';
@@ -13,15 +14,6 @@ const AI_LIMIT_PER_HOUR = 3;
 
 const notFound = () => error('not_found', 'result not found', 404);
 const reply = (analysis_source: 'template' | 'ai', analysis: AnalysisSections) => json({ analysis_source, analysis });
-
-/** Any non-provider failure (a DbError) becomes a generic JSON 500; provider failures never reach here. */
-async function guarded(run: () => Promise<Response>): Promise<Response> {
-  try {
-    return await run();
-  } catch {
-    return error('internal', 'Something went wrong', 500);
-  }
-}
 
 function regionName(code: string, lang: Lang): string {
   try {
@@ -37,7 +29,12 @@ export function answersLabels(row: SubmissionRow, content: Content | null): Reco
   const questions = content?.quiz.questions ?? [];
   for (const [key, value] of Object.entries(row.answers)) {
     const q = questions.find((x) => x.id === key);
-    const opts = q?.optionsRef ? (content?.options[q.optionsRef] ?? []) : [];
+    // 'cats' lives in content.categories, every other set in content.options (as in engine/validate.ts)
+    const opts: { id: string; label: Content['categories'][number]['label'] }[] = !q?.optionsRef
+      ? []
+      : q.optionsRef === 'cats'
+        ? (content?.categories ?? [])
+        : (content?.options[q.optionsRef] ?? []);
     const label = (id: string) => {
       if (key === 'location') return regionName(id, row.lang);
       const o = opts.find((x) => x.id === id);
@@ -59,10 +56,13 @@ async function logUsage(deps: Deps, u: Parameters<Deps['db']['logAiUsage']>[0]):
 }
 
 export function generateAnalysis(req: Request, deps: Deps, params: Params): Promise<Response> {
-  return guarded(() => generateAnalysisInner(req, deps, params));
+  // any non-provider failure (a DbError) becomes a generic JSON 500; provider failures never reach the guard
+  return guarded('analysis.generate', () => generateAnalysisInner(req, deps, params));
 }
 
 async function generateAnalysisInner(req: Request, deps: Deps, params: Params): Promise<Response> {
+  const refused = forbiddenOrigin(req);
+  if (refused) return refused;
   const token = typeof params.token === 'string' && isTokenShaped(params.token) ? params.token : null;
   if (!token) return notFound();
   const row = await deps.db.getSubmissionByPublicToken(token);
@@ -78,7 +78,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
     lang: row.lang,
     profile: row.result_snapshot.profile,
     topCareers: row.result_snapshot.careers.slice(0, TOP_CAREERS),
-    answersLabels: answersLabels(row, await deps.db.loadContent(row.quiz_id)),
+    answersLabels: answersLabels(row, await loadContentCached(deps, row.quiz_id)),
     freeText: row.free_text,
   };
 

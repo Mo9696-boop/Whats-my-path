@@ -1,6 +1,6 @@
 import type { Lang } from '../../engine/types';
 import { DbError, FK_VIOLATION, isStorableText } from '../db';
-import { error, json, readJson } from '../http';
+import { error, forbiddenOrigin, guarded, json, readJson, unsupportedMediaType } from '../http';
 import { isTokenShaped, newToken } from '../tokens';
 import { rateLimit } from '../ratelimit';
 import type { Deps } from './deps';
@@ -17,15 +17,6 @@ const notFound = () => error('not_found', 'not found', 404);
 // New, duplicate and honeypot signups must be indistinguishable to the client.
 const accepted = () => json({ ok: true });
 
-/** Any thrown error (DbError included) becomes a generic JSON 500; its message is never sent to the client. */
-async function guarded(run: () => Promise<Response>): Promise<Response> {
-  try {
-    return await run();
-  } catch {
-    return error('internal', 'Something went wrong', 500);
-  }
-}
-
 const isPlainObject = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v);
 
@@ -35,10 +26,12 @@ function paramToken(params: Params): string | null {
 }
 
 export function signup(req: Request, deps: Deps): Promise<Response> {
-  return guarded(() => signupInner(req, deps));
+  return guarded('emails.signup', () => signupInner(req, deps));
 }
 
 async function signupInner(req: Request, deps: Deps): Promise<Response> {
+  const refused = forbiddenOrigin(req) ?? unsupportedMediaType(req);
+  if (refused) return refused;
   // rate limit first: a 429 must not depend on whether the body is valid
   if (!(await rateLimit(deps, req, 'email', EMAIL_LIMIT_PER_HOUR))) {
     return error('rate_limited', 'too many attempts, try again later', 429);
@@ -98,7 +91,7 @@ async function signupInner(req: Request, deps: Deps): Promise<Response> {
 }
 
 export function unsubscribe(req: Request, deps: Deps, params: Params): Promise<Response> {
-  return guarded(async () => {
+  return guarded('emails.unsubscribe', async () => {
     const token = paramToken(params);
     if (!token) return notFound();
     if (!(await deps.db.unsubscribe(token))) return notFound();
@@ -107,7 +100,9 @@ export function unsubscribe(req: Request, deps: Deps, params: Params): Promise<R
 }
 
 export function erase(req: Request, deps: Deps, params: Params): Promise<Response> {
-  return guarded(async () => {
+  return guarded('emails.erase', async () => {
+    const refused = forbiddenOrigin(req);
+    if (refused) return refused;
     const token = paramToken(params);
     if (!token) return notFound();
     if (!(await deps.db.eraseEmail(token))) return notFound();
