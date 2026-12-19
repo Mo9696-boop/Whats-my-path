@@ -119,6 +119,31 @@ describe.skipIf(!url)('database schema (local Supabase)', () => {
     });
   });
 
+  describe('explicit service_role grants (0003)', () => {
+    it('service_role has DML on every table, the ai_usage sequence and stats_counts; anon/authenticated have none', () => {
+      const tables = TABLES.map((t) => `'public.${t}'`).join(',');
+      const out = psql(`
+        select
+          bool_and(has_table_privilege('service_role', t, 'select,insert,update,delete')
+               and has_table_privilege('service_role', t, 'select')
+               and has_table_privilege('service_role', t, 'insert')
+               and has_table_privilege('service_role', t, 'update')
+               and has_table_privilege('service_role', t, 'delete')),
+          bool_or(has_table_privilege('anon', t, 'select,insert,update,delete')
+               or has_table_privilege('authenticated', t, 'select,insert,update,delete'))
+        from unnest(array[${tables}]) as t;
+        select has_sequence_privilege('service_role', pg_get_serial_sequence('public.ai_usage', 'id'), 'usage,select'),
+               has_sequence_privilege('anon', pg_get_serial_sequence('public.ai_usage', 'id'), 'usage,select,update'),
+               has_function_privilege('service_role', 'public.stats_counts(text)', 'execute'),
+               has_function_privilege('anon', 'public.stats_counts(text)', 'execute'),
+               has_function_privilege('authenticated', 'public.stats_counts(text)', 'execute'),
+               has_schema_privilege('service_role', 'public', 'usage');
+      `);
+      const rows = out.split(/\r?\n/).map((l) => l.trim()).filter((l) => /^[tf](\|[tf])+$/.test(l));
+      expect(rows).toEqual(['t|f', 't|f|t|f|f|t']);
+    });
+  });
+
   describe('default privileges', () => {
     it('a new public function is not executable by anon/authenticated, but is by service_role', () => {
       const out = psql(`
