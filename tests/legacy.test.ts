@@ -40,8 +40,8 @@ describe('legacy harness', () => {
   });
 
   it('exposes the legacy content arrays', () => {
-    // The legacy in-browser fallback keeps the original 50 careers; careers.json has grown to 80
-    // (the 30 additions are appended after the original 50, checked in the next test).
+    // The legacy in-browser fallback keeps the original 50 careers; careers.json has grown to 81 (80 published)
+    // (the 31 additions are appended after the original 50, checked in the next test).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
   });
@@ -102,10 +102,10 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has 80 careers with unique slug ids', () => {
+  it('careers.json has 81 careers (80 published) with unique slug ids', () => {
     const careers = readJson<{ id: string; title: { en: string } }[]>('content/seed/careers.json');
-    expect(careers).toHaveLength(80);
-    expect(new Set(careers.map((c) => c.id)).size).toBe(80);
+    expect(careers).toHaveLength(81);
+    expect(new Set(careers.map((c) => c.id)).size).toBe(81);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
 

@@ -2173,5 +2173,34 @@
       "fr": "Concevez des formations et des modules e-learning pour des entreprises, des universités ou des organismes de formation : structurer les contenus, choisir les formats et vérifier ce que les apprenants retiennent vraiment."
     },
     "published": true
+  },
+  {
+    "id": "survey-research-analyst",
+    "sector": "Consulting",
+    "categories": [
+      "data",
+      "design",
+      "synthesis"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "policy",
+      "open"
+    ],
+    "fields": [
+      "social",
+      "math"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Survey and Market Research Analyst (qualitative and quantitative)",
+      "fr": "Chargé d'études qualitatives et quantitatives (études et sondages)"
+    },
+    "description": {
+      "en": "Design and run surveys for research institutes, public bodies, or companies: questionnaires, interviews and focus groups, statistical analysis of the answers, then a report and recommendations for the client. Your training in research methods is exactly what the job asks for.",
+      "fr": "Concevez et menez des enquêtes pour des instituts d'études, des organismes publics ou des entreprises : questionnaires, entretiens et groupes de discussion, traitement statistique des réponses, puis un rapport et des recommandations pour le commanditaire. Votre formation aux méthodes d'enquête est exactement ce que le métier demande."
+    },
+    "published": true
   }
 ]
