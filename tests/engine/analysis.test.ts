@@ -20,10 +20,28 @@ describe('buildTemplateAnalysis', () => {
       expect(out.challenge).toBe(exp.challenge);
       expect(out.nextSteps).toEqual(exp.nextSteps);
     });
-    it(`fr falls back to en for ${id}`, () => {
-      expect(buildTemplateAnalysis(answers, exp.profileId, 'fr')).toEqual(
-        buildTemplateAnalysis(answers, exp.profileId, 'en'),
-      );
+    it(`fr is fully French for ${id}`, () => {
+      const fr = buildTemplateAnalysis(answers, exp.profileId, 'fr');
+      const en = buildTemplateAnalysis(answers, exp.profileId, 'en');
+      for (const k of ['opening', 'strengths', 'careerFit', 'challenge'] as const) {
+        expect(fr[k].length).toBeGreaterThan(0);
+        expect(fr[k]).not.toBe(en[k]);
+        expect(fr[k]).not.toMatch(/ and |, and /);
+      }
+      expect(fr.nextSteps.length).toBe(en.nextSteps.length);
     });
   }
+});
+
+describe('French analysis text', () => {
+  const en = read('content/text/en/analysis.json');
+  const fr = read('content/text/fr/analysis.json');
+  const paths = (o: unknown, p = ''): string[] =>
+    o && typeof o === 'object'
+      ? Object.entries(o as Record<string, unknown>).flatMap(([k, v]) => paths(v, `${p}/${k}`))
+      : [p];
+  it('mirrors the English keys exactly', () => expect(paths(fr).sort()).toEqual(paths(en).sort()));
+  it('never speaks as "nous" for the author', () => {
+    expect(JSON.stringify(fr)).not.toMatch(/\b(nous|notre|nos)\b/i);
+  });
 });
