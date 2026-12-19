@@ -16,6 +16,7 @@
 <meta name="twitter:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta name="twitter:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié cinquante.">
 <link rel="canonical" href="https://apres-these.pages.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css?v=2">
 <style>
 :root{
@@ -114,6 +115,20 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .counter{font-size:13px;color:var(--ink2);font-weight:600;white-space:nowrap}
 
 /* intro */
+/* Logo prism: the light (the thesis) goes in, the spectrum (the paths) comes out. Rays light up as the intro advances. */
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand-mark{height:25px;width:auto;display:block}
+.prism{display:none}
+@media (min-width:1180px){
+  .prism{display:block;position:fixed;top:50%;right:max(24px,calc(50% - 390px - 430px));width:min(400px,calc(50vw - 430px));transform:translateY(-55%);pointer-events:none;opacity:0;transition:opacity .5s}
+  body.in-intro .prism{opacity:1}
+}
+.prism svg{width:100%;height:auto;display:block;overflow:visible}
+.prism .beam{transform-box:view-box;transform-origin:162px 596px;transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.prism.lit .beam{transform:scaleX(1)}
+.prism .ray{transform-box:view-box;transform-origin:806px 592px;transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1) .35s}
+.prism .ray.on{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.prism,.prism .beam,.prism .ray{transition:none}}
 .intro{min-height:max(420px,calc(100svh - 250px));display:flex;flex-direction:column;justify-content:center;padding:16px 0 8px}
 .intro-card{transition:opacity .3s,transform .3s}
 .intro-card.out{opacity:0;transform:translateY(-10px)}
@@ -316,7 +331,7 @@ footer{border-top:1px solid var(--line);background:rgba(246,248,243,.92)}
 <body>
 <a class="skip-link" id="skip-link" href="#main">Aller au contenu</a>
 <header class="top">
-  <a class="brand" href="/">L'Après-Thèse</a>
+  <a class="brand" href="/"><img class="brand-mark" src="/img/logo.svg" alt="" width="40" height="25">L'Après-Thèse</a>
   <div class="lang" id="lang-group" role="group" aria-label="Langue">
     <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
     <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
@@ -324,6 +339,7 @@ footer{border-top:1px solid var(--line);background:rgba(246,248,243,.92)}
 </header>
 <main id="main" tabindex="-1"><div id="progbar"></div><div id="app"></div></main>
 <footer id="footer"></footer>
+<div class="prism" id="prism" aria-hidden="true"><svg viewBox="150 120 1240 760"><path class="beam" fill="#12263A" d="M162 587H757V605H162Z"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><path class="ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></svg></div>
 <script>
 const CPAL={bench:{bg:'#1D9E75',light:'#E1F5EE',text:'#085041',mid:'#9FE1CB'},design:{bg:'#378ADD',light:'#E6F1FB',text:'#0C447C',mid:'#B5D4F4'},data:{bg:'#7F77DD',light:'#EEEDFE',text:'#3C3489',mid:'#CECBF6'},synthesis:{bg:'#BA7517',light:'#FAEEDA',text:'#633806',mid:'#FAC775'},writing:{bg:'#D85A30',light:'#FAECE7',text:'#4A1B0C',mid:'#F5C4B3'},ops:{bg:'#639922',light:'#EAF3DE',text:'#173404',mid:'#C0DD97'},communication:{bg:'#D4537E',light:'#FBEAF0',text:'#4B1528',mid:'#F4C0D1'},partnerships:{bg:'#534AB7',light:'#EEEDFE',text:'#26215C',mid:'#AFA9EC'},strategy:{bg:'#888780',light:'#F1EFE8',text:'#2C2C2A',mid:'#D3D1C7'}};
 const CATS=[
@@ -916,8 +932,14 @@ function introActHTML(st){
     <div class="intro-stats">${t('introStats').map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div>
     <p class="intro-by">${tt('introBy')} <strong>Mohamad AL HAJJ</strong>, ${tt('title')}</p>`;
 }
+function setPrism(){
+  const p=document.getElementById('prism');if(!p)return;
+  document.body.classList.add('in-intro');
+  const n=intro.path.length,k=intro.path[intro.i].type==='end'?6:Math.max(1,Math.round(6*(intro.i+1)/n));
+  requestAnimationFrame(()=>{p.classList.add('lit');p.querySelectorAll('.ray').forEach((r,j)=>r.classList.toggle('on',j<k));});
+}
 function introShow(){
-  introStop();
+  introStop();setPrism();
   const st=intro.path[intro.i];
   document.getElementById('progbar').innerHTML='';
   const text=tx(st.text),plain=text.replace(/\[\[|\]\]/g,'');
@@ -1822,7 +1844,7 @@ function render(){
   const key=state.view?'v:'+state.view:state.loading?'loading':String(state.step);
   const changed=key!==lastKey;lastKey=key;
   if(!state.view&&state.step<0){if(changed)introStart();return;}
-  introStop();
+  introStop();document.body.classList.remove('in-intro');
   renderProg();
   const a=document.getElementById('app');
   let html;
