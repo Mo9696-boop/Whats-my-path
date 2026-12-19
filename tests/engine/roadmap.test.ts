@@ -1,52 +1,185 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { buildRoadmap, roadmapToText } from '../../src/engine/roadmap';
-import type { Answers, Roadmap } from '../../src/engine/types';
+import { buildRoadmap, rhythmOf, roadmapToText } from '../../src/engine/roadmap';
+import type { Answers, Lang, Roadmap, Timeline } from '../../src/engine/types';
 
 const read = (p: string) => JSON.parse(readFileSync(new URL(`../../${p}`, import.meta.url), 'utf8'));
 const sets: (Answers & { id: string })[] = read('tests/fixtures/answer-sets.json');
-const legacy: { id: string; profileId: string; roadmapText: string }[] = read('tests/fixtures/legacy.json');
+const legacy: { id: string; profileId: string }[] = read('tests/fixtures/legacy.json');
+const textFr = read('content/text/fr/roadmap.json');
+const textEn = read('content/text/en/roadmap.json');
 
 const strings = (r: Roadmap) => r.sections.flatMap((s) => [s.id, s.title, ...s.paragraphs, ...s.items]);
-// Legacy visible text legitimately contains "<" (e.g. "Cold reply rate < 10%"), so "no HTML" means
-// no tags and no entities, the same rule the legacy fixtures are held to.
 const HTML = /<\/?[a-z!]|&(lt|gt|amp|quot|nbsp|#\d+|#x[0-9a-f]+);/i;
+const TIMELINES: (Timeline | undefined)[] = ['gt18', 'm6_18', 'lt6', 'done', undefined];
+const LANGS: Lang[] = ['fr', 'en'];
+const PART_IDS = [
+  'executive-summary', 'before-week-1', 'six-pillars', 'month-1', 'month-2', 'month-3',
+  'templates', 'kpi-dashboard', 'weekly-review', 'final-coaching-note',
+];
+
+const profileOf = (id: string) => legacy.find((l) => l.id === id)!.profileId;
+const build = (set: Answers & { id: string }, patch: Partial<Answers>, lang: Lang) => {
+  const { id, ...answers } = set;
+  return buildRoadmap({ ...answers, ...patch }, profileOf(id), lang);
+};
+const partIds = (r: Roadmap) => r.sections.filter((s) => /^\d+\s*—/.test(s.title)).map((s) => s.id);
+const allStrings = (x: unknown): string[] =>
+  typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(allStrings) : x && typeof x === 'object' ? Object.values(x).flatMap(allStrings) : [];
+
+// A PhD student in France with an academic goal: every French anchor applies.
+const frAcademic: Answers = {
+  location: 'FR', edu: 'ps', field: 'life_sci', satisfaction: 'excited',
+  goals: ['academia', 'rd'], cats: ['bench'], values: ['impact'], workstyle: 'independent', risk: 'stable',
+};
+const FR_ANCHORS = [/\bABG\b/, /\bApec\b/, /France Travail/, /\bARE\b/, /\bCIR\b/, /CIFRE/, /\bCNU\b/, /Galaxie/, /\bCNRS\b/, /Inserm/, /INRAE/, /\bITRF\b/, /Doctoriales/, /ADUM/, /recherche d'emploi ou création d'entreprise/];
+
+describe('rhythmOf', () => {
+  it('picks the rhythm from the timeline, with the m6_18 default for old answers', () => {
+    expect(rhythmOf({ timeline: 'gt18' })).toBe('explore');
+    expect(rhythmOf({ timeline: 'm6_18' })).toBe('prepare');
+    expect(rhythmOf({ timeline: 'lt6' })).toBe('active');
+    expect(rhythmOf({ timeline: 'done' })).toBe('active');
+    expect(rhythmOf({})).toBe('prepare');
+  });
+});
 
 describe('buildRoadmap', () => {
   it('has 12 fixtures', () => expect(sets.length).toBe(12));
+
   for (const set of sets) {
-    const { id, ...answers } = set;
-    const exp = legacy.find((l) => l.id === id)!;
-    const r = buildRoadmap(answers, exp.profileId, 'en');
-    it(`visible text matches legacy for ${id}`, () => {
-      expect(roadmapToText(r)).toBe(exp.roadmapText);
-    });
-    it(`contains no HTML or unresolved placeholders for ${id}`, () => {
-      for (const s of strings(r)) {
-        expect(s).not.toMatch(HTML);
-        expect(s).not.toMatch(/\{\w+\}|\$\{/);
+    it(`${set.id}: every timeline and language resolves cleanly, with the same section ids in fr and en`, () => {
+      for (const timeline of TIMELINES) {
+        const en = build(set, { timeline }, 'en');
+        const fr = build(set, { timeline }, 'fr');
+        expect(partIds(en)).toEqual(PART_IDS);
+        expect(fr.sections.map((x) => x.id)).toEqual(en.sections.map((x) => x.id));
+        for (const s of [...strings(en), ...strings(fr)]) {
+          expect(s).not.toMatch(HTML);
+          expect(s).not.toMatch(/\{\w+\}|\$\{/);
+        }
+        expect(roadmapToText(fr)).toMatch(/Semaine/);
+        expect(roadmapToText(fr)).not.toBe(roadmapToText(en));
       }
-    });
-    it(`fr has the same sections, in French, for ${id}`, () => {
-      const fr = buildRoadmap(answers, exp.profileId, 'fr');
-      expect(fr.sections.map((x) => x.id)).toEqual(r.sections.map((x) => x.id));
-      for (const s of strings(fr)) {
-        expect(s).not.toMatch(HTML);
-        expect(s).not.toMatch(/\{\w+\}|\$\{/);
-      }
-      expect(roadmapToText(fr)).not.toBe(roadmapToText(r));
-      expect(roadmapToText(fr)).toMatch(/Semaine/);
     });
   }
 
-  it('splits legacy <br> lines into separate items', () => {
-    const { id, ...answers } = sets[0];
-    const r = buildRoadmap(answers, legacy.find((l) => l.id === id)!.profileId, 'en');
+  it('names the rhythm and why in the title and intro', () => {
+    const cases: [Timeline, string, string, string][] = [
+      ['gt18', 'Votre rythme\u00a0: Exploration, environ 2 h par semaine', 'Your rhythm: Exploration, about 2 hours a week', 'plus de 18 mois'],
+      ['m6_18', 'Votre rythme\u00a0: Préparation, environ 4 h par semaine', 'Your rhythm: Preparation, about 4 hours a week', '6 à 18 mois'],
+      ['lt6', 'Votre rythme\u00a0: Recherche active, 1 à 3 h par jour', 'Your rhythm: Active search, 1 to 3 hours a day', 'moins de 6 mois'],
+      ['done', 'Votre rythme\u00a0: Recherche active, 1 à 3 h par jour', 'Your rhythm: Active search, 1 to 3 hours a day', 'disponible dès maintenant'],
+    ];
+    for (const [timeline, frTitle, enTitle, why] of cases) {
+      const fr = buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', 'fr').sections[0];
+      const en = buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', 'en').sections[0];
+      expect(fr.paragraphs[0]).toBe(`**${frTitle}**`);
+      expect(en.paragraphs[0]).toBe(`**${enTitle}**`);
+      expect(fr.paragraphs[1]).toContain(why);
+    }
+  });
+
+  it('gives each rhythm its own plan: 1, 2 or 3 blocks a week, and timed days only for active search', () => {
+    const blocks = (r: Roadmap) => r.sections.filter((s) => /^week-1-hour-\d+$/.test(s.id)).length;
+    const timed = (r: Roadmap) => r.sections.some((s) => s.items.some((i) => /^\*\*\d\d:\d\d–/.test(i)));
+    const explore = buildRoadmap({ ...frAcademic, timeline: 'gt18' }, 'deep_scientist', 'fr');
+    const prepare = buildRoadmap({ ...frAcademic, timeline: 'm6_18' }, 'deep_scientist', 'fr');
+    const active = buildRoadmap({ ...frAcademic, timeline: 'lt6' }, 'deep_scientist', 'fr');
+    expect([blocks(explore), blocks(prepare), blocks(active)]).toEqual([1, 2, 3]);
+    expect([timed(explore), timed(prepare), timed(active)]).toEqual([false, false, true]);
+    const weekTitles = (r: Roadmap) => r.sections.filter((s) => /^week-\d+$/.test(s.id)).map((s) => s.title);
+    expect(weekTitles(explore)).toHaveLength(12);
+    expect(new Set([...weekTitles(explore), ...weekTitles(prepare), ...weekTitles(active)]).size).toBe(36);
+    // The thesis-writing note only applies to PhD students in active search.
+    expect(active.sections[0].paragraphs.join(' ')).toMatch(/rédigez encore votre thèse/);
+    expect(prepare.sections[0].paragraphs.join(' ')).not.toMatch(/rédigez encore votre thèse/);
+  });
+
+  it('splits timed blocks into separate items (active search)', () => {
+    const r = buildRoadmap({ ...frAcademic, location: 'DE', timeline: 'done' }, 'deep_scientist', 'en');
     const hour1 = r.sections.find((s) => s.id === 'week-1-hour-1')!;
     expect(hour1.title).toBe('Outreach & Relationships');
     expect(hour1.items).toHaveLength(4);
-    expect(hour1.items[0]).toBe('**00:00–00:10** Open target list. Identify 10 people to contact this week.');
+    expect(hour1.items[0]).toBe('**00:00–00:10** Open your target list. Identify about ten people to contact this week.');
     expect(r.sections.find((s) => s.id === 'week-1-triggers')!.items).toHaveLength(2);
+  });
+
+  it('anchors the plan in France for people located in France', () => {
+    for (const timeline of ['gt18', 'm6_18', 'lt6'] as Timeline[]) {
+      for (const lang of LANGS) {
+        const text = roadmapToText(buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', lang));
+        for (const a of FR_ANCHORS) expect(text, `${timeline} ${lang} ${a}`).toMatch(a);
+      }
+    }
+    const fr = buildRoadmap({ ...frAcademic, timeline: 'm6_18' }, 'deep_scientist', 'fr');
+    expect(fr.sections.find((s) => s.id === 'resources')!.title).toBe('Ressources gratuites à connaître en France');
+    // The residence permit is phrased conditionally: nationality is never asked.
+    expect(roadmapToText(fr)).toContain('Si vous avez besoin d\'un titre de séjour');
+  });
+
+  it('keeps the academic anchors for academic goals only', () => {
+    const r = buildRoadmap({ ...frAcademic, goals: ['industry'] }, 'deep_scientist', 'fr');
+    const text = roadmapToText(r);
+    for (const a of [/\bCNU\b/, /Galaxie/, /Inserm/, /\bITRF\b/]) expect(text).not.toMatch(a);
+    expect(text).toMatch(/\bApec\b/);
+  });
+
+  it('uses a generic variant, with no French anchors, everywhere else', () => {
+    for (const set of sets.filter((s) => s.location !== 'FR')) {
+      for (const timeline of TIMELINES) {
+        for (const lang of LANGS) {
+          const text = roadmapToText(build(set, { timeline }, lang));
+          for (const a of FR_ANCHORS) expect(text, `${set.id} ${timeline} ${lang} ${a}`).not.toMatch(a);
+        }
+      }
+    }
+    const de = roadmapToText(buildRoadmap({ ...frAcademic, location: 'DE' }, 'deep_scientist', 'en'));
+    expect(de).toMatch(/EURAXESS/);
+    expect(de).toMatch(/If you need a visa or residence permit/);
+  });
+});
+
+describe('roadmap copy', () => {
+  it('states no unsourced percentages or multipliers', () => {
+    const NUMBER_CLAIM = /\d[\s\u00a0]*(%|fois\b|times\b|x\b)/i;
+    for (const s of [...allStrings(textFr), ...allStrings(textEn)]) expect(s).not.toMatch(NUMBER_CLAIM);
+    for (const set of sets) {
+      for (const timeline of TIMELINES) {
+        for (const lang of LANGS) expect(roadmapToText(build(set, { timeline }, lang))).not.toMatch(NUMBER_CLAIM);
+      }
+    }
+  });
+
+  it('mirrors French and English key for key, with the same conditions', () => {
+    const shape = (x: unknown, key = ''): unknown => {
+      if (key === 'when' || key === 'goal') return x;
+      if (typeof x === 'string') return 'text';
+      if (Array.isArray(x)) return x.map((v) => shape(v));
+      if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, shape(v, k)]));
+      return x;
+    };
+    expect(shape(textFr)).toEqual(shape(textEn));
+  });
+
+  it('keeps the same placeholders in French and English', () => {
+    const placeholders = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort();
+    const fr = allStrings(textFr);
+    const en = allStrings(textEn);
+    expect(fr.length).toBe(en.length);
+    fr.forEach((s, i) => expect(placeholders(s), s).toEqual(placeholders(en[i])));
+  });
+
+  it('follows French typography: no-break space before ; : ! ? and inside « », no point médian', () => {
+    for (const s of allStrings(textFr)) {
+      expect(s, s).not.toMatch(/[^\u00a0][;!?]|[^\u00a0\d]:/);
+      expect(s, s).not.toMatch(/« | »|«[^\u00a0]|[^\u00a0]»/);
+      expect(s, s).not.toMatch(/\p{Ll}·\p{Ll}/u);
+    }
+  });
+
+  it('speaks in the first person singular, never « nous »', () => {
+    for (const s of allStrings(textFr)) expect(s, s).not.toMatch(/\b[Nn]ous (proposons|conseillons|recommandons)\b/);
   });
 });
 

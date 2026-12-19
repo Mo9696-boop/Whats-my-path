@@ -73,179 +73,385 @@
     }
   ],
   "target_sectors_default": "industry, biotech, consulting, and applied research organizations",
-  "exec_summary": {
-    "deep_scientist": "You have genuine depth — the kind that takes years to build and cannot be faked. The problem is depth alone does not get you hired in 90 days. What will get you hired is learning to market that depth like a product: headline first, evidence second, business impact always. You have been trained to go deep before you claim anything. Industry moves in the opposite direction. Stop perfecting and start shipping your story.",
-    "data_thinker": "Your quantitative profile is one of the most commercially transferable combinations that comes out of research. The market wants exactly what you have — but it cannot see it yet because you are still describing yourself in academic language. The switch from \"I developed statistical models for gene expression analysis\" to \"I built predictive tools that cut experimental time by 30%\" is not dishonest. It is translation. Start translating immediately.",
-    "storyteller": "You know how to make ideas land. That is rare in science and worth real money in the right context. The risk for people with your profile is spending too much time crafting the perfect message and not enough time sending it to enough people. Momentum beats perfection here. You need volume — 25 outreaches a week minimum — and your writing ability is the unfair advantage that will make those messages actually get replies.",
-    "strategic_mind": "You see the system clearly. You understand how research translates to value, how organizations make decisions, how to read a competitive landscape. The gap is that nobody outside your network knows this yet. Your job in the next 90 days is not to think harder — it is to make your strategic thinking visible: through writing, through conversations, through applications that demonstrate you understand the business context, not just the science.",
-    "bridge_builder": "You build relationships that other people cannot. That is a genuine superpower in tech transfer, business development, and scientific partnerships. The challenge: these roles are rarely posted publicly, and they almost always get filled through the very networks you are good at building. Stop applying cold. Start activating every warm connection you have and building new ones deliberately. Your entire strategy must be relationship-first.",
-    "knowledge_architect": "You synthesize and structure knowledge better than almost anyone in a research environment. The organizations that need this — regulatory bodies, strategy firms, scientific publishers, policy shops — are not always where researchers look. Your job in month one is discovery: map the full landscape of places where your synthesis ability has commercial or institutional value, then target them with the precision you would apply to a literature review.",
-    "entrepreneur": "You are wired for building. The question is not whether you should start something — it is whether right now is the moment to do it versus joining something early that gives you the learning and network to build more effectively later. Either path requires the same first 30 days: intense market validation, honest financial planning, and more conversations with people doing what you want to do than feels comfortable.",
-    "research_orchestrator": "You run things. Your instinct is to coordinate, systematize, and make programs function better than they would without you. The titles you should be targeting — research program manager, R&D director, lab director — are almost never filled through job boards. They are filled through reputation. Your 90-day strategy must be reputation-first: every conversation, every piece of writing, every introduction is a deposit in the credibility account that eventually produces an offer."
+  "rhythm_why": {
+    "gt18": "Your thesis or contract ends in more than 18 months. So I suggest the Exploration rhythm: about 2 hours a week, in a single session, without taking anything away from your research. The goal of these 90 days is not to land an offer. It is to know which careers really draw you, and to have talked with people who do them.",
+    "m6_18": "Your thesis or contract ends in 6 to 18 months. So I suggest the Preparation rhythm: about 4 hours a week, in two sessions. That is enough to reach the end of your contract with a clear target, a ready CV and contacts already made, without sacrificing the end of your research.",
+    "lt6": "Your thesis or contract ends in less than 6 months. So I suggest the Active search rhythm: 1 to 3 hours a day, Monday to Friday. It is the most demanding of the three rhythms, and the only one that plans each day.",
+    "done": "You are available now. So I suggest the Active search rhythm: 1 to 3 hours a day, Monday to Friday. It is the most demanding of the three rhythms, and the only one that plans each day."
   },
-  "exec_summary_default": "You are at a genuine inflection point. The skills you have built in research are real and rare — but they are invisible to most hiring managers until you translate them into their language. The next 90 days are not about working harder. They are about working differently: targeting with precision, communicating with impact, and building relationships before you need them.",
+  "exec_summary": {
+    "deep_scientist": "You have genuine depth, the kind that takes years to build. On its own, it will not get you hired: you need to learn to present it, message first, evidence second. Your training taught you to dig deep before claiming anything. A recruiter reads the other way round. My advice: stop polishing and start telling people outside your lab about your work.",
+    "data_thinker": "Your quantitative profile transfers well outside research. The problem is that nobody can see it yet, because you still describe yourself in academic language. Going from “I developed statistical models for gene expression analysis” to “I built predictive models my team uses to choose its experiments” is not dishonest, as long as every word is true. It is translation. Start translating now, without inventing a single number.",
+    "storyteller": "You know how to make ideas land. That is rare in science, and it matters a lot in the right context. The risk for people with your profile is spending too much time crafting the perfect message and not enough time sending it. Here, consistency matters more than perfection, and your writing will help you get replies.",
+    "strategic_mind": "You see the system clearly: how research turns into value, how organizations decide, how to read a competitive landscape. The problem is that nobody outside your network knows this yet. Your job is not to think harder but to make that thinking visible: through writing, through conversations, through applications that show you understand the context, not just the science.",
+    "bridge_builder": "You build relationships other people cannot. That is a real asset in tech transfer, business development and scientific partnerships. These roles are rarely posted and are often filled through networks, which is exactly what you know how to build. Start from relationships: activate the contacts you already have and build new ones deliberately.",
+    "knowledge_architect": "You synthesize and structure knowledge better than most people around you. The organizations that need this (regulatory agencies, strategy firms, scientific publishers, policy bodies) are not always where researchers look. Start by mapping the places where your synthesis skills are valued, then target them with the precision you would bring to a literature review.",
+    "entrepreneur": "You are wired to build. The question is not whether you should start something, but whether now is the right moment, or whether joining a project early would give you the learning and network to build better later. Both paths start the same way: talk to people who do what you want to do, and look at your finances honestly.",
+    "research_orchestrator": "You make things run. Your instinct is to coordinate, structure and make programs work better than they would without you. The roles you are aiming for (program manager, R&D director, platform head) are often filled through reputation more than through job boards. Every conversation, every piece of writing, every introduction counts."
+  },
+  "exec_summary_default": "You are at a real turning point. The skills you built in research are real, but most recruiters cannot see them until you translate them into their language. These 90 days are not about working harder. They are about working differently: targeting precisely, talking about your work simply, and building relationships before you need them.",
   "mindset_shifts": {
     "deep_scientist": [
-      "**Speed beats perfection.** You will never feel ready. Send the imperfect version. Fix it based on feedback.",
-      "**You are a product, not a paper.** Learn to pitch your value in 30 seconds before you explain your methodology.",
-      "**Rejection is data, not verdict.** Track it, analyze it, and use it to improve your targeting."
+      "**Speed beats perfection.** You will never feel ready. Send the imperfect version. Fix it with feedback.",
+      "**You are not a paper.** Learn to present what you bring in 30 seconds before explaining your methodology.",
+      "**A rejection is data, not a verdict.** Note it, look for what it teaches you and adjust your targeting."
     ],
     "data_thinker": [
-      "**Translate everything.** No academic jargon in any application, profile, or conversation. Business outcomes only.",
-      "**Your skills are rare outside academia.** Stop underselling. Start stating your value with the confidence your track record earns.",
-      "**Volume is a strategy.** 15 tailored applications a week is not spam — it is the minimum viable search."
+      "**Translate everything.** No academic jargon in your applications, profile or conversations: say what your work made possible.",
+      "**Your skills are wanted outside academia.** Stop underselling yourself.",
+      "**Consistency is a strategy.** A small number of targeted applications every week beats a burst every two months."
     ],
     "storyteller": [
-      "**Distribution matters as much as quality.** A good story nobody reads is worth nothing. Send it. Post it. Say it out loud.",
-      "**Metrics anchor credibility.** Every story needs a number. \"Improved\" means nothing. \"Reduced by 40%\" opens doors.",
-      "**Consistency compounds.** Two LinkedIn posts a week for 12 weeks builds more momentum than one perfect post."
+      "**Distribution matters as much as quality.** A great story nobody reads does nothing. Send it. Say it out loud.",
+      "**Facts build credibility.** “Improved” means nothing. Say what changed and for whom; give a number only if you can check it.",
+      "**Regularity pays.** A simple post shared regularly makes you more visible than one perfect post."
     ],
     "strategic_mind": [
       "**Visibility first, depth second.** Nobody will ask for your analysis if they do not know you exist.",
-      "**Choose a lane.** Strategic generalists do not get hired. Strategic specialists in a specific domain do.",
-      "**Decisions require action.** You can analyze indefinitely. At some point, you must commit and execute."
+      "**Pick a lane.** A generalist strategist is hard to notice. A strategist who specializes in one area is much easier to notice.",
+      "**Deciding requires acting.** You can analyze forever. At some point, choose and execute."
     ],
     "bridge_builder": [
-      "**Relationships are the pipeline.** Stop treating networking as supplementary. It is the primary strategy.",
-      "**Ask clearly.** Vague relationship-building produces vague outcomes. Ask for specific things in every conversation.",
-      "**Follow through is everything.** One thoughtful follow-up is worth ten new contacts."
+      "**Relationships are your strategy.** Do not treat networking as a side activity.",
+      "**Ask clearly.** A vague ask gets vague results. Ask for something specific in every conversation.",
+      "**Follow-up makes the difference.** One thoughtful follow-up is worth more than one more new contact."
     ],
     "knowledge_architect": [
-      "**Publish your thinking.** A synthesis that lives in your head has no market value. Put it where people can find it.",
-      "**Niche expertise commands premium.** Stop being broadly knowledgeable. Become the person for one specific domain.",
-      "**Make it useful, not complete.** A concise, actionable insight beats a comprehensive review every time."
+      "**Publish your thinking.** A synthesis that stays in your head cannot be seen. Put it where people can find it.",
+      "**Precise expertise gets noticed.** Stop skimming everything. Become the go-to person on one topic.",
+      "**Aim for useful, not exhaustive.** A concise, actionable insight beats a complete review."
     ],
     "entrepreneur": [
-      "**Validate before you build.** Talk to 10 potential customers before writing a single line of code or filing any IP.",
-      "**Revenue is the only real signal.** Everything else is a proxy. Get to a paying customer as fast as possible.",
-      "**Your scientific credibility is leverage.** Use it deliberately to open doors that pure business founders cannot."
+      "**Validate before you build.** Talk to potential customers before writing a line of code or filing anything.",
+      "**A paying customer is the most reliable signal.** Everything else is an indirect indicator.",
+      "**Your scientific credibility is leverage.** Use it deliberately to open doors."
     ],
     "research_orchestrator": [
-      "**Lead before you have the title.** Start coordinating things now. The title follows the demonstrated capability.",
-      "**Systems thinking is the product.** Document everything you build. It becomes your portfolio.",
-      "**Internal reputation travels.** Every project you make run smoother is a reference in your next career conversation."
+      "**Coordinate before you have the title.** Start now. The title follows demonstrated ability.",
+      "**Document what you build.** Your procedures, schedules and dashboards become your portfolio.",
+      "**Reputation travels.** Every project you make run more smoothly is a reference for your next career conversation."
     ]
   },
   "mindset_shifts_default": [
-    "**Translation is not simplification.** Learn to speak the language of your target industry without losing precision.",
-    "**Network first, apply second.** Referred candidates get screened at 4x the rate of cold applications.",
-    "**Execution beats planning.** A slightly imperfect CV sent today beats a perfect one sent in three weeks."
+    "**Translation is not simplification.** Learn to speak the language of your target sector without losing precision.",
+    "**Network first, apply second.** An application someone has recommended is read differently from an anonymous one.",
+    "**Doing beats planning.** An imperfect CV sent today beats a perfect one sent in three weeks."
   ],
   "delusions": {
     "ps": [
-      "\"My publication record will speak for itself.\" — Hiring managers do not read papers. They read bullet points.",
-      "\"I need to finish my PhD before I can start exploring.\" — The best transitions are planned 18 months before submission.",
-      "\"Industry will just see that I am smart.\" — Smart is the baseline. Industry hires for specific, demonstrated impact."
+      "“My publications will speak for themselves.” Recruiters rarely read your papers. They read your CV.",
+      "“I need to finish my thesis before I start exploring.” Exploring a few hours a month will not delay a thesis, and it spares you discovering the job market on the day of your defense.",
+      "“Industry will see what I can do.” Nobody hires general intelligence; they hire a specific contribution you can explain."
     ],
     "pg": [
-      "\"My PhD is enough of a differentiator.\" — Every shortlist has three PhDs. The differentiator is how you explain what yours enabled.",
-      "\"I will network once I have a job.\" — You get the job through the network. Not after.",
-      "\"The right role will find me.\" — It will not. You have to go find it."
+      "“My PhD is enough to stand out.” Other PhDs apply too. What sets you apart is how you explain what yours made possible.",
+      "“I will build my network once I have a job.” The network is precisely what helps you get the job.",
+      "“The right job will find me.” Rarely. You have to go and find it."
     ],
     "pd": [
-      "\"One more paper will make me more competitive.\" — After a postdoc, another publication rarely changes the hiring outcome. Your network and communication do.",
-      "\"I am too specialized to switch now.\" — Specialization is an asset when framed correctly. It only becomes a constraint when you believe it does.",
-      "\"Consulting/industry is a step down.\" — This is academia's narrative, not the real world's. It is simply a different track with different rewards."
+      "“One more paper will improve my chances.” Outside academia, one more paper rarely changes a hiring decision. Your network and how you present yourself do.",
+      "“My profile is too specialized to change now.” Specialization is an asset when it is presented well.",
+      "“Consulting or industry would be a step down.” That is an academic story. It is simply another path, with other satisfactions."
     ],
     "ms": [
-      "\"I need more credentials before applying.\" — You do not. You need more targeted outreach.",
-      "\"Graduate school is the safe option.\" — Graduate school is a bet. Make it deliberately.",
-      "\"I am not ready for industry yet.\" — Industry hires based on demonstrated thinking, not completion certificates."
+      "“I need more degrees before I apply.” What you mostly need is better-targeted contacts.",
+      "“A PhD is the safe option.” A PhD is a commitment of several years. Make it knowingly.",
+      "“Industry is not for me yet.” Industry also hires on demonstrated thinking, not only on diplomas."
     ],
     "mg": [
-      "\"I need a PhD to be taken seriously in research.\" — Dozens of high-impact roles do not require one.",
-      "\"My thesis topic limits my options.\" — Your research process is transferable. Your thesis topic is one line on a CV.",
-      "\"I should wait until I have clarity before reaching out.\" — Conversations create clarity. Waiting destroys it."
+      "“Without a PhD, nobody will take me seriously in research.” Many research and engineering roles do not require one.",
+      "“My thesis topic limits my options.” Your research approach transfers. Your topic is one line on a CV.",
+      "“I should wait until I have clarity before contacting anyone.” Conversations are what bring clarity."
     ]
   },
   "delusions_default": [
-    "\"Credentials will do the work for me.\" — They will get you read. They will not get you hired.",
-    "\"The perfect role is out there waiting.\" — Roles are built through relationships as often as they are posted on job boards.",
-    "\"I will start properly next month.\" — Stop waiting. The 90 days starts today."
+    "“My credentials will do the work for me.” They get you read. They do not get you hired.",
+    "“The perfect role is waiting somewhere.” Many roles are filled through relationships before or without being posted.",
+    "“I will get serious about this next month.” The plan starts this week, at your pace."
   ],
   "review_questions": {
     "deep_scientist": [
-      "Did I translate my science into impact language in every message I sent this week — or did I slip back into academic framing?",
-      "What is my App→Screen rate this week? What pattern connects the successful ones?",
-      "Did I send at least 25 outreach messages? If not, what stopped me — and is that a real constraint or an excuse?",
-      "What is one scientific achievement I have not yet converted into a business impact story? Do it now.",
-      "What will I do differently next week, and what is the specific first action I will take on Monday before 10am?"
+      "Did I talk about my work in plain language in every message this week, or did I fall back on academic framing?",
+      "What do the messages or applications that got a reply have in common?",
+      "Did I keep the planned rhythm? If not, what stopped me, and is it a real constraint or an excuse?",
+      "Which scientific achievement have I not yet turned into a story people outside the lab understand?",
+      "What is the first specific action of my next session?"
     ],
     "data_thinker": [
-      "Did I quantify every claim in my resume and outreach this week — or did I use vague language?",
-      "Which of my applications produced a screen? What keyword/framing pattern explains it?",
-      "Did I send 25 outreach messages? If not, identify the specific hour I will add back next week.",
-      "What new data skill or tool am I showcasing this week that I was not last week?",
-      "What is my pipeline conversion rate this week, and what is one intervention to improve it by 20%?"
+      "Is every claim in my CV and messages true and checkable?",
+      "Which applications led to a conversation? What wording or framing explains it?",
+      "Did I keep the planned rhythm? If not, which specific slot will I block next week?",
+      "Which skill or tool did I put forward this week that I was not showing before?",
+      "Which action could most improve my results next week?"
     ],
     "storyteller": [
-      "Did I publish at least 2 posts this week? Did they generate engagement — and if not, what is the hypothesis for why not?",
-      "What is one story I have been telling badly this week? Rewrite it in 3 sentences right now.",
-      "Did I send my follow-up messages at exactly 5 days after the original — or did I let them slip?",
-      "What is the most compelling thing I said in any conversation this week? How do I systematize it?",
-      "What is one person I should have messaged this week but did not? Message them now."
+      "Did I share something this week (post, message, talk)? What did I learn from it?",
+      "Which story did I tell badly this week? Rewrite it in 3 sentences right now.",
+      "Did I follow up with people who had not replied, or did I let them slip?",
+      "What was the most convincing thing I said in a conversation this week? How do I make it a habit?",
+      "Who should I have contacted this week and did not?"
     ],
     "strategic_mind": [
-      "Did I make any decisions this week — or just gather more information?",
-      "What is my current hypothesis about which sector / role cluster has the highest ROI for my effort?",
-      "Did I position my strategic thinking explicitly in at least 3 outreach messages this week?",
-      "What is one piece of industry intelligence I gathered this week that changed my targeting?",
-      "What is the single highest-leverage action I can take in the next 48 hours?"
+      "Did I make decisions this week, or only gather information?",
+      "Which sector or role family looks like the best choice today, and why?",
+      "Is my strategic thinking visible in my messages and applications?",
+      "What information gathered this week changed my targeting?",
+      "Which action would have the most effect in the next few days?"
     ],
     "bridge_builder": [
-      "How many new connections did I make this week, and how many of those have a clear next step attached?",
-      "Did I ask clearly for what I wanted in every conversation — or did I leave the ask vague?",
-      "Which relationship from this week has the highest potential and what is my follow-up plan?",
-      "Did I introduce at least one person to another person this week? (Giving builds credibility.)",
-      "What is one conversation I should have had this week but avoided? Have it before Wednesday."
+      "Which new contacts did I make this week, and which have a clear next step?",
+      "Did I ask clearly for what I wanted in every conversation?",
+      "Which relationship from this week has the most potential, and what is my follow-up plan?",
+      "Did I introduce two people to each other this week? Giving builds trust.",
+      "Which conversation did I avoid this week? When will I have it?"
     ]
   },
   "review_questions_default": [
-    "Did I hit my KPI targets this week? What is the specific cause of any shortfall?",
-    "What is one thing I did this week that I will definitely repeat next week?",
-    "What is one thing I will stop doing because it produced no results?",
-    "Which conversation this week generated the most genuine momentum?",
-    "What is my first action on Monday morning — written down right now?"
+    "Did I keep the planned rhythm this week? What exactly caused each gap?",
+    "What did I do this week that I will do again without hesitation?",
+    "What will I stop doing because it produced nothing?",
+    "Which conversation this week moved me forward the most?",
+    "What is the first action of my next session, written down now?"
   ],
   "final_note": {
-    "deep_scientist": "Here is the truth about people with your profile: you are going to be tempted to spend Month 1 perfecting your resume, building a beautiful spreadsheet, and reading about career transitions instead of actually making them. That is not preparation — that is avoidance dressed up as work. Your depth is real. Your instinct to earn the right to claim things before you say them is admirable in science and lethal in a job search. In the next 48 hours, you need to do exactly two things: send 5 outreach messages today, and publish one post on LinkedIn tomorrow. Not when the resume is ready. Now.",
-    "data_thinker": "You have one specific problem: you believe that good data will win the argument. It will not. Hiring is a human decision made under time pressure by people who are not reading your methodology. They are reading your first line. If your first line does not immediately signal what problem you solve and what outcome you produce, you are invisible — regardless of how good the rest is. Your next 48 hours: open your LinkedIn profile right now and rewrite your headline. Then open your resume and rewrite the first bullet point of every position. Start there. The rest follows.",
-    "storyteller": "Your trap is this: you are so good at crafting the message that you will spend the entire 90 days crafting and not enough time sending. Quality is not the bottleneck. Volume is. You need 25 outreach messages a week, minimum. Some of them will be imperfect. Send them anyway. In the next 48 hours: draft 10 outreach messages using Template 1 from this guide. Personalize the first 5. Send all 10 today. Track who replies. Iterate tomorrow.",
-    "strategic_mind": "You can see the whole board clearly. That is not the problem. The problem is that seeing clearly can become a substitute for moving. You have been building the perfect strategy in your head instead of running the experiment in real life. Strategies that never get tested are just sophisticated procrastination. In the next 48 hours: choose your top 3 target roles right now, identify 10 companies for each, and send your first 5 outreach messages before you go to bed tonight.",
-    "bridge_builder": "You know how to build relationships. What you are probably not doing is building them intentionally enough, fast enough, with a clear enough ask attached to each one. Relationships without asks are social — not strategic. In the next 48 hours: write out a list of your 10 warmest professional contacts. For each one, write one specific thing you are asking for — an introduction, a referral, a 15-minute call. Send those messages today. Not next week. Today.",
-    "knowledge_architect": "You are going to be tempted to spend the first month building a perfect knowledge map of your target industry before you reach out to anyone. Do not. The map is never complete enough, and waiting for completeness is how researchers lose months. Imperfect action beats perfect analysis every time in a job search. In the next 48 hours: pick the one sector you find most interesting, identify 10 companies in it, and send 3 outreach messages today using Template 1. You will learn more from those 3 messages than from any amount of additional research.",
-    "entrepreneur": "Your risk is moving so fast in your head that you stop talking to real people. Every founder who failed at the idea stage failed because they validated with themselves instead of with the market. In the next 48 hours: identify 5 people who are 3–5 years ahead of you on the path you are considering. Write them a short, specific message asking for 20 minutes. Not to pitch. Not to network. To understand what they know now that they wished they had known when they were where you are.",
-    "research_orchestrator": "You are a natural leader — but here is the thing about leaders in a job search: they wait too long for permission. You are probably waiting to feel more ready, more credentialed, more certain before you put yourself forward for leadership roles. Stop. The leadership track is self-selected, not assigned. In the next 48 hours: update your LinkedIn headline to include the word \"lead\" or \"director\" or \"manager\" next to your field. Then write down 5 organizations where you could immediately add value as a program leader. Message one of them today."
+    "deep_scientist": "I know this a little, because I walked this path: you will want to polish your CV, build a beautiful spreadsheet and read about career changes instead of preparing one. That is not preparation, it is avoidance. Your depth is real. Your reflex to check everything before speaking is admirable in science and paralyzing in a job search. Your first step this week: write to one person who does a job that intrigues you. Not when the CV is ready. This week.",
+    "data_thinker": "You believe good data will win the argument. Not always. Hiring is a human decision, made by people who read your first line, not your methodology. If that line does not say which problem you can solve, the rest goes unnoticed. Your first step: rewrite your LinkedIn headline and the first line of your CV, in true and simple words.",
+    "storyteller": "Your trap: you craft messages so well that you may keep crafting instead of sending. Quality is not your problem. Regularity might be. Some messages will be imperfect; send them anyway. Your first step: draft three messages from template 1, personalize them and send them in your next session.",
+    "strategic_mind": "You see the whole board. The risk is that seeing clearly replaces acting. A strategy never tested remains a hypothesis. Your first step: choose your two priority target roles, note five organizations for each, and write to one person in one of them.",
+    "bridge_builder": "You know how to build relationships. What may be missing is a clear ask in each one. Relationships without an ask are connection, not yet a strategy. Your first step: list your closest professional contacts and, for each, one specific thing to ask (an introduction, an opinion, a 15-minute call). Send the first message in your next session.",
+    "knowledge_architect": "You will want to build a perfect map of your target sector before contacting anyone. The map is never complete, and waiting for completeness costs months. Your first step: choose the sector that draws you most, note a few organizations in it, and write to one person using template 1. One conversation will teach you more than a week of reading.",
+    "entrepreneur": "Your risk is moving so fast in your head that you stop talking to real people. A project is validated with the market, not with yourself. Your first step: identify people a few years ahead of you on the path you are considering, and ask one of them for 20 minutes. Not to pitch: to understand what they wish they had known in your place.",
+    "research_orchestrator": "You have a real sense of coordination, and you are probably waiting to feel more legitimate before aiming for leadership roles. Do not wait. Your first step: describe on your profile what you already coordinate (projects, platforms, teams), then note a few organizations where you could run a program and write to one of them."
   },
-  "final_note_default": "Stop reading. Start doing. In the next 48 hours, you need exactly three things: your LinkedIn headline updated, 5 outreach messages sent, and your tracker open and running. Everything else is secondary. The researchers who land roles in 90 days are not the most qualified — they are the ones who started the fastest and adjusted the most ruthlessly. That clock started when you finished this assessment.",
+  "final_note_default": "Stop reading and start. Your first step takes three moves: block your next session in your calendar, open your tracker, and write to one person who does a job that interests you. The rest will follow, session after session, at your pace.",
   "linkedin_items": [
-    "Rewrite headline: **[Target Role] | {fieldName} | [1 impact statement]** — no job titles, no \"PhD candidate\"",
-    "Replace \"About\" section: open with a problem you solve, not your education history. End with a clear call-to-action",
-    "Upload a banner that signals your domain — a lab image, a data visualization, or a branded graphic",
-    "Optimize your Featured section: pin your best paper reframe, a portfolio piece, or a short post with 500+ reactions",
-    "Set your Open To Work settings to recruiters-only, with your 3 target job titles and location preference"
+    "Rewrite your headline: **[Target role or area of expertise] | {fieldName} | [what you can do, in one sentence]**",
+    "Rewrite your “About” section: open with a problem you can solve, not your education history",
+    "In your “Featured” section, pin a trace of your work: a paper summarized in plain language, a talk or a project",
+    {
+      "when": {
+        "rhythms": [
+          "active"
+        ]
+      },
+      "text": "Set “Open to work” to recruiters only, with your 3 target job titles and location preference"
+    }
+  ],
+  "resume_items": [
+    {
+      "when": {
+        "rhythms": [
+          "explore"
+        ]
+      },
+      "text": "Gather your experience, methods and results in one document: it will be the basis of your CV in week 11"
+    },
+    {
+      "when": {
+        "rhythms": [
+          "prepare",
+          "active"
+        ]
+      },
+      "text": "Build one master CV (2 pages max for {cv_level} applicants): education, research, key methods, checkable results"
+    },
+    {
+      "when": {
+        "rhythms": [
+          "prepare",
+          "active"
+        ]
+      },
+      "text": "Plan 2 tailored versions: one for {cv_version_a} roles, one for {cv_version_b} roles"
+    },
+    "For each academic line, only write numbers you can check, and aim for the format **[Action verb] + [Method or tool] + [What it made possible]**",
+    {
+      "when": {
+        "rhythms": [
+          "prepare",
+          "active"
+        ]
+      },
+      "text": "Add a 3-line summary at the top that mirrors the language of your target job ads"
+    }
   ],
   "tracker_items": [
-    "Create a Google Sheet with tabs: Applications · Outreach · Conversations · Companies · Weekly KPIs",
-    "Add columns: Company | Role | JD Link | Date | Resume Version | Status | Next Step | Notes",
-    "Set up a \"Weekly Summary\" tab with running totals for each KPI metric"
+    {
+      "when": {
+        "rhythms": [
+          "explore"
+        ]
+      },
+      "text": "Create a spreadsheet with tabs: Careers · People · Conversations · Sessions"
+    },
+    {
+      "when": {
+        "rhythms": [
+          "prepare",
+          "active"
+        ]
+      },
+      "text": "Create a spreadsheet with tabs: Applications · Outreach · Conversations · Companies · Weekly review"
+    },
+    {
+      "when": {
+        "rhythms": [
+          "prepare",
+          "active"
+        ]
+      },
+      "text": "Add columns: Company | Role | Job link | Date | CV version | Status | Next step | Notes"
+    },
+    "Block your sessions in your calendar for the 12 weeks, as you would block an experiment"
   ],
-  "non_negotiables": [
-    "3 hours per day, phone-free, timer-enforced. No exceptions on weekdays.",
-    "Every session starts with the tracker open. Log before you start; log when you finish.",
-    "Send something every single day — an application, an outreach message, a follow-up, or a post. Zero output days compound into zero results.",
-    "You are not allowed to spend more than 20 minutes per session on resume editing unless you are applying that day."
+  "resources": [
+    {
+      "when": {
+        "fr": true
+      },
+      "text": "**ABG (Association Bernard Gregory):** job offers aimed at PhDs and resources on career transitions. Also look into the Doctoriales, career seminars run by many doctoral schools."
+    },
+    {
+      "when": {
+        "fr": true
+      },
+      "text": "**Apec:** free support for recent graduates and professionals (a session with an adviser, CV review, workshops), plus salary studies."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ps"
+        ]
+      },
+      "text": "**Your doctoral school:** training on life after the PhD, which can count toward your training hours. Sign up through ADUM if your institution uses it."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**France Travail and the ARE:** when a doctoral contract or fixed-term research contract ends, register with France Travail without waiting. Depending on your situation, you may be entitled to unemployment benefit (ARE), paid by your institution or by France Travail: ask both."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**The “jeunes docteurs” argument of the research tax credit (CIR):** for a company doing R&D, hiring a young PhD on a permanent contract can count more favorably in the CIR. It is a concrete argument with a small company. Check the current conditions before you use it."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ms",
+          "mg"
+        ]
+      },
+      "text": "**CIFRE:** if you are considering a PhD, a CIFRE lets you do it as an employee of a company, with support from the ANRT. It is a way into private R&D, to be prepared with the company and the lab."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**CIFRE:** companies that host CIFRE PhD students already know what a PhD is worth. Ask your lab and your doctoral school which ones work with them: it is a good target list."
+    },
+    {
+      "when": {
+        "fr": true,
+        "goals": [
+          "academia"
+        ]
+      },
+      "text": "**Academic track:** the CNU qualification (application filed on Galaxie, one campaign a year) opens applications for maître de conférences posts. Chargé de recherche posts go through the CNRS, Inserm or INRAE competitions, and research or study engineer posts through the ITRF competitions. Note the dates of the current campaign now."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**If you need a residence permit:** after the PhD, the “recherche d'emploi ou création d'entreprise” permit can give you time to find a job. Apply before your current permit expires and check the conditions on service-public.fr."
+    },
+    {
+      "when": {
+        "fr": false
+      },
+      "text": "**Your university's career service:** workshops, CV reviews and often a network of PhD alumni willing to talk."
+    },
+    {
+      "when": {
+        "fr": false
+      },
+      "text": "**EURAXESS** and your country's job boards for researchers: roles open to PhDs, in the public and private sectors."
+    },
+    {
+      "when": {
+        "fr": false,
+        "edu": [
+          "ps"
+        ]
+      },
+      "text": "**Your doctoral or graduate school:** ask which career workshops it offers this year."
+    },
+    {
+      "when": {
+        "fr": false,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**End of contract:** check now with your country's public employment service what you are entitled to when your contract ends."
+    },
+    {
+      "when": {
+        "fr": false,
+        "goals": [
+          "academia"
+        ]
+      },
+      "text": "**Academic track:** note now the hiring and funding calendars of the countries that interest you; they set your pace."
+    },
+    {
+      "when": {
+        "fr": false,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
+      },
+      "text": "**If you need a visa or residence permit:** check early what the target country allows after a PhD to look for work."
+    }
   ],
   "templates": {
-    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper] and it directly connects to what I have been focused on — [1 sentence on your research area].\n\nI am a {eduName} in {fieldName} exploring {targetRoles} roles. I would value a 15-minute conversation about your path into [their role] and what you wish you had known.\n\nWould any time next week work?\n\nBest,\n[Your name]",
-    "followup": "Hi [Name],\n\nFollowing up on my message from last week — I realize your inbox is busy.\n\nIn case it helps: I recently [1 specific achievement in plain language]. I am actively exploring {targetRoles} opportunities and your experience at [Company] seemed like exactly the right perspective.\n\nHappy to make this easier — a quick 10-minute call or a question answered over message works for me.\n\nThank you,\n[Your name]",
-    "referral": "Hi [Name],\n\nHope things are going well. I am actively targeting {targetRoles} roles in {targetSectors} and would love your help.\n\nDo you know anyone at [Company] or in [sector] who might be open to a brief conversation? I am not asking you to vouch for me — just an introduction if it feels natural.\n\nHappy to do the same for anyone in your network.\n\nThanks so much,\n[Your name]",
-    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today — I genuinely enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nIt reinforced my interest in [specific aspect of the role / company challenge]. Based on what you described, I believe my background in [specific skill] directly addresses [their challenge].\n\nLooking forward to the next steps.\n\nBest,\n[Your name]"
+    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper] and it connects directly to what I have been working on: [1 sentence on your research area].\n\nI am a {eduName} in {fieldName} exploring {targetRoles} roles. I would value a 15-minute conversation about your path into [their role] and what you wish you had known back then.\n\nWould you have time in the coming weeks?\n\nBest,\n[Your name]",
+    "followup": "Hi [Name],\n\nFollowing up on my message from last week; I imagine your inbox is busy.\n\nIn case it helps: I recently [1 specific achievement in plain language]. I am exploring {targetRoles} roles, and your experience at [Company] seems like exactly the right perspective.\n\nA 10-minute call or a question answered by message would suit me perfectly.\n\nThank you,\n[Your name]",
+    "referral": "Hi [Name],\n\nHope things are going well. I am targeting {targetRoles} roles in {targetSectors}, and your help would mean a lot.\n\nDo you know anyone at [Company] or in [sector] who might be open to a short conversation? I am not asking you to vouch for me, just an introduction if it feels natural.\n\nHappy to do the same for you.\n\nThanks so much,\n[Your name]",
+    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today; I genuinely enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nIt reinforced my interest in [specific aspect of the role / organization's challenge]. Based on what you described, I believe my background in [specific skill] directly addresses [their challenge].\n\nLooking forward to the next steps.\n\nBest,\n[Your name]"
   },
   "sections": [
     {
       "eyebrow": "01 — Executive Summary",
-      "title": "Where You Are & What It Will Take"
+      "title": "Your rhythm: {rhythmName}, {rhythmPace}"
     },
     {
       "eyebrow": "02 — Before Week 1",
@@ -257,27 +463,27 @@
     },
     {
       "eyebrow": "04 — Month 1",
-      "title": "Foundation: Weeks 1–4"
+      "title": "{month1}"
     },
     {
       "eyebrow": "05 — Month 2",
-      "title": "Acceleration: Weeks 5–8"
+      "title": "{month2}"
     },
     {
       "eyebrow": "06 — Month 3",
-      "title": "Closing: Weeks 9–12"
+      "title": "{month3}"
     },
     {
       "eyebrow": "07 — Templates",
-      "title": "Copy-Ready Scripts"
+      "title": "Copy-Ready Messages"
     },
     {
       "eyebrow": "08 — KPI Dashboard",
-      "title": "Weekly Targets & Correction Rules"
+      "title": "Weekly Markers & Correction Rules"
     },
     {
       "eyebrow": "09 — Weekly Review",
-      "title": "Sunday Reflection Template (15 minutes)"
+      "title": "End-of-Week Review Template (15 minutes)"
     },
     {
       "eyebrow": "10 — Final Coaching Note",
@@ -285,40 +491,26 @@
     }
   ],
   "headings": {
-    "mindset_shifts": "3 Critical Mindset Shifts for {typeName}",
-    "delusions": "3 Delusions to Drop Immediately",
-    "linkedin": "LinkedIn Overhaul (do this first)",
-    "resume": "Resume / CV Setup",
-    "tracker": "Tracker Setup",
-    "non_negotiables": "Non-Negotiable Rules",
+    "mindset_shifts": "3 Mindset Shifts for {typeName}",
+    "delusions": "3 Illusions to Drop Now",
+    "linkedin": "LinkedIn Profile",
+    "resume": "CV",
+    "tracker": "Tracker",
+    "resources_fr": "Free Resources to Know in France",
+    "resources_other": "Free Resources to Know",
+    "non_negotiables": "Rules of the Rhythm",
     "week_title": "Week {num} — {obj}",
-    "week_kpi": "KPI: {kpi}",
+    "week_kpi": "Target: {kpi}",
     "week_toggle": "⌄",
     "triggers": "Correction Triggers",
     "outcome": "Expected Outcome",
-    "micro_prompts": "⚡ Copy-Paste Micro-Prompts for Week 2",
-    "kpi_tracker": "5. Weekly KPI Tracker"
+    "micro_prompts": "⚡ Copy-Paste Prompts for Week {num}",
+    "kpi_tracker": "5. Weekly Tracker"
   },
   "markers": {
     "check": "✓",
     "warn": "⚠"
   },
-  "month_intros": [
-    "Click any week to expand the full day-by-day plan with timed blocks. Weekly KPIs shown in the header badge.",
-    "The machine is running. Focus shifts from building to converting — screens, referrals, and interview performance.",
-    "Never stop the pipeline until the contract is signed. Parallel tracking, negotiation, and transition planning."
-  ],
-  "hour_labels": [
-    "Outreach & Relationships",
-    "Applications & Resume",
-    "Drills & Reflection"
-  ],
-  "resume_items": [
-    "Build one master CV (2 pages max for {cv_level} applicants): education, research, key methods, quantified outcomes",
-    "Create 2 tailored versions: one for {cv_version_a} roles, one for {cv_version_b} roles",
-    "Convert every academic bullet to impact format: **[Action verb] + [Method/Tool] + [Measurable result]**",
-    "Add a 3-line Summary at the top that mirrors the language of your target JDs — change this for every application cluster"
-  ],
   "focus": {
     "interview": {
       "rules": [
@@ -352,10 +544,10 @@
               "data"
             ]
           },
-          "text": "technical data questions and results-interpretation walk-throughs"
+          "text": "technical data questions and results-interpretation walkthroughs"
         }
       ],
-      "fallback": "behavioral STAR stories with quantified outcomes"
+      "fallback": "STAR stories (situation, task, action, result) with concrete results"
     },
     "portfolio": {
       "rules": [
@@ -390,10 +582,10 @@
               "bench"
             ]
           },
-          "text": "a 1-page \"Research Impact\" document translating your experimental work into business outcomes"
+          "text": "a one-page document explaining what your experimental work made possible, in plain language"
         }
       ],
-      "fallback": "a 1-page impact brief summarizing your 3 most transferable projects"
+      "fallback": "a one-page note summarizing your 3 most transferable projects"
     },
     "referral": {
       "rules": [
@@ -403,7 +595,7 @@
               "consulting"
             ]
           },
-          "text": "alumni from top consulting firms with a science background"
+          "text": "consultants who came from research"
         },
         {
           "when": {
@@ -411,7 +603,7 @@
               "startup"
             ]
           },
-          "text": "founders and early employees at {fieldName}-adjacent startups"
+          "text": "founders and early employees at startups close to {fieldName}"
         },
         {
           "when": {
@@ -419,17 +611,17 @@
               "policy"
             ]
           },
-          "text": "science policy fellows and government science advisors"
+          "text": "people who advise public bodies on scientific questions"
         }
       ],
-      "fallback": "senior scientists and R&D leads in your target companies"
+      "fallback": "senior scientists and R&D leads at your target organizations"
     }
   },
   "micro_prompts": {
     "labels": [
-      "Prompt A — JD keyword extraction:",
+      "Prompt A — Job ad keyword extraction:",
       "Prompt B — Outreach message:",
-      "Prompt C — Resume bullet rewrite:"
+      "Prompt C — CV line rewrite:"
     ],
     "a": {
       "rules": [
@@ -439,7 +631,7 @@
               "consulting"
             ]
           },
-          "text": "Extract 10 impact verbs and 5 business outcomes from this consulting JD: [paste JD]. Return two lists. Then rewrite my top 3 PhD achievements as consulting case bullets: Situation / Action / Measurable result."
+          "text": "Extract the action verbs and expected results from this consulting job ad: [paste ad]. Return two lists. Then rewrite my top 3 research achievements in Situation / Action / Result format, without inventing any number."
         },
         {
           "when": {
@@ -447,507 +639,1347 @@
               "startup"
             ]
           },
-          "text": "I am a researcher transitioning into [role] at an early-stage startup. Rewrite this academic bullet as a founder-ready impact statement in under 14 words. Include one number and one business result."
+          "text": "I come from research and I am targeting a [role] position at an early-stage startup. Rewrite this academic line as an impact sentence under 20 words. Do not invent any number: if one is missing, write [number to check]."
         }
       ],
-      "fallback": "From this JD, extract 12 ATS keywords (skills + nouns) and 5 business outcomes. Return two bullet lists. Then flag which of my current resume bullets best match these keywords."
+      "fallback": "From this job ad, extract a dozen keywords (skills and tools) and the results expected in the role. Return two bullet lists. Then tell me which lines of my current CV match them best."
     },
-    "b": "Write 3 versions of a LinkedIn connection request (under 65 words each) from a {eduName} in {fieldName} targeting [Name] at [Company]. Each version should reference [specific hook from their profile/recent post] and end with a clear ask for a 15-minute conversation. Version A: curiosity-led. Version B: problem-led. Version C: mutual-connection-led.",
-    "c": "Transform this academic bullet into 3 industry versions: \"[paste your bullet]\". Requirements: each under 14 words, starts with a strong past-tense verb, includes one metric, and ends with a business result. Variants: A) for {mp3_a}, B) for {mp3_b}, C) for {mp3_c}."
-  },
-  "weeks": [
-    {
-      "num": 1,
-      "objective": "Setup, targeting & LinkedIn overhaul",
-      "kpi": "10 outreaches, 5 apps, LinkedIn updated",
-      "hours": [
-        [
-          "**00:00–00:10** Open target list. Identify 10 people to contact this week.",
-          "**00:10–00:30** Research 3 contacts: recent posts, company news, shared connections.",
-          "**00:30–00:55** Draft + send 5 personalized connection requests.",
-          "**00:55–01:00** Log in tracker."
-        ],
-        [
-          "**01:00–01:15** Pull 3 target JDs from LinkedIn / company sites.",
-          "**01:15–01:35** Run Micro-Prompt A (below) on JD #1.",
-          "**01:35–01:55** Rewrite top 3 bullets of your master resume to mirror JD #1 outcomes.",
-          "**01:55–02:00** Queue JD #2 for tomorrow."
-        ],
-        [
-          "**02:00–02:10** Record yourself answering: \"Tell me about yourself in 90 seconds.\"",
-          "**02:10–02:35** Rewrite answer using STAR. Record again.",
-          "**02:35–02:55** LinkedIn post draft (publish Tue/Fri): 1 insight from your research in plain language.",
-          "**02:55–03:00** Log counts. Set tomorrow's 3 priorities."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "Cold reply rate < 10% after 15 messages → rewrite your opener. Remove any academic jargon. Lead with the problem you solve, not your background.",
-        "App→Screen < 5% after 10 applications → rebuild your resume summary to mirror JD language exactly."
-      ],
-      "outcome": "LinkedIn fully optimized. Master resume v1 complete. 10 people contacted. First 5 applications submitted. Tracker running."
-    },
-    {
-      "num": 2,
-      "objective": "Resume rebuild & outreach momentum",
-      "kpi": "15+ outreaches, 10 apps, 2 mocks",
-      "hours": [
-        [
-          "**00:00–00:05** Open tracker. Load 10 contacts for today.",
-          "**00:05–00:20** Research 3 contacts. Note 1 specific hook per person.",
-          "**00:20–00:45** Draft + send 5 outreach messages (3 personalized, 2 template-based).",
-          "**00:45–01:00** Inbox sweep: reply to any responses, book call times."
-        ],
-        [
-          "**01:00–01:05** Pull 3 JDs. Paste links in tracker.",
-          "**01:05–01:20** Run Micro-Prompt A on JD #2.",
-          "**01:20–01:40** Tailor resume top third to mirror JD #2 keywords.",
-          "**01:40–01:55** Submit tailored application for JD #1. Log req ID.",
-          "**01:55–02:00** Queue JD #3."
-        ],
-        [
-          "**02:00–02:05** Pick 2 behavioral questions for today.",
-          "**02:05–02:30** Record 2 STAR answers (90 sec each). Note filler words.",
-          "**02:30–02:45** Write a 120-word \"Problem–Method–Impact\" paragraph for your top research achievement.",
-          "**02:45–02:55** KPI check. Correct if needed.",
-          "**02:55–03:00** Close. Log counts."
-        ]
-      ],
-      "micro_prompts": true,
-      "triggers": [
-        "Cold reply rate < 10% → test Problem-led opener instead of Compliment-led. Switch subject lines.",
-        "App→Screen still < 8% → redo top third of resume. Mirror the exact nouns from the JD in your first 3 bullet points."
-      ],
-      "outcome": "Resume v2 aligned to 3 target JD types. 15+ outreach messages sent. 10 applications submitted. 2 interview answers recorded. Tracker updated with conversion metrics."
-    },
-    {
-      "num": 3,
-      "objective": "Regional mapping & referral activation",
-      "kpi": "5 referral requests, 15 apps, 2 mocks booked",
-      "hours": [
-        [
-          "**00:00–00:15** Identify 5 companies in your region in target sector. Log in \"Regional Scan\" tracker tab.",
-          "**00:15–00:40** Find 2 employees per company (R&D, Product, or Science roles). Queue for outreach.",
-          "**00:40–00:55** Draft 3 referral requests to warm connections (Prompt B variant).",
-          "**00:55–01:00** Send. Log."
-        ],
-        [
-          "**01:00–01:20** Application Sprint: pull 5 JDs, score them 1–5 for fit.",
-          "**01:20–01:45** Submit 2 fully tailored applications (Prompt A + Prompt C).",
-          "**01:45–01:55** Update tracker with submission data.",
-          "**01:55–02:00** Schedule 2 more applications for tomorrow."
-        ],
-        [
-          "**02:00–02:25** Mock interview drill: record full 15-min mock with 3 questions.",
-          "**02:25–02:45** Debrief: count filler words, missing metrics, weak transitions.",
-          "**02:45–02:55** LinkedIn post: reframe a research result as a business insight. Schedule for Friday.",
-          "**02:55–03:00** Weekly mini-audit. Are you hitting KPIs?"
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "< 2 coffee chats booked → expand search radius to 50km or target remote-first companies. Use Crunchbase filters.",
-        "Referral request reply rate < 20% → warm up contacts first with a genuine comment or share before asking."
-      ],
-      "outcome": "10+ companies in regional tracker. 5 employees queued for outreach. 2 coffee chats booked. 15 applications submitted. Referral pipeline activated."
-    },
-    {
-      "num": 4,
-      "objective": "Pipeline review & momentum checkpoint",
-      "kpi": "Monthly audit, 15 apps, 2 screens targeted",
-      "hours": [
-        [
-          "**00:00–00:20** Follow up on all Week 2–3 outreach with no reply (5-day rule).",
-          "**00:20–00:45** Coffee chat prep: research agenda, 3 questions per person, 1 specific ask.",
-          "**00:45–01:00** Conduct or schedule 2 coffee chats."
-        ],
-        [
-          "**01:00–01:20** Application Sprint: 5 JDs → 2 submissions.",
-          "**01:20–01:40** Review your App→Screen rate. Identify the 3 applications with best-matching JDs. What pattern do they share?",
-          "**01:40–01:55** Rebuild your weakest resume section based on that pattern.",
-          "**01:55–02:00** Queue next week."
-        ],
-        [
-          "**02:00–02:20** Full mock interview (20 min, record).",
-          "**02:20–02:40** Monthly audit: apps sent, screens booked, reply rates, conversations had.",
-          "**02:40–02:55** Write Month 2 targeting adjustments based on what you learned.",
-          "**02:55–03:00** Set Week 5 priorities."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "0 screens after 30 applications → stop applying cold for 1 week. Go 100% referral-based. Every application should come through a conversation.",
-        "App→Screen still < 8% → reassess your role targeting. Are you applying to roles where your profile is genuinely a fit?"
-      ],
-      "outcome": "Month 1 audit complete. App→Screen baseline established. Resume at v3+. 2+ screens or conversations booked. Monthly plan for Month 2 written."
-    },
-    {
-      "num": 5,
-      "objective": "Interview system activation & warm pipeline re-engagement",
-      "kpi": "20 outreaches · 3 screens · 2 mocks · 2 coffee chats",
-      "hours": [
-        [
-          "**00:00–00:10** Review Month 1 tracker. Identify your 5 highest-potential warm contacts still not replied.",
-          "**00:10–00:35** Send 5 warm follow-ups using Template 2. Be specific about what you are asking.",
-          "**00:35–00:55** Book 2 coffee chats this week with {referralFocus}.",
-          "**00:55–01:00** Log + queue next outreach batch."
-        ],
-        [
-          "**01:00–01:15** Pull 3 new JDs. Score 1–5 for fit. Only work on 4+ scores.",
-          "**01:15–01:40** Submit 2 tailored applications. Use Prompt C to rewrite 3 bullets per application.",
-          "**01:40–01:55** Audit your App→Screen rate from Month 1. What do the successful applications have in common?",
-          "**01:55–02:00** Implement one pattern from that audit in tomorrow's application."
-        ],
-        [
-          "**02:00–02:05** Pick your single weakest interview answer from Month 1 mocks.",
-          "**02:05–02:30** Rebuild it using {interviewFocus}. Record twice.",
-          "**02:30–02:45** Start building your STAR story bank: write story #1 in full (Situation 1 line · Task 1 line · 3 Actions · Result with metric).",
-          "**02:45–02:55** KPI check. Set tomorrow priorities.",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "Screen rate still < 8% → pause cold applications for 3 days. Have 3 informational conversations first to validate your positioning.",
-        "No screens booked yet → your resume is the bottleneck. Rebuild the summary section to open with the role title you are targeting, not your background."
-      ],
-      "outcome": "STAR story #1 complete. App→Screen pattern identified. 5 warm contacts re-engaged. 2 coffee chats booked. Tracker updated with Month 1 conversion audit."
-    },
-    {
-      "num": 6,
-      "objective": "STAR story bank & portfolio foundation",
-      "kpi": "15 apps · 4 screens · 3 mocks · story bank: 5 stories",
-      "hours": [
-        [
-          "**00:00–00:10** Open LinkedIn. Identify 10 new contacts at {fieldName}-adjacent companies you have not yet targeted.",
-          "**00:10–00:40** Send 8 personalized outreach messages. At least 4 must reference a specific post, paper, or project.",
-          "**00:40–00:55** Conduct or prep for 1 coffee chat. Send agenda in advance (2 questions + your 30-second intro).",
-          "**00:55–01:00** Log + flag any replies needing same-day response."
-        ],
-        [
-          "**01:00–01:10** Select today's 2 target JDs.",
-          "**01:10–01:30** Run Prompt A on both. Extract keywords. Highlight the 5 that appear in both JDs — these are non-negotiables in your resume.",
-          "**01:30–01:50** Submit 2 applications. One must go through a referral or warm connection.",
-          "**01:50–02:00** Start building {portfolioFocus}. Identify the 3 best pieces to include."
-        ],
-        [
-          "**02:00–02:30** Write STAR stories #2 and #3 in your story bank. Cover: a failure you recovered from · a collaboration with non-scientists.",
-          "**02:30–02:45** {w6_drill}",
-          "**02:45–02:55** KPI check.",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "< 4 screens across weeks 5–6 → your outreach is working but your resume isn't converting. Have 1 person in your target industry read your resume and give you raw feedback.",
-        "Mocks revealing weak technical answers → add a dedicated 20-min technical drill block to Hour 3 daily."
-      ],
-      "outcome": "5 STAR stories written and recorded. Portfolio foundation started. 15 applications submitted. 4 screens booked or completed. LinkedIn post published."
-    },
-    {
-      "num": 7,
-      "objective": "Referral acceleration & pipeline depth",
-      "kpi": "30 outreaches · 5 screens · 2 final-round preps",
-      "hours": [
-        [
-          "**00:00–00:15** Referral sprint: identify 10 people in your network who could introduce you to a target company. Write each introduction request using Template 3.",
-          "**00:15–00:40** Send 8 referral + warm outreach messages.",
-          "**00:40–00:55** Conduct 1 coffee chat. At the end: ask directly — \"Is there anyone you would suggest I speak with?\"",
-          "**00:55–01:00** Log every name mentioned in any conversation this week."
-        ],
-        [
-          "**01:00–01:15** Application sprint. Focus only on roles where you have a warm connection or referral path.",
-          "**01:15–01:40** Submit 2–3 referral-backed applications.",
-          "**01:40–01:55** Do a full pipeline review: how many active processes? What is the next step for each? Set follow-up dates.",
-          "**01:55–02:00** Send any overdue follow-ups."
-        ],
-        [
-          "**02:00–02:30** Full mock interview (20 min, record). Use a peer or record solo. Debrief on: filler words · missing metrics · weak opening · unclear closing ask.",
-          "**02:30–02:45** Write STAR stories #6–7: one on impact in {fieldName} · one on working under pressure or tight timeline.",
-          "**02:45–02:55** {w7_drill}",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "< 5 screens total by end of week 7 → urgent signal. Shift 70% of effort to referral-based applications only. Cold applications are not converting fast enough.",
-        "Referral requests ignored → your ask is unclear or premature. Add one more value exchange before asking (share their content, make an introduction for them first)."
-      ],
-      "outcome": "Referral pipeline active with 5+ warm introductions requested. 2 final-round interviews prepped. STAR bank at 7 stories. Full pipeline map updated."
-    },
-    {
-      "num": 8,
-      "objective": "Offer preparation & compensation research",
-      "kpi": "15 apps · 4 screens · 1 offer in pipeline · STAR bank complete",
-      "hours": [
-        [
-          "**00:00–00:15** Warm follow-up sweep: every active process that has gone silent for 5+ days gets a message today.",
-          "**00:15–00:45** Send 10 outreach messages. At this stage, prioritize contacts at companies where you already have an active application.",
-          "**00:45–01:00** Schedule 2 coffee chats specifically with people who have recently gone through the hiring process at your target companies."
-        ],
-        [
-          "**01:00–01:20** Research compensation ranges for your top 3 target roles. Sources: Glassdoor · LinkedIn Salary · industry surveys. Log in tracker.",
-          "**01:20–01:40** Submit 2 applications.",
-          "**01:40–01:55** Write your negotiation one-liner: \"Based on my research and the value I bring in [specific skill], I was expecting [range]. Is there flexibility?\" Practice it out loud 5 times.",
-          "**01:55–02:00** Queue next week."
-        ],
-        [
-          "**02:00–02:25** Full mock (final-round simulation). Include: a technical question in {fieldName} + a failure question + \"why us?\" + salary expectation.",
-          "**02:25–02:40** Write STAR stories #8–10. Cover: a quantified impact story · a leadership or initiative moment · your answer to \"where do you see yourself in 5 years?\"",
-          "**02:40–02:55** Month 2 audit: screens booked · reply rate · conversion per channel (cold vs referral vs job board).",
-          "**02:55–03:00** Write Month 3 priority adjustment based on data."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "No offers in sight after 8 weeks → do not panic, but do course-correct immediately. Book 3 informational conversations in the next 5 days to check if your positioning resonates. Adjust based on feedback, not intuition.",
-        "App→Screen still low → your role targeting may be off. Run 5 applications to slightly adjacent roles this week to test if a different title converts better."
-      ],
-      "outcome": "STAR bank complete (10 stories). Compensation research done. Negotiation line rehearsed. Month 2 audit complete. 1+ offer conversations active or imminent."
-    },
-    {
-      "num": 9,
-      "objective": "Maximum pipeline activity — no coasting",
-      "kpi": "25 outreaches · 6 screens · 2 final rounds",
-      "hours": [
-        [
-          "**00:00–00:10** Priority check: list every active process by stage. Your time goes to the most advanced ones first.",
-          "**00:10–00:40** Send 10 outreach messages. Even with active processes — never stop the pipeline. A process you think is solid can disappear overnight.",
-          "**00:40–00:55** Follow up on every process that has been silent for 4+ days. Be brief, direct, and ask for a status update.",
-          "**00:55–01:00** Log."
-        ],
-        [
-          "**01:00–01:15** Application sprint: submit 2–3 applications, even if you expect an offer soon. Insurance pipeline is non-negotiable.",
-          "**01:15–01:40** Employer-specific prep: research your most advanced process in depth. Know their recent publications, funding rounds, pipeline, org structure, and key challenges.",
-          "**01:40–01:55** Prepare your \"Why us?\" answer for each active process — personalized, specific, not generic.",
-          "**01:55–02:00** Queue."
-        ],
-        [
-          "**02:00–02:30** Final-round simulation: full 25-min mock for your most advanced active process. Have a peer play interviewer if possible.",
-          "**02:30–02:45** Prepare your 3 closing questions — the ones that signal strategic thinking: \"What does success look like in the first 90 days?\" / \"What is the biggest challenge this team is facing right now?\"",
-          "**02:45–02:55** KPI check. If any metric is below target, add 30 minutes tomorrow morning before the main block.",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "Temptation to slow down because \"a process is going well\" → do not. Until a written, signed offer is in your hand, every process is hypothetical. Keep the full machine running.",
-        "< 2 final-round interviews by end of week 9 → urgent. Shift 100% of Hour 2 to referral-backed applications for the next 7 days."
-      ],
-      "outcome": "2+ final-round interviews active. Pipeline has at least 5 open processes at different stages. Insurance applications running. Employer-specific prep complete for top 2 processes."
-    },
-    {
-      "num": 10,
-      "objective": "Parallel tracking — never stop until signed",
-      "kpi": "15 apps · 5 screens · 1 written offer target",
-      "hours": [
-        [
-          "**00:00–00:10** Active process sweep: update every row in your tracker. Flag anything stalled for 7+ days.",
-          "**00:10–00:35** Send 8 targeted outreach messages to contacts at your top 3 target companies.",
-          "**00:35–00:55** Send 1 thoughtful thank-you or value-add message to each interviewer from last week (article, insight, or relevant paper — not just a \"following up\").",
-          "**00:55–01:00** Log."
-        ],
-        [
-          "**01:00–01:15** Submit 2–3 applications as pipeline insurance. Do not stop here.",
-          "**01:15–01:40** Prepare your offer evaluation framework: what are your must-haves vs nice-to-haves? Salary floor · role scope · location · growth path · team quality. Write them down, ranked.",
-          "**01:40–01:55** Research: what does a competitive offer look like for {targetRoles} in your location? Collect 3 data points.",
-          "**01:55–02:00** Draft your negotiation script."
-        ],
-        [
-          "**02:00–02:20** Final mock for any active process with an imminent final round.",
-          "**02:20–02:40** Rehearse your negotiation conversation out loud, including the silence after you state your number. Practice not filling the silence.",
-          "**02:40–02:55** {w10_research}",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "Offer received but feels low → do not accept immediately. Say: \"Thank you — I am very excited. Can I have 48 hours to review?\" Then negotiate using your prepared script.",
-        "No written offer yet → maintain 100% activity. Increase your daily outreach to 8 messages/day until signed."
-      ],
-      "outcome": "Offer evaluation framework written. Negotiation script rehearsed. Insurance pipeline still active. At least 1 written offer received or imminent."
-    },
-    {
-      "num": 11,
-      "objective": "Negotiation & backup pipeline",
-      "kpi": "Counter-offer decision · 10 apps minimum as insurance",
-      "hours": [
-        [
-          "**00:00–00:15** If you have an offer: send a brief, warm acknowledgment to every contact who helped you get here. Not a mass message — personal notes.",
-          "**00:15–00:40** Keep outreach running at 50% pace. You do not stop until the contract is signed and the start date is set.",
-          "**00:40–00:55** Follow up on any processes that could produce a competing offer — having a second offer is the strongest negotiation lever you have.",
-          "**00:55–01:00** Log."
-        ],
-        [
-          "**01:00–01:20** Negotiation execution: if you have not yet negotiated — do it today. Use your script. State your number. Stay silent.",
-          "**01:20–01:40** Review any contract in detail: IP ownership · non-compete scope · notice period · trial period terms · bonus structure.",
-          "**01:40–01:55** If no offer yet: submit 5 applications and activate 5 referral requests. Today.",
-          "**01:55–02:00** Update tracker."
-        ],
-        [
-          "**02:00–02:20** Transition planning: what do you need to wrap up, hand over, or complete before your start date?",
-          "**02:20–02:40** {w11_research}",
-          "**02:40–02:55** 11-week audit: what did you learn about yourself, your field, and your approach that you did not know at week 1?",
-          "**02:55–03:00** Log."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "Feeling pressure to accept quickly → slow down. Every legitimate employer will give you 48–72 hours to review. Anyone who does not is a red flag.",
-        "Negotiation failed → do not collapse immediately. Ask: \"What flexibility exists on [specific element: title / start date / remote days / signing bonus]?\" There is usually more room than the first offer suggests."
-      ],
-      "outcome": "Contract reviewed in full. Negotiation executed. Competing offer or strong alternative in pipeline. Transition plan drafted. Acknowledgment messages sent to key contacts."
-    },
-    {
-      "num": 12,
-      "objective": "Sign, close & transition with intention",
-      "kpi": "Signed offer ✓ · Start date confirmed ✓",
-      "hours": [
-        [
-          "**00:00–00:20** Final relationship close-out: message every person who helped, gave a referral, or had a conversation with you. Be specific about what they contributed. This is how you build a permanent professional network, not a transactional one.",
-          "**00:20–00:45** If still searching: full sprint. 10 applications + 10 outreaches today. No exceptions.",
-          "**00:45–01:00** Update LinkedIn status once offer is signed."
-        ],
-        [
-          "**01:00–01:30** Sign the offer (if not yet done). Read every clause one final time.",
-          "**01:30–01:50** Write your pre-start learning plan: what do you need to know about the company, the team, and the domain before Day 1?",
-          "**01:50–02:00** Archive your tracker. Save every template, every script, every STAR story — you will need them for the next move."
-        ],
-        [
-          "**02:00–02:20** 90-day retrospective: what worked, what didn't, what you would change. Write it in 300 words. This is your most valuable asset for the next career move.",
-          "**02:20–02:40** {w12_relationships}",
-          "**02:40–03:00** Close this chapter with intention. You earned it."
-        ]
-      ],
-      "micro_prompts": false,
-      "triggers": [
-        "No offer by end of week 12 → this is not failure, it is data. Run a full 90-day audit. Which channel produced the most conversations? Which roles got the most screens? Double down on what worked and eliminate what did not. The next 30 days will move faster because of everything you built.",
-        "Offer below expectations → use the full retrospective to identify whether this was a targeting problem, a positioning problem, or a volume problem. It is always one of the three."
-      ],
-      "outcome": "Offer signed. Notice plan set. Pre-start learning agenda written. Key relationships acknowledged. 90-day retrospective complete. You are ready."
-    }
-  ],
-  "pillars": [
-    [
-      "Pillar",
-      "Weeks 1–4",
-      "Weeks 5–8",
-      "Weeks 9–12"
-    ],
-    [
-      "**Job Search Strategy**",
-      "Map 50 target roles & companies",
-      "Prioritize warm leads & referrals",
-      "Close pipeline, negotiate offers"
-    ],
-    [
-      "**CV & Resume**",
-      "Build master + 2 tailored versions",
-      "Iterate based on screen rate data",
-      "Version for final-round employers"
-    ],
-    [
-      "**Networking & Outreach**",
-      "25 cold/warm outreaches per week",
-      "10 conversations booked per week",
-      "Referrals → pipeline conversion"
-    ],
-    [
-      "**Interview Prep**",
-      "2 mock interviews per week",
-      "Deep STAR stories + case practice",
-      "Employer-specific prep per interview"
-    ],
-    [
-      "**Follow-Up & Tracking**",
-      "Set up tracker, log every contact",
-      "Weekly pipeline review + corrections",
-      "Daily follow-up on active processes"
-    ],
-    [
-      "**Mindset & Accountability**",
-      "Daily discipline + rejection log",
-      "Weekly audit + course corrections",
-      "Offer evaluation + decision framework"
-    ]
-  ],
-  "kpi_dashboard": [
-    [
-      "Metric",
-      "Weekly Target",
-      "Correction Trigger",
-      "Prescribed Fix"
-    ],
-    [
-      "Applications sent",
-      "15+",
-      "< 12 in any week",
-      "Add 5 pre-queued JDs to next day's sprint"
-    ],
-    [
-      "Outreach messages",
-      "25+",
-      "< 20 in any week",
-      "Add 10 new contacts from alumni / {fieldName} communities"
-    ],
-    [
-      "Cold reply rate",
-      "≥ 15%",
-      "< 10% over 2 weeks",
-      "Rewrite opener. Switch from compliment-led to problem-led message"
-    ],
-    [
-      "App → Screen rate",
-      "≥ 8%",
-      "< 5% over 3 weeks",
-      "Rebuild resume top third. Mirror JD nouns exactly"
-    ],
-    [
-      "Conversations / week",
-      "5+",
-      "< 3 for 2 weeks",
-      "Shift 50% of effort to referral-based applications only"
-    ],
-    [
-      "Mock interviews",
-      "2+",
-      "< 1 in any week",
-      "Book a peer mock. Record yourself solo if needed"
-    ],
-    [
-      "No progress in 3 weeks",
-      "—",
-      "Zero screens + zero replies",
-      "Reassess target roles. Run 5 informational interviews before restarting applications"
-    ]
-  ],
-  "kpi_tracker": {
-    "header": [
-      "Week",
-      "Apps Sent",
-      "Outreaches",
-      "Replies",
-      "Screens",
-      "Mocks Done",
-      "Notes"
-    ],
-    "row": [
-      "**W{w}**",
-      "—",
-      "—",
-      "—",
-      "—",
-      "—",
-      ""
-    ]
+    "b": "Write 3 versions of a LinkedIn connection request (under 65 words each) from a {eduName} in {fieldName} to [Name] at [Company]. Each version must reference [specific hook from their profile or a recent post] and end with a clear ask for a 15-minute chat. Version A: curiosity-led. Version B: problem-led. Version C: mutual-connection-led.",
+    "c": "Turn this academic line into 3 versions for a recruiter: “[paste your line]”. Constraints: under 20 words each, start with an action verb, say what the work made possible. Do not invent any number: if one is missing, write [number to check]. Variants: A) for {mp3_a}, B) for {mp3_b}, C) for {mp3_c}."
   },
   "template_labels": [
-    "1. Cold LinkedIn Outreach (first contact)",
-    "2. Follow-Up Message (no reply after 5 days)",
-    "3. Referral Request",
-    "4. Interview Thank-You Note"
+    "1. LinkedIn Outreach (first contact)",
+    "2. Follow-Up Message (no reply after a week)",
+    "3. Introduction Request",
+    "4. Thank-You Note After an Interview"
   ],
+  "rhythms": {
+    "explore": {
+      "name": "Exploration",
+      "pace": "about 2 hours a week",
+      "intro": "One session a week, always at the same time, protected like an experiment. If a week slips, pick up the next one without trying to catch up. The plan moves in three steps: explore careers, meet people who do them, then choose a direction.",
+      "edu_notes": {},
+      "month_titles": [
+        "Explore: Weeks 1–4",
+        "Meet: Weeks 5–8",
+        "Choose: Weeks 9–12"
+      ],
+      "month_intros": [
+        "Click a week to see its session. This first month happens at your desk: understanding what you can do and what a few careers involve.",
+        "This month, you talk with people who do the careers you kept. Two or three conversations are enough to change how you see them.",
+        "You test a skill, lay the foundations of your CV and decide what comes next. By the end, you know what to prepare before your contract ends."
+      ],
+      "session_labels": [
+        "Your session (about 2 hours)"
+      ],
+      "non_negotiables": [
+        "One session of about 2 hours a week, at a fixed time. Your research stays the priority.",
+        "A skipped week is not made up: simply resume the next one.",
+        "Log every session in your tracker, even a short one."
+      ],
+      "pillars": [
+        [
+          "Pillar",
+          "Weeks 1–4",
+          "Weeks 5–8",
+          "Weeks 9–12"
+        ],
+        [
+          "**Careers**",
+          "Understand 3 careers from real job ads",
+          "Keep 2 and test them against reality",
+          "Choose a main direction"
+        ],
+        [
+          "**Conversations**",
+          "Find about ten people to contact",
+          "Have 2 informational interviews",
+          "One targeted conversation about the chosen career"
+        ],
+        [
+          "**Skills**",
+          "Take stock of what you can do",
+          "Translate your CV lines into plain language",
+          "Test a skill with a small exercise"
+        ],
+        [
+          "**Resources**",
+          "Find {advice_short}",
+          "Attend a training session or workshop",
+          "Note what will help you next year"
+        ],
+        [
+          "**Profile**",
+          "Gather your experience in one document",
+          "Update your LinkedIn profile",
+          "Write the first version of your CV"
+        ],
+        [
+          "**Rhythm**",
+          "One session a week",
+          "One session a week",
+          "A one-page plan for what comes next"
+        ]
+      ],
+      "kpi_dashboard": [
+        [
+          "Marker",
+          "Suggested target",
+          "Correction signal",
+          "What to do"
+        ],
+        [
+          "Sessions held",
+          "1 a week",
+          "2 weeks skipped in a row",
+          "Shorten the session to 1 hour rather than stopping"
+        ],
+        [
+          "Careers explored",
+          "Aim for 3 in month 1",
+          "None of them appeals to you",
+          "Go back to the 10 other paths in your result and read job ads for 2 of them"
+        ],
+        [
+          "Messages sent",
+          "Aim for 3 to 5 over month 2",
+          "No reply after a week",
+          "Follow up with template 2, then write to someone else"
+        ],
+        [
+          "Conversations",
+          "Aim for 2 or 3 over the 90 days",
+          "No conversation by week 8",
+          "Ask your supervisor or a former lab member for an introduction"
+        ]
+      ],
+      "kpi_tracker": {
+        "header": [
+          "Week",
+          "Session held",
+          "Careers explored",
+          "Messages sent",
+          "Conversations",
+          "Notes"
+        ],
+        "row": [
+          "**W{w}**",
+          "—",
+          "—",
+          "—",
+          "—",
+          ""
+        ]
+      },
+      "weeks": [
+        {
+          "num": 1,
+          "objective": "Take stock of what you can do",
+          "kpi": "a list of skills",
+          "hours": [
+            [
+              "List about ten skills you use in your research: actions (designing an experiment, analyzing data, supervising an intern, presenting), not topics.",
+              "Mark the ones you enjoy and the ones you would rather stop doing.",
+              "Reread your top 5 on this site and note the 3 careers that intrigue you most."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A ranked list of skills. Three careers to dig into."
+        },
+        {
+          "num": 2,
+          "objective": "Understand three careers",
+          "kpi": "3 half-page notes",
+          "hours": [
+            [
+              "For each of your 3 careers, read 2 or 3 real job ads on {offer_sites}.",
+              "For each career, note the tasks, the skills asked for and the vocabulary that keeps coming back.",
+              "Write one sentence: what draws you, what puts you off."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "Three half-page notes, in your own words."
+        },
+        {
+          "num": 3,
+          "objective": "Find the resources near you",
+          "kpi": "1 training session or workshop chosen",
+          "hours": [
+            [
+              "Browse {ed_training}.",
+              "Sign up for a training session or workshop in the next three months.",
+              "Note how to reach {advice_service}: you will need it later."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A training session or workshop in your calendar. The right contacts noted."
+        },
+        {
+          "num": 4,
+          "objective": "First checkpoint",
+          "kpi": "2 careers kept, about ten names",
+          "hours": [
+            [
+              "Reread your three notes. Keep two and write in five lines why.",
+              "List about ten people who do these jobs: former members of your lab, PhDs from your doctoral school or university on LinkedIn.",
+              "Add them to the “People” tab of your tracker."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "None of the careers appeals to you → that is not a failure. Go back to the 10 other paths in your result and redo week 2 with two of them."
+          ],
+          "outcome": "Two careers kept, with your reasons. A list of people to contact."
+        },
+        {
+          "num": 5,
+          "objective": "Write to the first people",
+          "kpi": "3 messages sent",
+          "hours": [
+            [
+              "Choose 3 people from your list, starting with those you share something with (lab, school, city).",
+              "Adapt template 1 to each: one sentence on what led you to them, an ask for 15 minutes.",
+              "Send the 3 messages and log them in your tracker."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "Three messages sent. A follow-up date noted for each."
+        },
+        {
+          "num": 6,
+          "objective": "Prepare your first informational interview",
+          "kpi": "5 questions ready",
+          "hours": [
+            [
+              "Prepare 5 questions: a typical day, the path to the role, the skills that really matter, what surprised them, who to talk to next.",
+              "Follow up with template 2 on anyone who has not replied for a week.",
+              "If a conversation is set, reread the person's profile and note what you want to learn."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No reply → this is common and not personal. Write to 2 other people on your list, preferably through a shared contact."
+          ],
+          "outcome": "Questions ready. Follow-ups sent. A first conversation set, if possible."
+        },
+        {
+          "num": 7,
+          "objective": "Update your profile",
+          "kpi": "LinkedIn profile updated",
+          "hours": [
+            [
+              "Rewrite your LinkedIn headline and “About” section (see the preparation checklist). No need to signal that you are looking for a job.",
+              "Translate three lines of your background into plain language: what you did, and what it made possible.",
+              "Have your first informational interview if it falls this week, then note what you learned."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A profile that says what you can do. Three lines translated."
+        },
+        {
+          "num": 8,
+          "objective": "Second conversation and monthly review",
+          "kpi": "2 conversations in total",
+          "hours": [
+            [
+              "Have or schedule a second conversation.",
+              "Compare what you heard with your career notes: what has changed?",
+              "Send a thank-you note to everyone who gave you their time."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No conversation yet → ask your supervisor or a former lab member to introduce you to someone in their network."
+          ],
+          "outcome": "Two conversations held or scheduled. Career notes corrected by reality."
+        },
+        {
+          "num": 9,
+          "objective": "Test a skill",
+          "kpi": "1 small exercise done",
+          "hours": [
+            [
+              "Choose a small exercise close to the target career, for example {portfolioFocus}.",
+              "Make a first version in one session: the goal is to try, not to be perfect.",
+              "Note what you enjoyed and what was hard."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A first concrete exercise, and a truer idea of the real work."
+        },
+        {
+          "num": 10,
+          "objective": "A targeted conversation",
+          "kpi": "1 conversation about your preferred career",
+          "hours": [
+            [
+              "Write to someone who does the career that draws you most, ideally someone who hires.",
+              "Prepare one precise question: “If you received my application in a year, what would make the difference?”",
+              "Note their answer: it is your list of skills to strengthen before your contract ends."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A targeted conversation, scheduled or held. A list of skills to strengthen."
+        },
+        {
+          "num": 11,
+          "objective": "Write the first version of your CV",
+          "kpi": "CV version 1",
+          "hours": [
+            [
+              "From your preparation-checklist document, write a CV of 2 pages max.",
+              "Reuse the vocabulary of the job ads you read in week 2.",
+              "Ask someone you met during these weeks, or {advice_service}, to review it."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A version 1 CV, ready to be refined."
+        },
+        {
+          "num": 12,
+          "objective": "Decide what comes next",
+          "kpi": "a one-page plan",
+          "hours": [
+            [
+              "Write one page: the target career, the skills to strengthen before your contract ends, the people to contact again.",
+              "Note the date when you will have about 18 months left: on that day, retake this assessment to move to the Preparation rhythm.",
+              "Thank the people who helped you and tell them what you decided."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A chosen direction, a one-page plan and a date to move to the next rhythm."
+        }
+      ]
+    },
+    "prepare": {
+      "name": "Preparation",
+      "pace": "about 4 hours a week",
+      "intro": "Two sessions of about 2 hours a week: the first for networking and the market, the second for your application materials and practice. The plan moves in three steps: target, meet, position yourself. By the end, you will have tested your CV on real job ads and you will know what to do the day your contract ends.",
+      "edu_notes": {},
+      "month_titles": [
+        "Target: Weeks 1–4",
+        "Meet: Weeks 5–8",
+        "Position Yourself: Weeks 9–12"
+      ],
+      "month_intros": [
+        "Click a week to see its two sessions. This month, you choose two career families and prepare your tools.",
+        "This month, you talk with people who do these jobs and learn how hiring works there.",
+        "This month, you test your materials on a few real job ads and prepare for the end of your contract."
+      ],
+      "session_labels": [
+        "Session 1: network and market (about 2 hours)",
+        "Session 2: materials and practice (about 2 hours)"
+      ],
+      "non_negotiables": [
+        "Two sessions of about 2 hours a week, at fixed times. Your research comes first, but your sessions never slip two weeks in a row.",
+        "Every session starts and ends with your tracker.",
+        "No more than 20 minutes per session polishing your CV, except in the week you write it."
+      ],
+      "pillars": [
+        [
+          "Pillar",
+          "Weeks 1–4",
+          "Weeks 5–8",
+          "Weeks 9–12"
+        ],
+        [
+          "**Target**",
+          "Choose 2 career families",
+          "Test them against reality",
+          "Keep 1 or 2 precise job titles"
+        ],
+        [
+          "**CV**",
+          "Write a master CV",
+          "Plan 2 tailored versions",
+          "Test the CV on a few real job ads"
+        ],
+        [
+          "**Network**",
+          "List about fifteen people",
+          "Have 2 or 3 informational interviews",
+          "Ask for introductions"
+        ],
+        [
+          "**Interviews**",
+          "Prepare a 90-second introduction",
+          "Write your first STAR stories",
+          "Do a mock interview"
+        ],
+        [
+          "**Resources**",
+          "Book a session with {advice_short}",
+          "Attend a training session or workshop",
+          "Prepare the end-of-contract steps"
+        ],
+        [
+          "**Tracking**",
+          "Set up the tracker",
+          "Do a monthly review",
+          "Set the date to switch to active search"
+        ]
+      ],
+      "kpi_dashboard": [
+        [
+          "Marker",
+          "Suggested target",
+          "Correction signal",
+          "What to do"
+        ],
+        [
+          "Sessions held",
+          "2 a week",
+          "Fewer than one session for 2 weeks",
+          "Keep at least session 1: a network takes time to build"
+        ],
+        [
+          "Messages sent",
+          "Aim for 2 to 3 a week from month 2",
+          "No reply over 2 weeks",
+          "Rewrite your opening: start with what connects you to the person, not with your background"
+        ],
+        [
+          "Conversations",
+          "Aim for 2 or 3 over month 2",
+          "No conversation by week 8",
+          "Go through an introduction (template 3) rather than a cold message"
+        ],
+        [
+          "Test applications",
+          "Aim for 2 to 4 over month 3",
+          "No response to your applications",
+          "Have someone from the target sector review your CV"
+        ],
+        [
+          "STAR stories",
+          "Aim for 3 by the end of month 2",
+          "You are stuck on a result",
+          "Describe what changed, without a number if you do not have a reliable one"
+        ]
+      ],
+      "kpi_tracker": {
+        "header": [
+          "Week",
+          "Sessions held",
+          "Messages sent",
+          "Conversations",
+          "Applications",
+          "Notes"
+        ],
+        "row": [
+          "**W{w}**",
+          "—",
+          "—",
+          "—",
+          "—",
+          ""
+        ]
+      },
+      "weeks": [
+        {
+          "num": 1,
+          "objective": "Choose two career families",
+          "kpi": "2 career families, tracker set up",
+          "hours": [
+            [
+              "Reread your top 5 and choose two career families to prepare for.",
+              "For each, read 4 or 5 job ads on {offer_sites}. Note the skills and vocabulary that keep coming back."
+            ],
+            [
+              "Set up your tracker (see the preparation checklist).",
+              "Take stock of your research skills: actions, not topics."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "Two career families chosen. A tracker ready."
+        },
+        {
+          "num": 2,
+          "objective": "Translate your research",
+          "kpi": "master CV version 1",
+          "hours": [
+            [
+              "List about fifteen people to contact in the coming months: former PhDs from your lab or doctoral school, the lab's industry contacts, seminar speakers.",
+              "Note for each what connects you to them."
+            ],
+            [
+              "Write your master CV from your skills inventory.",
+              "Use the prompts below to rewrite your CV lines in the vocabulary of the job ads. Reread everything: nothing may be invented."
+            ]
+          ],
+          "micro_prompts": true,
+          "triggers": [],
+          "outcome": "A version 1 master CV. A list of people to contact."
+        },
+        {
+          "num": 3,
+          "objective": "Use the free resources",
+          "kpi": "1 appointment or workshop booked",
+          "hours": [
+            [
+              "Book a session with {advice_service}.",
+              "Browse {ed_training} and sign up for a session."
+            ],
+            [
+              "Update your LinkedIn profile (see the preparation checklist).",
+              "Write your 90-second introduction: who you are, what you can do, what you are looking for."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "An appointment or workshop in your calendar. An updated profile. A 90-second introduction."
+        },
+        {
+          "num": 4,
+          "objective": "First messages and checkpoint",
+          "kpi": "3 messages sent",
+          "hours": [
+            [
+              "Send 3 messages based on template 1, starting with the people closest to you.",
+              "Log them with a follow-up date."
+            ],
+            [
+              "Monthly review: do your two career families still hold?",
+              "Record yourself giving your 90-second introduction. Listen back and simplify."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "One career family no longer appeals to you → replace it now rather than dragging it into month 3."
+          ],
+          "outcome": "Three messages sent. Targets confirmed or corrected."
+        },
+        {
+          "num": 5,
+          "objective": "Start the informational interviews",
+          "kpi": "1 conversation scheduled",
+          "hours": [
+            [
+              "Follow up with template 2 on anyone who has not replied for a week.",
+              "Send 2 or 3 new messages."
+            ],
+            [
+              "Prepare your informational interview questions: typical day, path, skills that matter, how hiring works, who to talk to next.",
+              "Write your first STAR story: situation, task, actions, concrete result."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A conversation scheduled. Questions ready. A first STAR story."
+        },
+        {
+          "num": 6,
+          "objective": "First informational interview",
+          "kpi": "1 conversation held",
+          "hours": [
+            [
+              "Have your first conversation. End with: “Who would you suggest I talk to?”",
+              "Send a thank-you the same day."
+            ],
+            [
+              "Prepare two tailored versions of your CV, one per career family.",
+              "Note what the conversation taught you about the vocabulary of the job and add it to the CV."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A conversation held and thanked. Two CV versions."
+        },
+        {
+          "num": 7,
+          "objective": "Understand how hiring works",
+          "kpi": "hiring calendar noted",
+          "hours": [
+            [
+              "Find out how your target careers hire: steps, calendar, tests (case study, technical test, competitive exam).",
+              {
+                "when": {
+                  "fr": true,
+                  "goals": [
+                    "academia"
+                  ]
+                },
+                "text": "Academic track: note the dates of the next CNU qualification campaign on Galaxie and of the CNRS, Inserm, INRAE or ITRF competitions that concern you."
+              },
+              {
+                "when": {
+                  "fr": false,
+                  "goals": [
+                    "academia"
+                  ]
+                },
+                "text": "Academic track: note the dates of the next hiring and funding campaigns in the countries that interest you."
+              },
+              "Send 2 new messages."
+            ],
+            [
+              "Write two more STAR stories: an obstacle you overcame, a collaboration with non-specialists.",
+              "Practice out loud: “Why leave research?” or “Why this role?”"
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "The hiring calendar of your targets noted. Three STAR stories."
+        },
+        {
+          "num": 8,
+          "objective": "Second informational interview and monthly review",
+          "kpi": "2 conversations in total",
+          "hours": [
+            [
+              "Have a second conversation, ideally in the other career family.",
+              "Ask someone you already met for an introduction (template 3)."
+            ],
+            [
+              "Monthly review: which career family draws you most after these conversations?",
+              "Choose 1 or 2 precise job titles for month 3."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No conversation yet → go through an introduction rather than a cold message, and ask your supervisor who they know."
+          ],
+          "outcome": "Two conversations. Precise job titles for month 3."
+        },
+        {
+          "num": 9,
+          "objective": "Test your CV on real job ads",
+          "kpi": "2 test applications",
+          "hours": [
+            [
+              "Choose 2 job ads very close to your target and send a tailored application to each.",
+              "Log them in your tracker."
+            ],
+            [
+              "Write a short cover letter: what you can do, why this organization, what you offer.",
+              "Have your CV reviewed by someone in the sector or by {advice_service}."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "Two applications sent. A reviewed cover letter."
+        },
+        {
+          "num": 10,
+          "objective": "The unsolicited application",
+          "kpi": "1 unsolicited application",
+          "hours": [
+            [
+              "Find 5 organizations that could hire you without a posted job, for example {company_sources}.",
+              "For one of them, find the right person to write to (a team lead, not only HR)."
+            ],
+            [
+              "Write a short unsolicited application, centered on a problem you can help them solve.",
+              {
+                "when": {
+                  "fr": true,
+                  "edu": [
+                    "ps",
+                    "pg",
+                    "pd"
+                  ]
+                },
+                "text": "For a small company doing R&D, add the “jeunes docteurs” argument of the research tax credit, after checking the current conditions."
+              }
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "A list of 5 organizations. One unsolicited application sent."
+        },
+        {
+          "num": 11,
+          "objective": "Mock interview and salaries",
+          "kpi": "1 mock interview",
+          "hours": [
+            [
+              "Ask a peer, someone you met, or {advice_service} for a mock interview.",
+              "Research salaries for your target roles: {salary_sources}."
+            ],
+            [
+              "Do the mock interview and note the three points to work on.",
+              "Rework the weakest answer and record yourself again."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No response to your test applications → normal at this stage. Have someone in the sector review your CV before sending more."
+          ],
+          "outcome": "A mock interview done. A realistic salary range noted."
+        },
+        {
+          "num": 12,
+          "objective": "Prepare for the end of your contract",
+          "kpi": "a plan for the last 6 months",
+          "hours": [
+            [
+              "Thank everyone who helped you and tell them where you stand.",
+              {
+                "when": {
+                  "fr": true,
+                  "edu": [
+                    "ps",
+                    "pg",
+                    "pd"
+                  ]
+                },
+                "text": "Note the end-of-contract steps: register with France Travail without waiting, ask your institution and France Travail about the ARE, and, if you need a residence permit, apply for the “recherche d'emploi ou création d'entreprise” permit before your current one expires."
+              },
+              {
+                "when": {
+                  "fr": false,
+                  "edu": [
+                    "ps",
+                    "pg",
+                    "pd"
+                  ]
+                },
+                "text": "Note the end-of-contract steps: your rights with the public employment service and, if needed, your residence permit or visa."
+              }
+            ],
+            [
+              "Write your plan for the last 6 months: target titles, priority organizations, people to contact again.",
+              "Note the date when you will have 6 months left: on that day, retake this assessment to move to the Active search rhythm."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [],
+          "outcome": "End-of-contract steps noted. A plan and a date to move to active search."
+        }
+      ]
+    },
+    "active": {
+      "name": "Active search",
+      "pace": "1 to 3 hours a day",
+      "intro": "A slot every weekday, in three blocks of about an hour: outreach, applications, practice. The targets shown are suggestions, to adapt to your sector; what matters is regularity.",
+      "edu_notes": {
+        "ps": "If you are still writing your thesis, stick to the first block (1 hour a day) until your defense, then move to all three blocks."
+      },
+      "month_titles": [
+        "Foundation: Weeks 1–4",
+        "Acceleration: Weeks 5–8",
+        "Closing: Weeks 9–12"
+      ],
+      "month_intros": [
+        "Click a week to see the detailed plan with timed blocks. The week's target is in the header badge.",
+        "The foundations are in place. The effort shifts from building to converting: conversations, introductions and interviews.",
+        "Do not ease off until the contract is signed. Parallel leads, negotiation and transition planning."
+      ],
+      "session_labels": [
+        "Outreach & Relationships",
+        "Applications & CV",
+        "Practice & Reflection"
+      ],
+      "non_negotiables": [
+        "A fixed slot every weekday: 1 hour minimum, 3 hours when you can. Phone in another room.",
+        "Every session starts with the tracker open. Log before you start; log when you finish.",
+        "Send something every day: an application, a message, a follow-up or a post.",
+        "No more than 20 minutes per session polishing your CV, unless you are applying that day."
+      ],
+      "pillars": [
+        [
+          "Pillar",
+          "Weeks 1–4",
+          "Weeks 5–8",
+          "Weeks 9–12"
+        ],
+        [
+          "**Search strategy**",
+          "Map your target roles and organizations",
+          "Prioritize warm contacts and introductions",
+          "Close the processes, negotiate"
+        ],
+        [
+          "**CV**",
+          "Build a master CV and 2 tailored versions",
+          "Adjust based on feedback",
+          "Adapt the CV to each final round"
+        ],
+        [
+          "**Network & outreach**",
+          "Messages every weekday",
+          "Conversations every week",
+          "Introductions and follow-up"
+        ],
+        [
+          "**Interview prep**",
+          "Mock interviews every week",
+          "STAR story bank and case practice",
+          "Employer-specific preparation"
+        ],
+        [
+          "**Follow-up & tracking**",
+          "Set up the tracker",
+          "Weekly process review",
+          "Regular follow-up of active processes"
+        ],
+        [
+          "**Mindset**",
+          "Daily discipline and rejection log",
+          "Weekly review and course corrections",
+          "Decision grid for offers"
+        ]
+      ],
+      "kpi_dashboard": [
+        [
+          "Marker",
+          "Suggested target",
+          "Correction signal",
+          "What to do"
+        ],
+        [
+          "Applications sent",
+          "Aim for 10 to 15 a week",
+          "Clearly fewer for a week",
+          "Prepare a few job ads in advance for the next day's sprint"
+        ],
+        [
+          "Outreach messages",
+          "Aim for 20 to 25 a week",
+          "Clearly fewer for a week",
+          "Add contacts from your alumni network and the communities of {fieldName}"
+        ],
+        [
+          "Replies to your messages",
+          "A few replies each week",
+          "Almost no replies for 2 weeks",
+          "Rewrite your opening: start from a problem the person cares about, not a compliment"
+        ],
+        [
+          "Interviews obtained",
+          "At least one now and then",
+          "No interview after about twenty applications",
+          "Redo the top third of your CV with the exact vocabulary of the job ads"
+        ],
+        [
+          "Conversations",
+          "Aim for 3 to 5 a week",
+          "Fewer than 2 for 2 weeks",
+          "Rely more on introductions"
+        ],
+        [
+          "Mock interviews",
+          "Aim for 2 a week",
+          "None for a week",
+          "Set one up with a peer, or record yourself alone"
+        ],
+        [
+          "No progress in 3 weeks",
+          "—",
+          "No interview and no reply",
+          "Re-examine your target roles. Have a few informational interviews before applying again"
+        ]
+      ],
+      "kpi_tracker": {
+        "header": [
+          "Week",
+          "Apps Sent",
+          "Outreaches",
+          "Replies",
+          "Interviews",
+          "Mocks Done",
+          "Notes"
+        ],
+        "row": [
+          "**W{w}**",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          ""
+        ]
+      },
+      "weeks": [
+        {
+          "num": 1,
+          "objective": "Setup, targeting and LinkedIn profile",
+          "kpi": "aim for 10 outreaches and 5 applications",
+          "hours": [
+            [
+              "**00:00–00:10** Open your target list. Identify about ten people to contact this week.",
+              "**00:10–00:30** Research 3 contacts: recent posts, organization news, mutual connections.",
+              "**00:30–00:55** Write and send 5 personalized connection requests.",
+              "**00:55–01:00** Log everything in the tracker."
+            ],
+            [
+              "**01:00–01:15** Pull 3 target job ads from {offer_sites}.",
+              "**01:15–01:35** Run prompt A (week 2) on ad #1.",
+              "**01:35–01:55** Rewrite the top 3 lines of your master CV to reflect what ad #1 asks for.",
+              "**01:55–02:00** Set ad #2 aside for tomorrow."
+            ],
+            [
+              "**02:00–02:10** Record yourself answering: “Introduce yourself in 90 seconds.”",
+              "**02:10–02:35** Rewrite your answer using the STAR method. Record again.",
+              "**02:35–02:55** Draft a LinkedIn post: one lesson from your research, in plain language.",
+              "**02:55–03:00** Log your numbers. Set tomorrow's 3 priorities."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Almost no replies after about fifteen messages → rewrite your opening. Remove academic jargon. Start with the problem you can solve, not your background.",
+            "No interview after about ten applications → redo your CV summary with the exact vocabulary of the job ads."
+          ],
+          "outcome": "LinkedIn profile updated. Master CV version 1. About ten people contacted. First applications sent. Tracker running."
+        },
+        {
+          "num": 2,
+          "objective": "CV and outreach momentum",
+          "kpi": "aim for 15 outreaches, 10 applications, 2 mock interviews",
+          "hours": [
+            [
+              "**00:00–00:05** Open the tracker. Line up about ten contacts for today.",
+              "**00:05–00:20** Research 3 contacts. Note one specific hook per person.",
+              "**00:20–00:45** Write and send 5 messages (3 personalized, 2 from a template).",
+              "**00:45–01:00** Reply to every response, book call slots."
+            ],
+            [
+              "**01:00–01:05** Pull 3 job ads. Paste the links into the tracker.",
+              "**01:05–01:20** Run prompt A on ad #2.",
+              "**01:20–01:40** Adapt the top third of your CV to the keywords of ad #2.",
+              "**01:40–01:55** Send one tailored application for ad #1. Log the reference.",
+              "**01:55–02:00** Set ad #3 aside."
+            ],
+            [
+              "**02:00–02:05** Pick 2 behavioral questions for today.",
+              "**02:05–02:30** Record 2 STAR answers (90 seconds each). Spot your verbal tics.",
+              "**02:30–02:45** Write a “Problem, method, result” paragraph about your main research achievement.",
+              "**02:45–02:55** Check your targets for the week. Adjust if needed.",
+              "**02:55–03:00** Log your numbers."
+            ]
+          ],
+          "micro_prompts": true,
+          "triggers": [
+            "Almost no replies → test an opening based on a problem rather than a compliment.",
+            "Still no interview → redo the top third of your CV. Use the exact words of the job ad in your top 3 lines."
+          ],
+          "outcome": "CV version 2 aligned with your target job types. Messages and applications sent. 2 interview answers recorded. Tracker up to date."
+        },
+        {
+          "num": 3,
+          "objective": "Nearby organizations and introductions",
+          "kpi": "aim for 5 introduction requests, 15 applications",
+          "hours": [
+            [
+              "**00:00–00:15** Identify 5 organizations in your region in your target sector, for example {company_sources}.",
+              "**00:15–00:40** Find 2 employees per organization (R&D, product or scientific roles). Add them to your list.",
+              "**00:40–00:55** Write 3 introduction requests to close contacts (template 3).",
+              "**00:55–01:00** Send. Log."
+            ],
+            [
+              "**01:00–01:20** Pull 5 job ads, score them 1 to 5 for fit.",
+              "**01:20–01:45** Send 2 fully tailored applications (prompts A and C).",
+              "**01:45–01:55** Update the tracker.",
+              "**01:55–02:00** Line up 2 more applications for tomorrow."
+            ],
+            [
+              "**02:00–02:25** Record a full 15-minute mock interview with 3 questions.",
+              "**02:25–02:45** Debrief: verbal tics, missing examples, weak transitions.",
+              "**02:45–02:55** LinkedIn post: present a research result as a lesson useful outside the lab.",
+              "**02:55–03:00** Mini weekly review."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No coffee chat in sight → widen your geographic radius or target organizations that allow remote work.",
+            "Introduction requests unanswered → reconnect simply first (a comment, some news) before asking."
+          ],
+          "outcome": "About ten organizations in your tracker. Employees identified. 2 coffee chats scheduled. Introductions requested."
+        },
+        {
+          "num": 4,
+          "objective": "Process review and checkpoint",
+          "kpi": "monthly review, aim for 15 applications",
+          "hours": [
+            [
+              "**00:00–00:20** Follow up on messages from weeks 2 and 3 unanswered for a week.",
+              "**00:20–00:45** Prepare your coffee chats: 3 questions per person, one specific ask.",
+              "**00:45–01:00** Hold or schedule 2 coffee chats."
+            ],
+            [
+              "**01:00–01:20** Application sprint: read 5 ads, send 2.",
+              "**01:20–01:40** Find the applications whose ad matched you best. What do they have in common?",
+              "**01:40–01:55** Rework the weakest section of your CV based on that.",
+              {
+                "when": {
+                  "fr": true,
+                  "edu": [
+                    "ps",
+                    "pg",
+                    "pd"
+                  ]
+                },
+                "text": "**01:55–02:00** Contract ending soon? Register with France Travail without waiting and ask your institution who will pay the ARE. If you need a residence permit, prepare your application for the “recherche d'emploi ou création d'entreprise” permit."
+              },
+              {
+                "when": {
+                  "fr": false,
+                  "edu": [
+                    "ps",
+                    "pg",
+                    "pd"
+                  ]
+                },
+                "text": "**01:55–02:00** Contract ending soon? Check your rights with the public employment service and, if needed, your residence permit."
+              },
+              {
+                "when": {
+                  "edu": [
+                    "ms",
+                    "mg"
+                  ]
+                },
+                "text": "**01:55–02:00** Plan next week."
+              }
+            ],
+            [
+              "**02:00–02:20** Full mock interview (20 minutes, recorded).",
+              "**02:20–02:40** Monthly review: applications, interviews, replies, conversations.",
+              "**02:40–02:55** Note the targeting adjustments for month 2.",
+              "**02:55–03:00** Set the priorities for week 5."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No interview after about thirty applications → stop cold applications for a week. Route every application through a conversation.",
+            "Still few interviews → re-examine your targeting. Do the roles really match your profile?"
+          ],
+          "outcome": "Month 1 review done. CV at version 3. Conversations scheduled. Month 2 plan written."
+        },
+        {
+          "num": 5,
+          "objective": "Interview system and warm follow-ups",
+          "kpi": "aim for 20 outreaches, 2 mock interviews, 2 coffee chats",
+          "hours": [
+            [
+              "**00:00–00:10** Go back over the month 1 tracker. Identify your 5 most promising warm contacts with no reply.",
+              "**00:10–00:35** Send 5 follow-ups with template 2. Be specific about what you are asking.",
+              "**00:35–00:55** Schedule 2 coffee chats this week with {referralFocus}.",
+              "**00:55–01:00** Log everything."
+            ],
+            [
+              "**01:00–01:15** Pull 3 new job ads. Score them 1 to 5. Only work on those scored 4 or more.",
+              "**01:15–01:40** Send 2 tailored applications. Use prompt C to rewrite 3 lines per application.",
+              "**01:40–01:55** What do the month 1 applications that worked have in common?",
+              "**01:55–02:00** Apply one lesson from that analysis tomorrow."
+            ],
+            [
+              "**02:00–02:05** Pick your weakest answer from the month 1 mock interviews.",
+              "**02:05–02:30** Rebuild it around {interviewFocus}. Record yourself twice.",
+              "**02:30–02:45** Start your STAR story bank: write story #1 in full.",
+              "**02:45–02:55** Check your targets. Set tomorrow's priorities.",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Still few interviews → pause cold applications for 3 days. Have 3 informational interviews first to check your positioning.",
+            "No interview yet → your CV is the bottleneck. Make the summary start with the target job title, not your background."
+          ],
+          "outcome": "STAR story #1 done. Warm contacts followed up. 2 coffee chats scheduled. Tracker up to date."
+        },
+        {
+          "num": 6,
+          "objective": "STAR story bank and first portfolio pieces",
+          "kpi": "aim for 15 applications and 5 STAR stories",
+          "hours": [
+            [
+              "**00:00–00:10** Identify about ten new contacts at organizations close to {fieldName}.",
+              "**00:10–00:40** Send 8 personalized messages. At least half must cite a specific post, paper or project.",
+              "**00:40–00:55** Hold or prepare a coffee chat. Send the agenda in advance.",
+              "**00:55–01:00** Log everything."
+            ],
+            [
+              "**01:00–01:10** Select today's 2 job ads.",
+              "**01:10–01:30** Run prompt A on both. Keywords common to both ads must appear in your CV.",
+              "**01:30–01:50** Send 2 applications, one of them through an introduction or a warm contact.",
+              "**01:50–02:00** Start building {portfolioFocus}."
+            ],
+            [
+              "**02:00–02:30** Write STAR stories #2 and #3: a failure you recovered from, a collaboration with non-scientists.",
+              "**02:30–02:45** {w6_drill}",
+              "**02:45–02:55** Check your targets.",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Replies but no interviews → your messages work but your CV does not convert. Have someone in your target sector read it.",
+            "Weak technical answers in mock interviews → add 20 minutes of technical practice to the third block every day."
+          ],
+          "outcome": "Five STAR stories written. First portfolio pieces. Applications sent. Interviews scheduled or held."
+        },
+        {
+          "num": 7,
+          "objective": "Introductions and process depth",
+          "kpi": "aim for 30 outreaches and 2 final-round preps",
+          "hours": [
+            [
+              "**00:00–00:15** Identify about ten people in your network who could introduce you to a target organization. Write each request with template 3.",
+              "**00:15–00:40** Send 8 introduction requests or warm messages.",
+              "**00:40–00:55** Hold a coffee chat. At the end, ask: “Who would you suggest I talk to?”",
+              "**00:55–01:00** Log every name mentioned this week."
+            ],
+            [
+              "**01:00–01:15** Focus on roles where you have a warm contact or an introduction.",
+              "**01:15–01:40** Send 2 or 3 applications backed by a recommendation.",
+              "**01:40–01:55** Full review: how many active processes? What is the next step for each? Set follow-up dates.",
+              "**01:55–02:00** Send overdue follow-ups."
+            ],
+            [
+              "**02:00–02:30** Full mock interview (20 minutes, recorded), with a peer or alone. Debrief: verbal tics, missing examples, weak opening, vague close.",
+              "**02:30–02:45** Write STAR stories #6 and #7: a result achieved in {fieldName}, working under pressure.",
+              "**02:45–02:55** {w7_drill}",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Few interviews by the end of week 7 → put most of your effort into applications backed by an introduction.",
+            "Introduction requests ignored → your ask is vague or premature. Help first (share their content, introduce someone)."
+          ],
+          "outcome": "Introductions requested. Two final rounds prepared. STAR bank at 7 stories. Process map up to date."
+        },
+        {
+          "num": 8,
+          "objective": "Offer preparation and salary research",
+          "kpi": "aim for 15 applications and a complete STAR bank",
+          "hours": [
+            [
+              "**00:00–00:15** Follow up on every active process silent for 5 days or more.",
+              "**00:15–00:45** Send about ten messages, prioritizing organizations where you already have an application in progress.",
+              "**00:45–01:00** Schedule 2 coffee chats with people recently hired by your target organizations."
+            ],
+            [
+              "**01:00–01:20** Research salaries for your 3 priority target roles: {salary_sources}. Log them in the tracker.",
+              "**01:20–01:40** Send 2 applications.",
+              "**01:40–01:55** Write your negotiation line: “Based on my research and what I bring in [specific skill], I was considering [range]. Is there any flexibility?” Rehearse it out loud.",
+              "**01:55–02:00** Plan next week."
+            ],
+            [
+              "**02:00–02:25** Final-round mock interview: a technical question on {fieldName}, a question about a failure, “Why us?” and your salary expectations.",
+              "**02:25–02:40** Write STAR stories #8 to #10: a concrete result, a moment of initiative, your answer to “Where do you see yourself in 5 years?”",
+              "**02:40–02:55** Month 2 review: interviews obtained, replies, results by channel (direct message, introduction, job boards).",
+              "**02:55–03:00** Adjust month 3 priorities from this review."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No offer in sight after 8 weeks → do not panic, but correct course. Schedule 3 informational interviews in the coming days to check your positioning.",
+            "Still few interviews → test a few applications to neighboring roles this week to see whether another title works better."
+          ],
+          "outcome": "STAR bank complete. Salary research done. Negotiation line rehearsed. Month 2 review done."
+        },
+        {
+          "num": 9,
+          "objective": "Keep every process moving",
+          "kpi": "aim for 25 outreaches and 2 final rounds",
+          "hours": [
+            [
+              "**00:00–00:10** List each active process by stage. Your time goes to the most advanced first.",
+              "**00:10–00:40** Send about ten messages. Even with processes under way, keep going: a process that looks solid can stop overnight.",
+              "**00:40–00:55** Follow up on every process silent for 4 days or more. Brief and direct: where does the process stand?",
+              "**00:55–01:00** Log."
+            ],
+            [
+              "**01:00–01:15** Send 2 or 3 applications, even if you are expecting an offer.",
+              "**01:15–01:40** Study your most advanced process in depth: recent publications, funding, products, org chart, main challenges.",
+              "**01:40–01:55** Prepare your answer to “Why us?” for each active process.",
+              "**01:55–02:00** Plan what comes next."
+            ],
+            [
+              "**02:00–02:30** Final-round simulation (25 minutes) for your most advanced process, ideally with a peer playing the recruiter.",
+              "**02:30–02:45** Prepare 3 closing questions that show perspective: “What does success look like in the first months?”, “What is the team's biggest challenge right now?”",
+              "**02:45–02:55** Check your targets. If one is behind, add 30 minutes tomorrow.",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Tempted to slow down because “one process is going well” → until you have a written, signed offer, keep going.",
+            "No final round by the end of week 9 → devote the second block to introduction-backed applications for a week."
+          ],
+          "outcome": "Final rounds under way. Several processes open at different stages. Employer-specific prep done for the two most advanced."
+        },
+        {
+          "num": 10,
+          "objective": "Parallel leads until signature",
+          "kpi": "aim for 15 applications and 1 written offer",
+          "hours": [
+            [
+              "**00:00–00:10** Update every row of your tracker. Flag anything stuck for a week.",
+              "**00:10–00:35** Send 8 targeted messages to your 3 priority organizations.",
+              "**00:35–00:55** Send everyone who interviewed you last week something useful (an article, an idea), not just a follow-up.",
+              "**00:55–01:00** Log."
+            ],
+            [
+              "**01:00–01:15** Send 2 or 3 applications to keep leads open.",
+              "**01:15–01:40** Build your offer evaluation grid: salary floor, scope, location, prospects, team. Rank by importance.",
+              "**01:40–01:55** Find out what a fair offer looks like for {targetRoles} roles in your region. Gather 3 comparison points.",
+              "**01:55–02:00** Draft your negotiation script."
+            ],
+            [
+              "**02:00–02:20** Final mock interview for each process whose final round is close.",
+              "**02:20–02:40** Rehearse your negotiation out loud, including the silence after you state your number.",
+              "**02:40–02:55** {w10_research}",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Offer received but it feels low → do not accept on the spot. Say: “Thank you, I am very interested in this offer. Could I have a few days to consider it?” Then negotiate with your script.",
+            "No written offer yet → keep the same rhythm until signature."
+          ],
+          "outcome": "Offer evaluation grid written. Negotiation script rehearsed. Open leads maintained."
+        },
+        {
+          "num": 11,
+          "objective": "Negotiation and backup leads",
+          "kpi": "decision on the offer, a few backup applications",
+          "hours": [
+            [
+              "**00:00–00:15** If you have an offer: send a personal note to each contact who helped you.",
+              "**00:15–00:40** Keep part of your outreach going until the contract is signed and the start date set.",
+              "**00:40–00:55** Follow up on processes that could produce another offer: a second offer is your best negotiation lever.",
+              "**00:55–01:00** Log."
+            ],
+            [
+              "**01:00–01:20** If you have not negotiated yet, do it today. Use your script. State your number. Stay silent.",
+              "**01:20–01:40** Read any contract in detail: intellectual property, non-compete clause, notice period, probation, variable pay.",
+              "**01:40–01:55** If you have no offer yet: send a few applications and ask for a few introductions, today.",
+              "**01:55–02:00** Update the tracker."
+            ],
+            [
+              "**02:00–02:20** Transition prep: what must you finish, hand over or wrap up before your start date?",
+              "**02:20–02:40** {w11_research}",
+              "**02:40–02:55** 11-week review: what have you learned about yourself and your approach?",
+              "**02:55–03:00** Log."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "Pressure to accept quickly → ask for a few days to think. A serious employer usually grants them; a flat refusal is a signal to take seriously.",
+            "Negotiation stuck on salary → ask: “What flexibility is there on [title / start date / remote days / signing bonus]?”"
+          ],
+          "outcome": "Contract read in full. Negotiation done. A solid alternative among your leads. Transition plan sketched. Thank-yous sent."
+        },
+        {
+          "num": 12,
+          "objective": "Sign, close and prepare what comes next",
+          "kpi": "offer signed, or a plan for the next 30 days",
+          "hours": [
+            [
+              "**00:00–00:20** Write to everyone who helped, recommended you or gave you a conversation. Tell them what they brought you.",
+              "**00:20–00:45** If you are still searching: full sprint today, applications and outreach.",
+              "**00:45–01:00** Update your LinkedIn profile once the offer is signed."
+            ],
+            [
+              "**01:00–01:30** Sign the offer (if not done yet). Reread every clause one last time.",
+              "**01:30–01:50** Write your pre-start learning plan: what do you need to know about the organization, team and field?",
+              "**01:50–02:00** Archive your tracker. Keep every template, script and STAR story."
+            ],
+            [
+              "**02:00–02:20** 90-day retrospective: what worked, what did not, what you would change. One page is enough.",
+              "**02:20–02:40** {w12_relationships}",
+              "**02:40–03:00** Close this chapter deliberately. You earned it."
+            ]
+          ],
+          "micro_prompts": false,
+          "triggers": [
+            "No offer by the end of week 12 → that is not a failure, it is information. Which channel produced the most conversations? Which roles, the most interviews? Keep what worked and drop the rest for the next 30 days.",
+            "Offer below your expectations → use the retrospective to tell whether the issue is targeting, positioning or volume."
+          ],
+          "outcome": "Offer signed or a plan for the next 30 days. Key relationships thanked. Retrospective done."
+        }
+      ]
+    }
+  },
   "choices": {
+    "offer_sites": {
+      "rules": [
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "the ABG website (jobs for PhDs), Apec and LinkedIn"
+        }
+      ],
+      "fallback": "EURAXESS, LinkedIn and organizations' career pages"
+    },
+    "advice_service": {
+      "rules": [
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "Apec, which offers free advice to recent graduates and professionals"
+        }
+      ],
+      "fallback": "your university's career service"
+    },
+    "advice_short": {
+      "rules": [
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "Apec and ABG"
+        }
+      ],
+      "fallback": "your university's career service"
+    },
+    "ed_training": {
+      "rules": [
+        {
+          "when": {
+            "fr": true,
+            "edu": [
+              "ps"
+            ]
+          },
+          "text": "your doctoral school's training catalog (often on ADUM): look for modules on career development and the Doctoriales"
+        },
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "ABG events and those of your university's PhD network"
+        }
+      ],
+      "fallback": "your university's career workshops and your country's PhD associations"
+    },
+    "salary_sources": {
+      "rules": [
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "Apec salary studies, the sector's collective agreement pay scales and your contacts"
+        }
+      ],
+      "fallback": "sector salary surveys, employer review sites and your contacts"
+    },
+    "company_sources": {
+      "rules": [
+        {
+          "when": {
+            "fr": true
+          },
+          "text": "your lab's industry partners, companies that host CIFRE PhD students, startups in your university's incubator"
+        }
+      ],
+      "fallback": "your lab's industry partners and startups in your university's incubator"
+    },
     "w6_drill": {
       "rules": [
         {
@@ -956,10 +1988,10 @@
               "consulting"
             ]
           },
-          "text": "Practice one full case framework walkthrough (McKinsey/BCG-style). Time yourself at 8 minutes."
+          "text": "Practice a full case with a problem-solving framework. Time yourself."
         }
       ],
-      "fallback": "Record yourself answering: \"Why are you leaving research?\" in under 90 seconds. No negativity, no ambiguity."
+      "fallback": "Record yourself answering “Why are you leaving research?” in under 90 seconds. No negativity, no ambiguity."
     },
     "w7_drill": {
       "rules": [
@@ -972,10 +2004,10 @@
               "consulting"
             ]
           },
-          "text": "Draft a 150-word \"point of view\" on a specific challenge in your target sector. This becomes a LinkedIn post and a conversation opener."
+          "text": "Write a short point of view on a specific issue in your target sector. It becomes a LinkedIn post and a conversation opener."
         }
       ],
-      "fallback": "Prepare 3 smart questions to ask at your next screen interview. Each must show you have researched the company."
+      "fallback": "Prepare 3 sharp questions for your next interview. Each must show you have researched the organization."
     },
     "w10_research": {
       "rules": [
@@ -986,10 +2018,10 @@
               "rd"
             ]
           },
-          "text": "Research equity and total compensation norms for your target sector — salary is rarely the full picture."
+          "text": "Research total compensation in your target sector (equity, profit-sharing, benefits): salary is not everything."
         }
       ],
-      "fallback": "Review the employment contract checklist: notice period · IP clauses · non-compete terms · vacation policy."
+      "fallback": "Review the points of the employment contract: notice period, intellectual property, non-compete, leave."
     },
     "w11_research": {
       "rules": [
@@ -1000,10 +2032,10 @@
               "startup"
             ]
           },
-          "text": "Research your future team: who will you work with? What are they publishing or building? What should you read before day one?"
+          "text": "Research your future team: who will you work with? What do they publish or build? What should you read before day one?"
         }
       ],
-      "fallback": "Research your future organization: recent strategy documents, annual reports, org chart, key stakeholders."
+      "fallback": "Research your future organization: recent strategy documents, annual reports, org chart, key people."
     },
     "w12_relationships": {
       "rules": [
@@ -1014,10 +2046,10 @@
               "bridge_builder"
             ]
           },
-          "text": "Map 3 relationships from this search that you want to maintain actively. Schedule a quarterly check-in with each."
+          "text": "Pick 3 relationships built during this search that you want to keep up. Plan a regular check-in with each."
         }
       ],
-      "fallback": "Think about who in your new organization you want to get to know in the first 30 days. Make a list of 5 names and a reason for each."
+      "fallback": "Think about the people at your new organization you want to get to know in your first weeks. Note a few names, with a reason for each."
     },
     "cv_level": {
       "rules": [
@@ -1082,7 +2114,7 @@
               "startup"
             ]
           },
-          "text": "startup"
+          "text": "a startup"
         }
       ],
       "fallback": "industry"
