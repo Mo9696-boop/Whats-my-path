@@ -6,9 +6,9 @@ Commands below are typed in a terminal opened in the project folder. You need No
 
 Keep these values private (never paste them in a chat, an email or a public file): the Supabase **service key** (secret key), the **Google API key**, and **RATE_LIMIT_SALT**.
 
-## 0. Before go-live: fill in the placeholders
+## 0. Before go-live: check your contact details
 
-Open `public/privacy.html` and replace every placeholder with your real details: `[NOM DU RESPONSABLE]`, `[CONTACT NAME]`, `[ADRESSE DE CONTACT]`, `[CONTACT EMAIL]` (the French and English versions each have one of each; search the file for `[`). The page tells people to write to this address to erase their email, so it must be an address you read. Do not go live while a `[...]` is left. You may want a lawyer or your institution's data-protection officer to read the page: it is written in good faith but is not legal advice.
+`public/privacy.html` names you as the person responsible and gives your contact email. The page tells people to write to this address to erase their email or a result, so it must be an address you read. To change it later (for example to an address on your own domain), search the file for the current address and replace every occurrence (4 places).
 
 ## 0b. Get the code and install it
 
@@ -68,7 +68,7 @@ Why the keep-alive worker matters: Supabase pauses free projects after about a w
 2. Complete the quiz and reach the results.
 3. Copy the private link and open it in a new tab: your result appears. (The **Delete my result** button does not show there.)
 4. Go back to the first tab (the results screen) and click **Delete my result**, then reload the private-link tab: it should say the result no longer exists.
-5. Open `/privacy.html` and confirm no `[...]` placeholder is left.
+5. Open `/privacy.html` and confirm your name and contact email are shown.
 6. After this first real use, check the API's CPU time: Cloudflare dashboard > Workers & Pages > `apres-these` > **Functions** (metrics / CPU time). The free plan allows **10 ms of CPU per request**; a cold start was measured at about 14 ms in testing, so an occasional request over the limit can happen. If many requests fail with CPU-limit errors, tell the developer.
 
 ## 5. Switch the old GitHub Pages site off
