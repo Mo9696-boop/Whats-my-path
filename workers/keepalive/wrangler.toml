@@ -1,0 +1,11 @@
+name = "apres-these-keepalive"
+main = "index.ts"
+compatibility_date = "2026-12-18"
+compatibility_flags = ["nodejs_compat"]
+# cron only: no public *.workers.dev URL
+workers_dev = false
+
+[triggers]
+crons = ["0 6 * * *"]
+
+# Secrets (set with `wrangler secret put`, never in this file): SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY

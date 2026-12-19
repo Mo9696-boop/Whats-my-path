@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "principal-investigator-professor",
+    "sector": "Academia",
+    "categories": [
+      "design",
+      "synthesis",
+      "writing",
+      "strategy"
+    ],
+    "goals": [
+      "academia"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Principal Investigator / Professor"
+    },
+    "description": {
+      "en": "Lead an independent research group at a university or research institute - defining scientific directions, securing funding, publishing, and mentoring the next generation of researchers."
+    },
+    "published": true
+  },
+  {
+    "id": "postdoctoral-researcher",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "design",
+      "synthesis"
+    ],
+    "goals": [
+      "academia",
+      "postdoc"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Postdoctoral Researcher"
+    },
+    "description": {
+      "en": "A focused research position after PhD, hosted at a university or institute. You deepen expertise in a new area, publish, and build your scientific track record toward an independent position."
+    },
+    "published": true
+  },
+  {
+    "id": "university-lecturer-assistant-professor",
+    "sector": "Academia",
+    "categories": [
+      "synthesis",
+      "writing",
+      "communication"
+    ],
+    "goals": [
+      "academia"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "University Lecturer / Assistant Professor"
+    },
+    "description": {
+      "en": "Teach undergraduate and graduate courses while maintaining a research portfolio. A common entry point to the academic career track that balances teaching with scholarship."
+    },
+    "published": true
+  },
+  {
+    "id": "research-fellow",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "design",
+      "synthesis"
+    ],
+    "goals": [
+      "academia",
+      "postdoc"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Research Fellow"
+    },
+    "description": {
+      "en": "An independent or semi-independent academic research position focused on producing high-quality scientific output with greater autonomy than a standard postdoc."
+    },
+    "published": true
+  },
+  {
+    "id": "research-scientist-academic",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "design",
+      "data"
+    ],
+    "goals": [
+      "academia"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Research Scientist (Academic)"
+    },
+    "description": {
+      "en": "Conduct research within a lab or institute without the teaching and administrative burden of faculty. A specialist role for those who want to stay close to the science long-term."
+    },
+    "published": true
+  },
+  {
+    "id": "research-engineer",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Research Engineer"
+    },
+    "description": {
+      "en": "Support and run research operations within academic labs or public research organizations. You manage equipment, experimental platforms, and research infrastructure."
+    },
+    "published": true
+  },
+  {
+    "id": "field-application-scientist",
+    "sector": "Industry",
+    "categories": [
+      "bench",
+      "communication"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Field Application Scientist"
+    },
+    "description": {
+      "en": "Support customers applying scientific instruments or reagents at their sites. You combine deep lab expertise with customer-facing technical training and scientific advocacy."
+    },
+    "published": true
+  },
+  {
+    "id": "r-d-scientist",
+    "sector": "Industry",
+    "categories": [
+      "bench",
+      "design"
+    ],
+    "goals": [
+      "rd"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "R&D Scientist"
+    },
+    "description": {
+      "en": "Design and execute experiments that drive product or therapeutic development in a company setting. Bench science and research strategy go hand in hand."
+    },
+    "published": true
+  },
+  {
+    "id": "quality-control-scientist",
+    "sector": "Industry",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Quality Control Scientist"
+    },
+    "description": {
+      "en": "Ensure products meet rigorous quality and safety standards through systematic testing. You are the guardian of consistency and regulatory compliance."
+    },
+    "published": true
+  },
+  {
+    "id": "process-development-scientist",
+    "sector": "Industry",
+    "categories": [
+      "bench",
+      "design"
+    ],
+    "goals": [
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Process Development Scientist"
+    },
+    "description": {
+      "en": "Develop and optimize manufacturing processes from lab scale to industrial production. You close the gap between discovery and scalable manufacturing."
+    },
+    "published": true
+  },
+  {
+    "id": "lab-manager",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Lab Manager"
+    },
+    "description": {
+      "en": "Manage the day-to-day operations of a research lab - staff, supplies, equipment, and safety. You make the science possible without running it yourself."
+    },
+    "published": true
+  },
+  {
+    "id": "study-director-glp",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "design",
+      "ops"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Study Director (GLP)"
+    },
+    "description": {
+      "en": "Oversee preclinical studies under GLP regulations, bearing full scientific and regulatory responsibility for study integrity from start to finish."
+    },
+    "published": true
+  },
+  {
+    "id": "clinical-trial-scientist",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "design",
+      "ops"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Clinical Trial Scientist"
+    },
+    "description": {
+      "en": "Design and oversee the scientific aspects of clinical trials from protocol development to data review. Rigorous, ethical, and regulatory-compliant."
+    },
+    "published": true
+  },
+  {
+    "id": "health-outcomes-researcher",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "design",
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "rd",
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Health Outcomes Researcher"
+    },
+    "description": {
+      "en": "Measure the impact of treatments on patient quality of life, health economics, and real-world outcomes. Your work directly shapes market access and pricing decisions."
+    },
+    "published": true
+  },
+  {
+    "id": "research-manager",
+    "sector": "Academia",
+    "categories": [
+      "design",
+      "ops"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Research Manager"
+    },
+    "description": {
+      "en": "Coordinate and oversee a portfolio of research projects within a lab or department, keeping scientific quality, timelines, and resources in alignment."
+    },
+    "published": true
+  },
+  {
+    "id": "data-scientist",
+    "sector": "Industry",
+    "categories": [
+      "data",
+      "strategy"
+    ],
+    "goals": [
+      "rd",
+      "industry",
+      "consulting",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Data Scientist"
+    },
+    "description": {
+      "en": "Apply machine learning, statistics, and visualization to extract actionable insights from complex datasets. A highly transferable role from virtually any quantitative research background."
+    },
+    "published": true
+  },
+  {
+    "id": "biostatistician",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "data",
+      "design"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Biostatistician"
+    },
+    "description": {
+      "en": "Design statistical analyses for clinical and preclinical studies, interpreting results for regulatory submissions. Your methodological rigor directly impacts drug approval."
+    },
+    "published": true
+  },
+  {
+    "id": "bioinformatician",
+    "sector": "Academia",
+    "categories": [
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Bioinformatician"
+    },
+    "description": {
+      "en": "Develop pipelines and tools for large-scale biological datasets at the powerful intersection of genomics, transcriptomics, and computational science."
+    },
+    "published": true
+  },
+  {
+    "id": "computational-scientist",
+    "sector": "Academia",
+    "categories": [
+      "data",
+      "design"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Computational Scientist"
+    },
+    "description": {
+      "en": "Build and apply computational models to answer scientific questions across disciplines. You push the boundaries of simulation, prediction, and modeling."
+    },
+    "published": true
+  },
+  {
+    "id": "machine-learning-scientist",
+    "sector": "Industry",
+    "categories": [
+      "data"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Machine Learning Scientist"
+    },
+    "description": {
+      "en": "Develop ML algorithms applied to scientific problems - drug discovery, diagnostics, or materials science. Deep technical expertise meets domain knowledge."
+    },
+    "published": true
+  },
+  {
+    "id": "data-engineer",
+    "sector": "Industry",
+    "categories": [
+      "data"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Data Engineer"
+    },
+    "description": {
+      "en": "Build and maintain the data infrastructure - pipelines, warehouses, and APIs - that scientists and analysts rely on. You turn raw data chaos into clean, accessible assets."
+    },
+    "published": true
+  },
+  {
+    "id": "quantitative-analyst",
+    "sector": "Finance & VC",
+    "categories": [
+      "data",
+      "strategy"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Quantitative Analyst"
+    },
+    "description": {
+      "en": "Apply statistical and mathematical models to analyze markets, assess risk, or value assets. Researchers with strong quantitative skills are highly sought in finance."
+    },
+    "published": true
+  },
+  {
+    "id": "medical-writer",
+    "sector": "Communication",
+    "categories": [
+      "writing",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "scicomm"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Medical Writer"
+    },
+    "description": {
+      "en": "Create clinical study reports, regulatory submissions, and scientific publications for pharma and medical communications. Precision, clarity, and scientific rigor are your trademarks."
+    },
+    "published": true
+  },
+  {
+    "id": "science-writer",
+    "sector": "Communication",
+    "categories": [
+      "writing",
+      "synthesis",
+      "communication"
+    ],
+    "goals": [
+      "scicomm",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Science Writer"
+    },
+    "description": {
+      "en": "Translate complex research findings into clear, engaging content for professional or public audiences - in journals, media, or institutional outlets."
+    },
+    "published": true
+  },
+  {
+    "id": "scientific-editor",
+    "sector": "Communication",
+    "categories": [
+      "writing",
+      "synthesis"
+    ],
+    "goals": [
+      "scicomm",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Scientific Editor"
+    },
+    "description": {
+      "en": "Review manuscripts for scientific journals or publishers, ensuring rigor, clarity, and significance before publication. A respected role in the scholarly ecosystem."
+    },
+    "published": true
+  },
+  {
+    "id": "grant-writer-research-development-officer",
+    "sector": "Academia",
+    "categories": [
+      "writing",
+      "strategy",
+      "synthesis"
+    ],
+    "goals": [
+      "academia",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Grant Writer / Research Development Officer"
+    },
+    "description": {
+      "en": "Write and manage competitive funding applications for academic institutions. You turn scientific ambition into compelling, fundable proposals."
+    },
+    "published": true
+  },
+  {
+    "id": "technical-writer",
+    "sector": "Industry",
+    "categories": [
+      "writing",
+      "communication"
+    ],
+    "goals": [
+      "industry",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Technical Writer"
+    },
+    "description": {
+      "en": "Produce manuals, standard operating procedures, and documentation for products or processes. Clear, precise communication makes complex systems accessible."
+    },
+    "published": true
+  },
+  {
+    "id": "policy-analyst-policy-advisor",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "synthesis",
+      "strategy",
+      "writing"
+    ],
+    "goals": [
+      "policy",
+      "consulting"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Policy Analyst / Policy Advisor"
+    },
+    "description": {
+      "en": "Synthesize scientific evidence to inform government policy, regulatory frameworks, or institutional strategy. You make research matter beyond academic circles."
+    },
+    "published": true
+  },
+  {
+    "id": "technology-transfer-officer",
+    "sector": "Operations",
+    "categories": [
+      "synthesis",
+      "strategy",
+      "ops"
+    ],
+    "goals": [
+      "industry",
+      "policy"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Technology Transfer Officer"
+    },
+    "description": {
+      "en": "Identify, protect, and commercialize research outputs - managing IP, licensing deals, and spin-off support. You bridge the lab and the marketplace."
+    },
+    "published": true
+  },
+  {
+    "id": "competitive-intelligence-analyst",
+    "sector": "Consulting",
+    "categories": [
+      "synthesis",
+      "data",
+      "strategy"
+    ],
+    "goals": [
+      "consulting",
+      "industry"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Competitive Intelligence Analyst"
+    },
+    "description": {
+      "en": "Monitor and analyze the scientific and commercial landscape to provide actionable intelligence to R&D or business teams. Your synthesis becomes competitive advantage."
+    },
+    "published": true
+  },
+  {
+    "id": "regulatory-affairs-specialist",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "ops",
+      "writing",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Regulatory Affairs Specialist"
+    },
+    "description": {
+      "en": "Navigate global regulatory requirements to bring drugs, devices, or diagnostics to market. You prepare dossiers, liaise with agencies like FDA and EMA, and manage compliance."
+    },
+    "published": true
+  },
+  {
+    "id": "clinical-project-manager",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "ops",
+      "design"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Clinical Project Manager"
+    },
+    "description": {
+      "en": "Lead clinical trials from design through completion - coordinating teams, sites, budgets, and timelines. A high-impact leadership role at the heart of drug development."
+    },
+    "published": true
+  },
+  {
+    "id": "clinical-research-coordinator",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "ops",
+      "partnerships"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Clinical Research Coordinator"
+    },
+    "description": {
+      "en": "Coordinate the day-to-day operations of clinical trials at study sites - recruiting patients, collecting data, and ensuring protocol adherence. The backbone of clinical research."
+    },
+    "published": true
+  },
+  {
+    "id": "research-operations-manager",
+    "sector": "Academia",
+    "categories": [
+      "ops",
+      "strategy"
+    ],
+    "goals": [
+      "academia",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Research Operations Manager"
+    },
+    "description": {
+      "en": "Oversee the administrative and operational functions of a research institute or department so that science can flourish without friction."
+    },
+    "published": true
+  },
+  {
+    "id": "program-officer-research-funder",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "ops",
+      "strategy",
+      "synthesis"
+    ],
+    "goals": [
+      "policy",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Program Officer (Research Funder)"
+    },
+    "description": {
+      "en": "Evaluate grant applications, manage funding portfolios, and engage with the scientific community on behalf of a foundation or government agency. You shape what science gets funded."
+    },
+    "published": true
+  },
+  {
+    "id": "medical-science-liaison-msl",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "communication",
+      "partnerships",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Medical Science Liaison (MSL)"
+    },
+    "description": {
+      "en": "Bridge scientific expertise and the medical community by engaging key opinion leaders and sharing clinical evidence. A non-promotional scientific role with high visibility and autonomy."
+    },
+    "published": true
+  },
+  {
+    "id": "science-communicator-outreach-officer",
+    "sector": "Communication",
+    "categories": [
+      "communication",
+      "partnerships"
+    ],
+    "goals": [
+      "scicomm",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Science Communicator / Outreach Officer"
+    },
+    "description": {
+      "en": "Design and deliver programs connecting science with the public through events, exhibitions, and campaigns. Often based in museums, universities, or NGOs."
+    },
+    "published": true
+  },
+  {
+    "id": "science-educator-university-lecturer",
+    "sector": "Academia",
+    "categories": [
+      "communication",
+      "synthesis"
+    ],
+    "goals": [
+      "academia",
+      "scicomm"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Science Educator / University Lecturer"
+    },
+    "description": {
+      "en": "Teach science at secondary, undergraduate, or postgraduate level. Helping others understand complex ideas and develop critical thinking - lasting, tangible impact."
+    },
+    "published": true
+  },
+  {
+    "id": "director-of-communications",
+    "sector": "Communication",
+    "categories": [
+      "communication",
+      "writing",
+      "strategy"
+    ],
+    "goals": [
+      "scicomm",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Director of Communications"
+    },
+    "description": {
+      "en": "Lead the communications strategy for a research institution, company, or foundation - managing media, stakeholders, and scientific reputation at a senior level."
+    },
+    "published": true
+  },
+  {
+    "id": "business-development-manager-life-sciences",
+    "sector": "Industry",
+    "categories": [
+      "partnerships",
+      "strategy",
+      "communication"
+    ],
+    "goals": [
+      "industry",
+      "startup"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Business Development Manager (Life Sciences)"
+    },
+    "description": {
+      "en": "Identify partnership, licensing, and market opportunities to grow a biotech or pharma business. Scientific understanding meets commercial instinct."
+    },
+    "published": true
+  },
+  {
+    "id": "external-relations-manager",
+    "sector": "Academia",
+    "categories": [
+      "partnerships",
+      "strategy"
+    ],
+    "goals": [
+      "academia",
+      "policy"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "External Relations Manager"
+    },
+    "description": {
+      "en": "Build and maintain partnerships between research institutions and industry, government, or civil society. You open institutional doors and steward high-value relationships."
+    },
+    "published": true
+  },
+  {
+    "id": "management-consultant-life-sciences",
+    "sector": "Consulting",
+    "categories": [
+      "strategy",
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Management Consultant (Life Sciences)"
+    },
+    "description": {
+      "en": "Advise pharma, biotech, or healthcare organizations on strategy, operations, and transformation. Structured thinking and scientific credibility solve complex business problems."
+    },
+    "published": true
+  },
+  {
+    "id": "life-sciences-strategy-consultant",
+    "sector": "Consulting",
+    "categories": [
+      "strategy",
+      "synthesis",
+      "data"
+    ],
+    "goals": [
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Life Sciences Strategy Consultant"
+    },
+    "description": {
+      "en": "Help biopharma or medtech companies navigate competitive landscapes, portfolio decisions, and market access at a specialized consulting firm. High autonomy, high impact."
+    },
+    "published": true
+  },
+  {
+    "id": "venture-capital-analyst",
+    "sector": "Finance & VC",
+    "categories": [
+      "strategy",
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "startup",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Venture Capital Analyst"
+    },
+    "description": {
+      "en": "Evaluate biotech and life science investment opportunities - conducting due diligence, building models, and assessing scientific and commercial merit. You fund tomorrow's breakthroughs."
+    },
+    "published": true
+  },
+  {
+    "id": "venture-associate",
+    "sector": "Finance & VC",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "synthesis"
+    ],
+    "goals": [
+      "startup",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Venture Associate"
+    },
+    "description": {
+      "en": "Source deals, support portfolio companies, and contribute to investment decisions at a life science venture fund. For scientists who think like entrepreneurs and investors."
+    },
+    "published": true
+  },
+  {
+    "id": "product-manager-biotech-medtech",
+    "sector": "Industry",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "design"
+    ],
+    "goals": [
+      "industry",
+      "startup"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Product Manager (Biotech / Medtech)"
+    },
+    "description": {
+      "en": "Define and drive development of scientific products from concept to market, coordinating R&D, regulatory, and commercial teams. Translate user needs into product roadmaps."
+    },
+    "published": true
+  },
+  {
+    "id": "research-director",
+    "sector": "Academia",
+    "categories": [
+      "strategy",
+      "design",
+      "ops"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Research Director"
+    },
+    "description": {
+      "en": "Lead the scientific direction of a department, institute, or company research division - balancing vision, team leadership, and resource stewardship at a senior level."
+    },
+    "published": true
+  },
+  {
+    "id": "science-policy-advisor",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "strategy",
+      "synthesis",
+      "writing"
+    ],
+    "goals": [
+      "policy",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Science Policy Advisor"
+    },
+    "description": {
+      "en": "Inform public policy with scientific evidence - advising government, parliamentary bodies, or intergovernmental organizations. Research that matters beyond the lab."
+    },
+    "published": true
+  },
+  {
+    "id": "startup-founder-co-founder",
+    "sector": "Industry",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "communication"
+    ],
+    "goals": [
+      "startup"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Startup Founder / Co-founder"
+    },
+    "description": {
+      "en": "Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty."
+    },
+    "published": true
+  },
+  {
+    "id": "chief-scientific-officer-cso",
+    "sector": "Industry",
+    "categories": [
+      "strategy",
+      "design",
+      "partnerships"
+    ],
+    "goals": [
+      "startup",
+      "rd"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Chief Scientific Officer (CSO)"
+    },
+    "description": {
+      "en": "Lead the scientific vision of a company as a senior executive - setting research strategy, managing teams, and representing scientific credibility to investors and partners."
+    },
+    "published": true
+  }
+]

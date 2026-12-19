@@ -1,0 +1,430 @@
+{
+  "edu": [
+    {
+      "id": "ms",
+      "label": {
+        "en": "Master's student"
+      },
+      "desc": {
+        "en": "In the thick of it right now"
+      }
+    },
+    {
+      "id": "mg",
+      "label": {
+        "en": "Master's graduate"
+      },
+      "desc": {
+        "en": "Done - ready to figure out what's next"
+      }
+    },
+    {
+      "id": "ps",
+      "label": {
+        "en": "PhD student"
+      },
+      "desc": {
+        "en": "Deep in the work, eyes on the horizon"
+      }
+    },
+    {
+      "id": "pg",
+      "label": {
+        "en": "PhD graduate"
+      },
+      "desc": {
+        "en": "Just landed, or about to"
+      }
+    },
+    {
+      "id": "pd",
+      "label": {
+        "en": "Postdoctoral researcher"
+      },
+      "desc": {
+        "en": "Exploring what life after the bench looks like"
+      }
+    }
+  ],
+  "field": [
+    {
+      "id": "life_sci",
+      "label": {
+        "en": "Life Sciences & Biology"
+      },
+      "desc": {
+        "en": "Molecular biology, biochemistry, cell biology, genetics, microbiology"
+      }
+    },
+    {
+      "id": "medicine",
+      "label": {
+        "en": "Medicine & Clinical Research"
+      },
+      "desc": {
+        "en": "Clinical research, pharmacology, medical sciences, public health"
+      }
+    },
+    {
+      "id": "chemistry",
+      "label": {
+        "en": "Chemistry & Materials"
+      },
+      "desc": {
+        "en": "Organic, inorganic, physical chemistry, materials science"
+      }
+    },
+    {
+      "id": "physics",
+      "label": {
+        "en": "Physics & Engineering"
+      },
+      "desc": {
+        "en": "Physics, mechanical, electrical, or biomedical engineering"
+      }
+    },
+    {
+      "id": "cs_data",
+      "label": {
+        "en": "Computer Science & Data"
+      },
+      "desc": {
+        "en": "Computer science, bioinformatics, data science, AI"
+      }
+    },
+    {
+      "id": "env_sci",
+      "label": {
+        "en": "Environmental Sciences"
+      },
+      "desc": {
+        "en": "Ecology, environmental science, earth sciences, sustainability"
+      }
+    },
+    {
+      "id": "social",
+      "label": {
+        "en": "Social Sciences & Humanities"
+      },
+      "desc": {
+        "en": "Psychology, economics, sociology, public health policy"
+      }
+    },
+    {
+      "id": "math",
+      "label": {
+        "en": "Mathematics & Statistics"
+      },
+      "desc": {
+        "en": "Mathematics, statistics, applied mathematics"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "en": "Other / Interdisciplinary"
+      },
+      "desc": {
+        "en": "Interdisciplinary or a field not listed above"
+      }
+    }
+  ],
+  "satisfaction": [
+    {
+      "id": "excited",
+      "label": {
+        "en": "Excited and genuinely curious"
+      },
+      "desc": {
+        "en": "I want to explore the full picture of where I could go"
+      }
+    },
+    {
+      "id": "comfortable",
+      "label": {
+        "en": "Comfortable, but wondering"
+      },
+      "desc": {
+        "en": "Things are fine, but am I missing something better?"
+      }
+    },
+    {
+      "id": "change",
+      "label": {
+        "en": "Ready for a real change"
+      },
+      "desc": {
+        "en": "I know I need a new direction - I just need to find it"
+      }
+    },
+    {
+      "id": "uncertain",
+      "label": {
+        "en": "Uncertain and searching"
+      },
+      "desc": {
+        "en": "I genuinely don't know where I'm headed right now"
+      }
+    },
+    {
+      "id": "clear",
+      "label": {
+        "en": "I have a sense of where I want to go"
+      },
+      "desc": {
+        "en": "I just need validation and a concrete roadmap"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "academia",
+      "label": {
+        "en": "Stay in academia"
+      },
+      "desc": {
+        "en": "Research or teaching at universities and research institutes"
+      }
+    },
+    {
+      "id": "phd",
+      "label": {
+        "en": "Pursue a PhD"
+      },
+      "desc": {
+        "en": "I want to go deeper scientifically before deciding"
+      }
+    },
+    {
+      "id": "postdoc",
+      "label": {
+        "en": "Do a PostDoc"
+      },
+      "desc": {
+        "en": "More research experience before committing to a direction"
+      }
+    },
+    {
+      "id": "rd",
+      "label": {
+        "en": "Move to industry R&D"
+      },
+      "desc": {
+        "en": "Applied science in biotech, pharma, or deep tech"
+      }
+    },
+    {
+      "id": "industry",
+      "label": {
+        "en": "Industry, beyond R&D"
+      },
+      "desc": {
+        "en": "Business, strategy, operations, or commercial roles"
+      }
+    },
+    {
+      "id": "scicomm",
+      "label": {
+        "en": "Science communication"
+      },
+      "desc": {
+        "en": "Making science meaningful to people outside the lab"
+      }
+    },
+    {
+      "id": "consulting",
+      "label": {
+        "en": "Consulting & strategy"
+      },
+      "desc": {
+        "en": "Smart advice across complex, changing problems"
+      }
+    },
+    {
+      "id": "policy",
+      "label": {
+        "en": "Science policy & government"
+      },
+      "desc": {
+        "en": "Turning scientific evidence into decisions that matter"
+      }
+    },
+    {
+      "id": "startup",
+      "label": {
+        "en": "Entrepreneurship"
+      },
+      "desc": {
+        "en": "Build something from scratch"
+      }
+    },
+    {
+      "id": "open",
+      "label": {
+        "en": "Genuinely open"
+      },
+      "desc": {
+        "en": "Show me everything - I'll figure it out from there"
+      }
+    }
+  ],
+  "values": [
+    {
+      "id": "intellectual",
+      "label": {
+        "en": "Intellectual freedom"
+      },
+      "desc": {
+        "en": "Curiosity-driven work, autonomous thinking, depth"
+      }
+    },
+    {
+      "id": "impact",
+      "label": {
+        "en": "Real-world impact"
+      },
+      "desc": {
+        "en": "Knowing my work changes outcomes for real people"
+      }
+    },
+    {
+      "id": "financial",
+      "label": {
+        "en": "Financial reward"
+      },
+      "desc": {
+        "en": "Strong compensation and clear career progression"
+      }
+    },
+    {
+      "id": "teaching",
+      "label": {
+        "en": "Teaching & mentoring others"
+      },
+      "desc": {
+        "en": "Developing people is intrinsically rewarding to me"
+      }
+    },
+    {
+      "id": "building",
+      "label": {
+        "en": "Building & creating"
+      },
+      "desc": {
+        "en": "Making things that didn't exist before"
+      }
+    },
+    {
+      "id": "reputation",
+      "label": {
+        "en": "Scientific recognition"
+      },
+      "desc": {
+        "en": "Peer credibility, publications, professional esteem"
+      }
+    },
+    {
+      "id": "stability",
+      "label": {
+        "en": "Stability & clear structure"
+      },
+      "desc": {
+        "en": "Predictable progression and a secure environment"
+      }
+    },
+    {
+      "id": "balance",
+      "label": {
+        "en": "Work-life balance"
+      },
+      "desc": {
+        "en": "Sustainable pace, flexibility, personal time protected"
+      }
+    }
+  ],
+  "workstyle": [
+    {
+      "id": "independent",
+      "label": {
+        "en": "Independently"
+      },
+      "desc": {
+        "en": "Deep focus, minimal interruption - I do my best work alone"
+      }
+    },
+    {
+      "id": "small_team",
+      "label": {
+        "en": "In a small, close-knit team"
+      },
+      "desc": {
+        "en": "Tight collaboration, shared ownership of outcomes"
+      }
+    },
+    {
+      "id": "stakeholders",
+      "label": {
+        "en": "With lots of external interaction"
+      },
+      "desc": {
+        "en": "Clients, partners, stakeholders - I enjoy that complexity"
+      }
+    },
+    {
+      "id": "leading",
+      "label": {
+        "en": "Leading and coordinating"
+      },
+      "desc": {
+        "en": "I want to orchestrate people and resources"
+      }
+    },
+    {
+      "id": "flexible",
+      "label": {
+        "en": "Flexibly - whatever it takes"
+      },
+      "desc": {
+        "en": "I adapt to whatever the role or phase requires"
+      }
+    }
+  ],
+  "risk": [
+    {
+      "id": "stable",
+      "label": {
+        "en": "Clear paths, proven trajectories"
+      },
+      "desc": {
+        "en": "I prefer knowing what's coming with a roadmap in hand"
+      }
+    },
+    {
+      "id": "moderate",
+      "label": {
+        "en": "Moderate uncertainty is fine"
+      },
+      "desc": {
+        "en": "I can handle ambiguity when the direction feels right"
+      }
+    },
+    {
+      "id": "ambiguity",
+      "label": {
+        "en": "Ambiguity genuinely energizes me"
+      },
+      "desc": {
+        "en": "I make it up as I go - and I thrive doing that"
+      }
+    },
+    {
+      "id": "bigswings",
+      "label": {
+        "en": "Big swings only"
+      },
+      "desc": {
+        "en": "High risk, high reward - the only mode I find interesting"
+      }
+    }
+  ]
+}
