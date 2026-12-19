@@ -1115,5 +1115,689 @@
       "fr": "Portez la vision scientifique d'une entreprise en tant que membre de la direction : définir la stratégie de recherche, encadrer les équipes et incarner la crédibilité scientifique auprès des investisseurs et des partenaires."
     },
     "published": true
+  },
+  {
+    "id": "pharmacovigilance-specialist",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "ops",
+      "synthesis",
+      "writing"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Pharmacovigilance Specialist",
+      "fr": "Chargé de pharmacovigilance"
+    },
+    "description": {
+      "en": "Monitor the safety of medicines once they reach patients - collecting and assessing adverse event reports, detecting safety signals, and writing the periodic reports that regulators require.",
+      "fr": "Surveillez la sécurité des médicaments une fois qu'ils sont prescrits aux patients : recueillir et évaluer les déclarations d'effets indésirables, détecter les signaux de sécurité et rédiger les rapports périodiques exigés par les autorités."
+    },
+    "published": true
+  },
+  {
+    "id": "market-access-manager",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "strategy",
+      "data",
+      "writing"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Market Access Manager",
+      "fr": "Chargé d'accès au marché (Market Access)"
+    },
+    "description": {
+      "en": "Build the case for a new drug or medical device to be priced and reimbursed - combining clinical evidence, health economics, and payer expectations into dossiers for health authorities.",
+      "fr": "Construisez l'argumentaire qui permet à un médicament ou à un dispositif médical d'obtenir un prix et un remboursement : croiser données cliniques, économie de la santé et attentes des payeurs dans les dossiers destinés aux autorités de santé."
+    },
+    "published": true
+  },
+  {
+    "id": "clinical-data-manager",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "data",
+      "ops"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Clinical Data Manager",
+      "fr": "Data manager en recherche clinique"
+    },
+    "description": {
+      "en": "Make sure clinical trial data is complete, consistent, and ready for analysis - designing case report forms, setting up validation checks, and resolving queries with investigator sites.",
+      "fr": "Garantissez que les données d'un essai clinique sont complètes, cohérentes et prêtes à être analysées : concevoir les cahiers d'observation, paramétrer les contrôles de cohérence et traiter les demandes de correction avec les centres investigateurs."
+    },
+    "published": true
+  },
+  {
+    "id": "quality-assurance-specialist-gmp",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "ops",
+      "writing"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Quality Assurance Specialist (GMP)",
+      "fr": "Chargé d'assurance qualité (BPF)"
+    },
+    "description": {
+      "en": "Keep pharmaceutical or biotech production compliant with Good Manufacturing Practice - writing and reviewing procedures, running audits, handling deviations, and preparing for regulatory inspections.",
+      "fr": "Veillez à ce que la production pharmaceutique ou biotech respecte les Bonnes Pratiques de Fabrication : rédiger et relire les procédures, mener des audits, traiter les écarts et préparer les inspections des autorités."
+    },
+    "published": true
+  },
+  {
+    "id": "medical-advisor",
+    "sector": "Pharma / CRO",
+    "categories": [
+      "synthesis",
+      "strategy",
+      "partnerships"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Medical Advisor",
+      "fr": "Medical Advisor / Responsable médical"
+    },
+    "description": {
+      "en": "Act as the scientific reference for a therapeutic area inside a pharma company - shaping medical strategy, training internal teams, reviewing materials, and working with expert clinicians.",
+      "fr": "Soyez la référence scientifique d'une aire thérapeutique au sein d'un laboratoire pharmaceutique : construire la stratégie médicale, former les équipes internes, valider les supports et travailler avec les cliniciens experts."
+    },
+    "published": true
+  },
+  {
+    "id": "ux-researcher",
+    "sector": "Industry",
+    "categories": [
+      "design",
+      "data",
+      "communication"
+    ],
+    "goals": [
+      "industry",
+      "startup",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "UX Researcher",
+      "fr": "UX Researcher"
+    },
+    "description": {
+      "en": "Study how people actually use a product through interviews, usability tests, and usage data, then turn what you learn into clear recommendations for design and product teams.",
+      "fr": "Étudiez la façon dont les utilisateurs se servent réellement d'un produit grâce à des entretiens, des tests d'utilisabilité et des données d'usage, puis traduisez vos constats en recommandations claires pour les équipes design et produit."
+    },
+    "published": true
+  },
+  {
+    "id": "software-engineer",
+    "sector": "Industry",
+    "categories": [
+      "data",
+      "design"
+    ],
+    "goals": [
+      "industry",
+      "startup",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Software Engineer",
+      "fr": "Ingénieur logiciel / Développeur"
+    },
+    "description": {
+      "en": "Design, build, and maintain software, from scientific tools to web applications. The programming, debugging, and problem-solving habits built during research transfer directly.",
+      "fr": "Concevez, développez et maintenez des logiciels, des outils scientifiques aux applications web. Les réflexes de programmation, de débogage et de résolution de problèmes acquis en recherche se transfèrent directement."
+    },
+    "published": true
+  },
+  {
+    "id": "technical-sales-specialist",
+    "sector": "Industry",
+    "categories": [
+      "partnerships",
+      "communication",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Technical Sales Specialist",
+      "fr": "Ingénieur technico-commercial"
+    },
+    "description": {
+      "en": "Sell scientific instruments, reagents, or software to laboratories and companies - understanding each customer's research needs, recommending the right solution, and building lasting client relationships.",
+      "fr": "Vendez des instruments, des réactifs ou des logiciels scientifiques aux laboratoires et aux entreprises : comprendre les besoins de recherche de chaque client, recommander la bonne solution et construire des relations durables."
+    },
+    "published": true
+  },
+  {
+    "id": "r-d-project-manager",
+    "sector": "Industry",
+    "categories": [
+      "ops",
+      "design",
+      "partnerships"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "R&D Project Manager",
+      "fr": "Chef de projet R&D"
+    },
+    "description": {
+      "en": "Steer research and development projects from concept to delivery - coordinating scientists, budgets, timelines, and partners so that promising ideas become products.",
+      "fr": "Pilotez des projets de recherche et développement de l'idée à la livraison : coordonner les scientifiques, les budgets, les délais et les partenaires pour que les idées prometteuses deviennent des produits."
+    },
+    "published": true
+  },
+  {
+    "id": "innovation-manager",
+    "sector": "Industry",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "startup",
+      "consulting"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Innovation Manager",
+      "fr": "Responsable innovation"
+    },
+    "description": {
+      "en": "Help a large company spot and test new ideas - scouting technologies and startups, running pilot projects, and connecting internal teams with academic labs and external partners.",
+      "fr": "Aidez une grande entreprise à repérer et à tester de nouvelles idées : identifier technologies et start-up, mener des projets pilotes et relier les équipes internes aux laboratoires académiques et aux partenaires externes."
+    },
+    "published": true
+  },
+  {
+    "id": "patent-engineer",
+    "sector": "Consulting",
+    "categories": [
+      "writing",
+      "synthesis",
+      "strategy"
+    ],
+    "goals": [
+      "consulting",
+      "industry"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Patent Engineer",
+      "fr": "Ingénieur brevets"
+    },
+    "description": {
+      "en": "Protect inventions by drafting patent applications, analysing prior art, and assessing freedom to operate, in an IP firm or a company's patent department. A path toward qualifying as a patent attorney.",
+      "fr": "Protégez des inventions en rédigeant des demandes de brevet, en analysant l'état de la technique et en évaluant la liberté d'exploitation, en cabinet de propriété industrielle ou au service brevets d'une entreprise. Une voie vers le titre de conseil en propriété industrielle."
+    },
+    "published": true
+  },
+  {
+    "id": "innovation-funding-consultant",
+    "sector": "Consulting",
+    "categories": [
+      "writing",
+      "synthesis",
+      "partnerships"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Innovation Funding Consultant (R&D tax credit, grants)",
+      "fr": "Consultant en financement de l'innovation (CIR, CII, subventions)"
+    },
+    "description": {
+      "en": "Help companies fund their R&D - documenting research projects for tax credit claims, writing grant applications, and translating technical work into the language funders and tax authorities expect.",
+      "fr": "Aidez les entreprises à financer leur R&D : documenter leurs projets de recherche pour le crédit d'impôt recherche, rédiger des demandes de subventions et traduire le travail technique dans le langage attendu par les financeurs et l'administration fiscale."
+    },
+    "published": true
+  },
+  {
+    "id": "environment-climate-consultant",
+    "sector": "Consulting",
+    "categories": [
+      "data",
+      "synthesis",
+      "strategy"
+    ],
+    "goals": [
+      "consulting",
+      "policy"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Environment & Climate Consultant",
+      "fr": "Consultant environnement et climat"
+    },
+    "description": {
+      "en": "Advise companies and public bodies on their environmental impact - carbon footprints, life cycle assessments, climate risk, and transition plans grounded in solid data.",
+      "fr": "Conseillez entreprises et collectivités sur leur impact environnemental : bilans carbone, analyses de cycle de vie, risques climatiques et plans de transition fondés sur des données solides."
+    },
+    "published": true
+  },
+  {
+    "id": "independent-scientific-consultant",
+    "sector": "Consulting",
+    "categories": [
+      "synthesis",
+      "writing",
+      "strategy"
+    ],
+    "goals": [
+      "consulting",
+      "startup",
+      "open"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Independent Scientific Consultant",
+      "fr": "Consultant scientifique indépendant"
+    },
+    "description": {
+      "en": "Sell your expertise directly to companies, startups, or institutions, one project at a time - scientific reviews, technical due diligence, training, or writing. Freedom and variety, but you find your own clients.",
+      "fr": "Proposez votre expertise directement aux entreprises, start-up ou institutions, mission par mission : revues scientifiques, audits techniques, formations ou rédaction. Liberté et diversité, avec la nécessité de trouver vos propres clients."
+    },
+    "published": true
+  },
+  {
+    "id": "scientific-recruitment-consultant",
+    "sector": "Consulting",
+    "categories": [
+      "partnerships",
+      "communication"
+    ],
+    "goals": [
+      "consulting",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Scientific Recruitment Consultant",
+      "fr": "Consultant en recrutement scientifique"
+    },
+    "description": {
+      "en": "Match scientists with the companies that need them - understanding technical roles well enough to assess candidates, advising hiring managers, and running recruitment from search to offer.",
+      "fr": "Mettez en relation des scientifiques et les entreprises qui en ont besoin : comprendre les postes techniques assez finement pour évaluer les candidats, conseiller les managers et piloter le recrutement, de la recherche de profils jusqu'à l'offre."
+    },
+    "published": true
+  },
+  {
+    "id": "epidemiologist",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "data",
+      "design",
+      "synthesis"
+    ],
+    "goals": [
+      "policy",
+      "rd"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Epidemiologist",
+      "fr": "Épidémiologiste"
+    },
+    "description": {
+      "en": "Track how diseases spread and what drives them, in a public health agency, a hospital, or a research institute - designing surveillance, analysing health data, and informing public health decisions.",
+      "fr": "Étudiez la diffusion des maladies et leurs facteurs de risque, dans une agence de santé publique, un hôpital ou un institut de recherche : concevoir la surveillance, analyser les données de santé et éclairer les décisions de santé publique."
+    },
+    "published": true
+  },
+  {
+    "id": "health-agency-scientific-assessor",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "synthesis",
+      "writing",
+      "data"
+    ],
+    "goals": [
+      "policy"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Scientific Assessor (health & safety agency)",
+      "fr": "Évaluateur scientifique en agence sanitaire"
+    },
+    "description": {
+      "en": "Assess the risks of medicines, chemicals, food, or environmental exposures for a public agency - reviewing industry dossiers and the literature, then writing the opinions that underpin regulatory decisions.",
+      "fr": "Évaluez les risques liés aux médicaments, aux substances chimiques, à l'alimentation ou aux expositions environnementales pour une agence publique : analyser les dossiers des industriels et la littérature, puis rédiger les avis sur lesquels reposent les décisions réglementaires."
+    },
+    "published": true
+  },
+  {
+    "id": "science-technology-attache",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "partnerships",
+      "communication",
+      "strategy"
+    ],
+    "goals": [
+      "policy"
+    ],
+    "min_stage": 3,
+    "title": {
+      "en": "Science & Technology Attaché",
+      "fr": "Attaché pour la science et la technologie"
+    },
+    "description": {
+      "en": "Represent your country's research and innovation abroad from an embassy or consulate - building scientific partnerships, following the host country's research landscape, and supporting researcher mobility.",
+      "fr": "Représentez la recherche et l'innovation de votre pays depuis une ambassade ou un consulat : développer des partenariats scientifiques, suivre le paysage de la recherche du pays d'accueil et soutenir la mobilité des chercheurs."
+    },
+    "published": true
+  },
+  {
+    "id": "innovation-cluster-project-manager",
+    "sector": "Policy & Gov.",
+    "categories": [
+      "partnerships",
+      "ops",
+      "strategy"
+    ],
+    "goals": [
+      "policy",
+      "industry",
+      "startup"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Innovation Project Manager (innovation cluster)",
+      "fr": "Chargé de mission innovation (pôle de compétitivité)"
+    },
+    "description": {
+      "en": "Bring companies, labs, and public funders together around collaborative projects in a regional innovation cluster or development agency - from first introductions to funding applications.",
+      "fr": "Réunissez entreprises, laboratoires et financeurs publics autour de projets collaboratifs, au sein d'un pôle de compétitivité ou d'une agence de développement : de la mise en relation au montage des dossiers de financement."
+    },
+    "published": true
+  },
+  {
+    "id": "eu-research-project-manager",
+    "sector": "Operations",
+    "categories": [
+      "ops",
+      "writing",
+      "partnerships"
+    ],
+    "goals": [
+      "academia",
+      "policy",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "EU Research Project Manager",
+      "fr": "Chargé de projets européens"
+    },
+    "description": {
+      "en": "Set up and run European research projects such as Horizon Europe consortia - coordinating partners, deliverables, budgets, and reporting so that scientists can focus on the science.",
+      "fr": "Montez et gérez des projets de recherche européens, comme les consortiums Horizon Europe : coordonner les partenaires, les livrables, les budgets et les rapports pour que les scientifiques puissent se concentrer sur la science."
+    },
+    "published": true
+  },
+  {
+    "id": "startup-support-officer-incubator",
+    "sector": "Operations",
+    "categories": [
+      "partnerships",
+      "strategy",
+      "ops"
+    ],
+    "goals": [
+      "startup",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Startup Support Officer (deeptech incubator)",
+      "fr": "Chargé d'accompagnement de start-up (incubateur deeptech)"
+    },
+    "description": {
+      "en": "Coach researchers and founders turning lab results into companies - assessing projects, guiding business plans and funding applications, and opening doors to investors and industry partners.",
+      "fr": "Accompagnez les chercheurs et les fondateurs qui transforment des résultats de laboratoire en entreprises : évaluer les projets, guider les business plans et les demandes de financement, et ouvrir les portes des investisseurs et des industriels."
+    },
+    "published": true
+  },
+  {
+    "id": "core-facility-manager",
+    "sector": "Academia",
+    "categories": [
+      "bench",
+      "ops",
+      "partnerships"
+    ],
+    "goals": [
+      "academia",
+      "rd"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Core Facility Manager",
+      "fr": "Responsable de plateforme technologique"
+    },
+    "description": {
+      "en": "Run a shared technology platform such as imaging, genomics, or proteomics - maintaining the instruments, advising users on experimental design, training them, and keeping the service running.",
+      "fr": "Dirigez une plateforme technologique mutualisée (imagerie, génomique, protéomique, etc.) : maintenir les équipements, conseiller les utilisateurs sur leurs plans d'expérience, les former et assurer la continuité du service."
+    },
+    "published": true
+  },
+  {
+    "id": "research-data-manager",
+    "sector": "Academia",
+    "categories": [
+      "data",
+      "ops"
+    ],
+    "goals": [
+      "academia",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Research Data Manager (Data Steward)",
+      "fr": "Ingénieur en gestion des données de la recherche (Data Steward)"
+    },
+    "description": {
+      "en": "Help research teams organise, document, share, and preserve their data - writing data management plans, applying FAIR principles, and supporting open science across an institution.",
+      "fr": "Aidez les équipes de recherche à organiser, documenter, partager et préserver leurs données : rédiger des plans de gestion des données, appliquer les principes FAIR et accompagner la science ouverte à l'échelle d'un établissement."
+    },
+    "published": true
+  },
+  {
+    "id": "phd-career-advisor",
+    "sector": "Academia",
+    "categories": [
+      "partnerships",
+      "communication"
+    ],
+    "goals": [
+      "academia",
+      "open"
+    ],
+    "min_stage": 2,
+    "title": {
+      "en": "Career Advisor for PhDs",
+      "fr": "Chargé d'insertion professionnelle des docteurs"
+    },
+    "description": {
+      "en": "Help doctoral candidates and early-career PhDs plan their next step - running workshops, one-to-one coaching, and employer partnerships for a doctoral school or a university careers service.",
+      "fr": "Aidez doctorants et jeunes docteurs à préparer la suite : animer des ateliers, accompagner chacun individuellement et développer des partenariats avec les employeurs, pour une école doctorale ou le service d'insertion d'une université."
+    },
+    "published": true
+  },
+  {
+    "id": "science-teacher-secondary-prepa",
+    "sector": "Academia",
+    "categories": [
+      "communication",
+      "synthesis"
+    ],
+    "goals": [
+      "scicomm",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Science Teacher (secondary school, preparatory classes)",
+      "fr": "Professeur de sciences (lycée, classes préparatoires)"
+    },
+    "description": {
+      "en": "Teach science in secondary schools or in preparatory classes for the grandes écoles, after passing a national teaching exam (CAPES or agrégation). Stable, meaningful work centred on passing on knowledge.",
+      "fr": "Enseignez les sciences au lycée ou en classes préparatoires, après réussite au CAPES ou à l'agrégation. Un métier stable et porteur de sens, centré sur la transmission des savoirs."
+    },
+    "published": true
+  },
+  {
+    "id": "science-journalist",
+    "sector": "Communication",
+    "categories": [
+      "writing",
+      "communication",
+      "synthesis"
+    ],
+    "goals": [
+      "scicomm"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Science Journalist",
+      "fr": "Journaliste scientifique"
+    },
+    "description": {
+      "en": "Report on research, health, and technology for newspapers, magazines, radio, or online media - finding stories, interviewing scientists, and checking facts for a general audience.",
+      "fr": "Couvrez la recherche, la santé et les technologies pour la presse écrite, la radio ou les médias en ligne : trouver les sujets, interroger les scientifiques et vérifier les faits pour le grand public."
+    },
+    "published": true
+  },
+  {
+    "id": "scientific-medical-translator",
+    "sector": "Communication",
+    "categories": [
+      "writing",
+      "communication"
+    ],
+    "goals": [
+      "scicomm",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Scientific & Medical Translator",
+      "fr": "Traducteur scientifique et médical"
+    },
+    "description": {
+      "en": "Translate research articles, clinical documents, and technical content between languages, often as a freelancer. Your subject expertise is what sets your translations apart.",
+      "fr": "Traduisez des articles de recherche, des documents cliniques et des contenus techniques d'une langue à l'autre, souvent en indépendant. Votre expertise du domaine fait la différence dans la qualité de vos traductions."
+    },
+    "published": true
+  },
+  {
+    "id": "scientific-illustrator-data-visualization",
+    "sector": "Communication",
+    "categories": [
+      "communication",
+      "data"
+    ],
+    "goals": [
+      "scicomm",
+      "startup",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Scientific Illustrator / Data Visualisation Designer",
+      "fr": "Illustrateur scientifique / Designer en visualisation de données"
+    },
+    "description": {
+      "en": "Turn complex science into clear visuals - figures, infographics, animations, or interactive charts - for researchers, publishers, companies, and museums.",
+      "fr": "Transformez une science complexe en visuels clairs (figures, infographies, animations ou graphiques interactifs) pour des chercheurs, des éditeurs, des entreprises et des musées."
+    },
+    "published": true
+  },
+  {
+    "id": "science-content-creator",
+    "sector": "Communication",
+    "categories": [
+      "communication",
+      "writing"
+    ],
+    "goals": [
+      "scicomm",
+      "startup",
+      "open"
+    ],
+    "min_stage": 0,
+    "title": {
+      "en": "Science Content Creator (video, podcast)",
+      "fr": "Créateur de contenus scientifiques (vidéo, podcast)"
+    },
+    "description": {
+      "en": "Build your own audience by explaining science on YouTube, in podcasts, or on social media, funded by sponsorships, partnerships, or commissions. Creative and independent, with an income that takes time to build.",
+      "fr": "Construisez votre propre audience en expliquant la science sur YouTube, en podcast ou sur les réseaux sociaux, grâce à des partenariats, des sponsors ou des commandes. Un métier créatif et indépendant, dont les revenus mettent du temps à se construire."
+    },
+    "published": true
+  },
+  {
+    "id": "instructional-designer",
+    "sector": "Communication",
+    "categories": [
+      "communication",
+      "writing",
+      "synthesis"
+    ],
+    "goals": [
+      "scicomm",
+      "industry",
+      "open"
+    ],
+    "min_stage": 1,
+    "title": {
+      "en": "Instructional Designer (e-learning)",
+      "fr": "Ingénieur pédagogique (e-learning)"
+    },
+    "description": {
+      "en": "Design training courses and e-learning modules for companies, universities, or training providers - structuring content, choosing formats, and checking what learners actually retain.",
+      "fr": "Concevez des formations et des modules e-learning pour des entreprises, des universités ou des organismes de formation : structurer les contenus, choisir les formats et vérifier ce que les apprenants retiennent vraiment."
+    },
+    "published": true
   }
 ]
