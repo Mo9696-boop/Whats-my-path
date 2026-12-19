@@ -13,10 +13,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Principal Investigator / Professor"
+      "en": "Principal Investigator / Professor",
+      "fr": "Chef d'équipe / Professeur des universités"
     },
     "description": {
-      "en": "Lead an independent research group at a university or research institute - defining scientific directions, securing funding, publishing, and mentoring the next generation of researchers."
+      "en": "Lead an independent research group at a university or research institute - defining scientific directions, securing funding, publishing, and mentoring the next generation of researchers.",
+      "fr": "Dirigez une équipe de recherche indépendante dans une université ou un institut de recherche : définir les orientations scientifiques, obtenir des financements, publier et accompagner la prochaine génération de chercheurs."
     },
     "published": true
   },
@@ -34,10 +36,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Postdoctoral Researcher"
+      "en": "Postdoctoral Researcher",
+      "fr": "Post-doctorat"
     },
     "description": {
-      "en": "A focused research position after PhD, hosted at a university or institute. You deepen expertise in a new area, publish, and build your scientific track record toward an independent position."
+      "en": "A focused research position after PhD, hosted at a university or institute. You deepen expertise in a new area, publish, and build your scientific track record toward an independent position.",
+      "fr": "Un poste de recherche ciblé après la thèse, au sein d'une université ou d'un institut. Vous approfondissez votre expertise dans un nouveau domaine, publiez et construisez votre parcours scientifique en vue d'un poste indépendant."
     },
     "published": true
   },
@@ -54,10 +58,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "University Lecturer / Assistant Professor"
+      "en": "University Lecturer / Assistant Professor",
+      "fr": "Maître de conférences"
     },
     "description": {
-      "en": "Teach undergraduate and graduate courses while maintaining a research portfolio. A common entry point to the academic career track that balances teaching with scholarship."
+      "en": "Teach undergraduate and graduate courses while maintaining a research portfolio. A common entry point to the academic career track that balances teaching with scholarship.",
+      "fr": "Enseignez en licence et en master tout en menant une activité de recherche. Une porte d'entrée courante vers la carrière académique, qui concilie enseignement et recherche."
     },
     "published": true
   },
@@ -75,10 +81,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Research Fellow"
+      "en": "Research Fellow",
+      "fr": "Chargé de recherche"
     },
     "description": {
-      "en": "An independent or semi-independent academic research position focused on producing high-quality scientific output with greater autonomy than a standard postdoc."
+      "en": "An independent or semi-independent academic research position focused on producing high-quality scientific output with greater autonomy than a standard postdoc.",
+      "fr": "Un poste de recherche académique, indépendant ou semi-indépendant, centré sur la production scientifique de haut niveau, avec plus d'autonomie qu'un post-doctorat classique."
     },
     "published": true
   },
@@ -95,10 +103,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Research Scientist (Academic)"
+      "en": "Research Scientist (Academic)",
+      "fr": "Chercheur (secteur académique)"
     },
     "description": {
-      "en": "Conduct research within a lab or institute without the teaching and administrative burden of faculty. A specialist role for those who want to stay close to the science long-term."
+      "en": "Conduct research within a lab or institute without the teaching and administrative burden of faculty. A specialist role for those who want to stay close to the science long-term.",
+      "fr": "Menez des recherches au sein d'un laboratoire ou d'un institut, sans la charge d'enseignement et d'administration d'un poste d'enseignant-chercheur. Un rôle de spécialiste pour celles et ceux qui souhaitent rester durablement proches de la science."
     },
     "published": true
   },
@@ -115,10 +125,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Research Engineer"
+      "en": "Research Engineer",
+      "fr": "Ingénieur de recherche"
     },
     "description": {
-      "en": "Support and run research operations within academic labs or public research organizations. You manage equipment, experimental platforms, and research infrastructure."
+      "en": "Support and run research operations within academic labs or public research organizations. You manage equipment, experimental platforms, and research infrastructure.",
+      "fr": "Soutenez et faites tourner les activités de recherche dans les laboratoires académiques ou les organismes publics de recherche. Vous gérez les équipements, les plateformes expérimentales et les infrastructures de recherche."
     },
     "published": true
   },
@@ -135,10 +147,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Field Application Scientist"
+      "en": "Field Application Scientist",
+      "fr": "Field Application Scientist"
     },
     "description": {
-      "en": "Support customers applying scientific instruments or reagents at their sites. You combine deep lab expertise with customer-facing technical training and scientific advocacy."
+      "en": "Support customers applying scientific instruments or reagents at their sites. You combine deep lab expertise with customer-facing technical training and scientific advocacy.",
+      "fr": "Accompagnez les clients qui utilisent des instruments ou des réactifs scientifiques sur leurs sites. Vous alliez une solide expertise de laboratoire, la formation technique des clients et la promotion scientifique."
     },
     "published": true
   },
@@ -154,10 +168,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "R&D Scientist"
+      "en": "R&D Scientist",
+      "fr": "Chercheur R&D (Scientist R&D)"
     },
     "description": {
-      "en": "Design and execute experiments that drive product or therapeutic development in a company setting. Bench science and research strategy go hand in hand."
+      "en": "Design and execute experiments that drive product or therapeutic development in a company setting. Bench science and research strategy go hand in hand.",
+      "fr": "Concevez et réalisez les expériences qui font avancer le développement de produits ou de thérapies en entreprise. Science de paillasse et stratégie de recherche vont de pair."
     },
     "published": true
   },
@@ -174,10 +190,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Quality Control Scientist"
+      "en": "Quality Control Scientist",
+      "fr": "Responsable contrôle qualité"
     },
     "description": {
-      "en": "Ensure products meet rigorous quality and safety standards through systematic testing. You are the guardian of consistency and regulatory compliance."
+      "en": "Ensure products meet rigorous quality and safety standards through systematic testing. You are the guardian of consistency and regulatory compliance.",
+      "fr": "Veillez à ce que les produits respectent des normes rigoureuses de qualité et de sécurité grâce à des tests systématiques. Vous êtes le garant de la constance et de la conformité réglementaire."
     },
     "published": true
   },
@@ -193,10 +211,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Process Development Scientist"
+      "en": "Process Development Scientist",
+      "fr": "Ingénieur développement de procédés"
     },
     "description": {
-      "en": "Develop and optimize manufacturing processes from lab scale to industrial production. You close the gap between discovery and scalable manufacturing."
+      "en": "Develop and optimize manufacturing processes from lab scale to industrial production. You close the gap between discovery and scalable manufacturing.",
+      "fr": "Développez et optimisez des procédés de fabrication, de l'échelle du laboratoire à la production industrielle. Vous comblez l'écart entre la découverte et la fabrication à grande échelle."
     },
     "published": true
   },
@@ -213,10 +233,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Lab Manager"
+      "en": "Lab Manager",
+      "fr": "Responsable de laboratoire"
     },
     "description": {
-      "en": "Manage the day-to-day operations of a research lab - staff, supplies, equipment, and safety. You make the science possible without running it yourself."
+      "en": "Manage the day-to-day operations of a research lab - staff, supplies, equipment, and safety. You make the science possible without running it yourself.",
+      "fr": "Gérez le fonctionnement quotidien d'un laboratoire de recherche : personnel, fournitures, équipements et sécurité. Vous rendez la science possible sans la conduire vous-même."
     },
     "published": true
   },
@@ -233,10 +255,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Study Director (GLP)"
+      "en": "Study Director (GLP)",
+      "fr": "Directeur d'étude (BPL)"
     },
     "description": {
-      "en": "Oversee preclinical studies under GLP regulations, bearing full scientific and regulatory responsibility for study integrity from start to finish."
+      "en": "Oversee preclinical studies under GLP regulations, bearing full scientific and regulatory responsibility for study integrity from start to finish.",
+      "fr": "Supervisez des études précliniques selon les Bonnes Pratiques de Laboratoire (BPL), en portant l'entière responsabilité scientifique et réglementaire de l'intégrité de l'étude, du début à la fin."
     },
     "published": true
   },
@@ -253,10 +277,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Clinical Trial Scientist"
+      "en": "Clinical Trial Scientist",
+      "fr": "Scientifique en essais cliniques"
     },
     "description": {
-      "en": "Design and oversee the scientific aspects of clinical trials from protocol development to data review. Rigorous, ethical, and regulatory-compliant."
+      "en": "Design and oversee the scientific aspects of clinical trials from protocol development to data review. Rigorous, ethical, and regulatory-compliant.",
+      "fr": "Concevez et supervisez les aspects scientifiques des essais cliniques, de la rédaction du protocole à la revue des données. Un travail rigoureux, éthique et conforme à la réglementation."
     },
     "published": true
   },
@@ -274,10 +300,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Health Outcomes Researcher"
+      "en": "Health Outcomes Researcher",
+      "fr": "Chargé d'études en résultats de santé (Health Outcomes)"
     },
     "description": {
-      "en": "Measure the impact of treatments on patient quality of life, health economics, and real-world outcomes. Your work directly shapes market access and pricing decisions."
+      "en": "Measure the impact of treatments on patient quality of life, health economics, and real-world outcomes. Your work directly shapes market access and pricing decisions.",
+      "fr": "Mesurez l'impact des traitements sur la qualité de vie des patients, l'économie de la santé et les résultats en vie réelle. Votre travail influence directement les décisions d'accès au marché et de prix."
     },
     "published": true
   },
@@ -294,10 +322,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Research Manager"
+      "en": "Research Manager",
+      "fr": "Responsable de recherche"
     },
     "description": {
-      "en": "Coordinate and oversee a portfolio of research projects within a lab or department, keeping scientific quality, timelines, and resources in alignment."
+      "en": "Coordinate and oversee a portfolio of research projects within a lab or department, keeping scientific quality, timelines, and resources in alignment.",
+      "fr": "Coordonnez et supervisez un portefeuille de projets de recherche au sein d'un laboratoire ou d'un département, en veillant à l'équilibre entre qualité scientifique, calendrier et ressources."
     },
     "published": true
   },
@@ -316,10 +346,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Data Scientist"
+      "en": "Data Scientist",
+      "fr": "Data Scientist"
     },
     "description": {
-      "en": "Apply machine learning, statistics, and visualization to extract actionable insights from complex datasets. A highly transferable role from virtually any quantitative research background."
+      "en": "Apply machine learning, statistics, and visualization to extract actionable insights from complex datasets. A highly transferable role from virtually any quantitative research background.",
+      "fr": "Appliquez l'apprentissage automatique, les statistiques et la visualisation pour extraire des enseignements exploitables de jeux de données complexes. Un métier très accessible depuis presque tous les parcours de recherche quantitatifs."
     },
     "published": true
   },
@@ -336,10 +368,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Biostatistician"
+      "en": "Biostatistician",
+      "fr": "Biostatisticien"
     },
     "description": {
-      "en": "Design statistical analyses for clinical and preclinical studies, interpreting results for regulatory submissions. Your methodological rigor directly impacts drug approval."
+      "en": "Design statistical analyses for clinical and preclinical studies, interpreting results for regulatory submissions. Your methodological rigor directly impacts drug approval.",
+      "fr": "Concevez les analyses statistiques des études cliniques et précliniques et interprétez les résultats pour les dossiers réglementaires. Votre rigueur méthodologique pèse directement sur les autorisations de médicaments."
     },
     "published": true
   },
@@ -356,10 +390,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Bioinformatician"
+      "en": "Bioinformatician",
+      "fr": "Bio-informaticien"
     },
     "description": {
-      "en": "Develop pipelines and tools for large-scale biological datasets at the powerful intersection of genomics, transcriptomics, and computational science."
+      "en": "Develop pipelines and tools for large-scale biological datasets at the powerful intersection of genomics, transcriptomics, and computational science.",
+      "fr": "Développez des pipelines et des outils pour de grands jeux de données biologiques, à l'intersection passionnante de la génomique, de la transcriptomique et des sciences du calcul."
     },
     "published": true
   },
@@ -376,10 +412,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Computational Scientist"
+      "en": "Computational Scientist",
+      "fr": "Ingénieur en calcul scientifique"
     },
     "description": {
-      "en": "Build and apply computational models to answer scientific questions across disciplines. You push the boundaries of simulation, prediction, and modeling."
+      "en": "Build and apply computational models to answer scientific questions across disciplines. You push the boundaries of simulation, prediction, and modeling.",
+      "fr": "Construisez et appliquez des modèles numériques pour répondre à des questions scientifiques dans toutes les disciplines. Vous repoussez les limites de la simulation, de la prédiction et de la modélisation."
     },
     "published": true
   },
@@ -395,10 +433,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Machine Learning Scientist"
+      "en": "Machine Learning Scientist",
+      "fr": "Machine Learning Scientist"
     },
     "description": {
-      "en": "Develop ML algorithms applied to scientific problems - drug discovery, diagnostics, or materials science. Deep technical expertise meets domain knowledge."
+      "en": "Develop ML algorithms applied to scientific problems - drug discovery, diagnostics, or materials science. Deep technical expertise meets domain knowledge.",
+      "fr": "Développez des algorithmes d'apprentissage automatique appliqués à des problèmes scientifiques : découverte de médicaments, diagnostic ou science des matériaux. Une grande expertise technique au service d'un domaine scientifique."
     },
     "published": true
   },
@@ -414,10 +454,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Data Engineer"
+      "en": "Data Engineer",
+      "fr": "Data Engineer"
     },
     "description": {
-      "en": "Build and maintain the data infrastructure - pipelines, warehouses, and APIs - that scientists and analysts rely on. You turn raw data chaos into clean, accessible assets."
+      "en": "Build and maintain the data infrastructure - pipelines, warehouses, and APIs - that scientists and analysts rely on. You turn raw data chaos into clean, accessible assets.",
+      "fr": "Construisez et maintenez l'infrastructure de données (pipelines, entrepôts de données et API) sur laquelle s'appuient scientifiques et analystes. Vous transformez le chaos des données brutes en ressources propres et accessibles."
     },
     "published": true
   },
@@ -434,10 +476,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Quantitative Analyst"
+      "en": "Quantitative Analyst",
+      "fr": "Quantitative Analyst (Quant)"
     },
     "description": {
-      "en": "Apply statistical and mathematical models to analyze markets, assess risk, or value assets. Researchers with strong quantitative skills are highly sought in finance."
+      "en": "Apply statistical and mathematical models to analyze markets, assess risk, or value assets. Researchers with strong quantitative skills are highly sought in finance.",
+      "fr": "Appliquez des modèles statistiques et mathématiques pour analyser les marchés, évaluer les risques ou valoriser des actifs. Les profils de recherche à forte culture quantitative sont très recherchés en finance."
     },
     "published": true
   },
@@ -454,10 +498,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Medical Writer"
+      "en": "Medical Writer",
+      "fr": "Rédacteur médical (Medical Writer)"
     },
     "description": {
-      "en": "Create clinical study reports, regulatory submissions, and scientific publications for pharma and medical communications. Precision, clarity, and scientific rigor are your trademarks."
+      "en": "Create clinical study reports, regulatory submissions, and scientific publications for pharma and medical communications. Precision, clarity, and scientific rigor are your trademarks.",
+      "fr": "Rédigez des rapports d'études cliniques, des dossiers réglementaires et des publications scientifiques pour l'industrie pharmaceutique et la communication médicale. Précision, clarté et rigueur scientifique sont votre signature."
     },
     "published": true
   },
@@ -475,10 +521,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Science Writer"
+      "en": "Science Writer",
+      "fr": "Rédacteur scientifique"
     },
     "description": {
-      "en": "Translate complex research findings into clear, engaging content for professional or public audiences - in journals, media, or institutional outlets."
+      "en": "Translate complex research findings into clear, engaging content for professional or public audiences - in journals, media, or institutional outlets.",
+      "fr": "Traduisez des résultats de recherche complexes en contenus clairs et engageants pour des publics professionnels ou grand public, dans des revues, des médias ou des organismes institutionnels."
     },
     "published": true
   },
@@ -495,10 +543,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Scientific Editor"
+      "en": "Scientific Editor",
+      "fr": "Éditeur scientifique"
     },
     "description": {
-      "en": "Review manuscripts for scientific journals or publishers, ensuring rigor, clarity, and significance before publication. A respected role in the scholarly ecosystem."
+      "en": "Review manuscripts for scientific journals or publishers, ensuring rigor, clarity, and significance before publication. A respected role in the scholarly ecosystem.",
+      "fr": "Relisez des manuscrits pour des revues scientifiques ou des maisons d'édition, en veillant à leur rigueur, leur clarté et leur portée avant publication. Un rôle respecté dans l'écosystème de l'édition savante."
     },
     "published": true
   },
@@ -516,10 +566,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Grant Writer / Research Development Officer"
+      "en": "Grant Writer / Research Development Officer",
+      "fr": "Rédacteur de dossiers de financement / Chargé du développement de la recherche"
     },
     "description": {
-      "en": "Write and manage competitive funding applications for academic institutions. You turn scientific ambition into compelling, fundable proposals."
+      "en": "Write and manage competitive funding applications for academic institutions. You turn scientific ambition into compelling, fundable proposals.",
+      "fr": "Rédigez et pilotez des candidatures à des financements compétitifs pour des établissements académiques. Vous transformez l'ambition scientifique en projets convaincants et finançables."
     },
     "published": true
   },
@@ -536,10 +588,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Technical Writer"
+      "en": "Technical Writer",
+      "fr": "Rédacteur technique"
     },
     "description": {
-      "en": "Produce manuals, standard operating procedures, and documentation for products or processes. Clear, precise communication makes complex systems accessible."
+      "en": "Produce manuals, standard operating procedures, and documentation for products or processes. Clear, precise communication makes complex systems accessible.",
+      "fr": "Produisez des manuels, des procédures opératoires standard et de la documentation pour des produits ou des procédés. Une communication claire et précise rend les systèmes complexes accessibles."
     },
     "published": true
   },
@@ -557,10 +611,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Policy Analyst / Policy Advisor"
+      "en": "Policy Analyst / Policy Advisor",
+      "fr": "Analyste politiques publiques / Conseiller en politiques publiques"
     },
     "description": {
-      "en": "Synthesize scientific evidence to inform government policy, regulatory frameworks, or institutional strategy. You make research matter beyond academic circles."
+      "en": "Synthesize scientific evidence to inform government policy, regulatory frameworks, or institutional strategy. You make research matter beyond academic circles.",
+      "fr": "Synthétisez les connaissances scientifiques pour éclairer les politiques publiques, les cadres réglementaires ou la stratégie d'une institution. Vous donnez à la recherche un sens au-delà des cercles académiques."
     },
     "published": true
   },
@@ -578,10 +634,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Technology Transfer Officer"
+      "en": "Technology Transfer Officer",
+      "fr": "Chargé de valorisation / Transfert de technologie"
     },
     "description": {
-      "en": "Identify, protect, and commercialize research outputs - managing IP, licensing deals, and spin-off support. You bridge the lab and the marketplace."
+      "en": "Identify, protect, and commercialize research outputs - managing IP, licensing deals, and spin-off support. You bridge the lab and the marketplace.",
+      "fr": "Repérez, protégez et commercialisez les résultats de la recherche : propriété intellectuelle, accords de licence et soutien aux start-up issues de la recherche. Vous faites le lien entre le laboratoire et le marché."
     },
     "published": true
   },
@@ -599,10 +657,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Competitive Intelligence Analyst"
+      "en": "Competitive Intelligence Analyst",
+      "fr": "Analyste veille concurrentielle (Competitive Intelligence)"
     },
     "description": {
-      "en": "Monitor and analyze the scientific and commercial landscape to provide actionable intelligence to R&D or business teams. Your synthesis becomes competitive advantage."
+      "en": "Monitor and analyze the scientific and commercial landscape to provide actionable intelligence to R&D or business teams. Your synthesis becomes competitive advantage.",
+      "fr": "Surveillez et analysez le paysage scientifique et commercial pour fournir des renseignements exploitables aux équipes R&D ou métiers. Votre synthèse devient un avantage concurrentiel."
     },
     "published": true
   },
@@ -620,10 +680,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Regulatory Affairs Specialist"
+      "en": "Regulatory Affairs Specialist",
+      "fr": "Chargé d'affaires réglementaires"
     },
     "description": {
-      "en": "Navigate global regulatory requirements to bring drugs, devices, or diagnostics to market. You prepare dossiers, liaise with agencies like FDA and EMA, and manage compliance."
+      "en": "Navigate global regulatory requirements to bring drugs, devices, or diagnostics to market. You prepare dossiers, liaise with agencies like FDA and EMA, and manage compliance.",
+      "fr": "Naviguez parmi les exigences réglementaires mondiales pour mettre sur le marché des médicaments, des dispositifs ou des diagnostics. Vous préparez les dossiers, dialoguez avec des agences comme la FDA et l'EMA et assurez la conformité."
     },
     "published": true
   },
@@ -639,10 +701,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Clinical Project Manager"
+      "en": "Clinical Project Manager",
+      "fr": "Chef de projet clinique"
     },
     "description": {
-      "en": "Lead clinical trials from design through completion - coordinating teams, sites, budgets, and timelines. A high-impact leadership role at the heart of drug development."
+      "en": "Lead clinical trials from design through completion - coordinating teams, sites, budgets, and timelines. A high-impact leadership role at the heart of drug development.",
+      "fr": "Pilotez des essais cliniques de leur conception à leur achèvement : équipes, centres, budgets et calendriers. Un rôle de direction à fort impact, au cœur du développement du médicament."
     },
     "published": true
   },
@@ -659,10 +723,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Clinical Research Coordinator"
+      "en": "Clinical Research Coordinator",
+      "fr": "Technicien d'études cliniques (TEC) / Coordinateur de recherche clinique"
     },
     "description": {
-      "en": "Coordinate the day-to-day operations of clinical trials at study sites - recruiting patients, collecting data, and ensuring protocol adherence. The backbone of clinical research."
+      "en": "Coordinate the day-to-day operations of clinical trials at study sites - recruiting patients, collecting data, and ensuring protocol adherence. The backbone of clinical research.",
+      "fr": "Coordonnez au quotidien les essais cliniques dans les centres investigateurs : recrutement des patients, recueil des données et respect du protocole. Le pilier de la recherche clinique."
     },
     "published": true
   },
@@ -679,10 +745,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Research Operations Manager"
+      "en": "Research Operations Manager",
+      "fr": "Responsable des opérations de recherche"
     },
     "description": {
-      "en": "Oversee the administrative and operational functions of a research institute or department so that science can flourish without friction."
+      "en": "Oversee the administrative and operational functions of a research institute or department so that science can flourish without friction.",
+      "fr": "Supervisez les fonctions administratives et opérationnelles d'un institut ou d'un département de recherche, afin que la science puisse s'épanouir sans friction."
     },
     "published": true
   },
@@ -700,10 +768,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Program Officer (Research Funder)"
+      "en": "Program Officer (Research Funder)",
+      "fr": "Chargé de programme (financeur de la recherche)"
     },
     "description": {
-      "en": "Evaluate grant applications, manage funding portfolios, and engage with the scientific community on behalf of a foundation or government agency. You shape what science gets funded."
+      "en": "Evaluate grant applications, manage funding portfolios, and engage with the scientific community on behalf of a foundation or government agency. You shape what science gets funded.",
+      "fr": "Évaluez des demandes de financement, gérez des portefeuilles de subventions et dialoguez avec la communauté scientifique pour le compte d'une fondation ou d'une agence publique. Vous contribuez à décider quelle science est financée."
     },
     "published": true
   },
@@ -721,10 +791,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Medical Science Liaison (MSL)"
+      "en": "Medical Science Liaison (MSL)",
+      "fr": "Medical Science Liaison (MSL)"
     },
     "description": {
-      "en": "Bridge scientific expertise and the medical community by engaging key opinion leaders and sharing clinical evidence. A non-promotional scientific role with high visibility and autonomy."
+      "en": "Bridge scientific expertise and the medical community by engaging key opinion leaders and sharing clinical evidence. A non-promotional scientific role with high visibility and autonomy.",
+      "fr": "Faites le lien entre l'expertise scientifique et la communauté médicale en échangeant avec les leaders d'opinion et en partageant les données cliniques. Un rôle scientifique non promotionnel, très visible et autonome."
     },
     "published": true
   },
@@ -741,10 +813,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Science Communicator / Outreach Officer"
+      "en": "Science Communicator / Outreach Officer",
+      "fr": "Chargé de médiation scientifique / Chargé de communication scientifique"
     },
     "description": {
-      "en": "Design and deliver programs connecting science with the public through events, exhibitions, and campaigns. Often based in museums, universities, or NGOs."
+      "en": "Design and deliver programs connecting science with the public through events, exhibitions, and campaigns. Often based in museums, universities, or NGOs.",
+      "fr": "Concevez et animez des programmes qui rapprochent la science du public : événements, expositions et campagnes. Souvent en poste dans des musées, des universités ou des ONG."
     },
     "published": true
   },
@@ -761,10 +835,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Science Educator / University Lecturer"
+      "en": "Science Educator / University Lecturer",
+      "fr": "Enseignant en sciences / Enseignant-chercheur"
     },
     "description": {
-      "en": "Teach science at secondary, undergraduate, or postgraduate level. Helping others understand complex ideas and develop critical thinking - lasting, tangible impact."
+      "en": "Teach science at secondary, undergraduate, or postgraduate level. Helping others understand complex ideas and develop critical thinking - lasting, tangible impact.",
+      "fr": "Enseignez les sciences au lycée, en licence ou en master. Aider les autres à comprendre des idées complexes et à développer leur esprit critique : un impact durable et concret."
     },
     "published": true
   },
@@ -782,10 +858,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Director of Communications"
+      "en": "Director of Communications",
+      "fr": "Directeur de la communication"
     },
     "description": {
-      "en": "Lead the communications strategy for a research institution, company, or foundation - managing media, stakeholders, and scientific reputation at a senior level."
+      "en": "Lead the communications strategy for a research institution, company, or foundation - managing media, stakeholders, and scientific reputation at a senior level.",
+      "fr": "Pilotez la stratégie de communication d'un établissement de recherche, d'une entreprise ou d'une fondation : médias, parties prenantes et réputation scientifique, à un niveau de responsabilité élevé."
     },
     "published": true
   },
@@ -803,10 +881,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Business Development Manager (Life Sciences)"
+      "en": "Business Development Manager (Life Sciences)",
+      "fr": "Business Developer (sciences du vivant)"
     },
     "description": {
-      "en": "Identify partnership, licensing, and market opportunities to grow a biotech or pharma business. Scientific understanding meets commercial instinct."
+      "en": "Identify partnership, licensing, and market opportunities to grow a biotech or pharma business. Scientific understanding meets commercial instinct.",
+      "fr": "Identifiez des opportunités de partenariat, de licence et de marché pour développer une entreprise de biotechnologie ou de pharmacie. La compréhension scientifique rencontre l'instinct commercial."
     },
     "published": true
   },
@@ -823,10 +903,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "External Relations Manager"
+      "en": "External Relations Manager",
+      "fr": "Responsable des relations extérieures"
     },
     "description": {
-      "en": "Build and maintain partnerships between research institutions and industry, government, or civil society. You open institutional doors and steward high-value relationships."
+      "en": "Build and maintain partnerships between research institutions and industry, government, or civil society. You open institutional doors and steward high-value relationships.",
+      "fr": "Construisez et entretenez des partenariats entre les établissements de recherche et les entreprises, les pouvoirs publics ou la société civile. Vous ouvrez des portes institutionnelles et animez des relations à forte valeur."
     },
     "published": true
   },
@@ -843,10 +925,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Management Consultant (Life Sciences)"
+      "en": "Management Consultant (Life Sciences)",
+      "fr": "Consultant en stratégie (sciences du vivant)"
     },
     "description": {
-      "en": "Advise pharma, biotech, or healthcare organizations on strategy, operations, and transformation. Structured thinking and scientific credibility solve complex business problems."
+      "en": "Advise pharma, biotech, or healthcare organizations on strategy, operations, and transformation. Structured thinking and scientific credibility solve complex business problems.",
+      "fr": "Conseillez des organisations pharmaceutiques, biotechnologiques ou de santé sur la stratégie, les opérations et la transformation. Une pensée structurée et une crédibilité scientifique résolvent des problèmes d'entreprise complexes."
     },
     "published": true
   },
@@ -863,10 +947,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Life Sciences Strategy Consultant"
+      "en": "Life Sciences Strategy Consultant",
+      "fr": "Consultant en stratégie (sciences de la vie)"
     },
     "description": {
-      "en": "Help biopharma or medtech companies navigate competitive landscapes, portfolio decisions, and market access at a specialized consulting firm. High autonomy, high impact."
+      "en": "Help biopharma or medtech companies navigate competitive landscapes, portfolio decisions, and market access at a specialized consulting firm. High autonomy, high impact.",
+      "fr": "Aidez des entreprises de biopharmacie ou de technologies médicales à s'orienter dans les paysages concurrentiels, les décisions de portefeuille et l'accès au marché, au sein d'un cabinet spécialisé. Forte autonomie, fort impact."
     },
     "published": true
   },
@@ -884,10 +970,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Venture Capital Analyst"
+      "en": "Venture Capital Analyst",
+      "fr": "Analyste capital-risque"
     },
     "description": {
-      "en": "Evaluate biotech and life science investment opportunities - conducting due diligence, building models, and assessing scientific and commercial merit. You fund tomorrow's breakthroughs."
+      "en": "Evaluate biotech and life science investment opportunities - conducting due diligence, building models, and assessing scientific and commercial merit. You fund tomorrow's breakthroughs.",
+      "fr": "Évaluez des opportunités d'investissement en biotechnologies et sciences du vivant : due diligence, construction de modèles et analyse de la valeur scientifique et commerciale. Vous financez les percées de demain."
     },
     "published": true
   },
@@ -905,10 +993,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Venture Associate"
+      "en": "Venture Associate",
+      "fr": "Chargé d'investissement (Venture Associate)"
     },
     "description": {
-      "en": "Source deals, support portfolio companies, and contribute to investment decisions at a life science venture fund. For scientists who think like entrepreneurs and investors."
+      "en": "Source deals, support portfolio companies, and contribute to investment decisions at a life science venture fund. For scientists who think like entrepreneurs and investors.",
+      "fr": "Identifiez des opportunités d'investissement, accompagnez les sociétés du portefeuille et contribuez aux décisions d'investissement d'un fonds de capital-risque en sciences du vivant. Pour les scientifiques qui pensent en entrepreneurs et en investisseurs."
     },
     "published": true
   },
@@ -926,10 +1016,12 @@
     ],
     "min_stage": 1,
     "title": {
-      "en": "Product Manager (Biotech / Medtech)"
+      "en": "Product Manager (Biotech / Medtech)",
+      "fr": "Chef de produit (biotechnologies / technologies médicales)"
     },
     "description": {
-      "en": "Define and drive development of scientific products from concept to market, coordinating R&D, regulatory, and commercial teams. Translate user needs into product roadmaps."
+      "en": "Define and drive development of scientific products from concept to market, coordinating R&D, regulatory, and commercial teams. Translate user needs into product roadmaps.",
+      "fr": "Définissez et pilotez le développement de produits scientifiques, du concept à la mise sur le marché, en coordonnant les équipes R&D, réglementaires et commerciales. Traduisez les besoins des utilisateurs en feuilles de route produit."
     },
     "published": true
   },
@@ -947,10 +1039,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Research Director"
+      "en": "Research Director",
+      "fr": "Directeur de recherche"
     },
     "description": {
-      "en": "Lead the scientific direction of a department, institute, or company research division - balancing vision, team leadership, and resource stewardship at a senior level."
+      "en": "Lead the scientific direction of a department, institute, or company research division - balancing vision, team leadership, and resource stewardship at a senior level.",
+      "fr": "Dirigez l'orientation scientifique d'un département, d'un institut ou d'une division recherche d'entreprise, en conciliant vision, management d'équipe et gestion des ressources à un niveau senior."
     },
     "published": true
   },
@@ -968,10 +1062,12 @@
     ],
     "min_stage": 2,
     "title": {
-      "en": "Science Policy Advisor"
+      "en": "Science Policy Advisor",
+      "fr": "Conseiller en politique scientifique"
     },
     "description": {
-      "en": "Inform public policy with scientific evidence - advising government, parliamentary bodies, or intergovernmental organizations. Research that matters beyond the lab."
+      "en": "Inform public policy with scientific evidence - advising government, parliamentary bodies, or intergovernmental organizations. Research that matters beyond the lab.",
+      "fr": "Éclairez l'action publique par les connaissances scientifiques, en conseillant un gouvernement, des instances parlementaires ou des organisations intergouvernementales. Une recherche qui compte au-delà du laboratoire."
     },
     "published": true
   },
@@ -988,10 +1084,12 @@
     ],
     "min_stage": 0,
     "title": {
-      "en": "Startup Founder / Co-founder"
+      "en": "Startup Founder / Co-founder",
+      "fr": "Fondateur / Cofondateur de start-up"
     },
     "description": {
-      "en": "Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty."
+      "en": "Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty.",
+      "fr": "Créez une entreprise à partir d'une idée scientifique ou technologique : valider le marché, constituer une équipe et lever des fonds. Cela demande de la résilience, de la vision et une bonne tolérance à l'incertitude."
     },
     "published": true
   },
@@ -1009,10 +1107,12 @@
     ],
     "min_stage": 3,
     "title": {
-      "en": "Chief Scientific Officer (CSO)"
+      "en": "Chief Scientific Officer (CSO)",
+      "fr": "Directeur scientifique (CSO)"
     },
     "description": {
-      "en": "Lead the scientific vision of a company as a senior executive - setting research strategy, managing teams, and representing scientific credibility to investors and partners."
+      "en": "Lead the scientific vision of a company as a senior executive - setting research strategy, managing teams, and representing scientific credibility to investors and partners.",
+      "fr": "Portez la vision scientifique d'une entreprise en tant que membre de la direction : définir la stratégie de recherche, encadrer les équipes et incarner la crédibilité scientifique auprès des investisseurs et des partenaires."
     },
     "published": true
   }

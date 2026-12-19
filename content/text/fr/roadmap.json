@@ -1,0 +1,1104 @@
+{
+  "field_labels": {
+    "life_sci": "sciences de la vie",
+    "medicine": "recherche clinique",
+    "chemistry": "chimie",
+    "physics": "physique et ingénierie",
+    "cs_data": "informatique et données",
+    "env_sci": "sciences de l'environnement",
+    "social": "sciences sociales",
+    "math": "mathématiques",
+    "other": "recherche interdisciplinaire"
+  },
+  "field_name_default": "votre domaine",
+  "edu_names": {
+    "ms": "en master",
+    "mg": "titulaire d'un master",
+    "ps": "en doctorat",
+    "pg": "titulaire d'un doctorat",
+    "pd": "en postdoc"
+  },
+  "edu_name_default": "dans la recherche",
+  "target_roles": [
+    {
+      "goal": "consulting",
+      "text": "conseil en management / conseil scientifique"
+    },
+    {
+      "goal": "rd",
+      "text": "R&D en entreprise / ingénierie de recherche"
+    },
+    {
+      "goal": "startup",
+      "text": "création de startup / scientifique en startup early-stage"
+    },
+    {
+      "goal": "policy",
+      "text": "analyse et conseil en politique scientifique"
+    },
+    {
+      "goal": "postdoc",
+      "text": "postdoc stratégique"
+    },
+    {
+      "goal": "academia",
+      "text": "responsable d'équipe (PI) / recherche académique"
+    },
+    {
+      "goal": "industry",
+      "text": "recherche en entreprise / spécialiste produit"
+    }
+  ],
+  "target_roles_default": "transition de la recherche vers l'entreprise",
+  "target_sectors": [
+    {
+      "goal": "consulting",
+      "text": "les cabinets de conseil en sciences de la vie, en stratégie et en accompagnement"
+    },
+    {
+      "goal": "rd",
+      "text": "les entreprises de biotech, pharma, medtech et matériaux"
+    },
+    {
+      "goal": "startup",
+      "text": "les startups early-stage, les deeptech et les incubateurs"
+    },
+    {
+      "goal": "policy",
+      "text": "les institutions publiques, les think tanks et les ONG"
+    },
+    {
+      "goal": "academia",
+      "text": "les universités, les instituts et les hôpitaux de recherche"
+    }
+  ],
+  "target_sectors_default": "l'industrie, la biotech, le conseil et les organismes de recherche appliquée",
+  "exec_summary": {
+    "deep_scientist": "Vous avez une vraie profondeur, celle qui demande des années à construire et qui ne s'improvise pas. Le problème, c'est que la profondeur seule ne vous fera pas recruter en 90 jours. Ce qui vous fera recruter, c'est d'apprendre à présenter cette profondeur comme un produit : le message d'abord, les preuves ensuite, et toujours l'impact business. Votre formation vous a appris à creuser avant d'affirmer quoi que ce soit. L'entreprise fonctionne dans le sens inverse. Arrêtez de peaufiner et commencez à diffuser votre histoire.",
+    "data_thinker": "Votre profil quantitatif est l'une des combinaisons les plus transférables commercialement qui sortent de la recherche. Le marché veut exactement ce que vous avez, mais il ne le voit pas encore, parce que vous vous décrivez toujours dans un langage académique. Passer de « J'ai développé des modèles statistiques pour l'analyse de l'expression génique » à « J'ai conçu des outils prédictifs qui ont réduit le temps d'expérimentation de 30 % », ce n'est pas mentir. C'est traduire. Commencez à traduire dès maintenant.",
+    "storyteller": "Vous savez faire passer des idées. C'est rare en science, et cela vaut beaucoup dans le bon contexte. Le risque, pour les profils comme le vôtre, est de passer trop de temps à ciseler le message parfait et pas assez à l'envoyer à suffisamment de personnes. Ici, l'élan compte plus que la perfection. Il vous faut du volume, 25 prises de contact par semaine au minimum, et votre plume est l'avantage décisif qui fera que ces messages obtiendront vraiment des réponses.",
+    "strategic_mind": "Vous voyez clairement le système. Vous comprenez comment la recherche se transforme en valeur, comment les organisations prennent leurs décisions, comment lire un paysage concurrentiel. Le problème, c'est que personne en dehors de votre réseau ne le sait encore. Votre mission pour les 90 prochains jours n'est pas de réfléchir davantage, mais de rendre votre pensée stratégique visible : par l'écrit, par les conversations, par des candidatures qui montrent que vous comprenez le contexte business, pas seulement la science.",
+    "bridge_builder": "Vous créez des relations que d'autres n'arrivent pas à créer. C'est un vrai super-pouvoir en transfert de technologie, en business development et dans les partenariats scientifiques. La difficulté : ces postes sont rarement publiés, et ils sont presque toujours pourvus grâce aux réseaux que vous savez si bien construire. Arrêtez les candidatures à froid. Activez chaque contact chaleureux que vous avez et créez-en de nouveaux, délibérément. Toute votre stratégie doit partir de la relation.",
+    "knowledge_architect": "Vous synthétisez et structurez le savoir mieux que presque tout le monde dans un environnement de recherche. Les organisations qui en ont besoin, autorités réglementaires, cabinets de stratégie, éditeurs scientifiques, structures de politique publique, ne sont pas toujours là où les chercheurs regardent. Votre mission du premier mois, c'est l'exploration : cartographiez tous les lieux où votre capacité de synthèse a une valeur commerciale ou institutionnelle, puis ciblez-les avec la précision que vous mettriez dans une revue de littérature.",
+    "entrepreneur": "Vous avez l'instinct de construire. La question n'est pas de savoir si vous devez lancer quelque chose, mais si c'est le bon moment pour le faire, ou s'il vaut mieux rejoindre tôt un projet qui vous apportera l'apprentissage et le réseau pour construire plus efficacement ensuite. Les deux voies exigent les mêmes 30 premiers jours : une validation de marché intense, une planification financière honnête, et plus de conversations avec des personnes qui font ce que vous voulez faire que ce qui vous semble confortable.",
+    "research_orchestrator": "Vous faites tourner les choses. Votre réflexe est de coordonner, de structurer et de faire fonctionner les programmes mieux qu'ils ne le feraient sans vous. Les postes que vous devriez viser, responsable de programme de recherche, direction R&D, direction de laboratoire, ne sont presque jamais pourvus via les sites d'emploi. Ils le sont grâce à la réputation. Votre stratégie sur 90 jours doit partir de la réputation : chaque conversation, chaque texte, chaque mise en relation est un dépôt sur le compte de crédibilité qui finira par produire une offre."
+  },
+  "exec_summary_default": "Vous êtes à un vrai tournant. Les compétences que vous avez construites en recherche sont réelles et rares, mais elles restent invisibles pour la plupart des recruteurs tant que vous ne les traduisez pas dans leur langage. Les 90 prochains jours ne consistent pas à travailler plus. Ils consistent à travailler autrement : cibler avec précision, communiquer avec impact, et construire des relations avant d'en avoir besoin.",
+  "mindset_shifts": {
+    "deep_scientist": [
+      "**La rapidité l'emporte sur la perfection.** Vous n'aurez jamais l'impression d'être prêt. Envoyez la version imparfaite. Corrigez-la grâce aux retours.",
+      "**Vous êtes un produit, pas un article.** Apprenez à présenter votre valeur en 30 secondes avant d'expliquer votre méthodologie.",
+      "**Un refus est une donnée, pas un verdict.** Suivez-le, analysez-le et servez-vous-en pour affiner votre ciblage."
+    ],
+    "data_thinker": [
+      "**Traduisez tout.** Aucun jargon académique dans vos candidatures, votre profil ou vos conversations. Uniquement des résultats concrets pour l'entreprise.",
+      "**Vos compétences sont rares hors du monde académique.** Arrêtez de vous sous-vendre. Affirmez votre valeur avec l'assurance que votre parcours justifie.",
+      "**Le volume est une stratégie.** 15 candidatures ciblées par semaine, ce n'est pas du spam : c'est le minimum pour une recherche efficace."
+    ],
+    "storyteller": [
+      "**La diffusion compte autant que la qualité.** Une bonne histoire que personne ne lit ne vaut rien. Envoyez-la. Publiez-la. Dites-la à voix haute.",
+      "**Les chiffres ancrent la crédibilité.** Chaque histoire a besoin d'un chiffre. « Amélioré » ne veut rien dire. « Réduit de 40 % » ouvre des portes.",
+      "**La régularité paie.** Deux posts LinkedIn par semaine pendant 12 semaines créent plus d'élan qu'un seul post parfait."
+    ],
+    "strategic_mind": [
+      "**La visibilité d'abord, la profondeur ensuite.** Personne ne vous demandera votre analyse sans savoir que vous existez.",
+      "**Choisissez un couloir.** Les généralistes de la stratégie ne se font pas recruter. Les spécialistes de la stratégie dans un domaine précis, si.",
+      "**Décider exige d'agir.** Vous pouvez analyser indéfiniment. À un moment, il faut vous engager et passer à l'exécution."
+    ],
+    "bridge_builder": [
+      "**Les relations sont votre pipeline.** Arrêtez de traiter le réseautage comme un à-côté. C'est votre stratégie principale.",
+      "**Demandez clairement.** Un réseautage flou donne des résultats flous. Demandez quelque chose de précis à chaque conversation.",
+      "**Le suivi fait toute la différence.** Une relance réfléchie vaut dix nouveaux contacts."
+    ],
+    "knowledge_architect": [
+      "**Publiez votre réflexion.** Une synthèse qui reste dans votre tête n'a aucune valeur sur le marché. Mettez-la là où l'on peut la trouver.",
+      "**Une expertise de niche se paie cher.** Arrêtez de tout survoler. Devenez la personne de référence sur un domaine précis.",
+      "**Visez l'utile, pas l'exhaustif.** Une idée concise et actionnable bat une revue complète à chaque fois."
+    ],
+    "entrepreneur": [
+      "**Validez avant de construire.** Parlez à 10 clients potentiels avant d'écrire la moindre ligne de code ou de déposer quoi que ce soit en propriété intellectuelle.",
+      "**Le chiffre d'affaires est le seul vrai signal.** Tout le reste n'est qu'un indicateur indirect. Trouvez un client payant le plus vite possible.",
+      "**Votre crédibilité scientifique est un levier.** Utilisez-la délibérément pour ouvrir des portes qui restent fermées aux profils venus uniquement du business."
+    ],
+    "research_orchestrator": [
+      "**Menez avant d'avoir le titre.** Commencez à coordonner dès maintenant. Le titre suit la capacité démontrée.",
+      "**La pensée systémique est votre produit.** Documentez tout ce que vous construisez. Cela devient votre portfolio.",
+      "**La réputation interne voyage.** Chaque projet que vous rendez plus fluide est une référence pour votre prochaine conversation de carrière."
+    ]
+  },
+  "mindset_shifts_default": [
+    "**Traduire n'est pas simplifier.** Apprenez à parler la langue de votre secteur cible sans perdre en précision.",
+    "**Le réseau d'abord, la candidature ensuite.** Les candidatures recommandées sont retenues pour un entretien 4 fois plus souvent que les candidatures à froid.",
+    "**L'exécution l'emporte sur la planification.** Un CV légèrement imparfait envoyé aujourd'hui vaut mieux qu'un CV parfait envoyé dans trois semaines."
+  ],
+  "delusions": {
+    "ps": [
+      "« Mes publications parleront d'elles-mêmes. » — Les recruteurs ne lisent pas d'articles. Ils lisent des puces.",
+      "« Je dois finir ma thèse avant de commencer à explorer. » — Les meilleures transitions se préparent 18 mois avant la soutenance.",
+      "« L'entreprise verra bien mes capacités. » — L'intelligence est le minimum attendu. L'entreprise recrute un impact précis et démontré."
+    ],
+    "pg": [
+      "« Mon doctorat suffit à me démarquer. » — Chaque liste restreinte compte trois docteurs. Ce qui vous démarque, c'est la façon dont vous expliquez ce que le vôtre a permis.",
+      "« Je développerai mon réseau une fois en poste. » — C'est par le réseau qu'on obtient le poste. Pas après.",
+      "« Le bon poste finira par me trouver. » — Non. C'est à vous d'aller le chercher."
+    ],
+    "pd": [
+      "« Un article de plus améliorera mes chances. » — Après un postdoc, une publication de plus change rarement l'issue d'un recrutement. Votre réseau et votre communication, si.",
+      "« Mon profil est trop pointu pour changer maintenant. » — La spécialisation est un atout quand elle est bien présentée. Elle ne devient une contrainte que si vous y croyez.",
+      "« Le conseil ou l'entreprise, c'est déchoir. » — C'est le récit du monde académique, pas celui du monde réel. C'est simplement une autre voie, avec d'autres récompenses."
+    ],
+    "ms": [
+      "« Il me faut plus de diplômes avant de postuler. » — Non. Il vous faut des prises de contact mieux ciblées.",
+      "« Le doctorat, c'est l'option sûre. » — Le doctorat est un pari. Faites-le en connaissance de cause.",
+      "« L'entreprise, ce n'est pas encore pour moi. » — L'entreprise recrute sur une réflexion démontrée, pas sur des certificats de fin d'études."
+    ],
+    "mg": [
+      "« Sans doctorat, personne ne me prendra au sérieux en recherche. » — Des dizaines de postes à fort impact n'en exigent pas.",
+      "« Mon sujet de mémoire limite mes options. » — Votre démarche de recherche est transférable. Votre sujet de mémoire n'est qu'une ligne sur un CV.",
+      "« Je devrais attendre d'y voir clair avant de contacter qui que ce soit. » — Ce sont les conversations qui créent la clarté. Attendre la détruit."
+    ]
+  },
+  "delusions_default": [
+    "« Mes diplômes feront le travail à ma place. » — Ils vous feront lire. Ils ne vous feront pas recruter.",
+    "« Le poste idéal m'attend quelque part. » — Les postes se créent par les relations aussi souvent qu'ils sont publiés sur les sites d'emploi.",
+    "« Je m'y mettrai sérieusement le mois prochain. » — Arrêtez d'attendre. Les 90 jours commencent aujourd'hui."
+  ],
+  "review_questions": {
+    "deep_scientist": [
+      "Ai-je traduit ma science en langage d'impact dans chaque message envoyé cette semaine, ou ai-je repris un cadrage académique ?",
+      "Quel est mon taux candidature→entretien cette semaine ? Quel point commun relie celles qui ont abouti ?",
+      "Ai-je envoyé au moins 25 messages de prise de contact ? Sinon, qu'est-ce qui m'en a empêché, et est-ce une vraie contrainte ou une excuse ?",
+      "Quelle réussite scientifique n'ai-je pas encore transformée en histoire d'impact business ? Faites-le maintenant.",
+      "Que vais-je faire différemment la semaine prochaine, et quelle est la première action précise que je ferai lundi avant 10 h ?"
+    ],
+    "data_thinker": [
+      "Ai-je chiffré chaque affirmation de mon CV et de mes messages cette semaine, ou ai-je utilisé un langage vague ?",
+      "Lesquelles de mes candidatures ont débouché sur un entretien ? Quel schéma de mots-clés ou de cadrage l'explique ?",
+      "Ai-je envoyé 25 messages de prise de contact ? Sinon, identifiez l'heure précise que je rajouterai la semaine prochaine.",
+      "Quelle nouvelle compétence ou quel nouvel outil data est-ce que je mets en avant cette semaine, que je ne montrais pas la semaine dernière ?",
+      "Quel est le taux de conversion de mon pipeline cette semaine, et quelle action pourrait l'améliorer de 20 % ?"
+    ],
+    "storyteller": [
+      "Ai-je publié au moins 2 posts cette semaine ? Ont-ils suscité des réactions, et sinon, quelle est mon hypothèse pour l'expliquer ?",
+      "Quelle histoire ai-je mal racontée cette semaine ? Réécrivez-la en 3 phrases tout de suite.",
+      "Ai-je envoyé mes relances exactement 5 jours après le premier message, ou les ai-je laissées filer ?",
+      "Quelle est la chose la plus convaincante que j'ai dite dans une conversation cette semaine ? Comment en faire un réflexe ?",
+      "Quelle personne aurais-je dû contacter cette semaine sans l'avoir fait ? Écrivez-lui maintenant."
+    ],
+    "strategic_mind": [
+      "Ai-je pris des décisions cette semaine, ou ai-je seulement accumulé des informations ?",
+      "Quelle est mon hypothèse actuelle sur le secteur ou la famille de postes qui offre le meilleur retour sur mon effort ?",
+      "Ai-je mis en avant explicitement ma pensée stratégique dans au moins 3 messages de prise de contact cette semaine ?",
+      "Quelle information sur le secteur ai-je recueillie cette semaine qui a modifié mon ciblage ?",
+      "Quelle est l'action au plus fort effet de levier que je peux mener dans les 48 prochaines heures ?"
+    ],
+    "bridge_builder": [
+      "Combien de nouveaux contacts ai-je noués cette semaine, et combien d'entre eux ont une prochaine étape claire ?",
+      "Ai-je demandé clairement ce que je voulais dans chaque conversation, ou ai-je laissé ma demande floue ?",
+      "Quelle relation de cette semaine a le plus fort potentiel, et quel est mon plan de suivi ?",
+      "Ai-je mis en relation au moins deux personnes cette semaine ? (Donner construit la crédibilité.)",
+      "Quelle conversation aurais-je dû avoir cette semaine mais ai-je évitée ? Ayez-la avant mercredi."
+    ]
+  },
+  "review_questions_default": [
+    "Ai-je atteint mes objectifs KPI cette semaine ? Quelle est la cause précise de chaque écart ?",
+    "Quelle chose ai-je faite cette semaine que je referai sans hésiter la semaine prochaine ?",
+    "Quelle chose vais-je arrêter de faire parce qu'elle n'a produit aucun résultat ?",
+    "Quelle conversation de cette semaine a créé le plus de véritable élan ?",
+    "Quelle est ma première action lundi matin, écrite dès maintenant ?"
+  ],
+  "final_note": {
+    "deep_scientist": "Voici la vérité sur les profils comme le vôtre : vous allez avoir envie de passer le mois 1 à peaufiner votre CV, à construire un beau tableur et à lire sur les reconversions au lieu d'en faire une. Ce n'est pas de la préparation, c'est de l'évitement déguisé en travail. Votre profondeur est réelle. Votre réflexe de vouloir mériter le droit d'affirmer quelque chose avant de le dire est admirable en science, et fatal dans une recherche d'emploi. Dans les 48 prochaines heures, vous devez faire exactement deux choses : envoyer 5 messages de prise de contact aujourd'hui, et publier un post sur LinkedIn demain. Pas quand le CV sera prêt. Maintenant.",
+    "data_thinker": "Vous avez un problème précis : vous croyez que de bonnes données gagneront le débat. Ce ne sera pas le cas. Le recrutement est une décision humaine, prise dans l'urgence par des personnes qui ne lisent pas votre méthodologie. Elles lisent votre première ligne. Si votre première ligne n'indique pas immédiatement quel problème vous résolvez et quel résultat vous produisez, vous êtes invisible, quelle que soit la qualité du reste. Vos 48 prochaines heures : ouvrez votre profil LinkedIn tout de suite et réécrivez votre titre. Puis ouvrez votre CV et réécrivez la première puce de chaque poste. Commencez par là. Le reste suivra.",
+    "storyteller": "Votre piège, le voici : vous savez si bien ciseler le message que vous passerez les 90 jours à ciseler et pas assez de temps à envoyer. La qualité n'est pas le goulot d'étranglement. Le volume, si. Il vous faut 25 messages de prise de contact par semaine, au minimum. Certains seront imparfaits. Envoyez-les quand même. Dans les 48 prochaines heures : rédigez 10 messages de prise de contact à partir du modèle 1 de ce guide. Personnalisez les 5 premiers. Envoyez les 10 aujourd'hui. Notez qui répond. Ajustez demain.",
+    "strategic_mind": "Vous voyez clairement tout l'échiquier. Là n'est pas le problème. Le problème, c'est que voir clair peut devenir un substitut à l'action. Vous construisez la stratégie parfaite dans votre tête au lieu de mener l'expérience dans la vraie vie. Une stratégie jamais testée n'est qu'une forme sophistiquée de procrastination. Dans les 48 prochaines heures : choisissez vos 3 postes cibles prioritaires dès maintenant, identifiez 10 entreprises pour chacun, et envoyez vos 5 premiers messages de prise de contact avant d'aller vous coucher ce soir.",
+    "bridge_builder": "Vous savez construire des relations. Ce que vous ne faites probablement pas, c'est les construire de façon assez intentionnelle, assez rapide, avec une demande assez claire pour chacune. Des relations sans demande, c'est du lien social, pas de la stratégie. Dans les 48 prochaines heures : dressez la liste de vos 10 contacts professionnels les plus proches. Pour chacun, écrivez une chose précise que vous allez lui demander : une mise en relation, une recommandation, un appel de 15 minutes. Envoyez ces messages aujourd'hui. Pas la semaine prochaine. Aujourd'hui.",
+    "knowledge_architect": "Vous allez avoir envie de passer le premier mois à construire une carte parfaite de votre secteur cible avant de contacter qui que ce soit. Ne le faites pas. La carte n'est jamais assez complète, et attendre l'exhaustivité, c'est ainsi que les chercheurs perdent des mois. Dans une recherche d'emploi, l'action imparfaite bat toujours l'analyse parfaite. Dans les 48 prochaines heures : choisissez le secteur qui vous intéresse le plus, identifiez-y 10 entreprises, et envoyez 3 messages de prise de contact aujourd'hui à partir du modèle 1. Vous apprendrez plus de ces 3 messages que de n'importe quelle recherche supplémentaire.",
+    "entrepreneur": "Votre risque, c'est d'aller si vite dans votre tête que vous cessez de parler à de vraies personnes. Chaque projet qui a échoué au stade de l'idée a échoué parce que ses fondateurs l'ont validé avec eux-mêmes plutôt qu'avec le marché. Dans les 48 prochaines heures : identifiez 5 personnes qui ont 3 à 5 ans d'avance sur vous dans la voie que vous envisagez. Écrivez-leur un message court et précis pour leur demander 20 minutes. Pas pour pitcher. Pas pour réseauter. Pour comprendre ce qu'elles savent aujourd'hui et qu'elles auraient aimé savoir quand elles étaient à votre place.",
+    "research_orchestrator": "Vous avez un vrai sens du leadership, mais voici ce qu'il faut savoir sur les leaders en recherche d'emploi : ils attendent trop longtemps une permission. Vous attendez probablement de vous sentir plus prêt, plus légitime, plus sûr de vous avant de vous porter candidat à des postes de direction. Arrêtez. La voie du leadership se choisit, elle ne s'attribue pas. Dans les 48 prochaines heures : mettez à jour votre titre LinkedIn pour y inclure le mot « responsable », « direction » ou « manager » à côté de votre domaine. Puis notez 5 organisations où vous pourriez immédiatement apporter de la valeur en pilotant un programme. Écrivez à l'une d'elles aujourd'hui."
+  },
+  "final_note_default": "Arrêtez de lire. Passez à l'action. Dans les 48 prochaines heures, il vous faut exactement trois choses : votre titre LinkedIn mis à jour, 5 messages de prise de contact envoyés, et votre tableau de suivi ouvert et en marche. Tout le reste est secondaire. Les chercheurs qui décrochent un poste en 90 jours ne sont pas les plus qualifiés : ce sont ceux qui ont démarré le plus vite et ajusté le plus impitoyablement. Le compte à rebours a commencé quand vous avez terminé ce bilan.",
+  "linkedin_items": [
+    "Réécrivez votre titre : **[Poste visé] | {fieldName} | [1 phrase d'impact]**, sans intitulé de poste, sans « doctorant »",
+    "Remplacez la section « Infos » : ouvrez sur un problème que vous résolvez, pas sur votre parcours de formation. Terminez par un appel à l'action clair",
+    "Ajoutez une bannière qui signale votre domaine : une image de labo, une visualisation de données ou un visuel à votre image",
+    "Optimisez votre section « Sélection » : épinglez votre meilleur article reformulé, une pièce de portfolio ou un post court ayant obtenu plus de 500 réactions",
+    "Réglez « En recherche d'emploi » sur visible uniquement par les recruteurs, avec vos 3 intitulés de poste cibles et votre préférence de lieu"
+  ],
+  "tracker_items": [
+    "Créez un Google Sheet avec les onglets : Candidatures · Prises de contact · Conversations · Entreprises · KPI hebdomadaires",
+    "Ajoutez les colonnes : Entreprise | Poste | Lien de l'offre | Date | Version du CV | Statut | Prochaine étape | Notes",
+    "Créez un onglet « Bilan hebdomadaire » avec les totaux cumulés pour chaque KPI"
+  ],
+  "non_negotiables": [
+    "3 heures par jour, sans téléphone, chronomètre à l'appui. Aucune exception en semaine.",
+    "Chaque séance commence avec le tableau de suivi ouvert. Notez avant de commencer ; notez en terminant.",
+    "Envoyez quelque chose chaque jour, sans exception : une candidature, un message de prise de contact, une relance ou un post. Les journées sans rien produire s'additionnent jusqu'à zéro résultat.",
+    "Vous n'avez pas le droit de passer plus de 20 minutes par séance à retoucher votre CV, sauf si vous postulez ce jour-là."
+  ],
+  "templates": {
+    "cold": "Bonjour [Prénom],\n\nJ'ai découvert votre travail sur [projet / post / article précis] et il rejoint directement ce sur quoi je travaille : [1 phrase sur votre domaine de recherche].\n\nJe suis {eduName} ({fieldName}) et j'explore des postes de type {targetRoles}. J'aimerais beaucoup échanger 15 minutes avec vous sur votre parcours jusqu'à [leur poste] et sur ce que vous auriez aimé savoir à l'époque.\n\nAuriez-vous un créneau la semaine prochaine ?\n\nBien cordialement,\n[Votre nom]",
+    "followup": "Bonjour [Prénom],\n\nJe me permets de revenir vers vous suite à mon message de la semaine dernière ; j'imagine que votre boîte de réception est bien remplie.\n\nAu cas où cela vous serait utile : j'ai récemment [1 réussite précise, en langage simple]. J'explore activement des opportunités de type {targetRoles}, et votre expérience chez [Entreprise] me semble être exactement le bon point de vue.\n\nJe peux faire au plus simple : un appel rapide de 10 minutes ou une question par message me conviennent très bien.\n\nMerci beaucoup,\n[Votre nom]",
+    "referral": "Bonjour [Prénom],\n\nJ'espère que tout va bien pour vous. Je cible activement des postes de type {targetRoles} dans {targetSectors}, et votre aide me serait précieuse.\n\nConnaîtriez-vous quelqu'un chez [Entreprise] ou dans [secteur] qui serait ouvert à un court échange ? Je ne vous demande pas de vous porter garant pour moi, simplement une mise en relation si cela vous semble naturel.\n\nJe vous rendrai volontiers la pareille pour toute personne de votre réseau.\n\nMerci infiniment,\n[Votre nom]",
+    "thank_you": "Bonjour [Nom de la personne qui vous a reçu],\n\nMerci pour notre échange d'aujourd'hui ; j'ai sincèrement apprécié [moment précis : la discussion sur X / votre point de vue sur Y].\n\nCela a renforcé mon intérêt pour [aspect précis du poste / enjeu de l'entreprise]. D'après ce que vous avez décrit, je pense que mon expérience en [compétence précise] répond directement à [leur enjeu].\n\nAu plaisir d'échanger sur les prochaines étapes.\n\nBien cordialement,\n[Votre nom]"
+  },
+  "sections": [
+    {
+      "eyebrow": "01 — Synthèse",
+      "title": "Où vous en êtes et ce qu'il va falloir"
+    },
+    {
+      "eyebrow": "02 — Avant la semaine 1",
+      "title": "Liste de préparation"
+    },
+    {
+      "eyebrow": "03 — Six piliers",
+      "title": "Votre système de travail sur 90 jours"
+    },
+    {
+      "eyebrow": "04 — Mois 1",
+      "title": "Fondations : semaines 1 à 4"
+    },
+    {
+      "eyebrow": "05 — Mois 2",
+      "title": "Accélération : semaines 5 à 8"
+    },
+    {
+      "eyebrow": "06 — Mois 3",
+      "title": "Concrétisation : semaines 9 à 12"
+    },
+    {
+      "eyebrow": "07 — Modèles",
+      "title": "Messages prêts à copier"
+    },
+    {
+      "eyebrow": "08 — Tableau de bord KPI",
+      "title": "Objectifs hebdomadaires et règles de correction"
+    },
+    {
+      "eyebrow": "09 — Bilan hebdomadaire",
+      "title": "Modèle de bilan du dimanche (15 minutes)"
+    },
+    {
+      "eyebrow": "10 — Mot de la fin",
+      "title": "Un mot franc pour le profil « {typeName} »"
+    }
+  ],
+  "headings": {
+    "mindset_shifts": "3 changements d'état d'esprit décisifs pour le profil « {typeName} »",
+    "delusions": "3 illusions à abandonner tout de suite",
+    "linkedin": "Refonte LinkedIn (à faire en premier)",
+    "resume": "Mise en place du CV",
+    "tracker": "Mise en place du tableau de suivi",
+    "non_negotiables": "Règles non négociables",
+    "week_title": "Semaine {num} — {obj}",
+    "week_kpi": "KPI : {kpi}",
+    "week_toggle": "⌄",
+    "triggers": "Signaux de correction",
+    "outcome": "Résultat attendu",
+    "micro_prompts": "⚡ Micro-prompts à copier-coller pour la semaine 2",
+    "kpi_tracker": "5. Suivi hebdomadaire des KPI"
+  },
+  "markers": {
+    "check": "✓",
+    "warn": "⚠"
+  },
+  "month_intros": [
+    "Cliquez sur une semaine pour afficher le plan détaillé, avec des créneaux minutés. Les KPI de la semaine figurent dans le badge de l'en-tête.",
+    "La machine tourne. L'effort passe de la construction à la conversion : entretiens de présélection, recommandations et performance en entretien.",
+    "N'arrêtez jamais le pipeline avant que le contrat soit signé. Pistes en parallèle, négociation et préparation de la transition."
+  ],
+  "hour_labels": [
+    "Prise de contact et relations",
+    "Candidatures et CV",
+    "Entraînement et recul"
+  ],
+  "resume_items": [
+    "Construisez un CV maître (2 pages maximum pour les candidatures {cv_level}) : formation, recherche, méthodes clés, résultats chiffrés",
+    "Créez 2 versions ciblées : une pour les postes en {cv_version_a}, une pour les postes {cv_version_b}",
+    "Convertissez chaque puce académique au format impact : **[Verbe d'action] + [Méthode/Outil] + [Résultat mesurable]**",
+    "Ajoutez en haut un résumé de 3 lignes qui reprend le vocabulaire de vos offres cibles ; adaptez-le à chaque famille de candidatures"
+  ],
+  "focus": {
+    "interview": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "la structure de l'entretien de cas (situation → complication → résolution → impact)"
+        },
+        {
+          "when": {
+            "goals": [
+              "startup"
+            ]
+          },
+          "text": "les questions d'adéquation avec les fondateurs et des histoires d'alignement avec la mission"
+        },
+        {
+          "when": {
+            "goals": [
+              "policy"
+            ]
+          },
+          "text": "la présentation commentée d'une note de politique publique et des histoires d'impact sur les parties prenantes"
+        },
+        {
+          "when": {
+            "cats": [
+              "data"
+            ]
+          },
+          "text": "des questions techniques sur les données et la présentation commentée de l'interprétation de résultats"
+        }
+      ],
+      "fallback": "des histoires STAR comportementales avec des résultats chiffrés"
+    },
+    "portfolio": {
+      "rules": [
+        {
+          "when": {
+            "cats": [
+              "communication",
+              "writing"
+            ]
+          },
+          "text": "des exemples de médiation scientifique (articles, posts, textes de vulgarisation)"
+        },
+        {
+          "when": {
+            "cats": [
+              "data"
+            ]
+          },
+          "text": "un projet data ou un portfolio de visualisations (GitHub, Kaggle ou site personnel)"
+        },
+        {
+          "when": {
+            "cats": [
+              "strategy"
+            ]
+          },
+          "text": "une analyse du paysage concurrentiel ou une note stratégique dans votre domaine cible"
+        },
+        {
+          "when": {
+            "cats": [
+              "bench"
+            ]
+          },
+          "text": "un document « Impact de ma recherche » d'une page qui traduit votre travail expérimental en résultats pour l'entreprise"
+        }
+      ],
+      "fallback": "une note d'impact d'une page résumant vos 3 projets les plus transférables"
+    },
+    "referral": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "des anciens des grands cabinets de conseil ayant une formation scientifique"
+        },
+        {
+          "when": {
+            "goals": [
+              "startup"
+            ]
+          },
+          "text": "des fondateurs, fondatrices et premières recrues de startups proches de votre domaine ({fieldName})"
+        },
+        {
+          "when": {
+            "goals": [
+              "policy"
+            ]
+          },
+          "text": "des personnes en fellowship de politique scientifique et des conseillers scientifiques auprès des pouvoirs publics"
+        }
+      ],
+      "fallback": "des scientifiques expérimentés et des responsables R&D dans vos entreprises cibles"
+    }
+  },
+  "micro_prompts": {
+    "labels": [
+      "Prompt A — extraction des mots-clés d'une offre :",
+      "Prompt B — message de prise de contact :",
+      "Prompt C — réécriture d'une puce de CV :"
+    ],
+    "a": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "Extrais 10 verbes d'impact et 5 résultats business de cette offre de conseil : [collez l'offre]. Renvoie deux listes. Puis réécris mes 3 principales réalisations de doctorat sous forme de puces de cas de conseil : Situation / Action / Résultat mesurable."
+        },
+        {
+          "when": {
+            "goals": [
+              "startup"
+            ]
+          },
+          "text": "Je viens de la recherche et je me reconvertis vers un poste de [poste] dans une startup early-stage. Réécris cette puce académique en une phrase d'impact digne d'un fondateur, en moins de 14 mots. Inclus un chiffre et un résultat business."
+        }
+      ],
+      "fallback": "À partir de cette offre, extrais 12 mots-clés ATS (compétences + noms) et 5 résultats business. Renvoie deux listes à puces. Puis indique quelles puces de mon CV actuel correspondent le mieux à ces mots-clés."
+    },
+    "b": "Rédige 3 versions d'une demande de connexion LinkedIn (moins de 65 mots chacune), de la part d'une personne {eduName} ({fieldName}), adressée à [Nom] chez [Entreprise]. Chaque version doit faire référence à [accroche précise tirée de son profil / d'un post récent] et se terminer par une demande claire d'échange de 15 minutes. Version A : fondée sur la curiosité. Version B : fondée sur un problème. Version C : fondée sur une relation commune.",
+    "c": "Transforme cette puce académique en 3 versions pour l'entreprise : « [collez votre puce] ». Contraintes : chacune en moins de 14 mots, commence par un verbe d'action fort au passé, inclut un chiffre et se termine par un résultat business. Variantes : A) pour {mp3_a}, B) pour {mp3_b}, C) pour {mp3_c}."
+  },
+  "weeks": [
+    {
+      "num": 1,
+      "objective": "Mise en place, ciblage et refonte LinkedIn",
+      "kpi": "10 prises de contact, 5 candidatures, LinkedIn à jour",
+      "hours": [
+        [
+          "**00:00–00:10** Ouvrez votre liste cible. Identifiez 10 personnes à contacter cette semaine.",
+          "**00:10–00:30** Renseignez-vous sur 3 contacts : posts récents, actualité de l'entreprise, relations communes.",
+          "**00:30–00:55** Rédigez et envoyez 5 demandes de connexion personnalisées.",
+          "**00:55–01:00** Notez tout dans le tableau de suivi."
+        ],
+        [
+          "**01:00–01:15** Récupérez 3 offres cibles sur LinkedIn ou sur les sites des entreprises.",
+          "**01:15–01:35** Lancez le micro-prompt A (ci-dessous) sur l'offre n° 1.",
+          "**01:35–01:55** Réécrivez les 3 premières puces de votre CV maître pour refléter les résultats attendus dans l'offre n° 1.",
+          "**01:55–02:00** Mettez l'offre n° 2 de côté pour demain."
+        ],
+        [
+          "**02:00–02:10** Enregistrez-vous en répondant à : « Présentez-vous en 90 secondes. »",
+          "**02:10–02:35** Réécrivez votre réponse avec la méthode STAR. Enregistrez-vous à nouveau.",
+          "**02:35–02:55** Brouillon de post LinkedIn (à publier mardi/vendredi) : 1 enseignement de votre recherche, en langage simple.",
+          "**02:55–03:00** Notez vos chiffres. Fixez les 3 priorités de demain."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Taux de réponse à froid < 10 % après 15 messages → réécrivez votre accroche. Supprimez tout jargon académique. Commencez par le problème que vous résolvez, pas par votre parcours.",
+        "Candidature→entretien < 5 % après 10 candidatures → refaites le résumé de votre CV pour reprendre exactement le vocabulaire des offres."
+      ],
+      "outcome": "LinkedIn entièrement optimisé. CV maître v1 terminé. 10 personnes contactées. 5 premières candidatures envoyées. Tableau de suivi en marche."
+    },
+    {
+      "num": 2,
+      "objective": "Refonte du CV et élan des prises de contact",
+      "kpi": "15+ prises de contact, 10 candidatures, 2 entretiens blancs",
+      "hours": [
+        [
+          "**00:00–00:05** Ouvrez le tableau de suivi. Chargez 10 contacts pour aujourd'hui.",
+          "**00:05–00:20** Renseignez-vous sur 3 contacts. Notez 1 accroche précise par personne.",
+          "**00:20–00:45** Rédigez et envoyez 5 messages de prise de contact (3 personnalisés, 2 à partir d'un modèle).",
+          "**00:45–01:00** Tour de la boîte de réception : répondez à chaque retour, fixez les créneaux d'appel."
+        ],
+        [
+          "**01:00–01:05** Récupérez 3 offres. Collez les liens dans le tableau de suivi.",
+          "**01:05–01:20** Lancez le micro-prompt A sur l'offre n° 2.",
+          "**01:20–01:40** Adaptez le premier tiers de votre CV aux mots-clés de l'offre n° 2.",
+          "**01:40–01:55** Envoyez une candidature ciblée pour l'offre n° 1. Notez la référence de l'offre.",
+          "**01:55–02:00** Mettez l'offre n° 3 de côté."
+        ],
+        [
+          "**02:00–02:05** Choisissez 2 questions comportementales pour aujourd'hui.",
+          "**02:05–02:30** Enregistrez 2 réponses STAR (90 s chacune). Repérez vos tics de langage.",
+          "**02:30–02:45** Rédigez un paragraphe de 120 mots « Problème–Méthode–Impact » sur votre principale réussite de recherche.",
+          "**02:45–02:55** Point KPI. Corrigez si nécessaire.",
+          "**02:55–03:00** Clôturez. Notez vos chiffres."
+        ]
+      ],
+      "micro_prompts": true,
+      "triggers": [
+        "Taux de réponse à froid < 10 % → testez une accroche fondée sur un problème plutôt que sur un compliment. Changez vos objets de message.",
+        "Candidature→entretien toujours < 8 % → refaites le premier tiers de votre CV. Reprenez exactement les noms de l'offre dans vos 3 premières puces."
+      ],
+      "outcome": "CV v2 aligné sur 3 types d'offres cibles. 15+ messages de prise de contact envoyés. 10 candidatures envoyées. 2 réponses d'entretien enregistrées. Tableau de suivi mis à jour avec les taux de conversion."
+    },
+    {
+      "num": 3,
+      "objective": "Cartographie régionale et activation des recommandations",
+      "kpi": "5 demandes de recommandation, 15 candidatures, 2 entretiens blancs planifiés",
+      "hours": [
+        [
+          "**00:00–00:15** Identifiez 5 entreprises de votre région dans le secteur cible. Notez-les dans l'onglet « Veille régionale » du tableau de suivi.",
+          "**00:15–00:40** Trouvez 2 salariés par entreprise (postes R&D, produit ou scientifiques). Mettez-les en file pour la prise de contact.",
+          "**00:40–00:55** Rédigez 3 demandes de recommandation à des contacts proches (variante du prompt B).",
+          "**00:55–01:00** Envoyez. Notez."
+        ],
+        [
+          "**01:00–01:20** Sprint candidatures : récupérez 5 offres, notez-les de 1 à 5 selon l'adéquation.",
+          "**01:20–01:45** Envoyez 2 candidatures entièrement ciblées (prompt A + prompt C).",
+          "**01:45–01:55** Mettez à jour le tableau de suivi avec les données d'envoi.",
+          "**01:55–02:00** Prévoyez 2 candidatures de plus pour demain."
+        ],
+        [
+          "**02:00–02:25** Entraînement à l'entretien : enregistrez un entretien blanc complet de 15 min avec 3 questions.",
+          "**02:25–02:45** Débrief : comptez les tics de langage, les chiffres manquants, les transitions faibles.",
+          "**02:45–02:55** Post LinkedIn : présentez un résultat de recherche comme un enseignement business. Programmez-le pour vendredi.",
+          "**02:55–03:00** Mini-bilan de la semaine. Atteignez-vous vos KPI ?"
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "< 2 cafés réseau planifiés → élargissez votre rayon de recherche à 50 km ou ciblez des entreprises en télétravail. Utilisez les filtres de Crunchbase.",
+        "Taux de réponse aux demandes de recommandation < 20 % → réchauffez d'abord vos contacts avec un commentaire ou un partage sincère avant de demander."
+      ],
+      "outcome": "10+ entreprises dans le suivi régional. 5 salariés en file pour la prise de contact. 2 cafés réseau planifiés. 15 candidatures envoyées. Pipeline de recommandations activé."
+    },
+    {
+      "num": 4,
+      "objective": "Revue du pipeline et point d'étape",
+      "kpi": "Bilan mensuel, 15 candidatures, 2 entretiens visés",
+      "hours": [
+        [
+          "**00:00–00:20** Relancez toutes les prises de contact des semaines 2–3 restées sans réponse (règle des 5 jours).",
+          "**00:20–00:45** Préparation des cafés réseau : renseignez-vous sur chaque personne, 3 questions par personne, 1 demande précise.",
+          "**00:45–01:00** Menez ou planifiez 2 cafés réseau."
+        ],
+        [
+          "**01:00–01:20** Sprint candidatures : 5 offres → 2 envois.",
+          "**01:20–01:40** Examinez votre taux candidature→entretien. Identifiez les 3 candidatures dont l'offre correspondait le mieux. Quel point commun partagent-elles ?",
+          "**01:40–01:55** Reprenez la section la plus faible de votre CV à partir de ce constat.",
+          "**01:55–02:00** Préparez la semaine prochaine."
+        ],
+        [
+          "**02:00–02:20** Entretien blanc complet (20 min, enregistré).",
+          "**02:20–02:40** Bilan mensuel : candidatures envoyées, entretiens obtenus, taux de réponse, conversations menées.",
+          "**02:40–02:55** Notez les ajustements de ciblage pour le mois 2 à partir de ce que vous avez appris.",
+          "**02:55–03:00** Fixez les priorités de la semaine 5."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "0 entretien après 30 candidatures → arrêtez les candidatures à froid pendant 1 semaine. Passez à 100 % par recommandation. Chaque candidature doit passer par une conversation.",
+        "Candidature→entretien toujours < 8 % → réexaminez votre ciblage de postes. Postulez-vous à des postes qui correspondent vraiment à votre profil ?"
+      ],
+      "outcome": "Bilan du mois 1 terminé. Taux candidature→entretien de référence établi. CV en v3 ou plus. 2+ entretiens ou conversations planifiés. Plan du mois 2 rédigé."
+    },
+    {
+      "num": 5,
+      "objective": "Mise en route du système d'entretien et relance du réseau chaleureux",
+      "kpi": "20 prises de contact · 3 entretiens · 2 entretiens blancs · 2 cafés réseau",
+      "hours": [
+        [
+          "**00:00–00:10** Reprenez le tableau de suivi du mois 1. Identifiez vos 5 contacts chaleureux les plus prometteurs qui n'ont toujours pas répondu.",
+          "**00:10–00:35** Envoyez 5 relances chaleureuses avec le modèle 2. Soyez précis sur ce que vous demandez.",
+          "**00:35–00:55** Planifiez 2 cafés réseau cette semaine avec {referralFocus}.",
+          "**00:55–01:00** Notez tout et préparez la prochaine série de prises de contact."
+        ],
+        [
+          "**01:00–01:15** Récupérez 3 nouvelles offres. Notez-les de 1 à 5 selon l'adéquation. Ne travaillez que celles notées 4 ou plus.",
+          "**01:15–01:40** Envoyez 2 candidatures ciblées. Utilisez le prompt C pour réécrire 3 puces par candidature.",
+          "**01:40–01:55** Analysez votre taux candidature→entretien du mois 1. Qu'ont en commun les candidatures qui ont abouti ?",
+          "**01:55–02:00** Appliquez un enseignement de cette analyse dans la candidature de demain."
+        ],
+        [
+          "**02:00–02:05** Choisissez votre réponse la plus faible parmi les entretiens blancs du mois 1.",
+          "**02:05–02:30** Reconstruisez-la en vous appuyant sur {interviewFocus}. Enregistrez-vous deux fois.",
+          "**02:30–02:45** Commencez votre banque d'histoires STAR : rédigez l'histoire n° 1 en entier (Situation 1 ligne · Tâche 1 ligne · 3 Actions · Résultat chiffré).",
+          "**02:45–02:55** Point KPI. Fixez les priorités de demain.",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Taux d'entretien toujours < 8 % → suspendez les candidatures à froid pendant 3 jours. Menez d'abord 3 entretiens d'information pour valider votre positionnement.",
+        "Aucun entretien obtenu pour l'instant → votre CV est le goulot d'étranglement. Refaites la section résumé pour qu'elle commence par l'intitulé du poste visé, pas par votre parcours."
+      ],
+      "outcome": "Histoire STAR n° 1 terminée. Schéma candidature→entretien identifié. 5 contacts chaleureux relancés. 2 cafés réseau planifiés. Tableau de suivi mis à jour avec le bilan de conversion du mois 1."
+    },
+    {
+      "num": 6,
+      "objective": "Banque d'histoires STAR et bases du portfolio",
+      "kpi": "15 candidatures · 4 entretiens · 3 entretiens blancs · banque d'histoires : 5 histoires",
+      "hours": [
+        [
+          "**00:00–00:10** Ouvrez LinkedIn. Identifiez 10 nouveaux contacts dans des entreprises proches de votre domaine ({fieldName}) que vous n'avez pas encore ciblées.",
+          "**00:10–00:40** Envoyez 8 messages de prise de contact personnalisés. Au moins 4 doivent faire référence à un post, un article ou un projet précis.",
+          "**00:40–00:55** Menez ou préparez 1 café réseau. Envoyez l'ordre du jour à l'avance (2 questions + votre présentation de 30 secondes).",
+          "**00:55–01:00** Notez tout et signalez les réponses qui demandent un retour dans la journée."
+        ],
+        [
+          "**01:00–01:10** Sélectionnez les 2 offres cibles du jour.",
+          "**01:10–01:30** Lancez le prompt A sur les deux. Extrayez les mots-clés. Surlignez les 5 qui apparaissent dans les deux offres : ils sont non négociables dans votre CV.",
+          "**01:30–01:50** Envoyez 2 candidatures. L'une doit passer par une recommandation ou un contact chaleureux.",
+          "**01:50–02:00** Commencez à constituer {portfolioFocus}. Identifiez les 3 meilleures pièces à inclure."
+        ],
+        [
+          "**02:00–02:30** Rédigez les histoires STAR n° 2 et n° 3 de votre banque. Thèmes : un échec dont vous vous êtes relevé · une collaboration avec des non-scientifiques.",
+          "**02:30–02:45** {w6_drill}",
+          "**02:45–02:55** Point KPI.",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "< 4 entretiens sur les semaines 5–6 → vos prises de contact fonctionnent mais votre CV ne convertit pas. Faites lire votre CV à 1 personne de votre secteur cible et demandez-lui un retour sans filtre.",
+        "Entretiens blancs révélant des réponses techniques faibles → ajoutez chaque jour un bloc de 20 min d'entraînement technique à l'heure 3."
+      ],
+      "outcome": "5 histoires STAR rédigées et enregistrées. Bases du portfolio posées. 15 candidatures envoyées. 4 entretiens planifiés ou passés. Post LinkedIn publié."
+    },
+    {
+      "num": 7,
+      "objective": "Accélération des recommandations et profondeur du pipeline",
+      "kpi": "30 prises de contact · 5 entretiens · 2 préparations de dernier tour",
+      "hours": [
+        [
+          "**00:00–00:15** Sprint recommandations : identifiez 10 personnes de votre réseau qui pourraient vous présenter à une entreprise cible. Rédigez chaque demande de mise en relation avec le modèle 3.",
+          "**00:15–00:40** Envoyez 8 messages de recommandation et de prise de contact chaleureuse.",
+          "**00:40–00:55** Menez 1 café réseau. À la fin, demandez directement : « Y a-t-il quelqu'un à qui vous me conseilleriez de parler ? »",
+          "**00:55–01:00** Notez chaque nom mentionné dans vos conversations de la semaine."
+        ],
+        [
+          "**01:00–01:15** Sprint candidatures. Concentrez-vous uniquement sur les postes pour lesquels vous avez un contact chaleureux ou une piste de recommandation.",
+          "**01:15–01:40** Envoyez 2 ou 3 candidatures appuyées par une recommandation.",
+          "**01:40–01:55** Faites une revue complète du pipeline : combien de processus actifs ? Quelle est la prochaine étape pour chacun ? Fixez les dates de relance.",
+          "**01:55–02:00** Envoyez les relances en retard."
+        ],
+        [
+          "**02:00–02:30** Entretien blanc complet (20 min, enregistré). Avec un pair, ou en vous enregistrant seul. Débrief sur : tics de langage · chiffres manquants · ouverture faible · demande de conclusion floue.",
+          "**02:30–02:45** Rédigez les histoires STAR n° 6–7 : l'une sur un impact obtenu dans votre domaine ({fieldName}) · l'autre sur le travail sous pression ou avec des délais serrés.",
+          "**02:45–02:55** {w7_drill}",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "< 5 entretiens au total à la fin de la semaine 7 → signal d'urgence. Basculez 70 % de votre effort sur les candidatures par recommandation uniquement. Les candidatures à froid ne convertissent pas assez vite.",
+        "Demandes de recommandation ignorées → votre demande est floue ou prématurée. Ajoutez un échange de valeur de plus avant de demander (partagez leurs contenus, faites d'abord une mise en relation pour eux)."
+      ],
+      "outcome": "Pipeline de recommandations actif, avec 5+ mises en relation demandées. 2 entretiens de dernier tour préparés. Banque STAR à 7 histoires. Cartographie complète du pipeline mise à jour."
+    },
+    {
+      "num": 8,
+      "objective": "Préparation de l'offre et étude des rémunérations",
+      "kpi": "15 candidatures · 4 entretiens · 1 offre en vue · banque STAR complète",
+      "hours": [
+        [
+          "**00:00–00:15** Tour des relances chaleureuses : chaque processus actif resté silencieux depuis 5 jours ou plus reçoit un message aujourd'hui.",
+          "**00:15–00:45** Envoyez 10 messages de prise de contact. À ce stade, privilégiez les contacts dans les entreprises où vous avez déjà une candidature en cours.",
+          "**00:45–01:00** Planifiez 2 cafés réseau, spécifiquement avec des personnes récemment passées par le processus de recrutement de vos entreprises cibles."
+        ],
+        [
+          "**01:00–01:20** Renseignez-vous sur les fourchettes de rémunération de vos 3 postes cibles prioritaires. Sources : Glassdoor · LinkedIn Salaires · enquêtes sectorielles. Notez-les dans le tableau de suivi.",
+          "**01:20–01:40** Envoyez 2 candidatures.",
+          "**01:40–01:55** Rédigez votre phrase de négociation : « D'après mes recherches et la valeur que j'apporte en [compétence précise], j'envisageais [fourchette]. Y a-t-il une marge de manœuvre ? » Répétez-la 5 fois à voix haute.",
+          "**01:55–02:00** Préparez la semaine prochaine."
+        ],
+        [
+          "**02:00–02:25** Entretien blanc complet (simulation de dernier tour). À inclure : une question technique sur votre domaine ({fieldName}) + une question sur un échec + « Pourquoi nous ? » + vos prétentions salariales.",
+          "**02:25–02:40** Rédigez les histoires STAR n° 8–10. Thèmes : une histoire d'impact chiffré · un moment de leadership ou d'initiative · votre réponse à « Où vous voyez-vous dans 5 ans ? »",
+          "**02:40–02:55** Bilan du mois 2 : entretiens obtenus · taux de réponse · conversion par canal (à froid, recommandation, sites d'emploi).",
+          "**02:55–03:00** Notez l'ajustement des priorités du mois 3 à partir des données."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Aucune offre en vue après 8 semaines → pas de panique, mais corrigez le tir immédiatement. Planifiez 3 entretiens d'information dans les 5 prochains jours pour vérifier si votre positionnement fait mouche. Ajustez en fonction des retours, pas de votre intuition.",
+        "Candidature→entretien toujours faible → votre ciblage de postes est peut-être décalé. Envoyez cette semaine 5 candidatures à des postes légèrement voisins pour tester si un autre intitulé convertit mieux."
+      ],
+      "outcome": "Banque STAR complète (10 histoires). Étude des rémunérations faite. Phrase de négociation répétée. Bilan du mois 2 terminé. 1+ discussion d'offre en cours ou imminente."
+    },
+    {
+      "num": 9,
+      "objective": "Activité maximale du pipeline, sans lever le pied",
+      "kpi": "25 prises de contact · 6 entretiens · 2 derniers tours",
+      "hours": [
+        [
+          "**00:00–00:10** Point priorités : listez chaque processus actif par étape. Votre temps va d'abord aux plus avancés.",
+          "**00:10–00:40** Envoyez 10 messages de prise de contact. Même avec des processus en cours, n'arrêtez jamais le pipeline. Un processus que vous croyez solide peut disparaître du jour au lendemain.",
+          "**00:40–00:55** Relancez chaque processus resté silencieux depuis 4 jours ou plus. Soyez bref, direct, et demandez où en est le processus.",
+          "**00:55–01:00** Notez."
+        ],
+        [
+          "**01:00–01:15** Sprint candidatures : envoyez 2 ou 3 candidatures, même si vous attendez une offre bientôt. Le pipeline de sécurité n'est pas négociable.",
+          "**01:15–01:40** Préparation propre à chaque employeur : étudiez en profondeur votre processus le plus avancé. Connaissez leurs publications récentes, leurs levées de fonds, leur pipeline, leur organigramme et leurs principaux enjeux.",
+          "**01:40–01:55** Préparez votre réponse à « Pourquoi nous ? » pour chaque processus actif : personnalisée, précise, pas générique.",
+          "**01:55–02:00** Préparez la suite."
+        ],
+        [
+          "**02:00–02:30** Simulation de dernier tour : entretien blanc complet de 25 min pour votre processus le plus avancé. Si possible, demandez à un pair de jouer le recruteur.",
+          "**02:30–02:45** Préparez vos 3 questions de fin d'entretien, celles qui montrent une pensée stratégique : « À quoi ressemble la réussite sur les 90 premiers jours ? » / « Quel est le plus grand défi auquel cette équipe fait face en ce moment ? »",
+          "**02:45–02:55** Point KPI. Si un indicateur est sous l'objectif, ajoutez 30 minutes demain matin avant le bloc principal.",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Tentation de ralentir parce qu'« un processus se passe bien » → non. Tant que vous n'avez pas en main une offre écrite et signée, chaque processus reste hypothétique. Gardez toute la machine en marche.",
+        "< 2 entretiens de dernier tour à la fin de la semaine 9 → urgence. Consacrez 100 % de l'heure 2 aux candidatures appuyées par une recommandation pendant les 7 prochains jours."
+      ],
+      "outcome": "2+ entretiens de dernier tour en cours. Le pipeline compte au moins 5 processus ouverts à différentes étapes. Candidatures de sécurité en cours. Préparation propre à chaque employeur terminée pour les 2 processus les plus avancés."
+    },
+    {
+      "num": 10,
+      "objective": "Pistes en parallèle : ne jamais s'arrêter avant la signature",
+      "kpi": "15 candidatures · 5 entretiens · objectif : 1 offre écrite",
+      "hours": [
+        [
+          "**00:00–00:10** Tour des processus actifs : mettez à jour chaque ligne de votre tableau de suivi. Signalez tout ce qui est bloqué depuis 7 jours ou plus.",
+          "**00:10–00:35** Envoyez 8 messages de prise de contact ciblés à des contacts dans vos 3 entreprises cibles prioritaires.",
+          "**00:35–00:55** Envoyez 1 message de remerciement réfléchi ou à valeur ajoutée à chaque personne qui vous a reçu en entretien la semaine dernière (article, idée ou publication pertinente, pas une simple « relance »).",
+          "**00:55–01:00** Notez."
+        ],
+        [
+          "**01:00–01:15** Envoyez 2 ou 3 candidatures en guise de pipeline de sécurité. Ne vous arrêtez pas là.",
+          "**01:15–01:40** Préparez votre grille d'évaluation des offres : quels sont vos indispensables et vos bonus ? Salaire plancher · périmètre du poste · lieu · perspectives d'évolution · qualité de l'équipe. Notez-les, classés par ordre d'importance.",
+          "**01:40–01:55** Renseignez-vous : à quoi ressemble une offre compétitive pour un poste de type {targetRoles} dans votre région ? Recueillez 3 points de comparaison.",
+          "**01:55–02:00** Rédigez une première version de votre script de négociation."
+        ],
+        [
+          "**02:00–02:20** Dernier entretien blanc pour chaque processus actif dont le dernier tour est imminent.",
+          "**02:20–02:40** Répétez votre négociation à voix haute, y compris le silence qui suit l'annonce de votre chiffre. Entraînez-vous à ne pas combler le silence.",
+          "**02:40–02:55** {w10_research}",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'enthousiasme vraiment. Puis-je disposer de 48 heures pour l'étudier ? » Puis négociez avec votre script préparé.",
+        "Pas encore d'offre écrite → maintenez 100 % de votre activité. Passez à 8 messages de prise de contact par jour jusqu'à la signature."
+      ],
+      "outcome": "Grille d'évaluation des offres rédigée. Script de négociation répété. Pipeline de sécurité toujours actif. Au moins 1 offre écrite reçue ou imminente."
+    },
+    {
+      "num": 11,
+      "objective": "Négociation et pipeline de secours",
+      "kpi": "Décision sur la contre-proposition · 10 candidatures minimum par sécurité",
+      "hours": [
+        [
+          "**00:00–00:15** Si vous avez une offre : envoyez un mot bref et chaleureux à chaque contact qui vous a aidé à en arriver là. Pas un message groupé : des mots personnels.",
+          "**00:15–00:40** Maintenez vos prises de contact à 50 % du rythme. Vous ne vous arrêtez pas avant que le contrat soit signé et la date de début fixée.",
+          "**00:40–00:55** Relancez tous les processus susceptibles de produire une offre concurrente : avoir une deuxième offre est le levier de négociation le plus puissant dont vous disposez.",
+          "**00:55–01:00** Notez."
+        ],
+        [
+          "**01:00–01:20** Passage à la négociation : si vous n'avez pas encore négocié, faites-le aujourd'hui. Utilisez votre script. Annoncez votre chiffre. Taisez-vous.",
+          "**01:20–01:40** Examinez en détail tout contrat : propriété intellectuelle · portée de la clause de non-concurrence · préavis · conditions de la période d'essai · structure des primes.",
+          "**01:40–01:55** Si vous n'avez pas encore d'offre : envoyez 5 candidatures et activez 5 demandes de recommandation. Aujourd'hui.",
+          "**01:55–02:00** Mettez à jour le tableau de suivi."
+        ],
+        [
+          "**02:00–02:20** Préparation de la transition : que devez-vous terminer, transmettre ou boucler avant votre date de début ?",
+          "**02:20–02:40** {w11_research}",
+          "**02:40–02:55** Bilan à 11 semaines : qu'avez-vous appris sur vous-même, sur votre domaine et sur votre approche que vous ignoriez en semaine 1 ?",
+          "**02:55–03:00** Notez."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Vous sentez une pression pour accepter vite → ralentissez. Tout employeur sérieux vous laissera 48 à 72 heures pour réfléchir. Celui qui refuse, c'est un signal d'alerte.",
+        "Négociation échouée → ne lâchez pas tout de suite. Demandez : « Quelle marge de manœuvre existe-t-il sur [élément précis : intitulé / date de début / jours de télétravail / prime d'arrivée] ? » Il y a généralement plus de marge que ne le laisse penser la première offre."
+      ],
+      "outcome": "Contrat examiné en entier. Négociation menée. Offre concurrente ou alternative solide dans le pipeline. Plan de transition esquissé. Messages de remerciement envoyés aux contacts clés."
+    },
+    {
+      "num": 12,
+      "objective": "Signer, conclure et réussir la transition en conscience",
+      "kpi": "Offre signée ✓ · Date de début confirmée ✓",
+      "hours": [
+        [
+          "**00:00–00:20** Dernier tour des relations : écrivez à chaque personne qui vous a aidé, recommandé ou accordé une conversation. Précisez ce que chacune vous a apporté. C'est ainsi que l'on construit un réseau professionnel durable, et non transactionnel.",
+          "**00:20–00:45** Si vous cherchez encore : sprint complet. 10 candidatures + 10 prises de contact aujourd'hui. Sans exception.",
+          "**00:45–01:00** Mettez à jour votre statut LinkedIn une fois l'offre signée."
+        ],
+        [
+          "**01:00–01:30** Signez l'offre (si ce n'est pas encore fait). Relisez chaque clause une dernière fois.",
+          "**01:30–01:50** Rédigez votre plan d'apprentissage avant la prise de poste : que devez-vous savoir sur l'entreprise, l'équipe et le domaine avant le premier jour ?",
+          "**01:50–02:00** Archivez votre tableau de suivi. Conservez chaque modèle, chaque script, chaque histoire STAR : vous en aurez besoin pour la prochaine étape."
+        ],
+        [
+          "**02:00–02:20** Rétrospective des 90 jours : ce qui a marché, ce qui n'a pas marché, ce que vous changeriez. Rédigez-la en 300 mots. C'est votre atout le plus précieux pour la prochaine étape de carrière.",
+          "**02:20–02:40** {w12_relationships}",
+          "**02:40–03:00** Refermez ce chapitre en conscience. Vous l'avez mérité."
+        ]
+      ],
+      "micro_prompts": false,
+      "triggers": [
+        "Pas d'offre à la fin de la semaine 12 → ce n'est pas un échec, c'est une donnée. Faites un bilan complet des 90 jours. Quel canal a généré le plus de conversations ? Quels postes ont donné le plus d'entretiens ? Misez davantage sur ce qui a marché et éliminez ce qui n'a pas marché. Les 30 prochains jours iront plus vite grâce à tout ce que vous avez construit.",
+        "Offre en dessous des attentes → servez-vous de la rétrospective complète pour déterminer s'il s'agit d'un problème de ciblage, de positionnement ou de volume. C'est toujours l'un des trois."
+      ],
+      "outcome": "Offre signée. Préavis organisé. Programme d'apprentissage avant la prise de poste rédigé. Relations clés remerciées. Rétrospective des 90 jours terminée. Vous êtes prêt à démarrer."
+    }
+  ],
+  "pillars": [
+    [
+      "Pilier",
+      "Semaines 1–4",
+      "Semaines 5–8",
+      "Semaines 9–12"
+    ],
+    [
+      "**Stratégie de recherche d'emploi**",
+      "Cartographier 50 postes et entreprises cibles",
+      "Prioriser les pistes chaleureuses et les recommandations",
+      "Conclure le pipeline, négocier les offres"
+    ],
+    [
+      "**CV**",
+      "Construire un CV maître + 2 versions ciblées",
+      "Itérer selon les taux d'entretien",
+      "Version dédiée aux employeurs en dernier tour"
+    ],
+    [
+      "**Réseau et prises de contact**",
+      "25 prises de contact à froid ou chaleureuses par semaine",
+      "10 conversations planifiées par semaine",
+      "Recommandations → conversion en pipeline"
+    ],
+    [
+      "**Préparation aux entretiens**",
+      "2 entretiens blancs par semaine",
+      "Histoires STAR approfondies + entraînement aux cas",
+      "Préparation propre à chaque employeur pour chaque entretien"
+    ],
+    [
+      "**Relances et suivi**",
+      "Mettre en place le tableau de suivi, noter chaque contact",
+      "Revue hebdomadaire du pipeline + corrections",
+      "Relance quotidienne des processus actifs"
+    ],
+    [
+      "**État d'esprit et responsabilité**",
+      "Discipline quotidienne + journal des refus",
+      "Bilan hebdomadaire + corrections de cap",
+      "Évaluation des offres + grille de décision"
+    ]
+  ],
+  "kpi_dashboard": [
+    [
+      "Indicateur",
+      "Objectif hebdomadaire",
+      "Signal de correction",
+      "Correction prescrite"
+    ],
+    [
+      "Candidatures envoyées",
+      "15+",
+      "< 12 sur une semaine",
+      "Ajoutez 5 offres préparées à l'avance au sprint du lendemain"
+    ],
+    [
+      "Messages de prise de contact",
+      "25+",
+      "< 20 sur une semaine",
+      "Ajoutez 10 nouveaux contacts issus des réseaux d'anciens et des communautés de votre domaine ({fieldName})"
+    ],
+    [
+      "Taux de réponse à froid",
+      "≥ 15 %",
+      "< 10 % sur 2 semaines",
+      "Réécrivez votre accroche. Passez d'un message fondé sur un compliment à un message fondé sur un problème"
+    ],
+    [
+      "Taux candidature → entretien",
+      "≥ 8 %",
+      "< 5 % sur 3 semaines",
+      "Refaites le premier tiers du CV. Reprenez exactement les noms de l'offre"
+    ],
+    [
+      "Conversations / semaine",
+      "5+",
+      "< 3 pendant 2 semaines",
+      "Basculez 50 % de votre effort sur les candidatures par recommandation uniquement"
+    ],
+    [
+      "Entretiens blancs",
+      "2+",
+      "< 1 sur une semaine",
+      "Organisez un entretien blanc avec un pair. Enregistrez-vous seul si nécessaire"
+    ],
+    [
+      "Aucun progrès en 3 semaines",
+      "—",
+      "Zéro entretien + zéro réponse",
+      "Réexaminez vos postes cibles. Menez 5 entretiens d'information avant de reprendre les candidatures"
+    ]
+  ],
+  "kpi_tracker": {
+    "header": [
+      "Semaine",
+      "Candidatures",
+      "Prises de contact",
+      "Réponses",
+      "Entretiens",
+      "Entretiens blancs",
+      "Notes"
+    ],
+    "row": [
+      "**S{w}**",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      ""
+    ]
+  },
+  "template_labels": [
+    "1. Prise de contact à froid sur LinkedIn (premier contact)",
+    "2. Message de relance (sans réponse après 5 jours)",
+    "3. Demande de recommandation",
+    "4. Message de remerciement après entretien"
+  ],
+  "choices": {
+    "w6_drill": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "Entraînez-vous sur un cas complet avec un cadre de résolution (style McKinsey/BCG). Chronométrez-vous : 8 minutes."
+        }
+      ],
+      "fallback": "Enregistrez-vous en répondant à : « Pourquoi quittez-vous la recherche ? » en moins de 90 secondes. Pas de négativité, pas d'ambiguïté."
+    },
+    "w7_drill": {
+      "rules": [
+        {
+          "when": {
+            "cats": [
+              "strategy"
+            ],
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "Rédigez une « prise de position » de 150 mots sur un enjeu précis de votre secteur cible. Elle deviendra un post LinkedIn et une entrée en matière pour vos conversations."
+        }
+      ],
+      "fallback": "Préparez 3 questions pertinentes à poser lors de votre prochain entretien de présélection. Chacune doit montrer que vous vous êtes renseigné sur l'entreprise."
+    },
+    "w10_research": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "startup",
+              "rd"
+            ]
+          },
+          "text": "Renseignez-vous sur les pratiques en matière de participation au capital et de rémunération globale dans votre secteur cible : le salaire est rarement tout."
+        }
+      ],
+      "fallback": "Passez en revue la liste de contrôle du contrat de travail : préavis · clauses de propriété intellectuelle · clause de non-concurrence · congés."
+    },
+    "w11_research": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "rd",
+              "startup"
+            ]
+          },
+          "text": "Renseignez-vous sur votre future équipe : avec qui allez-vous travailler ? Que publie-t-elle ou que construit-elle ? Que devriez-vous lire avant le premier jour ?"
+        }
+      ],
+      "fallback": "Renseignez-vous sur votre future organisation : documents stratégiques récents, rapports annuels, organigramme, parties prenantes clés."
+    },
+    "w12_relationships": {
+      "rules": [
+        {
+          "when": {
+            "profiles": [
+              "entrepreneur",
+              "bridge_builder"
+            ]
+          },
+          "text": "Repérez 3 relations nouées pendant cette recherche que vous voulez entretenir activement. Prévoyez un point trimestriel avec chacune."
+        }
+      ],
+      "fallback": "Réfléchissez aux personnes de votre nouvelle organisation que vous voulez apprendre à connaître dans les 30 premiers jours. Dressez une liste de 5 noms, avec une raison pour chacun."
+    },
+    "cv_level": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "de niveau doctorat"
+        }
+      ],
+      "fallback": "en recherche"
+    },
+    "cv_version_a": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "conseil/stratégie"
+        }
+      ],
+      "fallback": "industrie/R&D"
+    },
+    "cv_version_b": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "policy",
+              "academia"
+            ]
+          },
+          "text": "académiques/institutionnels"
+        }
+      ],
+      "fallback": "appliqués/opérationnels"
+    },
+    "mp3_a": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "consulting"
+            ]
+          },
+          "text": "le conseil"
+        }
+      ],
+      "fallback": "la R&D"
+    },
+    "mp3_b": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "startup"
+            ]
+          },
+          "text": "une startup"
+        }
+      ],
+      "fallback": "l'industrie"
+    },
+    "mp3_c": {
+      "rules": [
+        {
+          "when": {
+            "goals": [
+              "policy"
+            ]
+          },
+          "text": "les politiques publiques"
+        }
+      ],
+      "fallback": "l'industrie en général"
+    }
+  }
+}

@@ -30,11 +30,21 @@ describe('GET /api/content/:quiz', () => {
     expect('published' in body.careers[0]).toBe(false);
   });
 
-  it('falls back to English for lang=fr when no French text exists', async () => {
+  it('labels every career sector in the requested language', async () => {
+    const d = depsWith();
+    const fr = await jbody(content(get('/api/content/diagnostic?lang=fr'), d, { quiz: 'diagnostic' }));
+    const ids = new Set(fr.sectors.map((x: { id: string }) => x.id));
+    for (const c of fr.careers) expect(ids.has(c.sector)).toBe(true);
+    expect(fr.sectors.find((x: { id: string }) => x.id === 'Academia').label).toBe('Monde académique');
+  });
+
+  it('serves French for lang=fr and English for lang=en', async () => {
     const d = depsWith();
     const en = await jbody(content(get('/api/content/diagnostic?lang=en'), d, { quiz: 'diagnostic' }));
     const fr = await jbody(content(get('/api/content/diagnostic?lang=fr'), d, { quiz: 'diagnostic' }));
-    expect(fr.careers[0].title).toBe(en.careers[0].title);
+    expect(fr.careers.length).toBe(en.careers.length);
+    expect(fr.careers.some((c: { title: string }, i: number) => c.title !== en.careers[i].title)).toBe(true);
+    expect(fr.quiz.questions[0].prompt).not.toBe(en.quiz.questions[0].prompt);
   });
 
   it('404s (uncached) for unknown and malformed quiz ids', async () => {
@@ -69,7 +79,7 @@ describe('content completeness', () => {
       expect(Number.isInteger(q.step)).toBe(true);
     }
     expect(qs.map((q: { step: number }) => q.step)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 8]);
-    expect(qs[0].prompt).toBe('Where are you currently located?');
+    expect(qs[0].prompt).toBe('Où vous trouvez-vous actuellement\u00a0?'); // French is the default
     expect(qs[7].title).toBe(qs[8].title);
     expect(qs[7].prompt).not.toBe(qs[8].prompt);
   });

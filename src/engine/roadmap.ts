@@ -1,4 +1,5 @@
 import roadmapEn from '../../content/text/en/roadmap.json';
+import roadmapFr from '../../content/text/fr/roadmap.json';
 import profileTypesSeed from '../../content/seed/profile_types.json';
 import { t } from './i18n';
 import type { Answers, Lang, ProfileType, Roadmap, RoadmapSection } from './types';
@@ -60,13 +61,18 @@ interface RoadmapText {
   choices: ByKey<Chain>;
 }
 
-const R = roadmapEn as unknown as RoadmapText;
+// French mirrors English key for key; section ids always come from the English eyebrows.
+const TEXT: Record<Lang, RoadmapText> = {
+  en: roadmapEn as unknown as RoadmapText,
+  fr: roadmapFr as unknown as RoadmapText,
+};
 const PROFILE_TYPES = profileTypesSeed as unknown as ProfileType[];
 
 const slug = (s: string) =>
   s.replace(/^\d+\s*—\s*/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap {
+  const R = TEXT[lang];
   const matches = (w: When) =>
     !!(
       w.goals?.some((g) => a.goals.includes(g)) ||
@@ -80,7 +86,7 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   const vars: ByKey<string> = {};
   // Translates `s` and resolves its {placeholders}: `extra`, then the answer-derived vars, then choices.
   const fill = (s: string, extra: ByKey<string | number> = {}): string =>
-    t({ en: s }, lang).replace(/\{(\w+)\}/g, (_, k: string) => {
+    s.replace(/\{(\w+)\}/g, (_, k: string) => {
       if (k in extra) return String(extra[k]);
       if (k in vars) return vars[k];
       if (k in R.choices) return fill(choose(R.choices[k]));
@@ -106,7 +112,7 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   // Numbered legacy section: eyebrow as title, the h2 as a bold first paragraph.
   const part = (n: number, paragraphs: string[] = [], items: string[] = []) => {
     const s = R.sections[n];
-    add(slug(s.eyebrow), s.eyebrow, [`**${fill(s.title)}**`, ...paragraphs], items);
+    add(slug(TEXT.en.sections[n].eyebrow), s.eyebrow, [`**${fill(s.title)}**`, ...paragraphs], items);
   };
   const marked = (marker: string, items: string[]) => items.map((i) => `${marker} ${i}`);
 
@@ -143,7 +149,7 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
     if (w.micro_prompts) {
       const M = R.micro_prompts;
       const prompts = [choose(M.a), M.b, M.c];
-      add(`${id}-micro-prompts`, H.micro_prompts, [], M.labels.map((l, i) => `**${fill(l)}** "${fill(prompts[i])}"`));
+      add(`${id}-micro-prompts`, H.micro_prompts, [], M.labels.map((l, i) => lang === 'fr' ? `**${fill(l)}** «\u00a0${fill(prompts[i])}\u00a0»` : `**${fill(l)}** "${fill(prompts[i])}"`));
     }
     add(`${id}-triggers`, H.triggers, [], w.triggers);
     add(`${id}-outcome`, H.outcome, [w.outcome]);
