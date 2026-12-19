@@ -85,7 +85,7 @@ Cloudflare Pages Functions  (/api/*)  ── holds secrets: Supabase service key
 - `ai_usage` — one row per AI call: `submission_id`, model, input/output tokens, `created_at`. Shows the owner how much free quota is used.
 
 **Aggregates (public, safe):**
-- View `stats_public` — counts per dimension (profile type, field, education stage, satisfaction, goals, categories, location) over `submissions`, **suppressing any bucket with fewer than 5** (shown as "<5"). Cross-dimension stats (e.g. profile × field) only via this view with the same threshold.
+- View `stats_public` — counts per dimension (profile type, field, education stage, satisfaction, goals, categories, location) over `submissions`, **omitting any bucket with fewer than 5** (no key, no label) and rounding every published count to a multiple of 5; the total is the rounded sum, or `"<5"` when the true total is below 5 (R23). Cross-dimension stats (e.g. profile × field) only via this view with the same threshold.
 
 **Security:** RLS enabled on all tables with **no** policies for `anon`/`authenticated` → nothing readable from the browser even if the anon key leaked. Functions use the service-role key.
 
@@ -114,7 +114,7 @@ On submission the engine stores a **snapshot** of everything the results page sh
 | `GET /api/unsubscribe/:token` | Mark email unsubscribed; page also offers "delete my email entirely" | |
 | `POST /api/unsubscribe/:token/erase` | Delete the email signup row | GDPR erasure for email-only signups. |
 
-All responses JSON; errors as `{error: code, message}`.
+All responses JSON; errors as `{ "error": { "code": string, "message": string } }`.
 
 ### AI analysis
 
