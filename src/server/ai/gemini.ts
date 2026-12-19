@@ -3,7 +3,7 @@ import type { AnalysisSections } from '../../engine/types';
 import type { AiInput, AiProvider } from './provider';
 import { buildPrompt } from './prompt';
 
-export const GEMINI_TIMEOUT_MS = 20_000;
+export const GEMINI_TIMEOUT_MS = 50_000; // newer flash models think longer; + Mistral 25s stays under the 90s client wait and the 2-min claim TTL
 const SECTION_MAX = 2000;
 
 const section = z.string().trim().min(1).max(SECTION_MAX);
