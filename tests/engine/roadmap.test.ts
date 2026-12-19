@@ -27,8 +27,15 @@ describe('buildRoadmap', () => {
         expect(s).not.toMatch(/\{\w+\}|\$\{/);
       }
     });
-    it(`fr falls back to en for ${id}`, () => {
-      expect(buildRoadmap(answers, exp.profileId, 'fr')).toEqual(r);
+    it(`fr has the same sections, in French, for ${id}`, () => {
+      const fr = buildRoadmap(answers, exp.profileId, 'fr');
+      expect(fr.sections.map((x) => x.id)).toEqual(r.sections.map((x) => x.id));
+      for (const s of strings(fr)) {
+        expect(s).not.toMatch(HTML);
+        expect(s).not.toMatch(/\{\w+\}|\$\{/);
+      }
+      expect(roadmapToText(fr)).not.toBe(roadmapToText(r));
+      expect(roadmapToText(fr)).toMatch(/Semaine/);
     });
   }
 
