@@ -5,3 +5,5 @@ AI_PROVIDER=
 AI_MODEL=
 AI_ENABLED=
 RATE_LIMIT_SALT=
+# Local development only: DEV=true (with AI_ENABLED=true, AI_PROVIDER=fake) enables the offline fake AI provider. Never set it in production.
+DEV=

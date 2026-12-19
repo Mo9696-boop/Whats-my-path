@@ -2,6 +2,8 @@ name = "apres-these-keepalive"
 main = "index.ts"
 compatibility_date = "2026-12-18"
 compatibility_flags = ["nodejs_compat"]
+# cron only: no public *.workers.dev URL
+workers_dev = false
 
 [triggers]
 crons = ["0 6 * * *"]
