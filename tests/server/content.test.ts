@@ -15,13 +15,13 @@ const get = (path: string) => new Request(`http://x${path}`);
 const jbody = async (r: Response | Promise<Response>): Promise<any> => (await r).json();
 
 describe('GET /api/content/:quiz', () => {
-  it('returns the diagnostic quiz with 9 questions, 80 careers and countries', async () => {
+  it('returns the diagnostic quiz with 10 questions, 79 published careers and countries', async () => {
     const res = await content(get('/api/content/diagnostic'), depsWith(), { quiz: 'diagnostic' });
     expect(res.status).toBe(200);
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const body = await jbody(res);
-    expect(body.quiz.questions).toHaveLength(9);
-    expect(body.careers).toHaveLength(80);
+    expect(body.quiz.questions).toHaveLength(10);
+    expect(body.careers).toHaveLength(79);
     expect(body.countries).toEqual(loadCountries());
     expect(typeof body.careers[0].title).toBe('string');
     expect(typeof body.categories[0].label).toBe('string');
@@ -59,7 +59,7 @@ describe('GET /api/content/:quiz', () => {
   it('omits unpublished careers', async () => {
     const id = loadSeedContent().careers[0].id;
     const body = await jbody(content(get('/api/content/diagnostic'), depsWith(id), { quiz: 'diagnostic' }));
-    expect(body.careers).toHaveLength(79);
+    expect(body.careers).toHaveLength(78);
     expect(body.careers.some((c: { id: string }) => c.id === id)).toBe(false);
   });
 });
@@ -78,10 +78,13 @@ describe('content completeness', () => {
       expect(q.prompt.length).toBeGreaterThan(0);
       expect(Number.isInteger(q.step)).toBe(true);
     }
-    expect(qs.map((q: { step: number }) => q.step)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 8]);
+    expect(qs.map((q: { step: number }) => q.step)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 9]);
     expect(qs[0].prompt).toBe('Où vous trouvez-vous actuellement\u00a0?'); // French is the default
-    expect(qs[7].title).toBe(qs[8].title);
-    expect(qs[7].prompt).not.toBe(qs[8].prompt);
+    expect(qs[8].title).toBe(qs[9].title);
+    expect(qs[8].prompt).not.toBe(qs[9].prompt);
+    // timeline is the optional question added after edu; the three multi questions are capped at 3
+    expect(qs[2]).toMatchObject({ id: 'timeline', type: 'single', required: false });
+    expect(qs.filter((q: { max?: number }) => q.max === 3).map((q: { id: string }) => q.id)).toEqual(['goals', 'cats', 'values']);
   });
 
   it.each(['en', 'fr'])('has no unresolved I18n objects (lang=%s)', async (lang) => {
@@ -111,7 +114,7 @@ describe('GET /api/careers', () => {
     const res = await careersList(get('/api/careers'), depsWith(id), {});
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const list = await jbody(res);
-    expect(list).toHaveLength(79);
+    expect(list).toHaveLength(78);
     expect(Object.keys(list[0]).sort()).toEqual(['description', 'id', 'sector', 'title']);
     expect(list.some((c: { id: string }) => c.id === id)).toBe(false);
   });
@@ -126,6 +129,13 @@ describe('GET /api/careers/:id', () => {
     expect(body.id).toBe(id);
     expect(typeof body.title).toBe('string');
     expect('published' in body).toBe(false);
+    expect(Array.isArray(body.fields)).toBe(true);
+  });
+
+  it('resolves the id of a merged career to the career it was merged into', async () => {
+    const res = await careerById(get('/api/careers/x'), depsWith(), { id: 'life-sciences-strategy-consultant' });
+    expect(res.status).toBe(200);
+    expect((await jbody(res)).id).toBe('management-consultant-life-sciences');
   });
 
   it('404s for unpublished, unknown and malformed ids', async () => {

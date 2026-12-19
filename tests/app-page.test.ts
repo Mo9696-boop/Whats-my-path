@@ -42,7 +42,9 @@ const answerSets = JSON.parse(readFileSync('tests/fixtures/answer-sets.json', 'u
 
 function snapshotFor(set: Record<string, unknown>) {
   const content = loadSeedContent();
-  const { id: _id, ...answers } = set;
+  const { id: _id, ...a } = set as Record<string, unknown> & { goals: string[]; cats: string[]; values: string[] };
+  // two fixture sets predate the 3-choice caps: trim them so they validate
+  const answers = { ...a, goals: a.goals.slice(0, 3), cats: a.cats.slice(0, 3), values: a.values.slice(0, 3) };
   const v = validateAnswers(answers, content, loadCountries());
   if (!v.ok) throw new Error(v.issues.join('; '));
   return buildResult(v.answers, content, 'en').snapshot;

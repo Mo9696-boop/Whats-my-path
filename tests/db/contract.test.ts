@@ -123,7 +123,9 @@ describe.each(impls)('Db contract: $name', (impl) => {
 
   it('loadContent returns the seeded content for the quiz', async () => {
     const content = await db.loadContent('diagnostic');
-    expect(content).toEqual(loadSeedContent());
+    const seed = loadSeedContent();
+    // unpublished careers (merged duplicates kept for their id) are never loaded
+    expect(content).toEqual({ ...seed, careers: seed.careers.filter((c) => c.published) });
   });
 
   it('loadContent returns null for an unknown quiz', async () => {

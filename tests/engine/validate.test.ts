@@ -16,11 +16,28 @@ describe('validateAnswers', () => {
     const r = run(valid);
     expect(r.ok).toBe(true);
   });
-  it('accepts every fixture set', () => {
+  it('accepts every fixture set within the caps, rejects the two that pick more than 3', () => {
     for (const s of sets) {
-      const { id: _i, ...a } = s;
-      expect(run(a).ok).toBe(true);
+      const { id, ...a } = s;
+      expect(run(a).ok, String(id)).toBe(!['set-10', 'set-12'].includes(String(id)));
     }
+  });
+  it('caps goals, cats and values at 3 choices', () => {
+    expect(run({ ...valid, goals: ['academia', 'postdoc', 'rd'] }).ok).toBe(true);
+    expect(run({ ...valid, goals: ['academia', 'postdoc', 'rd', 'industry'] }).ok).toBe(false);
+    expect(run({ ...valid, cats: ['bench', 'design', 'data', 'ops'] }).ok).toBe(false);
+    expect(run({ ...valid, values: ['intellectual', 'impact', 'financial', 'balance'] }).ok).toBe(false);
+  });
+  it('timeline is optional and defaults to m6_18', () => {
+    expect('timeline' in valid).toBe(false);
+    const r = run(valid);
+    expect(r.ok && r.answers.timeline).toBe('m6_18');
+    for (const t of ['lt6', 'm6_18', 'gt18', 'done']) {
+      const x = run({ ...valid, timeline: t });
+      expect(x.ok && x.answers.timeline).toBe(t);
+    }
+    expect(run({ ...valid, timeline: 'soon' }).ok).toBe(false);
+    expect(run({ ...valid, timeline: null }).ok).toBe(false);
   });
   it('rejects unknown field option', () => {
     expect(run({ ...valid, field: 'nope' }).ok).toBe(false);

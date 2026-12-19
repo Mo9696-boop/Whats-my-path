@@ -1,40 +1,177 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { pickProfileType } from '../../src/engine/profile';
-import { scoreCareers } from '../../src/engine/score';
+import {
+  FIELD_BONUS,
+  FIELD_PENALTY,
+  LEVEL_GOOD_MIN,
+  LEVEL_TOP_MIN,
+  careerLevel,
+  fieldTerm,
+  scoreCareers,
+} from '../../src/engine/score';
+import { buildResult } from '../../src/engine/result';
 import { loadSeedContent } from '../helpers/content';
-import type { Answers } from '../../src/engine/types';
+import type { Answers, Career } from '../../src/engine/types';
+
+// The legacy scores are intentionally gone (phase 1): these tests pin the new behaviour instead.
 
 const read = (p: string) => JSON.parse(readFileSync(new URL(`../../${p}`, import.meta.url), 'utf8'));
 const sets: Array<Answers & { id: string }> = read('tests/fixtures/answer-sets.json');
-const legacy: Array<{ id: string; profileId: string; scores: { title: string; score: number }[] }> =
-  read('tests/fixtures/legacy.json');
 const content = loadSeedContent();
-const titleOf = (id: string) => content.careers.find((c) => c.id === id)!.title.en;
-// The legacy engine knows the original 50 careers (the first 50 entries of careers.json); the 30
-// added later have no legacy score. Each career is scored on its own, so the full catalogue is
-// scored and the comparison is restricted to the original 50, in the order the engine returns them.
-const legacyIds = new Set(content.careers.slice(0, 50).map((c) => c.id));
+const fieldIds = content.options.field.map((f) => f.id);
 
-describe('scoring parity with legacy', () => {
-  for (const set of sets) {
-    const { id, ...answers } = set;
-    const leg = legacy.find((l) => l.id === id)!;
-    it(`${id}: profile type`, () => {
-      expect(pickProfileType(answers)).toBe(leg.profileId);
-    });
-    it(`${id}: career scores and order`, () => {
-      const got = scoreCareers(answers, content.careers)
-        .filter((c) => legacyIds.has(c.id))
-        .map((c) => ({ title: titleOf(c.id), score: c.score }));
-      expect(got).toEqual(leg.scores.map((s) => ({ title: s.title, score: s.score })));
-    });
-  }
+const base: Answers = {
+  location: 'FR',
+  edu: 'pg',
+  timeline: 'm6_18',
+  field: 'life_sci',
+  satisfaction: 'change',
+  goals: ['rd'],
+  cats: ['data'],
+  values: ['impact'],
+  workstyle: 'small_team',
+  risk: 'moderate',
+};
+
+let n = 0;
+function career(over: Partial<Career> = {}): Career {
+  n += 1;
+  return {
+    id: `c${n}`,
+    sector: 'Industry',
+    categories: ['data'],
+    goals: ['rd'],
+    fields: ['any'],
+    min_stage: 0,
+    title: { en: 'x', fr: 'x' },
+    description: { en: 'x', fr: 'x' },
+    published: true,
+    ...over,
+  };
+}
+const scoreOf = (a: Answers, c: Career) => scoreCareers(a, [c])[0]?.score;
+/** Fixture answers trimmed to the new caps (3 choices per multi question). */
+const capped = (s: Answers & { id: string }): Answers => {
+  const { id: _id, ...a } = s;
+  return { ...a, goals: a.goals.slice(0, 3), cats: a.cats.slice(0, 3), values: a.values.slice(0, 3) };
+};
+
+describe('field affinity', () => {
+  it('gives the bonus when the field is listed or the career is open to every field', () => {
+    expect(fieldTerm('physics', ['physics', 'math'])).toBe(FIELD_BONUS);
+    expect(fieldTerm('social', ['any'])).toBe(FIELD_BONUS);
+    expect(fieldTerm('social', undefined)).toBe(FIELD_BONUS);
+  });
+
+  it('penalises a field-specific career for another field, never for "other"', () => {
+    expect(fieldTerm('social', ['life_sci', 'chemistry'])).toBe(FIELD_PENALTY);
+    expect(fieldTerm('other', ['life_sci', 'chemistry'])).toBe(0);
+  });
+
+  it('moves the score by bonus minus penalty between a matching and a foreign field', () => {
+    const lab = career({ fields: ['life_sci'] });
+    expect(scoreOf(base, lab)! - scoreOf({ ...base, field: 'social' }, lab)!).toBe(FIELD_BONUS - FIELD_PENALTY);
+  });
+
+  it('every career lists known field ids, or exactly ["any"]', () => {
+    for (const c of content.careers) {
+      expect(c.fields, c.id).toBeDefined();
+      expect(c.fields!.length, c.id).toBeGreaterThan(0);
+      if (c.fields!.includes('any')) expect(c.fields, c.id).toEqual(['any']);
+      else for (const f of c.fields!) expect(fieldIds, `${c.id}: ${f}`).toContain(f);
+      expect(c.fields, c.id).not.toContain('other');
+    }
+  });
+
+  it('a social sciences profile gets no lab-only career in its top 5', () => {
+    const social: Answers = { ...base, edu: 'pg', field: 'social', cats: ['bench', 'design', 'data'], goals: ['industry', 'consulting', 'open'] };
+    const top = scoreCareers(social, content.careers).slice(0, 5);
+    const byId = new Map(content.careers.map((c) => [c.id, c]));
+    for (const s of top) {
+      const f = byId.get(s.id)!.fields!;
+      expect(f.includes('any') || f.includes('social'), s.id).toBe(true);
+    }
+  });
+});
+
+describe('category term', () => {
+  it('is 60 × matches / sqrt(career categories × user categories): no bias toward few-category careers', () => {
+    const one = career({ categories: ['data'] });
+    const three = career({ categories: ['data', 'synthesis', 'strategy'] });
+    const a = { ...base, cats: ['data', 'synthesis', 'strategy'] };
+    // same goal, stage and field terms: the difference is the category term alone
+    expect(scoreOf(a, three)! - scoreOf(a, one)!).toBe(Math.round(60 - 60 / Math.sqrt(3)));
+    expect(scoreOf(a, three)!).toBeGreaterThan(scoreOf(a, one)!);
+  });
+
+  it('still excludes careers with no category in common', () => {
+    expect(scoreCareers(base, [career({ categories: ['bench'] })])).toEqual([]);
+  });
+});
+
+describe('ordering', () => {
+  it('breaks ties by goal match first', () => {
+    const noGoal = career({ goals: ['policy'] });
+    const goal = career({ goals: ['rd'] });
+    const a = { ...base, goals: ['rd', 'open'] }; // "open" gives both the 25 goal points
+    const got = scoreCareers(a, [noGoal, goal]);
+    expect(got[0].score).toBe(got[1].score);
+    expect(got.map((c) => c.id)).toEqual([goal.id, noGoal.id]);
+  });
+
+  it('then by value bonus', () => {
+    // 3 of 4 categories (51.96) and 2 of 2 categories plus the teaching bonus (48.99 + 3) both round to 52
+    const a = { ...base, cats: ['data', 'design', 'synthesis'], values: ['teaching'] };
+    const noBonus = career({ sector: 'Industry', categories: ['data', 'design', 'synthesis', 'ops'] });
+    const bonus = career({ sector: 'Academia', categories: ['data', 'design'] });
+    const got = scoreCareers(a, [noBonus, bonus]);
+    expect(got[0].score).toBe(got[1].score);
+    expect(got.map((c) => c.id)).toEqual([bonus.id, noBonus.id]);
+  });
+
+  it('then by catalogue order', () => {
+    const first = career();
+    const second = career();
+    expect(scoreCareers(base, [first, second]).map((c) => c.id)).toEqual([first.id, second.id]);
+  });
 
   it('excludes unpublished careers', () => {
-    const { id, ...answers } = sets[0];
+    const answers = capped(sets[0]);
     const first = scoreCareers(answers, content.careers)[0];
     const careers = content.careers.map((c) => (c.id === first.id ? { ...c, published: false } : c));
     expect(scoreCareers(answers, careers).some((c) => c.id === first.id)).toBe(false);
+  });
+
+  it('never ranks the merged duplicate strategy consultant', () => {
+    for (const s of sets) {
+      expect(scoreCareers(capped(s), content.careers).some((c) => c.id === 'life-sciences-strategy-consultant')).toBe(false);
+    }
+  });
+});
+
+describe('levels', () => {
+  it('maps score and rank to « très bon choix », « bon choix », « à explorer »', () => {
+    expect(careerLevel(LEVEL_TOP_MIN, 0)).toBe('top');
+    expect(careerLevel(LEVEL_TOP_MIN, 2)).toBe('top');
+    expect(careerLevel(LEVEL_TOP_MIN + 20, 3)).toBe('good'); // at most 3 « très bons choix »
+    expect(careerLevel(LEVEL_GOOD_MIN, 0)).toBe('top'); // the first career of a coherent profile
+    expect(careerLevel(LEVEL_GOOD_MIN, 1)).toBe('good');
+    expect(careerLevel(LEVEL_GOOD_MIN - 1, 0)).toBe('explore');
+  });
+
+  it('shows a top 5 plus at most 10 more, with 1 to 3 « très bons choix » for typical profiles', () => {
+    let typical = 0;
+    for (const s of sets) {
+      const careers = buildResult(capped(s), content, 'fr').snapshot.careers;
+      expect(careers.length, s.id).toBeLessThanOrEqual(15);
+      const tops = careers.filter((c) => c.level === 'top').length;
+      expect(tops, s.id).toBeLessThanOrEqual(3);
+      // levels never go up as the list goes down
+      const rank = { top: 0, good: 1, explore: 2 } as const;
+      for (let i = 1; i < careers.length; i++) expect(rank[careers[i].level!]).toBeGreaterThanOrEqual(rank[careers[i - 1].level!]);
+      if (tops >= 1) typical += 1;
+    }
+    // set-09 (a single category and the "phd" goal, which no career carries) is the only weak profile
+    expect(typical).toBeGreaterThanOrEqual(sets.length - 1);
   });
 });

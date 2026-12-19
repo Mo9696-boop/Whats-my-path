@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { buildResult } from '../../src/engine/result';
 import { buildTemplateAnalysis } from '../../src/engine/analysis';
 import { buildRoadmap } from '../../src/engine/roadmap';
+import { careerLevel } from '../../src/engine/score';
 import { loadSeedContent } from '../helpers/content';
 import type { Answers } from '../../src/engine/types';
 
@@ -21,7 +22,9 @@ describe('buildResult', () => {
       expect(snapshot.profile.id).toBe(profileId);
       expect(snapshot.profile.name).toBe(profile.name[lang] ?? profile.name.en);
       expect(snapshot.profile.color).toBe(profile.color);
-      expect(snapshot.careers.map((c) => c.id)).toEqual(scores.map((s) => s.id));
+      // a top 5 plus up to 10 more; the full scored list is kept apart (career_scores)
+      expect(snapshot.careers.map((c) => c.id)).toEqual(scores.slice(0, 15).map((s) => s.id));
+      expect(scores.length).toBeGreaterThan(15);
       expect(snapshot.careers.length).toBeGreaterThan(0);
       for (const [i, c] of snapshot.careers.entries()) {
         const src = content.careers.find((x) => x.id === c.id)!;
@@ -30,6 +33,7 @@ describe('buildResult', () => {
         expect(c.description).toBe(src.description[lang] ?? src.description.en);
         expect(c.score).toBe(scores[i].score);
         expect(c.matchedCategories).toEqual(scores[i].matchedCategories);
+        expect(c.level).toBe(careerLevel(c.score, i));
         if (i > 0) expect(c.score).toBeLessThanOrEqual(snapshot.careers[i - 1].score);
       }
       expect(snapshot.analysis).toEqual(buildTemplateAnalysis(answers, profileId, lang));

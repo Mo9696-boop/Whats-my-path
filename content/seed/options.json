@@ -56,6 +56,52 @@
       }
     }
   ],
+  "timeline": [
+    {
+      "id": "lt6",
+      "label": {
+        "en": "In less than 6 months",
+        "fr": "Dans moins de 6 mois"
+      },
+      "desc": {
+        "en": "The deadline is close",
+        "fr": "L'échéance approche"
+      }
+    },
+    {
+      "id": "m6_18",
+      "label": {
+        "en": "In 6 to 18 months",
+        "fr": "Dans 6 à 18 mois"
+      },
+      "desc": {
+        "en": "A good time to prepare",
+        "fr": "Le bon moment pour préparer la suite"
+      }
+    },
+    {
+      "id": "gt18",
+      "label": {
+        "en": "In more than 18 months",
+        "fr": "Dans plus de 18 mois"
+      },
+      "desc": {
+        "en": "Time to explore",
+        "fr": "Le temps d'explorer"
+      }
+    },
+    {
+      "id": "done",
+      "label": {
+        "en": "It is already over: I am available",
+        "fr": "C'est déjà fini : je suis disponible"
+      },
+      "desc": {
+        "en": "PhD defended or contract over",
+        "fr": "Thèse soutenue ou contrat terminé"
+      }
+    }
+  ],
   "field": [
     {
       "id": "life_sci",

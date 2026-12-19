@@ -25,7 +25,8 @@ describe('careers catalogue', () => {
       expect(new Set(c.goals).size).toBe(c.goals.length);
       for (const g of c.goals) expect(goals.has(g), `goal ${g}`).toBe(true);
       expect(Number.isInteger(c.min_stage) && c.min_stage >= 0 && c.min_stage <= 4).toBe(true);
-      expect(c.published).toBe(true);
+      // the only unpublished entry is the merged duplicate, kept so its id stays resolvable
+      expect(c.published).toBe(c.id !== 'life-sciences-strategy-consultant');
       for (const field of [c.title, c.description]) {
         expect(field.en?.trim()).toBeTruthy();
         expect(field.fr?.trim()).toBeTruthy();

@@ -1,6 +1,39 @@
-import type { Answers, Career, ScoredCareer } from './types';
+import type { Answers, Career, CareerLevel, ScoredCareer } from './types';
 
 const EDU_RANK: Record<string, number> = { ms: 0, mg: 1, ps: 2, pg: 3, pd: 4 };
+
+/** Category weight: 60 points when every category the user picked and every category of the career match. */
+const CATEGORY_POINTS = 60;
+/** The user's research field is listed for the career, or the career is open to every field. */
+export const FIELD_BONUS = 10;
+/** The career is specific to other fields. `other` (interdisciplinary) is never penalised. */
+export const FIELD_PENALTY = -30;
+/** Careers at or under this score are not shown at all. */
+const MIN_SCORE = 15;
+
+/**
+ * Level thresholds. « Très bon choix » needs a rank in the top 3 and a strong score (two of the
+ * user's categories on a 3-category career, a goal, the stage and the field already give about 94);
+ * the first career also gets it from a lower score, so a coherent profile always has one. Typical
+ * profiles get 1 to 3 « très bons choix ».
+ */
+export const LEVEL_TOP_MIN = 90;
+export const LEVEL_FIRST_MIN = 70;
+export const LEVEL_TOP_MAX_RANK = 3;
+export const LEVEL_GOOD_MIN = 70;
+
+export function fieldTerm(field: string, careerFields: string[] | undefined): number {
+  const fields = careerFields ?? ['any'];
+  if (fields.includes('any') || fields.includes(field)) return FIELD_BONUS;
+  if (field === 'other') return 0;
+  return FIELD_PENALTY;
+}
+
+interface Scored extends ScoredCareer {
+  goalMatch: boolean;
+  valueBonus: number;
+  order: number;
+}
 
 export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
   const cats = new Set(a.cats);
@@ -11,12 +44,14 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
 
   return careers
     .filter((j) => j.published)
-    .map((j): ScoredCareer => {
+    .map((j, order): Scored => {
       const mc = j.categories.filter((c) => cats.has(c));
-      if (!mc.length) return { id: j.id, score: 0, matchedCategories: mc };
-      const ss = (mc.length / j.categories.length) * 60;
-      const matchGoal = j.goals.some((g) => goals.has(g));
-      const gs = matchGoal || hasOpen ? 25 : j.goals.includes('open') && goals.size > 0 ? 5 : 0;
+      if (!mc.length) return { id: j.id, score: 0, matchedCategories: mc, goalMatch: false, valueBonus: 0, order };
+      // Geometric mean of the two coverage ratios: a career with a single category no longer gets
+      // the full 60 points for matching one of the user's several picks.
+      const ss = (CATEGORY_POINTS * mc.length) / Math.sqrt(j.categories.length * cats.size);
+      const goalMatch = j.goals.some((g) => goals.has(g));
+      const gs = goalMatch || hasOpen ? 25 : j.goals.includes('open') && goals.size > 0 ? 5 : 0;
       const es = ur >= j.min_stage ? 10 : Math.max(0, 10 - (j.min_stage - ur) * 5);
       let vb = 0;
       if (values.has('intellectual') && j.sector === 'Academia') vb += 4;
@@ -24,8 +59,30 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
       if (values.has('teaching') && (j.categories.includes('communication') || j.sector === 'Academia')) vb += 3;
       if (values.has('building') && j.goals.includes('startup')) vb += 4;
       if (values.has('stability') && (j.sector === 'Academia' || j.sector === 'Operations')) vb += 2;
-      return { id: j.id, score: Math.round(ss + gs + es + vb), matchedCategories: mc };
+      const fs = fieldTerm(a.field, j.fields);
+      return {
+        id: j.id,
+        score: Math.round(ss + gs + es + vb + fs),
+        matchedCategories: mc,
+        goalMatch,
+        valueBonus: vb,
+        order,
+      };
     })
-    .sort((x, y) => y.score - x.score)
-    .filter((j) => j.score > 15);
+    .filter((j) => j.score > MIN_SCORE)
+    .sort(
+      (x, y) =>
+        y.score - x.score ||
+        Number(y.goalMatch) - Number(x.goalMatch) ||
+        y.valueBonus - x.valueBonus ||
+        x.order - y.order,
+    )
+    .map(({ id, score, matchedCategories }) => ({ id, score, matchedCategories }));
+}
+
+/** Level shown instead of a percentage, from the score and the rank (0-based) in the sorted list. */
+export function careerLevel(score: number, rank: number): CareerLevel {
+  if (rank < LEVEL_TOP_MAX_RANK && (score >= LEVEL_TOP_MIN || (rank === 0 && score >= LEVEL_FIRST_MIN))) return 'top';
+  if (score >= LEVEL_GOOD_MIN) return 'good';
+  return 'explore';
 }

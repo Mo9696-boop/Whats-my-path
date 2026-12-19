@@ -1,9 +1,13 @@
 export type Lang = 'fr' | 'en';
 export type I18n = { en: string; fr?: string };
 
+export type Timeline = 'lt6' | 'm6_18' | 'gt18' | 'done';
+
 export interface Answers {
   location: string; // ISO alpha-2, e.g. "FR"
   edu: 'ms' | 'mg' | 'ps' | 'pg' | 'pd';
+  /** When the contract or thesis ends. Optional: submissions made before the question existed lack it (see timelineOf). */
+  timeline?: Timeline;
   field: string;
   satisfaction: string;
   goals: string[];
@@ -18,6 +22,8 @@ export interface Career {
   sector: string;
   categories: string[];
   goals: string[];
+  /** Research fields (field option ids) the career is open to, or ["any"]. Missing means ["any"]. */
+  fields?: string[];
   min_stage: number;
   title: I18n;
   description: I18n;
@@ -36,7 +42,10 @@ export interface QuizQuestion {
   id: keyof Answers;
   type: 'single' | 'multi' | 'country';
   optionsRef?: string;
-  required: true;
+  /** false only for questions added after launch: older submissions must stay valid without them. */
+  required: boolean;
+  /** multi only: the most choices allowed. */
+  max?: number;
   step: number; // 1-based screen the question appears on; workstyle and risk share the last screen
   prompt: I18n;
   sub?: I18n; // screen subtitle
@@ -63,6 +72,8 @@ export interface Content {
   profileTypes: ProfileType[];
   careers: Career[];
 }
+
+export type CareerLevel = 'top' | 'good' | 'explore';
 
 export interface ScoredCareer {
   id: string;
@@ -98,6 +109,8 @@ export interface ResultSnapshot {
     sector: string;
     description: string;
     score: number;
+    /** Absent in snapshots saved before levels existed. */
+    level?: CareerLevel;
     matchedCategories: string[];
   }[];
   analysis: AnalysisSections;

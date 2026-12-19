@@ -1,6 +1,6 @@
 {
   "id": "diagnostic",
-  "version": 1,
+  "version": 2,
   "title": {
     "en": "What's My Path?",
     "fr": "Quel est mon chemin ?"
@@ -36,11 +36,26 @@
       }
     },
     {
+      "id": "timeline",
+      "type": "single",
+      "optionsRef": "timeline",
+      "required": false,
+      "step": 3,
+      "prompt": {
+        "en": "When does your contract or your PhD end?",
+        "fr": "Quand votre contrat ou votre thèse se termine-t-il ?"
+      },
+      "sub": {
+        "en": "This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead. If you are a Master's student, answer for the end of your Master's.",
+        "fr": "Cela fixe le rythme de votre plan : on ne prépare pas une transition de la même façon à 18 mois ou à 3 mois de l'échéance. Si vous êtes en master, répondez pour la fin de votre master."
+      }
+    },
+    {
       "id": "field",
       "type": "single",
       "optionsRef": "field",
       "required": true,
-      "step": 3,
+      "step": 4,
       "prompt": {
         "en": "What is your research field?",
         "fr": "Quel est votre domaine de recherche ?"
@@ -55,7 +70,7 @@
       "type": "single",
       "optionsRef": "satisfaction",
       "required": true,
-      "step": 4,
+      "step": 5,
       "prompt": {
         "en": "How do you honestly feel about your current path?",
         "fr": "Que ressentez-vous vraiment par rapport à votre parcours actuel ?"
@@ -70,14 +85,15 @@
       "type": "multi",
       "optionsRef": "goals",
       "required": true,
-      "step": 5,
+      "max": 3,
+      "step": 6,
       "prompt": {
         "en": "What directions genuinely interest you?",
         "fr": "Quelles directions vous intéressent vraiment ?"
       },
       "sub": {
-        "en": "Select all that apply - including academic paths, further studies, or postdocs. The more you select, the richer your results. There are no wrong answers.",
-        "fr": "Sélectionnez tout ce qui s'applique, y compris les voies académiques, les études complémentaires ou les post-doctorats. Plus vous en choisissez, plus vos résultats seront riches. Il n'y a pas de mauvaise réponse."
+        "en": "Choose 3 at most: making the trade-off is what makes the result precise. Academic paths and postdocs count too.",
+        "fr": "Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis. Les voies académiques et le post-doctorat en font partie."
       }
     },
     {
@@ -85,14 +101,15 @@
       "type": "multi",
       "optionsRef": "cats",
       "required": true,
-      "step": 6,
+      "max": 3,
+      "step": 7,
       "prompt": {
         "en": "What genuinely energizes you?",
         "fr": "Qu'est-ce qui vous donne vraiment de l'énergie ?"
       },
       "sub": {
-        "en": "Not what your CV says you are good at - what you would actually choose to spend your time doing, given real freedom to choose.",
-        "fr": "Non pas ce que votre CV dit de vos points forts, mais ce que vous choisiriez réellement de faire de votre temps si vous aviez toute liberté de choix."
+        "en": "Not what your CV says you are good at, but what you would choose to spend your time on if you were free to choose. Choose 3 at most: making the trade-off is what makes the result precise.",
+        "fr": "Non pas ce que votre CV dit de vos points forts, mais ce que vous choisiriez de faire de votre temps si vous étiez libre. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."
       }
     },
     {
@@ -100,14 +117,15 @@
       "type": "multi",
       "optionsRef": "values",
       "required": true,
-      "step": 7,
+      "max": 3,
+      "step": 8,
       "prompt": {
         "en": "What matters most to you at work?",
         "fr": "Qu'est-ce qui compte le plus pour vous au travail ?"
       },
       "sub": {
-        "en": "Select everything that genuinely matters - not what sounds admirable, but what you would actually trade for if you had to make a real choice.",
-        "fr": "Sélectionnez tout ce qui compte vraiment : pas ce qui sonne bien, mais ce pour quoi vous seriez prêt à faire des concessions si vous deviez réellement choisir."
+        "en": "Not what sounds admirable, but what you would actually trade for. Choose 3 at most: making the trade-off is what makes the result precise.",
+        "fr": "Pas ce qui sonne bien, mais ce pour quoi vous feriez vraiment des concessions. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."
       }
     },
     {
@@ -115,7 +133,7 @@
       "type": "single",
       "optionsRef": "workstyle",
       "required": true,
-      "step": 8,
+      "step": 9,
       "title": {
         "en": "Finally - how do you work and relate to risk?",
         "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"
@@ -134,7 +152,7 @@
       "type": "single",
       "optionsRef": "risk",
       "required": true,
-      "step": 8,
+      "step": 9,
       "title": {
         "en": "Finally - how do you work and relate to risk?",
         "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"

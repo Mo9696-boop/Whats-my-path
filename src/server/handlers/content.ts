@@ -12,6 +12,11 @@ export type Params = Record<string, string | string[] | undefined>;
 const CACHE_SECONDS = 3600;
 const ID_SHAPE = /^[A-Za-z0-9_-]{1,64}$/;
 
+/** Merged careers: the old id stays resolvable (it is unpublished in the catalogue). */
+export const CAREER_ALIASES: Record<string, string> = {
+  'life-sciences-strategy-consultant': 'management-consultant-life-sciences',
+};
+
 function paramId(params: Params, key: string): string | null {
   const v = params[key];
   return typeof v === 'string' && ID_SHAPE.test(v) ? v : null;
@@ -22,6 +27,7 @@ const careerView = (c: Career, lang: Lang) => ({
   sector: c.sector,
   categories: c.categories,
   goals: c.goals,
+  fields: c.fields ?? ['any'],
   min_stage: c.min_stage,
   title: t(c.title, lang),
   description: t(c.description, lang),
@@ -112,7 +118,7 @@ export function careerById(req: Request, deps: Deps, params: Params): Promise<Re
 async function careerByIdInner(req: Request, deps: Deps, params: Params): Promise<Response> {
   const id = paramId(params, 'id');
   if (!id) return notFound('career');
-  const c = await deps.db.getCareer(id);
+  const c = await deps.db.getCareer(CAREER_ALIASES[id] ?? id);
   if (!c || !c.published) return notFound('career');
   return json(careerView(c, parseLang(new URL(req.url))), 200, CACHE_SECONDS);
 }

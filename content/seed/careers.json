@@ -11,14 +11,17 @@
     "goals": [
       "academia"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 3,
     "title": {
-      "en": "Principal Investigator / Professor",
-      "fr": "Chef d'équipe / Professeur des universités"
+      "en": "Professor / Principal Investigator",
+      "fr": "Professeur des universités / Chef d'équipe"
     },
     "description": {
-      "en": "Lead an independent research group at a university or research institute - defining scientific directions, securing funding, publishing, and mentoring the next generation of researchers.",
-      "fr": "Dirigez une équipe de recherche indépendante dans une université ou un institut de recherche : définir les orientations scientifiques, obtenir des financements, publier et accompagner la prochaine génération de chercheurs."
+      "en": "Lead a research group at a university or a research organisation (CNRS, Inserm, INRAE…): set the scientific direction, secure funding, publish and supervise. In France this usually comes after a permanent post as maître de conférences or chargé de recherche.",
+      "fr": "Dirigez une équipe de recherche à l'université ou dans un organisme (CNRS, Inserm, INRAE…) : définir les orientations scientifiques, obtenir des financements, publier et encadrer. En France, on y arrive en général après un poste permanent de maître de conférences ou de chargé de recherche."
     },
     "published": true
   },
@@ -34,14 +37,17 @@
       "academia",
       "postdoc"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 3,
     "title": {
       "en": "Postdoctoral Researcher",
       "fr": "Post-doctorat"
     },
     "description": {
-      "en": "A focused research position after PhD, hosted at a university or institute. You deepen expertise in a new area, publish, and build your scientific track record toward an independent position.",
-      "fr": "Un poste de recherche ciblé après la thèse, au sein d'une université ou d'un institut. Vous approfondissez votre expertise dans un nouveau domaine, publiez et construisez votre parcours scientifique en vue d'un poste indépendant."
+      "en": "A fixed-term research contract after the PhD, in France or abroad, in a public lab or a foundation. You go deeper into a new topic, publish, and prepare the competitive exams or applications for permanent posts.",
+      "fr": "Un contrat de recherche à durée déterminée après la thèse, en France ou à l'étranger, dans un laboratoire public ou une fondation. Vous approfondissez un nouveau sujet, publiez et préparez les concours ou les candidatures aux postes permanents."
     },
     "published": true
   },
@@ -49,6 +55,7 @@
     "id": "university-lecturer-assistant-professor",
     "sector": "Academia",
     "categories": [
+      "design",
       "synthesis",
       "writing",
       "communication"
@@ -56,14 +63,17 @@
     "goals": [
       "academia"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 3,
     "title": {
-      "en": "University Lecturer / Assistant Professor",
-      "fr": "Maître de conférences"
+      "en": "Associate Professor (maître de conférences)",
+      "fr": "Maître de conférences (enseignant-chercheur)"
     },
     "description": {
-      "en": "Teach undergraduate and graduate courses while maintaining a research portfolio. A common entry point to the academic career track that balances teaching with scholarship.",
-      "fr": "Enseignez en licence et en master tout en menant une activité de recherche. Une porte d'entrée courante vers la carrière académique, qui concilie enseignement et recherche."
+      "en": "A permanent teacher-researcher post at a university: teaching at bachelor's and master's level, and research in a lab. In France you first need the CNU qualification, then you apply to the posts published each year on Galaxie.",
+      "fr": "Un poste permanent d'enseignant-chercheur à l'université : enseignement en licence et en master, et recherche dans un laboratoire. En France, il faut d'abord obtenir la qualification du CNU, puis candidater aux postes publiés chaque année sur Galaxie."
     },
     "published": true
   },
@@ -79,14 +89,17 @@
       "academia",
       "postdoc"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 3,
     "title": {
-      "en": "Research Fellow",
-      "fr": "Chargé de recherche"
+      "en": "Research Fellow (fixed-term)",
+      "fr": "Chercheur contractuel (Research Fellow)"
     },
     "description": {
-      "en": "An independent or semi-independent academic research position focused on producing high-quality scientific output with greater autonomy than a standard postdoc.",
-      "fr": "Un poste de recherche académique, indépendant ou semi-indépendant, centré sur la production scientifique de haut niveau, avec plus d'autonomie qu'un post-doctorat classique."
+      "en": "A fixed-term research post, often funded by a grant or a project (ERC, ANR, a foundation), with more autonomy than a standard postdoc. It is not a permanent post: in France, permanent researcher posts go through the research organisations' competitive exams.",
+      "fr": "Un poste de recherche à durée déterminée, souvent financé par une bourse ou un projet (ERC, ANR, fondation), avec plus d'autonomie qu'un post-doctorat classique. Ce n'est pas un poste permanent : en France, les postes permanents de chercheur passent par les concours des organismes de recherche."
     },
     "published": true
   },
@@ -96,19 +109,23 @@
     "categories": [
       "bench",
       "design",
-      "data"
+      "data",
+      "synthesis"
     ],
     "goals": [
       "academia"
     ],
-    "min_stage": 2,
+    "fields": [
+      "any"
+    ],
+    "min_stage": 3,
     "title": {
-      "en": "Research Scientist (Academic)",
-      "fr": "Chercheur (secteur académique)"
+      "en": "Permanent Research Scientist (CNRS, Inserm, INRAE…)",
+      "fr": "Chargé de recherche (CNRS, Inserm, INRAE…)"
     },
     "description": {
-      "en": "Conduct research within a lab or institute without the teaching and administrative burden of faculty. A specialist role for those who want to stay close to the science long-term.",
-      "fr": "Menez des recherches au sein d'un laboratoire ou d'un institut, sans la charge d'enseignement et d'administration d'un poste d'enseignant-chercheur. Un rôle de spécialiste pour celles et ceux qui souhaitent rester durablement proches de la science."
+      "en": "A permanent researcher post in a public research organisation, with no compulsory teaching. Recruitment is through a yearly, highly selective competitive exam (CNRS, Inserm, INRAE, IRD…), usually after one or more postdocs.",
+      "fr": "Un poste permanent de chercheur dans un organisme public de recherche, sans charge d'enseignement obligatoire. Le recrutement se fait par un concours annuel très sélectif (CNRS, Inserm, INRAE, IRD…), en général après un ou plusieurs post-doctorats."
     },
     "published": true
   },
@@ -117,20 +134,24 @@
     "sector": "Academia",
     "categories": [
       "bench",
-      "ops"
+      "ops",
+      "data"
     ],
     "goals": [
       "academia",
       "rd"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
-      "en": "Research Engineer",
-      "fr": "Ingénieur de recherche"
+      "en": "Research Engineer (IR / IGE, public research)",
+      "fr": "Ingénieur de recherche ou d'études (IR, IGE)"
     },
     "description": {
-      "en": "Support and run research operations within academic labs or public research organizations. You manage equipment, experimental platforms, and research infrastructure.",
-      "fr": "Soutenez et faites tourner les activités de recherche dans les laboratoires académiques ou les organismes publics de recherche. Vous gérez les équipements, les plateformes expérimentales et les infrastructures de recherche."
+      "en": "An engineer post in a public lab: running a platform, developing methods, managing data or equipment. Permanent posts go through the ITRF competitive exams (universities) or those of the research organisations (CNRS, Inserm, INRAE…); there are also many fixed-term contracts.",
+      "fr": "Un poste d'ingénieur dans un laboratoire public : faire tourner une plateforme, développer des méthodes, gérer des données ou des équipements. Les postes permanents passent par les concours ITRF (universités) ou ceux des organismes (CNRS, Inserm, INRAE…) ; on trouve aussi beaucoup de CDD."
     },
     "published": true
   },
@@ -144,6 +165,12 @@
     "goals": [
       "rd",
       "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics"
     ],
     "min_stage": 1,
     "title": {
@@ -165,6 +192,13 @@
     ],
     "goals": [
       "rd"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "env_sci"
     ],
     "min_stage": 2,
     "title": {
@@ -188,6 +222,11 @@
       "rd",
       "industry"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Quality Control Scientist",
@@ -208,6 +247,11 @@
     ],
     "goals": [
       "rd"
+    ],
+    "fields": [
+      "chemistry",
+      "life_sci",
+      "physics"
     ],
     "min_stage": 1,
     "title": {
@@ -231,6 +275,13 @@
       "academia",
       "rd"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "env_sci"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Lab Manager",
@@ -253,6 +304,11 @@
       "rd",
       "industry"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Study Director (GLP)",
@@ -274,6 +330,10 @@
     "goals": [
       "rd",
       "industry"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci"
     ],
     "min_stage": 2,
     "title": {
@@ -298,6 +358,12 @@
       "rd",
       "consulting"
     ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "social",
+      "math"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Health Outcomes Researcher",
@@ -320,10 +386,13 @@
       "academia",
       "rd"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
-      "en": "Research Manager",
-      "fr": "Responsable de recherche"
+      "en": "Research Manager (lab or institute)",
+      "fr": "Chef de projet recherche (laboratoire ou institut)"
     },
     "description": {
       "en": "Coordinate and oversee a portfolio of research projects within a lab or department, keeping scientific quality, timelines, and resources in alignment.",
@@ -343,6 +412,13 @@
       "industry",
       "consulting",
       "open"
+    ],
+    "fields": [
+      "cs_data",
+      "math",
+      "physics",
+      "env_sci",
+      "social"
     ],
     "min_stage": 0,
     "title": {
@@ -366,6 +442,12 @@
       "rd",
       "industry"
     ],
+    "fields": [
+      "math",
+      "life_sci",
+      "medicine",
+      "cs_data"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Biostatistician",
@@ -387,6 +469,12 @@
     "goals": [
       "academia",
       "rd"
+    ],
+    "fields": [
+      "life_sci",
+      "cs_data",
+      "math",
+      "medicine"
     ],
     "min_stage": 1,
     "title": {
@@ -410,6 +498,13 @@
       "academia",
       "rd"
     ],
+    "fields": [
+      "physics",
+      "chemistry",
+      "math",
+      "cs_data",
+      "env_sci"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Computational Scientist",
@@ -431,6 +526,11 @@
       "rd",
       "industry"
     ],
+    "fields": [
+      "cs_data",
+      "math",
+      "physics"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Machine Learning Scientist",
@@ -451,6 +551,11 @@
     "goals": [
       "industry",
       "rd"
+    ],
+    "fields": [
+      "cs_data",
+      "math",
+      "physics"
     ],
     "min_stage": 0,
     "title": {
@@ -474,6 +579,11 @@
       "industry",
       "consulting"
     ],
+    "fields": [
+      "math",
+      "physics",
+      "cs_data"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Quantitative Analyst",
@@ -495,6 +605,11 @@
     "goals": [
       "industry",
       "scicomm"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "chemistry"
     ],
     "min_stage": 2,
     "title": {
@@ -519,6 +634,9 @@
       "scicomm",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Science Writer",
@@ -540,6 +658,9 @@
     "goals": [
       "scicomm",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 2,
     "title": {
@@ -564,6 +685,9 @@
       "academia",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Grant Writer / Research Development Officer",
@@ -585,6 +709,9 @@
     "goals": [
       "industry",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 0,
     "title": {
@@ -609,6 +736,9 @@
       "policy",
       "consulting"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Policy Analyst / Policy Advisor",
@@ -631,6 +761,14 @@
     "goals": [
       "industry",
       "policy"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci"
     ],
     "min_stage": 2,
     "title": {
@@ -655,6 +793,9 @@
       "consulting",
       "industry"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Competitive Intelligence Analyst",
@@ -678,6 +819,11 @@
       "industry",
       "rd"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Regulatory Affairs Specialist",
@@ -698,6 +844,10 @@
     ],
     "goals": [
       "industry"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci"
     ],
     "min_stage": 2,
     "title": {
@@ -721,6 +871,10 @@
       "industry",
       "rd"
     ],
+    "fields": [
+      "medicine",
+      "life_sci"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Clinical Research Coordinator",
@@ -742,6 +896,9 @@
     "goals": [
       "academia",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {
@@ -766,6 +923,9 @@
       "policy",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Program Officer (Research Funder)",
@@ -789,6 +949,11 @@
       "industry",
       "rd"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry"
+    ],
     "min_stage": 3,
     "title": {
       "en": "Medical Science Liaison (MSL)",
@@ -811,6 +976,9 @@
       "scicomm",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Science Communicator / Outreach Officer",
@@ -826,21 +994,25 @@
     "id": "science-educator-university-lecturer",
     "sector": "Academia",
     "categories": [
-      "communication",
-      "synthesis"
+      "design",
+      "synthesis",
+      "writing",
+      "communication"
     ],
     "goals": [
-      "academia",
-      "scicomm"
+      "academia"
     ],
-    "min_stage": 1,
+    "fields": [
+      "any"
+    ],
+    "min_stage": 2,
     "title": {
-      "en": "Science Educator / University Lecturer",
-      "fr": "Enseignant en sciences / Enseignant-chercheur"
+      "en": "Temporary Lecturer (ATER) / Teaching Fellow",
+      "fr": "ATER ou enseignant contractuel à l'université"
     },
     "description": {
-      "en": "Teach science at secondary, undergraduate, or postgraduate level. Helping others understand complex ideas and develop critical thinking - lasting, tangible impact.",
-      "fr": "Enseignez les sciences au lycée, en licence ou en master. Aider les autres à comprendre des idées complexes et à développer leur esprit critique : un impact durable et concret."
+      "en": "A temporary university contract that combines teaching and research, open to PhD candidates finishing their thesis and to recent PhDs: often the step before the CNU qualification and applications for maître de conférences posts.",
+      "fr": "Un contrat temporaire à l'université qui combine enseignement et recherche, ouvert aux doctorants en fin de thèse et aux jeunes docteurs : souvent l'étape qui précède la qualification du CNU et les candidatures aux postes de maître de conférences."
     },
     "published": true
   },
@@ -855,6 +1027,9 @@
     "goals": [
       "scicomm",
       "industry"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 2,
     "title": {
@@ -879,6 +1054,11 @@
       "industry",
       "startup"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Business Development Manager (Life Sciences)",
@@ -900,6 +1080,9 @@
     "goals": [
       "academia",
       "policy"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {
@@ -923,14 +1106,17 @@
     "goals": [
       "consulting"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
-      "en": "Management Consultant (Life Sciences)",
-      "fr": "Consultant en stratégie (sciences du vivant)"
+      "en": "Strategy Consultant",
+      "fr": "Consultant en stratégie"
     },
     "description": {
-      "en": "Advise pharma, biotech, or healthcare organizations on strategy, operations, and transformation. Structured thinking and scientific credibility solve complex business problems.",
-      "fr": "Conseillez des organisations pharmaceutiques, biotechnologiques ou de santé sur la stratégie, les opérations et la transformation. Une pensée structurée et une crédibilité scientifique résolvent des problèmes d'entreprise complexes."
+      "en": "Advise companies, healthcare players or public bodies on strategy, operations and transformation, in a consulting firm. Structured thinking and a PhD's scientific credibility help solve complex problems; some firms specialise in life sciences and health.",
+      "fr": "Conseillez des entreprises, des acteurs de santé ou des organismes publics sur leur stratégie, leurs opérations et leurs transformations, au sein d'un cabinet. Une pensée structurée et la crédibilité scientifique d'un docteur aident à résoudre des problèmes complexes ; certains cabinets se spécialisent dans les sciences de la vie et la santé."
     },
     "published": true
   },
@@ -945,6 +1131,9 @@
     "goals": [
       "consulting"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Life Sciences Strategy Consultant",
@@ -954,7 +1143,7 @@
       "en": "Help biopharma or medtech companies navigate competitive landscapes, portfolio decisions, and market access at a specialized consulting firm. High autonomy, high impact.",
       "fr": "Aidez des entreprises de biopharmacie ou de technologies médicales à s'orienter dans les paysages concurrentiels, les décisions de portefeuille et l'accès au marché, au sein d'un cabinet spécialisé. Forte autonomie, fort impact."
     },
-    "published": true
+    "published": false
   },
   {
     "id": "venture-capital-analyst",
@@ -967,6 +1156,15 @@
     "goals": [
       "startup",
       "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci",
+      "math"
     ],
     "min_stage": 2,
     "title": {
@@ -991,6 +1189,15 @@
       "startup",
       "industry"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci",
+      "math"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Venture Associate",
@@ -1013,6 +1220,13 @@
     "goals": [
       "industry",
       "startup"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data"
     ],
     "min_stage": 1,
     "title": {
@@ -1037,14 +1251,17 @@
       "academia",
       "rd"
     ],
-    "min_stage": 3,
+    "fields": [
+      "any"
+    ],
+    "min_stage": 4,
     "title": {
-      "en": "Research Director",
+      "en": "Research Director (directeur de recherche)",
       "fr": "Directeur de recherche"
     },
     "description": {
-      "en": "Lead the scientific direction of a department, institute, or company research division - balancing vision, team leadership, and resource stewardship at a senior level.",
-      "fr": "Dirigez l'orientation scientifique d'un département, d'un institut ou d'une division recherche d'entreprise, en conciliant vision, management d'équipe et gestion des ressources à un niveau senior."
+      "en": "The senior researcher grade in a public research organisation (CNRS, Inserm, INRAE…), reached through a competitive exam after years as chargé de recherche, or a research division head in a company. You carry a scientific programme and often lead a team or a unit.",
+      "fr": "Le grade le plus élevé de chercheur dans un organisme public (CNRS, Inserm, INRAE…), obtenu sur concours après des années comme chargé de recherche, ou la direction d'une division de recherche en entreprise. Vous portez un programme scientifique et dirigez souvent une équipe ou une unité."
     },
     "published": true
   },
@@ -1059,6 +1276,9 @@
     "goals": [
       "policy",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 2,
     "title": {
@@ -1081,6 +1301,9 @@
     ],
     "goals": [
       "startup"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 0,
     "title": {
@@ -1105,6 +1328,15 @@
       "startup",
       "rd"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci",
+      "math"
+    ],
     "min_stage": 3,
     "title": {
       "en": "Chief Scientific Officer (CSO)",
@@ -1127,6 +1359,11 @@
     "goals": [
       "industry",
       "rd"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "chemistry"
     ],
     "min_stage": 1,
     "title": {
@@ -1151,6 +1388,12 @@
       "industry",
       "consulting"
     ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "social",
+      "math"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Market Access Manager",
@@ -1173,6 +1416,12 @@
       "industry",
       "rd"
     ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "cs_data",
+      "math"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Clinical Data Manager",
@@ -1193,6 +1442,11 @@
     ],
     "goals": [
       "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "medicine"
     ],
     "min_stage": 0,
     "title": {
@@ -1215,6 +1469,11 @@
     ],
     "goals": [
       "industry"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "chemistry"
     ],
     "min_stage": 3,
     "title": {
@@ -1240,6 +1499,10 @@
       "startup",
       "open"
     ],
+    "fields": [
+      "social",
+      "cs_data"
+    ],
     "min_stage": 1,
     "title": {
       "en": "UX Researcher",
@@ -1263,6 +1526,11 @@
       "startup",
       "open"
     ],
+    "fields": [
+      "cs_data",
+      "math",
+      "physics"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Software Engineer",
@@ -1284,6 +1552,13 @@
     ],
     "goals": [
       "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data"
     ],
     "min_stage": 0,
     "title": {
@@ -1307,6 +1582,14 @@
     "goals": [
       "rd",
       "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci"
     ],
     "min_stage": 2,
     "title": {
@@ -1332,6 +1615,9 @@
       "startup",
       "consulting"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Innovation Manager",
@@ -1354,6 +1640,13 @@
     "goals": [
       "consulting",
       "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "physics",
+      "life_sci",
+      "cs_data",
+      "medicine"
     ],
     "min_stage": 2,
     "title": {
@@ -1379,6 +1672,15 @@
       "industry",
       "open"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "cs_data",
+      "env_sci",
+      "math"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Innovation Funding Consultant (R&D tax credit, grants)",
@@ -1401,6 +1703,12 @@
     "goals": [
       "consulting",
       "policy"
+    ],
+    "fields": [
+      "env_sci",
+      "physics",
+      "chemistry",
+      "social"
     ],
     "min_stage": 1,
     "title": {
@@ -1426,6 +1734,9 @@
       "startup",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 3,
     "title": {
       "en": "Independent Scientific Consultant",
@@ -1447,6 +1758,9 @@
     "goals": [
       "consulting",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {
@@ -1471,6 +1785,12 @@
       "policy",
       "rd"
     ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "math",
+      "social"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Epidemiologist",
@@ -1493,6 +1813,12 @@
     "goals": [
       "policy"
     ],
+    "fields": [
+      "medicine",
+      "life_sci",
+      "chemistry",
+      "env_sci"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Scientific Assessor (health & safety agency)",
@@ -1514,6 +1840,9 @@
     ],
     "goals": [
       "policy"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 3,
     "title": {
@@ -1539,6 +1868,9 @@
       "industry",
       "startup"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Innovation Project Manager (innovation cluster)",
@@ -1563,6 +1895,9 @@
       "policy",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
       "en": "EU Research Project Manager",
@@ -1585,6 +1920,9 @@
     "goals": [
       "startup",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 2,
     "title": {
@@ -1609,6 +1947,12 @@
       "academia",
       "rd"
     ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Core Facility Manager",
@@ -1630,6 +1974,9 @@
     "goals": [
       "academia",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {
@@ -1654,6 +2001,9 @@
       "academia",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 2,
     "title": {
       "en": "Career Advisor for PhDs",
@@ -1675,6 +2025,14 @@
     "goals": [
       "scicomm",
       "open"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics",
+      "math",
+      "env_sci",
+      "cs_data"
     ],
     "min_stage": 1,
     "title": {
@@ -1698,6 +2056,9 @@
     "goals": [
       "scicomm"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 1,
     "title": {
       "en": "Science Journalist",
@@ -1719,6 +2080,9 @@
     "goals": [
       "scicomm",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {
@@ -1743,6 +2107,9 @@
       "startup",
       "open"
     ],
+    "fields": [
+      "any"
+    ],
     "min_stage": 0,
     "title": {
       "en": "Scientific Illustrator / Data Visualisation Designer",
@@ -1765,6 +2132,9 @@
       "scicomm",
       "startup",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 0,
     "title": {
@@ -1789,6 +2159,9 @@
       "scicomm",
       "industry",
       "open"
+    ],
+    "fields": [
+      "any"
     ],
     "min_stage": 1,
     "title": {

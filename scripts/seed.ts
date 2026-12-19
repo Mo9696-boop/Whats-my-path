@@ -62,6 +62,7 @@ async function main() {
       sector: j.sector,
       categories: j.categories,
       goals: j.goals,
+      fields: j.fields ?? ['any'],
       min_stage: j.min_stage,
       title: j.title,
       description: j.description,
