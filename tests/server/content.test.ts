@@ -30,6 +30,14 @@ describe('GET /api/content/:quiz', () => {
     expect('published' in body.careers[0]).toBe(false);
   });
 
+  it('labels every career sector in the requested language', async () => {
+    const d = depsWith();
+    const fr = await jbody(content(get('/api/content/diagnostic?lang=fr'), d, { quiz: 'diagnostic' }));
+    const ids = new Set(fr.sectors.map((x: { id: string }) => x.id));
+    for (const c of fr.careers) expect(ids.has(c.sector)).toBe(true);
+    expect(fr.sectors.find((x: { id: string }) => x.id === 'Academia').label).toBe('Monde académique');
+  });
+
   it('serves French for lang=fr and English for lang=en', async () => {
     const d = depsWith();
     const en = await jbody(content(get('/api/content/diagnostic?lang=en'), d, { quiz: 'diagnostic' }));

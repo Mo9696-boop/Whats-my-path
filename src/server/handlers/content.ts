@@ -1,6 +1,8 @@
 import type { Career, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
 import countries from '../../../content/countries.json';
+// Sector labels are static (8 rows) and only translated, so they ship with the code like countries.
+import sectorsSeed from '../../../content/seed/sectors.json';
 import { error, guarded, json, parseLang } from '../http';
 import { loadContentCached } from '../memo';
 import type { Deps } from './deps';
@@ -78,6 +80,10 @@ async function contentInner(req: Request, deps: Deps, params: Params): Promise<R
       // db implementations already return published careers only; filter again so this endpoint never leaks drafts
       careers: c.careers.filter((j) => j.published).map((j) => careerView(j, lang)),
       countries,
+      sectors: (sectorsSeed as { id: string; label: { en: string; fr?: string } }[]).map((x) => ({
+        id: x.id,
+        label: t(x.label, lang),
+      })),
     },
     200,
     CACHE_SECONDS,
