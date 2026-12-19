@@ -95,6 +95,7 @@ mark.hl{background-image:linear-gradient(transparent 55%,var(--mark) 55%,var(--m
 .kb-hint{font-size:13px;color:var(--ink2);margin-top:12px}
 .selcount{font-size:14px;color:var(--ink2);margin-top:14px;min-height:22px}
 .selcount b{color:var(--route)}
+.opt[aria-disabled="true"],.skc[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
 .field-lbl{display:block;font-weight:600;font-size:15px;margin:18px 0 6px}
 select,textarea,input[type=email]{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
 select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:1px;border-color:var(--ink)}
@@ -208,28 +209,22 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .steps li{display:flex;gap:14px;align-items:flex-start;font-size:16px;color:var(--ink2);line-height:1.65}
 .steps .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--route);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:1px}
 .snap{display:flex;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:30px 0 16px}
-.snap-n{flex:none;text-align:center;min-width:80px}
-.snap-n b{display:block;font-family:var(--serif);font-size:46px;font-weight:600;color:var(--route);line-height:1}
-.snap-n span{font-size:12.5px;color:var(--ink2)}
-.snap-r{flex:1;min-width:0;border-left:1px solid var(--line);padding-left:20px}
+.snap-r{flex:1;min-width:0}
 .snap-h{font-size:13px;font-weight:700;color:var(--ink)}
 .snap-line{font-size:14px;color:var(--ink2);margin-top:4px}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .pill{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid}
-.frow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
-.fc{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;min-height:36px;font:600 13.5px var(--sans);color:var(--ink2);cursor:pointer}
-.fc:hover{border-color:var(--ink2)}
-.fc[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .career{background:#fff;border:1px solid var(--line);border-left:4px solid var(--route);border-radius:4px 12px 12px 4px;margin-top:10px}
-.career.is-top{box-shadow:0 0 0 3px var(--route-soft)}
+.career.lv-top{box-shadow:0 0 0 3px var(--route-soft)}
 .career-head{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;color:var(--ink);cursor:pointer;border-radius:4px 12px 12px 4px}
 .career-main{flex:1;min-width:0}
-.top-tag{display:inline-block;font-size:12px;font-weight:700;background:var(--mark);color:var(--ink);border-radius:4px;padding:1px 7px;margin-bottom:5px}
 .career-t{display:block;font-weight:700;font-size:16px;line-height:1.3}
 .career-m{display:block;font-size:13.5px;color:var(--ink2);margin-top:3px}
-.bar{display:block;height:6px;background:var(--grid);border-radius:3px;margin-top:10px}
-.bar span{display:block;height:100%;background:var(--route);border-radius:3px}
-.career-score{flex:none;font-weight:700;font-size:15px;color:var(--route);min-width:3.2em;text-align:right}
+.lvl{flex:none;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.lvl-top{background:var(--route);color:#fff}
+.lvl-good{background:var(--route-soft);color:var(--ink)}
+.lvl-explore{background:var(--grid);color:var(--ink2)}
+.more-row{margin-top:16px}
 .chv{flex:none;width:10px;height:10px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .2s}
 [aria-expanded="true"]>.chv{transform:rotate(-135deg);margin-top:4px}
 .jb{padding:0 16px 16px 16px;border-top:1px solid var(--grid)}
@@ -309,8 +304,6 @@ footer{border-top:1px solid var(--line);background:rgba(246,248,243,.92)}
   .skgrid{grid-template-columns:1fr}
   .dash-grid{grid-template-columns:1fr}
   .snap{flex-direction:column;align-items:flex-start}
-  .snap-n{text-align:left}
-  .snap-r{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px;width:100%}
   .email-row{flex-direction:column}
   .intro{min-height:max(380px,calc(100svh - 230px))}
   .intro-stats{gap:22px}
@@ -354,6 +347,7 @@ const CATS=[
   {id:'strategy',p:`<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>`,t:'Seeing the bigger picture',s:'Consulting, investment, strategic synthesis',n:14},
 ];
 const EDU=[{id:'ms',l:"Master's student",d:"In the thick of it right now"},{id:'mg',l:"Master's graduate",d:"Done - ready to figure out what's next"},{id:'ps',l:"PhD student",d:"Deep in the work, eyes on the horizon"},{id:'pg',l:"PhD graduate",d:"Just landed, or about to"},{id:'pd',l:"Postdoctoral researcher",d:"Exploring what life after the bench looks like"}];
+const TIMELINE=[{id:'lt6',l:"In less than 6 months",d:"The deadline is close"},{id:'m6_18',l:"In 6 to 18 months",d:"A good time to prepare"},{id:'gt18',l:"In more than 18 months",d:"Time to explore"},{id:'done',l:"It is already over: I am available",d:"PhD defended or contract over"}];
 const FIELDS=[
   {id:'life_sci',  l:"Life Sciences & Biology",         d:"Molecular biology, biochemistry, cell biology, genetics, microbiology"},
   {id:'medicine',  l:"Medicine & Clinical Research",    d:"Clinical research, pharmacology, medical sciences, public health"},
@@ -424,12 +418,12 @@ const JOBS=[
   {t:"Startup Founder / Co-founder",s:"Industry",c:['strategy','partnerships','communication'],g:['startup'],e:0,d:"Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty."},
   {t:"Chief Scientific Officer (CSO)",s:"Industry",c:['strategy','design','partnerships'],g:['startup','rd'],e:3,d:"Lead the scientific vision of a company as a senior executive - setting research strategy, managing teams, and representing scientific credibility to investors and partners."},
 ];
-const SECTORS=[...new Set(JOBS.map(j=>j.s))];
 const KEYS='ABCDEFGHIJ';
-const FREE_STEP=8,RESULT_STEP=9; // steps 0-7: the 8 questions; 8: optional free text; 9: results
+const FREE_STEP=9,RESULT_STEP=10; // steps 0-8: the 9 screens (workstyle and risk share the last); 9: optional free text; 10: results
+const PHD_HIDDEN=['ps','pg','pd']; // "Pursue a PhD" is not offered to PhD candidates, PhDs and postdocs
 // Tokens live only in this in-memory state: never in localStorage, sessionStorage or cookies.
-function freshState(){return{step:-1,location:null,country:null,edu:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',shareOpen:false,filter:'All',dir:1,loading:false,
-  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,analysis:null,analysisSource:'template',aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false,stats:undefined};}
+function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',shareOpen:false,dir:1,loading:false,
+  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,analysis:null,analysisSource:'template',aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false,stats:undefined,moreOpen:false};}
 let state=freshState();
 
 // ── LANGUAGE ─────────────────────────────────────────────
@@ -442,12 +436,12 @@ let LANG=initialLang();
 const UI={
 fr:{
   docTitle:"L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs",
-  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 8 questions, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.",
+  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 9 questions, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.",
   langGroup:'Langue',skipToContent:'Aller au contenu',
   toolBy:'Un outil conçu par',liCta:'Une question\u00a0? Écrivez-moi sur LinkedIn',title:'docteur en oncologie',privacy:'Confidentialité',
   skipIntro:"Passer l'introduction",introNext:'Suite',introStart:'Commencer le diagnostic',
   introNote:'Gratuit · environ 7 minutes · sans inscription',
-  introStats:[['80','métiers cartographiés'],['8','questions'],['7 min','gratuit, sans compte']],
+  introStats:[['80','métiers cartographiés'],['9','questions'],['7 min','gratuit, sans compte']],
   introBy:'Conçu par',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'Une question pour commencer',text:'Vous êtes en [[master]], en [[thèse]] ou en [[postdoc]]…',sub:'… et vous vous demandez ce qui vous attend hors du monde académique ?',choices:['En master','En thèse','Thèse soutenue','En postdoc','Autre']},
@@ -455,24 +449,25 @@ fr:{
     no1:{type:'s',id:'no1',text:"La plupart des chercheurs n'en connaissent que [[trois]]."},
     no2:{type:'s',id:'no2',text:"J'en ai cartographié [[quatre-vingts]]."},
     yes:{type:'s',id:'yes',text:'Très bien. Reste à vérifier que votre intuition [[tient la route]].'},
-    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 8 questions honnêtes. Vous recevrez une analyse écrite complète de ce qui vous correspond vraiment, et des pistes concrètes pour la suite.'}
+    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 9 questions honnêtes. Vous recevrez une analyse écrite complète de ce qui vous correspond vraiment, et des pistes concrètes pour la suite.'}
   },
-  qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question 9 sur 9 (facultative)',
+  qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question 10 sur 10 (facultative)',
   back:'← Retour',next:'Continuer',lastQ:'Dernière question',
   kbSingle:l=>`Touches A à ${l} pour choisir, Entrée pour continuer`,
   kbMulti:l=>`Touches A à ${l} pour cocher ou décocher, Entrée pour continuer`,
   pickOne:'Choisissez au moins une réponse pour continuer.',
-  nSelected:n=>`${n} sélectionnée${n>1?'s':''}`,
+  nSelected:n=>`${n} sélectionnée${n>1?'s':''}`,capReached:m=>`C'est le maximum (${m}) : retirez un choix pour en sélectionner un autre.`,
   pathsUnlocked:n=>`${n} métier${n>1?'s':''} concerné${n>1?'s':''}`,
   otherCountry:'Autre pays',countryLabel:'Votre pays',chooseCountry:'Choisissez votre pays',loadingCountries:'Chargement des pays…',
   qs:{
     location:{p:'Où vous trouvez-vous actuellement ?',s:'Votre localisation détermine les opportunités, les écosystèmes et les parcours qui vous sont les plus accessibles.'},
     edu:{p:'Où en êtes-vous en ce moment ?',s:"Cela conditionne toute l'analyse qui suit. Soyez honnête : il n'y a pas de bonne réponse."},
+    timeline:{p:'Quand votre contrat ou votre thèse se termine-t-il ?',s:"Cela fixe le rythme de votre plan : on ne prépare pas une transition de la même façon à 18 mois ou à 3 mois de l'échéance. Si vous êtes en master, répondez pour la fin de votre master."},
     field:{p:'Quel est votre domaine de recherche ?',s:"Vos résultats n'en seront que plus précis. Un doctorat en sciences de la vie et un doctorat en physique ouvrent des horizons professionnels réellement différents, et votre analyse doit en tenir compte."},
     satisfaction:{p:'Que ressentez-vous vraiment par rapport à votre parcours actuel ?',s:"C'est la question la plus révélatrice de toute l'évaluation. Répondez à ce que vous ressentez réellement, pas à ce que vous pensez devoir ressentir."},
-    goals:{p:'Quelles directions vous intéressent vraiment ?',s:"Sélectionnez tout ce qui s'applique, y compris les voies académiques, les études complémentaires ou les post-doctorats. Plus vous en choisissez, plus vos résultats seront riches. Il n'y a pas de mauvaise réponse."},
-    cats:{p:"Qu'est-ce qui vous donne vraiment de l'énergie ?",s:'Non pas ce que votre CV dit de vos points forts, mais ce que vous choisiriez réellement de faire de votre temps si vous aviez toute liberté de choix.'},
-    values:{p:"Qu'est-ce qui compte le plus pour vous au travail ?",s:'Sélectionnez tout ce qui compte vraiment : pas ce qui sonne bien, mais ce pour quoi vous seriez prêt à faire des concessions si vous deviez réellement choisir.'},
+    goals:{p:'Quelles directions vous intéressent vraiment ?',s:"Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis. Les voies académiques et le post-doctorat en font partie."},
+    cats:{p:"Qu'est-ce qui vous donne vraiment de l'énergie ?",s:"Non pas ce que votre CV dit de vos points forts, mais ce que vous choisiriez de faire de votre temps si vous étiez libre. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."},
+    values:{p:"Qu'est-ce qui compte le plus pour vous au travail ?",s:"Pas ce qui sonne bien, mais ce pour quoi vous feriez vraiment des concessions. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."},
     workstyle:{p:'Comment travaillez-vous le mieux ?',s:'Deux questions rapides. Elles déterminent à la fois votre type de profil et l\'évaluation honnête de vos résultats.',ti:'Pour finir : comment travaillez-vous et quel est votre rapport au risque ?'},
     risk:{p:"Quel est votre rapport à l'incertitude et au risque ?",s:'',ti:''}
   },
@@ -482,7 +477,7 @@ fr:{
   aiNotice:'Si vous écrivez quelque chose ici, le texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse. Google peut utiliser ce texte pour améliorer ses produits. Évitez les noms et les détails confidentiels.',
   skip:'Passer',build:'Construire ma carte des carrières',
   loadTitle:'Construction de votre carte des carrières…',
-  loadMsgs:['Analyse de vos 8 réponses…','Construction de votre profil de chercheur…','Recherche des métiers qui vous correspondent…','Ajout du contexte propre à votre domaine…','Rédaction de votre analyse personnelle…','Presque prêt…'],
+  loadMsgs:['Analyse de vos 9 réponses…','Construction de votre profil de chercheur…','Recherche des métiers qui vous correspondent…','Ajout du contexte propre à votre domaine…','Rédaction de votre analyse personnelle…','Presque prêt…'],
   opening:'Ouverture de votre résultat…',missing:"Ce résultat n'existe plus",missingSub:'Il a peut-être été supprimé. Vous pouvez refaire le diagnostic.',
   loadError:'Impossible de charger ce résultat',loadErrorSub:'Vérifiez votre connexion et rechargez la page, ou commencez un nouveau diagnostic.',
   saveError:"Impossible d'enregistrer votre résultat : le voici quand même.",
@@ -501,10 +496,10 @@ fr:{
   aiFail:'Impossible de rédiger votre analyse pour le moment. Veuillez réessayer plus tard.',
   aiBadge:'Analyse personnelle',
   hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Vos prochaines étapes concrètes',
-  matching:n=>`métier${n>1?'s':''} correspondant${n>1?'s':''}`,snapshot:'Votre profil en bref',
-  careersH:'Les métiers qui vous correspondent',filterLabel:'Filtrer par secteur',all:'Tous',
-  topMatch:'Meilleure correspondance',whyFits:'Pourquoi ce métier vous correspond',
-  fitHigh:'correspondance forte',fitMid:'bonne correspondance',fitLow:'correspondance partielle',pct:n=>`${n} %`,
+  snapshot:'Votre profil en bref',
+  careersH:'Vos 5 pistes les plus solides',whyFits:'Pourquoi ce métier vous correspond',
+  moreShow:n=>`${n} autre${n>1?'s':''} piste${n>1?'s':''} à explorer`,moreHide:'Masquer les autres pistes',
+  lvTop:'Très bon choix',lvGood:'Bon choix',lvExplore:'À explorer',
   rmKicker:"Gratuit · plan d'action",rmTitle:'Votre stratégie sur 90 jours pour décrocher une offre',
   rmSub:n=>`Un plan concret construit à partir de votre profil « ${n} » : des blocs de travail quotidiens, des indicateurs, des modèles de messages et des règles pour corriger le tir.`,
   rmPillars:["Recherche d'emploi",'CV','Réseau','Entretiens','Suivi',"État d'esprit"],
@@ -526,12 +521,12 @@ fr:{
 },
 en:{
   docTitle:"L'Après-Thèse · Free career assessment for researchers",
-  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 8 questions and a written analysis of where you actually fit, among 80 careers I mapped.",
+  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 9 questions and a written analysis of where you actually fit, among 80 careers I mapped.",
   langGroup:'Language',skipToContent:'Skip to content',
   toolBy:'A tool by',liCta:'A question? Message me on LinkedIn',title:'PhD in oncology',privacy:'Privacy',
   skipIntro:'Skip intro',introNext:'Next',introStart:'Start the assessment',
   introNote:'Free · about 7 minutes · no sign-up',
-  introStats:[['80','careers mapped'],['8','questions'],['7 min','free, no account']],
+  introStats:[['80','careers mapped'],['9','questions'],['7 min','free, no account']],
   introBy:'Designed by',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'One question to start',text:"You're doing a [[Master's]], a [[PhD]] or a [[postdoc]]…",sub:"… and you're wondering what lies beyond academia?",choices:["Master's",'PhD student','PhD completed','Postdoc','Other']},
@@ -539,24 +534,25 @@ en:{
     no1:{type:'s',id:'no1',text:'Most researchers only know [[three]].'},
     no2:{type:'s',id:'no2',text:'I mapped [[80]].'},
     yes:{type:'s',id:'yes',text:'Good. Time to check whether your instinct [[holds up]].'},
-    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'This tool is [[made for you]].',sub:'Answer 8 honest questions. Get a full written analysis of where you actually fit, and concrete next steps.'}
+    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'This tool is [[made for you]].',sub:'Answer 9 honest questions. Get a full written analysis of where you actually fit, and concrete next steps.'}
   },
-  qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Question 9 of 9 (optional)',
+  qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Question 10 of 10 (optional)',
   back:'← Back',next:'Continue',lastQ:'Last question',
   kbSingle:l=>`Press A to ${l} to select, Enter to continue`,
   kbMulti:l=>`Press A to ${l} to toggle, Enter to continue`,
   pickOne:'Select at least one to continue.',
-  nSelected:n=>`${n} selected`,
+  nSelected:n=>`${n} selected`,capReached:m=>`That is the maximum (${m}): remove one to pick another.`,
   pathsUnlocked:n=>`${n} career path${n>1?'s':''}`,
   otherCountry:'Other country',countryLabel:'Your country',chooseCountry:'Choose your country',loadingCountries:'Loading countries…',
   qs:{
     location:{p:'Where are you currently located?',s:'Your location shapes which opportunities, ecosystems, and pathways are most accessible to you.'},
     edu:{p:'Where are you right now?',s:'This shapes the entire analysis that follows. Be honest - there is no right answer here.'},
+    timeline:{p:'When does your contract or your PhD end?',s:"This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead. If you are a Master's student, answer for the end of your Master's."},
     field:{p:'What is your research field?',s:'This makes your results significantly more specific. A life sciences PhD and a physics PhD have genuinely different career landscapes - and your analysis should reflect that.'},
     satisfaction:{p:'How do you honestly feel about your current path?',s:'This is the most revealing question in the whole assessment. Answer what you actually feel - not what you think you should feel.'},
-    goals:{p:'What directions genuinely interest you?',s:'Select all that apply - including academic paths, further studies, or postdocs. The more you select, the richer your results. There are no wrong answers.'},
-    cats:{p:'What genuinely energizes you?',s:'Not what your CV says you are good at - what you would actually choose to spend your time doing, given real freedom to choose.'},
-    values:{p:'What matters most to you at work?',s:'Select everything that genuinely matters - not what sounds admirable, but what you would actually trade for if you had to make a real choice.'},
+    goals:{p:'What directions genuinely interest you?',s:'Choose 3 at most: making the trade-off is what makes the result precise. Academic paths and postdocs count too.'},
+    cats:{p:'What genuinely energizes you?',s:'Not what your CV says you are good at, but what you would choose to spend your time on if you were free to choose. Choose 3 at most: making the trade-off is what makes the result precise.'},
+    values:{p:'What matters most to you at work?',s:'Not what sounds admirable, but what you would actually trade for. Choose 3 at most: making the trade-off is what makes the result precise.'},
     workstyle:{p:'How do you work best?',s:'Two quick things. These shape both your profile type and the honest assessment in your results.',ti:'Finally - how do you work and relate to risk?'},
     risk:{p:'Your relationship with uncertainty and risk?',s:'',ti:''}
   },
@@ -566,7 +562,7 @@ en:{
   aiNotice:'If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis. Google may use this text to improve its products. Leave out names and confidential details.',
   skip:'Skip',build:'Build my career map',
   loadTitle:'Building your career map…',
-  loadMsgs:['Analyzing your 8 responses…','Building your researcher profile…','Matching career paths…','Adding field-specific context…','Writing your personal analysis…','Almost ready…'],
+  loadMsgs:['Analyzing your 9 responses…','Building your researcher profile…','Matching career paths…','Adding field-specific context…','Writing your personal analysis…','Almost ready…'],
   opening:'Opening your result…',missing:'This result no longer exists',missingSub:'It may have been deleted. You can take the assessment again.',
   loadError:'Could not load this result',loadErrorSub:'Please check your connection and reload the page, or start a new assessment.',
   saveError:'Could not save, showing your result anyway',saveErrorEnglish:'',
@@ -584,10 +580,10 @@ en:{
   aiFail:'Could not write your analysis right now. Please try again later.',
   aiBadge:'Personal analysis',
   hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Your next concrete moves',
-  matching:n=>`matching path${n>1?'s':''}`,snapshot:'Your profile at a glance',
-  careersH:'The careers that fit you',filterLabel:'Filter by sector',all:'All',
-  topMatch:'Top match',whyFits:'Why it fits you',
-  fitHigh:'strong match',fitMid:'good match',fitLow:'partial match',pct:n=>`${n}%`,
+  snapshot:'Your profile at a glance',
+  careersH:'Your 5 strongest paths',whyFits:'Why it fits you',
+  moreShow:n=>`${n} more path${n>1?'s':''} to explore`,moreHide:'Hide the other paths',
+  lvTop:'Very good fit',lvGood:'Good fit',lvExplore:'Worth exploring',
   rmKicker:'Free · action plan',rmTitle:'Your 90-day strategy to land a job offer',
   rmSub:n=>`A concrete plan built from your profile as "${n}": daily work blocks, KPIs, message templates and rules to correct course.`,
   rmPillars:['Job search','CV','Networking','Interviews','Tracking','Mindset'],
@@ -676,7 +672,7 @@ function countryOptions(){
 }
 const locationReady=()=>!!state.location&&(state.location!=='other'||!!state.country);
 
-function answers(){return{location:LOC_CODES[state.location]||state.country,edu:state.edu,field:state.field,satisfaction:state.satisfaction,goals:[...state.goals],cats:[...state.cats],values:[...state.values],workstyle:state.workstyle,risk:state.risk};}
+function answers(){return{location:LOC_CODES[state.location]||state.country,edu:state.edu,...(state.timeline?{timeline:state.timeline}:{}),field:state.field,satisfaction:state.satisfaction,goals:[...state.goals].filter(g=>g!=='phd'||!PHD_HIDDEN.includes(state.edu)),cats:[...state.cats],values:[...state.values],workstyle:state.workstyle,risk:state.risk};}
 
 async function submitResult(){
   const ft=state.freeText.trim();
@@ -847,19 +843,24 @@ function routeHTML(total,cur,label){
 function renderProg(){
   const el=document.getElementById('progbar');
   if(state.step<0||state.step>FREE_STEP||state.loading||state.view){el.innerHTML='';return;}
-  el.innerHTML=state.step===FREE_STEP?routeHTML(9,8,t('qOptional')):routeHTML(8,state.step,t('qOf',state.step+1,8));
+  el.innerHTML=state.step===FREE_STEP?routeHTML(FREE_STEP+1,FREE_STEP,t('qOptional')):routeHTML(FREE_STEP,state.step,t('qOf',state.step+1,FREE_STEP));
 }
 
 // ── QUESTION SCREENS ─────────────────────────────────────
-function optButtons(items,key,sel,multi,labelId,noKeys){
+function optButtons(items,key,sel,multi,labelId,noKeys,full){
   const isSel=id=>sel instanceof Set?sel.has(id):sel===id;
-  return`<div class="opts" role="group" aria-labelledby="${labelId}">${items.map((it,i)=>`<button type="button" class="opt" aria-pressed="${isSel(it.id)}" data-${key}="${esc(it.id)}" data-focus="${key}-${esc(it.id)}">${noKeys?'':`<span class="opt-key" aria-hidden="true">${KEYS[i]||''}</span>`}<span class="opt-body"><span class="opt-title">${esc(tx(it.l))}</span>${it.d?`<span class="opt-desc">${esc(tx(it.d))}</span>`:''}</span><span class="opt-mark${multi?' sq':''}" aria-hidden="true"></span></button>`).join('')}</div>`;}
+  return`<div class="opts" role="group" aria-labelledby="${labelId}">${items.map((it,i)=>`<button type="button" class="opt" aria-pressed="${isSel(it.id)}"${full&&!isSel(it.id)?' aria-disabled="true"':''} data-${key}="${esc(it.id)}" data-focus="${key}-${esc(it.id)}">${noKeys?'':`<span class="opt-key" aria-hidden="true">${KEYS[i]||''}</span>`}<span class="opt-body"><span class="opt-title">${esc(tx(it.l))}</span>${it.d?`<span class="opt-desc">${esc(tx(it.d))}</span>`:''}</span><span class="opt-mark${multi?' sq':''}" aria-hidden="true"></span></button>`).join('')}</div>`;}
 
 function footHTML(ok,label,back=true){
   return`<div class="foot">${back?`<button type="button" class="link-btn" id="bck">${tt('back')}</button>`:''}<div class="foot-r"><button type="button" class="btn" id="nxt"${ok?'':' disabled'}>${esc(label||t('next'))}</button></div></div>`;}
 
 function qHead(id){return`<h1 class="q" id="qh" tabindex="-1">${esc(tx(qText(id,'p')))}</h1><p class="sub">${esc(tx(qText(id,'s')))}</p>`;}
-const selCount=n=>`<p class="selcount" aria-live="polite">${n>0?`<b>${esc(n)}</b> ${tt('nSelected',n).replace(/^\d+\s*/,'')}`:tt('pickOne')}</p>`;
+const selCount=(n,max)=>`<p class="selcount" aria-live="polite">${n>0?`<b>${esc(n)}</b> ${tt('nSelected',n).replace(/^\d+\s*/,'')}${max&&n>=max?` · ${tt('capReached',max)}`:''}`:tt('pickOne')}</p>`;
+// Multi questions take at most `max` choices (from the quiz definition, 3 by default).
+function maxOf(id){const q=content?.quiz?.questions?.find(x=>x.id===id);return Number.isInteger(q?.max)&&q.max>0?q.max:3;}
+function toggleCapped(set,id,qid){if(set.has(id))set.delete(id);else if(set.size<maxOf(qid))set.add(id);}
+function setEdu(id){state.edu=id;if(PHD_HIDDEN.includes(id))state.goals.delete('phd');}
+function goalItems(){const items=opts('goals',GOALS);return PHD_HIDDEN.includes(state.edu)?items.filter(g=>g.id!=='phd'):items;}
 
 const LOCS=[{id:'france',code:'FR',flag:'🇫🇷'},{id:'germany',code:'DE',flag:'🇩🇪'},{id:'uk',code:'GB',flag:'🇬🇧'},{id:'usa',code:'US',flag:'🇺🇸'},{id:'other',code:null,flag:'🌍'}];
 function locationHTML(){
@@ -874,16 +875,16 @@ function locationHTML(){
 function singleHTML(id,set,fallback,key,sel){
   const items=opts(set,fallback);
   return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,false,'qh')}<p class="kb-hint">${tt('kbSingle',KEYS[items.length-1])}</p></section>${footHTML(!!sel)}`;}
-function multiHTML(id,set,fallback,key,sel,nextLabel){
-  const items=opts(set,fallback);
-  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,true,'qh')}${selCount(sel.size)}<p class="kb-hint">${tt('kbMulti',KEYS[items.length-1])}</p></section>${footHTML(sel.size>0,nextLabel)}`;}
+function multiHTML(id,items,key,sel,nextLabel){
+  const max=maxOf(id);
+  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,true,'qh',false,sel.size>=max)}${selCount(sel.size,max)}<p class="kb-hint">${tt('kbMulti',KEYS[items.length-1])}</p></section>${footHTML(sel.size>0,nextLabel)}`;}
 
 function skillsHTML(){
-  const n=state.cats.size;
+  const n=state.cats.size,max=maxOf('cats');
   return`<section class="qs">${qHead('cats')}
   <div class="skgrid" role="group" aria-labelledby="qh">${CATS.map((c,i)=>{const ci=catInfo(c.id);const sel=state.cats.has(c.id);const cnt=catCount(c.id,c.n);
-    return`<button type="button" class="skc" aria-pressed="${sel}" data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
-  ${selCount(n)}<p class="kb-hint">${tt('kbMulti','I')}</p></section>${footHTML(n>0)}`;}
+    return`<button type="button" class="skc" aria-pressed="${sel}"${n>=max&&!sel?' aria-disabled="true"':''} data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
+  ${selCount(n,max)}<p class="kb-hint">${tt('kbMulti','I')}</p></section>${footHTML(n>0)}`;}
 
 function workRiskHTML(){
   const ok=state.workstyle&&state.risk;
@@ -956,7 +957,7 @@ function introShow(){
   </section>`;
   document.querySelectorAll('[data-chip]').forEach(b=>b.addEventListener('click',()=>{
     const k=Number(b.dataset.chip);intro.started=true;
-    if(st.id==='q1'){const m=[null,'ps','pg','pd',null][k];if(m)state.edu=m;}
+    if(st.id==='q1'){const m=[null,'ps','pg','pd',null][k];if(m)setEdu(m);}
     if(st.branch)introBuild(k===0);
     introNext();}));
   const nx=document.getElementById('intro-next');if(nx)nx.addEventListener('click',()=>{intro.started=true;introNext();});
@@ -1190,7 +1191,23 @@ function resultHeaderHTML(){
     <p>${tt('linkNote')}</p>
   </div>`;}
 
-function fitKey(s){return s>=70?'fitHigh':s>=50?'fitMid':'fitLow';}
+// Level from the snapshot; snapshots saved before levels existed (and the in-browser fallback) carry only the old 0-100 score.
+const LEVELS={top:'lvTop',good:'lvGood',explore:'lvExplore'};
+function levelOf(j,i){if(Object.prototype.hasOwnProperty.call(LEVELS,j.level))return j.level;const s=Number(j.score)||0;return i<3&&s>=70?'top':s>=50?'good':'explore';}
+function careerHTML(j,i,pill){
+  const lv=levelOf(j,i);const mc=Array.isArray(j.matchedCategories)?j.matchedCategories:[];
+  return`<article class="career lv-${lv}">
+    <button type="button" class="career-head" aria-expanded="false" aria-controls="jb-${i}" data-tog="jb-${i}">
+      <span class="career-main"><span class="career-t">${esc(j.title)}</span>
+        <span class="career-m">${esc(tx(sectorLabel(j.sector)))}</span></span>
+      <span class="lvl lvl-${lv}">${tt(LEVELS[lv])}</span><span class="chv" aria-hidden="true"></span>
+    </button>
+    <div class="jb" id="jb-${i}" hidden>
+      <p>${esc(j.description)}</p>
+      ${mc.length?`<p class="jb-lbl">${tt('whyFits')}</p><div class="pills">${mc.map(pill).join('')}</div>`:''}
+    </div>
+  </article>`;
+}
 const SITE='https://apres-these.pages.dev/';
 
 function shareHTML(type,pcol){
@@ -1211,16 +1228,15 @@ function resultsHTML(snap){
   const type=snap.profile;
   const pcol=safeColor(type.color,'#087A4D');
   const an=state.analysis||snap.analysis;
-  const all=Array.isArray(snap.careers)?snap.careers:[];
-  const shown=state.filter==='All'?all:all.filter(j=>j.sector===state.filter);
+  // a top 5, then up to 10 more (snapshots saved before phase 1 hold the whole list: cut it the same way)
+  const all=(Array.isArray(snap.careers)?snap.careers:[]).slice(0,15);
+  const top=all.slice(0,5),more=all.slice(5);
   const known=!!state.edu&&!!state.field; // the answers are in memory (not when opened from a private link)
   const cats=known?[...state.cats]:[...new Set(all.flatMap(j=>j.matchedCategories||[]))];
   const glabels=[...state.goals].map(id=>optLabel('goals',id,GOALS)).filter(Boolean).join(' · ');
   const elabel=state.edu?optLabel('edu',state.edu,EDU):'';
   const fieldLabel=state.field?optLabel('field',state.field,FIELDS):'';
-  const sectors=[...new Set(all.map(j=>j.sector))].sort((a,b)=>{const ia=SECTORS.indexOf(a),ib=SECTORS.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib);});
   const pill=cid=>{const c=catInfo(cid);return`<span class="pill" style="background:${c.colors.light};color:${c.colors.text};border-color:${c.colors.mid}">${esc(tx(c.label))}</span>`;};
-  const n=all.length;
   return`<div class="res">
   ${resultHeaderHTML()}
   <section class="profile" style="--pc:${pcol}">
@@ -1237,29 +1253,13 @@ function resultsHTML(snap){
   <section aria-labelledby="careers-h">
     <h2 class="sec-h" id="careers-h" style="margin-top:34px">${tt('careersH')}</h2>
     <div class="snap">
-      <div class="snap-n"><b>${esc(n)}</b><span>${tt('matching',n)}</span></div>
       <div class="snap-r"><p class="snap-h">${tt('snapshot')}</p>
         ${known?`<p class="snap-line"><strong>${esc(tx(elabel))}</strong> · ${esc(tx(fieldLabel))}${glabels?` · ${esc(tx(glabels))}`:''}</p>`:''}
         <div class="pills">${cats.map(pill).join('')}</div></div>
     </div>
-    <div class="frow" role="group" aria-label="${tt('filterLabel')}">
-      <button type="button" class="fc" data-f="All" data-focus="f-All" aria-pressed="${state.filter==='All'}">${tt('all')} (${n})</button>
-      ${sectors.map(s=>`<button type="button" class="fc" data-f="${esc(s)}" data-focus="f-${esc(s)}" aria-pressed="${state.filter===s}">${esc(tx(sectorLabel(s)))} (${all.filter(j=>j.sector===s).length})</button>`).join('')}
-    </div>
-    <div class="jlist">${shown.map((j,i)=>{
-      const sc=Math.round(Number(j.score))||0;const isTop=i===0&&state.filter==='All';const mc=Array.isArray(j.matchedCategories)?j.matchedCategories:[];
-      return`<article class="career${isTop?' is-top':''}">
-        <button type="button" class="career-head" aria-expanded="false" aria-controls="jb-${i}" data-tog="jb-${i}">
-          <span class="career-main">${isTop?`<span class="top-tag">${tt('topMatch')}</span>`:''}<span class="career-t">${esc(j.title)}</span>
-            <span class="career-m">${esc(tx(sectorLabel(j.sector)))} · ${tt(fitKey(sc))}</span>
-            <span class="bar" aria-hidden="true"><span style="width:${Math.max(0,Math.min(100,sc))}%"></span></span></span>
-          <span class="career-score">${tt('pct',sc)}</span><span class="chv" aria-hidden="true"></span>
-        </button>
-        <div class="jb" id="jb-${i}" hidden>
-          <p>${esc(j.description)}</p>
-          ${mc.length?`<p class="jb-lbl">${tt('whyFits')}</p><div class="pills">${mc.map(pill).join('')}</div>`:''}
-        </div>
-      </article>`;}).join('')}</div>
+    <div class="jlist">${top.map((j,i)=>careerHTML(j,i,pill)).join('')}</div>
+    ${more.length?`<div class="more-row"><button type="button" class="btn btn-ghost btn-sm" id="more-btn" aria-expanded="${state.moreOpen}" aria-controls="more-list">${state.moreOpen?tt('moreHide'):tt('moreShow',more.length)}</button></div>
+    <div class="jlist" id="more-list"${state.moreOpen?'':' hidden'}>${more.map((j,k)=>careerHTML(j,k+5,pill)).join('')}</div>`:''}
   </section>
 
   <div class="sec">${analysisBottomHTML(an)}</div>
@@ -1852,12 +1852,13 @@ function render(){
   else if(state.loading){html=loadingHTML();}
   else if(state.step===0)html=locationHTML();
   else if(state.step===1)html=singleHTML('edu','edu',EDU,'edu',state.edu);
-  else if(state.step===2)html=singleHTML('field','field',FIELDS,'field',state.field);
-  else if(state.step===3)html=singleHTML('satisfaction','satisfaction',SATISFACTION,'sat',state.satisfaction);
-  else if(state.step===4)html=multiHTML('goals','goals',GOALS,'goal',state.goals);
-  else if(state.step===5)html=skillsHTML();
-  else if(state.step===6)html=multiHTML('values','values',VALUES,'val',state.values,t('lastQ'));
-  else if(state.step===7)html=workRiskHTML();
+  else if(state.step===2)html=singleHTML('timeline','timeline',TIMELINE,'tl',state.timeline);
+  else if(state.step===3)html=singleHTML('field','field',FIELDS,'field',state.field);
+  else if(state.step===4)html=singleHTML('satisfaction','satisfaction',SATISFACTION,'sat',state.satisfaction);
+  else if(state.step===5)html=multiHTML('goals',goalItems(),'goal',state.goals);
+  else if(state.step===6)html=skillsHTML();
+  else if(state.step===7)html=multiHTML('values',opts('values',VALUES),'val',state.values,t('lastQ'));
+  else if(state.step===8)html=workRiskHTML();
   else if(state.step===FREE_STEP)html=freeTextHTML();
   else html=resultsHTML(resultSnap());
   a.innerHTML=html.replace(/—/g,' - ');
@@ -1879,15 +1880,16 @@ function bind(){
   const s=document.getElementById('start-btn');if(s)s.addEventListener('click',startQuiz);
   document.querySelectorAll('[data-loc]').forEach(el=>el.addEventListener('click',()=>{state.location=el.dataset.loc;render();if(state.location==='other'){const sel=document.getElementById('loc-other-select');if(sel)sel.focus();}}));
   const sel=document.getElementById('loc-other-select');if(sel)sel.addEventListener('change',()=>{state.location='other';state.country=sel.value||null;render();});
-  document.querySelectorAll('[data-edu]').forEach(el=>el.addEventListener('click',()=>{state.edu=el.dataset.edu;render();}));
+  document.querySelectorAll('[data-edu]').forEach(el=>el.addEventListener('click',()=>{setEdu(el.dataset.edu);render();}));
+  document.querySelectorAll('[data-tl]').forEach(el=>el.addEventListener('click',()=>{state.timeline=el.dataset.tl;render();}));
   document.querySelectorAll('[data-field]').forEach(el=>el.addEventListener('click',()=>{state.field=el.dataset.field;render();}));
   document.querySelectorAll('[data-sat]').forEach(el=>el.addEventListener('click',()=>{state.satisfaction=el.dataset.sat;render();}));
-  document.querySelectorAll('[data-goal]').forEach(el=>el.addEventListener('click',()=>{const id=el.dataset.goal;state.goals.has(id)?state.goals.delete(id):state.goals.add(id);render();}));
-  document.querySelectorAll('[data-cat]').forEach(el=>el.addEventListener('click',()=>{const id=el.dataset.cat;state.cats.has(id)?state.cats.delete(id):state.cats.add(id);render();}));
-  document.querySelectorAll('[data-val]').forEach(el=>el.addEventListener('click',()=>{const id=el.dataset.val;state.values.has(id)?state.values.delete(id):state.values.add(id);render();}));
+  document.querySelectorAll('[data-goal]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.goals,el.dataset.goal,'goals');render();}));
+  document.querySelectorAll('[data-cat]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.cats,el.dataset.cat,'cats');render();}));
+  document.querySelectorAll('[data-val]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.values,el.dataset.val,'values');render();}));
   document.querySelectorAll('[data-ws]').forEach(el=>el.addEventListener('click',()=>{state.workstyle=el.dataset.ws;render();}));
   document.querySelectorAll('[data-rk]').forEach(el=>el.addEventListener('click',()=>{state.risk=el.dataset.rk;render();}));
-  document.querySelectorAll('[data-f]').forEach(el=>el.addEventListener('click',()=>{state.filter=el.dataset.f;render();}));
+  const mb=document.getElementById('more-btn');if(mb)mb.addEventListener('click',()=>{state.moreOpen=!state.moreOpen;render();const x=document.getElementById('more-btn');if(x)x.focus({preventScroll:true});});
   document.querySelectorAll('[data-tog]').forEach(el=>el.addEventListener('click',()=>{const p=document.getElementById(el.dataset.tog);if(!p)return;const open=p.hidden;p.hidden=!open;el.setAttribute('aria-expanded',String(open));}));
   const ta=document.getElementById('free-text');
   if(ta){ta.value=state.freeText;ta.addEventListener('input',()=>{state.freeText=ta.value;const c=document.getElementById('free-count');if(c)c.textContent=`${ta.value.length} / 600`;});}
@@ -1909,32 +1911,36 @@ function bind(){
 function stepItems(step){
   if(step===0)return LOCS;
   if(step===1)return opts('edu',EDU);
-  if(step===2)return opts('field',FIELDS);
-  if(step===3)return opts('satisfaction',SATISFACTION);
-  if(step===4)return opts('goals',GOALS);
-  if(step===5)return CATS;
-  if(step===6)return opts('values',VALUES);
+  if(step===2)return opts('timeline',TIMELINE);
+  if(step===3)return opts('field',FIELDS);
+  if(step===4)return opts('satisfaction',SATISFACTION);
+  if(step===5)return goalItems();
+  if(step===6)return CATS;
+  if(step===7)return opts('values',VALUES);
   return null;
 }
 document.addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(!state.view&&state.step<0){if(e.key==='Escape'&&intro.i<intro.path.length-1)introSkip();return;}
-  if(state.view||state.loading||state.step>7)return;
+  if(state.view||state.loading||state.step>8)return;
   if(e.target&&e.target.closest&&e.target.closest('input,select,textarea'))return;
   const items=stepItems(state.step);
   const idx=e.key.length===1?KEYS.toLowerCase().indexOf(e.key.toLowerCase()):-1;
   if(items&&idx>=0&&idx<items.length){
     const id=items[idx].id;
     if(state.step===0)state.location=id;
-    else if(state.step===1)state.edu=id;
-    else if(state.step===2)state.field=id;
-    else if(state.step===3)state.satisfaction=id;
-    else{const set=state.step===4?state.goals:state.step===5?state.cats:state.values;set.has(id)?set.delete(id):set.add(id);}
+    else if(state.step===1)setEdu(id);
+    else if(state.step===2)state.timeline=id;
+    else if(state.step===3)state.field=id;
+    else if(state.step===4)state.satisfaction=id;
+    else if(state.step===5)toggleCapped(state.goals,id,'goals');
+    else if(state.step===6)toggleCapped(state.cats,id,'cats');
+    else toggleCapped(state.values,id,'values');
     render();return;
   }
   if(e.key!=='Enter'||(e.target&&e.target.closest&&e.target.closest('button,a')))return;
-  const ok=[locationReady(),state.edu,state.field,state.satisfaction,state.goals.size>0,state.cats.size>0,state.values.size>0,state.workstyle&&state.risk][state.step];
-  if(ok){state.dir=1;state.step=state.step===7?FREE_STEP:state.step+1;render();}
+  const ok=[locationReady(),state.edu,state.timeline,state.field,state.satisfaction,state.goals.size>0,state.cats.size>0,state.values.size>0,state.workstyle&&state.risk][state.step];
+  if(ok){state.dir=1;state.step=state.step===8?FREE_STEP:state.step+1;render();}
 });
 
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
@@ -1943,7 +1949,7 @@ const initialToken=new URLSearchParams(location.search).get('r');
 if(initialToken)openResult(initialToken);
 else render();
 // Labels and countries in the current language; re-render a question screen once they arrive.
-loadContent().then(()=>{if(content&&!state.view&&!state.loading&&state.step>=0&&state.step<=7)render();});
+loadContent().then(()=>{if(content&&!state.view&&!state.loading&&state.step>=0&&state.step<=8)render();});
 </script>
 </body>
 </html>
