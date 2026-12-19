@@ -9,7 +9,7 @@ const SECTION_MAX = 2000;
 const section = z.string().trim().min(1).max(SECTION_MAX);
 
 /** Mirrors AnalysisSections exactly; unknown keys are dropped, anything missing or runaway throws. */
-const sectionsSchema = z.object({
+export const sectionsSchema = z.object({
   opening: section,
   strengths: section,
   careerFit: section,

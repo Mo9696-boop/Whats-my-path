@@ -90,7 +90,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
     result = await ai.generate(input);
   } catch (e) {
     // provider messages are fixed strings ('gemini: http 429', 'gemini: timeout', ...): never the key or response text
-    console.error('[analysis.ai] failed:', e instanceof Error && /^gemini: [\w .-]{1,60}$/.test(e.message) ? e.message : 'error');
+    console.error('[analysis.ai] failed:', e instanceof Error && /^\w+: [\w .-]{1,60}$/.test(e.message) ? e.message : 'error');
     await logUsage(deps, { submission_id: row.id, model: ai.model, input_tokens: 0, output_tokens: 0, ok: false });
     return template();
   }
@@ -100,7 +100,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
   try {
     await logUsage(deps, {
       submission_id: row.id,
-      model: ai.model,
+      model: result.model ?? ai.model,
       input_tokens: result.inputTokens,
       output_tokens: result.outputTokens,
       ok: true,

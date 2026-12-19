@@ -78,6 +78,9 @@ if (url) {
         AI_ENABLED: '',
         RATE_LIMIT_SALT: 'test',
         DEV: '',
+        AI_FALLBACK_PROVIDER: '',
+        AI_FALLBACK_API_KEY: '',
+        AI_FALLBACK_MODEL: '',
       }),
     cleanupRateLimits: async (keys) => {
       if (keys.length) await admin.from('rate_limits').delete().in('key_hash', keys);
