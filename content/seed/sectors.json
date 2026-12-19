@@ -2,7 +2,8 @@
   {
     "id": "Academia",
     "label": {
-      "en": "Academia"
+      "en": "Academia",
+      "fr": "Monde académique"
     },
     "colors": {
       "bg": "#378ADD",
@@ -13,7 +14,8 @@
   {
     "id": "Industry",
     "label": {
-      "en": "Industry"
+      "en": "Industry",
+      "fr": "Industrie"
     },
     "colors": {
       "bg": "#1D9E75",
@@ -24,7 +26,8 @@
   {
     "id": "Pharma / CRO",
     "label": {
-      "en": "Pharma / CRO"
+      "en": "Pharma / CRO",
+      "fr": "Pharma / CRO"
     },
     "colors": {
       "bg": "#7F77DD",
@@ -35,7 +38,8 @@
   {
     "id": "Consulting",
     "label": {
-      "en": "Consulting"
+      "en": "Consulting",
+      "fr": "Conseil"
     },
     "colors": {
       "bg": "#BA7517",
@@ -46,7 +50,8 @@
   {
     "id": "Policy & Gov.",
     "label": {
-      "en": "Policy & Gov."
+      "en": "Policy & Gov.",
+      "fr": "Politiques publiques et administration"
     },
     "colors": {
       "bg": "#D85A30",
@@ -57,7 +62,8 @@
   {
     "id": "Communication",
     "label": {
-      "en": "Communication"
+      "en": "Communication",
+      "fr": "Communication"
     },
     "colors": {
       "bg": "#D4537E",
@@ -68,7 +74,8 @@
   {
     "id": "Finance & VC",
     "label": {
-      "en": "Finance & VC"
+      "en": "Finance & VC",
+      "fr": "Finance et capital-risque"
     },
     "colors": {
       "bg": "#639922",
@@ -79,7 +86,8 @@
   {
     "id": "Operations",
     "label": {
-      "en": "Operations"
+      "en": "Operations",
+      "fr": "Opérations"
     },
     "colors": {
       "bg": "#888780",

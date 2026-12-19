@@ -3,46 +3,56 @@
     {
       "id": "ms",
       "label": {
-        "en": "Master's student"
+        "en": "Master's student",
+        "fr": "En master"
       },
       "desc": {
-        "en": "In the thick of it right now"
+        "en": "In the thick of it right now",
+        "fr": "En plein dedans, en ce moment"
       }
     },
     {
       "id": "mg",
       "label": {
-        "en": "Master's graduate"
+        "en": "Master's graduate",
+        "fr": "Titulaire d'un master"
       },
       "desc": {
-        "en": "Done - ready to figure out what's next"
+        "en": "Done - ready to figure out what's next",
+        "fr": "C'est fait : prêt à réfléchir à la suite"
       }
     },
     {
       "id": "ps",
       "label": {
-        "en": "PhD student"
+        "en": "PhD student",
+        "fr": "En doctorat"
       },
       "desc": {
-        "en": "Deep in the work, eyes on the horizon"
+        "en": "Deep in the work, eyes on the horizon",
+        "fr": "Plongé dans le travail, le regard tourné vers l'horizon"
       }
     },
     {
       "id": "pg",
       "label": {
-        "en": "PhD graduate"
+        "en": "PhD graduate",
+        "fr": "Titulaire d'un doctorat"
       },
       "desc": {
-        "en": "Just landed, or about to"
+        "en": "Just landed, or about to",
+        "fr": "Thèse tout juste soutenue, ou sur le point de l'être"
       }
     },
     {
       "id": "pd",
       "label": {
-        "en": "Postdoctoral researcher"
+        "en": "Postdoctoral researcher",
+        "fr": "Post-doctorat"
       },
       "desc": {
-        "en": "Exploring what life after the bench looks like"
+        "en": "Exploring what life after the bench looks like",
+        "fr": "Vous explorez à quoi ressemble la vie après la paillasse"
       }
     }
   ],
@@ -50,82 +60,100 @@
     {
       "id": "life_sci",
       "label": {
-        "en": "Life Sciences & Biology"
+        "en": "Life Sciences & Biology",
+        "fr": "Sciences de la vie et biologie"
       },
       "desc": {
-        "en": "Molecular biology, biochemistry, cell biology, genetics, microbiology"
+        "en": "Molecular biology, biochemistry, cell biology, genetics, microbiology",
+        "fr": "Biologie moléculaire, biochimie, biologie cellulaire, génétique, microbiologie"
       }
     },
     {
       "id": "medicine",
       "label": {
-        "en": "Medicine & Clinical Research"
+        "en": "Medicine & Clinical Research",
+        "fr": "Médecine et recherche clinique"
       },
       "desc": {
-        "en": "Clinical research, pharmacology, medical sciences, public health"
+        "en": "Clinical research, pharmacology, medical sciences, public health",
+        "fr": "Recherche clinique, pharmacologie, sciences médicales, santé publique"
       }
     },
     {
       "id": "chemistry",
       "label": {
-        "en": "Chemistry & Materials"
+        "en": "Chemistry & Materials",
+        "fr": "Chimie et matériaux"
       },
       "desc": {
-        "en": "Organic, inorganic, physical chemistry, materials science"
+        "en": "Organic, inorganic, physical chemistry, materials science",
+        "fr": "Chimie organique, inorganique, physique, science des matériaux"
       }
     },
     {
       "id": "physics",
       "label": {
-        "en": "Physics & Engineering"
+        "en": "Physics & Engineering",
+        "fr": "Physique et ingénierie"
       },
       "desc": {
-        "en": "Physics, mechanical, electrical, or biomedical engineering"
+        "en": "Physics, mechanical, electrical, or biomedical engineering",
+        "fr": "Physique, ingénierie mécanique, électrique ou biomédicale"
       }
     },
     {
       "id": "cs_data",
       "label": {
-        "en": "Computer Science & Data"
+        "en": "Computer Science & Data",
+        "fr": "Informatique et données"
       },
       "desc": {
-        "en": "Computer science, bioinformatics, data science, AI"
+        "en": "Computer science, bioinformatics, data science, AI",
+        "fr": "Informatique, bio-informatique, science des données, IA"
       }
     },
     {
       "id": "env_sci",
       "label": {
-        "en": "Environmental Sciences"
+        "en": "Environmental Sciences",
+        "fr": "Sciences de l'environnement"
       },
       "desc": {
-        "en": "Ecology, environmental science, earth sciences, sustainability"
+        "en": "Ecology, environmental science, earth sciences, sustainability",
+        "fr": "Écologie, sciences de l'environnement, sciences de la Terre, développement durable"
       }
     },
     {
       "id": "social",
       "label": {
-        "en": "Social Sciences & Humanities"
+        "en": "Social Sciences & Humanities",
+        "fr": "Sciences humaines et sociales"
       },
       "desc": {
-        "en": "Psychology, economics, sociology, public health policy"
+        "en": "Psychology, economics, sociology, public health policy",
+        "fr": "Psychologie, économie, sociologie, politiques de santé publique"
       }
     },
     {
       "id": "math",
       "label": {
-        "en": "Mathematics & Statistics"
+        "en": "Mathematics & Statistics",
+        "fr": "Mathématiques et statistiques"
       },
       "desc": {
-        "en": "Mathematics, statistics, applied mathematics"
+        "en": "Mathematics, statistics, applied mathematics",
+        "fr": "Mathématiques, statistiques, mathématiques appliquées"
       }
     },
     {
       "id": "other",
       "label": {
-        "en": "Other / Interdisciplinary"
+        "en": "Other / Interdisciplinary",
+        "fr": "Autre / Interdisciplinaire"
       },
       "desc": {
-        "en": "Interdisciplinary or a field not listed above"
+        "en": "Interdisciplinary or a field not listed above",
+        "fr": "Domaine interdisciplinaire ou non listé ci-dessus"
       }
     }
   ],
@@ -133,46 +161,56 @@
     {
       "id": "excited",
       "label": {
-        "en": "Excited and genuinely curious"
+        "en": "Excited and genuinely curious",
+        "fr": "Enthousiaste, avec une vraie curiosité"
       },
       "desc": {
-        "en": "I want to explore the full picture of where I could go"
+        "en": "I want to explore the full picture of where I could go",
+        "fr": "Je veux explorer toutes les directions possibles"
       }
     },
     {
       "id": "comfortable",
       "label": {
-        "en": "Comfortable, but wondering"
+        "en": "Comfortable, but wondering",
+        "fr": "À l'aise, mais je me pose des questions"
       },
       "desc": {
-        "en": "Things are fine, but am I missing something better?"
+        "en": "Things are fine, but am I missing something better?",
+        "fr": "Tout va bien, mais est-ce que je passe à côté de mieux ?"
       }
     },
     {
       "id": "change",
       "label": {
-        "en": "Ready for a real change"
+        "en": "Ready for a real change",
+        "fr": "Envie d'un vrai changement"
       },
       "desc": {
-        "en": "I know I need a new direction - I just need to find it"
+        "en": "I know I need a new direction - I just need to find it",
+        "fr": "Je sais qu'il me faut une nouvelle direction, il me reste à la trouver"
       }
     },
     {
       "id": "uncertain",
       "label": {
-        "en": "Uncertain and searching"
+        "en": "Uncertain and searching",
+        "fr": "Dans l'incertitude, en recherche"
       },
       "desc": {
-        "en": "I genuinely don't know where I'm headed right now"
+        "en": "I genuinely don't know where I'm headed right now",
+        "fr": "Je ne sais vraiment pas où je vais en ce moment"
       }
     },
     {
       "id": "clear",
       "label": {
-        "en": "I have a sense of where I want to go"
+        "en": "I have a sense of where I want to go",
+        "fr": "J'ai une idée de là où je veux aller"
       },
       "desc": {
-        "en": "I just need validation and a concrete roadmap"
+        "en": "I just need validation and a concrete roadmap",
+        "fr": "J'ai juste besoin d'être conforté et d'une feuille de route concrète"
       }
     }
   ],
@@ -180,91 +218,111 @@
     {
       "id": "academia",
       "label": {
-        "en": "Stay in academia"
+        "en": "Stay in academia",
+        "fr": "Rester dans le monde académique"
       },
       "desc": {
-        "en": "Research or teaching at universities and research institutes"
+        "en": "Research or teaching at universities and research institutes",
+        "fr": "Recherche ou enseignement dans les universités et les instituts de recherche"
       }
     },
     {
       "id": "phd",
       "label": {
-        "en": "Pursue a PhD"
+        "en": "Pursue a PhD",
+        "fr": "Faire un doctorat"
       },
       "desc": {
-        "en": "I want to go deeper scientifically before deciding"
+        "en": "I want to go deeper scientifically before deciding",
+        "fr": "Je veux d'abord approfondir mes connaissances scientifiques avant de décider"
       }
     },
     {
       "id": "postdoc",
       "label": {
-        "en": "Do a PostDoc"
+        "en": "Do a PostDoc",
+        "fr": "Faire un post-doctorat"
       },
       "desc": {
-        "en": "More research experience before committing to a direction"
+        "en": "More research experience before committing to a direction",
+        "fr": "Acquérir plus d'expérience de recherche avant de m'engager dans une direction"
       }
     },
     {
       "id": "rd",
       "label": {
-        "en": "Move to industry R&D"
+        "en": "Move to industry R&D",
+        "fr": "Rejoindre la R&D en entreprise"
       },
       "desc": {
-        "en": "Applied science in biotech, pharma, or deep tech"
+        "en": "Applied science in biotech, pharma, or deep tech",
+        "fr": "Science appliquée en biotechnologies, pharmacie ou deeptech"
       }
     },
     {
       "id": "industry",
       "label": {
-        "en": "Industry, beyond R&D"
+        "en": "Industry, beyond R&D",
+        "fr": "L'entreprise, au-delà de la R&D"
       },
       "desc": {
-        "en": "Business, strategy, operations, or commercial roles"
+        "en": "Business, strategy, operations, or commercial roles",
+        "fr": "Métiers du business, de la stratégie, des opérations ou du commercial"
       }
     },
     {
       "id": "scicomm",
       "label": {
-        "en": "Science communication"
+        "en": "Science communication",
+        "fr": "Communication scientifique"
       },
       "desc": {
-        "en": "Making science meaningful to people outside the lab"
+        "en": "Making science meaningful to people outside the lab",
+        "fr": "Rendre la science parlante pour celles et ceux qui sont hors du laboratoire"
       }
     },
     {
       "id": "consulting",
       "label": {
-        "en": "Consulting & strategy"
+        "en": "Consulting & strategy",
+        "fr": "Conseil et stratégie"
       },
       "desc": {
-        "en": "Smart advice across complex, changing problems"
+        "en": "Smart advice across complex, changing problems",
+        "fr": "Des conseils avisés face à des problèmes complexes et changeants"
       }
     },
     {
       "id": "policy",
       "label": {
-        "en": "Science policy & government"
+        "en": "Science policy & government",
+        "fr": "Politique scientifique et action publique"
       },
       "desc": {
-        "en": "Turning scientific evidence into decisions that matter"
+        "en": "Turning scientific evidence into decisions that matter",
+        "fr": "Transformer les preuves scientifiques en décisions qui comptent"
       }
     },
     {
       "id": "startup",
       "label": {
-        "en": "Entrepreneurship"
+        "en": "Entrepreneurship",
+        "fr": "Entrepreneuriat"
       },
       "desc": {
-        "en": "Build something from scratch"
+        "en": "Build something from scratch",
+        "fr": "Construire quelque chose à partir de zéro"
       }
     },
     {
       "id": "open",
       "label": {
-        "en": "Genuinely open"
+        "en": "Genuinely open",
+        "fr": "Sans a priori"
       },
       "desc": {
-        "en": "Show me everything - I'll figure it out from there"
+        "en": "Show me everything - I'll figure it out from there",
+        "fr": "Montrez-moi tout, je me ferai une idée ensuite"
       }
     }
   ],
@@ -272,73 +330,89 @@
     {
       "id": "intellectual",
       "label": {
-        "en": "Intellectual freedom"
+        "en": "Intellectual freedom",
+        "fr": "Liberté intellectuelle"
       },
       "desc": {
-        "en": "Curiosity-driven work, autonomous thinking, depth"
+        "en": "Curiosity-driven work, autonomous thinking, depth",
+        "fr": "Un travail guidé par la curiosité, une pensée autonome, de la profondeur"
       }
     },
     {
       "id": "impact",
       "label": {
-        "en": "Real-world impact"
+        "en": "Real-world impact",
+        "fr": "Impact concret"
       },
       "desc": {
-        "en": "Knowing my work changes outcomes for real people"
+        "en": "Knowing my work changes outcomes for real people",
+        "fr": "Savoir que mon travail change la vie de vraies personnes"
       }
     },
     {
       "id": "financial",
       "label": {
-        "en": "Financial reward"
+        "en": "Financial reward",
+        "fr": "Rémunération"
       },
       "desc": {
-        "en": "Strong compensation and clear career progression"
+        "en": "Strong compensation and clear career progression",
+        "fr": "Un bon salaire et une progression de carrière claire"
       }
     },
     {
       "id": "teaching",
       "label": {
-        "en": "Teaching & mentoring others"
+        "en": "Teaching & mentoring others",
+        "fr": "Enseigner et accompagner"
       },
       "desc": {
-        "en": "Developing people is intrinsically rewarding to me"
+        "en": "Developing people is intrinsically rewarding to me",
+        "fr": "Faire grandir les autres est une vraie source de satisfaction pour moi"
       }
     },
     {
       "id": "building",
       "label": {
-        "en": "Building & creating"
+        "en": "Building & creating",
+        "fr": "Construire et créer"
       },
       "desc": {
-        "en": "Making things that didn't exist before"
+        "en": "Making things that didn't exist before",
+        "fr": "Réaliser des choses qui n'existaient pas auparavant"
       }
     },
     {
       "id": "reputation",
       "label": {
-        "en": "Scientific recognition"
+        "en": "Scientific recognition",
+        "fr": "Reconnaissance scientifique"
       },
       "desc": {
-        "en": "Peer credibility, publications, professional esteem"
+        "en": "Peer credibility, publications, professional esteem",
+        "fr": "Crédibilité auprès des pairs, publications, estime professionnelle"
       }
     },
     {
       "id": "stability",
       "label": {
-        "en": "Stability & clear structure"
+        "en": "Stability & clear structure",
+        "fr": "Stabilité et cadre clair"
       },
       "desc": {
-        "en": "Predictable progression and a secure environment"
+        "en": "Predictable progression and a secure environment",
+        "fr": "Une progression prévisible et un environnement sûr"
       }
     },
     {
       "id": "balance",
       "label": {
-        "en": "Work-life balance"
+        "en": "Work-life balance",
+        "fr": "Équilibre vie professionnelle / vie personnelle"
       },
       "desc": {
-        "en": "Sustainable pace, flexibility, personal time protected"
+        "en": "Sustainable pace, flexibility, personal time protected",
+        "fr": "Un rythme soutenable, de la flexibilité, du temps personnel préservé"
       }
     }
   ],
@@ -346,46 +420,56 @@
     {
       "id": "independent",
       "label": {
-        "en": "Independently"
+        "en": "Independently",
+        "fr": "De façon autonome"
       },
       "desc": {
-        "en": "Deep focus, minimal interruption - I do my best work alone"
+        "en": "Deep focus, minimal interruption - I do my best work alone",
+        "fr": "Concentration profonde, peu d'interruptions : je travaille mieux en autonomie"
       }
     },
     {
       "id": "small_team",
       "label": {
-        "en": "In a small, close-knit team"
+        "en": "In a small, close-knit team",
+        "fr": "Dans une petite équipe soudée"
       },
       "desc": {
-        "en": "Tight collaboration, shared ownership of outcomes"
+        "en": "Tight collaboration, shared ownership of outcomes",
+        "fr": "Une collaboration étroite, des résultats portés ensemble"
       }
     },
     {
       "id": "stakeholders",
       "label": {
-        "en": "With lots of external interaction"
+        "en": "With lots of external interaction",
+        "fr": "Avec beaucoup d'interactions extérieures"
       },
       "desc": {
-        "en": "Clients, partners, stakeholders - I enjoy that complexity"
+        "en": "Clients, partners, stakeholders - I enjoy that complexity",
+        "fr": "Clients, partenaires, parties prenantes : cette complexité me plaît"
       }
     },
     {
       "id": "leading",
       "label": {
-        "en": "Leading and coordinating"
+        "en": "Leading and coordinating",
+        "fr": "En dirigeant et en coordonnant"
       },
       "desc": {
-        "en": "I want to orchestrate people and resources"
+        "en": "I want to orchestrate people and resources",
+        "fr": "Je veux orchestrer les personnes et les ressources"
       }
     },
     {
       "id": "flexible",
       "label": {
-        "en": "Flexibly - whatever it takes"
+        "en": "Flexibly - whatever it takes",
+        "fr": "De façon flexible, selon les besoins"
       },
       "desc": {
-        "en": "I adapt to whatever the role or phase requires"
+        "en": "I adapt to whatever the role or phase requires",
+        "fr": "Je m'adapte à ce que le poste ou la phase exige"
       }
     }
   ],
@@ -393,37 +477,45 @@
     {
       "id": "stable",
       "label": {
-        "en": "Clear paths, proven trajectories"
+        "en": "Clear paths, proven trajectories",
+        "fr": "Des parcours clairs, des trajectoires éprouvées"
       },
       "desc": {
-        "en": "I prefer knowing what's coming with a roadmap in hand"
+        "en": "I prefer knowing what's coming with a roadmap in hand",
+        "fr": "Je préfère savoir ce qui m'attend, avec une feuille de route en main"
       }
     },
     {
       "id": "moderate",
       "label": {
-        "en": "Moderate uncertainty is fine"
+        "en": "Moderate uncertainty is fine",
+        "fr": "Un peu d'incertitude ne me dérange pas"
       },
       "desc": {
-        "en": "I can handle ambiguity when the direction feels right"
+        "en": "I can handle ambiguity when the direction feels right",
+        "fr": "Je gère l'ambiguïté quand la direction me semble juste"
       }
     },
     {
       "id": "ambiguity",
       "label": {
-        "en": "Ambiguity genuinely energizes me"
+        "en": "Ambiguity genuinely energizes me",
+        "fr": "L'ambiguïté me donne vraiment de l'énergie"
       },
       "desc": {
-        "en": "I make it up as I go - and I thrive doing that"
+        "en": "I make it up as I go - and I thrive doing that",
+        "fr": "J'improvise au fil de l'eau, et j'y excelle"
       }
     },
     {
       "id": "bigswings",
       "label": {
-        "en": "Big swings only"
+        "en": "Big swings only",
+        "fr": "Les grands paris, rien d'autre"
       },
       "desc": {
-        "en": "High risk, high reward - the only mode I find interesting"
+        "en": "High risk, high reward - the only mode I find interesting",
+        "fr": "Risque élevé, gain élevé : le seul mode qui m'intéresse"
       }
     }
   ]
