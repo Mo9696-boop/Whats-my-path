@@ -165,6 +165,8 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 
 /* loading */
 .loading{display:flex;flex-direction:column;align-items:center;text-align:center;padding:72px 0 40px}
+.load-vid{display:block;width:min(440px,88vw);aspect-ratio:720/326;border-radius:18px;background:#192124 url(/img/loading-poster.jpg) center/cover;object-fit:cover;margin-bottom:26px;box-shadow:0 18px 40px -22px rgba(27,30,38,.55)}
+.rm-loading .load-vid{margin:0 auto 18px;width:min(360px,80vw)}
 .spinner{width:52px;height:52px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--route);animation:spin .9s linear infinite;margin-bottom:26px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .load-title{font-family:var(--serif);font-size:26px;font-weight:560;letter-spacing:-.4px}
@@ -1046,8 +1048,11 @@ function fdotClick(){
 }
 
 // ── LOADING ──────────────────────────────────────────────
+const LOAD_VIDEO='<video class="load-vid" autoplay muted loop playsinline preload="auto" poster="/img/loading-poster.jpg" aria-hidden="true" tabindex="-1"><source src="/img/loading.webm" type="video/webm"><source src="/img/loading.mp4" type="video/mp4"></video>';
+// Reduced motion: the still final frame instead of the looping video.
+function loadVisual(){return matchMedia('(prefers-reduced-motion: reduce)').matches?'<div class="load-vid" aria-hidden="true"></div>':LOAD_VIDEO;}
 function loadingHTML(){return`<div class="loading" role="status">
-  <div class="spinner" aria-hidden="true"></div>
+  ${loadVisual()}
   <h1 class="load-title" id="qh" tabindex="-1">${tt('loadTitle')}</h1>
   <p class="load-msg" id="load-msg">${esc(t('loadMsgs')[0])}</p>
   <div class="load-bar" aria-hidden="true"><span id="load-bar"></span></div>
@@ -1060,7 +1065,7 @@ async function startLoading(){
   let i=0,pct=0;
   const mi=setInterval(()=>{const msgs=t('loadMsgs');i=Math.min(i+1,msgs.length-1);const el=document.getElementById('load-msg');if(el)el.textContent=msgs[i];},380);
   const bi=setInterval(()=>{pct=Math.min(pct+4,94);const el=document.getElementById('load-bar');if(el)el.style.width=pct+'%';},80);
-  const[saved]=await Promise.all([submitResult(),loadContent(),new Promise(r=>setTimeout(r,2400))]);
+  const[saved]=await Promise.all([submitResult(),loadContent(),new Promise(r=>setTimeout(r,5000))]);
   clearInterval(mi);clearInterval(bi);
   const el=document.getElementById('load-bar');if(el)el.style.width='100%';
   if(saved){
@@ -1350,7 +1355,7 @@ function roadmapHTML(type){
   if(roadmapState.status==='loading'){
     const steps=roadmapState.steps||[];
     return`<section class="rm-loading" role="status">
-      <div class="spinner" aria-hidden="true"></div>
+      ${loadVisual()}
       <h2 class="an-h">${tt('rmLoading')}</h2>
       <p class="rm-cur">${esc(roadmapState.currentLabel||t('rmInit'))}</p>
       <div class="rm-prog" aria-hidden="true"><span style="width:${roadmapState.prog||0}%"></span></div>
@@ -1370,7 +1375,10 @@ function roadmapHTML(type){
 // Re-renders only the roadmap block (the rest of the results keeps its state).
 function refreshRoadmap(){
   const box=document.getElementById('roadmap-box');if(!box)return;
+  // keep the looping video playing across progress updates instead of restarting it
+  const vid=box.querySelector('video.load-vid');
   box.innerHTML=roadmapHTML(shownSnap().profile).replace(/—/g,' - ');
+  const slot=box.querySelector('video.load-vid');if(vid&&slot)slot.replaceWith(vid);
   const rm=document.getElementById('roadmap-btn');if(rm)rm.addEventListener('click',()=>generateRoadmap());
   const rt=document.getElementById('roadmap-retry');if(rt)rt.addEventListener('click',()=>{roadmapState={status:null,content:'',error:null};refreshRoadmap();});
 }
