@@ -5,14 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs</title>
-<meta name="description" content="Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 8 questions, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.">
+<meta name="description" content="Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 9 questions et 1 facultative, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.">
 <meta property="og:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta property="og:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié quatre-vingts. Sept minutes pour savoir lesquels vous correspondent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://apres-these.pages.dev/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
 <meta name="twitter:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta name="twitter:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié quatre-vingts.">
 <link rel="canonical" href="https://apres-these.pages.dev/">
@@ -42,7 +47,7 @@ button{font-family:inherit}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;max-width:780px;width:100%;margin:0 auto}
 .brand{font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:-.2px;font-variation-settings:'opsz' 72;color:var(--ink);text-decoration:none}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
-.lang button{font:600 12px/1 var(--sans);letter-spacing:.04em;padding:0 13px;min-height:34px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button{font:600 13px/1 var(--sans);letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .lang button:focus-visible{outline-offset:-3px}
 main{flex:1;width:100%;max-width:780px;margin:0 auto;padding:0 24px 40px}
@@ -104,6 +109,7 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .skc{display:flex;align-items:flex-start;gap:12px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:14px;font:inherit;color:var(--ink);cursor:pointer;transition:border-color .15s,background-color .15s}
 .skc:hover{border-color:var(--ink2)}
 .skc[aria-pressed="true"]{border-color:var(--route);background:var(--route-soft)}
+.skc[aria-pressed="true"] .opt-key{background:var(--route);border-color:var(--route);color:#fff}
 .skc-icon{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center}
 .skc-icon svg{width:20px;height:20px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .skc-body{flex:1;min-width:0}
@@ -171,9 +177,9 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .notice{padding:14px 16px;border-radius:12px;font-size:14.5px;line-height:1.55;margin-bottom:18px}
 .notice.warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink)}
 .notice.info{background:#fff;border:1px solid var(--line);color:var(--ink2)}
-.linkbox{background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;margin-bottom:22px}
+.linkbox{background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;margin:30px 0 0}
 .linkbox-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.linkbox-lbl{font-weight:700;font-size:14px}
+.linkbox-lbl{font-weight:700;font-size:14px;margin-bottom:8px}
 .linkbox code{flex:1 1 220px;min-width:0;font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink2);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all}
 .linkbox p{font-size:13px;color:var(--ink2);margin-top:8px}
 .danger-btn{color:var(--danger)}
@@ -184,7 +190,11 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .tagline{font-size:17px;font-weight:600;color:var(--ink);margin-top:8px}
 .desc{color:var(--ink2);font-size:16px;line-height:1.7;margin-top:10px;max-width:64ch}
 .profile-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.share{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:26px}
+.share{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0}
+#share-box{margin-top:16px}
+.method-note{font-size:14.5px;margin-top:14px}
+.method-note a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:3px}
+.actions{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
 .share-card{background:var(--ink);color:#fff;border-radius:12px;padding:24px 24px 20px;border-top:6px solid var(--pc,var(--route))}
 .share-card .sc-k{font-size:12px;font-weight:600;color:rgba(255,255,255,.75);letter-spacing:.02em}
 .share-card .sc-n{color:#fff;font-family:var(--serif);font-size:30px;font-weight:560;letter-spacing:-.5px;margin-top:8px;line-height:1.15}
@@ -288,11 +298,11 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 footer{border-top:1px solid var(--line);background:rgba(246,248,243,.92)}
 .foot-in{max-width:780px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:center;font-size:13.5px;color:var(--ink2)}
 .foot-in strong{color:var(--ink)}
-.foot-in a{color:var(--route);font-weight:600;text-underline-offset:3px}
+.foot-in a{color:var(--route);font-weight:600;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
 .foot-in a.fname{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .foot-in a.fname:hover{text-decoration-color:var(--ink)}
 .li-cta{flex-basis:100%;display:flex;justify-content:center;margin-bottom:6px}
-.foot-in a.li-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-weight:600;font-size:14px;text-decoration:none;transition:border-color .15s,transform .15s}
+.foot-in a.li-btn{display:inline-flex;align-items:center;min-height:44px;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-weight:600;font-size:14px;text-decoration:none;transition:border-color .15s,transform .15s}
 .foot-in a.li-btn:hover{border-color:#0A66C2;transform:translateY(-1px)}
 .li-in{width:28px;height:28px;border-radius:50%;background:#0A66C2;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 14px/1 'DM Sans',sans-serif;letter-spacing:-.3px}
 @media (prefers-reduced-motion:reduce){.foot-in a.li-btn{transition:none}.foot-in a.li-btn:hover{transform:none}}
@@ -436,12 +446,12 @@ let LANG=initialLang();
 const UI={
 fr:{
   docTitle:"L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs",
-  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 9 questions, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.",
+  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 9 questions et 1 facultative, une analyse écrite de ce qui vous correspond vraiment, parmi quatre-vingts métiers que j'ai cartographiés.",
   langGroup:'Langue',skipToContent:'Aller au contenu',
   toolBy:'Un outil conçu par',liCta:'Une question\u00a0? Écrivez-moi sur LinkedIn',title:'docteur en oncologie',privacy:'Confidentialité',
   skipIntro:"Passer l'introduction",introNext:'Suite',introStart:'Commencer le diagnostic',
   introNote:'Gratuit · environ 7 minutes · sans inscription',
-  introStats:[['80','métiers cartographiés'],['9','questions'],['7 min','gratuit, sans compte']],
+  introStats:[['80','métiers cartographiés'],['9','questions et 1 facultative'],['7 min','gratuit, sans compte']],
   introBy:'Conçu par',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'Une question pour commencer',text:'Vous êtes en [[master]], en [[thèse]] ou en [[postdoc]]…',sub:'… et vous vous demandez ce qui vous attend hors du monde académique ?',choices:['En master','En thèse','Thèse soutenue','En postdoc','Autre']},
@@ -449,9 +459,9 @@ fr:{
     no1:{type:'s',id:'no1',text:"La plupart des chercheurs n'en connaissent que [[trois]]."},
     no2:{type:'s',id:'no2',text:"J'en ai cartographié [[quatre-vingts]]."},
     yes:{type:'s',id:'yes',text:'Très bien. Reste à vérifier que votre intuition [[tient la route]].'},
-    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 9 questions honnêtes. Vous recevrez une analyse écrite complète de ce qui vous correspond vraiment, et des pistes concrètes pour la suite.'}
+    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 9 questions honnêtes, plus 1 facultative. Vous recevrez une analyse écrite complète de ce qui vous correspond vraiment, et des pistes concrètes pour la suite.'}
   },
-  qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question 10 sur 10 (facultative)',
+  qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question facultative',
   back:'← Retour',next:'Continuer',lastQ:'Dernière question',
   kbSingle:l=>`Touches A à ${l} pour choisir, Entrée pour continuer`,
   kbMulti:l=>`Touches A à ${l} pour cocher ou décocher, Entrée pour continuer`,
@@ -474,15 +484,15 @@ fr:{
   freeEy:'Facultatif',freeTitle:'Décrivez votre recherche en deux lignes (facultatif)',
   freeSub:'Une courte description rend votre analyse plus personnelle. Vous pouvez passer cette étape.',
   freePh:"Par exemple : j'étudie la réponse des microbes du sol à la sécheresse, par des prélèvements sur le terrain et du séquençage.",
-  aiNotice:'Si vous écrivez quelque chose ici, le texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse. Google peut utiliser ce texte pour améliorer ses produits. Évitez les noms et les détails confidentiels.',
+  aiNotice:'Si vous écrivez quelque chose ici, le texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse, ou, en secours si Google ne répond pas, à Cloudflare (Workers AI). Google peut utiliser ce texte pour améliorer ses produits. Évitez les noms et les détails confidentiels.',
   skip:'Passer',build:'Construire ma carte des carrières',
   loadTitle:'Construction de votre carte des carrières…',
-  loadMsgs:['Analyse de vos 9 réponses…','Construction de votre profil de chercheur…','Recherche des métiers qui vous correspondent…','Ajout du contexte propre à votre domaine…','Rédaction de votre analyse personnelle…','Presque prêt…'],
+  loadMsgs:['Analyse de vos réponses…','Construction de votre profil de chercheur…','Recherche des métiers qui vous correspondent…','Ajout du contexte propre à votre domaine…','Rédaction de votre analyse personnelle…','Presque prêt…'],
   opening:'Ouverture de votre résultat…',missing:"Ce résultat n'existe plus",missingSub:'Il a peut-être été supprimé. Vous pouvez refaire le diagnostic.',
   loadError:'Impossible de charger ce résultat',loadErrorSub:'Vérifiez votre connexion et rechargez la page, ou commencez un nouveau diagnostic.',
   saveError:"Impossible d'enregistrer votre résultat : le voici quand même.",
   saveErrorEnglish:"Comme il a été calculé directement dans votre navigateur, il s'affiche en anglais, et il n'a pas de lien privé.",
-  langNote:l=>`Votre analyse écrite reste dans la langue où elle a été rédigée (${l==='en'?'anglais':'français'}).`,
+  langNote:l=>`Votre analyse écrite, vos prochaines actions et votre plan restent dans la langue où ils ont été rédigés (${l==='en'?'anglais':'français'}).`,
   privateLink:'Votre lien privé',copy:'Copier le lien',copied:'Copié !',copySelected:'Lien sélectionné : appuyez sur Ctrl+C',
   linkNote:'Toute personne qui a ce lien peut voir ce résultat.',
   del:'Supprimer mon résultat',deleting:'Suppression…',
@@ -495,16 +505,16 @@ fr:{
   aiFallback:"Une analyse personnelle n'est pas disponible pour le moment : voici votre analyse standard.",
   aiFail:'Impossible de rédiger votre analyse pour le moment. Veuillez réessayer plus tard.',
   aiBadge:'Analyse personnelle',
-  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Vos prochaines étapes concrètes',
+  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',method:'Méthode et auteur',linkBoxH:'Votre résultat',
   snapshot:'Votre profil en bref',
   careersH:'Vos 5 pistes les plus solides',whyFits:'Pourquoi ce métier vous correspond',
   moreShow:n=>`${n} autre${n>1?'s':''} piste${n>1?'s':''} à explorer`,moreHide:'Masquer les autres pistes',
   lvTop:'Très bon choix',lvGood:'Bon choix',lvExplore:'À explorer',
-  rmKicker:"Gratuit · plan d'action",rmTitle:'Votre stratégie sur 90 jours pour décrocher une offre',
-  rmSub:n=>`Un plan concret construit à partir de votre profil « ${n} » : des blocs de travail quotidiens, des indicateurs, des modèles de messages et des règles pour corriger le tir.`,
+  rmKicker:"Gratuit · plan d'action",rmTitle:'Votre plan sur 90 jours, à votre rythme',
+  rmSub:n=>`Un plan concret construit à partir de votre profil « ${n} » et de votre échéance : un rythme que vous pouvez tenir, des étapes semaine par semaine, des modèles de messages et des repères pour corriger le tir.`,
   rmPillars:["Recherche d'emploi",'CV','Réseau','Entretiens','Suivi',"État d'esprit"],
-  rmBtn:'Construire ma stratégie sur 90 jours',rmLoading:'Je prépare votre plan à partir de vos réponses',rmInit:'Je relis vos réponses…',rmDoneLbl:'Terminé !',
-  rmBadge:'Votre stratégie sur 90 jours',rmErr:'Un problème est survenu.',rmRetry:'Réessayer',yourField:'votre domaine',
+  rmBtn:'Construire mon plan sur 90 jours',rmLoading:'Je prépare votre plan à partir de vos réponses',rmInit:'Je relis vos réponses…',rmDoneLbl:'Terminé !',
+  rmBadge:'Votre plan sur 90 jours',rmErr:'Un problème est survenu.',rmRetry:'Réessayer',yourField:'votre domaine',
   rmStages:n=>[['Je relis vos réponses…','Réponses relues'],['Je choisis le rythme qui correspond à votre échéance…','Rythme choisi'],[`J'assemble les étapes pour le profil « ${n} »…`,'Plan prêt ✓']],
   emailH:'Restons en contact',emailP:"De temps en temps, des nouvelles de L'Après-Thèse : nouveaux métiers, ressources et outils pour les chercheurs.",
   emailPh:'vous@exemple.fr',emailLbl:'Adresse e-mail',subscribe:"M'inscrire",honeypot:'Site web',
@@ -521,12 +531,12 @@ fr:{
 },
 en:{
   docTitle:"L'Après-Thèse · Free career assessment for researchers",
-  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 9 questions and a written analysis of where you actually fit, among 80 careers I mapped.",
+  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 9 questions plus 1 optional, and a written analysis of where you actually fit, among 80 careers I mapped.",
   langGroup:'Language',skipToContent:'Skip to content',
   toolBy:'A tool by',liCta:'A question? Message me on LinkedIn',title:'PhD in oncology',privacy:'Privacy',
   skipIntro:'Skip intro',introNext:'Next',introStart:'Start the assessment',
   introNote:'Free · about 7 minutes · no sign-up',
-  introStats:[['80','careers mapped'],['9','questions'],['7 min','free, no account']],
+  introStats:[['80','careers mapped'],['9','questions plus 1 optional'],['7 min','free, no account']],
   introBy:'Designed by',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'One question to start',text:"You're doing a [[Master's]], a [[PhD]] or a [[postdoc]]…",sub:"… and you're wondering what lies beyond academia?",choices:["Master's",'PhD student','PhD completed','Postdoc','Other']},
@@ -534,9 +544,9 @@ en:{
     no1:{type:'s',id:'no1',text:'Most researchers only know [[three]].'},
     no2:{type:'s',id:'no2',text:'I mapped [[80]].'},
     yes:{type:'s',id:'yes',text:'Good. Time to check whether your instinct [[holds up]].'},
-    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'This tool is [[made for you]].',sub:'Answer 9 honest questions. Get a full written analysis of where you actually fit, and concrete next steps.'}
+    end:{type:'end',id:'end',eyebrow:"L'Après-Thèse",text:'This tool is [[made for you]].',sub:'Answer 9 honest questions, plus 1 optional. Get a full written analysis of where you actually fit, and concrete next steps.'}
   },
-  qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Question 10 of 10 (optional)',
+  qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Optional question',
   back:'← Back',next:'Continue',lastQ:'Last question',
   kbSingle:l=>`Press A to ${l} to select, Enter to continue`,
   kbMulti:l=>`Press A to ${l} to toggle, Enter to continue`,
@@ -559,14 +569,14 @@ en:{
   freeEy:'Optional',freeTitle:'Describe your research in two lines (optional)',
   freeSub:'A short description makes your analysis more personal. You can skip this step.',
   freePh:'For example: I study how soil microbes respond to drought, using field sampling and sequencing.',
-  aiNotice:'If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis. Google may use this text to improve its products. Leave out names and confidential details.',
+  aiNotice:'If you write something here, it is saved with your result and may be sent to Google (Gemini) to write your personal analysis, or, as a backup if Google does not answer, to Cloudflare (Workers AI). Google may use this text to improve its products. Leave out names and confidential details.',
   skip:'Skip',build:'Build my career map',
   loadTitle:'Building your career map…',
-  loadMsgs:['Analyzing your 9 responses…','Building your researcher profile…','Matching career paths…','Adding field-specific context…','Writing your personal analysis…','Almost ready…'],
+  loadMsgs:['Analyzing your answers…','Building your researcher profile…','Matching career paths…','Adding field-specific context…','Writing your personal analysis…','Almost ready…'],
   opening:'Opening your result…',missing:'This result no longer exists',missingSub:'It may have been deleted. You can take the assessment again.',
   loadError:'Could not load this result',loadErrorSub:'Please check your connection and reload the page, or start a new assessment.',
   saveError:'Could not save, showing your result anyway',saveErrorEnglish:'',
-  langNote:l=>`Your written analysis stays in the language it was written in (${l==='fr'?'French':'English'}).`,
+  langNote:l=>`Your written analysis, next actions and plan stay in the language they were written in (${l==='fr'?'French':'English'}).`,
   privateLink:'Your private link',copy:'Copy link',copied:'Copied!',copySelected:'Selected - press Ctrl+C',
   linkNote:'Anyone with this link can see this result.',
   del:'Delete my result',deleting:'Deleting…',
@@ -579,16 +589,16 @@ en:{
   aiFallback:'A personal analysis is not available right now, so your standard analysis is shown.',
   aiFail:'Could not write your analysis right now. Please try again later.',
   aiBadge:'Personal analysis',
-  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Your next concrete moves',
+  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',method:'Method and author',linkBoxH:'Your result',
   snapshot:'Your profile at a glance',
   careersH:'Your 5 strongest paths',whyFits:'Why it fits you',
   moreShow:n=>`${n} more path${n>1?'s':''} to explore`,moreHide:'Hide the other paths',
   lvTop:'Very good fit',lvGood:'Good fit',lvExplore:'Worth exploring',
-  rmKicker:'Free · action plan',rmTitle:'Your 90-day strategy to land a job offer',
-  rmSub:n=>`A concrete plan built from your profile as "${n}": daily work blocks, KPIs, message templates and rules to correct course.`,
+  rmKicker:'Free · action plan',rmTitle:'Your 90-day plan, at your own pace',
+  rmSub:n=>`A concrete plan built from your profile as "${n}" and your timeline: a pace you can keep, week-by-week steps, message templates and checkpoints to correct course.`,
   rmPillars:['Job search','CV','Networking','Interviews','Tracking','Mindset'],
-  rmBtn:'Build my 90-day strategy',rmLoading:'Preparing your plan from your answers',rmInit:'Reading your answers…',rmDoneLbl:'Done!',
-  rmBadge:'Your 90-day strategy',rmErr:'Something went wrong.',rmRetry:'Try again',yourField:'your field',
+  rmBtn:'Build my 90-day plan',rmLoading:'Preparing your plan from your answers',rmInit:'Reading your answers…',rmDoneLbl:'Done!',
+  rmBadge:'Your 90-day plan',rmErr:'Something went wrong.',rmRetry:'Try again',yourField:'your field',
   rmStages:n=>[['Reading your answers…','Answers read'],['Choosing the rhythm that fits your timeline…','Rhythm chosen'],[`Assembling the steps for your ${n} profile…`,'Plan ready ✓']],
   emailH:'Stay in touch',emailP:"Occasional updates from L'Après-Thèse: new career paths, resources and tools for researchers.",
   emailPh:'you@example.com',emailLbl:'Email address',subscribe:'Subscribe',honeypot:'Website',
@@ -883,7 +893,7 @@ function skillsHTML(){
   const n=state.cats.size,max=maxOf('cats');
   return`<section class="qs">${qHead('cats')}
   <div class="skgrid" role="group" aria-labelledby="qh">${CATS.map((c,i)=>{const ci=catInfo(c.id);const sel=state.cats.has(c.id);const cnt=catCount(c.id,c.n);
-    return`<button type="button" class="skc" aria-pressed="${sel}"${n>=max&&!sel?' aria-disabled="true"':''} data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
+    return`<button type="button" class="skc" aria-pressed="${sel}"${n>=max&&!sel?' aria-disabled="true"':''} data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-key" aria-hidden="true">${KEYS[i]}</span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
   ${selCount(n,max)}<p class="kb-hint">${tt('kbMulti','I')}</p></section>${footHTML(n>0)}`;}
 
 function workRiskHTML(){
@@ -897,7 +907,7 @@ function freeTextHTML(){return`<section class="qs">
   <h1 class="q" id="qh" tabindex="-1">${tt('freeTitle')}</h1><p class="sub">${tt('freeSub')}</p>
   <textarea id="free-text" maxlength="600" rows="4" aria-labelledby="qh" aria-describedby="ai-notice" placeholder="${tt('freePh')}" style="margin-top:20px;resize:vertical;line-height:1.6"></textarea>
   <div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start">
-    <p id="ai-notice" class="notice-small">${tt('aiNotice')} <a href="/privacy.html" target="_blank" rel="noopener">${tt('privacy')}</a></p>
+    <p id="ai-notice" class="notice-small">${tt('aiNotice')} <a href="/privacy" target="_blank" rel="noopener">${tt('privacy')}</a></p>
     <span id="free-count" class="counter" style="margin-top:10px">${state.freeText.length} / 600</span>
   </div></section>
   <div class="foot"><button type="button" class="link-btn" id="bck">${tt('back')}</button><div class="foot-r"><button type="button" class="btn btn-ghost" id="skip-btn">${tt('skip')}</button><button type="button" class="btn" id="nxt">${tt('build')}</button></div></div>`;}
@@ -1116,31 +1126,36 @@ async function writeAnalysis(){
 }
 
 // Analysis text (template or AI) is plain text: escaped, never inserted as markup (R27).
+// The first 3 next steps come right after the top 5 (« Vos 3 prochaines actions »); the rest of the analysis follows.
+const ACTIONS=3;
+const stepsHTML=(steps,from)=>`<ol class="steps">${steps.map((s,i)=>`<li><span class="n" aria-hidden="true">${from+i+1}</span><span>${esc(s)}</span></li>`).join('')}</ol>`;
+function actionsHTML(an){
+  const first=an.nextSteps.slice(0,ACTIONS);
+  return`<section class="sec actions" id="an-actions" aria-labelledby="actions-h">
+  <h2 class="sec-h" id="actions-h">${tt('actionsH',first.length)}</h2>${stepsHTML(first,0)}</section>`;}
+
 function analysisTopHTML(an){
-  return`<div id="an-top" tabindex="-1" style="outline:none">
+  const rest=an.nextSteps.slice(ACTIONS);
+  return`<section class="sec" id="an-top" tabindex="-1" style="outline:none" aria-labelledby="an-h">
+  <h2 class="sec-h" id="an-h">${tt('analysisH')}</h2>
   ${state.result&&(state.aiAvailable||state.aiMsg)?`<div class="ai-row">
     ${state.aiAvailable?`<button type="button" class="btn" id="ai-btn"${state.aiBusy?' disabled':''}>${tt(state.aiBusy?'aiBusy':'aiBtn')}</button>`:''}
     ${state.aiMsg?`<span role="status">${tt(state.aiMsg)}</span>`:''}
   </div>`:''}
   ${state.result&&state.analysisSource==='ai'?`<div class="badge">✦ ${tt('aiBadge')}</div>`:''}
-  <div class="an-block"><h2 class="an-h">${tt('hOpening')}</h2><p class="an-p">${esc(an.opening)}</p></div>
-  <div class="an-block"><h2 class="an-h">${tt('hStrengths')}</h2><p class="an-p">${esc(an.strengths)}</p></div>
-  <div class="an-block"><h2 class="an-h">${tt('hFit')}</h2><p class="an-p">${esc(an.careerFit)}</p></div>
-  </div>`;}
-
-function analysisBottomHTML(an){
-  return`<div id="an-bottom">
-  <div class="challenge"><h2 class="an-h">${tt('hChallenge')}</h2><p class="an-p">${esc(an.challenge)}</p></div>
-  <div class="an-block"><h2 class="an-h">${tt('hNext')}</h2>
-    <ol class="steps">${an.nextSteps.map((s,i)=>`<li><span class="n" aria-hidden="true">${i+1}</span><span>${esc(s)}</span></li>`).join('')}</ol>
-  </div></div>`;}
+  <div class="an-block"><h3 class="an-h">${tt('hOpening')}</h3><p class="an-p">${esc(an.opening)}</p></div>
+  <div class="an-block"><h3 class="an-h">${tt('hStrengths')}</h3><p class="an-p">${esc(an.strengths)}</p></div>
+  <div class="an-block"><h3 class="an-h">${tt('hFit')}</h3><p class="an-p">${esc(an.careerFit)}</p></div>
+  <div class="challenge"><h3 class="an-h">${tt('hChallenge')}</h3><p class="an-p">${esc(an.challenge)}</p></div>
+  ${rest.length?`<div class="an-block"><h3 class="an-h">${tt('hNext')}</h3>${stepsHTML(rest,ACTIONS)}</div>`:''}
+  </section>`;}
 
 // Replaces only the analysis blocks, so open career cards and roadmap weeks stay as they are.
 function refreshAnalysis(){
   const an=state.analysis||resultSnap().analysis;
-  const top=document.getElementById('an-top'),bottom=document.getElementById('an-bottom');
+  const top=document.getElementById('an-top'),act=document.getElementById('an-actions');
   if(top)top.outerHTML=analysisTopHTML(an).replace(/—/g,' - ');
-  if(bottom)bottom.outerHTML=analysisBottomHTML(an).replace(/—/g,' - ');
+  if(act)act.outerHTML=actionsHTML(an).replace(/—/g,' - ');
   const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);
 }
 
@@ -1153,7 +1168,7 @@ function emailHTML(){
     <div class="email-row"><input type="email" id="email-input" placeholder="${tt('emailPh')}" autocomplete="email" maxlength="254" required aria-label="${tt('emailLbl')}"><button class="btn" type="submit" id="email-btn">${tt('subscribe')}</button></div>
     <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden"><label>${tt('honeypot')} <input type="text" id="email-website" name="website" tabindex="-1" autocomplete="off"></label></div>
     <label class="consent"><input type="checkbox" id="email-consent" required><span>${tt('consent')}</span></label>
-    <p class="notice-small"><a href="/privacy.html">${tt('privacyPolicy')}</a></p>
+    <p class="notice-small"><a href="/privacy">${tt('privacyPolicy')}</a></p>
     <p class="email-msg" id="email-msg" role="status"></p>
   </form></section>`;}
 
@@ -1174,22 +1189,39 @@ async function submitEmail(e){
 }
 
 function resultHeaderHTML(){
-  let h='';
-  if(state.saveError)h+=`<div class="notice warn" role="status"><strong>${tt('saveError')}</strong>${LANG==='fr'?` ${tt('saveErrorEnglish')}`:''}</div>`;
-  else{
-    const rl=state.result&&state.result.lang;
-    if((rl==='fr'||rl==='en')&&rl!==LANG)h+=`<div class="notice info" role="status">${tt('langNote',rl)}</div>`;
-  }
-  if(state.saveError||!state.publicToken)return h;
-  return h+`<div class="linkbox">
+  if(state.saveError)return`<div class="notice warn" role="status"><strong>${tt('saveError')}</strong>${LANG==='fr'?` ${tt('saveErrorEnglish')}`:''}</div>`;
+  const rl=state.result&&state.result.lang;
+  return(rl==='fr'||rl==='en')&&rl!==LANG?`<div class="notice info" role="status">${tt('langNote',rl)}</div>`:'';
+}
+
+// Private link and deletion: a small box at the very bottom of the results.
+function linkBoxHTML(){
+  if(state.saveError||!state.publicToken)return'';
+  return`<section class="linkbox" aria-labelledby="linkbox-h">
+    <h2 class="linkbox-lbl" id="linkbox-h">${tt('privateLink')}</h2>
     <div class="linkbox-row">
-      <span class="linkbox-lbl">${tt('privateLink')}</span>
       <code id="private-link">${esc(privateLink())}</code>
       <button type="button" class="btn btn-ghost btn-sm" id="copy-btn">${tt('copy')}</button>
       ${state.deleteToken?`<button type="button" class="btn btn-ghost btn-sm danger-btn" id="delete-btn">${tt('del')}</button>`:''}
     </div>
     <p>${tt('linkNote')}</p>
-  </div>`;}
+  </section>`;}
+
+// The snapshot is written in the language of the submission. When the reader switches language, the profile and
+// the careers are shown from the content API in the current language (matched by id); the analysis and the plan
+// stay as written (see langNote). Anything the content does not know keeps the snapshot text.
+const CAREER_ALIASES={'life-sciences-strategy-consultant':'management-consultant-life-sciences'};
+function localSnap(snap){
+  if(!snap||!content||snap.lang===LANG)return snap;
+  const p=Array.isArray(content.profileTypes)?content.profileTypes.find(x=>x&&x.id===snap.profile?.id):null;
+  const cs=Array.isArray(content.careers)?content.careers:[];
+  const career=j=>{const c=j&&j.id?cs.find(x=>x&&x.id===(CAREER_ALIASES[j.id]||j.id)):null;
+    return c&&typeof c.title==='string'&&typeof c.description==='string'?{...j,title:c.title,description:c.description}:j;};
+  return{...snap,
+    profile:p&&typeof p.name==='string'?{...snap.profile,name:p.name,tagline:String(p.tagline??''),description:String(p.description??'')}:snap.profile,
+    careers:Array.isArray(snap.careers)?snap.careers.map(career):snap.careers};
+}
+const shownSnap=()=>localSnap(resultSnap());
 
 // Level from the snapshot; snapshots saved before levels existed (and the in-browser fallback) carry only the old 0-100 score.
 const LEVELS={top:'lvTop',good:'lvGood',explore:'lvExplore'};
@@ -1198,12 +1230,12 @@ function careerHTML(j,i,pill){
   const lv=levelOf(j,i);const mc=Array.isArray(j.matchedCategories)?j.matchedCategories:[];
   return`<article class="career lv-${lv}">
     <button type="button" class="career-head" aria-expanded="false" aria-controls="jb-${i}" data-tog="jb-${i}">
-      <span class="career-main"><span class="career-t">${esc(j.title)}</span>
+      <span class="career-main"><span class="career-t">${esc(tx(j.title))}</span>
         <span class="career-m">${esc(tx(sectorLabel(j.sector)))}</span></span>
       <span class="lvl lvl-${lv}">${tt(LEVELS[lv])}</span><span class="chv" aria-hidden="true"></span>
     </button>
     <div class="jb" id="jb-${i}" hidden>
-      <p>${esc(j.description)}</p>
+      <p>${esc(tx(j.description))}</p>
       ${mc.length?`<p class="jb-lbl">${tt('whyFits')}</p><div class="pills">${mc.map(pill).join('')}</div>`:''}
     </div>
   </article>`;
@@ -1211,20 +1243,29 @@ function careerHTML(j,i,pill){
 const SITE='https://apres-these.pages.dev/';
 
 function shareHTML(type,pcol){
-  return`<section class="share" id="share-box" style="--pc:${pcol}">
-    <div class="share-card">
-      <p class="sc-k">${tt('shareK')}</p>
-      <p class="sc-n">${esc(type.name)}</p>
-      <p class="sc-t">${esc(type.tagline)}</p>
-      <p class="sc-d">${esc(type.description)}</p>
-      <p class="sc-f">${tt('shareBy')}</p>
+  return`<section class="share" aria-labelledby="share-h">
+    <h2 class="sec-h" id="share-h">${tt('shareH')}</h2>
+    <div class="share-row">
+      <button type="button" class="btn btn-ghost btn-sm" id="share-btn" aria-expanded="${state.shareOpen}" aria-controls="share-box">${tt(state.shareOpen?'hideShare':'share')}</button>
+      <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE)}" target="_blank" rel="noopener">${tt('shareLinkedIn')}</a>
     </div>
-    <p>${tt('shareHint')}</p>
-    <div class="share-row"><code>${esc(SITE)}</code>
-      <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE)}" target="_blank" rel="noopener">${tt('shareLinkedIn')}</a></div>
+    <div id="share-box"${state.shareOpen?'':' hidden'}>
+      <div class="share-card" style="--pc:${pcol}">
+        <p class="sc-k">${tt('shareK')}</p>
+        <p class="sc-n">${esc(tx(type.name))}</p>
+        <p class="sc-t">${esc(tx(type.tagline))}</p>
+        <p class="sc-d">${esc(tx(type.description))}</p>
+        <p class="sc-f">${tt('shareBy')}</p>
+      </div>
+      <p>${tt('shareHint')}</p>
+      <div class="share-row"><code>${esc(SITE)}</code></div>
+    </div>
   </section>`;}
 
-function resultsHTML(snap){
+// Order (phase 1): profile, top 5, the 3 next actions, the analysis, the other paths, the plan, share and email,
+// then the private link and deletion in a small box at the bottom.
+function resultsHTML(raw){
+  const snap=localSnap(raw);
   const type=snap.profile;
   const pcol=safeColor(type.color,'#087A4D');
   const an=state.analysis||snap.analysis;
@@ -1241,44 +1282,50 @@ function resultsHTML(snap){
   ${resultHeaderHTML()}
   <section class="profile" style="--pc:${pcol}">
     <p class="kicker">${tt('kicker')}</p>
-    <h1 class="res-name" id="qh" tabindex="-1">${esc(type.name)}</h1>
-    <p class="tagline">${esc(type.tagline)}</p>
-    <p class="desc">${esc(type.description)}</p>
-    <div class="profile-actions"><button type="button" class="btn btn-ghost btn-sm" id="share-btn" aria-expanded="${state.shareOpen}" aria-controls="share-box">${tt(state.shareOpen?'hideShare':'share')}</button></div>
+    <h1 class="res-name" id="qh" tabindex="-1">${esc(tx(type.name))}</h1>
+    <p class="tagline">${esc(tx(type.tagline))}</p>
+    <p class="desc">${esc(tx(type.description))}</p>
   </section>
-  ${state.shareOpen?shareHTML(type,pcol):''}
-
-  ${analysisTopHTML(an)}
 
   <section aria-labelledby="careers-h">
-    <h2 class="sec-h" id="careers-h" style="margin-top:34px">${tt('careersH')}</h2>
+    <h2 class="sec-h" id="careers-h">${tt('careersH')}</h2>
     <div class="snap">
       <div class="snap-r"><p class="snap-h">${tt('snapshot')}</p>
         ${known?`<p class="snap-line"><strong>${esc(tx(elabel))}</strong> · ${esc(tx(fieldLabel))}${glabels?` · ${esc(tx(glabels))}`:''}</p>`:''}
         <div class="pills">${cats.map(pill).join('')}</div></div>
     </div>
     <div class="jlist">${top.map((j,i)=>careerHTML(j,i,pill)).join('')}</div>
-    ${more.length?`<div class="more-row"><button type="button" class="btn btn-ghost btn-sm" id="more-btn" aria-expanded="${state.moreOpen}" aria-controls="more-list">${state.moreOpen?tt('moreHide'):tt('moreShow',more.length)}</button></div>
-    <div class="jlist" id="more-list"${state.moreOpen?'':' hidden'}>${more.map((j,k)=>careerHTML(j,k+5,pill)).join('')}</div>`:''}
+    <p class="method-note"><a href="/methode">${tt('methodLink')} →</a></p>
   </section>
 
-  <div class="sec">${analysisBottomHTML(an)}</div>
+  ${actionsHTML(an)}
+
+  ${analysisTopHTML(an)}
+
+  ${more.length?`<section class="sec more" aria-label="${tt('moreShow',more.length)}"><div class="more-row"><button type="button" class="btn btn-ghost" id="more-btn" aria-expanded="${state.moreOpen}" aria-controls="more-list">${state.moreOpen?tt('moreHide'):tt('moreShow',more.length)}</button></div>
+    <div class="jlist" id="more-list"${state.moreOpen?'':' hidden'}>${more.map((j,k)=>careerHTML(j,k+5,pill)).join('')}</div></section>`:''}
 
   <div id="roadmap-box">${roadmapHTML(type)}</div>
-  <section class="community" id="community" aria-labelledby="comm-h">${communityHTML()}</section>
+  ${shareHTML(type,pcol)}
   ${emailHTML()}
+  <section class="community" id="community" aria-labelledby="comm-h"${communityHTML()?'':' hidden'}>${communityHTML()}</section>
+  ${linkBoxHTML()}
   <div class="restart-row"><button type="button" class="btn btn-ghost" id="restart-btn">${tt('restart')}</button></div>
 </div>`;}
 
+// Community numbers are shown only once they mean something: every number displayed is at least COMMUNITY_MIN
+// (a small count such as "<5 researchers" reads as "nobody uses this"). Below that, the block stays hidden.
+const COMMUNITY_MIN=200;
 function communityHTML(){
   const s=state.stats;
-  const head=`<h2 class="sec-h" id="comm-h">${tt('commH')}</h2>`;
-  if(s===undefined||s==='loading')return head+`<p>…</p>`;
-  if(!s||!s.profile)return head+`<p>${tt('statsOff')}</p>`;
-  const pid=resultSnap().profile?.id;
-  const b=s.profile.buckets&&typeof s.profile.buckets[pid]==='number'?s.profile.buckets[pid]:'<5';
-  return head+`<p class="big">${t('commTotal',approx(s.profile.total))}</p>
-    <p>${t('commSame',approx(b),esc(resultSnap().profile?.name))}</p>
+  if(!s||s==='loading'||!s.profile)return'';
+  const total=s.profile.total;
+  if(typeof total!=='number'||total<COMMUNITY_MIN)return'';
+  const prof=shownSnap().profile;
+  const b=s.profile.buckets&&typeof s.profile.buckets[prof?.id]==='number'?s.profile.buckets[prof.id]:0;
+  return`<h2 class="sec-h" id="comm-h">${tt('commH')}</h2>
+    <p class="big">${t('commTotal',approx(total))}</p>
+    ${b>=COMMUNITY_MIN?`<p>${t('commSame',approx(b),esc(tx(prof?.name)))}</p>`:''}
     <p class="note">${tt('roundNote')}</p>`;
 }
 async function loadCommunity(){
@@ -1286,7 +1333,8 @@ async function loadCommunity(){
   state.stats='loading';
   const s=await loadAllStats(['profile']);
   state.stats=s||null;
-  const el=document.getElementById('community');if(el)el.innerHTML=communityHTML();
+  const el=document.getElementById('community');
+  if(el){const h=communityHTML();el.innerHTML=h;el.hidden=!h;}
 }
 
 function roadmapHTML(type){
@@ -1322,13 +1370,13 @@ function roadmapHTML(type){
 // Re-renders only the roadmap block (the rest of the results keeps its state).
 function refreshRoadmap(){
   const box=document.getElementById('roadmap-box');if(!box)return;
-  box.innerHTML=roadmapHTML(resultSnap().profile).replace(/—/g,' - ');
+  box.innerHTML=roadmapHTML(shownSnap().profile).replace(/—/g,' - ');
   const rm=document.getElementById('roadmap-btn');if(rm)rm.addEventListener('click',()=>generateRoadmap());
   const rt=document.getElementById('roadmap-retry');if(rt)rt.addEventListener('click',()=>{roadmapState={status:null,content:'',error:null};refreshRoadmap();});
 }
 
 function generateRoadmap(){
-  const type=resultSnap().profile;
+  const type=shownSnap().profile;
   const fn=state.field?optLabel('field',state.field,FIELDS):t('yourField'); // answers are not in memory when opened from a private link
   const stages=t('rmStages',type.name,fn).map(([label,done])=>({label,done}));
   const rm=reduceMotion();
@@ -1462,8 +1510,8 @@ function legacyRoadmapHTML(){
   // ── 1. EXECUTIVE SUMMARY ────────────────────────────────
   const execSummary={
     deep_scientist:`You have genuine depth — the kind that takes years to build and cannot be faked. The problem is depth alone does not get you hired in 90 days. What will get you hired is learning to market that depth like a product: headline first, evidence second, business impact always. You have been trained to go deep before you claim anything. Industry moves in the opposite direction. Stop perfecting and start shipping your story.`,
-    data_thinker:`Your quantitative profile is one of the most commercially transferable combinations that comes out of research. The market wants exactly what you have — but it cannot see it yet because you are still describing yourself in academic language. The switch from "I developed statistical models for gene expression analysis" to "I built predictive tools that cut experimental time by 30%" is not dishonest. It is translation. Start translating immediately.`,
-    storyteller:`You know how to make ideas land. That is rare in science and worth real money in the right context. The risk for people with your profile is spending too much time crafting the perfect message and not enough time sending it to enough people. Momentum beats perfection here. You need volume — 25 outreaches a week minimum — and your writing ability is the unfair advantage that will make those messages actually get replies.`,
+    data_thinker:`Your quantitative profile is one of the most commercially transferable combinations that comes out of research. The market wants exactly what you have — but it cannot see it yet because you are still describing yourself in academic language. The switch from "I developed statistical models for gene expression analysis" to "I built predictive tools that helped my team decide which experiments to run" is not dishonest. It is translation. Start translating immediately.`,
+    storyteller:`You know how to make ideas land. That is rare in science and worth real money in the right context. The risk for people with your profile is spending too much time crafting the perfect message and not enough time sending it to enough people. Momentum beats perfection here. You need a steady weekly rhythm of outreach, and your writing ability is the unfair advantage that will make those messages actually get replies.`,
     strategic_mind:`You see the system clearly. You understand how research translates to value, how organizations make decisions, how to read a competitive landscape. The gap is that nobody outside your network knows this yet. Your job in the next 90 days is not to think harder — it is to make your strategic thinking visible: through writing, through conversations, through applications that demonstrate you understand the business context, not just the science.`,
     bridge_builder:`You build relationships that other people cannot. That is a genuine superpower in tech transfer, business development, and scientific partnerships. The challenge: these roles are rarely posted publicly, and they almost always get filled through the very networks you are good at building. Stop applying cold. Start activating every warm connection you have and building new ones deliberately. Your entire strategy must be relationship-first.`,
     knowledge_architect:`You synthesize and structure knowledge better than almost anyone in a research environment. The organizations that need this — regulatory bodies, strategy firms, scientific publishers, policy shops — are not always where researchers look. Your job in month one is discovery: map the full landscape of places where your synthesis ability has commercial or institutional value, then target them with the precision you would apply to a literature review.`,
@@ -1473,21 +1521,21 @@ function legacyRoadmapHTML(){
 
   const mindsetShifts={
     deep_scientist:['<strong>Speed beats perfection.</strong> You will never feel ready. Send the imperfect version. Fix it based on feedback.','<strong>You are a product, not a paper.</strong> Learn to pitch your value in 30 seconds before you explain your methodology.','<strong>Rejection is data, not verdict.</strong> Track it, analyze it, and use it to improve your targeting.'],
-    data_thinker:['<strong>Translate everything.</strong> No academic jargon in any application, profile, or conversation. Business outcomes only.','<strong>Your skills are rare outside academia.</strong> Stop underselling. Start stating your value with the confidence your track record earns.','<strong>Volume is a strategy.</strong> 15 tailored applications a week is not spam — it is the minimum viable search.'],
-    storyteller:['<strong>Distribution matters as much as quality.</strong> A good story nobody reads is worth nothing. Send it. Post it. Say it out loud.','<strong>Metrics anchor credibility.</strong> Every story needs a number. "Improved" means nothing. "Reduced by 40%" opens doors.','<strong>Consistency compounds.</strong> Two LinkedIn posts a week for 12 weeks builds more momentum than one perfect post.'],
+    data_thinker:['<strong>Translate everything.</strong> No academic jargon in any application, profile, or conversation. Business outcomes only.','<strong>Your skills are rare outside academia.</strong> Stop underselling. Start stating your value with the confidence your track record earns.','<strong>Consistency is a strategy.</strong> A steady weekly rhythm of tailored applications beats occasional bursts.'],
+    storyteller:['<strong>Distribution matters as much as quality.</strong> A good story nobody reads is worth nothing. Send it. Post it. Say it out loud.','<strong>Specifics anchor credibility.</strong> Every story needs a concrete result. "Improved" means nothing: say what changed, with facts you can verify.','<strong>Consistency compounds.</strong> Regular posts over 12 weeks build more momentum than one perfect post.'],
     strategic_mind:['<strong>Visibility first, depth second.</strong> Nobody will ask for your analysis if they do not know you exist.','<strong>Choose a lane.</strong> Strategic generalists do not get hired. Strategic specialists in a specific domain do.','<strong>Decisions require action.</strong> You can analyze indefinitely. At some point, you must commit and execute.'],
     bridge_builder:['<strong>Relationships are the pipeline.</strong> Stop treating networking as supplementary. It is the primary strategy.','<strong>Ask clearly.</strong> Vague relationship-building produces vague outcomes. Ask for specific things in every conversation.','<strong>Follow through is everything.</strong> One thoughtful follow-up is worth ten new contacts.'],
     knowledge_architect:['<strong>Publish your thinking.</strong> A synthesis that lives in your head has no market value. Put it where people can find it.','<strong>Niche expertise commands premium.</strong> Stop being broadly knowledgeable. Become the person for one specific domain.','<strong>Make it useful, not complete.</strong> A concise, actionable insight beats a comprehensive review every time.'],
     entrepreneur:['<strong>Validate before you build.</strong> Talk to 10 potential customers before writing a single line of code or filing any IP.','<strong>Revenue is the only real signal.</strong> Everything else is a proxy. Get to a paying customer as fast as possible.','<strong>Your scientific credibility is leverage.</strong> Use it deliberately to open doors that pure business founders cannot.'],
     research_orchestrator:['<strong>Lead before you have the title.</strong> Start coordinating things now. The title follows the demonstrated capability.','<strong>Systems thinking is the product.</strong> Document everything you build. It becomes your portfolio.','<strong>Internal reputation travels.</strong> Every project you make run smoother is a reference in your next career conversation.']
-  }[type.id]||['<strong>Translation is not simplification.</strong> Learn to speak the language of your target industry without losing precision.','<strong>Network first, apply second.</strong> Referred candidates get screened at 4x the rate of cold applications.','<strong>Execution beats planning.</strong> A slightly imperfect CV sent today beats a perfect one sent in three weeks.'];
+  }[type.id]||['<strong>Translation is not simplification.</strong> Learn to speak the language of your target industry without losing precision.','<strong>Network first, apply second.</strong> A warm introduction gets you read in a way a cold application rarely does.','<strong>Execution beats planning.</strong> A slightly imperfect CV sent today beats a perfect one sent in three weeks.'];
 
   const delusions={
-    ps:['<em>"My publication record will speak for itself."</em> — Hiring managers do not read papers. They read bullet points.','<em>"I need to finish my PhD before I can start exploring."</em> — The best transitions are planned 18 months before submission.','<em>"Industry will just see that I am smart."</em> — Smart is the baseline. Industry hires for specific, demonstrated impact.'],
+    ps:['<em>"My publication record will speak for itself."</em> — Hiring managers do not read papers. They read bullet points.','<em>"I need to finish my PhD before I can start exploring."</em> — Exploring early, a few hours at a time, makes the move easier when the deadline comes.','<em>"Industry will just see that I am smart."</em> — Smart is the baseline. Industry hires for specific, demonstrated impact.'],
     pg:['<em>"My PhD is enough of a differentiator."</em> — Every shortlist has three PhDs. The differentiator is how you explain what yours enabled.','<em>"I will network once I have a job."</em> — You get the job through the network. Not after.','<em>"The right role will find me."</em> — It will not. You have to go find it.'],
     pd:['<em>"One more paper will make me more competitive."</em> — After a postdoc, another publication rarely changes the hiring outcome. Your network and communication do.','<em>"I am too specialized to switch now."</em> — Specialization is an asset when framed correctly. It only becomes a constraint when you believe it does.','<em>"Consulting/industry is a step down."</em> — This is academia\'s narrative, not the real world\'s. It is simply a different track with different rewards.'],
     ms:['<em>"I need more credentials before applying."</em> — You do not. You need more targeted outreach.','<em>"Graduate school is the safe option."</em> — Graduate school is a bet. Make it deliberately.','<em>"I am not ready for industry yet."</em> — Industry hires based on demonstrated thinking, not completion certificates.'],
-    mg:['<em>"I need a PhD to be taken seriously in research."</em> — Dozens of high-impact roles do not require one.','<em>"My thesis topic limits my options."</em> — Your research process is transferable. Your thesis topic is one line on a CV.','<em>"I should wait until I have clarity before reaching out."</em> — Conversations create clarity. Waiting destroys it.']
+    mg:['<em>"I need a PhD to be taken seriously in research."</em> — Many high-impact roles do not require one.','<em>"My thesis topic limits my options."</em> — Your research process is transferable. Your thesis topic is one line on a CV.','<em>"I should wait until I have clarity before reaching out."</em> — Conversations create clarity. Waiting destroys it.']
   }[e]||['<em>"Credentials will do the work for me."</em> — They will get you read. They will not get you hired.','<em>"The perfect role is out there waiting."</em> — Roles are built through relationships as often as they are posted on job boards.','<em>"I will start properly next month."</em> — Stop waiting. The 90 days starts today.'];
 
   // ── 2. PREP CHECKLIST ────────────────────────────────────
@@ -1495,7 +1543,7 @@ function legacyRoadmapHTML(){
     `Rewrite headline: <strong>[Target Role] | ${fieldName} | [1 impact statement]</strong> — no job titles, no "PhD candidate"`,
     `Replace "About" section: open with a problem you solve, not your education history. End with a clear call-to-action`,
     `Upload a banner that signals your domain — a lab image, a data visualization, or a branded graphic`,
-    `Optimize your Featured section: pin your best paper reframe, a portfolio piece, or a short post with 500+ reactions`,
+    `Optimize your Featured section: pin your best paper reframe, a portfolio piece, or a short post that explains your research in plain language`,
     `Set your Open To Work settings to recruiters-only, with your 3 target job titles and location preference`
   ];
   const resumeItems=[
@@ -1516,13 +1564,13 @@ function legacyRoadmapHTML(){
 </tbody></table>`;
 
   // ── 4. MONTH 1 WEEKS ─────────────────────────────────────
-  const mp1=hasGoal('consulting')?`Extract 10 impact verbs and 5 business outcomes from this consulting JD: [paste JD]. Return two lists. Then rewrite my top 3 PhD achievements as consulting case bullets: Situation / Action / Measurable result.`
-    :hasGoal('startup')?`I am a researcher transitioning into [role] at an early-stage startup. Rewrite this academic bullet as a founder-ready impact statement in under 14 words. Include one number and one business result.`
+  const mp1=hasGoal('consulting')?`Extract 10 impact verbs and 5 business outcomes from this consulting JD: [paste JD]. Return two lists. Then rewrite my top 3 PhD achievements as consulting case bullets: Situation / Action / Verifiable result.`
+    :hasGoal('startup')?`I am a researcher transitioning into [role] at an early-stage startup. Rewrite this academic bullet as a founder-ready impact statement in under 14 words. Use only facts I can verify and end with one concrete result.`
     :`From this JD, extract 12 ATS keywords (skills + nouns) and 5 business outcomes. Return two bullet lists. Then flag which of my current resume bullets best match these keywords.`;
 
   const mp2=`Write 3 versions of a LinkedIn connection request (under 65 words each) from a ${eduName} in ${fieldName} targeting [Name] at [Company]. Each version should reference [specific hook from their profile/recent post] and end with a clear ask for a 15-minute conversation. Version A: curiosity-led. Version B: problem-led. Version C: mutual-connection-led.`;
 
-  const mp3=`Transform this academic bullet into 3 industry versions: "[paste your bullet]". Requirements: each under 14 words, starts with a strong past-tense verb, includes one metric, and ends with a business result. Variants: A) for ${hasGoal('consulting')?'consulting':'R&D'}, B) for ${hasGoal('startup')?'startup':'industry'}, C) for ${hasGoal('policy')?'policy':'general industry'}.`;
+  const mp3=`Transform this academic bullet into 3 industry versions: "[paste your bullet]". Requirements: each under 14 words, starts with a strong past-tense verb, uses only facts I can verify, and ends with a concrete result. Variants: A) for ${hasGoal('consulting')?'consulting':'R&D'}, B) for ${hasGoal('startup')?'startup':'industry'}, C) for ${hasGoal('policy')?'policy':'general industry'}.`;
 
   function week(num,obj,kpi,days,triggers,outcome){
     return`<div class="rm-week">
@@ -1558,7 +1606,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:10</strong> Record yourself answering: "Tell me about yourself in 90 seconds."<br><strong>02:10–02:35</strong> Rewrite answer using STAR. Record again.<br><strong>02:35–02:55</strong> LinkedIn post draft (publish Tue/Fri): 1 insight from your research in plain language.<br><strong>02:55–03:00</strong> Log counts. Set tomorrow's 3 priorities.`
   );
   const w1=week(1,'Setup, targeting & LinkedIn overhaul','10 outreaches, 5 apps, LinkedIn updated',w1days,
-    `Cold reply rate &lt; 10% after 15 messages → rewrite your opener. Remove any academic jargon. Lead with the problem you solve, not your background.<br>App→Screen &lt; 5% after 10 applications → rebuild your resume summary to mirror JD language exactly.`,
+    `Few or no replies after your first batch of messages → rewrite your opener. Remove any academic jargon. Lead with the problem you solve, not your background.<br>No screens after your first applications → rebuild your resume summary to mirror JD language exactly.`,
     `LinkedIn fully optimized. Master resume v1 complete. 10 people contacted. First 5 applications submitted. Tracker running.`
   );
 
@@ -1575,7 +1623,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:05</strong> Pick 2 behavioral questions for today.<br><strong>02:05–02:30</strong> Record 2 STAR answers (90 sec each). Note filler words.<br><strong>02:30–02:45</strong> Write a 120-word "Problem–Method–Impact" paragraph for your top research achievement.<br><strong>02:45–02:55</strong> KPI check. Correct if needed.<br><strong>02:55–03:00</strong> Close. Log counts.`
   );
   const w2=week(2,'Resume rebuild & outreach momentum','15+ outreaches, 10 apps, 2 mocks',w2days+microPrompts,
-    `Cold reply rate &lt; 10% → test Problem-led opener instead of Compliment-led. Switch subject lines.<br>App→Screen still &lt; 8% → redo top third of resume. Mirror the exact nouns from the JD in your first 3 bullet points.`,
+    `Replies still rare → test Problem-led opener instead of Compliment-led. Switch subject lines.<br>Still no screens → redo top third of resume. Mirror the exact nouns from the JD in your first 3 bullet points.`,
     `Resume v2 aligned to 3 target JD types. 15+ outreach messages sent. 10 applications submitted. 2 interview answers recorded. Tracker updated with conversion metrics.`
   );
 
@@ -1585,7 +1633,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:25</strong> Mock interview drill: record full 15-min mock with 3 questions.<br><strong>02:25–02:45</strong> Debrief: count filler words, missing metrics, weak transitions.<br><strong>02:45–02:55</strong> LinkedIn post: reframe a research result as a business insight. Schedule for Friday.<br><strong>02:55–03:00</strong> Weekly mini-audit. Are you hitting KPIs?`
   );
   const w3=week(3,'Regional mapping & referral activation','5 referral requests, 15 apps, 2 mocks booked',w3days,
-    `&lt; 2 coffee chats booked → expand search radius to 50km or target remote-first companies. Use Crunchbase filters.<br>Referral request reply rate &lt; 20% → warm up contacts first with a genuine comment or share before asking.`,
+    `&lt; 2 coffee chats booked → expand search radius to 50km or target remote-first companies. Use Crunchbase filters.<br>Few replies to referral requests → warm up contacts first with a genuine comment or share before asking.`,
     `10+ companies in regional tracker. 5 employees queued for outreach. 2 coffee chats booked. 15 applications submitted. Referral pipeline activated.`
   );
 
@@ -1595,7 +1643,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:20</strong> Full mock interview (20 min, record).<br><strong>02:20–02:40</strong> Monthly audit: apps sent, screens booked, reply rates, conversations had.<br><strong>02:40–02:55</strong> Write Month 2 targeting adjustments based on what you learned.<br><strong>02:55–03:00</strong> Set Week 5 priorities.`
   );
   const w4=week(4,'Pipeline review & momentum checkpoint','Monthly audit, 15 apps, 2 screens targeted',w4days,
-    `0 screens after 30 applications → stop applying cold for 1 week. Go 100% referral-based. Every application should come through a conversation.<br>App→Screen still &lt; 8% → reassess your role targeting. Are you applying to roles where your profile is genuinely a fit?`,
+    `No screens after a full month of applications → stop applying cold for 1 week. Go 100% referral-based. Every application should come through a conversation.<br>Screens still rare → reassess your role targeting. Are you applying to roles where your profile is genuinely a fit?`,
     `Month 1 audit complete. App→Screen baseline established. Resume at v3+. 2+ screens or conversations booked. Monthly plan for Month 2 written.`
   );
 
@@ -1615,7 +1663,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:05</strong> Pick your single weakest interview answer from Month 1 mocks.<br><strong>02:05–02:30</strong> Rebuild it using ${interviewFocus}. Record twice.<br><strong>02:30–02:45</strong> Start building your STAR story bank: write story #1 in full (Situation 1 line · Task 1 line · 3 Actions · Result with metric).<br><strong>02:45–02:55</strong> KPI check. Set tomorrow priorities.<br><strong>02:55–03:00</strong> Log.`
   );
   const w5=week(5,'Interview system activation & warm pipeline re-engagement','20 outreaches · 3 screens · 2 mocks · 2 coffee chats',w5days,
-    `Screen rate still &lt; 8% → pause cold applications for 3 days. Have 3 informational conversations first to validate your positioning.<br>No screens booked yet → your resume is the bottleneck. Rebuild the summary section to open with the role title you are targeting, not your background.`,
+    `Screens still rare → pause cold applications for 3 days. Have 3 informational conversations first to validate your positioning.<br>No screens booked yet → your resume is the bottleneck. Rebuild the summary section to open with the role title you are targeting, not your background.`,
     `STAR story #1 complete. App→Screen pattern identified. 5 warm contacts re-engaged. 2 coffee chats booked. Tracker updated with Month 1 conversion audit.`
   );
 
@@ -1637,7 +1685,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:30</strong> Full mock interview (20 min, record). Use a peer or record solo. Debrief on: filler words · missing metrics · weak opening · unclear closing ask.<br><strong>02:30–02:45</strong> Write STAR stories #6–7: one on impact in ${fieldName} · one on working under pressure or tight timeline.<br><strong>02:45–02:55</strong> ${hasCat('strategy')||hasGoal('consulting')?'Draft a 150-word "point of view" on a specific challenge in your target sector. This becomes a LinkedIn post and a conversation opener.':'Prepare 3 smart questions to ask at your next screen interview. Each must show you have researched the company.'}<br><strong>02:55–03:00</strong> Log.`
   );
   const w7=week(7,'Referral acceleration & pipeline depth','30 outreaches · 5 screens · 2 final-round preps',w7days,
-    `&lt; 5 screens total by end of week 7 → urgent signal. Shift 70% of effort to referral-based applications only. Cold applications are not converting fast enough.<br>Referral requests ignored → your ask is unclear or premature. Add one more value exchange before asking (share their content, make an introduction for them first).`,
+    `&lt; 5 screens total by end of week 7 → urgent signal. Shift most of your effort to referral-based applications. Cold applications are not converting fast enough.<br>Referral requests ignored → your ask is unclear or premature. Add one more value exchange before asking (share their content, make an introduction for them first).`,
     `Referral pipeline active with 5+ warm introductions requested. 2 final-round interviews prepped. STAR bank at 7 stories. Full pipeline map updated.`
   );
 
@@ -1681,7 +1729,7 @@ ${[['🔗 Hour 1','Outreach & Relationships',h1],['📄 Hour 2','Applications & 
     `<strong>02:00–02:20</strong> Transition planning: what do you need to wrap up, hand over, or complete before your start date?<br><strong>02:20–02:40</strong> ${hasGoal('rd')||hasGoal('startup')?'Research your future team: who will you work with? What are they publishing or building? What should you read before day one?':'Research your future organization: recent strategy documents, annual reports, org chart, key stakeholders.'}<br><strong>02:40–02:55</strong> 11-week audit: what did you learn about yourself, your field, and your approach that you did not know at week 1?<br><strong>02:55–03:00</strong> Log.`
   );
   const w11=week(11,'Negotiation & backup pipeline','Counter-offer decision · 10 apps minimum as insurance',w11days,
-    `Feeling pressure to accept quickly → slow down. Every legitimate employer will give you 48–72 hours to review. Anyone who does not is a red flag.<br>Negotiation failed → do not collapse immediately. Ask: "What flexibility exists on [specific element: title / start date / remote days / signing bonus]?" There is usually more room than the first offer suggests.`,
+    `Feeling pressure to accept quickly → slow down. Asking for a few days to review is a normal request. Pressure to answer on the spot is a warning sign.<br>Negotiation failed → do not collapse immediately. Ask: "What flexibility exists on [specific element: title / start date / remote days / signing bonus]?" There is usually more room than the first offer suggests.`,
     `Contract reviewed in full. Negotiation executed. Competing offer or strong alternative in pipeline. Transition plan drafted. Acknowledgment messages sent to key contacts.`
   );
 
@@ -1716,19 +1764,19 @@ ${[1,2,3,4,5,6,7,8,9,10,11,12].map(w=>`<tr><td><strong>W${w}</strong></td><td>�
 
   // ── 8. KPI DASHBOARD ─────────────────────────────────────
   const kpiDash=`<table><thead><tr><th>Metric</th><th>Weekly Target</th><th>Correction Trigger</th><th>Prescribed Fix</th></tr></thead><tbody>
-<tr><td>Applications sent</td><td>15+</td><td>&lt; 12 in any week</td><td>Add 5 pre-queued JDs to next day's sprint</td></tr>
-<tr><td>Outreach messages</td><td>25+</td><td>&lt; 20 in any week</td><td>Add 10 new contacts from alumni / ${fieldName} communities</td></tr>
-<tr><td>Cold reply rate</td><td>≥ 15%</td><td>&lt; 10% over 2 weeks</td><td>Rewrite opener. Switch from compliment-led to problem-led message</td></tr>
-<tr><td>App → Screen rate</td><td>≥ 8%</td><td>&lt; 5% over 3 weeks</td><td>Rebuild resume top third. Mirror JD nouns exactly</td></tr>
-<tr><td>Conversations / week</td><td>5+</td><td>&lt; 3 for 2 weeks</td><td>Shift 50% of effort to referral-based applications only</td></tr>
+<tr><td>Applications sent</td><td>The target you set in week 1</td><td>Missed two weeks in a row</td><td>Add pre-queued JDs to next day's sprint</td></tr>
+<tr><td>Outreach messages</td><td>The target you set in week 1</td><td>Missed two weeks in a row</td><td>Add new contacts from alumni / ${fieldName} communities</td></tr>
+<tr><td>Cold reply rate</td><td>Your own baseline from weeks 1–2</td><td>Clearly below your baseline over 2 weeks</td><td>Rewrite opener. Switch from compliment-led to problem-led message</td></tr>
+<tr><td>App → Screen rate</td><td>Your own baseline from month 1</td><td>Clearly below your baseline over 3 weeks</td><td>Rebuild resume top third. Mirror JD nouns exactly</td></tr>
+<tr><td>Conversations / week</td><td>5+</td><td>&lt; 3 for 2 weeks</td><td>Shift more of your effort to referral-based applications</td></tr>
 <tr><td>Mock interviews</td><td>2+</td><td>&lt; 1 in any week</td><td>Book a peer mock. Record yourself solo if needed</td></tr>
 <tr><td>No progress in 3 weeks</td><td>—</td><td>Zero screens + zero replies</td><td>Reassess target roles. Run 5 informational interviews before restarting applications</td></tr>
 </tbody></table>`;
 
   // ── 9. WEEKLY REVIEW ─────────────────────────────────────
   const reviewQs={
-    deep_scientist:['Did I translate my science into impact language in every message I sent this week — or did I slip back into academic framing?','What is my App→Screen rate this week? What pattern connects the successful ones?','Did I send at least 25 outreach messages? If not, what stopped me — and is that a real constraint or an excuse?','What is one scientific achievement I have not yet converted into a business impact story? Do it now.','What will I do differently next week, and what is the specific first action I will take on Monday before 10am?'],
-    data_thinker:['Did I quantify every claim in my resume and outreach this week — or did I use vague language?','Which of my applications produced a screen? What keyword/framing pattern explains it?','Did I send 25 outreach messages? If not, identify the specific hour I will add back next week.','What new data skill or tool am I showcasing this week that I was not last week?','What is my pipeline conversion rate this week, and what is one intervention to improve it by 20%?'],
+    deep_scientist:['Did I translate my science into impact language in every message I sent this week — or did I slip back into academic framing?','What is my App→Screen rate this week? What pattern connects the successful ones?','Did I send the outreach messages I planned? If not, what stopped me — and is that a real constraint or an excuse?','What is one scientific achievement I have not yet converted into a business impact story? Do it now.','What will I do differently next week, and what is the specific first action I will take on Monday before 10am?'],
+    data_thinker:['Did I quantify every claim in my resume and outreach this week — or did I use vague language?','Which of my applications produced a screen? What keyword/framing pattern explains it?','Did I send the outreach messages I planned? If not, identify the specific hour I will add back next week.','What new data skill or tool am I showcasing this week that I was not last week?','What is my pipeline conversion rate this week, and what is one intervention to improve it?'],
     storyteller:['Did I publish at least 2 posts this week? Did they generate engagement — and if not, what is the hypothesis for why not?','What is one story I have been telling badly this week? Rewrite it in 3 sentences right now.','Did I send my follow-up messages at exactly 5 days after the original — or did I let them slip?','What is the most compelling thing I said in any conversation this week? How do I systematize it?','What is one person I should have messaged this week but did not? Message them now.'],
     strategic_mind:['Did I make any decisions this week — or just gather more information?','What is my current hypothesis about which sector / role cluster has the highest ROI for my effort?','Did I position my strategic thinking explicitly in at least 3 outreach messages this week?','What is one piece of industry intelligence I gathered this week that changed my targeting?','What is the single highest-leverage action I can take in the next 48 hours?'],
     bridge_builder:['How many new connections did I make this week, and how many of those have a clear next step attached?','Did I ask clearly for what I wanted in every conversation — or did I leave the ask vague?','Which relationship from this week has the highest potential and what is my follow-up plan?','Did I introduce at least one person to another person this week? (Giving builds credibility.)','What is one conversation I should have had this week but avoided? Have it before Wednesday.'],
@@ -1738,13 +1786,13 @@ ${[1,2,3,4,5,6,7,8,9,10,11,12].map(w=>`<tr><td><strong>W${w}</strong></td><td>�
   const finalNote={
     deep_scientist:`Here is the truth about people with your profile: you are going to be tempted to spend Month 1 perfecting your resume, building a beautiful spreadsheet, and reading about career transitions instead of actually making them. That is not preparation — that is avoidance dressed up as work. Your depth is real. Your instinct to earn the right to claim things before you say them is admirable in science and lethal in a job search. In the next 48 hours, you need to do exactly two things: send 5 outreach messages today, and publish one post on LinkedIn tomorrow. Not when the resume is ready. Now.`,
     data_thinker:`You have one specific problem: you believe that good data will win the argument. It will not. Hiring is a human decision made under time pressure by people who are not reading your methodology. They are reading your first line. If your first line does not immediately signal what problem you solve and what outcome you produce, you are invisible — regardless of how good the rest is. Your next 48 hours: open your LinkedIn profile right now and rewrite your headline. Then open your resume and rewrite the first bullet point of every position. Start there. The rest follows.`,
-    storyteller:`Your trap is this: you are so good at crafting the message that you will spend the entire 90 days crafting and not enough time sending. Quality is not the bottleneck. Volume is. You need 25 outreach messages a week, minimum. Some of them will be imperfect. Send them anyway. In the next 48 hours: draft 10 outreach messages using Template 1 from this guide. Personalize the first 5. Send all 10 today. Track who replies. Iterate tomorrow.`,
+    storyteller:`Your trap is this: you are so good at crafting the message that you will spend the entire 90 days crafting and not enough time sending. Quality is not the bottleneck. Volume is. You need a steady weekly rhythm of outreach messages. Some of them will be imperfect. Send them anyway. In the next 48 hours: draft 10 outreach messages using Template 1 from this guide. Personalize the first 5. Send all 10 today. Track who replies. Iterate tomorrow.`,
     strategic_mind:`You can see the whole board clearly. That is not the problem. The problem is that seeing clearly can become a substitute for moving. You have been building the perfect strategy in your head instead of running the experiment in real life. Strategies that never get tested are just sophisticated procrastination. In the next 48 hours: choose your top 3 target roles right now, identify 10 companies for each, and send your first 5 outreach messages before you go to bed tonight.`,
     bridge_builder:`You know how to build relationships. What you are probably not doing is building them intentionally enough, fast enough, with a clear enough ask attached to each one. Relationships without asks are social — not strategic. In the next 48 hours: write out a list of your 10 warmest professional contacts. For each one, write one specific thing you are asking for — an introduction, a referral, a 15-minute call. Send those messages today. Not next week. Today.`,
     knowledge_architect:`You are going to be tempted to spend the first month building a perfect knowledge map of your target industry before you reach out to anyone. Do not. The map is never complete enough, and waiting for completeness is how researchers lose months. Imperfect action beats perfect analysis every time in a job search. In the next 48 hours: pick the one sector you find most interesting, identify 10 companies in it, and send 3 outreach messages today using Template 1. You will learn more from those 3 messages than from any amount of additional research.`,
     entrepreneur:`Your risk is moving so fast in your head that you stop talking to real people. Every founder who failed at the idea stage failed because they validated with themselves instead of with the market. In the next 48 hours: identify 5 people who are 3–5 years ahead of you on the path you are considering. Write them a short, specific message asking for 20 minutes. Not to pitch. Not to network. To understand what they know now that they wished they had known when they were where you are.`,
     research_orchestrator:`You are a natural leader — but here is the thing about leaders in a job search: they wait too long for permission. You are probably waiting to feel more ready, more credentialed, more certain before you put yourself forward for leadership roles. Stop. The leadership track is self-selected, not assigned. In the next 48 hours: update your LinkedIn headline to include the word "lead" or "director" or "manager" next to your field. Then write down 5 organizations where you could immediately add value as a program leader. Message one of them today.`
-  }[type.id]||`Stop reading. Start doing. In the next 48 hours, you need exactly three things: your LinkedIn headline updated, 5 outreach messages sent, and your tracker open and running. Everything else is secondary. The researchers who land roles in 90 days are not the most qualified — they are the ones who started the fastest and adjusted the most ruthlessly. That clock started when you finished this assessment.`;
+  }[type.id]||`Stop reading. Start doing. In the next 48 hours, you need exactly three things: your LinkedIn headline updated, 5 outreach messages sent, and your tracker open and running. Everything else is secondary. What matters now is starting, then adjusting as you learn. That clock started when you finished this assessment.`;
 
   // ── SECTION BUILDER ──────────────────────────────────────
   function sec(eyebrow, title, body){
@@ -1811,7 +1859,8 @@ function footerHTML(){
     <span aria-hidden="true">·</span><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" target="_blank" rel="noopener">Academia to Industry</a>
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/" target="_blank" rel="noopener">La Valorisation</a>
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/cvlab" target="_blank" rel="noopener">CVLab</a>
-    <span aria-hidden="true">·</span><a href="/privacy.html">${tt('privacy')}</a>
+    <span aria-hidden="true">·</span><a href="/methode">${tt('method')}</a>
+    <span aria-hidden="true">·</span><a href="/privacy">${tt('privacy')}</a>
   </div>`;}
 function renderChrome(){
   document.documentElement.lang=LANG;
@@ -1896,7 +1945,7 @@ function bind(){
   const sk=document.getElementById('skip-btn');if(sk)sk.addEventListener('click',()=>{state.freeText='';submitQuiz();});
   const n=document.getElementById('nxt');if(n)n.addEventListener('click',()=>{if(state.step===FREE_STEP)submitQuiz();else go(1);});
   const b=document.getElementById('bck');if(b)b.addEventListener('click',()=>go(-1));
-  const sh=document.getElementById('share-btn');if(sh)sh.addEventListener('click',()=>{state.shareOpen=!state.shareOpen;render();const x=document.getElementById('share-btn');if(x)x.focus();});
+  const sh=document.getElementById('share-btn');if(sh)sh.addEventListener('click',()=>{state.shareOpen=!state.shareOpen;const box=document.getElementById('share-box');if(box)box.hidden=!state.shareOpen;sh.setAttribute('aria-expanded',String(state.shareOpen));sh.textContent=t(state.shareOpen?'hideShare':'share');});
   const cp=document.getElementById('copy-btn');if(cp)cp.addEventListener('click',copyLink);
   const del=document.getElementById('delete-btn');if(del)del.addEventListener('click',deleteMyResult);
   const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);

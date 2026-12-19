@@ -99,9 +99,18 @@ describe('fallback rendering is the legacy engine', () => {
     }
   });
 
-  it('keeps the legacy roadmap builder body unchanged (renamed legacyRoadmapHTML)', () => {
+  it('keeps the legacy roadmap builder (renamed legacyRoadmapHTML) with only the listed unsourced figures removed', () => {
     const body = (s: string) => s.slice(s.indexOf('\n'));
-    expect(body(fnSource(page, 'legacyRoadmapHTML'))).toBe(body(fnSource(legacy, 'buildRoadmapHTML')));
+    const edits = JSON.parse(readFileSync('tests/fixtures/legacy-roadmap-edits.json', 'utf8')) as [string, string][];
+    let expected = body(fnSource(legacy, 'buildRoadmapHTML'));
+    for (const [from, to] of edits) {
+      expect(expected.split(from).length - 1, from).toBe(1);
+      expected = expected.replace(from, () => to);
+    }
+    const cleaned = body(fnSource(page, 'legacyRoadmapHTML'));
+    expect(cleaned).toBe(expected);
+    // no invented statistics or benchmark rates left
+    expect(cleaned).not.toMatch(/\d+ ?x the rate|\d+\+ reactions|by \d+%|≥ \d+%|&lt; \d+%|25 outreach(es| messages) a week|15 tailored applications a week/);
   });
 
   it('no longer uses window.storage or the Google Apps Script endpoint', () => {
@@ -191,7 +200,7 @@ describe('hardening (Task 18)', () => {
   it('shows the conservative AI notice (Google may use the text), in both languages, on the free-text step', () => {
     const step = fnSource(page, 'freeTextHTML');
     expect(step).toContain("tt('aiNotice')");
-    expect(step).toContain('/privacy.html');
+    expect(step).toContain('href="/privacy"');
     expect(ui.en.aiNotice).toContain('improve its products');
     expect(ui.fr.aiNotice).toContain('améliorer ses produits');
   });
@@ -261,5 +270,194 @@ describe('language and copy (French by default, FR/EN switch)', () => {
 
   it('writes French without the point médian', () => {
     expect(uiPart('fr')).not.toContain('·e');
+  });
+});
+
+describe('results page and trust signals (phase 1, task 3)', () => {
+  const html = readFileSync('public/index.html', 'utf8');
+
+  it('orders the results: profile, top 5, 3 next actions, analysis, other paths, plan, share, email, private link', () => {
+    const src = fnSource(page, 'resultsHTML');
+    const order = ['class="profile"', 'careers-h', 'actionsHTML(an)', 'analysisTopHTML(an)', 'more-btn', 'roadmap-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
+    const at = order.map((k) => src.indexOf(k));
+    for (const [i, k] of order.entries()) expect(at[i], k).toBeGreaterThan(-1);
+    expect([...at].sort((a, b) => a - b)).toEqual(at);
+    expect(fnSource(page, 'resultHeaderHTML')).not.toContain('private-link');
+  });
+
+  it('shows the 3 next actions first and keeps any further step in the analysis', () => {
+    const c = vm.createContext({ LANG: 'fr', UI: ui, state: { result: null } });
+    vm.runInContext(['frTypo', 'fx', 't', 'esc'].map((n) => fnSource(page, n)).join('\n'), c);
+    vm.runInContext('const tt=(key,...a)=>esc(t(key,...a));', c);
+    vm.runInContext(page.slice(page.indexOf('const ACTIONS='), page.indexOf('function analysisTopHTML(')), c);
+    vm.runInContext(fnSource(page, 'analysisTopHTML'), c);
+    const an = { opening: 'o', strengths: 's', careerFit: 'f', challenge: 'c', nextSteps: ['un', 'deux', 'trois', 'quatre'] };
+    const actions = vm.runInContext('actionsHTML', c)(an) as string;
+    expect(actions).toContain('Vos 3 prochaines actions');
+    expect(actions).toContain('trois');
+    expect(actions).not.toContain('quatre');
+    const rest = vm.runInContext('analysisTopHTML', c)(an) as string;
+    expect(rest).toContain('quatre');
+    expect(rest).not.toContain('>un<');
+  });
+
+  it('hides the community block until every number shown is at least 200', () => {
+    const c = vm.createContext({ LANG: 'fr', UI: ui, state: {} as Record<string, unknown> });
+    vm.runInContext(['frTypo', 'fx', 't', 'esc'].map((n) => fnSource(page, n)).join('\n'), c);
+    vm.runInContext(`const tt=(key,...a)=>esc(t(key,...a));const tx=s=>fx(String(s??''));const approx=v=>v==='<5'?'&lt;5':typeof v==='number'?\`≈\${v}\`:'0';
+      const shownSnap=()=>({profile:{id:'data_thinker',name:'Le Penseur des données'}});const COMMUNITY_MIN=200;`, c);
+    vm.runInContext(fnSource(page, 'communityHTML'), c);
+    const run = (stats: unknown): string => {
+      (c as { state: Record<string, unknown> }).state.stats = stats;
+      return vm.runInContext('communityHTML()', c);
+    };
+    expect(run(undefined)).toBe('');
+    expect(run('loading')).toBe('');
+    expect(run(null)).toBe('');
+    expect(run({ profile: { total: '<5', buckets: {} } })).toBe('');
+    expect(run({ profile: { total: 195, buckets: { data_thinker: 50 } } })).toBe('');
+    const big = run({ profile: { total: 400, buckets: { data_thinker: 50 } } });
+    expect(big).toContain('≈400');
+    expect(big).not.toContain('≈50');
+    expect(run({ profile: { total: 900, buckets: { data_thinker: 250 } } })).toContain('≈250');
+  });
+
+  it('shows profile and careers in the current language when the result was saved in the other one', () => {
+    const c = vm.createContext({ LANG: 'en', content: null as unknown });
+    vm.runInContext(page.slice(page.indexOf('const CAREER_ALIASES='), page.indexOf('const shownSnap=')), c);
+    const localSnap = vm.runInContext('localSnap', c);
+    const snap = {
+      lang: 'fr',
+      profile: { id: 'data_thinker', name: 'Le Penseur des données', tagline: 'fr', description: 'fr', color: '#7F77DD' },
+      careers: [
+        { id: 'data-scientist', title: 'Data scientist (fr)', description: 'fr', sector: 'Industry', level: 'top' },
+        { id: 'life-sciences-strategy-consultant', title: 'Consultant (fr)', description: 'fr', sector: 'Consulting' },
+        { id: 'unknown-id', title: 'Inconnu', description: 'fr', sector: 'Industry' },
+      ],
+      analysis: { opening: 'texte' },
+    };
+    expect(localSnap(snap)).toBe(snap); // content not loaded yet
+    (c as { content: unknown }).content = {
+      profileTypes: [{ id: 'data_thinker', name: 'The Data Thinker', tagline: 'en tag', description: 'en desc' }],
+      careers: [
+        { id: 'data-scientist', title: 'Data Scientist', description: 'en' },
+        { id: 'management-consultant-life-sciences', title: 'Management Consultant', description: 'en' },
+      ],
+    };
+    const out = localSnap(snap);
+    expect(out.profile).toEqual({ id: 'data_thinker', name: 'The Data Thinker', tagline: 'en tag', description: 'en desc', color: '#7F77DD' });
+    expect(out.careers.map((j: { title: string }) => j.title)).toEqual(['Data Scientist', 'Management Consultant', 'Inconnu']);
+    expect(out.careers[0].level).toBe('top');
+    expect(out.analysis).toBe(snap.analysis); // the written analysis stays as written
+    expect(localSnap({ ...snap, lang: 'en' }).profile.name).toBe('Le Penseur des données');
+  });
+
+  it('counts the questions the same way everywhere: 9 questions plus 1 optional', () => {
+    const quiz = JSON.parse(readFileSync('content/seed/quiz-diagnostic.json', 'utf8')) as { questions: unknown[] };
+    // 10 quiz questions on 9 screens (work style and risk share one), then the optional free text
+    expect(quiz.questions).toHaveLength(10);
+    expect(page).toMatch(/const FREE_STEP=9,RESULT_STEP=10;/);
+    expect(ui.fr.introStats[1]).toEqual(['9', 'questions et 1 facultative']);
+    expect(ui.en.introStats[1]).toEqual(['9', 'questions plus 1 optional']);
+    expect(ui.fr.intro.end.sub).toContain('9 questions honnêtes, plus 1 facultative');
+    expect(ui.en.intro.end.sub).toContain('9 honest questions, plus 1 optional');
+    expect(ui.fr.metaDesc).toContain('9 questions et 1 facultative');
+    expect(ui.en.metaDesc).toContain('9 questions plus 1 optional');
+    expect(html).toMatch(/<meta name="description" content="[^"]*9 questions et 1 facultative/);
+    expect(ui.fr.qOf(3, 9)).toBe('Question 3 sur 9');
+    for (const f of ['public/index.html', 'public/methode.html']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/\b(8|10) questions\b|Question 10 (sur|of) 10|huit questions/i);
+    }
+  });
+
+  it('says 80 careers and has exactly 80 published careers', () => {
+    const careers = JSON.parse(readFileSync('content/seed/careers.json', 'utf8')) as { published: boolean }[];
+    expect(careers.filter((c) => c.published)).toHaveLength(80);
+    expect(ui.fr.introStats[0][0]).toBe('80');
+  });
+
+  it('names Google (Gemini) and, as backup, Cloudflare (Workers AI) under the free text, like privacy.html', () => {
+    for (const lang of ['fr', 'en'] as const) {
+      expect(ui[lang].aiNotice).toContain('Google (Gemini)');
+      expect(ui[lang].aiNotice).toContain('Cloudflare (Workers AI)');
+    }
+    const privacy = readFileSync('public/privacy.html', 'utf8');
+    expect(privacy).toContain('Google (Gemini)');
+    expect(privacy).toContain('Cloudflare (Workers AI)');
+    expect(page).not.toMatch(/Mistral/);
+  });
+
+  it('shows the letter keys on the strengths cards, since its help text mentions them', () => {
+    expect(fnSource(page, 'skillsHTML')).toContain('<span class="opt-key" aria-hidden="true">${KEYS[i]}</span>');
+    expect(fnSource(page, 'skillsHTML')).toContain("tt('kbMulti','I')");
+  });
+
+  it('gives the language switch and the footer links a 44 px tap target', () => {
+    expect(html).toMatch(/\.lang button\{[^}]*min-height:44px/);
+    expect(html).toMatch(/\.foot-in a\{[^}]*min-height:44px/);
+  });
+
+  it('frames the plan for every rhythm, not only an active job search', () => {
+    expect(ui.fr.rmTitle).toBe('Votre plan sur 90 jours, à votre rythme');
+    expect(ui.en.rmTitle).toBe('Your 90-day plan, at your own pace');
+    expect(uiPart('fr')).not.toContain('décrocher une offre');
+    expect(uiPart('en')).not.toContain('land a job offer');
+  });
+
+  it('links the method page from the footer and the results', () => {
+    expect(fnSource(page, 'footerHTML')).toContain('href="/methode"');
+    expect(fnSource(page, 'resultsHTML')).toContain('href="/methode"');
+  });
+
+  it('declares a 1200×630 og:image and a large Twitter card; LinkedIn shares the site URL', () => {
+    expect(html).toContain('<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">');
+    expect(html).toContain('<meta property="og:image:width" content="1200">');
+    expect(html).toContain('<meta property="og:image:height" content="630">');
+    expect(html).toMatch(/<meta property="og:image:alt" content="[^"]+">/);
+    expect(html).toContain('<meta name="twitter:card" content="summary_large_image">');
+    expect(fnSource(page, 'shareHTML')).toContain('share-offsite/?url=${encodeURIComponent(SITE)}');
+    const png = readFileSync('public/img/og.png');
+    expect(png.subarray(1, 4).toString()).toBe('PNG');
+    expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
+  });
+});
+
+describe('method page and visibility', () => {
+  const methode = readFileSync('public/methode.html', 'utf8');
+  const section = (lang: 'fr' | 'en') => methode.slice(methode.indexOf(`<section id="${lang}"`), methode.indexOf('</section>', methode.indexOf(`<section id="${lang}"`)));
+
+  it('has a French method page with an English version, in the first person, dated', () => {
+    expect(methode).toMatch(/^<html lang="fr">$/m);
+    const fr = section('fr'), en = section('en');
+    expect(fr).toContain('docteur en oncologie');
+    expect(fr).toContain('pas un test psychométrique validé');
+    expect(fr).toContain('Dernière mise à jour\u00a0: décembre 2026');
+    expect(en).toContain('not a validated psychometric test');
+    expect(en).toContain('Last updated: December 2026');
+    expect(fr).not.toMatch(/\b(nous|nos|notre)\b/i);
+    expect(en).not.toMatch(/\b(we|our|us)\b/i);
+    // French typography: no plain space before high punctuation or inside guillemets
+    expect(fr.replace(/<[^>]+>/g, '')).not.toMatch(/ [:;?!»]|« /);
+    for (const tag of ['<meta name="referrer" content="strict-origin-when-cross-origin">', '/fonts/fonts.css?v=2', 'href="/favicon.svg"', '<link rel="canonical" href="https://apres-these.pages.dev/methode">']) {
+      expect(methode).toContain(tag);
+    }
+    expect(methode).toMatch(/\.lang button\{[^}]*min-height:44px/);
+  });
+
+  it('serves a real robots.txt and a sitemap of the home, method and privacy pages', () => {
+    const robots = readFileSync('public/robots.txt', 'utf8');
+    expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
+    expect(robots).toContain('Disallow: /api/');
+    const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(locs).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy']);
+    expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
+  });
+
+  it('has a 404 page (Cloudflare Pages then answers unknown paths with a real 404 instead of the app)', () => {
+    const notFound = readFileSync('public/404.html', 'utf8');
+    expect(notFound).toContain('<meta name="robots" content="noindex">');
+    expect(notFound).toContain('href="/"');
+    // results are opened with ?r=<token> on the home page, never with a path, so no rewrite is needed
+    expect(page).toContain('`${location.origin}/?r=${encodeURIComponent(state.publicToken||\'\')}`');
   });
 });
