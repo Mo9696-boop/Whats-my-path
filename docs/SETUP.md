@@ -26,7 +26,7 @@ Keep these values private (never paste them in a chat, an email or a public file
 
    This key is a secret: it bypasses every access rule. Wherever this guide says `SUPABASE_SERVICE_ROLE_KEY`, paste this key.
 4. Link the project from your terminal: `npx supabase login`, then `npx supabase link` and choose your project. It may ask for the database password from step 2.
-5. Create all the tables: `npx supabase db push`. This applies **all** migration files in `supabase/migrations/`, in order. Say yes when asked (it may ask for the database password again).
+5. Create all the tables: `npx supabase db push --remote` (`--remote` targets your online project; without it newer versions try a local database). This applies **all** migration files in `supabase/migrations/`, in order. Say yes when asked (it may ask for the database password again).
 6. Load the careers content (replace the two values; keep the quotes):
    - PowerShell: `$env:SUPABASE_URL="https://xxxx.supabase.co"; $env:SUPABASE_SERVICE_ROLE_KEY="..."; npx tsx scripts/seed.ts`
    - Git Bash: `SUPABASE_URL="https://xxxx.supabase.co" SUPABASE_SERVICE_ROLE_KEY="..." npx tsx scripts/seed.ts`
