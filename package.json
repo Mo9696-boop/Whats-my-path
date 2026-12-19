@@ -21,6 +21,7 @@
   "homepage": "https://github.com/Mo9696-boop/Whats-my-path#readme",
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261217.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
     "@fontsource/dm-sans": "^5.3.1",
     "@fontsource/plus-jakarta-sans": "^5.3.1",
     "@types/node": "^26.6.12",
