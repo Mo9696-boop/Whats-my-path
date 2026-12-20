@@ -167,19 +167,25 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .loading{display:flex;flex-direction:column;align-items:center;text-align:center;padding:72px 0 40px}
 .pl{display:block;width:min(420px,84vw);height:auto;overflow:visible;margin:0 auto 22px}
 .rm-loading .pl{width:min(340px,78vw)}
-.pl .pl-beam{transform-box:view-box;transform-origin:162px 596px;animation:plBeam 4.8s cubic-bezier(.65,0,.35,1) infinite}
-.pl .pl-spark{transform-box:view-box;transform-origin:162px 596px;animation:plSpark 4.8s cubic-bezier(.65,0,.35,1) infinite}
-.pl .pl-flash{transform-box:fill-box;transform-origin:center;animation:plFlash 4.8s ease-out infinite}
-.pl .pl-ray{transform-box:view-box;transform-origin:806px 592px;animation:plRay 4.8s cubic-bezier(.16,1,.3,1) infinite both}
-.pl .pl-sheen{transform-box:view-box;animation:plSheen 4.8s cubic-bezier(.45,0,.2,1) infinite}
-.pl .pl-dot{transform-box:view-box;transform-origin:806px 592px;animation:plDot 4.8s cubic-bezier(.2,.7,.3,1) infinite both}
-@keyframes plBeam{0%{transform:scaleX(0);opacity:1}18%{transform:scaleX(1)}80%{transform:scaleX(1);opacity:1}92%,100%{transform:scaleX(1);opacity:0}}
-@keyframes plSpark{0%{transform:translateX(0);opacity:0}3%{opacity:1}18%{transform:translateX(644px);opacity:1}24%,100%{transform:translateX(644px);opacity:0}}
-@keyframes plFlash{0%,16%{transform:scale(0);opacity:0}21%{transform:scale(1.5);opacity:.9}32%{transform:scale(.9);opacity:.5}80%{transform:scale(1);opacity:.45}92%,100%{transform:scale(1);opacity:0}}
-@keyframes plRay{0%,18%{transform:scaleX(0);opacity:1}38%{transform:scaleX(1)}80%{transform:scaleX(1);opacity:1}92%,100%{transform:scaleX(1);opacity:0}}
-@keyframes plSheen{0%,38%{transform:translateX(-140px)}74%,100%{transform:translateX(640px)}}
-@keyframes plDot{0%,30%{transform:rotate(var(--a)) translateX(0);opacity:0}38%{opacity:1}84%{transform:rotate(var(--a)) translateX(var(--d));opacity:0}100%{transform:rotate(var(--a)) translateX(var(--d));opacity:0}}
-@media (prefers-reduced-motion:reduce){.pl *{animation:none!important}.pl .pl-spark,.pl .pl-dot,.pl .pl-sheen{display:none}}
+.pl .pl-beam{transform-box:view-box;transform-origin:162px 596px;animation:plBeam 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-spark{transform-box:view-box;transform-origin:162px 596px;animation:plSpark 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-flash{transform-box:fill-box;transform-origin:center;animation:plFlash 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(1){transform-box:view-box;transform-origin:806px 592px;animation:plRay0 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(2){transform-box:view-box;transform-origin:806px 592px;animation:plRay1 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(3){transform-box:view-box;transform-origin:806px 592px;animation:plRay2 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(4){transform-box:view-box;transform-origin:806px 592px;animation:plRay3 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(5){transform-box:view-box;transform-origin:806px 592px;animation:plRay4 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl .pl-ray:nth-child(6){transform-box:view-box;transform-origin:806px 592px;animation:plRay5 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+@keyframes plBeam{0%,6%{transform:scaleX(0)}40%,100%{transform:scaleX(1)}}
+@keyframes plSpark{0%,6%{transform:translateX(0);opacity:0}11%{opacity:1}40%{transform:translateX(644px);opacity:1}50%,100%{transform:translateX(644px);opacity:0}}
+@keyframes plFlash{0%,36%{transform:scale(0);opacity:0}50%{transform:scale(1.25);opacity:.85}62%,100%{transform:scale(1);opacity:.55}}
+@keyframes plRay0{0%,40%{transform:scaleX(0)}76%,100%{transform:scaleX(1)}}
+@keyframes plRay1{0%,44%{transform:scaleX(0)}80%,100%{transform:scaleX(1)}}
+@keyframes plRay2{0%,48%{transform:scaleX(0)}84%,100%{transform:scaleX(1)}}
+@keyframes plRay3{0%,52%{transform:scaleX(0)}88%,100%{transform:scaleX(1)}}
+@keyframes plRay4{0%,56%{transform:scaleX(0)}92%,100%{transform:scaleX(1)}}
+@keyframes plRay5{0%,60%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.pl *{animation:none!important}.pl .pl-spark{display:none}}
 .spinner{width:52px;height:52px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--route);animation:spin .9s linear infinite;margin-bottom:26px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .load-title{font-family:var(--serif);font-size:26px;font-weight:560;letter-spacing:-.4px}
@@ -1061,8 +1067,8 @@ function fdotClick(){
 }
 
 // ── LOADING ──────────────────────────────────────────────
-// Logo prism, animated in place (transparent, forward-only loop; static under reduced motion).
-const LOAD_PRISM='<svg class="pl" viewBox="150 120 1240 760" aria-hidden="true" focusable="false"><defs><radialGradient id="plGlow"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".35" stop-color="#FFF3C4" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient><linearGradient id="plSheenG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="plRays"><path d="M806 592L1342 401L1352 430Z"/><path d="M806 592L1362 470L1368 500Z"/><path d="M806 592L1373 541L1375 572Z"/><path d="M806 592L1375 613L1373 643Z"/><path d="M806 592L1367 684L1362 714Z"/><path d="M806 592L1352 754L1342 783Z"/></clipPath></defs><path class="pl-beam" fill="#12263A" d="M162 587H757V605H162Z"/><g><path class="pl-ray" style="animation-delay:0.00s" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="pl-ray" style="animation-delay:0.07s" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="pl-ray" style="animation-delay:0.14s" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="pl-ray" style="animation-delay:0.21s" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="pl-ray" style="animation-delay:0.28s" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="pl-ray" style="animation-delay:0.35s" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></g><g clip-path="url(#plRays)"><rect class="pl-sheen" x="806" y="380" width="150" height="420" fill="url(#plSheenG)"/></g><circle class="pl-dot" style="--a:-17deg;--d:420px;animation-delay:0.00s" cx="806" cy="592" r="6" fill="#A98BEE"/><circle class="pl-dot" style="--a:-9deg;--d:470px;animation-delay:0.05s" cx="806" cy="592" r="6" fill="#6F97F0"/><circle class="pl-dot" style="--a:-3deg;--d:520px;animation-delay:0.10s" cx="806" cy="592" r="6" fill="#4CC5D9"/><circle class="pl-dot" style="--a:4deg;--d:500px;animation-delay:0.15s" cx="806" cy="592" r="6" fill="#72C98C"/><circle class="pl-dot" style="--a:10deg;--d:460px;animation-delay:0.20s" cx="806" cy="592" r="6" fill="#E7C962"/><circle class="pl-dot" style="--a:16deg;--d:430px;animation-delay:0.25s" cx="806" cy="592" r="6" fill="#EF7E6C"/><circle class="pl-dot" style="--a:-12deg;--d:330px;animation-delay:0.30s" cx="806" cy="592" r="6" fill="#6F97F0"/><circle class="pl-dot" style="--a:7deg;--d:360px;animation-delay:0.35s" cx="806" cy="592" r="6" fill="#E7C962"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><circle class="pl-flash" cx="806" cy="592" r="70" fill="url(#plGlow)"/><circle class="pl-spark" cx="162" cy="596" r="16" fill="url(#plGlow)"/></svg>';
+// Logo prism, animated in place (transparent; plays forward then smoothly back; static under reduced motion).
+const LOAD_PRISM='<svg class="pl" viewBox="150 120 1240 760" aria-hidden="true" focusable="false"><defs><radialGradient id="plGlow"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".35" stop-color="#FFF3C4" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient></defs><path class="pl-beam" fill="#12263A" d="M162 587H757V605H162Z"/><g><path class="pl-ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="pl-ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="pl-ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="pl-ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="pl-ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="pl-ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></g><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><circle class="pl-flash" cx="806" cy="592" r="70" fill="url(#plGlow)"/><circle class="pl-spark" cx="162" cy="596" r="16" fill="url(#plGlow)"/></svg>';
 function loadVisual(){return LOAD_PRISM;}
 function loadingHTML(){return`<div class="loading" role="status">
   ${loadVisual()}
