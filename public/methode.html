@@ -142,6 +142,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
   <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
   <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
   <a href="/metiers/" id="metiers-link">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" id="dict-link">Dictionnaire CV</a><span aria-hidden="true">·</span>
   <a href="/privacy" id="privacy-link">Confidentialité</a>
 </footer>
 <script>
@@ -155,6 +156,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
     document.title=l==='fr'?"Méthode et auteur · L'Après-Thèse":"Method and author · L'Après-Thèse";
     document.getElementById('privacy-link').textContent=l==='fr'?'Confidentialité':'Privacy';
     document.getElementById('metiers-link').textContent=l==='fr'?'Métiers':'Careers';
+    document.getElementById('dict-link').textContent=l==='fr'?'Dictionnaire CV':'CV dictionary';
     var bs=document.querySelectorAll('[data-lang]');for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-lang')===l));
   }
   var bs=document.querySelectorAll('[data-lang]');
