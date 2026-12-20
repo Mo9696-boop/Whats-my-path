@@ -261,6 +261,8 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .jb{padding:0 16px 16px 16px;border-top:1px solid var(--grid)}
 .jb p{font-size:15px;color:var(--ink2);line-height:1.7;margin-top:12px}
 .jb-lbl{font-size:13px;font-weight:700;margin-top:12px}
+.jb-page a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--route)}
+.jb p.jb-page{margin-top:4px}
 .rm-teaser{background:#fff;border:1.5px solid var(--route);border-radius:16px;padding:26px 24px;margin:34px 0}
 .rm-teaser .kicker{margin-bottom:8px}
 .rm-teaser h2{font-family:var(--serif);font-size:clamp(24px,4vw,30px);font-weight:560;letter-spacing:-.5px;line-height:1.15;max-width:22ch}
@@ -526,7 +528,7 @@ fr:{
   aiFallback:"Une analyse personnelle n'est pas disponible pour le moment : voici votre analyse standard.",
   aiFail:'Impossible de rédiger votre analyse pour le moment. Veuillez réessayer plus tard.',
   aiBadge:'Analyse personnelle',
-  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',method:'Méthode et auteur',linkBoxH:'Votre résultat',
+  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',careersLink:'Métiers',seePage:'Voir la fiche',method:'Méthode et auteur',linkBoxH:'Votre résultat',
   snapshot:'Votre profil en bref',
   careersH:'Vos 5 pistes les plus solides',whyFits:'Pourquoi ce métier vous correspond',
   moreShow:n=>`${n} autre${n>1?'s':''} piste${n>1?'s':''} à explorer`,moreHide:'Masquer les autres pistes',
@@ -610,7 +612,7 @@ en:{
   aiFallback:'A personal analysis is not available right now, so your standard analysis is shown.',
   aiFail:'Could not write your analysis right now. Please try again later.',
   aiBadge:'Personal analysis',
-  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',method:'Method and author',linkBoxH:'Your result',
+  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',careersLink:'Careers',seePage:'See the career page',method:'Method and author',linkBoxH:'Your result',
   snapshot:'Your profile at a glance',
   careersH:'Your 5 strongest paths',whyFits:'Why it fits you',
   moreShow:n=>`${n} more path${n>1?'s':''} to explore`,moreHide:'Hide the other paths',
@@ -1250,6 +1252,12 @@ const shownSnap=()=>localSnap(resultSnap());
 // Level from the snapshot; snapshots saved before levels existed (and the in-browser fallback) carry only the old 0-100 score.
 const LEVELS={top:'lvTop',good:'lvGood',explore:'lvExplore'};
 function levelOf(j,i){if(Object.prototype.hasOwnProperty.call(LEVELS,j.level))return j.level;const s=Number(j.score)||0;return i<3&&s>=70?'top':s>=50?'good':'explore';}
+// Career pages built by scripts/build-career-pages.mjs: { careerId: slug }. Loaded once; cards link to the page when one exists.
+let careerPages={};
+fetch('/metiers/pages.json').then(r=>r.ok?r.json():{}).then(p=>{
+  careerPages=p&&typeof p==='object'?p:{};
+  if(Object.keys(careerPages).length&&document.querySelector('.jlist'))render();
+}).catch(()=>{});
 function careerHTML(j,i,pill){
   const lv=levelOf(j,i);const mc=Array.isArray(j.matchedCategories)?j.matchedCategories:[];
   return`<article class="career lv-${lv}">
@@ -1261,6 +1269,7 @@ function careerHTML(j,i,pill){
     <div class="jb" id="jb-${i}" hidden>
       <p>${esc(tx(j.description))}</p>
       ${mc.length?`<p class="jb-lbl">${tt('whyFits')}</p><div class="pills">${mc.map(pill).join('')}</div>`:''}
+      ${careerPages[j.id]?`<p class="jb-page"><a href="/metiers/${encodeURIComponent(careerPages[j.id])}">${tt('seePage')} →</a></p>`:''}
     </div>
   </article>`;
 }
@@ -1886,6 +1895,7 @@ function footerHTML(){
     <span aria-hidden="true">·</span><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" target="_blank" rel="noopener">Academia to Industry</a>
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/" target="_blank" rel="noopener">La Valorisation</a>
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/cvlab" target="_blank" rel="noopener">CVLab</a>
+    <span aria-hidden="true">·</span><a href="/metiers/">${tt('careersLink')}</a>
     <span aria-hidden="true">·</span><a href="/methode">${tt('method')}</a>
     <span aria-hidden="true">·</span><a href="/privacy">${tt('privacy')}</a>
   </div>`;}

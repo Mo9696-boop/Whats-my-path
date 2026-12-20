@@ -141,6 +141,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 <footer>
   <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
   <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" id="metiers-link">Métiers</a><span aria-hidden="true">·</span>
   <a href="/privacy" id="privacy-link">Confidentialité</a>
 </footer>
 <script>
@@ -153,6 +154,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
     document.getElementById('fr').hidden=l!=='fr';document.getElementById('en').hidden=l!=='en';
     document.title=l==='fr'?"Méthode et auteur · L'Après-Thèse":"Method and author · L'Après-Thèse";
     document.getElementById('privacy-link').textContent=l==='fr'?'Confidentialité':'Privacy';
+    document.getElementById('metiers-link').textContent=l==='fr'?'Métiers':'Careers';
     var bs=document.querySelectorAll('[data-lang]');for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-lang')===l));
   }
   var bs=document.querySelectorAll('[data-lang]');

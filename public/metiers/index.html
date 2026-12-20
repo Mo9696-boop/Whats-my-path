@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Les métiers après une thèse · L'Après-Thèse</title>
+<meta name="description" content="Les 80 métiers ouverts aux docteurs du catalogue de L'Après-Thèse, à filtrer par secteur et par discipline, avec des fiches détaillées : accès après la thèse, salaire sourcé, offres.">
+<meta property="og:title" content="Les métiers après une thèse · L'Après-Thèse">
+<meta property="og:description" content="Les 80 métiers ouverts aux docteurs du catalogue de L'Après-Thèse, à filtrer par secteur et par discipline, avec des fiches détaillées : accès après la thèse, salaire sourcé, offres.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
+html:not(.js) [data-l="en"]::before{content:' / '}
+.filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
+.filters label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
+.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.count{font-size:14.5px;margin:.25rem 0 1rem}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;flex-direction:column}
+.card.has-page{border-color:#9FC9AE;background:#FBFDF9}
+.card h3 a{color:var(--ink);text-decoration-color:var(--route)}
+.card-m{font-size:13px;font-weight:700;color:var(--route);margin:.1rem 0 .35rem}
+.card-d{font-size:14.5px;margin-bottom:.5rem}
+.cmp{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:auto;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer}
+.cmp input{width:20px;height:20px;accent-color:var(--route)}
+.cmp-bar{position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:1rem -12px 0;padding:10px 12px;background:var(--ink);color:#fff;border-radius:12px}
+.cmp-bar p{color:#fff;margin:0;font-size:14.5px}
+.btn{font:600 15px/1 'DM Sans',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.btn-go{background:var(--mark);border-color:var(--mark)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.cmp-out{margin-top:1.25rem;padding-top:.25rem;border-top:1px solid var(--line)}
+.cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.cmp-grid{display:grid;gap:12px}
+.cmp-col{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.cmp-col h4{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1rem 0 .25rem}
+.cmp-col p,.cmp-col li{font-size:14.5px}
+.cmp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main class="wide">
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<h1><span data-l="fr" lang="fr">Les métiers après une thèse</span><span data-l="en" lang="en">Careers after a PhD</span></h1>
+<p class="lead"><span data-l="fr" lang="fr">Les 80 métiers du catalogue du diagnostic. 10 ont déjà une fiche détaillée (accès après une thèse, salaire sourcé, offres, pièges) ; les autres arrivent.</span><span data-l="en" lang="en">The 80 careers in the assessment catalogue. 10 already have a detailed page (how a PhD gets in, sourced salary, job offers, pitfalls); the others are coming.</span></p>
+
+<div class="filters" role="search">
+  <label for="f-sector"><span data-l="fr" lang="fr">Secteur</span><span data-l="en" lang="en">Sector</span><select id="f-sector"><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option><option value="Academia" data-fr="Monde académique" data-en="Academia">Monde académique</option><option value="Industry" data-fr="Industrie" data-en="Industry">Industrie</option><option value="Pharma / CRO" data-fr="Pharma / CRO" data-en="Pharma / CRO">Pharma / CRO</option><option value="Finance &amp; VC" data-fr="Finance et capital-risque" data-en="Finance &amp; VC">Finance et capital-risque</option><option value="Communication" data-fr="Communication" data-en="Communication">Communication</option><option value="Policy &amp; Gov." data-fr="Politiques publiques et administration" data-en="Policy &amp; Gov.">Politiques publiques et administration</option><option value="Operations" data-fr="Opérations" data-en="Operations">Opérations</option><option value="Consulting" data-fr="Conseil" data-en="Consulting">Conseil</option></select></label>
+  <label for="f-field"><span data-l="fr" lang="fr">Discipline</span><span data-l="en" lang="en">Field</span><select id="f-field"><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option><option value="life_sci" data-fr="Sciences de la vie et biologie" data-en="Life Sciences &amp; Biology">Sciences de la vie et biologie</option><option value="medicine" data-fr="Médecine et recherche clinique" data-en="Medicine &amp; Clinical Research">Médecine et recherche clinique</option><option value="chemistry" data-fr="Chimie et matériaux" data-en="Chemistry &amp; Materials">Chimie et matériaux</option><option value="physics" data-fr="Physique et ingénierie" data-en="Physics &amp; Engineering">Physique et ingénierie</option><option value="cs_data" data-fr="Informatique et données" data-en="Computer Science &amp; Data">Informatique et données</option><option value="env_sci" data-fr="Sciences de l'environnement" data-en="Environmental Sciences">Sciences de l'environnement</option><option value="social" data-fr="Sciences humaines et sociales" data-en="Social Sciences &amp; Humanities">Sciences humaines et sociales</option><option value="math" data-fr="Mathématiques et statistiques" data-en="Mathematics &amp; Statistics">Mathématiques et statistiques</option></select></label>
+</div>
+<p class="count"><span id="count" aria-live="polite"></span> <span data-l="fr" lang="fr">Cochez « Comparer » sur 2 ou 3 fiches pour les voir côte à côte.</span><span data-l="en" lang="en">Tick &quot;Compare&quot; on 2 or 3 pages to see them side by side.</span></p>
+
+<div class="cmp-out" id="cmp-out" tabindex="-1" hidden>
+  <div class="cmp-head"><h2><span data-l="fr" lang="fr">Comparaison</span><span data-l="en" lang="en">Comparison</span></h2><button type="button" class="btn" id="cmp-close"><span data-l="fr" lang="fr">Fermer</span><span data-l="en" lang="en">Close</span></button></div>
+  <div class="cmp-scroll"><div class="cmp-grid" id="cmp-grid"></div></div>
+</div>
+
+<ul class="cards">
+<li class="card has-page" data-id="postdoctoral-researcher" data-sector="Academia" data-fields="any">
+<h3 id="t-postdoctoral-researcher"><a href="/metiers/post-doctorat"><span data-l="fr" lang="fr">Post-doctorat</span><span data-l="en" lang="en">Postdoctoral Researcher</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un contrat de recherche à durée déterminée après la thèse, en France ou à l'étranger, dans un laboratoire public ou une fondation. Vous approfondissez un nouveau sujet, publiez et préparez les concours ou les candidatures aux postes permanents.</span><span data-l="en" lang="en">A fixed-term research contract after the PhD, in France or abroad, in a public lab or a foundation. You go deeper into a new topic, publish, and prepare the competitive exams or applications for permanent posts.</span></p>
+<label class="cmp"><input type="checkbox" value="postdoctoral-researcher" aria-describedby="t-postdoctoral-researcher"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="research-fellow" data-sector="Academia" data-fields="any">
+<h3 id="t-research-fellow"><a href="/metiers/chercheur-contractuel"><span data-l="fr" lang="fr">Chercheur contractuel (Research Fellow)</span><span data-l="en" lang="en">Research Fellow (fixed-term)</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un poste de recherche à durée déterminée, souvent financé par une bourse ou un projet (ERC, ANR, fondation), avec plus d'autonomie qu'un post-doctorat classique. Ce n'est pas un poste permanent : en France, les postes permanents de chercheur passent par les concours des organismes de recherche.</span><span data-l="en" lang="en">A fixed-term research post, often funded by a grant or a project (ERC, ANR, a foundation), with more autonomy than a standard postdoc. It is not a permanent post: in France, permanent researcher posts go through the research organisations' competitive exams.</span></p>
+<label class="cmp"><input type="checkbox" value="research-fellow" aria-describedby="t-research-fellow"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="research-scientist-academic" data-sector="Academia" data-fields="any">
+<h3 id="t-research-scientist-academic"><a href="/metiers/charge-de-recherche"><span data-l="fr" lang="fr">Chargé de recherche (CNRS, Inserm, INRAE…)</span><span data-l="en" lang="en">Permanent Research Scientist (CNRS, Inserm, INRAE…)</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un poste permanent de chercheur dans un organisme public de recherche, sans charge d'enseignement obligatoire. Le recrutement se fait par un concours annuel très sélectif (CNRS, Inserm, INRAE, IRD…), en général après un ou plusieurs post-doctorats.</span><span data-l="en" lang="en">A permanent researcher post in a public research organisation, with no compulsory teaching. Recruitment is through a yearly, highly selective competitive exam (CNRS, Inserm, INRAE, IRD…), usually after one or more postdocs.</span></p>
+<label class="cmp"><input type="checkbox" value="research-scientist-academic" aria-describedby="t-research-scientist-academic"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="research-engineer" data-sector="Academia" data-fields="any">
+<h3 id="t-research-engineer"><a href="/metiers/ingenieur-de-recherche"><span data-l="fr" lang="fr">Ingénieur de recherche ou d'études (IR, IGE)</span><span data-l="en" lang="en">Research Engineer (IR / IGE, public research)</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un poste d'ingénieur dans un laboratoire public : faire tourner une plateforme, développer des méthodes, gérer des données ou des équipements. Les postes permanents passent par les concours ITRF (universités) ou ceux des organismes (CNRS, Inserm, INRAE…) ; on trouve aussi beaucoup de CDD.</span><span data-l="en" lang="en">An engineer post in a public lab: running a platform, developing methods, managing data or equipment. Permanent posts go through the ITRF competitive exams (universities) or those of the research organisations (CNRS, Inserm, INRAE…); there are also many fixed-term contracts.</span></p>
+<label class="cmp"><input type="checkbox" value="research-engineer" aria-describedby="t-research-engineer"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="r-d-scientist" data-sector="Industry" data-fields="life_sci medicine chemistry physics env_sci">
+<h3 id="t-r-d-scientist"><a href="/metiers/chercheur-rd"><span data-l="fr" lang="fr">Chercheur R&amp;D (Scientist R&amp;D)</span><span data-l="en" lang="en">R&amp;D Scientist</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez et réalisez les expériences qui font avancer le développement de produits ou de thérapies en entreprise. Science de paillasse et stratégie de recherche vont de pair.</span><span data-l="en" lang="en">Design and execute experiments that drive product or therapeutic development in a company setting. Bench science and research strategy go hand in hand.</span></p>
+<label class="cmp"><input type="checkbox" value="r-d-scientist" aria-describedby="t-r-d-scientist"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="lab-manager" data-sector="Academia" data-fields="life_sci medicine chemistry physics env_sci">
+<h3 id="t-lab-manager"><a href="/metiers/responsable-de-laboratoire"><span data-l="fr" lang="fr">Responsable de laboratoire</span><span data-l="en" lang="en">Lab Manager</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Gérez le fonctionnement quotidien d'un laboratoire de recherche : personnel, fournitures, équipements et sécurité. Vous rendez la science possible sans la conduire vous-même.</span><span data-l="en" lang="en">Manage the day-to-day operations of a research lab - staff, supplies, equipment, and safety. You make the science possible without running it yourself.</span></p>
+<label class="cmp"><input type="checkbox" value="lab-manager" aria-describedby="t-lab-manager"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="machine-learning-scientist" data-sector="Industry" data-fields="cs_data math physics">
+<h3 id="t-machine-learning-scientist"><a href="/metiers/chercheur-machine-learning"><span data-l="fr" lang="fr">Machine Learning Scientist</span><span data-l="en" lang="en">Machine Learning Scientist</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Développez des algorithmes d'apprentissage automatique appliqués à des problèmes scientifiques : découverte de médicaments, diagnostic ou science des matériaux. Une grande expertise technique au service d'un domaine scientifique.</span><span data-l="en" lang="en">Develop ML algorithms applied to scientific problems - drug discovery, diagnostics, or materials science. Deep technical expertise meets domain knowledge.</span></p>
+<label class="cmp"><input type="checkbox" value="machine-learning-scientist" aria-describedby="t-machine-learning-scientist"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="technical-writer" data-sector="Industry" data-fields="any">
+<h3 id="t-technical-writer"><a href="/metiers/redacteur-technique"><span data-l="fr" lang="fr">Rédacteur technique</span><span data-l="en" lang="en">Technical Writer</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Produisez des manuels, des procédures opératoires standard et de la documentation pour des produits ou des procédés. Une communication claire et précise rend les systèmes complexes accessibles.</span><span data-l="en" lang="en">Produce manuals, standard operating procedures, and documentation for products or processes. Clear, precise communication makes complex systems accessible.</span></p>
+<label class="cmp"><input type="checkbox" value="technical-writer" aria-describedby="t-technical-writer"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="competitive-intelligence-analyst" data-sector="Consulting" data-fields="any">
+<h3 id="t-competitive-intelligence-analyst"><a href="/metiers/analyste-veille-concurrentielle"><span data-l="fr" lang="fr">Analyste veille concurrentielle (Competitive Intelligence)</span><span data-l="en" lang="en">Competitive Intelligence Analyst</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Surveillez et analysez le paysage scientifique et commercial pour fournir des renseignements exploitables aux équipes R&amp;D ou métiers. Votre synthèse devient un avantage concurrentiel.</span><span data-l="en" lang="en">Monitor and analyze the scientific and commercial landscape to provide actionable intelligence to R&amp;D or business teams. Your synthesis becomes competitive advantage.</span></p>
+<label class="cmp"><input type="checkbox" value="competitive-intelligence-analyst" aria-describedby="t-competitive-intelligence-analyst"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card has-page" data-id="science-communicator-outreach-officer" data-sector="Communication" data-fields="any">
+<h3 id="t-science-communicator-outreach-officer"><a href="/metiers/mediateur-scientifique"><span data-l="fr" lang="fr">Chargé de médiation scientifique / Chargé de communication scientifique</span><span data-l="en" lang="en">Science Communicator / Outreach Officer</span></a></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez et animez des programmes qui rapprochent la science du public : événements, expositions et campagnes. Souvent en poste dans des musées, des universités ou des ONG.</span><span data-l="en" lang="en">Design and deliver programs connecting science with the public through events, exhibitions, and campaigns. Often based in museums, universities, or NGOs.</span></p>
+<label class="cmp"><input type="checkbox" value="science-communicator-outreach-officer" aria-describedby="t-science-communicator-outreach-officer"> <span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></label>
+</li>
+<li class="card" data-id="principal-investigator-professor" data-sector="Academia" data-fields="any">
+<h3 id="t-principal-investigator-professor"><span data-l="fr" lang="fr">Professeur des universités / Chef d'équipe</span><span data-l="en" lang="en">Professor / Principal Investigator</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Dirigez une équipe de recherche à l'université ou dans un organisme (CNRS, Inserm, INRAE…) : définir les orientations scientifiques, obtenir des financements, publier et encadrer. En France, on y arrive en général après un poste permanent de maître de conférences ou de chargé de recherche.</span><span data-l="en" lang="en">Lead a research group at a university or a research organisation (CNRS, Inserm, INRAE…): set the scientific direction, secure funding, publish and supervise. In France this usually comes after a permanent post as maître de conférences or chargé de recherche.</span></p>
+
+</li>
+<li class="card" data-id="university-lecturer-assistant-professor" data-sector="Academia" data-fields="any">
+<h3 id="t-university-lecturer-assistant-professor"><span data-l="fr" lang="fr">Maître de conférences (enseignant-chercheur)</span><span data-l="en" lang="en">Associate Professor (maître de conférences)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un poste permanent d'enseignant-chercheur à l'université : enseignement en licence et en master, et recherche dans un laboratoire. En France, il faut d'abord obtenir la qualification du CNU, puis candidater aux postes publiés chaque année sur Galaxie.</span><span data-l="en" lang="en">A permanent teacher-researcher post at a university: teaching at bachelor's and master's level, and research in a lab. In France you first need the CNU qualification, then you apply to the posts published each year on Galaxie.</span></p>
+
+</li>
+<li class="card" data-id="field-application-scientist" data-sector="Industry" data-fields="life_sci medicine chemistry physics">
+<h3 id="t-field-application-scientist"><span data-l="fr" lang="fr">Field Application Scientist</span><span data-l="en" lang="en">Field Application Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Accompagnez les clients qui utilisent des instruments ou des réactifs scientifiques sur leurs sites. Vous alliez une solide expertise de laboratoire, la formation technique des clients et la promotion scientifique.</span><span data-l="en" lang="en">Support customers applying scientific instruments or reagents at their sites. You combine deep lab expertise with customer-facing technical training and scientific advocacy.</span></p>
+
+</li>
+<li class="card" data-id="quality-control-scientist" data-sector="Industry" data-fields="life_sci medicine chemistry">
+<h3 id="t-quality-control-scientist"><span data-l="fr" lang="fr">Responsable contrôle qualité</span><span data-l="en" lang="en">Quality Control Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Veillez à ce que les produits respectent des normes rigoureuses de qualité et de sécurité grâce à des tests systématiques. Vous êtes le garant de la constance et de la conformité réglementaire.</span><span data-l="en" lang="en">Ensure products meet rigorous quality and safety standards through systematic testing. You are the guardian of consistency and regulatory compliance.</span></p>
+
+</li>
+<li class="card" data-id="process-development-scientist" data-sector="Industry" data-fields="chemistry life_sci physics">
+<h3 id="t-process-development-scientist"><span data-l="fr" lang="fr">Ingénieur développement de procédés</span><span data-l="en" lang="en">Process Development Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Développez et optimisez des procédés de fabrication, de l'échelle du laboratoire à la production industrielle. Vous comblez l'écart entre la découverte et la fabrication à grande échelle.</span><span data-l="en" lang="en">Develop and optimize manufacturing processes from lab scale to industrial production. You close the gap between discovery and scalable manufacturing.</span></p>
+
+</li>
+<li class="card" data-id="study-director-glp" data-sector="Pharma / CRO" data-fields="life_sci medicine chemistry">
+<h3 id="t-study-director-glp"><span data-l="fr" lang="fr">Directeur d'étude (BPL)</span><span data-l="en" lang="en">Study Director (GLP)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Supervisez des études précliniques selon les Bonnes Pratiques de Laboratoire (BPL), en portant l'entière responsabilité scientifique et réglementaire de l'intégrité de l'étude, du début à la fin.</span><span data-l="en" lang="en">Oversee preclinical studies under GLP regulations, bearing full scientific and regulatory responsibility for study integrity from start to finish.</span></p>
+
+</li>
+<li class="card" data-id="clinical-trial-scientist" data-sector="Pharma / CRO" data-fields="medicine life_sci">
+<h3 id="t-clinical-trial-scientist"><span data-l="fr" lang="fr">Scientifique en essais cliniques</span><span data-l="en" lang="en">Clinical Trial Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez et supervisez les aspects scientifiques des essais cliniques, de la rédaction du protocole à la revue des données. Un travail rigoureux, éthique et conforme à la réglementation.</span><span data-l="en" lang="en">Design and oversee the scientific aspects of clinical trials from protocol development to data review. Rigorous, ethical, and regulatory-compliant.</span></p>
+
+</li>
+<li class="card" data-id="health-outcomes-researcher" data-sector="Pharma / CRO" data-fields="medicine life_sci social math">
+<h3 id="t-health-outcomes-researcher"><span data-l="fr" lang="fr">Chargé d'études en résultats de santé (Health Outcomes)</span><span data-l="en" lang="en">Health Outcomes Researcher</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Mesurez l'impact des traitements sur la qualité de vie des patients, l'économie de la santé et les résultats en vie réelle. Votre travail influence directement les décisions d'accès au marché et de prix.</span><span data-l="en" lang="en">Measure the impact of treatments on patient quality of life, health economics, and real-world outcomes. Your work directly shapes market access and pricing decisions.</span></p>
+
+</li>
+<li class="card" data-id="research-manager" data-sector="Academia" data-fields="any">
+<h3 id="t-research-manager"><span data-l="fr" lang="fr">Chef de projet recherche (laboratoire ou institut)</span><span data-l="en" lang="en">Research Manager (lab or institute)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Coordonnez et supervisez un portefeuille de projets de recherche au sein d'un laboratoire ou d'un département, en veillant à l'équilibre entre qualité scientifique, calendrier et ressources.</span><span data-l="en" lang="en">Coordinate and oversee a portfolio of research projects within a lab or department, keeping scientific quality, timelines, and resources in alignment.</span></p>
+
+</li>
+<li class="card" data-id="data-scientist" data-sector="Industry" data-fields="cs_data math physics env_sci social">
+<h3 id="t-data-scientist"><span data-l="fr" lang="fr">Data Scientist</span><span data-l="en" lang="en">Data Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Appliquez l'apprentissage automatique, les statistiques et la visualisation pour extraire des enseignements exploitables de jeux de données complexes. Un métier très accessible depuis presque tous les parcours de recherche quantitatifs.</span><span data-l="en" lang="en">Apply machine learning, statistics, and visualization to extract actionable insights from complex datasets. A highly transferable role from virtually any quantitative research background.</span></p>
+
+</li>
+<li class="card" data-id="biostatistician" data-sector="Pharma / CRO" data-fields="math life_sci medicine cs_data">
+<h3 id="t-biostatistician"><span data-l="fr" lang="fr">Biostatisticien</span><span data-l="en" lang="en">Biostatistician</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez les analyses statistiques des études cliniques et précliniques et interprétez les résultats pour les dossiers réglementaires. Votre rigueur méthodologique pèse directement sur les autorisations de médicaments.</span><span data-l="en" lang="en">Design statistical analyses for clinical and preclinical studies, interpreting results for regulatory submissions. Your methodological rigor directly impacts drug approval.</span></p>
+
+</li>
+<li class="card" data-id="bioinformatician" data-sector="Academia" data-fields="life_sci cs_data math medicine">
+<h3 id="t-bioinformatician"><span data-l="fr" lang="fr">Bio-informaticien</span><span data-l="en" lang="en">Bioinformatician</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Développez des pipelines et des outils pour de grands jeux de données biologiques, à l'intersection passionnante de la génomique, de la transcriptomique et des sciences du calcul.</span><span data-l="en" lang="en">Develop pipelines and tools for large-scale biological datasets at the powerful intersection of genomics, transcriptomics, and computational science.</span></p>
+
+</li>
+<li class="card" data-id="computational-scientist" data-sector="Academia" data-fields="physics chemistry math cs_data env_sci">
+<h3 id="t-computational-scientist"><span data-l="fr" lang="fr">Ingénieur en calcul scientifique</span><span data-l="en" lang="en">Computational Scientist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Construisez et appliquez des modèles numériques pour répondre à des questions scientifiques dans toutes les disciplines. Vous repoussez les limites de la simulation, de la prédiction et de la modélisation.</span><span data-l="en" lang="en">Build and apply computational models to answer scientific questions across disciplines. You push the boundaries of simulation, prediction, and modeling.</span></p>
+
+</li>
+<li class="card" data-id="data-engineer" data-sector="Industry" data-fields="cs_data math physics">
+<h3 id="t-data-engineer"><span data-l="fr" lang="fr">Data Engineer</span><span data-l="en" lang="en">Data Engineer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Construisez et maintenez l'infrastructure de données (pipelines, entrepôts de données et API) sur laquelle s'appuient scientifiques et analystes. Vous transformez le chaos des données brutes en ressources propres et accessibles.</span><span data-l="en" lang="en">Build and maintain the data infrastructure - pipelines, warehouses, and APIs - that scientists and analysts rely on. You turn raw data chaos into clean, accessible assets.</span></p>
+
+</li>
+<li class="card" data-id="quantitative-analyst" data-sector="Finance &amp; VC" data-fields="math physics cs_data">
+<h3 id="t-quantitative-analyst"><span data-l="fr" lang="fr">Quantitative Analyst (Quant)</span><span data-l="en" lang="en">Quantitative Analyst</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Finance et capital-risque</span><span data-l="en" lang="en">Finance &amp; VC</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Appliquez des modèles statistiques et mathématiques pour analyser les marchés, évaluer les risques ou valoriser des actifs. Les profils de recherche à forte culture quantitative sont très recherchés en finance.</span><span data-l="en" lang="en">Apply statistical and mathematical models to analyze markets, assess risk, or value assets. Researchers with strong quantitative skills are highly sought in finance.</span></p>
+
+</li>
+<li class="card" data-id="medical-writer" data-sector="Communication" data-fields="medicine life_sci chemistry">
+<h3 id="t-medical-writer"><span data-l="fr" lang="fr">Rédacteur médical (Medical Writer)</span><span data-l="en" lang="en">Medical Writer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Rédigez des rapports d'études cliniques, des dossiers réglementaires et des publications scientifiques pour l'industrie pharmaceutique et la communication médicale. Précision, clarté et rigueur scientifique sont votre signature.</span><span data-l="en" lang="en">Create clinical study reports, regulatory submissions, and scientific publications for pharma and medical communications. Precision, clarity, and scientific rigor are your trademarks.</span></p>
+
+</li>
+<li class="card" data-id="science-writer" data-sector="Communication" data-fields="any">
+<h3 id="t-science-writer"><span data-l="fr" lang="fr">Rédacteur scientifique</span><span data-l="en" lang="en">Science Writer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Traduisez des résultats de recherche complexes en contenus clairs et engageants pour des publics professionnels ou grand public, dans des revues, des médias ou des organismes institutionnels.</span><span data-l="en" lang="en">Translate complex research findings into clear, engaging content for professional or public audiences - in journals, media, or institutional outlets.</span></p>
+
+</li>
+<li class="card" data-id="scientific-editor" data-sector="Communication" data-fields="any">
+<h3 id="t-scientific-editor"><span data-l="fr" lang="fr">Éditeur scientifique</span><span data-l="en" lang="en">Scientific Editor</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Relisez des manuscrits pour des revues scientifiques ou des maisons d'édition, en veillant à leur rigueur, leur clarté et leur portée avant publication. Un rôle respecté dans l'écosystème de l'édition savante.</span><span data-l="en" lang="en">Review manuscripts for scientific journals or publishers, ensuring rigor, clarity, and significance before publication. A respected role in the scholarly ecosystem.</span></p>
+
+</li>
+<li class="card" data-id="grant-writer-research-development-officer" data-sector="Academia" data-fields="any">
+<h3 id="t-grant-writer-research-development-officer"><span data-l="fr" lang="fr">Rédacteur de dossiers de financement / Chargé du développement de la recherche</span><span data-l="en" lang="en">Grant Writer / Research Development Officer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Rédigez et pilotez des candidatures à des financements compétitifs pour des établissements académiques. Vous transformez l'ambition scientifique en projets convaincants et finançables.</span><span data-l="en" lang="en">Write and manage competitive funding applications for academic institutions. You turn scientific ambition into compelling, fundable proposals.</span></p>
+
+</li>
+<li class="card" data-id="policy-analyst-policy-advisor" data-sector="Policy &amp; Gov." data-fields="any">
+<h3 id="t-policy-analyst-policy-advisor"><span data-l="fr" lang="fr">Analyste politiques publiques / Conseiller en politiques publiques</span><span data-l="en" lang="en">Policy Analyst / Policy Advisor</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Synthétisez les connaissances scientifiques pour éclairer les politiques publiques, les cadres réglementaires ou la stratégie d'une institution. Vous donnez à la recherche un sens au-delà des cercles académiques.</span><span data-l="en" lang="en">Synthesize scientific evidence to inform government policy, regulatory frameworks, or institutional strategy. You make research matter beyond academic circles.</span></p>
+
+</li>
+<li class="card" data-id="technology-transfer-officer" data-sector="Operations" data-fields="life_sci medicine chemistry physics cs_data env_sci">
+<h3 id="t-technology-transfer-officer"><span data-l="fr" lang="fr">Chargé de valorisation / Transfert de technologie</span><span data-l="en" lang="en">Technology Transfer Officer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Opérations</span><span data-l="en" lang="en">Operations</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Repérez, protégez et commercialisez les résultats de la recherche : propriété intellectuelle, accords de licence et soutien aux start-up issues de la recherche. Vous faites le lien entre le laboratoire et le marché.</span><span data-l="en" lang="en">Identify, protect, and commercialize research outputs - managing IP, licensing deals, and spin-off support. You bridge the lab and the marketplace.</span></p>
+
+</li>
+<li class="card" data-id="regulatory-affairs-specialist" data-sector="Pharma / CRO" data-fields="life_sci medicine chemistry">
+<h3 id="t-regulatory-affairs-specialist"><span data-l="fr" lang="fr">Chargé d'affaires réglementaires</span><span data-l="en" lang="en">Regulatory Affairs Specialist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Naviguez parmi les exigences réglementaires mondiales pour mettre sur le marché des médicaments, des dispositifs ou des diagnostics. Vous préparez les dossiers, dialoguez avec des agences comme la FDA et l'EMA et assurez la conformité.</span><span data-l="en" lang="en">Navigate global regulatory requirements to bring drugs, devices, or diagnostics to market. You prepare dossiers, liaise with agencies like FDA and EMA, and manage compliance.</span></p>
+
+</li>
+<li class="card" data-id="clinical-project-manager" data-sector="Pharma / CRO" data-fields="medicine life_sci">
+<h3 id="t-clinical-project-manager"><span data-l="fr" lang="fr">Chef de projet clinique</span><span data-l="en" lang="en">Clinical Project Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Pilotez des essais cliniques de leur conception à leur achèvement : équipes, centres, budgets et calendriers. Un rôle de direction à fort impact, au cœur du développement du médicament.</span><span data-l="en" lang="en">Lead clinical trials from design through completion - coordinating teams, sites, budgets, and timelines. A high-impact leadership role at the heart of drug development.</span></p>
+
+</li>
+<li class="card" data-id="clinical-research-coordinator" data-sector="Pharma / CRO" data-fields="medicine life_sci">
+<h3 id="t-clinical-research-coordinator"><span data-l="fr" lang="fr">Technicien d'études cliniques (TEC) / Coordinateur de recherche clinique</span><span data-l="en" lang="en">Clinical Research Coordinator</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Coordonnez au quotidien les essais cliniques dans les centres investigateurs : recrutement des patients, recueil des données et respect du protocole. Le pilier de la recherche clinique.</span><span data-l="en" lang="en">Coordinate the day-to-day operations of clinical trials at study sites - recruiting patients, collecting data, and ensuring protocol adherence. The backbone of clinical research.</span></p>
+
+</li>
+<li class="card" data-id="research-operations-manager" data-sector="Academia" data-fields="any">
+<h3 id="t-research-operations-manager"><span data-l="fr" lang="fr">Responsable des opérations de recherche</span><span data-l="en" lang="en">Research Operations Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Supervisez les fonctions administratives et opérationnelles d'un institut ou d'un département de recherche, afin que la science puisse s'épanouir sans friction.</span><span data-l="en" lang="en">Oversee the administrative and operational functions of a research institute or department so that science can flourish without friction.</span></p>
+
+</li>
+<li class="card" data-id="program-officer-research-funder" data-sector="Policy &amp; Gov." data-fields="any">
+<h3 id="t-program-officer-research-funder"><span data-l="fr" lang="fr">Chargé de programme (financeur de la recherche)</span><span data-l="en" lang="en">Program Officer (Research Funder)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Évaluez des demandes de financement, gérez des portefeuilles de subventions et dialoguez avec la communauté scientifique pour le compte d'une fondation ou d'une agence publique. Vous contribuez à décider quelle science est financée.</span><span data-l="en" lang="en">Evaluate grant applications, manage funding portfolios, and engage with the scientific community on behalf of a foundation or government agency. You shape what science gets funded.</span></p>
+
+</li>
+<li class="card" data-id="medical-science-liaison-msl" data-sector="Pharma / CRO" data-fields="life_sci medicine chemistry">
+<h3 id="t-medical-science-liaison-msl"><span data-l="fr" lang="fr">Medical Science Liaison (MSL)</span><span data-l="en" lang="en">Medical Science Liaison (MSL)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Faites le lien entre l'expertise scientifique et la communauté médicale en échangeant avec les leaders d'opinion et en partageant les données cliniques. Un rôle scientifique non promotionnel, très visible et autonome.</span><span data-l="en" lang="en">Bridge scientific expertise and the medical community by engaging key opinion leaders and sharing clinical evidence. A non-promotional scientific role with high visibility and autonomy.</span></p>
+
+</li>
+<li class="card" data-id="science-educator-university-lecturer" data-sector="Academia" data-fields="any">
+<h3 id="t-science-educator-university-lecturer"><span data-l="fr" lang="fr">ATER ou enseignant contractuel à l'université</span><span data-l="en" lang="en">Temporary Lecturer (ATER) / Teaching Fellow</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Un contrat temporaire à l'université qui combine enseignement et recherche, ouvert aux doctorants en fin de thèse et aux jeunes docteurs : souvent l'étape qui précède la qualification du CNU et les candidatures aux postes de maître de conférences.</span><span data-l="en" lang="en">A temporary university contract that combines teaching and research, open to PhD candidates finishing their thesis and to recent PhDs: often the step before the CNU qualification and applications for maître de conférences posts.</span></p>
+
+</li>
+<li class="card" data-id="director-of-communications" data-sector="Communication" data-fields="any">
+<h3 id="t-director-of-communications"><span data-l="fr" lang="fr">Directeur de la communication</span><span data-l="en" lang="en">Director of Communications</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Pilotez la stratégie de communication d'un établissement de recherche, d'une entreprise ou d'une fondation : médias, parties prenantes et réputation scientifique, à un niveau de responsabilité élevé.</span><span data-l="en" lang="en">Lead the communications strategy for a research institution, company, or foundation - managing media, stakeholders, and scientific reputation at a senior level.</span></p>
+
+</li>
+<li class="card" data-id="business-development-manager-life-sciences" data-sector="Industry" data-fields="life_sci medicine chemistry">
+<h3 id="t-business-development-manager-life-sciences"><span data-l="fr" lang="fr">Business Developer (sciences du vivant)</span><span data-l="en" lang="en">Business Development Manager (Life Sciences)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Identifiez des opportunités de partenariat, de licence et de marché pour développer une entreprise de biotechnologie ou de pharmacie. La compréhension scientifique rencontre l'instinct commercial.</span><span data-l="en" lang="en">Identify partnership, licensing, and market opportunities to grow a biotech or pharma business. Scientific understanding meets commercial instinct.</span></p>
+
+</li>
+<li class="card" data-id="external-relations-manager" data-sector="Academia" data-fields="any">
+<h3 id="t-external-relations-manager"><span data-l="fr" lang="fr">Responsable des relations extérieures</span><span data-l="en" lang="en">External Relations Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Construisez et entretenez des partenariats entre les établissements de recherche et les entreprises, les pouvoirs publics ou la société civile. Vous ouvrez des portes institutionnelles et animez des relations à forte valeur.</span><span data-l="en" lang="en">Build and maintain partnerships between research institutions and industry, government, or civil society. You open institutional doors and steward high-value relationships.</span></p>
+
+</li>
+<li class="card" data-id="management-consultant-life-sciences" data-sector="Consulting" data-fields="any">
+<h3 id="t-management-consultant-life-sciences"><span data-l="fr" lang="fr">Consultant en stratégie</span><span data-l="en" lang="en">Strategy Consultant</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Conseillez des entreprises, des acteurs de santé ou des organismes publics sur leur stratégie, leurs opérations et leurs transformations, au sein d'un cabinet. Une pensée structurée et la crédibilité scientifique d'un docteur aident à résoudre des problèmes complexes ; certains cabinets se spécialisent dans les sciences de la vie et la santé.</span><span data-l="en" lang="en">Advise companies, healthcare players or public bodies on strategy, operations and transformation, in a consulting firm. Structured thinking and a PhD's scientific credibility help solve complex problems; some firms specialise in life sciences and health.</span></p>
+
+</li>
+<li class="card" data-id="venture-capital-analyst" data-sector="Finance &amp; VC" data-fields="life_sci medicine chemistry physics cs_data env_sci math">
+<h3 id="t-venture-capital-analyst"><span data-l="fr" lang="fr">Analyste capital-risque</span><span data-l="en" lang="en">Venture Capital Analyst</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Finance et capital-risque</span><span data-l="en" lang="en">Finance &amp; VC</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Évaluez des opportunités d'investissement en biotechnologies et sciences du vivant : due diligence, construction de modèles et analyse de la valeur scientifique et commerciale. Vous financez les percées de demain.</span><span data-l="en" lang="en">Evaluate biotech and life science investment opportunities - conducting due diligence, building models, and assessing scientific and commercial merit. You fund tomorrow's breakthroughs.</span></p>
+
+</li>
+<li class="card" data-id="venture-associate" data-sector="Finance &amp; VC" data-fields="life_sci medicine chemistry physics cs_data env_sci math">
+<h3 id="t-venture-associate"><span data-l="fr" lang="fr">Chargé d'investissement (Venture Associate)</span><span data-l="en" lang="en">Venture Associate</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Finance et capital-risque</span><span data-l="en" lang="en">Finance &amp; VC</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Identifiez des opportunités d'investissement, accompagnez les sociétés du portefeuille et contribuez aux décisions d'investissement d'un fonds de capital-risque en sciences du vivant. Pour les scientifiques qui pensent en entrepreneurs et en investisseurs.</span><span data-l="en" lang="en">Source deals, support portfolio companies, and contribute to investment decisions at a life science venture fund. For scientists who think like entrepreneurs and investors.</span></p>
+
+</li>
+<li class="card" data-id="product-manager-biotech-medtech" data-sector="Industry" data-fields="life_sci medicine chemistry physics cs_data">
+<h3 id="t-product-manager-biotech-medtech"><span data-l="fr" lang="fr">Chef de produit (biotechnologies / technologies médicales)</span><span data-l="en" lang="en">Product Manager (Biotech / Medtech)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Définissez et pilotez le développement de produits scientifiques, du concept à la mise sur le marché, en coordonnant les équipes R&amp;D, réglementaires et commerciales. Traduisez les besoins des utilisateurs en feuilles de route produit.</span><span data-l="en" lang="en">Define and drive development of scientific products from concept to market, coordinating R&amp;D, regulatory, and commercial teams. Translate user needs into product roadmaps.</span></p>
+
+</li>
+<li class="card" data-id="research-director" data-sector="Academia" data-fields="any">
+<h3 id="t-research-director"><span data-l="fr" lang="fr">Directeur de recherche</span><span data-l="en" lang="en">Research Director (directeur de recherche)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Le grade le plus élevé de chercheur dans un organisme public (CNRS, Inserm, INRAE…), obtenu sur concours après des années comme chargé de recherche, ou la direction d'une division de recherche en entreprise. Vous portez un programme scientifique et dirigez souvent une équipe ou une unité.</span><span data-l="en" lang="en">The senior researcher grade in a public research organisation (CNRS, Inserm, INRAE…), reached through a competitive exam after years as chargé de recherche, or a research division head in a company. You carry a scientific programme and often lead a team or a unit.</span></p>
+
+</li>
+<li class="card" data-id="science-policy-advisor" data-sector="Policy &amp; Gov." data-fields="any">
+<h3 id="t-science-policy-advisor"><span data-l="fr" lang="fr">Conseiller en politique scientifique</span><span data-l="en" lang="en">Science Policy Advisor</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Éclairez l'action publique par les connaissances scientifiques, en conseillant un gouvernement, des instances parlementaires ou des organisations intergouvernementales. Une recherche qui compte au-delà du laboratoire.</span><span data-l="en" lang="en">Inform public policy with scientific evidence - advising government, parliamentary bodies, or intergovernmental organizations. Research that matters beyond the lab.</span></p>
+
+</li>
+<li class="card" data-id="startup-founder-co-founder" data-sector="Industry" data-fields="any">
+<h3 id="t-startup-founder-co-founder"><span data-l="fr" lang="fr">Fondateur / Cofondateur de start-up</span><span data-l="en" lang="en">Startup Founder / Co-founder</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Créez une entreprise à partir d'une idée scientifique ou technologique : valider le marché, constituer une équipe et lever des fonds. Cela demande de la résilience, de la vision et une bonne tolérance à l'incertitude.</span><span data-l="en" lang="en">Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty.</span></p>
+
+</li>
+<li class="card" data-id="chief-scientific-officer-cso" data-sector="Industry" data-fields="life_sci medicine chemistry physics cs_data env_sci math">
+<h3 id="t-chief-scientific-officer-cso"><span data-l="fr" lang="fr">Directeur scientifique (CSO)</span><span data-l="en" lang="en">Chief Scientific Officer (CSO)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Portez la vision scientifique d'une entreprise en tant que membre de la direction : définir la stratégie de recherche, encadrer les équipes et incarner la crédibilité scientifique auprès des investisseurs et des partenaires.</span><span data-l="en" lang="en">Lead the scientific vision of a company as a senior executive - setting research strategy, managing teams, and representing scientific credibility to investors and partners.</span></p>
+
+</li>
+<li class="card" data-id="pharmacovigilance-specialist" data-sector="Pharma / CRO" data-fields="medicine life_sci chemistry">
+<h3 id="t-pharmacovigilance-specialist"><span data-l="fr" lang="fr">Chargé de pharmacovigilance</span><span data-l="en" lang="en">Pharmacovigilance Specialist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Surveillez la sécurité des médicaments une fois qu'ils sont prescrits aux patients : recueillir et évaluer les déclarations d'effets indésirables, détecter les signaux de sécurité et rédiger les rapports périodiques exigés par les autorités.</span><span data-l="en" lang="en">Monitor the safety of medicines once they reach patients - collecting and assessing adverse event reports, detecting safety signals, and writing the periodic reports that regulators require.</span></p>
+
+</li>
+<li class="card" data-id="market-access-manager" data-sector="Pharma / CRO" data-fields="medicine life_sci social math">
+<h3 id="t-market-access-manager"><span data-l="fr" lang="fr">Chargé d'accès au marché (Market Access)</span><span data-l="en" lang="en">Market Access Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Construisez l'argumentaire qui permet à un médicament ou à un dispositif médical d'obtenir un prix et un remboursement : croiser données cliniques, économie de la santé et attentes des payeurs dans les dossiers destinés aux autorités de santé.</span><span data-l="en" lang="en">Build the case for a new drug or medical device to be priced and reimbursed - combining clinical evidence, health economics, and payer expectations into dossiers for health authorities.</span></p>
+
+</li>
+<li class="card" data-id="clinical-data-manager" data-sector="Pharma / CRO" data-fields="medicine life_sci cs_data math">
+<h3 id="t-clinical-data-manager"><span data-l="fr" lang="fr">Data manager en recherche clinique</span><span data-l="en" lang="en">Clinical Data Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Garantissez que les données d'un essai clinique sont complètes, cohérentes et prêtes à être analysées : concevoir les cahiers d'observation, paramétrer les contrôles de cohérence et traiter les demandes de correction avec les centres investigateurs.</span><span data-l="en" lang="en">Make sure clinical trial data is complete, consistent, and ready for analysis - designing case report forms, setting up validation checks, and resolving queries with investigator sites.</span></p>
+
+</li>
+<li class="card" data-id="quality-assurance-specialist-gmp" data-sector="Pharma / CRO" data-fields="life_sci chemistry medicine">
+<h3 id="t-quality-assurance-specialist-gmp"><span data-l="fr" lang="fr">Chargé d'assurance qualité (BPF)</span><span data-l="en" lang="en">Quality Assurance Specialist (GMP)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Veillez à ce que la production pharmaceutique ou biotech respecte les Bonnes Pratiques de Fabrication : rédiger et relire les procédures, mener des audits, traiter les écarts et préparer les inspections des autorités.</span><span data-l="en" lang="en">Keep pharmaceutical or biotech production compliant with Good Manufacturing Practice - writing and reviewing procedures, running audits, handling deviations, and preparing for regulatory inspections.</span></p>
+
+</li>
+<li class="card" data-id="medical-advisor" data-sector="Pharma / CRO" data-fields="medicine life_sci chemistry">
+<h3 id="t-medical-advisor"><span data-l="fr" lang="fr">Medical Advisor / Responsable médical</span><span data-l="en" lang="en">Medical Advisor</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Pharma / CRO</span><span data-l="en" lang="en">Pharma / CRO</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Soyez la référence scientifique d'une aire thérapeutique au sein d'un laboratoire pharmaceutique : construire la stratégie médicale, former les équipes internes, valider les supports et travailler avec les cliniciens experts.</span><span data-l="en" lang="en">Act as the scientific reference for a therapeutic area inside a pharma company - shaping medical strategy, training internal teams, reviewing materials, and working with expert clinicians.</span></p>
+
+</li>
+<li class="card" data-id="ux-researcher" data-sector="Industry" data-fields="social cs_data">
+<h3 id="t-ux-researcher"><span data-l="fr" lang="fr">UX Researcher</span><span data-l="en" lang="en">UX Researcher</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Étudiez la façon dont les utilisateurs se servent réellement d'un produit grâce à des entretiens, des tests d'utilisabilité et des données d'usage, puis traduisez vos constats en recommandations claires pour les équipes design et produit.</span><span data-l="en" lang="en">Study how people actually use a product through interviews, usability tests, and usage data, then turn what you learn into clear recommendations for design and product teams.</span></p>
+
+</li>
+<li class="card" data-id="software-engineer" data-sector="Industry" data-fields="cs_data math physics">
+<h3 id="t-software-engineer"><span data-l="fr" lang="fr">Ingénieur logiciel / Développeur</span><span data-l="en" lang="en">Software Engineer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez, développez et maintenez des logiciels, des outils scientifiques aux applications web. Les réflexes de programmation, de débogage et de résolution de problèmes acquis en recherche se transfèrent directement.</span><span data-l="en" lang="en">Design, build, and maintain software, from scientific tools to web applications. The programming, debugging, and problem-solving habits built during research transfer directly.</span></p>
+
+</li>
+<li class="card" data-id="technical-sales-specialist" data-sector="Industry" data-fields="life_sci medicine chemistry physics cs_data">
+<h3 id="t-technical-sales-specialist"><span data-l="fr" lang="fr">Ingénieur technico-commercial</span><span data-l="en" lang="en">Technical Sales Specialist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Vendez des instruments, des réactifs ou des logiciels scientifiques aux laboratoires et aux entreprises : comprendre les besoins de recherche de chaque client, recommander la bonne solution et construire des relations durables.</span><span data-l="en" lang="en">Sell scientific instruments, reagents, or software to laboratories and companies - understanding each customer's research needs, recommending the right solution, and building lasting client relationships.</span></p>
+
+</li>
+<li class="card" data-id="r-d-project-manager" data-sector="Industry" data-fields="life_sci medicine chemistry physics cs_data env_sci">
+<h3 id="t-r-d-project-manager"><span data-l="fr" lang="fr">Chef de projet R&amp;D</span><span data-l="en" lang="en">R&amp;D Project Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Pilotez des projets de recherche et développement de l'idée à la livraison : coordonner les scientifiques, les budgets, les délais et les partenaires pour que les idées prometteuses deviennent des produits.</span><span data-l="en" lang="en">Steer research and development projects from concept to delivery - coordinating scientists, budgets, timelines, and partners so that promising ideas become products.</span></p>
+
+</li>
+<li class="card" data-id="innovation-manager" data-sector="Industry" data-fields="any">
+<h3 id="t-innovation-manager"><span data-l="fr" lang="fr">Responsable innovation</span><span data-l="en" lang="en">Innovation Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Industrie</span><span data-l="en" lang="en">Industry</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Aidez une grande entreprise à repérer et à tester de nouvelles idées : identifier technologies et start-up, mener des projets pilotes et relier les équipes internes aux laboratoires académiques et aux partenaires externes.</span><span data-l="en" lang="en">Help a large company spot and test new ideas - scouting technologies and startups, running pilot projects, and connecting internal teams with academic labs and external partners.</span></p>
+
+</li>
+<li class="card" data-id="patent-engineer" data-sector="Consulting" data-fields="chemistry physics life_sci cs_data medicine">
+<h3 id="t-patent-engineer"><span data-l="fr" lang="fr">Ingénieur brevets</span><span data-l="en" lang="en">Patent Engineer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Protégez des inventions en rédigeant des demandes de brevet, en analysant l'état de la technique et en évaluant la liberté d'exploitation, en cabinet de propriété industrielle ou au service brevets d'une entreprise. Une voie vers le titre de conseil en propriété industrielle.</span><span data-l="en" lang="en">Protect inventions by drafting patent applications, analysing prior art, and assessing freedom to operate, in an IP firm or a company's patent department. A path toward qualifying as a patent attorney.</span></p>
+
+</li>
+<li class="card" data-id="innovation-funding-consultant" data-sector="Consulting" data-fields="life_sci medicine chemistry physics cs_data env_sci math">
+<h3 id="t-innovation-funding-consultant"><span data-l="fr" lang="fr">Consultant en financement de l'innovation (CIR, CII, subventions)</span><span data-l="en" lang="en">Innovation Funding Consultant (R&amp;D tax credit, grants)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Aidez les entreprises à financer leur R&amp;D : documenter leurs projets de recherche pour le crédit d'impôt recherche, rédiger des demandes de subventions et traduire le travail technique dans le langage attendu par les financeurs et l'administration fiscale.</span><span data-l="en" lang="en">Help companies fund their R&amp;D - documenting research projects for tax credit claims, writing grant applications, and translating technical work into the language funders and tax authorities expect.</span></p>
+
+</li>
+<li class="card" data-id="environment-climate-consultant" data-sector="Consulting" data-fields="env_sci physics chemistry social">
+<h3 id="t-environment-climate-consultant"><span data-l="fr" lang="fr">Consultant environnement et climat</span><span data-l="en" lang="en">Environment &amp; Climate Consultant</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Conseillez entreprises et collectivités sur leur impact environnemental : bilans carbone, analyses de cycle de vie, risques climatiques et plans de transition fondés sur des données solides.</span><span data-l="en" lang="en">Advise companies and public bodies on their environmental impact - carbon footprints, life cycle assessments, climate risk, and transition plans grounded in solid data.</span></p>
+
+</li>
+<li class="card" data-id="independent-scientific-consultant" data-sector="Consulting" data-fields="any">
+<h3 id="t-independent-scientific-consultant"><span data-l="fr" lang="fr">Consultant scientifique indépendant</span><span data-l="en" lang="en">Independent Scientific Consultant</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Proposez votre expertise directement aux entreprises, start-up ou institutions, mission par mission : revues scientifiques, audits techniques, formations ou rédaction. Liberté et diversité, avec la nécessité de trouver vos propres clients.</span><span data-l="en" lang="en">Sell your expertise directly to companies, startups, or institutions, one project at a time - scientific reviews, technical due diligence, training, or writing. Freedom and variety, but you find your own clients.</span></p>
+
+</li>
+<li class="card" data-id="scientific-recruitment-consultant" data-sector="Consulting" data-fields="any">
+<h3 id="t-scientific-recruitment-consultant"><span data-l="fr" lang="fr">Consultant en recrutement scientifique</span><span data-l="en" lang="en">Scientific Recruitment Consultant</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Mettez en relation des scientifiques et les entreprises qui en ont besoin : comprendre les postes techniques assez finement pour évaluer les candidats, conseiller les managers et piloter le recrutement, de la recherche de profils jusqu'à l'offre.</span><span data-l="en" lang="en">Match scientists with the companies that need them - understanding technical roles well enough to assess candidates, advising hiring managers, and running recruitment from search to offer.</span></p>
+
+</li>
+<li class="card" data-id="epidemiologist" data-sector="Policy &amp; Gov." data-fields="medicine life_sci math social">
+<h3 id="t-epidemiologist"><span data-l="fr" lang="fr">Épidémiologiste</span><span data-l="en" lang="en">Epidemiologist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Étudiez la diffusion des maladies et leurs facteurs de risque, dans une agence de santé publique, un hôpital ou un institut de recherche : concevoir la surveillance, analyser les données de santé et éclairer les décisions de santé publique.</span><span data-l="en" lang="en">Track how diseases spread and what drives them, in a public health agency, a hospital, or a research institute - designing surveillance, analysing health data, and informing public health decisions.</span></p>
+
+</li>
+<li class="card" data-id="health-agency-scientific-assessor" data-sector="Policy &amp; Gov." data-fields="medicine life_sci chemistry env_sci">
+<h3 id="t-health-agency-scientific-assessor"><span data-l="fr" lang="fr">Évaluateur scientifique en agence sanitaire</span><span data-l="en" lang="en">Scientific Assessor (health &amp; safety agency)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Évaluez les risques liés aux médicaments, aux substances chimiques, à l'alimentation ou aux expositions environnementales pour une agence publique : analyser les dossiers des industriels et la littérature, puis rédiger les avis sur lesquels reposent les décisions réglementaires.</span><span data-l="en" lang="en">Assess the risks of medicines, chemicals, food, or environmental exposures for a public agency - reviewing industry dossiers and the literature, then writing the opinions that underpin regulatory decisions.</span></p>
+
+</li>
+<li class="card" data-id="science-technology-attache" data-sector="Policy &amp; Gov." data-fields="any">
+<h3 id="t-science-technology-attache"><span data-l="fr" lang="fr">Attaché pour la science et la technologie</span><span data-l="en" lang="en">Science &amp; Technology Attaché</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Représentez la recherche et l'innovation de votre pays depuis une ambassade ou un consulat : développer des partenariats scientifiques, suivre le paysage de la recherche du pays d'accueil et soutenir la mobilité des chercheurs.</span><span data-l="en" lang="en">Represent your country's research and innovation abroad from an embassy or consulate - building scientific partnerships, following the host country's research landscape, and supporting researcher mobility.</span></p>
+
+</li>
+<li class="card" data-id="innovation-cluster-project-manager" data-sector="Policy &amp; Gov." data-fields="any">
+<h3 id="t-innovation-cluster-project-manager"><span data-l="fr" lang="fr">Chargé de mission innovation (pôle de compétitivité)</span><span data-l="en" lang="en">Innovation Project Manager (innovation cluster)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Politiques publiques et administration</span><span data-l="en" lang="en">Policy &amp; Gov.</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Réunissez entreprises, laboratoires et financeurs publics autour de projets collaboratifs, au sein d'un pôle de compétitivité ou d'une agence de développement : de la mise en relation au montage des dossiers de financement.</span><span data-l="en" lang="en">Bring companies, labs, and public funders together around collaborative projects in a regional innovation cluster or development agency - from first introductions to funding applications.</span></p>
+
+</li>
+<li class="card" data-id="eu-research-project-manager" data-sector="Operations" data-fields="any">
+<h3 id="t-eu-research-project-manager"><span data-l="fr" lang="fr">Chargé de projets européens</span><span data-l="en" lang="en">EU Research Project Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Opérations</span><span data-l="en" lang="en">Operations</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Montez et gérez des projets de recherche européens, comme les consortiums Horizon Europe : coordonner les partenaires, les livrables, les budgets et les rapports pour que les scientifiques puissent se concentrer sur la science.</span><span data-l="en" lang="en">Set up and run European research projects such as Horizon Europe consortia - coordinating partners, deliverables, budgets, and reporting so that scientists can focus on the science.</span></p>
+
+</li>
+<li class="card" data-id="startup-support-officer-incubator" data-sector="Operations" data-fields="any">
+<h3 id="t-startup-support-officer-incubator"><span data-l="fr" lang="fr">Chargé d'accompagnement de start-up (incubateur deeptech)</span><span data-l="en" lang="en">Startup Support Officer (deeptech incubator)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Opérations</span><span data-l="en" lang="en">Operations</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Accompagnez les chercheurs et les fondateurs qui transforment des résultats de laboratoire en entreprises : évaluer les projets, guider les business plans et les demandes de financement, et ouvrir les portes des investisseurs et des industriels.</span><span data-l="en" lang="en">Coach researchers and founders turning lab results into companies - assessing projects, guiding business plans and funding applications, and opening doors to investors and industry partners.</span></p>
+
+</li>
+<li class="card" data-id="core-facility-manager" data-sector="Academia" data-fields="life_sci medicine chemistry physics">
+<h3 id="t-core-facility-manager"><span data-l="fr" lang="fr">Responsable de plateforme technologique</span><span data-l="en" lang="en">Core Facility Manager</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Dirigez une plateforme technologique mutualisée (imagerie, génomique, protéomique, etc.) : maintenir les équipements, conseiller les utilisateurs sur leurs plans d'expérience, les former et assurer la continuité du service.</span><span data-l="en" lang="en">Run a shared technology platform such as imaging, genomics, or proteomics - maintaining the instruments, advising users on experimental design, training them, and keeping the service running.</span></p>
+
+</li>
+<li class="card" data-id="research-data-manager" data-sector="Academia" data-fields="any">
+<h3 id="t-research-data-manager"><span data-l="fr" lang="fr">Ingénieur en gestion des données de la recherche (Data Steward)</span><span data-l="en" lang="en">Research Data Manager (Data Steward)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Aidez les équipes de recherche à organiser, documenter, partager et préserver leurs données : rédiger des plans de gestion des données, appliquer les principes FAIR et accompagner la science ouverte à l'échelle d'un établissement.</span><span data-l="en" lang="en">Help research teams organise, document, share, and preserve their data - writing data management plans, applying FAIR principles, and supporting open science across an institution.</span></p>
+
+</li>
+<li class="card" data-id="phd-career-advisor" data-sector="Academia" data-fields="any">
+<h3 id="t-phd-career-advisor"><span data-l="fr" lang="fr">Chargé d'insertion professionnelle des docteurs</span><span data-l="en" lang="en">Career Advisor for PhDs</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Aidez doctorants et jeunes docteurs à préparer la suite : animer des ateliers, accompagner chacun individuellement et développer des partenariats avec les employeurs, pour une école doctorale ou le service d'insertion d'une université.</span><span data-l="en" lang="en">Help doctoral candidates and early-career PhDs plan their next step - running workshops, one-to-one coaching, and employer partnerships for a doctoral school or a university careers service.</span></p>
+
+</li>
+<li class="card" data-id="science-teacher-secondary-prepa" data-sector="Academia" data-fields="life_sci chemistry physics math env_sci cs_data">
+<h3 id="t-science-teacher-secondary-prepa"><span data-l="fr" lang="fr">Professeur de sciences (lycée, classes préparatoires)</span><span data-l="en" lang="en">Science Teacher (secondary school, preparatory classes)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Monde académique</span><span data-l="en" lang="en">Academia</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Enseignez les sciences au lycée ou en classes préparatoires, après réussite au CAPES ou à l'agrégation. Un métier stable et porteur de sens, centré sur la transmission des savoirs.</span><span data-l="en" lang="en">Teach science in secondary schools or in preparatory classes for the grandes écoles, after passing a national teaching exam (CAPES or agrégation). Stable, meaningful work centred on passing on knowledge.</span></p>
+
+</li>
+<li class="card" data-id="science-journalist" data-sector="Communication" data-fields="any">
+<h3 id="t-science-journalist"><span data-l="fr" lang="fr">Journaliste scientifique</span><span data-l="en" lang="en">Science Journalist</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Couvrez la recherche, la santé et les technologies pour la presse écrite, la radio ou les médias en ligne : trouver les sujets, interroger les scientifiques et vérifier les faits pour le grand public.</span><span data-l="en" lang="en">Report on research, health, and technology for newspapers, magazines, radio, or online media - finding stories, interviewing scientists, and checking facts for a general audience.</span></p>
+
+</li>
+<li class="card" data-id="scientific-medical-translator" data-sector="Communication" data-fields="any">
+<h3 id="t-scientific-medical-translator"><span data-l="fr" lang="fr">Traducteur scientifique et médical</span><span data-l="en" lang="en">Scientific &amp; Medical Translator</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Traduisez des articles de recherche, des documents cliniques et des contenus techniques d'une langue à l'autre, souvent en indépendant. Votre expertise du domaine fait la différence dans la qualité de vos traductions.</span><span data-l="en" lang="en">Translate research articles, clinical documents, and technical content between languages, often as a freelancer. Your subject expertise is what sets your translations apart.</span></p>
+
+</li>
+<li class="card" data-id="scientific-illustrator-data-visualization" data-sector="Communication" data-fields="any">
+<h3 id="t-scientific-illustrator-data-visualization"><span data-l="fr" lang="fr">Illustrateur scientifique / Designer en visualisation de données</span><span data-l="en" lang="en">Scientific Illustrator / Data Visualisation Designer</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Transformez une science complexe en visuels clairs (figures, infographies, animations ou graphiques interactifs) pour des chercheurs, des éditeurs, des entreprises et des musées.</span><span data-l="en" lang="en">Turn complex science into clear visuals - figures, infographics, animations, or interactive charts - for researchers, publishers, companies, and museums.</span></p>
+
+</li>
+<li class="card" data-id="science-content-creator" data-sector="Communication" data-fields="any">
+<h3 id="t-science-content-creator"><span data-l="fr" lang="fr">Créateur de contenus scientifiques (vidéo, podcast)</span><span data-l="en" lang="en">Science Content Creator (video, podcast)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Construisez votre propre audience en expliquant la science sur YouTube, en podcast ou sur les réseaux sociaux, grâce à des partenariats, des sponsors ou des commandes. Un métier créatif et indépendant, dont les revenus mettent du temps à se construire.</span><span data-l="en" lang="en">Build your own audience by explaining science on YouTube, in podcasts, or on social media, funded by sponsorships, partnerships, or commissions. Creative and independent, with an income that takes time to build.</span></p>
+
+</li>
+<li class="card" data-id="instructional-designer" data-sector="Communication" data-fields="any">
+<h3 id="t-instructional-designer"><span data-l="fr" lang="fr">Ingénieur pédagogique (e-learning)</span><span data-l="en" lang="en">Instructional Designer (e-learning)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Communication</span><span data-l="en" lang="en">Communication</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez des formations et des modules e-learning pour des entreprises, des universités ou des organismes de formation : structurer les contenus, choisir les formats et vérifier ce que les apprenants retiennent vraiment.</span><span data-l="en" lang="en">Design training courses and e-learning modules for companies, universities, or training providers - structuring content, choosing formats, and checking what learners actually retain.</span></p>
+
+</li>
+<li class="card" data-id="survey-research-analyst" data-sector="Consulting" data-fields="social math">
+<h3 id="t-survey-research-analyst"><span data-l="fr" lang="fr">Chargé d'études qualitatives et quantitatives (études et sondages)</span><span data-l="en" lang="en">Survey and Market Research Analyst (qualitative and quantitative)</span> <span class="soon"><span data-l="fr" lang="fr">fiche bientôt</span><span data-l="en" lang="en">page coming soon</span></span></h3>
+<p class="card-m"><span data-l="fr" lang="fr">Conseil</span><span data-l="en" lang="en">Consulting</span></p>
+<p class="card-d"><span data-l="fr" lang="fr">Concevez et menez des enquêtes pour des instituts d'études, des organismes publics ou des entreprises : questionnaires, entretiens et groupes de discussion, traitement statistique des réponses, puis un rapport et des recommandations pour le commanditaire. Votre formation aux méthodes d'enquête est exactement ce que le métier demande.</span><span data-l="en" lang="en">Design and run surveys for research institutes, public bodies, or companies: questionnaires, interviews and focus groups, statistical analysis of the answers, then a report and recommendations for the client. Your training in research methods is exactly what the job asks for.</span></p>
+
+</li>
+</ul>
+
+<div class="cmp-bar" id="cmp-bar" hidden>
+  <p id="cmp-state" aria-live="polite"></p>
+  <div><button type="button" class="btn" id="cmp-clear"><span data-l="fr" lang="fr">Effacer</span><span data-l="en" lang="en">Clear</span></button> <button type="button" class="btn btn-go" id="cmp-go" disabled><span data-l="fr" lang="fr">Comparer</span><span data-l="en" lang="en">Compare</span></button></div>
+</div>
+
+<p><span data-l="fr" lang="fr">Vous ne savez pas par où commencer ? Le diagnostic gratuit classe ces métiers selon votre profil.</span><span data-l="en" lang="en">Not sure where to start? The free assessment ranks these careers for your profile.</span></p>
+<a class="cta" href="/"><span data-l="fr" lang="fr">Faire le diagnostic</span><span data-l="en" lang="en">Take the assessment</span></a>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script type="application/json" id="cmp-data">{"postdoctoral-researcher":{"slug":"post-doctorat","fr":{"title":"Post-doctorat","summary":"Le post-doctorat est un contrat de recherche à durée déterminée après la thèse, en France ou à l'étranger. Il sert à élargir vos compétences sur un nouveau sujet, à publier et à construire le dossier attendu pour les concours et les postes permanents.","routes":["Directement après la thèse, sur un projet financé (ANR, ERC, fondation) : l'offre est souvent publiée sur l'ABG ou EURAXESS, mais beaucoup de postes passent par contact direct.","Par un contrat postdoctoral de droit public créé par la loi de programmation de la recherche, dans un établissement français.","À l'étranger, avec une bourse individuelle (Marie Skłodowska-Curie, EMBO, fondations) que vous préparez avec le laboratoire d'accueil."],"salary":["Chercheur contractuel à l'Inserm, de 0 à moins de 2 ans d'expérience après la thèse, zone 1 : 2 997,20 € brut mensuel ; de 2 à moins de 4 ans : 3 402,84 € (barème au 1er juin 2026).","Au CNRS, les contractuels sur des fonctions scientifiques sont payés entre 2 991,58 € et 4 756,76 € brut mensuel selon l'expérience et le lieu (niveaux revalorisés au 1er janvier 2025).","Le contrat postdoctoral de la loi de programmation de la recherche prévoit une rémunération minimale de 2 271 € brut mensuel depuis le 1er septembre 2022 (présentation du ministère, 2021)."],"salaryNote":"Je n'ai pas trouvé de montant officiel plus récent pour le minimum du contrat postdoctoral. À l'étranger, les salaires suivent les règles du pays et de l'employeur.","notForYou":["Vous avez besoin de stabilité géographique et contractuelle à court terme.","Vous faites un post-doctorat seulement parce que vous ne savez pas quoi faire d'autre."]},"en":{"title":"Postdoctoral Researcher","summary":"A postdoc is a fixed-term research contract after the PhD, in France or abroad. It is used to broaden your skills on a new topic, publish and build the record expected for competitive exams and permanent posts.","routes":["Straight after the PhD, on a funded project (ANR, ERC, foundation): offers often appear on ABG or EURAXESS, but many posts are filled through direct contact.","Through the public-law postdoctoral contract created by the research programming law, in a French institution.","Abroad, with an individual fellowship (Marie Skłodowska-Curie, EMBO, foundations) prepared with the host lab."],"salary":["Contract researcher at Inserm, 0 to under 2 years of experience after the PhD, zone 1: €2,997.20 gross per month; 2 to under 4 years: €3,402.84 (scale as of 1 June 2026).","At CNRS, contract staff in scientific roles are paid between €2,991.58 and €4,756.76 gross per month depending on experience and location (levels revalued on 1 January 2025).","The postdoctoral contract of the research programming law sets a minimum pay of €2,271 gross per month since 1 September 2022 (ministry presentation, 2021)."],"salaryNote":"I have not found a more recent official amount for the minimum of the postdoctoral contract. Abroad, pay follows the rules of the country and the employer.","notForYou":["You need geographic and contractual stability in the short term.","You are doing a postdoc only because you do not know what else to do."]}},"research-fellow":{"slug":"chercheur-contractuel","fr":{"title":"Chercheur contractuel (Research Fellow)","summary":"Le chercheur contractuel occupe un poste de recherche à durée déterminée, souvent financé par une bourse ou un projet (ERC, ANR, fondation), avec plus d'autonomie qu'un post-doctorat classique. Il peut piloter un axe de recherche ou une petite équipe, sans la sécurité d'un poste permanent.","routes":["Après un ou plusieurs post-doctorats, en étant recruté sur un projet ERC ou ANR obtenu par un chef d'équipe.","En obtenant votre propre financement (ERC Starting, programmes ATIP-Avenir, chaires de jeunes chercheurs), qui finance votre salaire et votre équipe.","Par un poste de « research fellow » à l'étranger, puis un retour en France sur concours."],"salary":["Chercheur contractuel à l'Inserm, zone 1 : de 2 997,20 € brut mensuel (moins de 2 ans d'expérience) à 5 060,88 € (20 ans et plus), selon l'ancienneté (barème au 1er juin 2026).","Le même barème retient le niveau de 7 à 10 ans d'expérience, soit 4 406,79 € brut mensuel en zone 1, pour les lauréats ATIP-Avenir.","Au CNRS, les contractuels sur des fonctions scientifiques sont payés entre 2 991,58 € et 4 756,76 € brut mensuel selon l'expérience et le lieu (niveaux revalorisés au 1er janvier 2025)."],"salaryNote":"Sur un financement ERC ou ANR, le salaire suit la grille de l'établissement employeur ; je n'ai pas trouvé de grille propre à l'ERC ou à l'ANR.","notForYou":["L'incertitude d'un contrat sans suite garantie vous empêche de travailler sereinement.","Vous ne voulez pas écrire des demandes de financement régulièrement."]},"en":{"title":"Research Fellow (fixed-term)","summary":"A research fellow holds a fixed-term research post, often funded by a grant or a project (ERC, ANR, foundation), with more autonomy than a standard postdoc. They may lead a research line or a small team, without the security of a permanent post.","routes":["After one or more postdocs, hired on an ERC or ANR project won by a group leader.","By winning your own funding (ERC Starting, ATIP-Avenir programmes, junior chairs), which pays your salary and your team.","Through a research fellow post abroad, then a return to France through the exams."],"salary":["Contract researcher at Inserm, zone 1: from €2,997.20 gross per month (under 2 years of experience) to €5,060.88 (20 years and more), depending on seniority (scale as of 1 June 2026).","The same scale uses the 7-to-10-years level, €4,406.79 gross per month in zone 1, for ATIP-Avenir laureates.","At CNRS, contract staff in scientific roles are paid between €2,991.58 and €4,756.76 gross per month depending on experience and location (levels revalued on 1 January 2025)."],"salaryNote":"On ERC or ANR funding, pay follows the employing institution's grid; I have not found a grid specific to ERC or ANR.","notForYou":["The uncertainty of a contract with no guaranteed follow-up keeps you from working calmly.","You do not want to write grant applications on a regular basis."]}},"research-scientist-academic":{"slug":"charge-de-recherche","fr":{"title":"Chargé de recherche (CNRS, Inserm, INRAE…)","summary":"Le chargé de recherche est un chercheur permanent d'un organisme public (CNRS, Inserm, INRAE, IRD…), sans obligation d'enseignement. Il conduit ses projets dans une équipe, cherche ses financements et publie ; le recrutement passe par un concours annuel très sélectif.","routes":["Par le concours externe de chargé de recherche de classe normale, en général après un ou plusieurs post-doctorats.","En préparant le concours avec un laboratoire d'accueil qui soutient votre projet devant la commission.","Après un financement propre (ERC, ATIP-Avenir, chaire) qui renforce votre dossier."],"salary":["Chargé de recherche de classe normale au CNRS : 2 358,01 € brut mensuel en début de carrière et 4 110,52 € en fin de grade, hors primes (grille au 1er janvier 2025).","La grille des chercheurs de l'Inserm donne le même traitement de base au premier échelon : 2 358,01 € brut mensuel (grille au 1er janvier 2024)."],"salaryNote":"Ce sont des traitements de base : les primes s'ajoutent. Les années de post-doctorat peuvent être reprises en partie et vous placer au-delà du premier échelon.","notForYou":["Vous ne voulez pas dépendre d'un concours dont l'issue est incertaine.","Chercher des financements et écrire des projets vous épuise."]},"en":{"title":"Permanent Research Scientist (CNRS, Inserm, INRAE…)","summary":"A chargé de recherche is a permanent researcher at a public research organisation (CNRS, Inserm, INRAE, IRD…), with no teaching duty. They run their projects within a team, seek funding and publish; recruitment goes through a very selective annual competitive exam.","routes":["Through the external exam for chargé de recherche de classe normale, usually after one or more postdocs.","By preparing the exam with a host lab that backs your project before the panel.","After your own funding (ERC, ATIP-Avenir, chair) that strengthens your application."],"salary":["Chargé de recherche de classe normale at CNRS: €2,358.01 gross per month at the start of the career and €4,110.52 at the top of the grade, excluding bonuses (grid as of 1 January 2025).","Inserm's researcher grid gives the same base pay at the first step: €2,358.01 gross per month (grid as of 1 January 2024)."],"salaryNote":"This is base pay: bonuses come on top. Postdoc years may be partly counted and place you above the first step.","notForYou":["You do not want to depend on an exam with an uncertain outcome.","Seeking funding and writing projects wears you out."]}},"research-engineer":{"slug":"ingenieur-de-recherche","fr":{"title":"Ingénieur de recherche ou d'études (IR, IGE)","summary":"L'ingénieur de recherche (IR) ou d'études (IGE) fait tourner la recherche publique de l'intérieur : il développe des méthodes, pilote une plateforme ou un équipement, gère des données ou du code pour plusieurs équipes. Il ne dirige pas de projet scientifique en son nom, mais il en est souvent la cheville ouvrière.","routes":["Directement après la thèse, en CDD sur projet (ANR, ERC, contrat industriel) dans un laboratoire public : c'est l'entrée la plus fréquente.","Par les concours externes : ITRF pour les universités, concours propres au CNRS, à l’Inserm, à l’INRAE ou au CEA (qui recrute en CDI de droit privé).","Après un post-doctorat très technique, en valorisant l'expertise sur une méthode ou un instrument plutôt que les publications."],"salary":["Ingénieur de recherche (IR) titulaire au CNRS : 2 970,67 € brut mensuel en début de carrière, hors primes (grille au 1er janvier 2025).","Ingénieur d'études (IE) titulaire au CNRS : 2 388,78 € brut mensuel en début de carrière, hors primes (grille au 1er janvier 2025).","En CDD à l'Inserm, moins de 3 ans d'expérience, zone 1 du barème : 2 985,82 € brut mensuel au niveau IR et 2 494,30 € au niveau IGE (barème au 1er juin 2026)."],"salaryNote":"Ce sont des montants bruts. Pour les titulaires, les primes s'ajoutent et le salaire progresse ensuite par échelons.","notForYou":["Vous voulez porter vos propres projets et décider seul des questions scientifiques.","L'idée de servir plusieurs équipes et de répondre à leurs demandes vous pèse."]},"en":{"title":"Research Engineer (IR / IGE, public research)","summary":"A research engineer (IR) or design engineer (IGE) runs public research from the inside: they develop methods, run a platform or an instrument, manage data or code for several teams. They do not lead a scientific project in their own name, but they are often what makes it work.","routes":["Straight after the PhD, on a fixed-term project contract (ANR, ERC, industry contract) in a public lab: the most common way in.","Through external competitive exams: ITRF for universities, or the exams of CNRS, Inserm, INRAE, or CEA (which hires on private-law permanent contracts).","After a very technical postdoc, by putting forward your expertise on a method or an instrument rather than your publications."],"salary":["Permanent research engineer (IR) at CNRS: €2,970.67 gross per month at the start of the career, excluding bonuses (grid as of 1 January 2025).","Permanent design engineer (IE) at CNRS: €2,388.78 gross per month at the start of the career, excluding bonuses (grid as of 1 January 2025).","On a fixed-term contract at Inserm, less than 3 years of experience, zone 1 of the scale: €2,985.82 gross per month at IR level and €2,494.30 at IGE level (scale as of 1 June 2026)."],"salaryNote":"These are gross amounts. For permanent staff, bonuses come on top and pay then rises step by step.","notForYou":["You want to lead your own projects and decide the scientific questions yourself.","Serving several teams and answering their requests feels like a burden."]}},"r-d-scientist":{"slug":"chercheur-rd","fr":{"title":"Chercheur R&D (Scientist R&D)","summary":"Le chercheur R&D conçoit et réalise les expériences qui font avancer un produit ou une thérapie en entreprise. La méthode est celle de la thèse, mais les objectifs sont fixés par un projet industriel, avec des délais, un budget et des critères d'arrêt.","routes":["Directement après la thèse, si vos techniques correspondent aux besoins de l'entreprise.","Après une thèse CIFRE ou un post-doctorat en entreprise, qui donnent une expérience industrielle reconnue.","Par un CDD ou une mission d'intérim en R&D, souvent transformé en CDI."],"salary":["Ingénieur de recherche industrielle débutant : environ 2 800 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).","Famille « ingénierie R&D » chez les cadres du privé : médiane de 46 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 36 et 63 k€ (Apec, édition 2025).","Famille « ingénierie chimique, biologique et clinique » : médiane de 49 k€ brut annuel ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025)."],"salaryNote":"Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche.","notForYou":["Vous voulez choisir librement vos sujets de recherche et publier tout ce que vous trouvez.","Voir un projet arrêté pour des raisons commerciales vous serait insupportable."]},"en":{"title":"R&D Scientist","summary":"An R&D scientist designs and runs the experiments that move a product or a therapy forward in a company. The method is the one from your PhD, but the goals are set by an industrial project, with deadlines, a budget and stop criteria.","routes":["Straight after the PhD, if your techniques match the company's needs.","After a CIFRE PhD or an industry postdoc, which give recognised industry experience.","Through a fixed-term or temp R&D contract, often turned into a permanent post."],"salary":["Entry-level industrial research engineer: about €2,800 gross per month, according to the CIDJ career sheet (published 2026).","The \"R&D engineering\" family among private-sector managers: median €46k gross per year (fixed and variable); 80% earn between €36k and €63k (Apec, 2025 edition).","The \"chemical, biological and clinical engineering\" family: median €49k gross per year; 80% earn between €37k and €68k (Apec, 2025 edition)."],"salaryNote":"The Apec figures cover managers already in post, all ages together, not starting salaries.","notForYou":["You want to choose your research topics freely and publish everything you find.","Seeing a project stopped for commercial reasons would be unbearable to you."]}},"lab-manager":{"slug":"responsable-de-laboratoire","fr":{"title":"Responsable de laboratoire","summary":"Le responsable de laboratoire fait fonctionner le laboratoire au quotidien : équipements, commandes, sécurité, accueil des nouveaux, organisation des espaces. Il ne dirige pas la recherche, mais sans lui elle s'arrête vite.","routes":["Dans un laboratoire public, souvent via un poste d'ingénieur d'études ou d'assistant ingénieur, en CDD puis sur concours.","En entreprise ou en biotech, directement après la thèse si vous avez déjà géré un équipement, des commandes ou la sécurité dans votre équipe.","Par une évolution interne, en prenant progressivement en charge l'organisation de votre propre laboratoire."],"salary":[],"salaryNote":"Je n'ai pas trouvé de source publique fiable pour ce métier, donc je ne donne pas de chiffre. Dans la recherche publique, ce rôle est souvent tenu par un ingénieur d'études ou de recherche : la fiche Ingénieur de recherche donne leurs grilles sourcées.","notForYou":["Vous voulez être reconnu pour vos propres résultats scientifiques.","Être sollicité toute la journée par des demandes variées vous fatigue."]},"en":{"title":"Lab Manager","summary":"A lab manager keeps the lab running day to day: equipment, orders, safety, onboarding newcomers, organising the space. They do not lead the research, but without them it quickly grinds to a halt.","routes":["In a public lab, often through a design engineer or assistant engineer post, on a fixed-term contract then through an exam.","In a company or biotech, straight after the PhD if you have already managed equipment, orders or safety in your team.","By growing into it, gradually taking charge of how your own lab is organised."],"salary":[],"salaryNote":"I have not found a reliable public source for this career, so I give no figure. In public research this role is often held by a design or research engineer: the Research engineer page gives their sourced pay grids.","notForYou":["You want to be recognised for your own scientific results.","Being asked for all sorts of things all day long tires you."]}},"machine-learning-scientist":{"slug":"chercheur-machine-learning","fr":{"title":"Machine Learning Scientist","summary":"Le machine learning scientist conçoit et entraîne des modèles d'apprentissage automatique pour un problème scientifique ou industriel : découverte de médicaments, imagerie, matériaux, prévision. Il se situe entre la recherche, qui invente les méthodes, et l'ingénierie, qui les met en production.","routes":["Directement après une thèse en informatique, mathématiques ou physique avec une part importante d'apprentissage automatique.","Après une thèse dans un domaine appliqué (biologie, chimie, médecine) avec un vrai travail de modélisation, en visant les entreprises de ce domaine.","Par un post-doctorat ou une thèse CIFRE dans un laboratoire industriel d'IA."],"salary":["Ingénieur en intelligence artificielle débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).","Famille « big data » (data scientist, chercheur en informatique et mathématiques, data engineer) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025)."],"salaryNote":"Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche.","notForYou":["Vous n'aimez pas programmer tous les jours.","Vous avez besoin de voir des résultats physiques, sur la paillasse ou sur le terrain."]},"en":{"title":"Machine Learning Scientist","summary":"A machine learning scientist designs and trains machine learning models for a scientific or industrial problem: drug discovery, imaging, materials, forecasting. The role sits between research, which invents the methods, and engineering, which puts them into production.","routes":["Straight after a PhD in computer science, mathematics or physics with a substantial machine learning component.","After a PhD in an applied field (biology, chemistry, medicine) with real modelling work, by targeting companies in that field.","Through a postdoc or a CIFRE PhD in an industrial AI lab."],"salary":["Entry-level artificial intelligence engineer: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).","The \"big data\" family (data scientist, computer science and mathematics researcher, data engineer) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition)."],"salaryNote":"The Apec figures cover managers already in post, all ages together, not starting salaries.","notForYou":["You do not enjoy programming every day.","You need to see physical results, at the bench or in the field."]}},"technical-writer":{"slug":"redacteur-technique","fr":{"title":"Rédacteur technique","summary":"Le rédacteur technique écrit ce qui permet d'utiliser, de fabriquer ou de contrôler un produit : notices, procédures, documentation logicielle ou réglementaire. Son travail consiste à comprendre un système complexe auprès des experts, puis à l'expliquer sans ambiguïté à ceux qui devront s'en servir.","routes":["Directement après la thèse, si vous montrez des écrits clairs destinés à d'autres que des chercheurs (procédures de labo, guides, tutoriels).","Par une entreprise de votre domaine (dispositifs médicaux, instrumentation, logiciel scientifique) où votre expertise compte autant que l'écriture.","Par une formation courte en rédaction technique ou en documentation, utile si vous changez de domaine."],"salary":["Rédacteur technique débutant : 2 200 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).","Famille « rédaction technique et documentation » chez les cadres du privé : médiane de 43 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 33 et 65 k€ (Apec, édition 2025)."],"salaryNote":"Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche.","notForYou":["Vous voulez produire vos propres idées plutôt qu'expliquer celles des autres.","La rigueur répétitive des procédures et des mises à jour vous ennuie."]},"en":{"title":"Technical Writer","summary":"A technical writer writes what lets people use, make or check a product: manuals, procedures, software or regulatory documentation. The job is to understand a complex system from the experts, then explain it without ambiguity to the people who will use it.","routes":["Straight after the PhD, if you can show clear writing aimed at people other than researchers (lab procedures, guides, tutorials).","Through a company in your field (medical devices, instrumentation, scientific software) where your expertise counts as much as the writing.","Through a short course in technical writing or documentation, useful if you change fields."],"salary":["Entry-level technical writer: €2,200 gross per month, according to the CIDJ career sheet (published 2026).","The \"technical writing and documentation\" family among private-sector managers: median €43k gross per year (fixed and variable); 80% earn between €33k and €65k (Apec, 2025 edition)."],"salaryNote":"The Apec figures cover managers already in post, all ages together, not starting salaries.","notForYou":["You want to produce your own ideas rather than explain other people's.","The repetitive rigour of procedures and updates bores you."]}},"competitive-intelligence-analyst":{"slug":"analyste-veille-concurrentielle","fr":{"title":"Analyste veille concurrentielle (Competitive Intelligence)","summary":"L'analyste en veille concurrentielle surveille ce que font les concurrents, la science et le marché, puis le résume pour aider une entreprise à décider : lancer un projet, l'arrêter, racheter une technologie. C'est un métier de synthèse, proche de la revue de littérature, mais au service d'une décision.","routes":["Directement après la thèse, dans un service de veille d'un grand groupe ou un cabinet spécialisé, surtout si votre sujet de thèse correspond à leurs domaines thérapeutiques ou technologiques.","Par un cabinet de conseil en stratégie ou en intelligence économique, qui recrute des docteurs comme analystes.","Par une formation courte en intelligence économique, utile pour connaître les outils et le vocabulaire."],"salary":["Je n'ai pas de chiffre propre à ce métier. La famille Apec la plus proche, « études socio-économiques et marketing », qui inclut le chargé d'intelligence économique : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 36 et 76 k€ (édition 2025)."],"salaryNote":"Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que la veille ; ce ne sont pas des salaires d'embauche.","notForYou":["Vous voulez produire vos propres données plutôt que lire et analyser celles des autres.","Vous n'aimez pas les délais courts et les questions qui changent d'un jour à l'autre."]},"en":{"title":"Competitive Intelligence Analyst","summary":"A competitive intelligence analyst watches what competitors, science and the market are doing, then sums it up to help a company decide: start a project, stop it, buy a technology. It is a synthesis job, close to a literature review, but serving a decision.","routes":["Straight after the PhD, in the intelligence team of a large company or a specialist firm, especially if your PhD topic matches their therapeutic or technology areas.","Through a strategy or business intelligence consultancy that hires PhDs as analysts.","Through a short course in business intelligence, useful to learn the tools and vocabulary."],"salary":["I have no figure specific to this career. The closest Apec family, \"socio-economic studies and marketing\", which includes business intelligence officers: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €36k and €76k (2025 edition)."],"salaryNote":"These figures cover managers already in post, all ages together, and a broader job family than competitive intelligence; they are not starting salaries.","notForYou":["You want to produce your own data rather than read and analyse other people's.","You dislike short deadlines and questions that change from one day to the next."]}},"science-communicator-outreach-officer":{"slug":"mediateur-scientifique","fr":{"title":"Chargé de médiation scientifique / Chargé de communication scientifique","summary":"Le médiateur ou chargé de communication scientifique rapproche la science du public : il conçoit et anime des ateliers, des expositions, des événements ou des contenus. Il travaille pour un musée, une université, un organisme de recherche, une collectivité ou une association.","routes":["Directement après la thèse, si vous avez déjà animé des actions de médiation (Fête de la science, ateliers en classe, concours de vulgarisation).","Par un service communication d'université ou d'organisme de recherche, souvent en CDD au départ.","Par une formation courte ou un master en médiation et communication scientifique, utile si vous n'avez pas d'expérience devant le public.","Par les concours de la fonction publique territoriale ou d’État pour les postes permanents dans les collectivités et les universités."],"salary":[],"salaryNote":"Je n'ai pas trouvé de source publique fiable pour ce métier, donc je ne donne pas de chiffre. Le salaire dépend surtout du statut de l'employeur : convention collective pour une association, grille de la fonction publique pour une université ou une collectivité.","notForYou":["Vous voulez garder un lien direct avec la production de résultats scientifiques.","Travailler souvent le soir et le week-end lors des événements ne vous convient pas."]},"en":{"title":"Science Communicator / Outreach Officer","summary":"A science communicator or outreach officer brings science closer to the public: they design and run workshops, exhibitions, events or content. They work for a museum, a university, a research organisation, a local authority or a non-profit.","routes":["Straight after the PhD, if you have already run outreach activities (science festival, classroom workshops, science communication contests).","Through the communications team of a university or research organisation, often on a fixed-term contract at first.","Through a short course or a master in science communication, useful if you have no experience in front of an audience.","Through civil service exams (local or state) for permanent posts in local authorities and universities."],"salary":[],"salaryNote":"I have not found a reliable public source for this career, so I give no figure. Pay depends mostly on the employer's status: collective agreement for a non-profit, civil service grid for a university or a local authority.","notForYou":["You want to stay directly involved in producing scientific results.","Working evenings and weekends during events does not suit you."]}}}</script>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Les métiers après une thèse · L'Après-Thèse","en":"Careers after a PhD · L'Après-Thèse"};
+  var CMP=JSON.parse(document.getElementById('cmp-data').textContent);
+  var LBL={"fr":{"inShort":"En bref","routes":"Comment y entrer","salary":"Salaire","notForYou":"Ce n'est pas pour vous si…","page":"Voir la fiche","count":"{n} métiers affichés","one":"1 métier affiché","sel":"{n} sur 3 sélectionnés","pick":"Cochez 2 ou 3 métiers pour les comparer."},"en":{"inShort":"In short","routes":"How to get in","salary":"Salary","notForYou":"Not for you if…","page":"See the page","count":"{n} careers shown","one":"1 career shown","sel":"{n} of 3 selected","pick":"Tick 2 or 3 careers to compare them."}};
+  var cur='fr',open=false;
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function picked(){var r=[],bs=document.querySelectorAll('.cmp input:checked');for(var i=0;i<bs.length;i++)r.push(bs[i].value);return r;}
+  function filter(){
+    var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,n=0;
+    var cs=document.querySelectorAll('.card');
+    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' ');
+      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0);c.hidden=!ok;if(ok)n++;}
+    document.getElementById('count').textContent=n===1?LBL[cur].one:LBL[cur].count.replace('{n}',n);
+  }
+  function bar(){
+    var p=picked(),bs=document.querySelectorAll('.cmp input');
+    for(var i=0;i<bs.length;i++)bs[i].disabled=!bs[i].checked&&p.length>=3;
+    document.getElementById('cmp-state').textContent=p.length?LBL[cur].sel.replace('{n}',p.length):LBL[cur].pick;
+    document.getElementById('cmp-go').disabled=p.length<2;
+    document.getElementById('cmp-bar').hidden=!p.length;
+    if(open)render();
+  }
+  function render(){
+    var p=picked(),out=document.getElementById('cmp-out');
+    if(p.length<2){out.hidden=true;open=false;return;}
+    var L=LBL[cur],cols=p.map(function(id){var d=CMP[id][cur];
+      var list=function(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';};
+      return '<div class="cmp-col"><h3><a href="/metiers/'+CMP[id].slug+'">'+esc(d.title)+'</a></h3>'+
+        '<h4>'+L.inShort+'</h4><p>'+esc(d.summary)+'</p>'+
+        '<h4>'+L.routes+'</h4>'+list(d.routes)+
+        '<h4>'+L.salary+'</h4>'+(d.salary.length?list(d.salary):'')+'<p>'+esc(d.salaryNote)+'</p>'+
+        '<h4>'+esc(L.notForYou)+'</h4>'+list(d.notForYou)+'</div>';});
+    var g=document.getElementById('cmp-grid');g.style.gridTemplateColumns='repeat('+p.length+',minmax(200px,1fr))';g.innerHTML=cols.join('');
+    out.hidden=false;open=true;
+  }
+  function onLang(l){cur=l;
+    var os=document.querySelectorAll('option[data-fr]');for(var i=0;i<os.length;i++)os[i].textContent=os[i].getAttribute('data-'+l);
+    if(document.getElementById('count'))filter();if(document.getElementById('cmp-state'))bar();}
+  document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field')filter();else if(t.closest&&t.closest('.cmp'))bar();});
+  document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
+    if(t.id==='cmp-go'){render();var o=document.getElementById('cmp-out');o.scrollIntoView({behavior:'smooth',block:'start'});o.focus({preventScroll:true});}
+    if(t.id==='cmp-close'){document.getElementById('cmp-out').hidden=true;open=false;}
+    if(t.id==='cmp-clear'){var bs=document.querySelectorAll('.cmp input');for(var i=0;i<bs.length;i++)bs[i].checked=false;document.getElementById('cmp-out').hidden=true;open=false;bar();}
+  });
+
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

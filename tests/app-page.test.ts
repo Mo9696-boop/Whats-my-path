@@ -407,6 +407,8 @@ describe('results page and trust signals (phase 1, task 3)', () => {
   it('links the method page from the footer and the results', () => {
     expect(fnSource(page, 'footerHTML')).toContain('href="/methode"');
     expect(fnSource(page, 'resultsHTML')).toContain('href="/methode"');
+    expect(fnSource(page, 'footerHTML')).toContain('href="/metiers/"');
+    expect(fnSource(page, 'careerHTML')).toContain('/metiers/${encodeURIComponent(careerPages[j.id])}');
   });
 
   it('declares a 1200×630 og:image and a large Twitter card; LinkedIn shares the site URL', () => {
@@ -444,12 +446,14 @@ describe('method page and visibility', () => {
     expect(methode).toMatch(/\.lang button\{[^}]*min-height:44px/);
   });
 
-  it('serves a real robots.txt and a sitemap of the home, method and privacy pages', () => {
+  it('serves a real robots.txt and a sitemap of the home, method, privacy and career pages', () => {
     const robots = readFileSync('public/robots.txt', 'utf8');
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy']);
+    expect(locs.slice(0, 4)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/']);
+    // the rest are the generated career pages (scripts/build-career-pages.mjs)
+    for (const loc of locs.slice(4)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
