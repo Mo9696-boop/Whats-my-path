@@ -37,14 +37,6 @@
       "text": "analyse et conseil en politique scientifique"
     },
     {
-      "goal": "postdoc",
-      "text": "postdoc stratégique"
-    },
-    {
-      "goal": "academia",
-      "text": "responsable d'équipe (PI) / recherche académique"
-    },
-    {
       "goal": "industry",
       "text": "recherche en entreprise / spécialiste produit"
     }
@@ -66,10 +58,6 @@
     {
       "goal": "policy",
       "text": "les institutions publiques, les think tanks et les ONG"
-    },
-    {
-      "goal": "academia",
-      "text": "les universités, les instituts et les hôpitaux de recherche"
     }
   ],
   "target_sectors_default": "l'industrie, la biotech, le conseil et les organismes de recherche appliquée",
@@ -372,15 +360,6 @@
     {
       "when": {
         "fr": true,
-        "goals": [
-          "academia"
-        ]
-      },
-      "text": "**Voie académique** : la qualification CNU (dossier déposé sur Galaxie, une campagne par an) ouvre les candidatures aux postes de maître de conférences. Les postes de chargé de recherche passent par les concours du CNRS, de l'Inserm ou d'INRAE, et ceux d'ingénieur de recherche ou d'études par les concours ITRF. Notez dès maintenant les dates de la campagne en cours."
-    },
-    {
-      "when": {
-        "fr": true,
         "edu": [
           "ps",
           "pg",
@@ -420,15 +399,6 @@
         ]
       },
       "text": "**Fin de contrat** : renseignez-vous dès maintenant auprès du service public de l'emploi de votre pays sur vos droits à la fin de votre contrat."
-    },
-    {
-      "when": {
-        "fr": false,
-        "goals": [
-          "academia"
-        ]
-      },
-      "text": "**Voie académique** : notez dès maintenant les calendriers de recrutement et de financement des pays qui vous intéressent ; ils fixent votre rythme."
     },
     {
       "when": {
@@ -1201,25 +1171,7 @@
           "kpi": "le calendrier de recrutement noté",
           "hours": [
             [
-              "Renseignez-vous sur la manière de recruter dans vos métiers cibles : étapes, calendrier, épreuves (étude de cas, test technique, concours).",
-              {
-                "when": {
-                  "fr": true,
-                  "goals": [
-                    "academia"
-                  ]
-                },
-                "text": "Voie académique : notez les dates de la prochaine campagne de qualification CNU sur Galaxie et celles des concours du CNRS, de l'Inserm, d'INRAE ou ITRF qui vous concernent."
-              },
-              {
-                "when": {
-                  "fr": false,
-                  "goals": [
-                    "academia"
-                  ]
-                },
-                "text": "Voie académique : notez les dates des prochaines campagnes de recrutement et de financement dans les pays qui vous intéressent."
-              },
+              "Renseignez-vous sur la manière de recruter dans vos métiers cibles : étapes, calendrier, épreuves (étude de cas, test technique, mise en situation).",
               "Envoyez 2 nouveaux messages."
             ],
             [
@@ -2084,11 +2036,10 @@
         {
           "when": {
             "goals": [
-              "policy",
-              "academia"
+              "policy"
             ]
           },
-          "text": "académiques/institutionnels"
+          "text": "institutionnels (agences, collectivités, organismes publics)"
         }
       ],
       "fallback": "appliqués/opérationnels"

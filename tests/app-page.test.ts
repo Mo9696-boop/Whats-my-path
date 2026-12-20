@@ -94,8 +94,32 @@ describe('buildRoadmapHTML (snapshot roadmap sections)', () => {
 
 describe('fallback rendering is the legacy engine', () => {
   it('keeps the legacy analysis and scoring functions unchanged', () => {
-    for (const name of ['getProfileType', 'getOpening', 'getStrengths', 'getCareerFit', 'getChallenge', 'getNextSteps', 'scoreJobs']) {
+    for (const name of ['getOpening', 'getStrengths', 'getChallenge']) {
       expect(fnSource(page, name), name).toBe(fnSource(legacy, name));
+    }
+  });
+
+  it('only removes the academic branches from the legacy career fit, next steps and scoring (phase 3)', () => {
+    // The site covers careers outside academia only: the academia, phd and postdoc goals and the Academia sector are gone.
+    const dropped = /^\s*(const hasAcademic=|else if\(goals\.includes\('(phd|postdoc|academia)'\)\)|else if\(hasAcademic&&!hasIndustry\))/;
+    const edits: [string, string][] = [
+      ["if(goals.includes('open')||(hasAcademic&&hasIndustry))t=", "if(goals.includes('open'))t="],
+      ['else if(!hasAcademic&&hasIndustry)t=', 'else if(hasIndustry)t='],
+      ['Industry, consulting, and data-intensive academic environments are all undersupplied', 'Industry, healthcare, tech and consulting are all undersupplied'],
+      ["if(state.values.has('intellectual')&&j.s==='Academia')vb+=4;", "if(state.values.has('intellectual')&&j.g.includes('rd'))vb+=4;"],
+      ["(j.c.includes('communication')||j.s==='Academia')", "j.c.includes('communication')"],
+      ["(j.s==='Academia'||j.s==='Operations')", "j.s==='Operations'"],
+      ['but from running one - in academia, industry, or at a larger scientific organization.', 'but from running one - in an industrial company, a biotech or a consulting firm.'],
+      ['the range of paths from academic research through biotech, pharma, medical communications, and science policy is broader than almost any other field - and the demand for scientifically credible people who can operate outside the lab has never been higher.', 'the range of paths outside the lab - biotech, pharma, clinical research, quality, regulatory affairs and medical communications - is broader than almost any other field, and the demand for scientifically credible people has never been higher.'],
+      ['Whether in academia or industry, your natural role is organizing people, resources, and timelines around scientific goals', 'In a company, an agency or a consultancy, your natural role is organizing people, resources, and timelines around scientific and technical goals'],
+      ['Research managers, laboratory directors, and R&D program leaders:', 'R&D project leads, clinical operations managers, and production or programme managers:'],
+    ];
+    for (const name of ['getProfileType', 'getCareerFit', 'getNextSteps', 'scoreJobs']) {
+      let expected = fnSource(legacy, name).split('\n').filter((l) => !dropped.test(l)).join('\n');
+      for (const [from, to] of edits) expected = expected.split(from).join(to);
+      const got = fnSource(page, name);
+      expect(got, name).toBe(expected);
+      expect(got, name).not.toMatch(/'(academia|phd|postdoc|Academia)'/);
     }
   });
 

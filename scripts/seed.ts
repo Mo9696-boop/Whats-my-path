@@ -78,6 +78,12 @@ async function main() {
     list.map((o, i) => ({ set_id, id: o.id, label: o.label, descr: o.desc ?? null, sort: i })),
   );
   await upsert('options', optionRows, 'set_id,id');
+  // Options removed from the seed (e.g. the academic goals retired in phase 3) must leave the database too.
+  for (const [set_id, list] of Object.entries(options)) {
+    const ids = list.map((o) => String(o.id));
+    const { error } = await sb.from('options').delete().eq('set_id', set_id).not('id', 'in', `(${ids.join(',')})`);
+    if (error) throw new Error(`seed options cleanup ${set_id}: ${error.message}`);
+  }
 
   const quiz = read('quiz-diagnostic.json');
   await upsert('quizzes', [{ id: quiz.id, version: quiz.version, title: quiz.title, definition: quiz.questions }], 'id,version');

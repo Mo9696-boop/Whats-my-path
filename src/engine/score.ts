@@ -1,4 +1,5 @@
 import type { Answers, Career, CareerLevel, ScoredCareer } from './types';
+import { activeGoals } from './goals';
 
 const EDU_RANK: Record<string, number> = { ms: 0, mg: 1, ps: 2, pg: 3, pd: 4 };
 
@@ -37,7 +38,7 @@ interface Scored extends ScoredCareer {
 
 export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
   const cats = new Set(a.cats);
-  const goals = new Set(a.goals);
+  const goals = new Set(activeGoals(a.goals));
   const values = new Set(a.values);
   const ur = EDU_RANK[a.edu] || 0;
   const hasOpen = goals.has('open');

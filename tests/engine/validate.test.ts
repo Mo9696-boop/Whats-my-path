@@ -23,8 +23,8 @@ describe('validateAnswers', () => {
     }
   });
   it('caps goals, cats and values at 3 choices', () => {
-    expect(run({ ...valid, goals: ['academia', 'postdoc', 'rd'] }).ok).toBe(true);
-    expect(run({ ...valid, goals: ['academia', 'postdoc', 'rd', 'industry'] }).ok).toBe(false);
+    expect(run({ ...valid, goals: ['consulting', 'policy', 'rd'] }).ok).toBe(true);
+    expect(run({ ...valid, goals: ['consulting', 'policy', 'rd', 'industry'] }).ok).toBe(false);
     expect(run({ ...valid, cats: ['bench', 'design', 'data', 'ops'] }).ok).toBe(false);
     expect(run({ ...valid, values: ['intellectual', 'impact', 'financial', 'balance'] }).ok).toBe(false);
   });
@@ -46,7 +46,10 @@ describe('validateAnswers', () => {
     expect(run({ ...valid, goals: [] }).ok).toBe(false);
   });
   it('rejects duplicate goals', () => {
-    expect(run({ ...valid, goals: ['academia', 'academia'] }).ok).toBe(false);
+    expect(run({ ...valid, goals: ['rd', 'rd'] }).ok).toBe(false);
+  });
+  it('rejects the academic goals retired in phase 3 in new submissions', () => {
+    for (const g of ['academia', 'phd', 'postdoc']) expect(run({ ...valid, goals: [g] }).ok, g).toBe(false);
   });
   it('rejects unknown country', () => {
     expect(run({ ...valid, location: 'XX' }).ok).toBe(false);

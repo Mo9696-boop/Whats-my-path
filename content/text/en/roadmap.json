@@ -37,14 +37,6 @@
       "text": "science policy analyst / advisor"
     },
     {
-      "goal": "postdoc",
-      "text": "strategic postdoctoral researcher"
-    },
-    {
-      "goal": "academia",
-      "text": "PI / academic researcher"
-    },
-    {
       "goal": "industry",
       "text": "industry scientist / product specialist"
     }
@@ -66,10 +58,6 @@
     {
       "goal": "policy",
       "text": "government bodies, think tanks, and NGOs"
-    },
-    {
-      "goal": "academia",
-      "text": "universities, institutes, and research hospitals"
     }
   ],
   "target_sectors_default": "industry, biotech, consulting, and applied research organizations",
@@ -372,15 +360,6 @@
     {
       "when": {
         "fr": true,
-        "goals": [
-          "academia"
-        ]
-      },
-      "text": "**Academic track:** the CNU qualification (application filed on Galaxie, one campaign a year) opens applications for maître de conférences posts. Chargé de recherche posts go through the CNRS, Inserm or INRAE competitions, and research or study engineer posts through the ITRF competitions. Note the dates of the current campaign now."
-    },
-    {
-      "when": {
-        "fr": true,
         "edu": [
           "ps",
           "pg",
@@ -420,15 +399,6 @@
         ]
       },
       "text": "**End of contract:** check now with your country's public employment service what you are entitled to when your contract ends."
-    },
-    {
-      "when": {
-        "fr": false,
-        "goals": [
-          "academia"
-        ]
-      },
-      "text": "**Academic track:** note now the hiring and funding calendars of the countries that interest you; they set your pace."
     },
     {
       "when": {
@@ -1201,25 +1171,7 @@
           "kpi": "hiring calendar noted",
           "hours": [
             [
-              "Find out how your target careers hire: steps, calendar, tests (case study, technical test, competitive exam).",
-              {
-                "when": {
-                  "fr": true,
-                  "goals": [
-                    "academia"
-                  ]
-                },
-                "text": "Academic track: note the dates of the next CNU qualification campaign on Galaxie and of the CNRS, Inserm, INRAE or ITRF competitions that concern you."
-              },
-              {
-                "when": {
-                  "fr": false,
-                  "goals": [
-                    "academia"
-                  ]
-                },
-                "text": "Academic track: note the dates of the next hiring and funding campaigns in the countries that interest you."
-              },
+              "Find out how your target careers hire: steps, calendar, tests (case study, technical test, role play).",
               "Send 2 new messages."
             ],
             [
@@ -2084,11 +2036,10 @@
         {
           "when": {
             "goals": [
-              "policy",
-              "academia"
+              "policy"
             ]
           },
-          "text": "academic/institutional"
+          "text": "institutional (agencies, local authorities, public bodies)"
         }
       ],
       "fallback": "applied/operational"

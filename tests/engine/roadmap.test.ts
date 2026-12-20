@@ -27,12 +27,12 @@ const partIds = (r: Roadmap) => r.sections.filter((s) => /^\d+\s*—/.test(s.tit
 const allStrings = (x: unknown): string[] =>
   typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(allStrings) : x && typeof x === 'object' ? Object.values(x).flatMap(allStrings) : [];
 
-// A PhD student in France with an academic goal: every French anchor applies.
-const frAcademic: Answers = {
+// A PhD student in France: every French anchor applies.
+const frPhd: Answers = {
   location: 'FR', edu: 'ps', field: 'life_sci', satisfaction: 'excited',
-  goals: ['academia', 'rd'], cats: ['bench'], values: ['impact'], workstyle: 'independent', risk: 'stable',
+  goals: ['rd', 'industry'], cats: ['bench'], values: ['impact'], workstyle: 'independent', risk: 'stable',
 };
-const FR_ANCHORS = [/\bABG\b/, /\bApec\b/, /France Travail/, /\bARE\b/, /\bCIR\b/, /CIFRE/, /\bCNU\b/, /Galaxie/, /\bCNRS\b/, /Inserm/, /INRAE/, /\bITRF\b/, /Doctoriales/, /ADUM/, /recherche d'emploi ou création d'entreprise/];
+const FR_ANCHORS = [/\bABG\b/, /\bApec\b/, /France Travail/, /\bARE\b/, /\bCIR\b/, /CIFRE/, /Doctoriales/, /ADUM/, /recherche d'emploi ou création d'entreprise/];
 
 describe('rhythmOf', () => {
   it('picks the rhythm from the timeline, with the m6_18 default for old answers', () => {
@@ -72,8 +72,8 @@ describe('buildRoadmap', () => {
       ['done', 'Votre rythme\u00a0: Recherche active, 1 à 3 h par jour', 'Your rhythm: Active search, 1 to 3 hours a day', 'disponible dès maintenant'],
     ];
     for (const [timeline, frTitle, enTitle, why] of cases) {
-      const fr = buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', 'fr').sections[0];
-      const en = buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', 'en').sections[0];
+      const fr = buildRoadmap({ ...frPhd, timeline }, 'deep_scientist', 'fr').sections[0];
+      const en = buildRoadmap({ ...frPhd, timeline }, 'deep_scientist', 'en').sections[0];
       expect(fr.paragraphs[0]).toBe(`**${frTitle}**`);
       expect(en.paragraphs[0]).toBe(`**${enTitle}**`);
       expect(fr.paragraphs[1]).toContain(why);
@@ -83,9 +83,9 @@ describe('buildRoadmap', () => {
   it('gives each rhythm its own plan: 1, 2 or 3 blocks a week, and timed days only for active search', () => {
     const blocks = (r: Roadmap) => r.sections.filter((s) => /^week-1-hour-\d+$/.test(s.id)).length;
     const timed = (r: Roadmap) => r.sections.some((s) => s.items.some((i) => /^\*\*\d\d:\d\d–/.test(i)));
-    const explore = buildRoadmap({ ...frAcademic, timeline: 'gt18' }, 'deep_scientist', 'fr');
-    const prepare = buildRoadmap({ ...frAcademic, timeline: 'm6_18' }, 'deep_scientist', 'fr');
-    const active = buildRoadmap({ ...frAcademic, timeline: 'lt6' }, 'deep_scientist', 'fr');
+    const explore = buildRoadmap({ ...frPhd, timeline: 'gt18' }, 'deep_scientist', 'fr');
+    const prepare = buildRoadmap({ ...frPhd, timeline: 'm6_18' }, 'deep_scientist', 'fr');
+    const active = buildRoadmap({ ...frPhd, timeline: 'lt6' }, 'deep_scientist', 'fr');
     expect([blocks(explore), blocks(prepare), blocks(active)]).toEqual([1, 2, 3]);
     expect([timed(explore), timed(prepare), timed(active)]).toEqual([false, false, true]);
     const weekTitles = (r: Roadmap) => r.sections.filter((s) => /^week-\d+$/.test(s.id)).map((s) => s.title);
@@ -97,7 +97,7 @@ describe('buildRoadmap', () => {
   });
 
   it('splits timed blocks into separate items (active search)', () => {
-    const r = buildRoadmap({ ...frAcademic, location: 'DE', timeline: 'done' }, 'deep_scientist', 'en');
+    const r = buildRoadmap({ ...frPhd, location: 'DE', timeline: 'done' }, 'deep_scientist', 'en');
     const hour1 = r.sections.find((s) => s.id === 'week-1-hour-1')!;
     expect(hour1.title).toBe('Outreach & Relationships');
     expect(hour1.items).toHaveLength(4);
@@ -108,21 +108,28 @@ describe('buildRoadmap', () => {
   it('anchors the plan in France for people located in France', () => {
     for (const timeline of ['gt18', 'm6_18', 'lt6'] as Timeline[]) {
       for (const lang of LANGS) {
-        const text = roadmapToText(buildRoadmap({ ...frAcademic, timeline }, 'deep_scientist', lang));
+        const text = roadmapToText(buildRoadmap({ ...frPhd, timeline }, 'deep_scientist', lang));
         for (const a of FR_ANCHORS) expect(text, `${timeline} ${lang} ${a}`).toMatch(a);
       }
     }
-    const fr = buildRoadmap({ ...frAcademic, timeline: 'm6_18' }, 'deep_scientist', 'fr');
+    const fr = buildRoadmap({ ...frPhd, timeline: 'm6_18' }, 'deep_scientist', 'fr');
     expect(fr.sections.find((s) => s.id === 'resources')!.title).toBe('Ressources gratuites à connaître en France');
     // The residence permit is phrased conditionally: nationality is never asked.
     expect(roadmapToText(fr)).toContain('Si vous avez besoin d\'un titre de séjour');
   });
 
-  it('keeps the academic anchors for academic goals only', () => {
-    const r = buildRoadmap({ ...frAcademic, goals: ['industry'] }, 'deep_scientist', 'fr');
-    const text = roadmapToText(r);
-    for (const a of [/\bCNU\b/, /Galaxie/, /Inserm/, /\bITRF\b/]) expect(text).not.toMatch(a);
-    expect(text).toMatch(/\bApec\b/);
+  it('never shows an academic route, even for answers stored with the retired academic goals', () => {
+    for (const lang of LANGS) {
+      for (const location of ['FR', 'DE']) {
+        const stored = { ...frPhd, location, goals: ['academia', 'postdoc', 'phd', 'rd'] };
+        const r = buildRoadmap(stored, 'deep_scientist', lang);
+        expect(r).toEqual(buildRoadmap({ ...frPhd, location, goals: ['rd'] }, 'deep_scientist', lang));
+        const text = roadmapToText(r);
+        for (const a of [/\bCNU\b/, /Galaxie/, /Inserm/, /\bITRF\b/, /\bATER\b/, /concours/i, /postdoc stratégique|strategic postdoc/i, /voie académique|academic track/i]) {
+          expect(text, `${lang} ${location} ${a}`).not.toMatch(a);
+        }
+      }
+    }
   });
 
   it('uses a generic variant, with no French anchors, everywhere else', () => {
@@ -134,7 +141,7 @@ describe('buildRoadmap', () => {
         }
       }
     }
-    const de = roadmapToText(buildRoadmap({ ...frAcademic, location: 'DE' }, 'deep_scientist', 'en'));
+    const de = roadmapToText(buildRoadmap({ ...frPhd, location: 'DE' }, 'deep_scientist', 'en'));
     expect(de).toMatch(/EURAXESS/);
     expect(de).toMatch(/If you need a visa or residence permit/);
   });

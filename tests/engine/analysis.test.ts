@@ -7,18 +7,29 @@ const read = (p: string) => JSON.parse(readFileSync(new URL(`../../${p}`, import
 const sets: (Answers & { id: string })[] = read('tests/fixtures/answer-sets.json');
 const legacy: any[] = read('tests/fixtures/legacy.json');
 
+const REWRITTEN_OPENINGS = ['pd_uncertain', 'pd_clear'];
+
 describe('buildTemplateAnalysis', () => {
   it('has 12 fixtures', () => expect(sets.length).toBe(12));
   for (const set of sets) {
     const { id, ...answers } = set;
     const exp = legacy.find((l) => l.id === id);
-    it(`matches legacy for ${id}`, () => {
+    it(`matches legacy for ${id}, except the academic routes removed in phase 3`, () => {
       const out = buildTemplateAnalysis(answers, exp.profileId, 'en');
-      expect(out.opening).toBe(exp.opening);
+      // the two postdoc openings that pointed to a PI post were rewritten; the career fit and next steps
+      // lost their academia, PhD and postdoc branches, and the fixture goals were updated accordingly
+      if (!REWRITTEN_OPENINGS.includes(`${answers.edu}_${answers.satisfaction}`)) expect(out.opening).toBe(exp.opening);
       expect(out.strengths).toBe(exp.strengths);
-      expect(out.careerFit).toBe(exp.careerFit);
       expect(out.challenge).toBe(exp.challenge);
-      expect(out.nextSteps).toEqual(exp.nextSteps);
+      expect(out.nextSteps.length).toBe(exp.nextSteps.length);
+      for (const lang of ['en', 'fr'] as const) {
+        // answers stored before phase 3 may still carry the retired goals: they are ignored
+        const a = buildTemplateAnalysis({ ...answers, goals: [...answers.goals, 'academia', 'postdoc', 'phd'] }, exp.profileId, lang);
+        expect(a).toEqual(buildTemplateAnalysis(answers, exp.profileId, lang));
+        expect(a.opening).not.toMatch(/PI position|poste de PI|PI track|parcours de PI/i);
+        const advice = [a.careerFit, ...a.nextSteps].join(' ');
+        expect(advice).not.toMatch(/strategic postdoc|postdoc stratégique|academic track|voie académique|pursue a PhD|faire une thèse/i);
+      }
     });
     it(`fr is fully French for ${id}`, () => {
       const fr = buildTemplateAnalysis(answers, exp.profileId, 'fr');

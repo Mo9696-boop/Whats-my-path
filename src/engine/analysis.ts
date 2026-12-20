@@ -1,6 +1,7 @@
 import analysisEn from '../../content/text/en/analysis.json';
 import analysisFr from '../../content/text/fr/analysis.json';
 import type { Answers, AnalysisSections, Lang } from './types';
+import { activeGoals } from './goals';
 
 // The French file mirrors the English one key for key (checked in tests/engine/analysis.test.ts).
 const TEXT: Record<Lang, any> = { en: analysisEn, fr: analysisFr };
@@ -38,15 +39,11 @@ function getStrengths(a: Answers, lang: Lang): string {
 
 function getCareerFit(a: Answers, profileId: string, lang: Lang): string {
   const C = TEXT[lang].careerFit;
-  const goals = a.goals;
-  const hasAcademic = goals.some((g) => ['academia', 'postdoc', 'phd'].includes(g));
+  const goals = activeGoals(a.goals);
   const hasIndustry = goals.some((g) => ['rd', 'industry', 'consulting', 'startup', 'policy'].includes(g));
   let out = '';
-  if (goals.includes('open') || (hasAcademic && hasIndustry)) out = tx(C.goal_open_or_mixed, lang);
-  else if (goals.includes('phd')) out = tx(C.goal_phd, lang);
-  else if (goals.includes('postdoc')) out = tx(C.goal_postdoc, lang);
-  else if (hasAcademic && !hasIndustry) out = tx(C.goal_academic_only, lang);
-  else if (!hasAcademic && hasIndustry) out = tx(C.goal_industry_only, lang);
+  if (goals.includes('open')) out = tx(C.goal_open_or_mixed, lang);
+  else if (hasIndustry) out = tx(C.goal_industry_only, lang);
   out += tx(C.type[profileId] ?? C.type_default, lang) + ' ';
   if (a.field && C.field[a.field]) out += tx(C.field[a.field], lang) + ' ';
   out += tx(C.workstyle[a.workstyle], lang);
@@ -66,13 +63,10 @@ function getChallenge(a: Answers, lang: Lang): string {
 
 function getNextSteps(a: Answers, profileId: string, lang: Lang): string[] {
   const N = TEXT[lang].nextSteps;
-  const g = a.goals;
+  const g = activeGoals(a.goals);
   const steps: string[] = [];
   steps.push(tx(N.edu[a.edu] ?? N.edu_default, lang));
   if (g.includes('startup')) steps.push(tx(N.goal_startup, lang));
-  else if (g.includes('phd')) steps.push(tx(N.goal_phd, lang));
-  else if (g.includes('postdoc')) steps.push(tx(N.goal_postdoc, lang));
-  else if (g.includes('academia')) steps.push(tx(N.goal_academia, lang));
   else if (g.includes('consulting')) steps.push(tx(N.goal_consulting, lang));
   else if (g.includes('policy')) steps.push(tx(N.goal_policy, lang));
   else if (g.includes('rd')) steps.push(tx(N.goal_rd, lang));

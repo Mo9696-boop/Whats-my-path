@@ -30,5 +30,9 @@
   ["Did I send 25 outreach messages? If not,", "Did I send the outreach messages I planned? If not,"],
   ["what is one intervention to improve it by 20%?", "what is one intervention to improve it?"],
   ["You need 25 outreach messages a week, minimum.", "You need a steady weekly rhythm of outreach messages."],
-  ["The researchers who land roles in 90 days are not the most qualified — they are the ones who started the fastest and adjusted the most ruthlessly.", "What matters now is starting, then adjusting as you learn."]
+  ["The researchers who land roles in 90 days are not the most qualified — they are the ones who started the fastest and adjusted the most ruthlessly.", "What matters now is starting, then adjusting as you learn."],
+  [":hasGoal('postdoc')?'strategic postdoctoral researcher':hasGoal('academia')?'PI / academic researcher':", ":"],
+  [":hasGoal('academia')?'universities, institutes, and research hospitals':", ":"],
+  ["hasGoal('policy')||hasGoal('academia')?'academic/institutional'", "hasGoal('policy')?'institutional'"],
+  [":hasGoal('postdoc')?'Postdoctoral Researcher':", ":"]
 ]

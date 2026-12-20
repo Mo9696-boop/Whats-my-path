@@ -1,5 +1,6 @@
 import type { AnalysisSections, Content, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
+import { activeGoals } from '../../engine/goals';
 import { DbError, FK_VIOLATION, type SubmissionRow } from '../db';
 import { error, forbiddenOrigin, guarded, json } from '../http';
 import { isTokenShaped } from '../tokens';
@@ -40,7 +41,9 @@ export function answersLabels(row: SubmissionRow, content: Content | null): Reco
       const o = opts.find((x) => x.id === id);
       return o ? t(o.label, row.lang) : id;
     };
-    out[key] = Array.isArray(value) ? value.map(label) : label(value);
+    // goals retired in phase 3 (academia, phd, postdoc) may remain in stored answers: never send them
+    const kept = Array.isArray(value) && key === 'goals' ? activeGoals(value) : value;
+    out[key] = Array.isArray(kept) ? kept.map(label) : label(kept);
   }
   return out;
 }

@@ -262,39 +262,6 @@
   ],
   "goals": [
     {
-      "id": "academia",
-      "label": {
-        "en": "Stay in academia",
-        "fr": "Rester dans le monde académique"
-      },
-      "desc": {
-        "en": "Research or teaching at universities and research institutes",
-        "fr": "Recherche ou enseignement dans les universités et les instituts de recherche"
-      }
-    },
-    {
-      "id": "phd",
-      "label": {
-        "en": "Pursue a PhD",
-        "fr": "Faire un doctorat"
-      },
-      "desc": {
-        "en": "I want to go deeper scientifically before deciding",
-        "fr": "Je veux d'abord approfondir mes connaissances scientifiques avant de décider"
-      }
-    },
-    {
-      "id": "postdoc",
-      "label": {
-        "en": "Do a PostDoc",
-        "fr": "Faire un post-doctorat"
-      },
-      "desc": {
-        "en": "More research experience before committing to a direction",
-        "fr": "Acquérir plus d'expérience de recherche avant de m'engager dans une direction"
-      }
-    },
-    {
       "id": "rd",
       "label": {
         "en": "Move to industry R&D",

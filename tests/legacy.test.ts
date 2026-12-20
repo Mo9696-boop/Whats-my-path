@@ -127,7 +127,7 @@ describe('extracted content', () => {
     ]);
     const options = readJson<Record<string, unknown[]>>('content/seed/options.json');
     expect(Object.fromEntries(Object.entries(options).map(([k, v]) => [k, v.length]))).toEqual({
-      edu: 5, timeline: 4, field: 9, satisfaction: 5, goals: 10, values: 8, workstyle: 5, risk: 4,
+      edu: 5, timeline: 4, field: 9, satisfaction: 5, goals: 7, values: 8, workstyle: 5, risk: 4,
     });
   });
 
@@ -158,6 +158,8 @@ describe('extracted content', () => {
     const golden = readJson<{ id: string; opening: string }[]>('tests/fixtures/legacy.json');
     for (const set of answerSets) {
       const g = golden.find((x) => x.id === set.id)!;
+      // phase 3 rewrote the two postdoc openings that pointed to a PI post
+      if (['pd_uncertain', 'pd_clear'].includes(`${set.edu}_${set.satisfaction}`)) continue;
       expect(text.opening[`${set.edu}_${set.satisfaction}`] ?? text.opening_default).toBe(g.opening);
     }
   });

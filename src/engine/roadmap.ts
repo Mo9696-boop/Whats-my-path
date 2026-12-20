@@ -3,6 +3,7 @@ import roadmapFr from '../../content/text/fr/roadmap.json';
 import profileTypesSeed from '../../content/seed/profile_types.json';
 import { t } from './i18n';
 import { timelineOf } from './timeline';
+import { activeGoals } from './goals';
 import type { Answers, Lang, ProfileType, Roadmap, RoadmapSection, Timeline } from './types';
 
 // Builds the 90-day plan from content/text/{en,fr}/roadmap.json; this module only selects and
@@ -116,6 +117,7 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   const tl = timelineOf(a);
   const inFrance = a.location === 'FR';
   const RH = R.rhythms[rhythm];
+  const goals = activeGoals(a.goals);
 
   const matches = (w: When) => {
     if (w.fr !== undefined && w.fr !== inFrance) return false;
@@ -123,14 +125,14 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
     if (w.timeline && !w.timeline.includes(tl)) return false;
     if (!w.goals && !w.cats && !w.edu && !w.profiles) return true;
     return !!(
-      w.goals?.some((g) => a.goals.includes(g)) ||
+      w.goals?.some((g) => goals.includes(g)) ||
       w.cats?.some((c) => a.cats.includes(c)) ||
       w.edu?.includes(a.edu) ||
       w.profiles?.includes(profileId)
     );
   };
   const choose = (c: Chain) => c.rules.find((r) => matches(r.when))?.text ?? c.fallback;
-  const byGoal = (rules: GoalRule[], fallback: string) => rules.find((r) => a.goals.includes(r.goal))?.text ?? fallback;
+  const byGoal = (rules: GoalRule[], fallback: string) => rules.find((r) => goals.includes(r.goal))?.text ?? fallback;
   const pick = (items: Item[]) =>
     items.flatMap((i) => (typeof i === 'string' ? [i] : matches(i.when) ? [i.text] : []));
 
