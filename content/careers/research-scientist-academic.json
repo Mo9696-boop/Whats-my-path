@@ -1,0 +1,178 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "research-scientist-academic",
+  "slug": "charge-de-recherche",
+  "updated": "2026-12-19",
+  "titles": [
+    "Chargé de recherche",
+    "Chargé de recherche de classe normale",
+    "Concours chercheurs",
+    "Permanent researcher",
+    "Research scientist"
+  ],
+  "search": "chargé de recherche",
+  "research": true,
+  "related": [
+    "postdoctoral-researcher",
+    "research-fellow",
+    "university-lecturer-assistant-professor"
+  ],
+  "sources": [
+    {
+      "name": "CNRS Carrières, Remuneration of civil servants (grilles au 1er janvier 2025)",
+      "year": 2025,
+      "url": "https://carrieres.cnrs.fr/en/remuneration-of-civil-servants/"
+    },
+    {
+      "name": "Inserm, Grille indiciaire des chercheurs à compter du 1er janvier 2024",
+      "year": 2024,
+      "url": "https://pro.inserm.fr/wp-content/uploads/2020/08/Grille-indiciaire-Chercheurs-1er-janvier-2024-8.pdf"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé de recherche est un chercheur permanent d'un organisme public (CNRS, Inserm, INRAE, IRD…), sans obligation d'enseignement. Il conduit ses projets dans une équipe, cherche ses financements et publie ; le recrutement passe par un concours annuel très sélectif.",
+    "week": [
+      "Conduire vos projets de recherche et en discuter avec votre équipe.",
+      "Écrire des articles et des demandes de financement (ANR, ERC, fondations).",
+      "Encadrer des doctorants, des post-doctorants et des stagiaires.",
+      "Évaluer des articles et des projets pour des revues ou des agences.",
+      "Participer à la vie du laboratoire : séminaires, conseils, collaborations."
+    ],
+    "skills": [
+      {
+        "text": "Définir des questions de recherche originales",
+        "phd": true
+      },
+      {
+        "text": "Publier et défendre ses résultats",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise des méthodes de votre discipline",
+        "phd": true
+      },
+      {
+        "text": "Construire un projet de recherche sur plusieurs années",
+        "phd": false
+      },
+      {
+        "text": "Obtenir des financements compétitifs",
+        "phd": false
+      },
+      {
+        "text": "Encadrer et faire grandir des jeunes chercheurs",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par le concours externe de chargé de recherche de classe normale, en général après un ou plusieurs post-doctorats.",
+      "En préparant le concours avec un laboratoire d'accueil qui soutient votre projet devant la commission.",
+      "Après un financement propre (ERC, ATIP-Avenir, chaire) qui renforce votre dossier."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chargé de recherche de classe normale au CNRS : 2 358,01 € brut mensuel en début de carrière et 4 110,52 € en fin de grade, hors primes (grille au 1er janvier 2025).",
+          "source": 0
+        },
+        {
+          "text": "La grille des chercheurs de l'Inserm donne le même traitement de base au premier échelon : 2 358,01 € brut mensuel (grille au 1er janvier 2024).",
+          "source": 1
+        }
+      ],
+      "note": "Ce sont des traitements de base : les primes s'ajoutent. Les années de post-doctorat peuvent être reprises en partie et vous placer au-delà du premier échelon."
+    },
+    "employers": [
+      "CNRS, Inserm, INRAE, IRD, Inria et les autres organismes publics de recherche.",
+      "Le CEA et l’Institut Pasteur recrutent aussi des chercheurs permanents, avec leurs propres procédures."
+    ],
+    "edge": [
+      "Un projet de recherche clair, faisable et intégré dans le laboratoire que vous visez.",
+      "Des publications marquantes, dont certaines sans votre directeur de thèse.",
+      "Plusieurs auditions blanches devant des chercheurs qui ont siégé en commission."
+    ],
+    "pitfalls": [
+      "Présenter un projet trop large ou trop proche de celui de votre équipe d'accueil.",
+      "Attendre d'avoir le dossier idéal : beaucoup de lauréats ont candidaté plusieurs années de suite.",
+      "Ne viser qu'un seul organisme et une seule section."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas dépendre d'un concours dont l'issue est incertaine.",
+      "Chercher des financements et écrire des projets vous épuise."
+    ],
+    "thisWeek": "Téléchargez le rapport du jury de la dernière session de votre section (CNRS ou Inserm) et notez ce qu'il dit des dossiers retenus."
+  },
+  "en": {
+    "summary": "A chargé de recherche is a permanent researcher at a public research organisation (CNRS, Inserm, INRAE, IRD…), with no teaching duty. They run their projects within a team, seek funding and publish; recruitment goes through a very selective annual competitive exam.",
+    "week": [
+      "Run your research projects and discuss them with your team.",
+      "Write papers and funding applications (ANR, ERC, foundations).",
+      "Supervise PhD students, postdocs and interns.",
+      "Review papers and projects for journals or agencies.",
+      "Take part in lab life: seminars, councils, collaborations."
+    ],
+    "skills": [
+      {
+        "text": "Defining original research questions",
+        "phd": true
+      },
+      {
+        "text": "Publishing and defending your results",
+        "phd": true
+      },
+      {
+        "text": "Command of the methods of your discipline",
+        "phd": true
+      },
+      {
+        "text": "Building a research project over several years",
+        "phd": false
+      },
+      {
+        "text": "Winning competitive funding",
+        "phd": false
+      },
+      {
+        "text": "Supervising and developing young researchers",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through the external exam for chargé de recherche de classe normale, usually after one or more postdocs.",
+      "By preparing the exam with a host lab that backs your project before the panel.",
+      "After your own funding (ERC, ATIP-Avenir, chair) that strengthens your application."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chargé de recherche de classe normale at CNRS: €2,358.01 gross per month at the start of the career and €4,110.52 at the top of the grade, excluding bonuses (grid as of 1 January 2025).",
+          "source": 0
+        },
+        {
+          "text": "Inserm's researcher grid gives the same base pay at the first step: €2,358.01 gross per month (grid as of 1 January 2024).",
+          "source": 1
+        }
+      ],
+      "note": "This is base pay: bonuses come on top. Postdoc years may be partly counted and place you above the first step."
+    },
+    "employers": [
+      "CNRS, Inserm, INRAE, IRD, Inria and the other public research organisations.",
+      "CEA and Institut Pasteur also hire permanent researchers, with their own procedures."
+    ],
+    "edge": [
+      "A clear, feasible research project that fits the lab you are targeting.",
+      "Strong papers, some of them without your PhD supervisor.",
+      "Several mock interviews with researchers who have sat on panels."
+    ],
+    "pitfalls": [
+      "Presenting a project that is too broad or too close to your host team's.",
+      "Waiting for the perfect application: many successful candidates applied several years in a row.",
+      "Targeting a single organisation and a single section."
+    ],
+    "notForYou": [
+      "You do not want to depend on an exam with an uncertain outcome.",
+      "Seeking funding and writing projects wears you out."
+    ],
+    "thisWeek": "Download the panel report from your section's last session (CNRS or Inserm) and note what it says about the applications that were selected."
+  }
+}

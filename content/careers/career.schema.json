@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://apres-these.pages.dev/schema/career.schema.json",
+  "title": "Career page content (L'Après-Thèse)",
+  "description": "One file per career in content/careers/<id>.json. Title, sector, fields and short description come from content/seed/careers.json. Figures (digits) are only allowed in salary.items[].text, each item pointing to a source with name, year and https URL. French strings follow French typography (U+00A0 before ; : ! ? and inside « »), no point médian, no « nous ».",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "slug", "updated", "titles", "search", "research", "related", "sources", "fr", "en"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Career id in content/seed/careers.json; the file name is <id>.json." },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "French, stable URL slug: /metiers/<slug>." },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "titles": { "type": "array", "minItems": 3, "maxItems": 6, "items": { "type": "string", "minLength": 2 }, "description": "Real job-ad titles, French and English variants as seen on French job boards." },
+    "search": { "type": "string", "minLength": 2, "description": "Keyword used to prefill the job-board searches." },
+    "research": { "type": "boolean", "description": "Research-related: adds an EURAXESS link." },
+    "related": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string" } },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "year", "url"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "year": { "type": "integer", "minimum": 2000, "maximum": 2100 },
+          "url": { "type": "string", "pattern": "^https://" }
+        }
+      }
+    },
+    "fr": { "$ref": "#/$defs/lang" },
+    "en": { "$ref": "#/$defs/lang" }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 2 },
+    "list": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "lang": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "week", "skills", "routes", "salary", "employers", "edge", "pitfalls", "notForYou", "thisWeek"],
+      "properties": {
+        "summary": { "$ref": "#/$defs/text", "description": "En bref: 2-3 sentences." },
+        "week": { "$ref": "#/$defs/list", "minItems": 4, "maxItems": 6 },
+        "skills": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "phd"],
+            "properties": { "text": { "$ref": "#/$defs/text" }, "phd": { "type": "boolean", "description": "Already acquired during a doctorate." } }
+          }
+        },
+        "routes": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 4 },
+        "salary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["items", "note"],
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["text", "source"],
+                "properties": { "text": { "$ref": "#/$defs/text" }, "source": { "type": "integer", "minimum": 0, "description": "Index in sources." } }
+              }
+            },
+            "note": { "type": "string", "description": "Context without figures; when items is empty, the honest « pas de source fiable » line." }
+          }
+        },
+        "employers": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 6 },
+        "edge": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 4 },
+        "pitfalls": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 4 },
+        "notForYou": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 3 },
+        "thisWeek": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}

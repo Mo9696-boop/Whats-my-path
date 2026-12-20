@@ -1,0 +1,182 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "machine-learning-scientist",
+  "slug": "chercheur-machine-learning",
+  "updated": "2026-12-19",
+  "titles": [
+    "Machine learning scientist",
+    "Ingénieur machine learning",
+    "Ingénieur en intelligence artificielle",
+    "Data scientist",
+    "Research scientist IA"
+  ],
+  "search": "machine learning",
+  "research": false,
+  "related": [
+    "data-scientist",
+    "computational-scientist",
+    "bioinformatician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Ingénieur en intelligence artificielle",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/ingenieur-en-intelligence-artificielle"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "fr": {
+    "summary": "Le machine learning scientist conçoit et entraîne des modèles d'apprentissage automatique pour un problème scientifique ou industriel : découverte de médicaments, imagerie, matériaux, prévision. Il se situe entre la recherche, qui invente les méthodes, et l'ingénierie, qui les met en production.",
+    "week": [
+      "Préparer et nettoyer des jeux de données, souvent avec les experts du domaine.",
+      "Entraîner, comparer et évaluer des modèles.",
+      "Lire les publications récentes et tester les méthodes qui pourraient servir.",
+      "Écrire du code propre, testé et versionné, avec l'équipe d'ingénierie.",
+      "Présenter les résultats et leurs limites à des non-spécialistes."
+    ],
+    "skills": [
+      {
+        "text": "Programmation en Python et bibliothèques de calcul scientifique",
+        "phd": true
+      },
+      {
+        "text": "Statistiques et validation rigoureuse des résultats",
+        "phd": true
+      },
+      {
+        "text": "Lecture et mise en œuvre de publications récentes",
+        "phd": true
+      },
+      {
+        "text": "Expertise dans un domaine scientifique appliqué",
+        "phd": true
+      },
+      {
+        "text": "Frameworks d’apprentissage profond (PyTorch, JAX)",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques logicielles (tests, gestion de versions, déploiement)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Directement après une thèse en informatique, mathématiques ou physique avec une part importante d'apprentissage automatique.",
+      "Après une thèse dans un domaine appliqué (biologie, chimie, médecine) avec un vrai travail de modélisation, en visant les entreprises de ce domaine.",
+      "Par un post-doctorat ou une thèse CIFRE dans un laboratoire industriel d'IA."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur en intelligence artificielle débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille « big data » (data scientist, chercheur en informatique et mathématiques, data engineer) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Laboratoires industriels d’IA et grandes entreprises technologiques.",
+      "Pharmacie, biotech et santé : Sanofi, ainsi que des start-up de découverte de médicaments.",
+      "Industrie et défense : Thales, Dassault Systèmes, Airbus.",
+      "Instituts de recherche publics : Inria, CEA, CNRS."
+    ],
+    "edge": [
+      "Du code public et lisible (dépôt GitHub) sur un problème réel, pas seulement des tutoriels.",
+      "Savoir expliquer pourquoi un modèle simple suffit parfois.",
+      "Une double compétence : apprentissage automatique et domaine scientifique de l’entreprise."
+    ],
+    "pitfalls": [
+      "Se présenter avec des outils plutôt qu’avec des problèmes résolus.",
+      "Négliger l'ingénierie logicielle : un modèle qui ne tourne pas en production ne sert pas.",
+      "Viser uniquement les offres titrées « scientist » alors que beaucoup de postes proches s’appellent « ingénieur »."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas programmer tous les jours.",
+      "Vous avez besoin de voir des résultats physiques, sur la paillasse ou sur le terrain."
+    ],
+    "thisWeek": "Choisissez une analyse de votre thèse, nettoyez le code, ajoutez un court fichier README qui explique le problème et le résultat, et publiez-le sur GitHub."
+  },
+  "en": {
+    "summary": "A machine learning scientist designs and trains machine learning models for a scientific or industrial problem: drug discovery, imaging, materials, forecasting. The role sits between research, which invents the methods, and engineering, which puts them into production.",
+    "week": [
+      "Prepare and clean datasets, often with domain experts.",
+      "Train, compare and evaluate models.",
+      "Read recent papers and test methods that could help.",
+      "Write clean, tested, version-controlled code with the engineering team.",
+      "Present results and their limits to non-specialists."
+    ],
+    "skills": [
+      {
+        "text": "Python programming and scientific computing libraries",
+        "phd": true
+      },
+      {
+        "text": "Statistics and rigorous validation of results",
+        "phd": true
+      },
+      {
+        "text": "Reading and implementing recent papers",
+        "phd": true
+      },
+      {
+        "text": "Expertise in an applied scientific field",
+        "phd": true
+      },
+      {
+        "text": "Deep learning frameworks (PyTorch, JAX)",
+        "phd": false
+      },
+      {
+        "text": "Software practice (testing, version control, deployment)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Straight after a PhD in computer science, mathematics or physics with a substantial machine learning component.",
+      "After a PhD in an applied field (biology, chemistry, medicine) with real modelling work, by targeting companies in that field.",
+      "Through a postdoc or a CIFRE PhD in an industrial AI lab."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level artificial intelligence engineer: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        },
+        {
+          "text": "The \"big data\" family (data scientist, computer science and mathematics researcher, data engineer) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Industrial AI labs and large technology companies.",
+      "Pharma, biotech and health: Sanofi, and drug discovery start-ups.",
+      "Industry and defence: Thales, Dassault Systèmes, Airbus.",
+      "Public research institutes: Inria, CEA, CNRS."
+    ],
+    "edge": [
+      "Public, readable code (a GitHub repository) on a real problem, not just tutorials.",
+      "Being able to explain why a simple model is sometimes enough.",
+      "A dual skill set: machine learning and the company's scientific field."
+    ],
+    "pitfalls": [
+      "Presenting yourself with tools rather than with problems solved.",
+      "Neglecting software engineering: a model that does not run in production is of no use.",
+      "Targeting only \"scientist\" ads when many similar posts are titled \"engineer\"."
+    ],
+    "notForYou": [
+      "You do not enjoy programming every day.",
+      "You need to see physical results, at the bench or in the field."
+    ],
+    "thisWeek": "Pick one analysis from your PhD, clean up the code, add a short README explaining the problem and the result, and publish it on GitHub."
+  }
+}

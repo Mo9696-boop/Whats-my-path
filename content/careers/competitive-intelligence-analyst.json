@@ -1,0 +1,167 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "competitive-intelligence-analyst",
+  "slug": "analyste-veille-concurrentielle",
+  "updated": "2026-12-19",
+  "titles": [
+    "Chargé de veille",
+    "Analyste veille concurrentielle",
+    "Chargé d'intelligence économique",
+    "Competitive intelligence analyst",
+    "Market intelligence analyst"
+  ],
+  "search": "veille concurrentielle",
+  "research": false,
+  "related": [
+    "business-development-manager-life-sciences",
+    "management-consultant-life-sciences",
+    "market-access-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "fr": {
+    "summary": "L'analyste en veille concurrentielle surveille ce que font les concurrents, la science et le marché, puis le résume pour aider une entreprise à décider : lancer un projet, l'arrêter, racheter une technologie. C'est un métier de synthèse, proche de la revue de littérature, mais au service d'une décision.",
+    "week": [
+      "Suivre les publications, brevets, essais cliniques et annonces des concurrents.",
+      "Rédiger une note de synthèse sur un concurrent ou une technologie pour la direction.",
+      "Répondre à une question urgente : « que fait tel concurrent sur cette cible ? »",
+      "Tenir à jour des tableaux de bord et des alertes de veille.",
+      "Participer à des congrès pour recueillir des informations publiques."
+    ],
+    "skills": [
+      {
+        "text": "Recherche et lecture critique de la littérature scientifique",
+        "phd": true
+      },
+      {
+        "text": "Synthèse rapide d’informations nombreuses et contradictoires",
+        "phd": true
+      },
+      {
+        "text": "Expertise dans un domaine scientifique",
+        "phd": true
+      },
+      {
+        "text": "Bases de données de brevets, d’essais cliniques et de marché",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de notes courtes orientées décision",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du fonctionnement commercial d’un secteur",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Directement après la thèse, dans un service de veille d'un grand groupe ou un cabinet spécialisé, surtout si votre sujet de thèse correspond à leurs domaines thérapeutiques ou technologiques.",
+      "Par un cabinet de conseil en stratégie ou en intelligence économique, qui recrute des docteurs comme analystes.",
+      "Par une formation courte en intelligence économique, utile pour connaître les outils et le vocabulaire."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Je n'ai pas de chiffre propre à ce métier. La famille Apec la plus proche, « études socio-économiques et marketing », qui inclut le chargé d'intelligence économique : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 36 et 76 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que la veille ; ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et biotechs : Sanofi, Servier, Ipsen.",
+      "Grands groupes industriels avec un service de veille (chimie, énergie, cosmétique).",
+      "Cabinets d'intelligence économique et de conseil en stratégie.",
+      "Agences publiques et pôles de compétitivité."
+    ],
+    "edge": [
+      "Un exemple de note de synthèse orientée décision, pas un résumé descriptif.",
+      "Une connaissance du domaine thérapeutique ou technologique de l’entreprise.",
+      "Montrer que vous savez distinguer un signal faible d’un bruit."
+    ],
+    "pitfalls": [
+      "Écrire comme dans un article : la direction veut une conclusion en tête, pas une revue exhaustive.",
+      "Confondre veille et espionnage : le métier repose uniquement sur des sources légales et publiques."
+    ],
+    "notForYou": [
+      "Vous voulez produire vos propres données plutôt que lire et analyser celles des autres.",
+      "Vous n'aimez pas les délais courts et les questions qui changent d'un jour à l'autre."
+    ],
+    "thisWeek": "Choisissez une entreprise de votre domaine et rédigez une note d'une page sur un de ses concurrents, avec trois conclusions en tête et les sources en bas."
+  },
+  "en": {
+    "summary": "A competitive intelligence analyst watches what competitors, science and the market are doing, then sums it up to help a company decide: start a project, stop it, buy a technology. It is a synthesis job, close to a literature review, but serving a decision.",
+    "week": [
+      "Track the papers, patents, clinical trials and announcements of competitors.",
+      "Write a summary note on a competitor or a technology for management.",
+      "Answer an urgent question: \"what is this competitor doing on this target?\"",
+      "Keep dashboards and watch alerts up to date.",
+      "Attend conferences to gather public information."
+    ],
+    "skills": [
+      {
+        "text": "Searching and critically reading the scientific literature",
+        "phd": true
+      },
+      {
+        "text": "Fast synthesis of many, conflicting pieces of information",
+        "phd": true
+      },
+      {
+        "text": "Expertise in a scientific field",
+        "phd": true
+      },
+      {
+        "text": "Patent, clinical trial and market databases",
+        "phd": false
+      },
+      {
+        "text": "Writing short, decision-oriented notes",
+        "phd": false
+      },
+      {
+        "text": "Knowing how a sector works commercially",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Straight after the PhD, in the intelligence team of a large company or a specialist firm, especially if your PhD topic matches their therapeutic or technology areas.",
+      "Through a strategy or business intelligence consultancy that hires PhDs as analysts.",
+      "Through a short course in business intelligence, useful to learn the tools and vocabulary."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "I have no figure specific to this career. The closest Apec family, \"socio-economic studies and marketing\", which includes business intelligence officers: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €36k and €76k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and a broader job family than competitive intelligence; they are not starting salaries."
+    },
+    "employers": [
+      "Pharmaceutical and biotech companies: Sanofi, Servier, Ipsen.",
+      "Large industrial groups with an intelligence team (chemicals, energy, cosmetics).",
+      "Business intelligence and strategy consultancies.",
+      "Public agencies and competitiveness clusters."
+    ],
+    "edge": [
+      "An example of a decision-oriented summary note, not a descriptive summary.",
+      "Knowledge of the company's therapeutic or technology area.",
+      "Showing you can tell a weak signal from noise."
+    ],
+    "pitfalls": [
+      "Writing as in a paper: management wants the conclusion first, not an exhaustive review.",
+      "Confusing intelligence with espionage: the job relies only on legal, public sources."
+    ],
+    "notForYou": [
+      "You want to produce your own data rather than read and analyse other people's.",
+      "You dislike short deadlines and questions that change from one day to the next."
+    ],
+    "thisWeek": "Pick a company in your field and write a one-page note on one of its competitors, with three conclusions at the top and the sources at the bottom."
+  }
+}

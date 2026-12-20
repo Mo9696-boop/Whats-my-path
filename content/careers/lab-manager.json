@@ -1,0 +1,151 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "lab-manager",
+  "slug": "responsable-de-laboratoire",
+  "updated": "2026-12-19",
+  "titles": [
+    "Responsable de laboratoire",
+    "Lab manager",
+    "Responsable plateforme",
+    "Gestionnaire de laboratoire",
+    "Laboratory operations manager"
+  ],
+  "search": "lab manager",
+  "research": true,
+  "related": [
+    "core-facility-manager",
+    "research-engineer",
+    "research-operations-manager"
+  ],
+  "sources": [],
+  "fr": {
+    "summary": "Le responsable de laboratoire fait fonctionner le laboratoire au quotidien : équipements, commandes, sécurité, accueil des nouveaux, organisation des espaces. Il ne dirige pas la recherche, mais sans lui elle s'arrête vite.",
+    "week": [
+      "Gérer les commandes, les stocks et le budget de fonctionnement.",
+      "Organiser la maintenance et les réservations des équipements.",
+      "Faire respecter les règles d'hygiène et de sécurité, et tenir les registres.",
+      "Accueillir et former les nouveaux arrivants.",
+      "Faire le lien avec les services techniques, les fournisseurs et l'administration."
+    ],
+    "skills": [
+      {
+        "text": "Connaissance pratique du travail de paillasse",
+        "phd": true
+      },
+      {
+        "text": "Organisation et gestion de plusieurs demandes à la fois",
+        "phd": true
+      },
+      {
+        "text": "Formation et accompagnement des personnes",
+        "phd": true
+      },
+      {
+        "text": "Hygiène, sécurité et réglementation (produits chimiques, biologiques)",
+        "phd": false
+      },
+      {
+        "text": "Achats, budget et relations fournisseurs",
+        "phd": false
+      },
+      {
+        "text": "Systèmes qualité et traçabilité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Dans un laboratoire public, souvent via un poste d'ingénieur d'études ou d'assistant ingénieur, en CDD puis sur concours.",
+      "En entreprise ou en biotech, directement après la thèse si vous avez déjà géré un équipement, des commandes ou la sécurité dans votre équipe.",
+      "Par une évolution interne, en prenant progressivement en charge l'organisation de votre propre laboratoire."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour ce métier, donc je ne donne pas de chiffre. Dans la recherche publique, ce rôle est souvent tenu par un ingénieur d'études ou de recherche : la fiche Ingénieur de recherche donne leurs grilles sourcées."
+    },
+    "employers": [
+      "Laboratoires publics : CNRS, Inserm, INRAE, universités.",
+      "Biotechs et start-up, où le poste est souvent créé dès les premiers recrutements.",
+      "Laboratoires industriels et centres de recherche privés.",
+      "Hôpitaux et instituts de recherche clinique."
+    ],
+    "edge": [
+      "Des exemples concrets : un équipement dont vous étiez responsable, une commande groupée, une règle de sécurité mise en place.",
+      "Montrer que vous aimez rendre service et résoudre les petits problèmes du quotidien.",
+      "Une formation en sécurité ou en qualité, même courte."
+    ],
+    "pitfalls": [
+      "Croire que vous continuerez à faire de la recherche à côté : le temps disponible est souvent faible.",
+      "Sous-estimer la charge administrative et les interruptions permanentes."
+    ],
+    "notForYou": [
+      "Vous voulez être reconnu pour vos propres résultats scientifiques.",
+      "Être sollicité toute la journée par des demandes variées vous fatigue."
+    ],
+    "thisWeek": "Notez trois situations où vous avez organisé quelque chose pour toute votre équipe (commande, équipement, sécurité), et écrivez pour chacune ce que vous avez fait et ce que cela a changé."
+  },
+  "en": {
+    "summary": "A lab manager keeps the lab running day to day: equipment, orders, safety, onboarding newcomers, organising the space. They do not lead the research, but without them it quickly grinds to a halt.",
+    "week": [
+      "Manage orders, stock and the running budget.",
+      "Organise equipment maintenance and bookings.",
+      "Enforce health and safety rules and keep the registers.",
+      "Welcome and train newcomers.",
+      "Liaise with technical services, suppliers and administration."
+    ],
+    "skills": [
+      {
+        "text": "Hands-on knowledge of bench work",
+        "phd": true
+      },
+      {
+        "text": "Organisation and handling several requests at once",
+        "phd": true
+      },
+      {
+        "text": "Training and supporting people",
+        "phd": true
+      },
+      {
+        "text": "Health, safety and regulations (chemical, biological agents)",
+        "phd": false
+      },
+      {
+        "text": "Purchasing, budget and supplier relations",
+        "phd": false
+      },
+      {
+        "text": "Quality systems and traceability",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "In a public lab, often through a design engineer or assistant engineer post, on a fixed-term contract then through an exam.",
+      "In a company or biotech, straight after the PhD if you have already managed equipment, orders or safety in your team.",
+      "By growing into it, gradually taking charge of how your own lab is organised."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for this career, so I give no figure. In public research this role is often held by a design or research engineer: the Research engineer page gives their sourced pay grids."
+    },
+    "employers": [
+      "Public labs: CNRS, Inserm, INRAE, universities.",
+      "Biotechs and start-ups, where the post is often created with the first hires.",
+      "Industrial labs and private research centres.",
+      "Hospitals and clinical research institutes."
+    ],
+    "edge": [
+      "Concrete examples: an instrument you were responsible for, a group order, a safety rule you put in place.",
+      "Showing you enjoy helping others and solving small everyday problems.",
+      "Safety or quality training, even a short one."
+    ],
+    "pitfalls": [
+      "Believing you will keep doing research on the side: there is usually little time for it.",
+      "Underestimating the admin load and the constant interruptions."
+    ],
+    "notForYou": [
+      "You want to be recognised for your own scientific results.",
+      "Being asked for all sorts of things all day long tires you."
+    ],
+    "thisWeek": "Write down three situations where you organised something for your whole team (orders, equipment, safety), and for each what you did and what it changed."
+  }
+}

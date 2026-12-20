@@ -1,0 +1,192 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "r-d-scientist",
+  "slug": "chercheur-rd",
+  "updated": "2026-12-19",
+  "titles": [
+    "Ingénieur R&D",
+    "Chercheur R&D",
+    "Scientist R&D",
+    "Ingénieur de recherche industrielle",
+    "Research scientist"
+  ],
+  "search": "ingénieur R&D",
+  "research": false,
+  "related": [
+    "process-development-scientist",
+    "field-application-scientist",
+    "r-d-project-manager"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Ingénieur / Ingénieure de recherche industrielle",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/ingenieur-ingenieure-de-recherche-industrielle"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "fr": {
+    "summary": "Le chercheur R&D conçoit et réalise les expériences qui font avancer un produit ou une thérapie en entreprise. La méthode est celle de la thèse, mais les objectifs sont fixés par un projet industriel, avec des délais, un budget et des critères d'arrêt.",
+    "week": [
+      "Concevoir un plan d'expériences pour répondre à une question du projet.",
+      "Réaliser ou superviser les manipulations, souvent avec des techniciens.",
+      "Analyser les résultats et les présenter en réunion de projet.",
+      "Rédiger des rapports internes et participer aux dossiers de brevet.",
+      "Travailler avec la production, la qualité ou le réglementaire pour préparer la suite."
+    ],
+    "skills": [
+      {
+        "text": "Conception expérimentale et analyse critique des résultats",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise de techniques de laboratoire de votre domaine",
+        "phd": true
+      },
+      {
+        "text": "Résolution de problèmes et autonomie",
+        "phd": true
+      },
+      {
+        "text": "Travail en mode projet, avec jalons et délais",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques et assurance qualité",
+        "phd": false
+      },
+      {
+        "text": "Propriété intellectuelle et confidentialité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Directement après la thèse, si vos techniques correspondent aux besoins de l'entreprise.",
+      "Après une thèse CIFRE ou un post-doctorat en entreprise, qui donnent une expérience industrielle reconnue.",
+      "Par un CDD ou une mission d'intérim en R&D, souvent transformé en CDI."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur de recherche industrielle débutant : environ 2 800 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille « ingénierie R&D » chez les cadres du privé : médiane de 46 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 36 et 63 k€ (Apec, édition 2025).",
+          "source": 1
+        },
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » : médiane de 49 k€ brut annuel ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Pharmacie et biotech : Sanofi, Servier, Pierre Fabre.",
+      "Cosmétique et chimie : L’Oréal, Air Liquide, Arkema.",
+      "Matériaux, énergie et industrie : Saint-Gobain, Michelin, TotalEnergies.",
+      "Biotechs, medtechs et start-up issues de laboratoires publics.",
+      "Sociétés de recherche sous contrat (CRO) et de conseil en innovation."
+    ],
+    "edge": [
+      "Traduire votre thèse en résultats utiles : ce que vous avez mis au point, accéléré ou rendu fiable.",
+      "Montrer que vous savez arrêter une piste qui ne marche pas.",
+      "Une expérience d'équipe pluridisciplinaire ou de collaboration avec une entreprise."
+    ],
+    "pitfalls": [
+      "Parler de votre sujet de thèse sans dire en quoi il sert l'entreprise.",
+      "Se présenter comme « trop qualifié » pour la paillasse : les premiers postes en comportent souvent.",
+      "Ignorer les offres d'intérim et de CDD, qui sont une porte d'entrée courante."
+    ],
+    "notForYou": [
+      "Vous voulez choisir librement vos sujets de recherche et publier tout ce que vous trouvez.",
+      "Voir un projet arrêté pour des raisons commerciales vous serait insupportable."
+    ],
+    "thisWeek": "Réécrivez les trois lignes de résumé de votre CV en partant des résultats concrets de votre thèse (ce que vous avez mis au point ou rendu possible), sans le titre de votre sujet."
+  },
+  "en": {
+    "summary": "An R&D scientist designs and runs the experiments that move a product or a therapy forward in a company. The method is the one from your PhD, but the goals are set by an industrial project, with deadlines, a budget and stop criteria.",
+    "week": [
+      "Design an experimental plan to answer a project question.",
+      "Run or supervise the lab work, often with technicians.",
+      "Analyse the results and present them at project meetings.",
+      "Write internal reports and contribute to patent filings.",
+      "Work with production, quality or regulatory teams to prepare the next steps."
+    ],
+    "skills": [
+      {
+        "text": "Experimental design and critical analysis of results",
+        "phd": true
+      },
+      {
+        "text": "Command of lab techniques in your field",
+        "phd": true
+      },
+      {
+        "text": "Problem solving and autonomy",
+        "phd": true
+      },
+      {
+        "text": "Project work, with milestones and deadlines",
+        "phd": false
+      },
+      {
+        "text": "Good practice and quality assurance",
+        "phd": false
+      },
+      {
+        "text": "Intellectual property and confidentiality",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Straight after the PhD, if your techniques match the company's needs.",
+      "After a CIFRE PhD or an industry postdoc, which give recognised industry experience.",
+      "Through a fixed-term or temp R&D contract, often turned into a permanent post."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level industrial research engineer: about €2,800 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        },
+        {
+          "text": "The \"R&D engineering\" family among private-sector managers: median €46k gross per year (fixed and variable); 80% earn between €36k and €63k (Apec, 2025 edition).",
+          "source": 1
+        },
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family: median €49k gross per year; 80% earn between €37k and €68k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Pharma and biotech: Sanofi, Servier, Pierre Fabre.",
+      "Cosmetics and chemicals: L'Oréal, Air Liquide, Arkema.",
+      "Materials, energy and industry: Saint-Gobain, Michelin, TotalEnergies.",
+      "Biotechs, medtechs and start-ups spun out of public labs.",
+      "Contract research organisations and innovation consultancies."
+    ],
+    "edge": [
+      "Translating your PhD into useful results: what you developed, sped up or made reliable.",
+      "Showing you know when to stop a lead that does not work.",
+      "Experience in a multidisciplinary team or a collaboration with a company."
+    ],
+    "pitfalls": [
+      "Talking about your PhD topic without saying how it helps the company.",
+      "Presenting yourself as \"overqualified\" for bench work: first posts often include some.",
+      "Ignoring temp and fixed-term offers, a common way in."
+    ],
+    "notForYou": [
+      "You want to choose your research topics freely and publish everything you find.",
+      "Seeing a project stopped for commercial reasons would be unbearable to you."
+    ],
+    "thisWeek": "Rewrite the three-line summary at the top of your CV starting from the concrete results of your PhD (what you developed or made possible), without the title of your topic."
+  }
+}

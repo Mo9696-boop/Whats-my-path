@@ -1,0 +1,190 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "research-fellow",
+  "slug": "chercheur-contractuel",
+  "updated": "2026-12-19",
+  "titles": [
+    "Chercheur contractuel",
+    "Research fellow",
+    "Chercheur en CDD",
+    "Senior postdoc",
+    "Chercheur sur projet"
+  ],
+  "search": "chercheur contractuel",
+  "research": true,
+  "related": [
+    "postdoctoral-researcher",
+    "research-scientist-academic",
+    "principal-investigator-professor"
+  ],
+  "sources": [
+    {
+      "name": "Inserm, Barème de rémunération des contractuels à compter du 1er juin 2026",
+      "year": 2026,
+      "url": "https://pro.inserm.fr/wp-content/uploads/2020/08/Baremes-CDD-01-06-2026_sur-ressources-propres_10.pdf"
+    },
+    {
+      "name": "CNRS Carrières, Compensation for contractual employees",
+      "year": 2025,
+      "url": "https://carrieres.cnrs.fr/en/compensation-for-contractual-employees/"
+    }
+  ],
+  "fr": {
+    "summary": "Le chercheur contractuel occupe un poste de recherche à durée déterminée, souvent financé par une bourse ou un projet (ERC, ANR, fondation), avec plus d'autonomie qu'un post-doctorat classique. Il peut piloter un axe de recherche ou une petite équipe, sans la sécurité d'un poste permanent.",
+    "week": [
+      "Piloter un axe du projet et décider des priorités expérimentales.",
+      "Encadrer des doctorants et des ingénieurs recrutés sur le financement.",
+      "Rédiger des articles comme auteur principal ou de correspondance.",
+      "Rendre compte au financeur : rapports d'étape, livrables, budget.",
+      "Préparer la suite : demande de financement propre, concours, candidatures à des postes de chef d’équipe."
+    ],
+    "skills": [
+      {
+        "text": "Conduite autonome d’un programme de recherche",
+        "phd": true
+      },
+      {
+        "text": "Publication et visibilité scientifique",
+        "phd": true
+      },
+      {
+        "text": "Encadrement d’une petite équipe",
+        "phd": false
+      },
+      {
+        "text": "Gestion de budget et de livrables",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de demandes de financement compétitives",
+        "phd": false
+      },
+      {
+        "text": "Négociation avec un laboratoire d’accueil",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Après un ou plusieurs post-doctorats, en étant recruté sur un projet ERC ou ANR obtenu par un chef d'équipe.",
+      "En obtenant votre propre financement (ERC Starting, programmes ATIP-Avenir, chaires de jeunes chercheurs), qui finance votre salaire et votre équipe.",
+      "Par un poste de « research fellow » à l'étranger, puis un retour en France sur concours."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chercheur contractuel à l'Inserm, zone 1 : de 2 997,20 € brut mensuel (moins de 2 ans d'expérience) à 5 060,88 € (20 ans et plus), selon l'ancienneté (barème au 1er juin 2026).",
+          "source": 0
+        },
+        {
+          "text": "Le même barème retient le niveau de 7 à 10 ans d'expérience, soit 4 406,79 € brut mensuel en zone 1, pour les lauréats ATIP-Avenir.",
+          "source": 0
+        },
+        {
+          "text": "Au CNRS, les contractuels sur des fonctions scientifiques sont payés entre 2 991,58 € et 4 756,76 € brut mensuel selon l'expérience et le lieu (niveaux revalorisés au 1er janvier 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Sur un financement ERC ou ANR, le salaire suit la grille de l'établissement employeur ; je n'ai pas trouvé de grille propre à l'ERC ou à l'ANR."
+    },
+    "employers": [
+      "Organismes de recherche : CNRS, Inserm, INRAE, CEA.",
+      "Universités, notamment sur des chaires de professeur junior ou des projets européens.",
+      "Instituts et fondations : Institut Pasteur, Institut Curie.",
+      "Universités et instituts étrangers, sous le titre de « research fellow »."
+    ],
+    "edge": [
+      "Un projet personnel identifiable, distinct de celui de vos anciens encadrants.",
+      "Des publications en premier ou dernier auteur et une expérience d'encadrement.",
+      "Un laboratoire d'accueil qui s'engage par écrit à soutenir votre candidature aux postes permanents."
+    ],
+    "pitfalls": [
+      "Croire qu'un financement prestigieux mène automatiquement à un poste permanent : en France, il faut toujours passer un concours.",
+      "Accepter un poste dont la durée ne couvre pas le temps nécessaire pour publier et candidater.",
+      "Laisser la gestion du projet manger tout le temps de recherche."
+    ],
+    "notForYou": [
+      "L'incertitude d'un contrat sans suite garantie vous empêche de travailler sereinement.",
+      "Vous ne voulez pas écrire des demandes de financement régulièrement."
+    ],
+    "thisWeek": "Listez les financements auxquels vous êtes éligible cette année (ERC, ATIP-Avenir, chaires, fondations), avec leurs dates limites, et repérez celui qui correspond le mieux à votre projet."
+  },
+  "en": {
+    "summary": "A research fellow holds a fixed-term research post, often funded by a grant or a project (ERC, ANR, foundation), with more autonomy than a standard postdoc. They may lead a research line or a small team, without the security of a permanent post.",
+    "week": [
+      "Lead one line of the project and set the experimental priorities.",
+      "Supervise PhD students and engineers hired on the grant.",
+      "Write papers as lead or corresponding author.",
+      "Report to the funder: progress reports, deliverables, budget.",
+      "Prepare what comes next: own grant application, exams, applications for group-leader posts."
+    ],
+    "skills": [
+      {
+        "text": "Running a research programme independently",
+        "phd": true
+      },
+      {
+        "text": "Publishing and scientific visibility",
+        "phd": true
+      },
+      {
+        "text": "Leading a small team",
+        "phd": false
+      },
+      {
+        "text": "Managing a budget and deliverables",
+        "phd": false
+      },
+      {
+        "text": "Writing competitive grant applications",
+        "phd": false
+      },
+      {
+        "text": "Negotiating with a host lab",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "After one or more postdocs, hired on an ERC or ANR project won by a group leader.",
+      "By winning your own funding (ERC Starting, ATIP-Avenir programmes, junior chairs), which pays your salary and your team.",
+      "Through a research fellow post abroad, then a return to France through the exams."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Contract researcher at Inserm, zone 1: from €2,997.20 gross per month (under 2 years of experience) to €5,060.88 (20 years and more), depending on seniority (scale as of 1 June 2026).",
+          "source": 0
+        },
+        {
+          "text": "The same scale uses the 7-to-10-years level, €4,406.79 gross per month in zone 1, for ATIP-Avenir laureates.",
+          "source": 0
+        },
+        {
+          "text": "At CNRS, contract staff in scientific roles are paid between €2,991.58 and €4,756.76 gross per month depending on experience and location (levels revalued on 1 January 2025).",
+          "source": 1
+        }
+      ],
+      "note": "On ERC or ANR funding, pay follows the employing institution's grid; I have not found a grid specific to ERC or ANR."
+    },
+    "employers": [
+      "Research organisations: CNRS, Inserm, INRAE, CEA.",
+      "Universities, in particular on junior professor chairs or European projects.",
+      "Institutes and foundations: Institut Pasteur, Institut Curie.",
+      "Foreign universities and institutes, under the research fellow title."
+    ],
+    "edge": [
+      "An identifiable research project of your own, distinct from your former supervisors'.",
+      "First- or last-author papers and supervision experience.",
+      "A host lab that commits in writing to support your application for permanent posts."
+    ],
+    "pitfalls": [
+      "Believing a prestigious grant automatically leads to a permanent post: in France, you still have to pass an exam.",
+      "Accepting a post too short to publish and apply.",
+      "Letting project management eat all your research time."
+    ],
+    "notForYou": [
+      "The uncertainty of a contract with no guaranteed follow-up keeps you from working calmly.",
+      "You do not want to write grant applications on a regular basis."
+    ],
+    "thisWeek": "List the funding schemes you are eligible for this year (ERC, ATIP-Avenir, chairs, foundations), with their deadlines, and pick the one that best fits your project."
+  }
+}
