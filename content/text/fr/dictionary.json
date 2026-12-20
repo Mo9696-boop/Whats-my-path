@@ -1,0 +1,451 @@
+{
+  "categories": {
+    "parcours": "Votre parcours et vos contrats",
+    "projets": "Projets, financements et partenaires",
+    "resultats": "Publications et résultats",
+    "diffusion": "Présentations et événements",
+    "methodes": "Méthodes et travail scientifique",
+    "equipe": "Encadrement et vie d'équipe",
+    "distinctions": "Prix et distinctions",
+    "cv": "La forme du CV"
+  },
+  "entries": {
+    "doctorat": {
+      "academic": "Doctorat, thèse",
+      "industry": "Expérience professionnelle de chercheur (à placer dans « Expérience »)",
+      "tip": "Ne rangez pas votre doctorat uniquement dans la rubrique « Formation ». Donnez-lui un intitulé de poste (par exemple « Chercheur doctorant » ou « Ingénieur de recherche doctorant »), un employeur et des dates, puis décrivez ce que vous avez fait et obtenu."
+    },
+    "contrat-doctoral": {
+      "academic": "Contrat doctoral",
+      "industry": "CDD de chercheur",
+      "tip": "Beaucoup de recruteurs pensent qu'un doctorant est un étudiant boursier. Précisez qu'il s'agissait d'un contrat de travail : vos années de thèse comptent alors comme de l'expérience."
+    },
+    "cifre": {
+      "academic": "Convention CIFRE",
+      "industry": "Poste de chercheur salarié en entreprise, en partenariat avec un laboratoire",
+      "tip": "Mettez le nom de l'entreprise en premier et le laboratoire partenaire ensuite. Insistez sur ce qui relevait de l'entreprise : contraintes de délais, confidentialité, échanges avec les équipes opérationnelles."
+    },
+    "postdoc": {
+      "academic": "Post-doctorat, postdoc",
+      "industry": "Chercheur ou ingénieur de recherche en CDD",
+      "tip": "Hors université, le mot « postdoc » évoque souvent une prolongation des études. Décrivez plutôt la fonction : « Ingénieur de recherche (CDD), [organisme] », avec le projet et les résultats."
+    },
+    "ater-vacations": {
+      "academic": "ATER, vacations d'enseignement",
+      "industry": "Formateur, chargé d'enseignement",
+      "tip": "Une ligne suffit, sauf si le poste visé comporte de la formation, de la pédagogie ou de l'animation de groupes. Dans ce cas, chiffrez le volume d'heures et le nombre de personnes formées."
+    },
+    "mission-doctorale": {
+      "academic": "Mission doctorale (enseignement, expertise, diffusion, valorisation)",
+      "industry": "Mission de formation, de conseil, de communication ou de transfert",
+      "tip": "Une mission d'expertise réalisée pour une entreprise ou une collectivité se présente comme une mission de conseil : un client, une question, un livrable."
+    },
+    "laboratoire": {
+      "academic": "Laboratoire, unité mixte de recherche (UMR)",
+      "industry": "Centre de recherche, équipe de R&D",
+      "tip": "Les codes d'unité ne parlent à personne. Écrivez le nom de l'organisme (CNRS, Inserm, université…) et une demi-ligne sur ce que fait l'équipe et sa taille."
+    },
+    "ecole-doctorale": {
+      "academic": "École doctorale",
+      "industry": "Formation doctorale",
+      "tip": "À garder seulement dans la rubrique « Formation », sans numéro. Les formations suivies pendant la thèse (gestion de projet, langues, entrepreneuriat) peuvent en revanche apparaître dans vos compétences."
+    },
+    "directeur-these": {
+      "academic": "Directeur ou directrice de thèse",
+      "industry": "Responsable hiérarchique, responsable scientifique",
+      "tip": "En entretien, parlez de votre « responsable ». C'est aussi une référence possible : prévenez-le avant de donner son nom."
+    },
+    "comite-suivi": {
+      "academic": "Comité de suivi individuel",
+      "industry": "Revue de projet, point d'étape annuel",
+      "tip": "Utile en entretien pour montrer que vous savez rendre compte de l'avancement d'un projet à un comité et tenir compte de ses recommandations."
+    },
+    "stage-m2": {
+      "academic": "Stage de master en laboratoire",
+      "industry": "Stage R&D",
+      "tip": "Présentez-le comme une expérience professionnelle courte : une mission, des méthodes, un résultat. Si le stage a eu lieu dans une entreprise, mettez son nom en avant."
+    },
+    "sujet-these": {
+      "academic": "Titre de la thèse",
+      "industry": "Objet du projet, en une phrase compréhensible",
+      "tip": "Le titre officiel est souvent trop technique. Ajoutez une phrase qui dit à quoi servait le travail, par exemple « mieux prédire la réponse des tumeurs à un traitement »."
+    },
+    "projet-finance": {
+      "academic": "Projet ANR, projet européen",
+      "industry": "Projet collaboratif financé, avec partenaires, budget et livrables",
+      "tip": "L'acronyme du programme compte moins que votre rôle : quel lot de travail, quels livrables, combien de partenaires, quel budget."
+    },
+    "appel-projets": {
+      "academic": "Répondre à un appel à projets",
+      "industry": "Rédiger une proposition commerciale ou un dossier de financement",
+      "tip": "C'est le même exercice qu'une réponse à un appel d'offres : comprendre le besoin du financeur, proposer une solution, chiffrer et planifier."
+    },
+    "obtenir-financement": {
+      "academic": "Obtenir une bourse, un financement",
+      "industry": "Lever des fonds, obtenir un budget",
+      "tip": "Indiquez le montant obtenu si vous le connaissez, votre rôle exact dans le dossier et le taux de sélection s'il est public."
+    },
+    "tache-projet": {
+      "academic": "Tâche d'un projet, work package",
+      "industry": "Lot de travaux, périmètre de responsabilité",
+      "tip": "Dire « responsable d'un lot de travaux » montre que vous aviez un périmètre, des échéances et des comptes à rendre."
+    },
+    "consortium": {
+      "academic": "Consortium de recherche",
+      "industry": "Partenariat multi-acteurs (industriels, laboratoires, hôpitaux)",
+      "tip": "Nommez les types de partenaires plutôt que les sigles, et dites avec qui vous échangiez directement."
+    },
+    "collaboration-equipe": {
+      "academic": "Collaboration avec une autre équipe",
+      "industry": "Projet transverse, coordination avec des partenaires externes",
+      "tip": "Précisez ce que vous coordonniez : envoi d'échantillons, partage de données, réunions, calendrier commun."
+    },
+    "commandes": {
+      "academic": "Commandes et gestion du stock de l'équipe",
+      "industry": "Achats, suivi budgétaire, relation fournisseurs",
+      "tip": "Souvent oublié, et pourtant recherché dans les postes d'opérations, de production ou de gestion de projet."
+    },
+    "rapport-financeur": {
+      "academic": "Rapport intermédiaire à un financeur",
+      "industry": "Reporting auprès d'un client ou d'un commanditaire",
+      "tip": "Montre que vous savez rendre compte d'un projet par écrit, à échéance fixe, à quelqu'un qui paie."
+    },
+    "contrat-industriel": {
+      "academic": "Contrat de collaboration avec un industriel",
+      "industry": "Contrat de R&D pour un client industriel",
+      "tip": "C'est une vraie expérience client : besoins, confidentialité, délais, restitution. Mettez-la en tête de la description de votre poste."
+    },
+    "valorisation": {
+      "academic": "Valorisation de la recherche",
+      "industry": "Transfert de technologie, propriété intellectuelle, mise sur le marché",
+      "tip": "Si vous avez travaillé avec une SATT ou un service de valorisation, dites-le : c'est une porte d'entrée vers les métiers de l'innovation."
+    },
+    "article": {
+      "academic": "Article dans une revue à comité de lecture",
+      "industry": "Résultats validés par des experts indépendants et publiés",
+      "tip": "Une ligne de synthèse suffit : « [nombre] publications internationales, dont [nombre] en premier auteur », avec un lien vers votre profil ORCID ou HAL."
+    },
+    "premier-auteur": {
+      "academic": "Premier auteur",
+      "industry": "Responsable principal du travail et de sa rédaction",
+      "tip": "Expliquez-le en clair : vous avez conduit l'essentiel du travail et rédigé le document final."
+    },
+    "co-auteur": {
+      "academic": "Co-auteur",
+      "industry": "Contributeur à un projet d'équipe",
+      "tip": "Dites ce que vous avez apporté (une analyse, une méthode, des données) plutôt que votre rang dans la liste des auteurs."
+    },
+    "liste-publications": {
+      "academic": "Liste complète des publications et communications",
+      "industry": "Un lien, ou une annexe si l'offre la demande",
+      "tip": "La liste entière prend une page sans rien apprendre au recruteur. Gardez-la pour les postes de R&D qui la demandent explicitement."
+    },
+    "preprint": {
+      "academic": "Prépublication (preprint)",
+      "industry": "Note technique diffusée",
+      "tip": "Pertinent si le sujet est proche du poste. Sinon, il peut rejoindre la ligne de synthèse des publications."
+    },
+    "indicateurs-bibliometriques": {
+      "academic": "Facteur d'impact, h-index, nombre de citations",
+      "industry": "À retirer",
+      "tip": "Ces indicateurs ne disent rien à un recruteur d'entreprise. Remplacez-les par l'usage concret de vos résultats : qui s'en est servi, pour quoi faire."
+    },
+    "etat-art": {
+      "academic": "Revue de littérature, état de l'art",
+      "industry": "Étude documentaire, analyse de l'existant, benchmark",
+      "tip": "Savoir faire le tour d'un sujet en peu de temps est très recherché en conseil, en veille et en affaires réglementaires."
+    },
+    "manuscrit": {
+      "academic": "Manuscrit de thèse",
+      "industry": "Rapport final de projet",
+      "tip": "Inutile de donner le nombre de pages. Dites plutôt à qui il s'adressait et ce qu'il a permis de décider."
+    },
+    "brevet": {
+      "academic": "Brevet, déclaration d'invention",
+      "industry": "Propriété intellectuelle, invention protégée",
+      "tip": "Un atout réel en entreprise : gardez-le en évidence, avec votre rôle dans l'invention."
+    },
+    "jeu-donnees": {
+      "academic": "Jeu de données déposé",
+      "industry": "Base de données documentée et réutilisable",
+      "tip": "Montre que vous savez structurer, documenter et partager des données : une compétence de base dans les métiers de la donnée."
+    },
+    "logiciel": {
+      "academic": "Code ou logiciel développé pendant la thèse",
+      "industry": "Outil développé et maintenu, avec ses utilisateurs",
+      "tip": "Donnez le langage, le lien vers le dépôt s'il est public et le nombre d'utilisateurs. Un outil utilisé par d'autres vaut plus qu'un script personnel."
+    },
+    "relecture-articles": {
+      "academic": "Relecteur pour des revues",
+      "industry": "Évaluation critique de documents techniques",
+      "tip": "Un argument pour les postes de qualité, de rédaction médicale ou d'affaires réglementaires, où l'on relit et valide des documents."
+    },
+    "congres": {
+      "academic": "Communication orale dans un congrès international",
+      "industry": "Présentation devant un public d'experts, en anglais",
+      "tip": "Regroupez vos communications en une ligne : « [nombre] présentations en congrès internationaux, en anglais ». Ne détaillez que celles qui touchent au poste."
+    },
+    "poster": {
+      "academic": "Présentation d'un poster",
+      "industry": "Synthèse visuelle et échanges directs avec des experts",
+      "tip": "Sur un CV, le poster rejoint la ligne des communications. En entretien, il illustre votre capacité à résumer un projet sur un seul support."
+    },
+    "seminaire": {
+      "academic": "Séminaire d'équipe, club de lecture",
+      "industry": "Présentation interne, veille partagée",
+      "tip": "Rarement utile sur le CV, mais un bon exemple en entretien pour montrer que vous partagez l'information avec votre équipe."
+    },
+    "soutenance": {
+      "academic": "Soutenance de thèse",
+      "industry": "Présentation et défense d'un projet devant un comité d'experts",
+      "tip": "Pas besoin de la mentionner à part : la date d'obtention du diplôme suffit."
+    },
+    "organisation-congres": {
+      "academic": "Organisation d'un colloque, d'une journée scientifique",
+      "industry": "Organisation d'événement : programme, budget, logistique, prestataires",
+      "tip": "Chiffrez le nombre de participants et le budget, et dites si vous avez trouvé des sponsors : c'est de la gestion de projet visible."
+    },
+    "vulgarisation": {
+      "academic": "Vulgarisation, Fête de la science, concours de présentation de thèse",
+      "industry": "Communication grand public, médiation scientifique",
+      "tip": "Indispensable pour viser la communication, la médiation ou les relations avec les patients et le public. Gardez les liens vers les vidéos ou les articles."
+    },
+    "conference-invitee": {
+      "academic": "Conférence invitée",
+      "industry": "Intervention en tant qu'expert",
+      "tip": "Être invité prouve que d'autres vous reconnaissent une expertise : dites par qui et devant quel public."
+    },
+    "reseau-congres": {
+      "academic": "Contacts noués en congrès",
+      "industry": "Réseau professionnel, relations avec des partenaires",
+      "tip": "Ces contacts peuvent devenir des recommandations. Retrouvez-les sur LinkedIn avant de commencer vos candidatures."
+    },
+    "hypothese": {
+      "academic": "Hypothèse de recherche",
+      "industry": "Problématique, question à résoudre",
+      "tip": "En entreprise, on part d'un problème à régler pour quelqu'un. Formulez votre travail ainsi : « Comment [résoudre tel problème] ? »"
+    },
+    "protocole": {
+      "academic": "Protocole expérimental",
+      "industry": "Mode opératoire, procédure normalisée (SOP)",
+      "tip": "Si vous avez rédigé ou fait évoluer des protocoles suivis par d'autres, dites-le : c'est exactement ce que font les équipes qualité et production."
+    },
+    "manip": {
+      "academic": "Manip",
+      "industry": "Essai, test, expérience",
+      "tip": "« Manip » est du jargon de laboratoire. Sur un CV, parlez d'essais, de tests ou de séries de mesures."
+    },
+    "cahier-labo": {
+      "academic": "Cahier de laboratoire",
+      "industry": "Traçabilité, documentation selon les bonnes pratiques (BPL, BPF)",
+      "tip": "Un argument fort pour la qualité, la bioproduction et le contrôle : vous savez documenter un travail pour qu'il puisse être vérifié."
+    },
+    "plan-experiences": {
+      "academic": "Optimisation des conditions expérimentales",
+      "industry": "Plan d'expériences (DoE), optimisation de procédé",
+      "tip": "Si vous avez fait varier plusieurs paramètres de façon organisée, utilisez le terme « plan d'expériences » : il figure dans beaucoup d'offres industrielles."
+    },
+    "methodologie": {
+      "academic": "Méthodologie",
+      "industry": "Démarche, approche",
+      "tip": "Le mot passe partout, mais « démarche » sonne plus opérationnel dans une description de poste."
+    },
+    "analyse-stats": {
+      "academic": "Analyse statistique des données",
+      "industry": "Analyse de données, modélisation, statistiques appliquées",
+      "tip": "Citez les outils (R, Python, SAS…) et les méthodes, puis la décision que l'analyse a permise."
+    },
+    "terrain": {
+      "academic": "Enquête de terrain",
+      "industry": "Étude terrain, enquête auprès des utilisateurs",
+      "tip": "Les études de marché, la recherche utilisateur et l'évaluation de politiques publiques reposent sur ce savoir-faire."
+    },
+    "entretiens": {
+      "academic": "Entretiens semi-directifs",
+      "industry": "Entretiens qualitatifs, recherche utilisateur (UX research)",
+      "tip": "Indiquez le nombre d'entretiens, les profils interrogés et la façon dont vous avez analysé le matériau."
+    },
+    "questionnaire": {
+      "academic": "Enquête par questionnaire",
+      "industry": "Étude quantitative, sondage",
+      "tip": "Précisez la taille de l'échantillon, l'outil utilisé et ce que les résultats ont permis de décider."
+    },
+    "cadre-theorique": {
+      "academic": "Cadre théorique, cadre conceptuel",
+      "industry": "Grille d'analyse",
+      "tip": "En conseil, une grille d'analyse claire est un livrable en soi : présentez la vôtre comme un outil pour lire une situation."
+    },
+    "simulation": {
+      "academic": "Simulation numérique",
+      "industry": "Modélisation et simulation, calcul scientifique",
+      "tip": "Nommez les codes ou logiciels utilisés et le type de problème traité : les offres en ingénierie filtrent souvent sur ces mots."
+    },
+    "reproductibilite": {
+      "academic": "Reproductibilité des résultats",
+      "industry": "Robustesse, validation de méthode",
+      "tip": "En contrôle qualité ou en diagnostic, valider une méthode est un métier. Si vous l'avez fait, dites-le avec ces mots."
+    },
+    "resultats-negatifs": {
+      "academic": "Résultats négatifs, piste abandonnée",
+      "industry": "Décision d'arrêt ou de réorientation (go / no go)",
+      "tip": "Savoir arrêter une piste au bon moment, et l'expliquer, est une qualité très appréciée en R&D industrielle."
+    },
+    "comite-ethique": {
+      "academic": "Avis d'un comité d'éthique",
+      "industry": "Dossier de conformité éthique et réglementaire",
+      "tip": "Si vous avez monté ce dossier vous-même, c'est une première expérience réglementaire : mettez-la en avant pour la recherche clinique ou les affaires réglementaires."
+    },
+    "prelevements": {
+      "academic": "Prélèvements, campagnes de terrain",
+      "industry": "Campagne de mesures, collecte de données sur site",
+      "tip": "Ajoutez la logistique : préparation, matériel, sécurité, équipe. Les bureaux d'études et les industriels y sont sensibles."
+    },
+    "scripts": {
+      "academic": "Scripts d'analyse",
+      "industry": "Automatisation des traitements de données",
+      "tip": "Dites ce que vos scripts ont fait gagner : du temps, de la fiabilité, la possibilité de traiter plus de données."
+    },
+    "cohorte": {
+      "academic": "Étude de cohorte",
+      "industry": "Étude observationnelle, données en vie réelle",
+      "tip": "Le terme « données en vie réelle » apparaît dans de nombreuses offres de l'industrie pharmaceutique et des agences de santé."
+    },
+    "encadrement": {
+      "academic": "Encadrement de stagiaires ou de doctorants",
+      "industry": "Management d'une petite équipe",
+      "tip": "Donnez le nombre de personnes, la durée et votre rôle : fixer les objectifs, former, suivre, évaluer."
+    },
+    "td": {
+      "academic": "Travaux dirigés",
+      "industry": "Animation de sessions de formation",
+      "tip": "Indiquez le volume d'heures, le niveau des participants et la conception éventuelle des supports."
+    },
+    "plateforme": {
+      "academic": "Responsable d'un appareil ou d'une plateforme",
+      "industry": "Référent technique d'un équipement partagé",
+      "tip": "Planning, maintenance, relation avec le fournisseur, formation des utilisateurs : c'est de l'opérationnel, très parlant pour les métiers d'application et de support technique."
+    },
+    "reunion-equipe": {
+      "academic": "Réunion d'équipe",
+      "industry": "Point d'avancement, comité de pilotage",
+      "tip": "Si vous animiez ces réunions, dites-le : préparer un ordre du jour et suivre les actions décidées est une compétence de chef de projet."
+    },
+    "representant": {
+      "academic": "Représentant des doctorants, association de doctorants",
+      "industry": "Engagement associatif, représentation, organisation",
+      "tip": "Montre votre capacité à porter la voix d'un groupe et à négocier avec une direction. Gardez-le dans une rubrique « Engagements »."
+    },
+    "formation-utilisateurs": {
+      "academic": "Formation des nouveaux arrivants à un appareil",
+      "industry": "Formation interne, accompagnement des utilisateurs",
+      "tip": "Un atout pour les postes de spécialiste application, de support client ou de formateur technique."
+    },
+    "prix-these": {
+      "academic": "Prix de thèse",
+      "industry": "Distinction professionnelle",
+      "tip": "Gardez-le, avec l'organisme qui le décerne. S'il récompense un travail proche du poste, il peut figurer dans votre accroche."
+    },
+    "prix-poster": {
+      "academic": "Prix du meilleur poster ou de la meilleure présentation",
+      "industry": "Prix de la meilleure présentation",
+      "tip": "Utile surtout si vous visez la communication ou un poste au contact des clients : il prouve que vous savez capter un public."
+    },
+    "bourse-mobilite": {
+      "academic": "Bourse de mobilité, séjour dans un laboratoire étranger",
+      "industry": "Mission à l'étranger, sélection sur dossier",
+      "tip": "Mettez en avant l'adaptation à un nouvel environnement et ce que vous avez rapporté à votre équipe."
+    },
+    "mention": {
+      "academic": "Mention ou appréciation du jury",
+      "industry": "À retirer",
+      "tip": "Ce détail ne compte pas hors du monde académique. La place est mieux utilisée pour un résultat concret."
+    },
+    "cv-long": {
+      "academic": "CV académique de plusieurs pages",
+      "industry": "CV d'une ou deux pages",
+      "tip": "Une page si votre expérience tient en une seule, deux au maximum. Le recruteur parcourt d'abord le CV en quelques secondes : l'essentiel doit être en haut."
+    },
+    "interets-recherche": {
+      "academic": "Intérêts de recherche",
+      "industry": "Accroche : le poste visé et ce que vous apportez",
+      "tip": "Trois lignes en haut du CV : qui vous êtes, ce que vous savez faire, ce que vous cherchez. Adaptez-les à chaque offre."
+    },
+    "liste-techniques": {
+      "academic": "Longue liste de techniques maîtrisées",
+      "industry": "Compétences reliées à des résultats",
+      "tip": "Gardez les techniques demandées par l'offre et montrez dans vos expériences ce que chacune vous a permis d'obtenir."
+    },
+    "formation-en-premier": {
+      "academic": "Formation en première rubrique",
+      "industry": "Expérience en première rubrique",
+      "tip": "Pour un docteur, l'expérience (dont la thèse) passe avant les diplômes. Les étudiants en master peuvent garder la formation en tête."
+    },
+    "titre-docteur": {
+      "academic": "« Docteur en [discipline] » comme titre du CV",
+      "industry": "L'intitulé du poste visé comme titre",
+      "tip": "Reprenez l'intitulé de l'offre, puis votre doctorat comme preuve : « Data scientist, docteur en physique »."
+    },
+    "lettres-recommandation": {
+      "academic": "Lettres de recommandation",
+      "industry": "Références à contacter",
+      "tip": "En France, on donne plutôt deux ou trois contacts quand le recruteur les demande, après les entretiens. Prévenez vos références à l'avance."
+    },
+    "lettre-motivation": {
+      "academic": "Lettre de motivation centrée sur vos recherches",
+      "industry": "Lettre courte centrée sur les besoins de l'entreprise",
+      "tip": "Un paragraphe sur ce que vous avez compris de leur besoin, un sur ce que vous apportez, un sur la suite. Pas de résumé de thèse."
+    },
+    "jargon": {
+      "academic": "Vocabulaire de votre discipline",
+      "industry": "Mots-clés de l'offre",
+      "tip": "Beaucoup d'entreprises trient les candidatures avec un logiciel. Reprenez les mots exacts de l'offre quand ils décrivent vraiment ce que vous avez fait."
+    }
+  },
+  "examples": {
+    "ex-these": {
+      "context": "Décrire la thèse",
+      "before": "Thèse en biologie cellulaire : rôle de la protéine X dans la migration des cellules tumorales.",
+      "after": "Chercheur doctorant, [laboratoire, organisme] : conduite d'un projet de R&D de [durée] sur [sujet], de la conception des essais à la présentation des résultats ; [résultat concret ou usage]."
+    },
+    "ex-publications": {
+      "context": "Résumer les publications",
+      "before": "Liste de [nombre] articles avec auteurs, revue, volume et pages.",
+      "after": "[nombre] publications internationales, dont [nombre] en premier auteur (liste complète sur ORCID)."
+    },
+    "ex-encadrement": {
+      "context": "Valoriser l'encadrement",
+      "before": "Encadrement de stagiaires de master.",
+      "after": "Encadrement de [nombre] stagiaires : définition des objectifs, formation aux techniques, suivi hebdomadaire et évaluation finale."
+    },
+    "ex-congres": {
+      "context": "Parler des congrès",
+      "before": "Communication orale, congrès [nom], [ville].",
+      "after": "Présentation de résultats en anglais devant [nombre] spécialistes internationaux ; [nombre] contacts établis, dont [une collaboration]."
+    },
+    "ex-donnees": {
+      "context": "Montrer l'analyse de données",
+      "before": "Analyse statistique des données sous R.",
+      "after": "Analyse de [volume] de données avec R (modèles mixtes, visualisation) et automatisation du traitement, qui a ramené le temps d'analyse de [durée] à [durée]."
+    },
+    "ex-terrain": {
+      "context": "Traduire une enquête de terrain",
+      "before": "Enquête de terrain : [nombre] entretiens semi-directifs auprès d'agriculteurs.",
+      "after": "Étude qualitative auprès de [nombre] personnes (entretiens, analyse thématique) ; synthèse remise à [partenaire] et utilisée pour [décision]."
+    },
+    "ex-plateforme": {
+      "context": "Valoriser un rôle technique",
+      "before": "Responsable du cytomètre de l'équipe.",
+      "after": "Référent technique d'un équipement partagé par [nombre] utilisateurs : planning, maintenance avec le fournisseur, formation des nouveaux utilisateurs."
+    },
+    "ex-financement": {
+      "context": "Mettre en avant un dossier de financement",
+      "before": "Participation à la rédaction d'un projet ANR.",
+      "after": "Co-rédaction d'une demande de financement de [montant] auprès de [financeur] : argumentaire, budget, calendrier et livrables."
+    },
+    "ex-evenement": {
+      "context": "Montrer une organisation d'événement",
+      "before": "Membre du comité d'organisation des journées de l'école doctorale.",
+      "after": "Organisation d'un événement de [nombre] participants : programme, budget de [montant], recherche de sponsors et logistique."
+    }
+  }
+}

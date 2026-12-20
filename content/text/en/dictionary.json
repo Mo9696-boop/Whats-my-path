@@ -1,0 +1,451 @@
+{
+  "categories": {
+    "parcours": "Your path and contracts",
+    "projets": "Projects, funding and partners",
+    "resultats": "Publications and results",
+    "diffusion": "Talks and events",
+    "methodes": "Methods and scientific work",
+    "equipe": "Supervision and team life",
+    "distinctions": "Awards and honours",
+    "cv": "The shape of the CV"
+  },
+  "entries": {
+    "doctorat": {
+      "academic": "PhD, doctoral thesis",
+      "industry": "Professional experience as a researcher (under \"Experience\")",
+      "tip": "Do not file your PhD only under \"Education\". Give it a job title (for example \"Doctoral researcher\" or \"Research engineer, PhD\"), an employer and dates, then describe what you did and achieved."
+    },
+    "contrat-doctoral": {
+      "academic": "Contrat doctoral (French doctoral contract)",
+      "industry": "Fixed-term researcher contract",
+      "tip": "Many recruiters think a PhD candidate is a student on a scholarship. Say it was an employment contract: your PhD years then count as experience."
+    },
+    "cifre": {
+      "academic": "CIFRE agreement",
+      "industry": "Researcher employed by a company, in partnership with a lab",
+      "tip": "Put the company name first and the partner lab second. Stress what belonged to the company side: deadlines, confidentiality, work with operational teams."
+    },
+    "postdoc": {
+      "academic": "Postdoc",
+      "industry": "Research scientist or research engineer (fixed-term)",
+      "tip": "Outside universities, \"postdoc\" often sounds like more studying. Describe the role instead: \"Research engineer (fixed-term), [organisation]\", with the project and the results."
+    },
+    "ater-vacations": {
+      "academic": "ATER, hourly teaching contracts",
+      "industry": "Trainer, instructor",
+      "tip": "One line is enough, unless the target role involves training, teaching or running groups. In that case, give the number of hours and of people trained."
+    },
+    "mission-doctorale": {
+      "academic": "Doctoral assignment (teaching, expertise, outreach, technology transfer)",
+      "industry": "Training, consulting, communication or transfer assignment",
+      "tip": "An expertise assignment for a company or a local authority reads as a consulting assignment: a client, a question, a deliverable."
+    },
+    "laboratoire": {
+      "academic": "Laboratory, joint research unit (UMR)",
+      "industry": "Research centre, R&D team",
+      "tip": "Unit codes mean nothing to recruiters. Write the organisation (CNRS, Inserm, a university…) and half a line on what the team does and how big it is."
+    },
+    "ecole-doctorale": {
+      "academic": "Doctoral school",
+      "industry": "Doctoral training",
+      "tip": "Keep it under \"Education\" only, without its number. Courses taken during the PhD (project management, languages, entrepreneurship) can, however, appear in your skills."
+    },
+    "directeur-these": {
+      "academic": "PhD supervisor",
+      "industry": "Line manager, scientific lead",
+      "tip": "In interviews, call them your \"manager\". They can also be a referee: warn them before giving their name."
+    },
+    "comite-suivi": {
+      "academic": "Annual thesis monitoring committee",
+      "industry": "Project review, yearly checkpoint",
+      "tip": "Useful in interviews to show you can report a project's progress to a committee and act on its recommendations."
+    },
+    "stage-m2": {
+      "academic": "Master's internship in a lab",
+      "industry": "R&D internship",
+      "tip": "Present it as a short professional experience: an assignment, methods, a result. If the internship was in a company, put its name forward."
+    },
+    "sujet-these": {
+      "academic": "Thesis title",
+      "industry": "What the project was for, in one plain sentence",
+      "tip": "The official title is often too technical. Add a sentence that says what the work was for, for example \"better predicting how tumours respond to a treatment\"."
+    },
+    "projet-finance": {
+      "academic": "ANR or EU-funded project",
+      "industry": "Funded collaborative project with partners, budget and deliverables",
+      "tip": "The programme acronym matters less than your role: which work package, which deliverables, how many partners, what budget."
+    },
+    "appel-projets": {
+      "academic": "Answering a call for proposals",
+      "industry": "Writing a commercial proposal or a funding application",
+      "tip": "It is the same exercise as answering a tender: understand the funder's need, propose a solution, cost it and plan it."
+    },
+    "obtenir-financement": {
+      "academic": "Winning a grant or fellowship",
+      "industry": "Raising funds, securing a budget",
+      "tip": "Give the amount if you know it, your exact role in the application and the success rate if it is public."
+    },
+    "tache-projet": {
+      "academic": "Project task, work package",
+      "industry": "Workstream, area of responsibility",
+      "tip": "Saying \"workstream lead\" shows you had a scope, deadlines and someone to report to."
+    },
+    "consortium": {
+      "academic": "Research consortium",
+      "industry": "Multi-party partnership (companies, labs, hospitals)",
+      "tip": "Name the types of partners rather than their acronyms, and say who you dealt with directly."
+    },
+    "collaboration-equipe": {
+      "academic": "Collaboration with another team",
+      "industry": "Cross-functional project, coordination with external partners",
+      "tip": "Say what you coordinated: shipping samples, sharing data, meetings, a shared timeline."
+    },
+    "commandes": {
+      "academic": "Ordering and managing the team's stock",
+      "industry": "Purchasing, budget tracking, supplier relations",
+      "tip": "Often left out, yet sought after in operations, manufacturing and project management roles."
+    },
+    "rapport-financeur": {
+      "academic": "Interim report to a funder",
+      "industry": "Reporting to a client or sponsor",
+      "tip": "Shows you can report on a project in writing, on a fixed date, to someone who is paying."
+    },
+    "contrat-industriel": {
+      "academic": "Collaboration agreement with a company",
+      "industry": "R&D contract for an industrial client",
+      "tip": "This is real client experience: needs, confidentiality, deadlines, hand-over. Put it at the top of your role description."
+    },
+    "valorisation": {
+      "academic": "Valorisation of research",
+      "industry": "Technology transfer, intellectual property, bringing to market",
+      "tip": "If you worked with a technology transfer office (such as a SATT), say so: it is a way into innovation roles."
+    },
+    "article": {
+      "academic": "Peer-reviewed journal article",
+      "industry": "Results validated by independent experts and published",
+      "tip": "One summary line is enough: \"[number] international publications, [number] as first author\", with a link to your ORCID or HAL profile."
+    },
+    "premier-auteur": {
+      "academic": "First author",
+      "industry": "Main person responsible for the work and its write-up",
+      "tip": "Say it plainly: you did most of the work and wrote the final document."
+    },
+    "co-auteur": {
+      "academic": "Co-author",
+      "industry": "Contributor to a team project",
+      "tip": "Say what you brought (an analysis, a method, data) rather than your position in the author list."
+    },
+    "liste-publications": {
+      "academic": "Full list of publications and talks",
+      "industry": "A link, or an appendix if the ad asks for it",
+      "tip": "The full list takes a page and tells the recruiter nothing. Keep it for R&D roles that explicitly ask for it."
+    },
+    "preprint": {
+      "academic": "Preprint",
+      "industry": "Published technical note",
+      "tip": "Relevant if the topic is close to the role. Otherwise it can join the publications summary line."
+    },
+    "indicateurs-bibliometriques": {
+      "academic": "Impact factor, h-index, citation counts",
+      "industry": "Remove",
+      "tip": "These metrics mean nothing to a company recruiter. Replace them with how your results were used: who used them, and for what."
+    },
+    "etat-art": {
+      "academic": "Literature review, state of the art",
+      "industry": "Desk research, landscape analysis, benchmark",
+      "tip": "Being able to cover a topic quickly is highly valued in consulting, competitive intelligence and regulatory affairs."
+    },
+    "manuscrit": {
+      "academic": "Thesis manuscript",
+      "industry": "Final project report",
+      "tip": "No need to give the page count. Say who it was for and what it helped decide."
+    },
+    "brevet": {
+      "academic": "Patent, invention disclosure",
+      "industry": "Intellectual property, protected invention",
+      "tip": "A real asset in industry: keep it visible, with your role in the invention."
+    },
+    "jeu-donnees": {
+      "academic": "Deposited dataset",
+      "industry": "Documented, reusable database",
+      "tip": "Shows you can structure, document and share data: a core skill in data roles."
+    },
+    "logiciel": {
+      "academic": "Code or software written during the PhD",
+      "industry": "Tool built and maintained, with its users",
+      "tip": "Give the language, the repository link if it is public and the number of users. A tool others use is worth more than a personal script."
+    },
+    "relecture-articles": {
+      "academic": "Reviewer for journals",
+      "industry": "Critical review of technical documents",
+      "tip": "A selling point for quality, medical writing and regulatory roles, where documents are reviewed and signed off."
+    },
+    "congres": {
+      "academic": "Oral presentation at an international conference",
+      "industry": "Presentation to an expert audience, in English",
+      "tip": "Group your talks in one line: \"[number] talks at international conferences, in English\". Only detail the ones related to the role."
+    },
+    "poster": {
+      "academic": "Poster presentation",
+      "industry": "Visual summary and direct discussion with experts",
+      "tip": "On a CV, the poster joins the talks line. In an interview, it shows you can sum up a project on a single page."
+    },
+    "seminaire": {
+      "academic": "Team seminar, journal club",
+      "industry": "Internal presentation, shared monitoring",
+      "tip": "Rarely useful on the CV, but a good interview example of sharing information with your team."
+    },
+    "soutenance": {
+      "academic": "PhD defence",
+      "industry": "Presenting and defending a project before an expert panel",
+      "tip": "No need to list it separately: the date the degree was awarded is enough."
+    },
+    "organisation-congres": {
+      "academic": "Organising a symposium or a research day",
+      "industry": "Event management: programme, budget, logistics, suppliers",
+      "tip": "Give the number of attendees and the budget, and say whether you found sponsors: this is visible project management."
+    },
+    "vulgarisation": {
+      "academic": "Outreach, science festivals, thesis presentation contests",
+      "industry": "Public communication, science engagement",
+      "tip": "Essential if you aim at communication, public engagement or patient relations. Keep the links to videos or articles."
+    },
+    "conference-invitee": {
+      "academic": "Invited talk",
+      "industry": "Speaking as an expert",
+      "tip": "Being invited proves others recognise your expertise: say who invited you and to which audience."
+    },
+    "reseau-congres": {
+      "academic": "Contacts made at conferences",
+      "industry": "Professional network, partner relations",
+      "tip": "These contacts can become referrals. Connect with them on LinkedIn before you start applying."
+    },
+    "hypothese": {
+      "academic": "Research hypothesis",
+      "industry": "Problem statement, question to solve",
+      "tip": "In a company, you start from a problem to solve for someone. Frame your work that way: \"How can [this problem] be solved?\""
+    },
+    "protocole": {
+      "academic": "Experimental protocol",
+      "industry": "Operating procedure, standard operating procedure (SOP)",
+      "tip": "If you wrote or updated protocols that others followed, say so: that is exactly what quality and manufacturing teams do."
+    },
+    "manip": {
+      "academic": "\"Manip\" (lab slang for an experiment)",
+      "industry": "Test, trial, experiment",
+      "tip": "\"Manip\" is lab jargon. On a CV, talk about tests, trials or measurement series."
+    },
+    "cahier-labo": {
+      "academic": "Lab notebook",
+      "industry": "Traceability, documentation under good practice (GLP, GMP)",
+      "tip": "A strong argument for quality, bioproduction and testing roles: you know how to document work so that it can be checked."
+    },
+    "plan-experiences": {
+      "academic": "Optimising experimental conditions",
+      "industry": "Design of experiments (DoE), process optimisation",
+      "tip": "If you varied several parameters in an organised way, use the term \"design of experiments\": it appears in many industrial job ads."
+    },
+    "methodologie": {
+      "academic": "Methodology",
+      "industry": "Approach",
+      "tip": "The word works everywhere, but \"approach\" sounds more hands-on in a role description."
+    },
+    "analyse-stats": {
+      "academic": "Statistical data analysis",
+      "industry": "Data analysis, modelling, applied statistics",
+      "tip": "Name the tools (R, Python, SAS…) and the methods, then the decision the analysis made possible."
+    },
+    "terrain": {
+      "academic": "Fieldwork",
+      "industry": "Field study, user research",
+      "tip": "Market research, user research and public policy evaluation all rely on this know-how."
+    },
+    "entretiens": {
+      "academic": "Semi-structured interviews",
+      "industry": "Qualitative interviews, user experience (UX) research",
+      "tip": "Give the number of interviews, who you interviewed and how you analysed the material."
+    },
+    "questionnaire": {
+      "academic": "Questionnaire survey",
+      "industry": "Quantitative study, survey",
+      "tip": "Give the sample size, the tool you used and what the results helped decide."
+    },
+    "cadre-theorique": {
+      "academic": "Theoretical or conceptual framework",
+      "industry": "Analysis framework",
+      "tip": "In consulting, a clear analysis framework is a deliverable in itself: present yours as a tool for reading a situation."
+    },
+    "simulation": {
+      "academic": "Numerical simulation",
+      "industry": "Modelling and simulation, scientific computing",
+      "tip": "Name the codes or software you used and the type of problem: engineering job ads often filter on these words."
+    },
+    "reproductibilite": {
+      "academic": "Reproducibility of results",
+      "industry": "Robustness, method validation",
+      "tip": "In quality control or diagnostics, validating a method is a job in itself. If you have done it, say so in those words."
+    },
+    "resultats-negatifs": {
+      "academic": "Negative results, abandoned lead",
+      "industry": "Stop or pivot decision (go / no go)",
+      "tip": "Knowing when to drop a lead, and explaining why, is a quality industrial R&D values highly."
+    },
+    "comite-ethique": {
+      "academic": "Ethics committee approval",
+      "industry": "Ethics and regulatory compliance file",
+      "tip": "If you put the file together yourself, it is a first regulatory experience: highlight it for clinical research or regulatory affairs."
+    },
+    "prelevements": {
+      "academic": "Sampling, field campaigns",
+      "industry": "Measurement campaign, on-site data collection",
+      "tip": "Add the logistics: preparation, equipment, safety, team. Engineering consultancies and industrial firms notice it."
+    },
+    "scripts": {
+      "academic": "Analysis scripts",
+      "industry": "Automated data processing",
+      "tip": "Say what your scripts saved: time, reliability, the ability to handle more data."
+    },
+    "cohorte": {
+      "academic": "Cohort study",
+      "industry": "Observational study, real-world data",
+      "tip": "The term \"real-world data\" appears in many job ads from the pharmaceutical industry and health agencies."
+    },
+    "encadrement": {
+      "academic": "Supervising interns or PhD candidates",
+      "industry": "Managing a small team",
+      "tip": "Give the number of people, the duration and your role: setting goals, training, following up, assessing."
+    },
+    "td": {
+      "academic": "Tutorials (TD)",
+      "industry": "Running training sessions",
+      "tip": "Give the number of hours, the participants' level and whether you designed the materials."
+    },
+    "plateforme": {
+      "academic": "In charge of an instrument or a core facility",
+      "industry": "Technical lead for shared equipment",
+      "tip": "Scheduling, maintenance, supplier relations, user training: this is operational work that speaks to application and technical support roles."
+    },
+    "reunion-equipe": {
+      "academic": "Lab meeting",
+      "industry": "Progress meeting, steering committee",
+      "tip": "If you ran these meetings, say so: preparing an agenda and following up on decisions is a project lead's skill."
+    },
+    "representant": {
+      "academic": "PhD representative, doctoral association",
+      "industry": "Volunteer involvement, representation, organisation",
+      "tip": "Shows you can speak for a group and negotiate with management. Keep it in an \"Involvement\" section."
+    },
+    "formation-utilisateurs": {
+      "academic": "Training newcomers on an instrument",
+      "industry": "Internal training, user support",
+      "tip": "An asset for application specialist, customer support or technical trainer roles."
+    },
+    "prix-these": {
+      "academic": "Thesis prize",
+      "industry": "Professional award",
+      "tip": "Keep it, with the body that awards it. If it rewards work close to the role, it can go in your summary."
+    },
+    "prix-poster": {
+      "academic": "Best poster or best talk award",
+      "industry": "Best presentation award",
+      "tip": "Mostly useful if you aim at communication or a client-facing role: it proves you can hold an audience."
+    },
+    "bourse-mobilite": {
+      "academic": "Mobility grant, stay in a lab abroad",
+      "industry": "Assignment abroad, competitive selection",
+      "tip": "Highlight how you adapted to a new environment and what you brought back to your team."
+    },
+    "mention": {
+      "academic": "Jury distinction or appraisal",
+      "industry": "Remove",
+      "tip": "This detail does not count outside academia. The space is better used for a concrete result."
+    },
+    "cv-long": {
+      "academic": "Academic CV running to several pages",
+      "industry": "One- or two-page CV",
+      "tip": "One page if your experience fits on one, two at most. Recruiters first skim a CV in a few seconds: the essentials must be at the top."
+    },
+    "interets-recherche": {
+      "academic": "Research interests",
+      "industry": "Summary: the role you target and what you bring",
+      "tip": "Three lines at the top of the CV: who you are, what you can do, what you are looking for. Adapt them to each ad."
+    },
+    "liste-techniques": {
+      "academic": "Long list of techniques mastered",
+      "industry": "Skills tied to results",
+      "tip": "Keep the techniques the ad asks for and show, in your experience, what each one helped you achieve."
+    },
+    "formation-en-premier": {
+      "academic": "Education as the first section",
+      "industry": "Experience as the first section",
+      "tip": "For a PhD holder, experience (including the PhD) comes before degrees. Master's students can keep education at the top."
+    },
+    "titre-docteur": {
+      "academic": "\"PhD in [field]\" as the CV title",
+      "industry": "The target job title as the CV title",
+      "tip": "Use the job title from the ad, then your PhD as proof: \"Data scientist, PhD in physics\"."
+    },
+    "lettres-recommandation": {
+      "academic": "Recommendation letters",
+      "industry": "Referees to contact",
+      "tip": "In France, you usually give two or three contacts when the recruiter asks, after the interviews. Warn your referees in advance."
+    },
+    "lettre-motivation": {
+      "academic": "Cover letter centred on your research",
+      "industry": "Short cover letter centred on the company's needs",
+      "tip": "One paragraph on what you understood of their need, one on what you bring, one on next steps. No thesis summary."
+    },
+    "jargon": {
+      "academic": "Your discipline's vocabulary",
+      "industry": "Keywords from the job ad",
+      "tip": "Many companies screen applications with software. Reuse the ad's exact words when they truly describe what you did."
+    }
+  },
+  "examples": {
+    "ex-these": {
+      "context": "Describing the PhD",
+      "before": "PhD in cell biology: role of protein X in tumour cell migration.",
+      "after": "Doctoral researcher, [lab, organisation]: led an R&D project over [duration] on [topic], from designing the tests to presenting the results; [concrete result or use]."
+    },
+    "ex-publications": {
+      "context": "Summarising publications",
+      "before": "List of [number] papers with authors, journal, volume and pages.",
+      "after": "[number] international publications, [number] as first author (full list on ORCID)."
+    },
+    "ex-encadrement": {
+      "context": "Showing supervision",
+      "before": "Supervised master's interns.",
+      "after": "Supervised [number] interns: set objectives, trained them on techniques, ran weekly follow-ups and a final assessment."
+    },
+    "ex-congres": {
+      "context": "Talking about conferences",
+      "before": "Oral presentation, [name] conference, [city].",
+      "after": "Presented results in English to [number] international specialists; made [number] contacts, including [a collaboration]."
+    },
+    "ex-donnees": {
+      "context": "Showing data analysis",
+      "before": "Statistical analysis of data in R.",
+      "after": "Analysed [volume] of data in R (mixed models, visualisation) and automated the processing, cutting analysis time from [duration] to [duration]."
+    },
+    "ex-terrain": {
+      "context": "Translating fieldwork",
+      "before": "Fieldwork: [number] semi-structured interviews with farmers.",
+      "after": "Qualitative study with [number] people (interviews, thematic analysis); findings handed to [partner] and used to [decision]."
+    },
+    "ex-plateforme": {
+      "context": "Showing a technical role",
+      "before": "In charge of the team's flow cytometer.",
+      "after": "Technical lead for equipment shared by [number] users: scheduling, maintenance with the supplier, training new users."
+    },
+    "ex-financement": {
+      "context": "Highlighting a funding application",
+      "before": "Took part in writing an ANR project.",
+      "after": "Co-wrote a funding application for [amount] to [funder]: case for support, budget, timeline and deliverables."
+    },
+    "ex-evenement": {
+      "context": "Showing event organisation",
+      "before": "Member of the doctoral school research days organising committee.",
+      "after": "Organised an event for [number] attendees: programme, budget of [amount], sponsor search and logistics."
+    }
+  }
+}

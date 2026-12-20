@@ -1,0 +1,430 @@
+{
+  "work": {
+    "phd": "votre thèse",
+    "postdoc": "vos projets de recherche",
+    "master": "votre mémoire de recherche",
+    "unknown": "vos travaux de recherche"
+  },
+  "groups": {
+    "projet": "Piloter un projet",
+    "analyse": "Analyser et trancher",
+    "expertise": "Expertise technique",
+    "ecrire": "Écrire, présenter, transmettre",
+    "equipe": "Travailler avec les autres",
+    "valeur": "Créer de la valeur",
+    "posture": "Votre façon de travailler"
+  },
+  "skills": {
+    "conduite-projet": {
+      "name": "Conduite de projet",
+      "proof": "Vous avez mené {work} comme un projet à part entière : un objectif, des étapes, des imprévus et un livrable attendu à une date fixée.",
+      "cv": "Pilotage d'un projet de R&D de [durée] : cadrage des objectifs, planification des étapes, suivi de l'avancement et livraison des résultats dans les délais.",
+      "keywords": [
+        "Gestion de projet",
+        "Suivi des livrables",
+        "Respect des délais"
+      ]
+    },
+    "planification": {
+      "name": "Organisation et gestion des priorités",
+      "proof": "Mener de front essais, analyses, rédaction et réunions vous a appris à découper le travail et à décider de ce qui passe en premier.",
+      "cv": "Organisation de [nombre] activités menées en parallèle (essais, analyses, rédaction), avec un rétroplanning tenu jusqu'à l'échéance finale.",
+      "keywords": [
+        "Planification",
+        "Rétroplanning",
+        "Gestion des priorités"
+      ]
+    },
+    "budget": {
+      "name": "Gestion d'un budget et des ressources",
+      "proof": "Commander les consommables, partager des équipements coûteux et rester dans l'enveloppe d'un financement, c'est déjà de la gestion de ressources.",
+      "cv": "Suivi d'un budget de fonctionnement de [montant] : commandes, relation avec les fournisseurs, arbitrages entre postes de dépense.",
+      "keywords": [
+        "Suivi budgétaire",
+        "Achats",
+        "Optimisation des coûts"
+      ]
+    },
+    "risques": {
+      "name": "Anticipation des risques",
+      "proof": "Vous savez qu'un essai peut échouer : vous prévoyez des contrôles, des solutions de repli et un calendrier qui garde de la marge.",
+      "cv": "Identification des risques techniques d'un projet et mise en place de plans de repli, qui ont permis de tenir le calendrier malgré [imprévu].",
+      "keywords": [
+        "Gestion des risques",
+        "Plan de contingence",
+        "Analyse de risques"
+      ]
+    },
+    "tracabilite": {
+      "name": "Rigueur documentaire et traçabilité",
+      "proof": "Cahier de laboratoire, versions des protocoles, origine des échantillons ou des données : vous savez retrouver qui a fait quoi, quand et comment.",
+      "cv": "Tenue d'une documentation complète et traçable (protocoles, données brutes, versions), qui permet à un tiers de reprendre les travaux.",
+      "keywords": [
+        "Traçabilité",
+        "Documentation",
+        "Bonnes pratiques (BPL, BPF)"
+      ]
+    },
+    "analyse-donnees": {
+      "name": "Analyse et interprétation de données",
+      "proof": "Vous avez produit, nettoyé et analysé vos propres données, puis défendu vos conclusions face à des lecteurs qui les ont discutées.",
+      "cv": "Analyse de [volume ou type] de données avec [outil] : traitement, tests statistiques et interprétation, à l'origine de [décision ou résultat].",
+      "keywords": [
+        "Analyse de données",
+        "Statistiques",
+        "Interprétation des résultats"
+      ]
+    },
+    "conception-etudes": {
+      "name": "Conception d'études et d'expériences",
+      "proof": "Transformer une question floue en protocole précis, avec les bons contrôles et assez de mesures, c'est le socle de {work}.",
+      "cv": "Conception de [nombre] protocoles d'étude : choix des méthodes, des contrôles et des critères d'évaluation, validés par [équipe ou partenaire].",
+      "keywords": [
+        "Plan d'expériences",
+        "Méthodologie",
+        "Conception de protocoles"
+      ]
+    },
+    "esprit-critique": {
+      "name": "Esprit critique et sens de la preuve",
+      "proof": "Vous avez appris à distinguer un résultat solide d'une impression, à repérer un biais et à demander d'où vient un chiffre.",
+      "cv": "Évaluation critique de sources et de résultats contradictoires pour formuler une recommandation argumentée à [destinataire].",
+      "keywords": [
+        "Esprit d'analyse",
+        "Esprit critique",
+        "Décision fondée sur les données"
+      ]
+    },
+    "resolution-problemes": {
+      "name": "Résolution de problèmes complexes",
+      "proof": "Quand une méthode ne marche pas, vous cherchez la cause, testez les pistes une à une et finissez par trouver ce qui bloque.",
+      "cv": "Diagnostic et résolution d'un blocage technique ([problème]) par une démarche structurée, qui a débloqué [étape ou résultat].",
+      "keywords": [
+        "Résolution de problèmes",
+        "Démarche structurée",
+        "Analyse des causes"
+      ]
+    },
+    "visualisation": {
+      "name": "Mise en forme visuelle des données",
+      "proof": "Une figure doit se comprendre en quelques secondes : vous savez choisir le bon graphique et retirer le superflu.",
+      "cv": "Conception de tableaux de bord et de figures de synthèse pour présenter [résultats] à des publics non spécialistes.",
+      "keywords": [
+        "Data visualisation",
+        "Tableaux de bord",
+        "Reporting"
+      ]
+    },
+    "veille": {
+      "name": "Veille et synthèse d'information",
+      "proof": "Lire vite, trier beaucoup et résumer l'essentiel d'un domaine en quelques pages : vous l'avez fait pour {work}.",
+      "cv": "Veille sur [domaine] et rédaction de synthèses régulières pour [équipe], utilisées pour orienter [choix].",
+      "keywords": [
+        "Veille scientifique",
+        "Synthèse",
+        "Benchmark"
+      ]
+    },
+    "exp-life_sci": {
+      "name": "Expertise en sciences du vivant",
+      "proof": "Vous maîtrisez des techniques de laboratoire et un raisonnement biologique que recherchent les entreprises de santé, du diagnostic et de l'agroalimentaire.",
+      "cv": "Maîtrise de [techniques, par exemple culture cellulaire, biologie moléculaire, cytométrie] appliquées à [sujet], avec [résultat].",
+      "keywords": [
+        "Biologie moléculaire",
+        "Culture cellulaire",
+        "Techniques de laboratoire"
+      ]
+    },
+    "exp-medicine": {
+      "name": "Expertise biomédicale et clinique",
+      "proof": "Vous connaissez la logique des études cliniques, le vocabulaire médical et les contraintes qui entourent les données de santé.",
+      "cv": "Expertise en [domaine thérapeutique] : [type d'études, par exemple cohortes, essais, données de santé], de la conception à l'analyse.",
+      "keywords": [
+        "Recherche clinique",
+        "Aire thérapeutique",
+        "Données de santé"
+      ]
+    },
+    "exp-chemistry": {
+      "name": "Expertise en chimie et matériaux",
+      "proof": "Synthèse, caractérisation, formulation : vous savez relier la structure d'un composé ou d'un matériau à ses propriétés.",
+      "cv": "Synthèse et caractérisation de [composés ou matériaux] par [méthodes, par exemple RMN, HPLC, DRX], avec [résultat].",
+      "keywords": [
+        "Synthèse",
+        "Caractérisation analytique",
+        "Formulation"
+      ]
+    },
+    "exp-physics": {
+      "name": "Expertise en physique et ingénierie",
+      "proof": "Vous savez modéliser un système, monter ou régler un dispositif expérimental et confronter la mesure à la théorie.",
+      "cv": "Conception et mise au point d'un banc de mesure pour [phénomène], de la modélisation à la validation expérimentale.",
+      "keywords": [
+        "Modélisation physique",
+        "Instrumentation",
+        "Mesure et métrologie"
+      ]
+    },
+    "exp-cs_data": {
+      "name": "Expertise en informatique et en données",
+      "proof": "Vous écrivez du code qui doit tourner sur de vraies données, et vous savez qu'un modèle ne vaut que par sa validation.",
+      "cv": "Développement de [outil ou modèle] en [langage] pour [usage], testé sur [données] et utilisé par [utilisateurs].",
+      "keywords": [
+        "Développement logiciel",
+        "Apprentissage automatique",
+        "Traitement de données"
+      ]
+    },
+    "exp-env_sci": {
+      "name": "Expertise en sciences de l'environnement",
+      "proof": "Campagnes de terrain, mesures en conditions difficiles, séries spatiales ou temporelles : vous connaissez le réel dans toute sa variabilité.",
+      "cv": "Conduite de campagnes de mesures sur [milieu ou site] et analyse des données [spatiales ou temporelles] pour évaluer [impact].",
+      "keywords": [
+        "Études environnementales",
+        "Campagnes de terrain",
+        "Analyse d'impact"
+      ]
+    },
+    "exp-social": {
+      "name": "Expertise en sciences humaines et sociales",
+      "proof": "Vous savez enquêter auprès de personnes, comprendre leurs pratiques et tirer des conclusions solides de matériaux qualitatifs.",
+      "cv": "Conduite d'une étude qualitative auprès de [nombre] personnes (entretiens, observation, analyse thématique) sur [sujet].",
+      "keywords": [
+        "Études qualitatives",
+        "Entretiens",
+        "Analyse des usages"
+      ]
+    },
+    "exp-math": {
+      "name": "Expertise en mathématiques et statistiques",
+      "proof": "Modéliser, démontrer, estimer une incertitude : vous apportez une rigueur quantitative que peu de profils peuvent offrir.",
+      "cv": "Développement de [modèle ou méthode statistique] pour [problème], avec validation sur [données ou cas réels].",
+      "keywords": [
+        "Modélisation mathématique",
+        "Statistiques",
+        "Calcul scientifique"
+      ]
+    },
+    "exp-generic": {
+      "name": "Expertise scientifique pointue",
+      "proof": "Vous connaissez à fond un domaine, ses méthodes et ses acteurs : c'est souvent ce qu'une entreprise vient chercher en recrutant un profil comme le vôtre.",
+      "cv": "Expertise en [domaine] : [méthodes ou outils principaux], appliqués à [sujet], avec [résultat ou usage].",
+      "keywords": [
+        "Expertise technique",
+        "Méthodes",
+        "Outils du domaine"
+      ]
+    },
+    "outils-numeriques": {
+      "name": "Outils numériques et programmation",
+      "proof": "Automatiser un traitement, écrire un script ou prendre en main un logiciel inconnu fait déjà partie de votre quotidien.",
+      "cv": "Automatisation du traitement de [type de données] en [Python, R ou autre], qui a réduit le temps d'analyse de [durée] à [durée].",
+      "keywords": [
+        "Python",
+        "R",
+        "SQL",
+        "Automatisation"
+      ]
+    },
+    "cadre-reglementaire": {
+      "name": "Connaissance des cadres réglementaires et éthiques",
+      "proof": "Avis éthiques, consentement, protection des données ou règles de sécurité : vous avez déjà travaillé dans un cadre où chaque étape doit être justifiée.",
+      "cv": "Préparation de [dossier éthique ou réglementaire] et application des exigences de [référentiel, par exemple RGPD ou bonnes pratiques].",
+      "keywords": [
+        "Conformité",
+        "RGPD",
+        "Bonnes pratiques cliniques"
+      ]
+    },
+    "ecriture-technique": {
+      "name": "Rédaction de documents techniques",
+      "proof": "Articles, rapports et manuscrit vous ont appris à écrire un texte précis, structuré et relu par des lecteurs exigeants.",
+      "cv": "Rédaction de [nombre] documents techniques (rapports, articles, notes de synthèse) destinés à [public].",
+      "keywords": [
+        "Rédaction technique",
+        "Rapports",
+        "Synthèse écrite"
+      ]
+    },
+    "vulgarisation": {
+      "name": "Vulgarisation et pédagogie",
+      "proof": "Expliquer votre sujet à des proches, à des étudiants ou au grand public vous oblige à aller à l'essentiel sans trahir le fond.",
+      "cv": "Conception de contenus de vulgarisation ([format]) sur [sujet] pour [public].",
+      "keywords": [
+        "Communication scientifique",
+        "Pédagogie",
+        "Médiation"
+      ]
+    },
+    "presentation-orale": {
+      "name": "Prise de parole en public",
+      "proof": "Congrès, séminaires, soutenance : vous savez présenter un travail complexe en temps limité et répondre aux questions difficiles.",
+      "cv": "Présentation de résultats devant [nombre] personnes, en français et en anglais, lors de [événements].",
+      "keywords": [
+        "Prise de parole",
+        "Présentation orale",
+        "Communication"
+      ]
+    },
+    "argumentation": {
+      "name": "Rédaction de dossiers pour convaincre",
+      "proof": "Une demande de financement ou de bourse est un argumentaire : un besoin, une solution, un budget, et un lecteur à convaincre.",
+      "cv": "Co-rédaction d'une demande de financement de [montant] auprès de [financeur] : argumentaire, budget et calendrier.",
+      "keywords": [
+        "Rédaction de propositions",
+        "Recherche de financements",
+        "Argumentation"
+      ]
+    },
+    "formation": {
+      "name": "Formation et transmission",
+      "proof": "Former un stagiaire, animer des travaux dirigés ou montrer un appareil à un nouvel arrivant : vous savez faire progresser quelqu'un.",
+      "cv": "Formation de [nombre] personnes à [technique ou outil] : supports, démonstrations et suivi jusqu'à leur autonomie.",
+      "keywords": [
+        "Formation",
+        "Transmission",
+        "Animation de sessions"
+      ]
+    },
+    "collaboration": {
+      "name": "Travail en équipe pluridisciplinaire",
+      "proof": "Vous avez travaillé avec des collègues d'autres disciplines, d'autres équipes, parfois d'autres pays, autour d'un objectif commun.",
+      "cv": "Collaboration avec [nombre] équipes ([disciplines ou pays]) sur [projet], avec un rôle de [rôle].",
+      "keywords": [
+        "Travail en équipe",
+        "Transversalité",
+        "Coopération"
+      ]
+    },
+    "encadrement": {
+      "name": "Encadrement et accompagnement",
+      "proof": "Encadrer des stagiaires ou de jeunes collègues, c'est fixer des objectifs, suivre l'avancement et faire un retour honnête : du management de proximité.",
+      "cv": "Encadrement de [nombre] stagiaires : définition des objectifs, formation, suivi hebdomadaire et évaluation.",
+      "keywords": [
+        "Management",
+        "Encadrement",
+        "Accompagnement"
+      ]
+    },
+    "parties-prenantes": {
+      "name": "Relations avec les partenaires et les clients",
+      "proof": "Financeurs, partenaires, plateformes ou équipes extérieures : vous avez déjà tenu compte d'attentes différentes et rendu des comptes.",
+      "cv": "Interface avec [nombre] partenaires ([types]) : recueil des besoins, points d'avancement et restitution des résultats.",
+      "keywords": [
+        "Gestion des parties prenantes",
+        "Relation client",
+        "Reporting"
+      ]
+    },
+    "negociation": {
+      "name": "Négociation et recherche de consensus",
+      "proof": "Obtenir un créneau sur un équipement, partager les données d'un projet ou fixer l'ordre des auteurs demande du tact et des compromis.",
+      "cv": "Négociation avec [interlocuteurs] sur [objet, par exemple l'accès à un équipement ou le partage de données], jusqu'à [accord].",
+      "keywords": [
+        "Négociation",
+        "Diplomatie",
+        "Recherche de consensus"
+      ]
+    },
+    "international": {
+      "name": "Aisance en contexte international",
+      "proof": "Vous lisez, écrivez et présentez en anglais, et vous avez peut-être déjà travaillé avec des équipes à l'étranger.",
+      "cv": "Travail quotidien en anglais : rédaction, présentations et échanges avec des partenaires de [pays].",
+      "keywords": [
+        "Anglais professionnel",
+        "Environnement international",
+        "Interculturel"
+      ]
+    },
+    "innovation": {
+      "name": "Innovation et créativité",
+      "proof": "Votre métier consistait à produire quelque chose qui n'existait pas encore : une méthode, un résultat, parfois un outil.",
+      "cv": "Développement d'une [méthode ou approche] nouvelle pour [problème], qui a permis [gain ou résultat].",
+      "keywords": [
+        "Innovation",
+        "Créativité",
+        "Amélioration continue"
+      ]
+    },
+    "vision-strategique": {
+      "name": "Vision stratégique",
+      "proof": "Choisir une question de recherche, c'est déjà parier sur ce qui comptera demain et renoncer au reste.",
+      "cv": "Analyse de [marché, domaine ou technologie] et proposition d'orientations classées par priorité à [destinataire].",
+      "keywords": [
+        "Stratégie",
+        "Priorisation",
+        "Analyse de marché"
+      ]
+    },
+    "sens-business": {
+      "name": "Compréhension des enjeux économiques",
+      "proof": "Vous savez qu'un travail doit servir à quelqu'un et qu'il a un coût : c'est le point de départ du raisonnement en entreprise.",
+      "cv": "Évaluation de l'intérêt [économique ou applicatif] de [projet], en lien avec [partenaire, utilisateur ou marché].",
+      "keywords": [
+        "Sens du business",
+        "Analyse des besoins",
+        "Création de valeur"
+      ]
+    },
+    "oriente-usage": {
+      "name": "Orientation vers l'utilisateur final",
+      "proof": "Vous voulez que votre travail serve à des patients, des usagers ou des citoyens : en entreprise, cela s'appelle l'orientation client.",
+      "cv": "Prise en compte des besoins de [patients, usagers ou clients] dans [projet], par [méthode, par exemple entretiens ou tests].",
+      "keywords": [
+        "Orientation client",
+        "Expérience utilisateur",
+        "Impact"
+      ]
+    },
+    "autonomie": {
+      "name": "Autonomie et prise d'initiative",
+      "proof": "Pendant {work}, personne ne vous disait quoi faire chaque matin : vous avez fixé vous-même vos objectifs et avancé.",
+      "cv": "Conduite autonome d'un projet de [durée], de la définition des objectifs à la restitution des résultats.",
+      "keywords": [
+        "Autonomie",
+        "Prise d'initiative",
+        "Proactivité"
+      ]
+    },
+    "perseverance": {
+      "name": "Persévérance et résistance à la pression",
+      "proof": "Un résultat qui ne se reproduit pas, une relecture sévère, un financement qui tarde : vous avez tenu jusqu'au bout.",
+      "cv": "Aboutissement d'un projet de [durée] malgré [obstacle], grâce à [réorientation ou solution].",
+      "keywords": [
+        "Résilience",
+        "Gestion de la pression",
+        "Ténacité"
+      ]
+    },
+    "apprentissage": {
+      "name": "Capacité à apprendre vite",
+      "proof": "Une nouvelle technique, un nouveau logiciel, un nouveau domaine : vous avez souvent dû apprendre par vous-même, et vite.",
+      "cv": "Prise en main de [technique, outil ou domaine] en [durée], jusqu'à [résultat ou autonomie].",
+      "keywords": [
+        "Montée en compétences",
+        "Curiosité",
+        "Apprentissage rapide"
+      ]
+    },
+    "adaptabilite": {
+      "name": "Adaptabilité",
+      "proof": "Un résultat inattendu peut tout changer : vous savez revoir un plan sans perdre de vue l'objectif.",
+      "cv": "Réorientation d'un projet après [événement], avec un nouveau plan validé en [durée].",
+      "keywords": [
+        "Adaptabilité",
+        "Flexibilité",
+        "Conduite du changement"
+      ]
+    },
+    "integrite": {
+      "name": "Intégrité et rigueur éthique",
+      "proof": "Vous rapportez les résultats tels qu'ils sont, y compris quand ils déçoivent, et vous respectez les règles même quand personne ne vérifie.",
+      "cv": "Application stricte des règles de [référentiel ou domaine] et signalement transparent des écarts.",
+      "keywords": [
+        "Éthique",
+        "Intégrité",
+        "Conformité"
+      ]
+    }
+  }
+}
