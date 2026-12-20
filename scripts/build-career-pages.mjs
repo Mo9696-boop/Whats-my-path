@@ -215,7 +215,7 @@ const L = {
     thisWeek: 'Cette semaine',
     jobs: 'Voir des offres',
     adOpen: 'Voir une fiche de poste type',
-    adNote: `Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en {month}. Elle ne reproduit aucune offre et ne cite aucun employeur.`,
+    adNote: `Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en {month}.`,
     adEmployer: "Type d'employeur",
     adContext: 'Contexte',
     adMissions: 'Missions',
@@ -250,7 +250,7 @@ const L = {
     thisWeek: 'This week',
     jobs: 'See job offers',
     adOpen: 'See a typical job ad',
-    adNote: 'A typical job ad, written from several real ads consulted in {month}. It copies no ad and names no employer.',
+    adNote: 'A typical job ad, written from several real ads consulted in {month}.',
     adEmployer: 'Type of employer',
     adContext: 'Context',
     adMissions: 'Responsibilities',
@@ -489,6 +489,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .count{font-size:14.5px;margin:.25rem 0 1rem}
 .cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .card{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;flex-direction:column}
+.card[hidden]{display:none}
 .card.has-page{border-color:#9FC9AE;background:#FBFDF9}
 .card h3 a{color:var(--ink);text-decoration-color:var(--route)}
 .card-m{font-size:13px;font-weight:700;color:var(--route);margin:.1rem 0 .35rem}
@@ -510,8 +511,8 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 
   const compareScript = `var CMP=JSON.parse(document.getElementById('cmp-data').textContent);
   var LBL=${jsonForScript({
-    fr: { inShort: 'En bref', routes: 'Comment y entrer', salary: 'Salaire', notForYou: "Ce n'est pas pour vous si…", page: 'Voir la fiche', count: '{n} métiers affichés', one: '1 métier affiché', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
-    en: { inShort: 'In short', routes: 'How to get in', salary: 'Salary', notForYou: 'Not for you if…', page: 'See the page', count: '{n} careers shown', one: '1 career shown', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
+    fr: { inShort: 'En bref', routes: 'Comment y entrer', salary: 'Salaire', notForYou: "Ce n'est pas pour vous si…", page: 'Voir la fiche', count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
+    en: { inShort: 'In short', routes: 'How to get in', salary: 'Salary', notForYou: 'Not for you if…', page: 'See the page', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
   })};
   var cur='fr',open=false;
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
