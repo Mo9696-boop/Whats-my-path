@@ -96,15 +96,43 @@ describe('career page content', () => {
             const src = c.sources[item.source];
             expect(src, `${lang} salary item points to a source`).toBeTruthy();
           }
-          // Digits only inside sourced salary items: no invented count, share or amount anywhere else.
+          // Digits only inside sourced salary items and job-ad conditions that quote a salary from a
+          // named ad: no invented count, share or amount anywhere else.
           const { items: _items, ...rest } = c[lang].salary;
-          const free = strings({ ...c[lang], salary: rest }, lang);
+          const { conditions, ...adRest } = c[lang].jobAd;
+          const free = strings({ ...c[lang], salary: rest, jobAd: adRest }, lang);
+          for (const s of conditions as string[]) {
+            if (!/\d/.test(s)) continue;
+            const m = lang === 'fr' ? s.match(/\(offre ([^,]+), ([^,]+), consultée en [a-zé]+ \d{4}\)\.$/) : s.match(/\(([^,]+) ad, ([^,]+), consulted [A-Z][a-z]+ \d{4}\)\.$/);
+            expect(m, `${lang} job-ad figure names its ad: ${s}`).toBeTruthy();
+            const [, title, site] = m!;
+            expect(c.jobAdSources.some((src: { name: string }) => src.name.includes(title) && src.name.includes(site)), `${title}, ${site} is in jobAdSources`).toBe(true);
+          }
           for (const [p, s] of free) expect(s, p).not.toMatch(/\d/);
           if (c[lang].salary.items.length === 0) {
             expect(c[lang].salary.note).toContain(lang === 'fr' ? "Je n'ai pas trouvé de source publique fiable" : 'I have not found a reliable public source');
           }
         }
         for (const [p, s] of strings(c.titles, 'titles')) expect(s, p).not.toMatch(/\d/);
+      });
+
+      it('has a typical job ad built from real ads, with their links and dates', () => {
+        expect(c.jobAdSources.length).toBeGreaterThanOrEqual(2);
+        for (const s of c.jobAdSources) {
+          expect(s.url).toMatch(/^https:\/\/[^\s]+$/);
+          expect(s.consulted).toMatch(/^20\d\d-\d\d-\d\d$/);
+          expect(Number.isNaN(Date.parse(s.consulted))).toBe(false);
+        }
+        for (const lang of ['fr', 'en'] as const) {
+          const a = c[lang].jobAd;
+          expect(a.missions.length).toBeGreaterThanOrEqual(5);
+          expect(a.missions.length).toBeLessThanOrEqual(7);
+          expect(a.profile.length).toBeGreaterThanOrEqual(4);
+          expect(a.profile.length).toBeLessThanOrEqual(6);
+        }
+        // no academic post sold as the career or as the way in
+        const fr = strings(c.fr, 'fr').map(([, s]) => s).join(' ');
+        expect(fr).not.toMatch(/post-doctorat|postdoc|maître de conférences|chargé de recherche (au|à l')|concours/i);
       });
 
       it('follows French typography and voice', () => {
@@ -142,6 +170,22 @@ describe('generated career pages', () => {
     const sitemap = readFileSync(new URL('public/sitemap.xml', root), 'utf8');
     expect(sitemap).toContain('<loc>https://apres-these.pages.dev/metiers/</loc>');
     for (const slug of Object.values(pages)) expect(sitemap).toContain(`<loc>https://apres-these.pages.dev/metiers/${slug}</loc>`);
+    // no page left behind for a career that left the catalogue
+    const html = readdirSync(new URL('public/metiers/', root)).filter((f) => f.endsWith('.html') && f !== 'index.html');
+    expect(html.sort()).toEqual(Object.values(pages).map((s) => `${s}.html`).sort());
+    expect(index).toContain('id="f-q"');
+  });
+
+  it('shows the typical job ad collapsed, with its note and sources', () => {
+    for (const f of files) {
+      const c = read(`content/careers/${f}`);
+      const html = readFileSync(new URL(`public/metiers/${c.slug}.html`, root), 'utf8');
+      expect(html).toContain('<details class="ad">');
+      expect(html).toContain('<summary>Voir une fiche de poste type</summary>');
+      expect(html).toContain('<summary>See a typical job ad</summary>');
+      expect(html).toContain('Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.');
+      for (const s of c.jobAdSources) expect(html).toContain(`href="${s.url.replace(/&/g, '&amp;')}"`);
+    }
   });
 
   it('links /metiers from every static page footer', () => {

@@ -2,19 +2,20 @@
   "$schema": "./career.schema.json",
   "id": "r-d-scientist",
   "slug": "chercheur-rd",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "titles": [
+    "Scientist I / Scientist II",
+    "Associate Scientist",
+    "Senior Scientist",
     "Ingénieur R&D",
     "Chercheur R&D",
-    "Scientist R&D",
-    "Ingénieur de recherche industrielle",
-    "Research scientist"
+    "Ingénieur de recherche industrielle"
   ],
   "search": "ingénieur R&D",
   "research": false,
   "related": [
+    "phd-research-scientist-industry",
     "process-development-scientist",
-    "field-application-scientist",
     "r-d-project-manager"
   ],
   "sources": [
@@ -27,6 +28,28 @@
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
       "year": 2025,
       "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Bioanalytical Scientist, biotech IA et génomique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/whitelab-genomics/jobs/scientist",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Scientist, Analytical Chemistry (Natural Products), biotech de découverte, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/generare-bioscience/jobs/scientist-analytical-chemistry-natural-products_paris",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Biology Discovery Lead (oncologie), biotech de découverte, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Team Manager R&D Beauty, ingrédients cosmétiques, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/calyxia/jobs/team-manager-r-d-beauty-developpement-produits-h-f_limeil-brevannes",
+      "consulted": "2026-12-20"
     }
   ],
   "fr": {
@@ -66,7 +89,7 @@
     ],
     "routes": [
       "Directement après la thèse, si vos techniques correspondent aux besoins de l'entreprise.",
-      "Après une thèse CIFRE ou un post-doctorat en entreprise, qui donnent une expérience industrielle reconnue.",
+      "Après une thèse CIFRE, ou avec une première expérience en entreprise (CDD de R&D, mission d'intérim, stage de fin d'études), qui donne une expérience industrielle reconnue.",
       "Par un CDD ou une mission d'intérim en R&D, souvent transformé en CDI."
     ],
     "salary": {
@@ -107,7 +130,33 @@
       "Vous voulez choisir librement vos sujets de recherche et publier tout ce que vous trouvez.",
       "Voir un projet arrêté pour des raisons commerciales vous serait insupportable."
     ],
-    "thisWeek": "Réécrivez les trois lignes de résumé de votre CV en partant des résultats concrets de votre thèse (ce que vous avez mis au point ou rendu possible), sans le titre de votre sujet."
+    "thisWeek": "Réécrivez les trois lignes de résumé de votre CV en partant des résultats concrets de votre thèse (ce que vous avez mis au point ou rendu possible), sans le titre de votre sujet.",
+    "jobAd": {
+      "title": "Scientifique R&D (Scientist II), découverte et caractérisation de candidats-médicaments",
+      "employer": "Biotech de découverte de médicaments, de taille moyenne, en région parisienne",
+      "context": "L'équipe de recherche translationnelle renforce son laboratoire pour faire avancer plusieurs programmes, du criblage jusqu'à la validation des meilleurs candidats. Le poste est rattaché au responsable scientifique des programmes.",
+      "missions": [
+        "Concevoir et conduire des tests biologiques et biophysiques pour mesurer l'activité des molécules sur leurs cibles.",
+        "Mettre au point, optimiser et documenter les méthodes analytiques du laboratoire.",
+        "Interpréter les résultats et les croiser avec les données des équipes de chimie et de modélisation pour classer les candidats par priorité.",
+        "Piloter les travaux confiés à des prestataires externes et contrôler leur qualité.",
+        "Rédiger des rapports et des modes opératoires, et contribuer aux dépôts de brevets.",
+        "Présenter régulièrement l'avancement des travaux en réunion de projet, en français comme en anglais."
+      ],
+      "profile": [
+        "Un doctorat en biologie, biochimie, chimie ou pharmacologie est apprécié, un diplôme d'ingénieur assorti d'une solide expérience étant aussi accepté.",
+        "Une première expérience en découverte de médicaments, souvent acquise en thèse, en CDD ou en entreprise.",
+        "Une maîtrise pratique des techniques de criblage, de caractérisation ou d'analyse structurale est attendue.",
+        "Rigueur expérimentale et goût pour les décisions fondées sur les données.",
+        "Aisance dans le travail avec des équipes pluridisciplinaires et des partenaires externes.",
+        "Anglais courant à l'écrit comme à l'oral."
+      ],
+      "conditions": [
+        "CDI à temps plein, avec une présence au laboratoire indispensable.",
+        "Télétravail ponctuel possible selon les tâches.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
   },
   "en": {
     "summary": "An R&D scientist designs and runs the experiments that move a product or a therapy forward in a company. The method is the one from your PhD, but the goals are set by an industrial project, with deadlines, a budget and stop criteria.",
@@ -146,7 +195,7 @@
     ],
     "routes": [
       "Straight after the PhD, if your techniques match the company's needs.",
-      "After a CIFRE PhD or an industry postdoc, which give recognised industry experience.",
+      "After a CIFRE PhD, or with a first experience in industry (fixed-term R&D contract, temp assignment, final-year internship), which gives recognised industry experience.",
       "Through a fixed-term or temp R&D contract, often turned into a permanent post."
     ],
     "salary": {
@@ -187,6 +236,32 @@
       "You want to choose your research topics freely and publish everything you find.",
       "Seeing a project stopped for commercial reasons would be unbearable to you."
     ],
-    "thisWeek": "Rewrite the three-line summary at the top of your CV starting from the concrete results of your PhD (what you developed or made possible), without the title of your topic."
+    "thisWeek": "Rewrite the three-line summary at the top of your CV starting from the concrete results of your PhD (what you developed or made possible), without the title of your topic.",
+    "jobAd": {
+      "title": "R&D Scientist (Scientist II), drug candidate discovery and characterisation",
+      "employer": "Mid-sized drug discovery biotech in the Paris region",
+      "context": "The translational research team is expanding its lab to move several programmes forward, from screening to validation of the best candidates. The role reports to the scientific lead for the programmes.",
+      "missions": [
+        "Design and run biological and biophysical assays to measure how compounds act on their targets.",
+        "Develop, optimise and document the lab's analytical methods.",
+        "Interpret results and cross-check them with chemistry and modelling data to prioritise candidates.",
+        "Manage work outsourced to external providers and check its quality.",
+        "Write reports and standard operating procedures, and contribute to patent filings.",
+        "Present progress regularly at project meetings, in French and English."
+      ],
+      "profile": [
+        "A PhD in biology, biochemistry, chemistry or pharmacology is valued, and an engineering degree with solid experience is also accepted.",
+        "Some first experience in drug discovery, often gained during a PhD, a fixed-term contract or in industry.",
+        "Hands-on command of screening, characterisation or structural analysis techniques is expected.",
+        "Experimental rigour and a taste for data-driven decisions.",
+        "Comfortable working with multidisciplinary teams and external partners.",
+        "Fluent written and spoken English."
+      ],
+      "conditions": [
+        "Permanent full-time contract, with on-site lab presence essential.",
+        "Occasional remote work possible depending on tasks.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
   }
 }

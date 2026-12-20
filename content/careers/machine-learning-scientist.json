@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "machine-learning-scientist",
   "slug": "chercheur-machine-learning",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "titles": [
     "Machine learning scientist",
     "Ingénieur machine learning",
@@ -13,9 +13,9 @@
   "search": "machine learning",
   "research": false,
   "related": [
+    "machine-learning-engineer",
     "data-scientist",
-    "computational-scientist",
-    "bioinformatician"
+    "computational-biologist-chemoinformatician"
   ],
   "sources": [
     {
@@ -27,6 +27,23 @@
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
       "year": 2025,
       "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Applied AI Scientist, deeptech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/aqemia/jobs/applied-ai-scientist_paris",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Senior Data Scientist, deeptech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/senior-staff-data-scientist_paris",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre AI Research Scientist, Machine Learning / Foundation Models, deeptech IA, Collective.work",
+      "url": "https://www.collective.work/jobs/fr/ai-research-scientist-machine-learning-foundation-models-0bo7",
+      "consulted": "2026-12-20"
     }
   ],
   "fr": {
@@ -67,7 +84,7 @@
     "routes": [
       "Directement après une thèse en informatique, mathématiques ou physique avec une part importante d'apprentissage automatique.",
       "Après une thèse dans un domaine appliqué (biologie, chimie, médecine) avec un vrai travail de modélisation, en visant les entreprises de ce domaine.",
-      "Par un post-doctorat ou une thèse CIFRE dans un laboratoire industriel d'IA."
+      "Par une thèse CIFRE ou un premier CDD dans une équipe de R&D en IA d'une entreprise."
     ],
     "salary": {
       "items": [
@@ -86,7 +103,7 @@
       "Laboratoires industriels d’IA et grandes entreprises technologiques.",
       "Pharmacie, biotech et santé : Sanofi, ainsi que des start-up de découverte de médicaments.",
       "Industrie et défense : Thales, Dassault Systèmes, Airbus.",
-      "Instituts de recherche publics : Inria, CEA, CNRS."
+      "Éditeurs de logiciels et sociétés de services numériques qui développent leurs propres modèles."
     ],
     "edge": [
       "Du code public et lisible (dépôt GitHub) sur un problème réel, pas seulement des tutoriels.",
@@ -102,7 +119,33 @@
       "Vous n'aimez pas programmer tous les jours.",
       "Vous avez besoin de voir des résultats physiques, sur la paillasse ou sur le terrain."
     ],
-    "thisWeek": "Choisissez une analyse de votre thèse, nettoyez le code, ajoutez un court fichier README qui explique le problème et le résultat, et publiez-le sur GitHub."
+    "thisWeek": "Choisissez une analyse de votre thèse, nettoyez le code, ajoutez un court fichier README qui explique le problème et le résultat, et publiez-le sur GitHub.",
+    "jobAd": {
+      "title": "Machine Learning Scientist, IA appliquée à la découverte de médicaments",
+      "employer": "Start-up deeptech en santé qui conçoit des candidats-médicaments par le calcul",
+      "context": "L'équipe IA développe des modèles qui aident les chimistes à choisir les molécules à synthétiser. Le poste partage son temps entre recherche méthodologique et application aux projets.",
+      "missions": [
+        "Concevoir, entraîner et évaluer des modèles d'apprentissage automatique sur des données moléculaires et expérimentales.",
+        "Explorer de nouvelles approches, comme l'apprentissage profond, les réseaux de graphes ou les modèles génératifs.",
+        "Construire des jeux de données propres et des protocoles d'évaluation fiables.",
+        "Travailler avec les chimistes et les biologistes pour transformer les prédictions en décisions de projet.",
+        "Mettre les modèles à disposition des utilisateurs internes sous une forme simple à utiliser.",
+        "Suivre la littérature scientifique et partager les avancées utiles avec l'équipe."
+      ],
+      "profile": [
+        "Un doctorat en apprentissage automatique, informatique, mathématiques, physique ou domaine proche est exigé pour les postes orientés recherche et apprécié pour les postes plus appliqués.",
+        "Une expérience concrète de la conception et de l'entraînement de modèles est attendue, au-delà de l'usage d'outils existants.",
+        "Excellente maîtrise de Python et des bibliothèques d'apprentissage profond, comme PyTorch.",
+        "Des publications dans des conférences ou des revues reconnues sont un atout.",
+        "Une connaissance des données de chimie ou de biologie est un plus.",
+        "Anglais courant, langue de travail de l'équipe."
+      ],
+      "conditions": [
+        "CDI à temps plein, à Paris.",
+        "Organisation hybride, avec une partie du temps en télétravail.",
+        "Salaire fixe annoncé de 70 000 à 100 000 € brut annuels selon l'expérience (offre AI Research Scientist, Collective.work, consultée en décembre 2026)."
+      ]
+    }
   },
   "en": {
     "summary": "A machine learning scientist designs and trains machine learning models for a scientific or industrial problem: drug discovery, imaging, materials, forecasting. The role sits between research, which invents the methods, and engineering, which puts them into production.",
@@ -142,7 +185,7 @@
     "routes": [
       "Straight after a PhD in computer science, mathematics or physics with a substantial machine learning component.",
       "After a PhD in an applied field (biology, chemistry, medicine) with real modelling work, by targeting companies in that field.",
-      "Through a postdoc or a CIFRE PhD in an industrial AI lab."
+      "Through a CIFRE PhD or a first fixed-term contract in a company AI R&D team."
     ],
     "salary": {
       "items": [
@@ -161,7 +204,7 @@
       "Industrial AI labs and large technology companies.",
       "Pharma, biotech and health: Sanofi, and drug discovery start-ups.",
       "Industry and defence: Thales, Dassault Systèmes, Airbus.",
-      "Public research institutes: Inria, CEA, CNRS."
+      "Software publishers and digital services companies that build their own models."
     ],
     "edge": [
       "Public, readable code (a GitHub repository) on a real problem, not just tutorials.",
@@ -177,6 +220,32 @@
       "You do not enjoy programming every day.",
       "You need to see physical results, at the bench or in the field."
     ],
-    "thisWeek": "Pick one analysis from your PhD, clean up the code, add a short README explaining the problem and the result, and publish it on GitHub."
+    "thisWeek": "Pick one analysis from your PhD, clean up the code, add a short README explaining the problem and the result, and publish it on GitHub.",
+    "jobAd": {
+      "title": "Machine Learning Scientist, AI for drug discovery",
+      "employer": "Health deeptech start-up designing drug candidates computationally",
+      "context": "The AI team builds models that help chemists choose which molecules to synthesise. The role splits its time between methodological research and applying models to projects.",
+      "missions": [
+        "Design, train and evaluate machine learning models on molecular and experimental data.",
+        "Explore new approaches such as deep learning, graph neural networks or generative models.",
+        "Build clean datasets and reliable evaluation protocols.",
+        "Work with chemists and biologists to turn predictions into project decisions.",
+        "Make models available to internal users in an easy-to-use form.",
+        "Follow the scientific literature and share useful advances with the team."
+      ],
+      "profile": [
+        "A PhD in machine learning, computer science, mathematics, physics or a related field is required for research-oriented roles and valued for more applied ones.",
+        "Hands-on experience designing and training models is expected, beyond using existing tools.",
+        "Excellent command of Python and deep learning libraries such as PyTorch.",
+        "Publications at recognised conferences or in journals are an asset.",
+        "Familiarity with chemistry or biology data is a plus.",
+        "Fluent English, the team's working language."
+      ],
+      "conditions": [
+        "Permanent full-time contract in Paris.",
+        "Hybrid set-up, with part of the time remote.",
+        "Fixed salary advertised at €70,000 to €100,000 gross per year depending on experience (AI Research Scientist ad, Collective.work, consulted December 2026)."
+      ]
+    }
   }
 }

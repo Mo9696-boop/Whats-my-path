@@ -1,7 +1,8 @@
 import type { Career, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
 import countries from '../../../content/countries.json';
-// Sector labels are static (8 rows) and only translated, so they ship with the code like countries.
+// Sector labels are static and only translated, so they ship with the code like countries: the 14 current
+// sectors, then the 8 sectors of the first catalogue, kept for unpublished careers and saved results.
 import sectorsSeed from '../../../content/seed/sectors.json';
 import { error, guarded, json, parseLang } from '../http';
 import { loadContentCached } from '../memo';
@@ -14,7 +15,16 @@ const ID_SHAPE = /^[A-Za-z0-9_-]{1,64}$/;
 
 /** Merged careers: the old id stays resolvable (it is unpublished in the catalogue). */
 export const CAREER_ALIASES: Record<string, string> = {
-  'life-sciences-strategy-consultant': 'management-consultant-life-sciences',
+  'chief-scientific-officer-cso': 'r-d-department-director',
+  'clinical-trial-scientist': 'clinical-development-manager',
+  'epidemiologist': 'pharmacoepidemiology-rwe-lead',
+  'grant-writer-research-development-officer': 'innovation-funding-consultant',
+  'innovation-cluster-project-manager': 'innovation-manager',
+  'medical-advisor': 'medical-affairs-director',
+  'research-director': 'r-d-department-director',
+  'research-manager': 'r-d-department-director',
+  'science-writer': 'medical-writer',
+  'venture-capital-analyst': 'venture-associate',
 };
 
 function paramId(params: Params, key: string): string | null {
@@ -29,6 +39,7 @@ const careerView = (c: Career, lang: Lang) => ({
   goals: c.goals,
   fields: c.fields ?? ['any'],
   min_stage: c.min_stage,
+  max_stage: c.max_stage ?? 4,
   title: t(c.title, lang),
   description: t(c.description, lang),
 });

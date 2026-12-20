@@ -27,7 +27,6 @@ const PROFILE_IDS = [
 
 const readJson = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T;
 // careers.json starts with the 50 careers of the legacy engine; later additions come after them.
-const LEGACY_CAREER_COUNT = 50;
 const answerSets = readJson<AnswerSet[]>('tests/fixtures/answer-sets.json');
 
 describe('legacy harness', () => {
@@ -40,23 +39,20 @@ describe('legacy harness', () => {
   });
 
   it('exposes the legacy content arrays', () => {
-    // The legacy in-browser fallback keeps the original 50 careers; careers.json has grown to 81 (80 published)
-    // (the 31 additions are appended after the original 50, checked in the next test).
+    // The legacy in-browser fallback keeps its original careers minus the academic ones; careers.json now holds
+    // the 248 careers of the 2026-12-20 catalogue, then the retired careers (unpublished, kept so old ids resolve).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
   });
 
-  it('the first 50 careers keep the ids and order of the legacy JOBS list', () => {
-    // Phase 1 deliberately corrected some of the original 50 (academic careers matched to the French
-    // system, the duplicate strategy consultant merged), so only ids, sectors and order are pinned:
-    // order matters because ties fall back to catalogue order.
-    type C = { id: string; sector: string };
-    const careers = readJson<C[]>('content/seed/careers.json').slice(0, LEGACY_CAREER_COUNT);
-    type Job = { t: string; s: string };
+  it('every legacy JOBS career still has an entry in careers.json, published or retired', () => {
+    // the 2026-12-20 catalogue replaced the original list: old ids stay in careers.json so saved results resolve
+    const ids = new Set(readJson<{ id: string }[]>('content/seed/careers.json').map((c) => c.id));
+    type Job = { t: string };
     const jobs = JSON.parse(legacy.run('null', 'JSON.stringify(JOBS)') as string) as Job[];
     const slug = (s: string) =>
       s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-    expect(careers.map((c) => [c.id, c.sector])).toEqual(jobs.map((j) => [slug(j.t), j.s]));
+    for (const j of jobs) expect(ids.has(slug(j.t)), j.t).toBe(true);
   });
 
   it('picks one of the 8 profile types for every answer set', () => {
@@ -102,10 +98,11 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has 81 careers (80 published) with unique slug ids', () => {
-    const careers = readJson<{ id: string; title: { en: string } }[]>('content/seed/careers.json');
-    expect(careers).toHaveLength(81);
-    expect(new Set(careers.map((c) => c.id)).size).toBe(81);
+  it('careers.json has the 248 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
+    const careers = readJson<{ id: string; published: boolean }[]>('content/seed/careers.json');
+    expect(careers.filter((c) => c.published)).toHaveLength(248);
+    expect(careers.slice(0, 248).every((c) => c.published)).toBe(true);
+    expect(new Set(careers.map((c) => c.id)).size).toBe(careers.length);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
 
@@ -120,7 +117,8 @@ describe('extracted content', () => {
   it('seed files have the expected sizes', () => {
     expect(readJson<unknown[]>('content/seed/categories.json')).toHaveLength(9);
     expect(readJson<unknown[]>('content/seed/profile_types.json')).toHaveLength(8);
-    expect(readJson<unknown[]>('content/seed/sectors.json')).toHaveLength(8);
+    // 14 sectors of the 2026-12-20 catalogue, then the 8 first sectors kept for retired careers
+    expect(readJson<unknown[]>('content/seed/sectors.json')).toHaveLength(22);
     const quiz = readJson<{ questions: { id: string }[] }>('content/seed/quiz-diagnostic.json');
     expect(quiz.questions.map((q) => q.id)).toEqual([
       'location', 'edu', 'timeline', 'field', 'satisfaction', 'goals', 'cats', 'values', 'workstyle', 'risk',

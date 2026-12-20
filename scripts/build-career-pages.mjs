@@ -1,7 +1,7 @@
 // Builds the static career pages from content/careers/<id>.json and content/seed/careers.json.
 // Writes public/metiers/<slug>.html, public/metiers/index.html, public/metiers/pages.json and public/sitemap.xml.
 // Usage: node scripts/build-career-pages.mjs   (no dependency beyond Node)
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, unlinkSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -22,8 +22,9 @@ const pages = readdirSync(contentDir)
   .filter((f) => f.endsWith('.json') && f !== 'career.schema.json')
   .map((f) => JSON.parse(readFileSync(join(contentDir, f), 'utf8')))
   .filter((p) => {
-    if (!byId.has(p.id)) throw new Error(`${p.id}: no published career with this id`);
-    return true;
+    // only published careers get a page; a content file left for an unpublished career is skipped
+    if (!byId.has(p.id)) console.warn(`skipped ${p.id}: not a published career`);
+    return byId.has(p.id);
   });
 const pageById = new Map(pages.map((p) => [p.id, p]));
 
@@ -39,6 +40,8 @@ const monthYear = (iso, l) => {
   return `${MONTHS[l][m - 1]} ${y}`;
 };
 const sectorName = (id, l) => sectors.get(id)?.label?.[l] ?? id;
+/** Lowercase, without accents: what the /metiers search box compares. */
+const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const fieldsText = (c, l) => {
   const f = c.fields ?? ['any'];
   if (f.includes('any')) return l === 'fr' ? 'toutes les disciplines' : 'all fields';
@@ -103,6 +106,17 @@ strong{color:var(--ink);font-weight:700}
 .soon{font-size:13px;font-weight:600;color:var(--ink2)}
 .sources li{font-size:14.5px;overflow-wrap:anywhere}
 .updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
 .cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
 .cta:hover{background:#06603C}
 section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
@@ -200,6 +214,15 @@ const L = {
     notForYou: "Ce n'est pas pour vous si…",
     thisWeek: 'Cette semaine',
     jobs: 'Voir des offres',
+    adOpen: 'Voir une fiche de poste type',
+    adNote: `Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en {month}. Elle ne reproduit aucune offre et ne cite aucun employeur.`,
+    adEmployer: "Type d'employeur",
+    adContext: 'Contexte',
+    adMissions: 'Missions',
+    adProfile: 'Profil recherché',
+    adConditions: 'Conditions',
+    adSources: 'Offres consultées',
+    adConsulted: 'consultée le',
     jobsHint: `Recherches préremplies avec «${NB}{q}${NB}». Elles s'ouvrent dans un nouvel onglet.`,
     abgHint: "ABG (tapez l'intitulé dans la recherche)",
     related: 'Métiers proches',
@@ -226,6 +249,15 @@ const L = {
     notForYou: 'Not for you if…',
     thisWeek: 'This week',
     jobs: 'See job offers',
+    adOpen: 'See a typical job ad',
+    adNote: 'A typical job ad, written from several real ads consulted in {month}. It copies no ad and names no employer.',
+    adEmployer: 'Type of employer',
+    adContext: 'Context',
+    adMissions: 'Responsibilities',
+    adProfile: 'What they look for',
+    adConditions: 'Conditions',
+    adSources: 'Ads consulted',
+    adConsulted: 'consulted on',
     jobsHint: 'Searches prefilled with "{q}". They open in a new tab.',
     abgHint: 'ABG (type the job title in the search)',
     related: 'Related careers',
@@ -249,6 +281,39 @@ function relatedHTML(p, l) {
       return rp ? `<li><a href="/metiers/${rp.slug}">${t}</a></li>` : `<li>${t} <span class="soon">(${L[l].soon})</span></li>`;
     })
     .join('\n');
+}
+
+const dayMonthYear = (iso, l) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return l === 'fr' ? `${d === 1 ? '1er' : d} ${MONTHS.fr[m - 1]} ${y}` : `${d} ${MONTHS.en[m - 1]} ${y}`;
+};
+
+/** « Voir une fiche de poste type »: a collapsed, paraphrased typical ad with the real ads it comes from. */
+function jobAdHTML(p, x, l) {
+  const T = L[l];
+  const a = x.jobAd;
+  const ul = (items) => `<ul>\n${items.map((s) => `<li>${esc(s)}</li>`).join('\n')}\n</ul>`;
+  const latest = p.jobAdSources.map((s) => s.consulted).sort().at(-1);
+  return `<details class="ad">
+<summary>${T.adOpen}</summary>
+<div class="ad-body">
+<p class="ad-note">${esc(T.adNote.replace('{month}', monthYear(latest, l)))}</p>
+<h3 class="ad-title">${esc(a.title)}</h3>
+<p><strong>${T.adEmployer}${l === 'fr' ? NB : ''}:</strong> ${esc(a.employer)}</p>
+<h3>${T.adContext}</h3>
+<p>${esc(a.context)}</p>
+<h3>${T.adMissions}</h3>
+${ul(a.missions)}
+<h3>${T.adProfile}</h3>
+${ul(a.profile)}
+<h3>${T.adConditions}</h3>
+${ul(a.conditions)}
+<h3>${T.adSources}</h3>
+<ul class="ad-src">
+${p.jobAdSources.map((s) => `<li>${esc(s.name)}, ${T.adConsulted} ${dayMonthYear(s.consulted, l)}. <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https:\/\//, '').split('/')[0])}</a></li>`).join('\n')}
+</ul>
+</div>
+</details>`;
 }
 
 function section(p, c, l) {
@@ -305,6 +370,8 @@ ${ul(x.notForYou)}
 
 <h2>${T.thisWeek}</h2>
 <div class="week"><p>${esc(x.thisWeek)}</p></div>
+
+${jobAdHTML(p, x, l)}
 
 <h2>${T.jobs}</h2>
 <p class="hint">${esc(T.jobsHint.replace('{q}', p.search))}</p>
@@ -385,7 +452,8 @@ function indexPage() {
       const cmp = p
         ? `<label class="cmp"><input type="checkbox" value="${c.id}" aria-describedby="t-${c.id}"> ${both('Comparer', 'Compare')}</label>`
         : '';
-      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}">
+      const words = [c.title.fr, c.title.en, c.description.fr, c.description.en, ...(p ? p.titles : [])].join(' ');
+      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}" data-q="${esc(fold(words))}">
 <h3 id="t-${c.id}">${title}</h3>
 <p class="card-m">${both(sectorName(c.sector, 'fr'), sectorName(c.sector, 'en'))}</p>
 <p class="card-d">${both(c.description.fr, c.description.en)}</p>
@@ -416,6 +484,7 @@ ${cmp}
 html:not(.js) [data-l="en"]::before{content:' / '}
 .filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
 .filters label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
+.filters input{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:260px;max-width:100%}
 .filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
 .count{font-size:14.5px;margin:.25rem 0 1rem}
 .cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
@@ -449,9 +518,10 @@ html:not(.js) [data-l="en"]::before{content:' / '}
   function picked(){var r=[],bs=document.querySelectorAll('.cmp input:checked');for(var i=0;i<bs.length;i++)r.push(bs[i].value);return r;}
   function filter(){
     var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,n=0;
+    var q=document.getElementById('f-q').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/\s+/).filter(Boolean);
     var cs=document.querySelectorAll('.card');
-    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' ');
-      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0);c.hidden=!ok;if(ok)n++;}
+    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' '),t=c.getAttribute('data-q');
+      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&q.every(function(w){return t.indexOf(w)>=0;});c.hidden=!ok;if(ok)n++;}
     document.getElementById('count').textContent=n===1?LBL[cur].one:LBL[cur].count.replace('{n}',n);
   }
   function bar(){
@@ -477,8 +547,10 @@ html:not(.js) [data-l="en"]::before{content:' / '}
   }
   function onLang(l){cur=l;
     var os=document.querySelectorAll('option[data-fr]');for(var i=0;i<os.length;i++)os[i].textContent=os[i].getAttribute('data-'+l);
+    var qi=document.getElementById('f-q');if(qi)qi.placeholder=qi.getAttribute('data-ph-'+l);
     if(document.getElementById('count'))filter();if(document.getElementById('cmp-state'))bar();}
   document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field')filter();else if(t.closest&&t.closest('.cmp'))bar();});
+  document.addEventListener('input',function(e){if(e.target.id==='f-q')filter();});
   document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     if(t.id==='cmp-go'){render();var o=document.getElementById('cmp-out');o.scrollIntoView({behavior:'smooth',block:'start'});o.focus({preventScroll:true});}
     if(t.id==='cmp-close'){document.getElementById('cmp-out').hidden=true;open=false;}
@@ -488,7 +560,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 
   return `${head({
     title: titles.fr,
-    description: `Les ${n} métiers ouverts aux docteurs du catalogue de L'Après-Thèse, à filtrer par secteur et par discipline, avec des fiches détaillées : accès après la thèse, salaire sourcé, offres.`,
+    description: `Les ${n} métiers hors du monde académique du catalogue de L'Après-Thèse, à filtrer par secteur, par discipline ou par mot-clé, avec des fiches détaillées${NB}: accès après la thèse, salaire sourcé, offres.`,
     canonical: `${SITE}/metiers/`,
     type: 'website',
     extraCss,
@@ -499,11 +571,12 @@ ${topBar()}
 
 <h1>${both('Les métiers après une thèse', 'Careers after a PhD')}</h1>
 <p class="lead">${both(
-    `Les ${n} métiers du catalogue du diagnostic. ${k} ont déjà une fiche détaillée (accès après une thèse, salaire sourcé, offres, pièges) ; les autres arrivent.`.replace(' ;', `${NB};`),
-    `The ${n} careers in the assessment catalogue. ${k} already have a detailed page (how a PhD gets in, sourced salary, job offers, pitfalls); the others are coming.`,
+    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. ${k} ont déjà une fiche détaillée (accès après une thèse, salaire sourcé, fiche de poste type, offres, pièges)${NB}; les autres arrivent.`,
+    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. ${k} already have a detailed page (how a PhD gets in, sourced salary, typical job ad, job offers, pitfalls); the others are coming.`,
   )}</p>
 
 <div class="filters" role="search">
+  <label for="f-q">${both('Rechercher', 'Search')}<input type="search" id="f-q" autocomplete="off" data-ph-fr="Un intitulé, un mot-clé…" data-ph-en="A job title, a keyword…" placeholder="Un intitulé, un mot-clé…"></label>
   <label for="f-sector">${both('Secteur', 'Sector')}<select id="f-sector"><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option>${sectorOpts}</select></label>
   <label for="f-field">${both('Discipline', 'Field')}<select id="f-field"><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option>${fieldOptsHTML}</select></label>
 </div>
@@ -557,6 +630,9 @@ ${urls.map(([loc, mod]) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${mod}<
 // ── write ───────────────────────────────────────────
 const outDir = join(ROOT, 'public/metiers');
 mkdirSync(outDir, { recursive: true });
+// pages of careers that left the catalogue (or lost their content file) are removed
+const keep = new Set(['index.html', ...pages.map((p) => `${p.slug}.html`)]);
+for (const f of readdirSync(outDir)) if (f.endsWith('.html') && !keep.has(f)) unlinkSync(join(outDir, f));
 const slugs = new Set();
 for (const p of pages) {
   if (slugs.has(p.slug)) throw new Error(`duplicate slug ${p.slug}`);

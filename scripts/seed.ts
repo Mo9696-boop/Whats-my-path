@@ -64,6 +64,7 @@ async function main() {
       goals: j.goals,
       fields: j.fields ?? ['any'],
       min_stage: j.min_stage,
+      max_stage: j.max_stage ?? 4,
       title: j.title,
       description: j.description,
       published: j.published,

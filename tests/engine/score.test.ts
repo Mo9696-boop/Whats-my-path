@@ -5,7 +5,10 @@ import {
   FIELD_PENALTY,
   LEVEL_GOOD_MIN,
   LEVEL_TOP_MIN,
+  OVERQUALIFIED_PENALTY,
+  TOP_SECTOR_CAP,
   careerLevel,
+  diversifyTop,
   fieldTerm,
   scoreCareers,
 } from '../../src/engine/score';
@@ -120,10 +123,10 @@ describe('ordering', () => {
   });
 
   it('then by value bonus', () => {
-    // 3 of 4 categories (51.96) and 2 of 2 categories plus the teaching bonus (48.99 + 3) both round to 52
-    const a = { ...base, cats: ['data', 'design', 'synthesis'], values: ['teaching'] };
-    const noBonus = career({ sector: 'Industry', categories: ['data', 'design', 'synthesis', 'ops'] });
-    const bonus = career({ sector: 'Academia', categories: ['data', 'design'] });
+    // 3 of 4 categories for 4 picks (45) and 2 of 2 categories plus the teaching bonus (42.43 + 3) both round to 45
+    const a = { ...base, cats: ['data', 'design', 'synthesis', 'communication'], values: ['teaching'] };
+    const noBonus = career({ sector: 'pharma-rd', categories: ['data', 'design', 'synthesis', 'ops'] });
+    const bonus = career({ sector: 'commercial-science', categories: ['data', 'communication'] });
     const got = scoreCareers(a, [noBonus, bonus]);
     expect(got[0].score).toBe(got[1].score);
     expect(got.map((c) => c.id)).toEqual([bonus.id, noBonus.id]);
@@ -173,5 +176,44 @@ describe('levels', () => {
     }
     // set-09 (a single category and the "phd" goal, which no career carries) is the only weak profile
     expect(typical).toBeGreaterThanOrEqual(sets.length - 1);
+  });
+});
+
+describe('overqualification (max_stage)', () => {
+  it('takes points from a technician role for each education rank above its max_stage', () => {
+    const tech = career({ max_stage: 1 });
+    const open = career({});
+    const ms = scoreCareers({ ...base, edu: 'mg' }, [tech, open]);
+    expect(ms[0].score).toBe(ms[1].score);
+    const pg = scoreCareers({ ...base, edu: 'pg' }, [tech, open]);
+    const by = Object.fromEntries(pg.map((c) => [c.id, c.score]));
+    expect(by[open.id] - by[tech.id]).toBe(2 * OVERQUALIFIED_PENALTY);
+  });
+
+  it('keeps technician roles out of the top 5 of the sample PhD profiles', () => {
+    const maxOf = new Map(content.careers.map((c) => [c.id, c.max_stage ?? 4]));
+    for (const field of ['life_sci', 'chemistry', 'cs_data', 'physics']) {
+      const a: Answers = { ...base, field, cats: ['bench', 'data', 'design'], goals: ['rd', 'industry'] };
+      const top = scoreCareers(a, content.careers).slice(0, 5);
+      for (const c of top) expect(maxOf.get(c.id), `${field} ${c.id}`).toBeGreaterThanOrEqual(3);
+    }
+  });
+});
+
+describe('top 5 diversity', () => {
+  it(`keeps at most ${TOP_SECTOR_CAP} careers of one sector in the top 5, the rest just after`, () => {
+    const items = ['a1', 'a2', 'a3', 'b1', 'a4', 'c1', 'd1', 'a5'].map((id) => ({ id }));
+    const got = diversifyTop(items, (id) => id[0]).map((x) => x.id);
+    expect(got).toEqual(['a1', 'a2', 'b1', 'c1', 'd1', 'a3', 'a4', 'a5']);
+  });
+
+  it('applies to the real catalogue for every fixture profile', () => {
+    const sectorOf = new Map(content.careers.map((c) => [c.id, c.sector]));
+    for (const s of sets) {
+      const top = scoreCareers(capped(s), content.careers).slice(0, 5);
+      const count = new Map<string, number>();
+      for (const c of top) count.set(sectorOf.get(c.id)!, (count.get(sectorOf.get(c.id)!) ?? 0) + 1);
+      for (const [sec, n] of count) expect(n, `${s.id} ${sec}`).toBeLessThanOrEqual(TOP_SECTOR_CAP);
+    }
   });
 });

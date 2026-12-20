@@ -25,6 +25,8 @@ export interface Career {
   /** Research fields (field option ids) the career is open to, or ["any"]. Missing means ["any"]. */
   fields?: string[];
   min_stage: number;
+  /** Highest education rank (0-4) for which the career is a sensible target; above it the profile is overqualified. Missing means 4. */
+  max_stage?: number;
   title: I18n;
   description: I18n;
   published: boolean;

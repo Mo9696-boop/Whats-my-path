@@ -2,10 +2,10 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://apres-these.pages.dev/schema/career.schema.json",
   "title": "Career page content (L'Après-Thèse)",
-  "description": "One file per career in content/careers/<id>.json. Title, sector, fields and short description come from content/seed/careers.json. Figures (digits) are only allowed in salary.items[].text, each item pointing to a source with name, year and https URL. French strings follow French typography (U+00A0 before ; : ! ? and inside « »), no point médian, no « nous ».",
+  "description": "One file per career in content/careers/<id>.json. Title, sector, fields and short description come from content/seed/careers.json. Figures (digits) are only allowed in salary.items[].text, each item pointing to a source with name, year and https URL, and in jobAd.conditions, where a salary is quoted only as stated in a real ad, named in the same item. French strings follow French typography (U+00A0 before ; : ! ? and inside « »), no point médian, no « nous ».",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "slug", "updated", "titles", "search", "research", "related", "sources", "fr", "en"],
+  "required": ["id", "slug", "updated", "titles", "search", "research", "related", "sources", "jobAdSources", "fr", "en"],
   "properties": {
     "$schema": { "type": "string" },
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Career id in content/seed/careers.json; the file name is <id>.json." },
@@ -28,6 +28,22 @@
         }
       }
     },
+    "jobAdSources": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "description": "The real job ads (or the search page) read to compose the typical job ad, with the date consulted.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "consulted"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "url": { "type": "string", "pattern": "^https://" },
+          "consulted": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        }
+      }
+    },
     "fr": { "$ref": "#/$defs/lang" },
     "en": { "$ref": "#/$defs/lang" }
   },
@@ -37,7 +53,7 @@
     "lang": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["summary", "week", "skills", "routes", "salary", "employers", "edge", "pitfalls", "notForYou", "thisWeek"],
+      "required": ["summary", "week", "skills", "routes", "salary", "employers", "edge", "pitfalls", "notForYou", "thisWeek", "jobAd"],
       "properties": {
         "summary": { "$ref": "#/$defs/text", "description": "En bref: 2-3 sentences." },
         "week": { "$ref": "#/$defs/list", "minItems": 4, "maxItems": 6 },
@@ -74,7 +90,21 @@
         "edge": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 4 },
         "pitfalls": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 4 },
         "notForYou": { "$ref": "#/$defs/list", "minItems": 2, "maxItems": 3 },
-        "thisWeek": { "$ref": "#/$defs/text" }
+        "thisWeek": { "$ref": "#/$defs/text" },
+        "jobAd": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "A typical job ad paraphrased from several real ads (jobAdSources), without any company name.",
+          "required": ["title", "employer", "context", "missions", "profile", "conditions"],
+          "properties": {
+            "title": { "$ref": "#/$defs/text" },
+            "employer": { "$ref": "#/$defs/text", "description": "Type of employer, never a name." },
+            "context": { "$ref": "#/$defs/text" },
+            "missions": { "$ref": "#/$defs/list", "minItems": 5, "maxItems": 7 },
+            "profile": { "$ref": "#/$defs/list", "minItems": 4, "maxItems": 6 },
+            "conditions": { "$ref": "#/$defs/list", "minItems": 1, "maxItems": 4 }
+          }
+        }
       }
     }
   }

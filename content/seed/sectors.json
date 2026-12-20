@@ -1,5 +1,173 @@
 [
   {
+    "id": "pharma-rd",
+    "label": {
+      "en": "Pharma & Biotech R&D",
+      "fr": "R&D pharma et biotech"
+    },
+    "colors": {
+      "bg": "#1D9E75",
+      "light": "#E1F5EE",
+      "text": "#085041"
+    }
+  },
+  {
+    "id": "clinical",
+    "label": {
+      "en": "Clinical Research, Medical Affairs & Vigilance",
+      "fr": "Recherche clinique, affaires médicales et vigilance"
+    },
+    "colors": {
+      "bg": "#7F77DD",
+      "light": "#EEEDFE",
+      "text": "#3C3489"
+    }
+  },
+  {
+    "id": "bioproduction",
+    "label": {
+      "en": "Bioproduction, Pharma Manufacturing & Industrial Operations",
+      "fr": "Bioproduction, production pharmaceutique et opérations industrielles"
+    },
+    "colors": {
+      "bg": "#378ADD",
+      "light": "#E6F1FB",
+      "text": "#0C447C"
+    }
+  },
+  {
+    "id": "quality-regulatory",
+    "label": {
+      "en": "Quality, Regulatory Affairs, Legal & Market Access",
+      "fr": "Qualité, affaires réglementaires, juridique et accès au marché"
+    },
+    "colors": {
+      "bg": "#888780",
+      "light": "#F1EFE8",
+      "text": "#2C2C2A"
+    }
+  },
+  {
+    "id": "diagnostics-cosmetics-agrifood",
+    "label": {
+      "en": "Diagnostics, Cosmetics, Fragrance & Agri-Food",
+      "fr": "Diagnostic, cosmétique, parfumerie et agroalimentaire"
+    },
+    "colors": {
+      "bg": "#D4537E",
+      "light": "#FBEAF0",
+      "text": "#4B1528"
+    }
+  },
+  {
+    "id": "data-ai",
+    "label": {
+      "en": "Bioinformatics, Biostatistics, TechBio & Data Science",
+      "fr": "Bio-informatique, biostatistique, techbio et science des données"
+    },
+    "colors": {
+      "bg": "#534AB7",
+      "light": "#EEEDFE",
+      "text": "#26215C"
+    }
+  },
+  {
+    "id": "software-it",
+    "label": {
+      "en": "Software, Cloud, Cybersecurity & Industrial IT",
+      "fr": "Logiciel, cloud, cybersécurité et informatique industrielle"
+    },
+    "colors": {
+      "bg": "#0F6E8C",
+      "light": "#E3F2F7",
+      "text": "#073A4A"
+    }
+  },
+  {
+    "id": "medtech-electronics",
+    "label": {
+      "en": "MedTech, Electronics, Photonics, Semiconductors & Instrumentation",
+      "fr": "Dispositifs médicaux, électronique, photonique, semi-conducteurs et instrumentation"
+    },
+    "colors": {
+      "bg": "#C2410C",
+      "light": "#FDEDE3",
+      "text": "#5A1E06"
+    }
+  },
+  {
+    "id": "mechanical-aerospace",
+    "label": {
+      "en": "Mechanical, Aerospace, Defence, Automotive & Heavy Engineering",
+      "fr": "Mécanique, aéronautique, défense, automobile et industrie lourde"
+    },
+    "colors": {
+      "bg": "#4B5563",
+      "light": "#EEF0F3",
+      "text": "#1F2937"
+    }
+  },
+  {
+    "id": "chemistry-materials",
+    "label": {
+      "en": "Chemistry, Chemical Engineering & Materials",
+      "fr": "Chimie, génie chimique et matériaux"
+    },
+    "colors": {
+      "bg": "#BA7517",
+      "light": "#FAEEDA",
+      "text": "#633806"
+    }
+  },
+  {
+    "id": "energy-environment",
+    "label": {
+      "en": "Energy, Nuclear, Decarbonisation & Environment",
+      "fr": "Énergie, nucléaire, décarbonation et environnement"
+    },
+    "colors": {
+      "bg": "#639922",
+      "light": "#EAF3DE",
+      "text": "#173404"
+    }
+  },
+  {
+    "id": "geosciences",
+    "label": {
+      "en": "Geosciences, Oceanography & Earth Sciences",
+      "fr": "Géosciences, océanographie et sciences de la Terre"
+    },
+    "colors": {
+      "bg": "#8B6B3E",
+      "light": "#F5EEE3",
+      "text": "#3D2C14"
+    }
+  },
+  {
+    "id": "innovation-ip-funding",
+    "label": {
+      "en": "Tech Transfer, Intellectual Property, Funding & Venture Capital",
+      "fr": "Transfert de technologie, propriété intellectuelle, financement et capital-risque"
+    },
+    "colors": {
+      "bg": "#D85A30",
+      "light": "#FAECE7",
+      "text": "#4A1B0C"
+    }
+  },
+  {
+    "id": "commercial-science",
+    "label": {
+      "en": "Technical Sales, Field Support & Scientific Business",
+      "fr": "Vente technique, support terrain et commerce scientifique"
+    },
+    "colors": {
+      "bg": "#0E7C66",
+      "light": "#E0F4EF",
+      "text": "#053B30"
+    }
+  },
+  {
     "id": "Academia",
     "label": {
       "en": "Academia",

@@ -62,7 +62,7 @@ export const AI_CLAIM_TTL_MS = 2 * 60_000;
 
 const SUBMISSION_COLS =
   'id,public_token,delete_token,quiz_id,quiz_version,answers,free_text,profile_type,career_scores,result_snapshot,analysis_source,analysis,ai_started_at,lang,created_at';
-const CAREER_COLS = 'id,sector,categories,goals,fields,min_stage,title,description,published';
+const CAREER_COLS = 'id,sector,categories,goals,fields,min_stage,max_stage,title,description,published';
 
 /** Postgres SQLSTATE codes surfaced on DbError.code by both implementations. */
 export const FK_VIOLATION = '23503';

@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "competitive-intelligence-analyst",
   "slug": "analyste-veille-concurrentielle",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "titles": [
     "Chargé de veille",
     "Analyste veille concurrentielle",
@@ -13,15 +13,37 @@
   "search": "veille concurrentielle",
   "research": false,
   "related": [
+    "market-access-manager",
     "business-development-manager-life-sciences",
-    "management-consultant-life-sciences",
-    "market-access-manager"
+    "innovation-manager"
   ],
   "sources": [
     {
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
       "year": 2025,
       "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Competitive Intelligence Analyst, groupe international luxe et beauté, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/competitive-intelligence-analyst-hf-92/ref/jn-122026-7158840",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Business Intelligence Analyst (veille marché et concurrence), biotech industrielle, page carrière WeRecruit (poste pourvu)",
+      "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/business-intelligence-analyst6b47f3",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Offre Threat Intelligence Analyst OSINT, éditeur IA défense, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/sahar/jobs/threat-intelligence-analyst-osint-cti_paris",
+      "consulted": "2026-12-20"
+    },
+    {
+      "name": "Page de résultats France Travail « chargé de veille » (extraits de plusieurs offres, pas d'annonce individuelle)",
+      "url": "https://candidat.francetravail.fr/offres/recherche?motsCles=charg%C3%A9+de+veille",
+      "consulted": "2026-12-20"
     }
   ],
   "fr": {
@@ -92,7 +114,35 @@
       "Vous voulez produire vos propres données plutôt que lire et analyser celles des autres.",
       "Vous n'aimez pas les délais courts et les questions qui changent d'un jour à l'autre."
     ],
-    "thisWeek": "Choisissez une entreprise de votre domaine et rédigez une note d'une page sur un de ses concurrents, avec trois conclusions en tête et les sources en bas."
+    "thisWeek": "Choisissez une entreprise de votre domaine et rédigez une note d'une page sur un de ses concurrents, avec trois conclusions en tête et les sources en bas.",
+    "jobAd": {
+      "title": "Chargé de veille concurrentielle et stratégique (Competitive Intelligence Analyst)",
+      "employer": "Grand groupe industriel ou de santé, au sein de la direction marketing et stratégie",
+      "context": "La direction marketing veut mieux anticiper les mouvements de ses concurrents et l'évolution de ses marchés. Le poste structure la veille et en tire des recommandations pour les équipes commerciales et la direction.",
+      "missions": [
+        "Définir les besoins de veille avec les équipes marketing, commerciales et de direction.",
+        "Suivre les concurrents, leurs lancements, leurs partenariats et leur position sur le marché.",
+        "Collecter et recouper des informations issues de sources ouvertes, de bases de données et des réseaux sociaux.",
+        "Construire et tenir à jour des tableaux de bord sur les marchés et les tendances.",
+        "Rédiger des notes de synthèse, des études ponctuelles et des présentations pour les décideurs.",
+        "Croiser les données de veille, les ventes et les signaux faibles pour formuler des recommandations.",
+        "Gérer la relation avec les prestataires et les outils de veille."
+      ],
+      "profile": [
+        "Un master d'école de commerce, de marketing, d'économie ou d'intelligence économique est le plus souvent demandé.",
+        "Le doctorat n'est mentionné dans aucune des offres lues, mais une culture scientifique solide est un atout sur les marchés de la santé et des technologies.",
+        "Une première expérience en veille, en études de marché ou en analyse concurrentielle, voire plusieurs années pour les postes plus confirmés.",
+        "Bonne maîtrise d'Excel et d'un outil de visualisation comme Power BI.",
+        "Qualités rédactionnelles et capacité à traduire des données complexes en messages clairs.",
+        "Anglais courant."
+      ],
+      "conditions": [
+        "CDI ou mission de longue durée selon les offres, en Île-de-France.",
+        "Salaire annoncé de 41 000 à 44 000 € brut annuels pour un profil junior (offre Competitive Intelligence Analyst, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 47 000 à 52 000 € brut annuels pour un analyste en renseignement en sources ouvertes (offre Threat Intelligence Analyst, Welcome to the Jungle, consultée en décembre 2026).",
+        "Télétravail rarement précisé dans les offres consultées."
+      ]
+    }
   },
   "en": {
     "summary": "A competitive intelligence analyst watches what competitors, science and the market are doing, then sums it up to help a company decide: start a project, stop it, buy a technology. It is a synthesis job, close to a literature review, but serving a decision.",
@@ -162,6 +212,34 @@
       "You want to produce your own data rather than read and analyse other people's.",
       "You dislike short deadlines and questions that change from one day to the next."
     ],
-    "thisWeek": "Pick a company in your field and write a one-page note on one of its competitors, with three conclusions at the top and the sources at the bottom."
+    "thisWeek": "Pick a company in your field and write a one-page note on one of its competitors, with three conclusions at the top and the sources at the bottom.",
+    "jobAd": {
+      "title": "Competitive and Strategic Intelligence Analyst",
+      "employer": "Large industrial or healthcare group, within the marketing and strategy department",
+      "context": "The marketing department wants to anticipate competitors' moves and market shifts more effectively. The role organises the intelligence work and turns it into recommendations for sales teams and senior management.",
+      "missions": [
+        "Define intelligence needs with the marketing, sales and leadership teams.",
+        "Track competitors, their launches, their partnerships and their market position.",
+        "Gather and cross-check information from open sources, databases and social media.",
+        "Build and maintain dashboards on markets and trends.",
+        "Write briefing notes, ad hoc studies and presentations for decision-makers.",
+        "Combine intelligence data, sales figures and weak signals to make recommendations.",
+        "Manage relationships with intelligence providers and tools."
+      ],
+      "profile": [
+        "A master's degree in business, marketing, economics or competitive intelligence is usually required.",
+        "None of the ads read mentions a PhD, but a solid scientific background is an asset in health and technology markets.",
+        "Some first experience in intelligence, market research or competitive analysis, or several years for more senior roles.",
+        "Good command of Excel and a visualisation tool such as Power BI.",
+        "Strong writing skills and the ability to turn complex data into clear messages.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract or long fixed-term assignment depending on the ad, in the Paris region.",
+        "Salary advertised at €41,000 to €44,000 gross per year for a junior profile (Competitive Intelligence Analyst ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €47,000 to €52,000 gross per year for an open-source intelligence analyst (Threat Intelligence Analyst ad, Welcome to the Jungle, consulted December 2026).",
+        "Remote work is rarely specified in the ads consulted."
+      ]
+    }
   }
 }

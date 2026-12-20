@@ -9,6 +9,13 @@ const CATEGORY_POINTS = 60;
 export const FIELD_BONUS = 10;
 /** The career is specific to other fields. `other` (interdisciplinary) is never penalised. */
 export const FIELD_PENALTY = -30;
+/** Points lost per education rank above the career's max_stage (technician roles for a PhD, for instance). */
+export const OVERQUALIFIED_PENALTY = 15;
+/** At most this many careers of one sector in the top 5, so the first screen shows distinct paths. */
+export const TOP_SECTOR_CAP = 2;
+const TOP = 5;
+/** Sectors with many permanent posts in large, regulated organisations (the « stability » value). */
+const STABLE_SECTORS = new Set(['quality-regulatory', 'bioproduction', 'energy-environment']);
 /** Careers at or under this score are not shown at all. */
 const MIN_SCORE = 15;
 
@@ -43,7 +50,8 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
   const ur = EDU_RANK[a.edu] || 0;
   const hasOpen = goals.has('open');
 
-  return careers
+  const sectorOf = new Map(careers.map((j) => [j.id, j.sector]));
+  const sorted = careers
     .filter((j) => j.published)
     .map((j, order): Scored => {
       const mc = j.categories.filter((c) => cats.has(c));
@@ -54,16 +62,17 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
       const goalMatch = j.goals.some((g) => goals.has(g));
       const gs = goalMatch || hasOpen ? 25 : j.goals.includes('open') && goals.size > 0 ? 5 : 0;
       const es = ur >= j.min_stage ? 10 : Math.max(0, 10 - (j.min_stage - ur) * 5);
+      const over = Math.max(0, ur - (j.max_stage ?? 4)) * OVERQUALIFIED_PENALTY;
       let vb = 0;
-      if (values.has('intellectual') && j.sector === 'Academia') vb += 4;
-      if (values.has('financial') && (j.sector === 'Finance & VC' || j.sector === 'Consulting')) vb += 4;
-      if (values.has('teaching') && (j.categories.includes('communication') || j.sector === 'Academia')) vb += 3;
+      if (values.has('intellectual') && j.goals.includes('rd')) vb += 4;
+      if (values.has('financial') && (j.sector === 'innovation-ip-funding' || j.goals.includes('consulting'))) vb += 4;
+      if (values.has('teaching') && j.categories.includes('communication')) vb += 3;
       if (values.has('building') && j.goals.includes('startup')) vb += 4;
-      if (values.has('stability') && (j.sector === 'Academia' || j.sector === 'Operations')) vb += 2;
+      if (values.has('stability') && STABLE_SECTORS.has(j.sector)) vb += 2;
       const fs = fieldTerm(a.field, j.fields);
       return {
         id: j.id,
-        score: Math.round(ss + gs + es + vb + fs),
+        score: Math.round(ss + gs + es + vb + fs - over),
         matchedCategories: mc,
         goalMatch,
         valueBonus: vb,
@@ -77,8 +86,28 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
         Number(y.goalMatch) - Number(x.goalMatch) ||
         y.valueBonus - x.valueBonus ||
         x.order - y.order,
-    )
-    .map(({ id, score, matchedCategories }) => ({ id, score, matchedCategories }));
+    );
+  return diversifyTop(sorted, (id) => sectorOf.get(id) ?? '').map(({ id, score, matchedCategories }) => ({ id, score, matchedCategories }));
+}
+
+/**
+ * Keeps at most TOP_SECTOR_CAP careers of one sector in the top 5: a career that would exceed the cap
+ * waits just after the top 5, in its original order. Everything after the top 5 keeps the score order.
+ */
+export function diversifyTop<T extends { id: string }>(sorted: T[], sectorOf: (id: string) => string): T[] {
+  const top: T[] = [];
+  const waiting: T[] = [];
+  const count = new Map<string, number>();
+  let i = 0;
+  for (; i < sorted.length && top.length < TOP; i++) {
+    const s = sectorOf(sorted[i].id);
+    const n = count.get(s) ?? 0;
+    if (n < TOP_SECTOR_CAP) {
+      top.push(sorted[i]);
+      count.set(s, n + 1);
+    } else waiting.push(sorted[i]);
+  }
+  return [...top, ...waiting, ...sorted.slice(i)];
 }
 
 /** Level shown instead of a percentage, from the score and the rank (0-based) in the sorted list. */

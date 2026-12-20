@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { memoryDb } from '../../src/server/memory-db';
-import { content, careerById, careersList } from '../../src/server/handlers/content';
+import { CAREER_ALIASES, content, careerById, careersList } from '../../src/server/handlers/content';
 import { makeDeps } from '../../src/server/make-deps';
 import { loadCountries, loadSeedContent } from '../helpers/content';
 import type { Deps } from '../../src/server/handlers/deps';
@@ -15,13 +15,13 @@ const get = (path: string) => new Request(`http://x${path}`);
 const jbody = async (r: Response | Promise<Response>): Promise<any> => (await r).json();
 
 describe('GET /api/content/:quiz', () => {
-  it('returns the diagnostic quiz with 10 questions, 80 published careers and countries', async () => {
+  it('returns the diagnostic quiz with 10 questions, 248 published careers and countries', async () => {
     const res = await content(get('/api/content/diagnostic'), depsWith(), { quiz: 'diagnostic' });
     expect(res.status).toBe(200);
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const body = await jbody(res);
     expect(body.quiz.questions).toHaveLength(10);
-    expect(body.careers).toHaveLength(80);
+    expect(body.careers).toHaveLength(248);
     expect(body.countries).toEqual(loadCountries());
     expect(typeof body.careers[0].title).toBe('string');
     expect(typeof body.categories[0].label).toBe('string');
@@ -59,7 +59,7 @@ describe('GET /api/content/:quiz', () => {
   it('omits unpublished careers', async () => {
     const id = loadSeedContent().careers[0].id;
     const body = await jbody(content(get('/api/content/diagnostic'), depsWith(id), { quiz: 'diagnostic' }));
-    expect(body.careers).toHaveLength(79);
+    expect(body.careers).toHaveLength(247);
     expect(body.careers.some((c: { id: string }) => c.id === id)).toBe(false);
   });
 });
@@ -114,7 +114,7 @@ describe('GET /api/careers', () => {
     const res = await careersList(get('/api/careers'), depsWith(id), {});
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const list = await jbody(res);
-    expect(list).toHaveLength(79);
+    expect(list).toHaveLength(247);
     expect(Object.keys(list[0]).sort()).toEqual(['description', 'id', 'sector', 'title']);
     expect(list.some((c: { id: string }) => c.id === id)).toBe(false);
   });
@@ -132,10 +132,18 @@ describe('GET /api/careers/:id', () => {
     expect(Array.isArray(body.fields)).toBe(true);
   });
 
-  it('resolves the id of a merged career to the career it was merged into', async () => {
-    const res = await careerById(get('/api/careers/x'), depsWith(), { id: 'life-sciences-strategy-consultant' });
+  it('resolves the id of a retired career to the closest career of the catalogue', async () => {
+    const res = await careerById(get('/api/careers/x'), depsWith(), { id: 'venture-capital-analyst' });
     expect(res.status).toBe(200);
-    expect((await jbody(res)).id).toBe('management-consultant-life-sciences');
+    expect((await jbody(res)).id).toBe('venture-associate');
+  });
+
+  it('only aliases retired ids to published careers', () => {
+    const careers = loadSeedContent().careers;
+    for (const [from, to] of Object.entries(CAREER_ALIASES)) {
+      expect(careers.find((c) => c.id === from)?.published, from).toBe(false);
+      expect(careers.find((c) => c.id === to)?.published, to).toBe(true);
+    }
   });
 
   it('404s for unpublished, unknown and malformed ids', async () => {
