@@ -301,9 +301,9 @@ describe('language and copy (French by default, FR/EN switch)', () => {
 describe('results page and trust signals (phase 1, task 3)', () => {
   const html = readFileSync('public/index.html', 'utf8');
 
-  it('orders the results: profile, top 5, 3 next actions, analysis, other paths, plan, share, email, private link', () => {
+  it('orders the results: profile, top 5, 3 next actions, analysis, other paths, CV tools, plan, share, email, private link', () => {
     const src = fnSource(page, 'resultsHTML');
-    const order = ['class="profile"', 'careers-h', 'actionsHTML(an)', 'analysisTopHTML(an)', 'more-btn', 'roadmap-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
+    const order = ['class="profile"', 'careers-h', 'actionsHTML(an)', 'analysisTopHTML(an)', 'more-btn', 'tools-box', 'roadmap-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
     const at = order.map((k) => src.indexOf(k));
     for (const [i, k] of order.entries()) expect(at[i], k).toBeGreaterThan(-1);
     expect([...at].sort((a, b) => a - b)).toEqual(at);
@@ -476,14 +476,14 @@ describe('method page and visibility', () => {
     expect(methode).toMatch(/\.lang button\{[^}]*min-height:44px/);
   });
 
-  it('serves a real robots.txt and a sitemap of the home, method, privacy and career pages', () => {
+  it('serves a real robots.txt and a sitemap of the home, method, privacy, dictionary and career pages', () => {
     const robots = readFileSync('public/robots.txt', 'utf8');
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.slice(0, 4)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/']);
+    expect(locs.slice(0, 5)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/dictionnaire']);
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(4)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(5)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 

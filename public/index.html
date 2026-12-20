@@ -267,6 +267,48 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .rm-teaser .kicker{margin-bottom:8px}
 .rm-teaser h2{font-family:var(--serif);font-size:clamp(24px,4vw,30px);font-weight:560;letter-spacing:-.5px;line-height:1.15;max-width:22ch}
 .rm-teaser p{color:var(--ink2);font-size:15.5px;line-height:1.65;margin-top:10px;max-width:60ch}
+.tools{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;margin:34px 0}
+.tools h2{font-family:var(--serif);font-size:clamp(22px,3.6vw,28px);font-weight:560;letter-spacing:-.4px;line-height:1.2;margin-top:6px;max-width:26ch}
+.tools>p{color:var(--ink2);font-size:15.5px;line-height:1.65;margin-top:10px;max-width:62ch}
+.tool-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.tool-btns .btn{white-space:normal;text-align:left}
+.tool-btns .btn[aria-expanded="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+#tool-panel{margin-top:20px;padding-top:4px;border-top:1px solid var(--grid)}
+.tool-h{font-family:var(--serif);font-size:21px;font-weight:600;margin-top:14px}
+.tool-h:focus{outline:none}.tool-h:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.tool-intro{color:var(--ink2);font-size:15px;line-height:1.65;margin-top:6px;max-width:64ch}
+.sk-group{margin-top:18px}
+.sk-group h4{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route)}
+.sk-list,.dict-list,.dict-ex{list-style:none}
+.sk{padding:12px 0;border-top:1px solid var(--grid)}
+.sk-group h4+.sk-list .sk:first-child{border-top:0}
+.sk p,.dict-row p,.dict-ex p{font-size:15px;color:var(--ink2);line-height:1.6;margin-top:4px}
+.sk p.sk-n{font-size:16px;font-weight:700;color:var(--ink);margin-top:0}
+.sk p.sk-cv{color:var(--ink)}
+.sk-l{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink2);margin-right:4px}
+.tool-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tool-msg{font-size:14px;color:var(--route);font-weight:600;margin-top:10px;min-height:20px}
+.tool-txt{display:block;width:100%;min-height:220px;margin-top:8px;font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.dict-filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin-top:16px}
+.dict-filters label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700;color:var(--ink);max-width:100%}
+.dict-filters input,.dict-filters select{font:inherit;font-weight:400;font-size:15px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.dict-filters input{width:260px}
+.dict-count{font-size:14px;color:var(--ink2);margin-top:10px}
+.dict-row{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:12px 0;border-top:1px solid var(--grid)}
+.dict-row[hidden]{display:none}
+.dict-row .dict-a,.dict-row .dict-i{color:var(--ink)}
+.dict-row .sk-l{display:block}
+.dict-row .dict-tip{grid-column:1/-1}
+.dict-you{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;margin-left:4px;border-radius:999px;background:var(--route-soft);color:var(--route-dk);border:1px solid #BFD8C5;white-space:nowrap}
+.dict-rm{display:inline-block;font-size:13px;font-weight:700;padding:1px 10px;border-radius:999px;background:#FAECE7;color:#4A1B0C;border:1px solid #F5C4B3}
+.dict-none{font-weight:600;margin-top:10px}
+.dict-ex-h{font-size:17px;margin-top:22px}
+.dict-ex li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px}
+.dict-ex .dict-ctx{font-weight:700;color:var(--ink);margin-top:0}
+.dict-ex .dict-b{text-decoration:line-through;text-decoration-color:#C9B8B0}
+.dict-ex .dict-af{color:var(--ink)}
+.dict-ex .sk-l{display:block}
+@media (max-width:560px){.tools{padding:20px 16px}.tool-btns .btn{width:100%}.dict-row{grid-template-columns:1fr}.dict-filters label,.dict-filters input,.dict-filters select{width:100%}}
 .rm-pillars{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 20px;list-style:none}
 .rm-pillars li{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink2)}
 .rm-loading{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 24px;margin:34px 0;text-align:center}
@@ -442,7 +484,7 @@ const KEYS='ABCDEFGHIJ';
 const FREE_STEP=9,RESULT_STEP=10; // steps 0-8: the 9 screens (workstyle and risk share the last); 9: optional free text; 10: results
 // Tokens live only in this in-memory state: never in localStorage, sessionStorage or cookies.
 function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,satisfaction:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',shareOpen:false,dir:1,loading:false,
-  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,analysis:null,analysisSource:'template',aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false,stats:undefined,moreOpen:false};}
+  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,analysis:null,analysisSource:'template',aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false,stats:undefined,moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
 let state=freshState();
 
 // ── LANGUAGE ─────────────────────────────────────────────
@@ -454,6 +496,21 @@ let LANG=initialLang();
 // Intro sentences mark the highlighted word with [[...]].
 const UI={
 fr:{
+  toolsKicker:'Préparer votre CV',toolsH:"Traduisez votre recherche dans la langue des recruteurs",
+  toolsSub:"Deux outils gratuits, construits à partir de vos réponses : vos compétences transférables, prêtes à copier dans un CV ou sur LinkedIn, et un dictionnaire pour remplacer le vocabulaire du laboratoire par celui de l'entreprise.",
+  skillsBtn:'Générer mes compétences transférables',dictBtn:'Dictionnaire académie → entreprise',dictLink:'Dictionnaire CV',
+  toolsLoading:'Chargement…',toolsErr:"Impossible de charger l'outil pour le moment.",toolsRetry:'Réessayer',
+  skillsH:'Vos compétences transférables',
+  skillsIntro:"Je les ai choisies d'après vos réponses (discipline, niveau d'études, savoir-faire, valeurs, façon de travailler) et d'après vos métiers en tête. Remplacez les [crochets] par vos propres chiffres et exemples avant de coller ces lignes.",
+  skillsIntroLink:"Je les ai choisies d'après les métiers de votre résultat. Refaites le diagnostic pour une liste plus fine, tenant compte de votre discipline et de votre niveau d'études. Remplacez les [crochets] par vos propres chiffres et exemples.",
+  skillsWhy:'Pourquoi vous l\'avez',skillsCv:'Sur votre CV',skillsKw:'Mots-clés',skillsUseful:'Utile pour',
+  copyList:'Copier la liste',copiedList:"Liste copiée. Collez-la dans votre CV ou dans la section « Compétences » de LinkedIn.",copyListFail:'La copie automatique a échoué : sélectionnez le texte ci-dessous.',copyHead:'Mes compétences transférables',
+  dictH:'Dictionnaire académie → entreprise',
+  dictIntro:"À gauche, les mots de la recherche ; à droite, leur équivalent en entreprise, avec un conseil. Les termes marqués « Pour vous » sont les plus utiles pour votre profil.",
+  dictSearch:'Rechercher un terme',dictSearchPh:'thèse, congrès, encadrement…',dictShow:'Afficher',dictMine:n=>`Utiles pour votre profil (${n})`,dictAll:'Tous les termes',
+  dictAcad:'Dans la recherche',dictInd:'En entreprise',dictForYou:'Pour vous',dictRemove:'à retirer',
+  dictCount:n=>n===1?'1 terme affiché.':`${n} termes affichés.`,dictCountAll:n=>n===1?'Aucun terme de votre profil ne correspond : 1 terme trouvé dans tout le dictionnaire.':`Aucun terme de votre profil ne correspond : ${n} termes trouvés dans tout le dictionnaire.`,dictNone:'Aucun terme ne correspond. Essayez un autre mot.',
+  dictEx:'Avant, après : des lignes de CV réécrites',dictBefore:'Avant',dictAfter:'Après',dictPage:'Ouvrir le dictionnaire complet',
   docTitle:"L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs",
   metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 9 questions et 1 facultative, une analyse écrite de ce qui vous correspond vraiment, parmi deux cent quarante-huit métiers hors du monde académique que j'ai cartographiés.",
   langGroup:'Langue',skipToContent:'Aller au contenu',
@@ -539,6 +596,21 @@ fr:{
   dashAnon:'Toutes les données sont anonymes. Pour ouvrir ce tableau de bord, cliquez 5 fois sur le point vert en bas de page.'
 },
 en:{
+  toolsKicker:'Prepare your CV',toolsH:"Translate your research into recruiters' language",
+  toolsSub:"Two free tools built from your answers: your transferable skills, ready to paste into a CV or LinkedIn, and a dictionary to swap lab vocabulary for industry vocabulary.",
+  skillsBtn:'Generate my transferable skills',dictBtn:'Academia → industry dictionary',dictLink:'CV dictionary',
+  toolsLoading:'Loading…',toolsErr:'The tool could not be loaded right now.',toolsRetry:'Try again',
+  skillsH:'Your transferable skills',
+  skillsIntro:"I chose them from your answers (field, education stage, know-how, values, way of working) and from your top careers. Replace the [brackets] with your own figures and examples before pasting these lines.",
+  skillsIntroLink:"I chose them from the careers in your result. Take the assessment again for a finer list that accounts for your field and education stage. Replace the [brackets] with your own figures and examples.",
+  skillsWhy:'Why you have it',skillsCv:'On your CV',skillsKw:'Keywords',skillsUseful:'Useful for',
+  copyList:'Copy the list',copiedList:'List copied. Paste it into your CV or the "Skills" section of LinkedIn.',copyListFail:'Automatic copy failed: select the text below.',copyHead:'My transferable skills',
+  dictH:'Academia → industry dictionary',
+  dictIntro:'On the left, research vocabulary; on the right, its industry equivalent, with a tip. Terms marked "For you" are the most useful for your profile.',
+  dictSearch:'Search a term',dictSearchPh:'thesis, conference, supervision…',dictShow:'Show',dictMine:n=>`Useful for your profile (${n})`,dictAll:'All terms',
+  dictAcad:'In research',dictInd:'In industry',dictForYou:'For you',dictRemove:'remove',
+  dictCount:n=>n===1?'1 term shown.':`${n} terms shown.`,dictCountAll:n=>n===1?'No term from your profile matches: 1 term found in the whole dictionary.':`No term from your profile matches: ${n} terms found in the whole dictionary.`,dictNone:'No term matches. Try another word.',
+  dictEx:'Before and after: rewritten CV lines',dictBefore:'Before',dictAfter:'After',dictPage:'Open the full dictionary',
   docTitle:"L'Après-Thèse · Free career assessment for researchers",
   metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 9 questions plus 1 optional, and a written analysis of where you actually fit, among 248 careers outside academia that I mapped.",
   langGroup:'Language',skipToContent:'Skip to content',
@@ -1252,6 +1324,175 @@ function careerHTML(j,i,pill){
     </div>
   </article>`;
 }
+// ── CV TOOLS (transferable skills, academia → industry dictionary) ─────────
+// Content: content/seed/{skills,dictionary}.json and content/text/{fr,en}/…, bundled by scripts/build-tools.mjs into
+// /outils/outils.json and loaded the first time a tool is opened. Everything is computed here, from the answers in memory
+// or, when the result was opened from its private link, from the careers of the snapshot.
+let toolsData=null,toolsReq=null;
+function loadTools(){
+  if(toolsData)return Promise.resolve(toolsData);
+  if(!toolsReq)toolsReq=fetch('/outils/outils.json').then(r=>r.ok?r.json():null).then(d=>{toolsData=d&&d.skills&&d.dictionary?d:null;toolsReq=null;return toolsData;}).catch(()=>{toolsReq=null;return null;});
+  return toolsReq;
+}
+/** What the tools know about the reader: the answers when in memory, else only the categories and careers of the snapshot. */
+function toolProfile(){
+  const snap=shownSnap();
+  const top=(Array.isArray(snap&&snap.careers)?snap.careers:[]).slice(0,5);
+  const known=!!state.edu&&!!state.field;
+  return{known,edu:known?state.edu:null,field:known?state.field:null,
+    cats:known?[...state.cats]:[...new Set(top.flatMap(j=>Array.isArray(j.matchedCategories)?j.matchedCategories:[]))],
+    goals:known?[...state.goals]:[],values:known?[...state.values]:[],workstyle:known?state.workstyle:null,risk:known?state.risk:null,
+    careers:top.map(j=>({title:String(j.title??''),sector:String(j.sector??''),cats:Array.isArray(j.matchedCategories)?j.matchedCategories:[]}))};
+}
+// Picks the reader's transferable skills: the expertise of their field, then the best-scoring skills (base weight plus the
+// weights of their categories, goals, values, work style, risk appetite, field and top-career sectors), at most
+// map.pick.perGroup per group and map.pick.total in all. Skills with minEdu need that education rank (unknown rank: left out).
+function pickSkills(p,map,txt){
+  const rank={ms:0,mg:1,ps:2,pg:3,pd:4};
+  const r=Object.prototype.hasOwnProperty.call(rank,p.edu)?rank[p.edu]:-1;
+  const work=txt.work[r<0?'unknown':r<2?'master':r<4?'phd':'postdoc'];
+  const sectors=[...new Set((p.careers||[]).map(c=>c.sector))];
+  const sum=(w,ids)=>(ids||[]).reduce((n,id)=>n+((w&&w[id])||0),0);
+  const score=s=>{const w=s.w||{};return(s.base||0)+sum(w.cats,p.cats)+sum(w.goals,p.goals)+sum(w.values,p.values)+sum(w.workstyle,[p.workstyle])+sum(w.risk,[p.risk])+sum(w.fields,[p.field])+sum(w.sectors,sectors);};
+  const exp=map.skills.find(s=>s.field&&s.field===p.field)||map.skills.find(s=>s.field==='other');
+  const pool=map.skills.filter(s=>!s.field&&!(s.minEdu!==undefined&&r<s.minEdu)).map((s,i)=>({s,i,n:score(s)})).sort((a,b)=>b.n-a.n||a.i-b.i);
+  const chosen=exp?[exp]:[];const per={};if(exp)per[exp.group]=1;
+  for(const x of pool){
+    if(chosen.length>=map.pick.total)break;
+    const g=x.s.group;if((per[g]||0)>=map.pick.perGroup)continue;
+    per[g]=(per[g]||0)+1;chosen.push(x.s);
+  }
+  const useful=s=>{const w=s.w||{};return(p.careers||[]).filter(c=>((w.sectors||{})[c.sector]||0)>0||(c.cats||[]).some(k=>((w.cats||{})[k]||0)>=2)).slice(0,2).map(c=>c.title);};
+  return map.groups.map(g=>({id:g,label:txt.groups[g],items:chosen.filter(s=>s.group===g).map(s=>{const t=txt.skills[s.id];
+    return{id:s.id,name:t.name,proof:t.proof.split('{work}').join(work),cv:t.cv,keywords:t.keywords.slice(),useful:s.field?[]:useful(s)};})})).filter(g=>g.items.length);
+}
+// Plain text of the skills list, ready to paste into a CV or LinkedIn. L: { head, cv, kw } labels in the current language.
+function skillsText(groups,L){
+  const out=[L.head];
+  for(const g of groups){
+    out.push('',g.label.toUpperCase());
+    for(const s of g.items)out.push(`- ${s.name}`,`  ${L.cv} ${s.cv}`,`  ${L.kw} ${s.keywords.join(', ')}`);
+  }
+  return out.join('\n')+'\n';
+}
+// True when a dictionary entry or example is worth highlighting for the reader. tags.edu restricts it to some education
+// stages (a doctoral term is never highlighted for a master's student); a core item is highlighted for everyone it is not
+// restricted from; otherwise any shared field, category, goal, work style or top-career sector highlights it.
+function dictMine(item,p){
+  const t=(item&&item.tags)||{};
+  if(Array.isArray(t.edu)&&p.edu&&!t.edu.includes(p.edu))return false;
+  if(item&&item.core)return!Array.isArray(t.edu)||!!p.edu;
+  const any=(list,vals)=>Array.isArray(list)&&vals.some(v=>v&&list.includes(v));
+  const sectors=(p.careers||[]).map(c=>c.sector);
+  return any(t.fields,[p.field])||any(t.cats,p.cats||[])||any(t.goals,p.goals||[])||any(t.workstyle,[p.workstyle])||any(t.sectors,sectors);
+}
+const foldText=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function skillsPanelHTML(p){
+  const txt=toolsData.skills[LANG];const groups=pickSkills(p,toolsData.skills.map,txt);
+  return`<section class="tool-panel" id="tool-skills" aria-labelledby="skills-h">
+    <h3 class="tool-h" id="skills-h" tabindex="-1">${tt('skillsH')}</h3>
+    <p class="tool-intro">${tt(p.known?'skillsIntro':'skillsIntroLink')}</p>
+    ${groups.map(g=>`<div class="sk-group"><h4>${esc(tx(g.label))}</h4><ul class="sk-list">${g.items.map(s=>`<li class="sk">
+      <p class="sk-n">${esc(tx(s.name))}</p>
+      <p class="sk-p"><span class="sk-l">${tt('skillsWhy')}</span> ${esc(tx(s.proof))}</p>
+      <p class="sk-cv"><span class="sk-l">${tt('skillsCv')}</span> ${esc(tx(s.cv))}</p>
+      <p class="sk-kw"><span class="sk-l">${tt('skillsKw')}</span> ${esc(tx(s.keywords.join(', ')))}</p>
+      ${s.useful.length?`<p class="sk-u"><span class="sk-l">${tt('skillsUseful')}</span> ${esc(tx(s.useful.join(LANG==='fr'?' ; ':'; ')))}</p>`:''}
+    </li>`).join('')}</ul></div>`).join('')}
+    <div class="tool-row"><button type="button" class="btn btn-sm" id="skills-copy">${tt('copyList')}</button></div>
+    <p class="tool-msg" id="skills-msg" role="status"></p>
+    <textarea class="tool-txt" id="skills-txt" readonly hidden aria-label="${tt('skillsH')}"></textarea>
+  </section>`;
+}
+function dictPanelHTML(p){
+  const map=toolsData.dictionary.map,txt=toolsData.dictionary[LANG];
+  const mine=new Set(map.entries.filter(e=>dictMine(e,p)).map(e=>e.id));
+  const cat=state.tools.cat===''||state.tools.cat==='mine'&&mine.size||map.categories.includes(state.tools.cat)?state.tools.cat:'';
+  const rows=map.entries.map(e=>{const t=txt.entries[e.id];const m=mine.has(e.id);
+    return`<li class="dict-row${m?' mine':''}" data-cat="${esc(e.cat)}" data-mine="${m}" data-q="${esc(foldText([t.academic,t.industry,t.tip].join(' ')))}">
+      <p class="dict-a"><span class="sk-l">${tt('dictAcad')}</span>${esc(tx(t.academic))}${m?` <span class="dict-you">${tt('dictForYou')}</span>`:''}</p>
+      <p class="dict-i"><span class="sk-l">${tt('dictInd')}</span>${e.avoid?`<span class="dict-rm">${tt('dictRemove')}</span>`:`<strong>${esc(tx(t.industry))}</strong>`}</p>
+      <p class="dict-tip">${esc(tx(t.tip))}</p></li>`;}).join('');
+  const ex=[...map.examples].sort((a,b)=>Number(dictMine(b,p))-Number(dictMine(a,p))).slice(0,4);
+  return`<section class="tool-panel" id="tool-dict" aria-labelledby="dict-h">
+    <h3 class="tool-h" id="dict-h" tabindex="-1">${tt('dictH')}</h3>
+    <p class="tool-intro">${tt('dictIntro')}</p>
+    <div class="dict-filters" role="search">
+      <label for="dict-q">${tt('dictSearch')}<input type="search" id="dict-q" data-focus="dict-q" autocomplete="off" placeholder="${tt('dictSearchPh')}" value="${esc(state.tools.q)}"></label>
+      <label for="dict-cat">${tt('dictShow')}<select id="dict-cat" data-focus="dict-cat">
+        <option value=""${cat===''?' selected':''}>${tt('dictAll')}</option>
+        ${mine.size?`<option value="mine"${cat==='mine'?' selected':''}>${tt('dictMine',mine.size)}</option>`:''}
+        ${map.categories.map(c=>`<option value="${esc(c)}"${cat===c?' selected':''}>${esc(tx(txt.categories[c]))}</option>`).join('')}
+      </select></label>
+    </div>
+    <p class="dict-count" id="dict-count" aria-live="polite"></p>
+    <ul class="dict-list" id="dict-list">${rows}</ul>
+    <p class="dict-none" id="dict-none" hidden>${tt('dictNone')}</p>
+    <h4 class="dict-ex-h">${tt('dictEx')}</h4>
+    <ul class="dict-ex">${ex.map(x=>{const t=txt.examples[x.id];return`<li><p class="dict-ctx">${esc(tx(t.context))}</p>
+      <p class="dict-b"><span class="sk-l">${tt('dictBefore')}</span>${esc(tx(t.before))}</p>
+      <p class="dict-af"><span class="sk-l">${tt('dictAfter')}</span>${esc(tx(t.after))}</p></li>`;}).join('')}</ul>
+    <p class="jb-page"><a href="/dictionnaire">${tt('dictPage')} →</a></p>
+  </section>`;
+}
+function toolsHTML(){
+  const open=state.tools.open;
+  let panel='';
+  if(open&&state.tools.status==='loading')panel=`<p class="tool-msg" role="status">${tt('toolsLoading')}</p>`;
+  else if(open&&state.tools.status==='error')panel=`<div class="notice warn" role="status">${tt('toolsErr')} <button type="button" class="btn btn-ghost btn-sm" id="tools-retry">${tt('toolsRetry')}</button></div>`;
+  else if(open&&toolsData){const p=toolProfile();panel=open==='skills'?skillsPanelHTML(p):dictPanelHTML(p);}
+  return`<section class="tools" aria-labelledby="tools-h">
+    <p class="kicker">${tt('toolsKicker')}</p>
+    <h2 id="tools-h">${tt('toolsH')}</h2>
+    <p>${tt('toolsSub')}</p>
+    <div class="tool-btns">
+      <button type="button" class="btn btn-ghost" id="skills-btn" data-tool="skills" aria-expanded="${open==='skills'}" aria-controls="tool-panel">${tt('skillsBtn')}</button>
+      <button type="button" class="btn btn-ghost" id="dict-btn" data-tool="dict" aria-expanded="${open==='dict'}" aria-controls="tool-panel">${tt('dictBtn')}</button>
+    </div>
+    <div id="tool-panel"${open?'':' hidden'}>${panel}</div>
+  </section>`;
+}
+// Typing keeps the focus: rows are only shown or hidden. With the profile filter selected and nothing matching, the
+// search falls back to the whole dictionary rather than showing nothing.
+function dictFilter(){
+  const qi=document.getElementById('dict-q'),ci=document.getElementById('dict-cat');if(!qi||!ci)return;
+  state.tools.q=qi.value;state.tools.cat=ci.value;
+  const words=foldText(qi.value).split(/\s+/).filter(Boolean),rows=[...document.querySelectorAll('#dict-list .dict-row')];
+  const show=c=>{let n=0;rows.forEach(r=>{const ok=(!c||(c==='mine'?r.dataset.mine==='true':r.dataset.cat===c))&&words.every(w=>r.dataset.q.includes(w));r.hidden=!ok;if(ok)n++;});return n;};
+  let n=show(ci.value),all=false;
+  if(!n&&words.length&&ci.value==='mine'){n=show('');all=n>0;}
+  const ct=document.getElementById('dict-count');if(ct)ct.textContent=t(all?'dictCountAll':'dictCount',n);
+  const z=document.getElementById('dict-none');if(z)z.hidden=n>0;
+}
+function refreshTools(focusPanel){
+  const box=document.getElementById('tools-box');if(!box)return;
+  box.innerHTML=toolsHTML().replace(/—/g,' - ');
+  bindTools();
+  if(focusPanel){const h=box.querySelector('.tool-h');if(h)h.focus({preventScroll:true});}
+}
+async function openTool(id){
+  if(state.tools.open===id){state.tools.open=null;refreshTools();const b=document.getElementById(id==='skills'?'skills-btn':'dict-btn');if(b)b.focus();return;}
+  state.tools.open=id;
+  if(!toolsData){state.tools.status='loading';refreshTools();await loadTools();state.tools.status=toolsData?null:'error';}
+  if(state.tools.open===id)refreshTools(!!toolsData);
+}
+function copySkills(){
+  const L={head:t('copyHead'),cv:`${t('skillsCv')}${LANG==='fr'?'\u00a0:':':'}`,kw:`${t('skillsKw')}${LANG==='fr'?'\u00a0:':':'}`};
+  const text=skillsText(pickSkills(toolProfile(),toolsData.skills.map,toolsData.skills[LANG]),L);
+  const msg=document.getElementById('skills-msg'),ta=document.getElementById('skills-txt');
+  const fail=()=>{if(ta){ta.hidden=false;ta.value=text;ta.focus();ta.select();}if(msg)msg.textContent=t('copyListFail');};
+  if(!navigator.clipboard){fail();return;}
+  navigator.clipboard.writeText(text).then(()=>{if(ta)ta.hidden=true;if(msg)msg.textContent=t('copiedList');},fail);
+}
+function bindTools(){
+  document.querySelectorAll('[data-tool]').forEach(el=>el.addEventListener('click',()=>openTool(el.dataset.tool)));
+  const rt=document.getElementById('tools-retry');if(rt)rt.addEventListener('click',()=>{const id=state.tools.open;state.tools.open=null;openTool(id);});
+  const cp=document.getElementById('skills-copy');if(cp)cp.addEventListener('click',copySkills);
+  const qi=document.getElementById('dict-q');if(qi)qi.addEventListener('input',dictFilter);
+  const ci=document.getElementById('dict-cat');if(ci)ci.addEventListener('change',dictFilter);
+  dictFilter();
+}
+
 const SITE='https://apres-these.pages.dev/';
 
 function shareHTML(type,pcol){
@@ -1317,6 +1558,7 @@ function resultsHTML(raw){
   ${more.length?`<section class="sec more" aria-label="${tt('moreShow',more.length)}"><div class="more-row"><button type="button" class="btn btn-ghost" id="more-btn" aria-expanded="${state.moreOpen}" aria-controls="more-list">${state.moreOpen?tt('moreHide'):tt('moreShow',more.length)}</button></div>
     <div class="jlist" id="more-list"${state.moreOpen?'':' hidden'}>${more.map((j,k)=>careerHTML(j,k+5,pill)).join('')}</div></section>`:''}
 
+  <div id="tools-box">${toolsHTML()}</div>
   <div id="roadmap-box">${roadmapHTML(type)}</div>
   ${shareHTML(type,pcol)}
   ${emailHTML()}
@@ -1388,6 +1630,7 @@ function refreshRoadmap(){
   const slot=box.querySelector('svg.pl');if(vid&&slot)slot.replaceWith(vid);
   const rm=document.getElementById('roadmap-btn');if(rm)rm.addEventListener('click',()=>generateRoadmap());
   const rt=document.getElementById('roadmap-retry');if(rt)rt.addEventListener('click',()=>{roadmapState={status:null,content:'',error:null};refreshRoadmap();});
+  bindTools();
 }
 
 function generateRoadmap(){
@@ -1875,6 +2118,7 @@ function footerHTML(){
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/" target="_blank" rel="noopener">La Valorisation</a>
     <span aria-hidden="true">·</span><a href="https://lavalorisation.com/cvlab" target="_blank" rel="noopener">CVLab</a>
     <span aria-hidden="true">·</span><a href="/metiers/">${tt('careersLink')}</a>
+    <span aria-hidden="true">·</span><a href="/dictionnaire">${tt('dictLink')}</a>
     <span aria-hidden="true">·</span><a href="/methode">${tt('method')}</a>
     <span aria-hidden="true">·</span><a href="/privacy">${tt('privacy')}</a>
   </div>`;}
