@@ -23,13 +23,29 @@ export interface AiProvider {
 function makeOne(provider: string, key: string, model: string, binding?: AiBinding): AiProvider | null {
   if (provider === 'workers-ai') return binding && model ? makeWorkersAiProvider(binding, model) : null;
   if (!key || !model) return null;
-  if (provider === 'gemini') return makeGeminiProvider(key, model);
+  if (provider === 'gemini') {
+    // AI_MODEL may list a second, lighter model ("gemini-flash-latest,gemini-flash-lite-latest"),
+    // tried when the first is overloaded or slow, before leaving Google for the backup provider.
+    const [first, second] = model.split(',').map((m) => m.trim()).filter(Boolean);
+    if (!first) return null;
+    if (!second) return makeGeminiProvider(key, first);
+    return makeChainProvider(makeGeminiProvider(key, first, GEMINI_FIRST_TIMEOUT_MS), makeGeminiProvider(key, second, GEMINI_SECOND_TIMEOUT_MS), '[ai.gemini] first model failed, trying the second:');
+  }
   if (provider === 'mistral') return makeMistralProvider(key, model);
   return null;
 }
 
+// With two Gemini models: 35 s + 25 s, then Workers AI 25 s, stays under the 90 s client wait.
+const GEMINI_FIRST_TIMEOUT_MS = 35_000;
+const GEMINI_SECOND_TIMEOUT_MS = 25_000;
+
+/** Fixed-string provider errors ("workers-ai: timeout") are safe to log; anything else is logged as 'error'. */
+export function safeReason(e: unknown): string {
+  return e instanceof Error && /^[\w-]+: [\w .-]{1,60}$/.test(e.message) ? e.message : 'error';
+}
+
 /** Tries `primary`, and on any failure `backup`; logs only the primary's fixed failure reason. */
-export function makeChainProvider(primary: AiProvider, backup: AiProvider): AiProvider {
+export function makeChainProvider(primary: AiProvider, backup: AiProvider, label = '[ai.primary] failed, using backup:'): AiProvider {
   return {
     name: `${primary.name}+${backup.name}`,
     model: primary.model,
@@ -38,7 +54,7 @@ export function makeChainProvider(primary: AiProvider, backup: AiProvider): AiPr
         const r = await primary.generate(input);
         return { ...r, model: r.model ?? primary.model };
       } catch (e) {
-        console.error('[ai.primary] failed, using backup:', e instanceof Error && /^\w+: [\w .-]{1,60}$/.test(e.message) ? e.message : 'error');
+        console.error(label, safeReason(e));
         const r = await backup.generate(input);
         return { ...r, model: r.model ?? backup.model };
       }

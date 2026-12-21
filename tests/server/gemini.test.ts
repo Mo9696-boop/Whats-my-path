@@ -307,3 +307,33 @@ describe('Gemini transient errors', () => {
     vi.unstubAllGlobals();
   });
 });
+
+describe('two Gemini models', () => {
+  const ok = (opening: string) =>
+    new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ ...sections, opening }) }] }, finishReason: 'STOP' }] }));
+  it('tries the second model when the first is overloaded', async () => {
+    const f = vi.fn(async (url: string) => (url.includes('gemini-a') ? new Response('busy', { status: 503 }) : ok('from b')));
+    vi.stubGlobal('fetch', f);
+    const p = makeAiProvider({ AI_ENABLED: 'true', AI_PROVIDER: 'gemini', AI_API_KEY: 'k', AI_MODEL: 'gemini-a, gemini-b' } as Env)!;
+    const r = await p.generate(input);
+    expect(r.sections.opening).toBe('from b');
+    expect(r.model).toBe('gemini-b');
+    expect(f.mock.calls.some(([u]) => String(u).includes('gemini-b'))).toBe(true);
+    vi.unstubAllGlobals();
+  });
+  it('a single model still works', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ok('one')));
+    const p = makeAiProvider({ AI_ENABLED: 'true', AI_PROVIDER: 'gemini', AI_API_KEY: 'k', AI_MODEL: 'gemini-a' } as Env)!;
+    expect((await p.generate(input)).sections.opening).toBe('one');
+    vi.unstubAllGlobals();
+  });
+});
+
+describe('safeReason', () => {
+  it('keeps fixed provider reasons, including hyphenated names', async () => {
+    const { safeReason } = await import('../../src/server/ai/provider');
+    expect(safeReason(new Error('workers-ai: timeout'))).toBe('workers-ai: timeout');
+    expect(safeReason(new Error('gemini: http 503'))).toBe('gemini: http 503');
+    expect(safeReason(new Error('some body {"secret":1}'))).toBe('error');
+  });
+});

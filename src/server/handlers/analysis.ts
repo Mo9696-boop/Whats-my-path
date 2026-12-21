@@ -7,7 +7,7 @@ import { isTokenShaped } from '../tokens';
 import { rateLimit } from '../ratelimit';
 import { loadContentCached } from '../memo';
 import { TOP_CAREERS } from '../ai/prompt';
-import type { AiInput } from '../ai/provider';
+import { safeReason, type AiInput } from '../ai/provider';
 import type { Deps } from './deps';
 import type { Params } from './content';
 
@@ -93,7 +93,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
     result = await ai.generate(input);
   } catch (e) {
     // provider messages are fixed strings ('gemini: http 429', 'gemini: timeout', ...): never the key or response text
-    console.error('[analysis.ai] failed:', e instanceof Error && /^\w+: [\w .-]{1,60}$/.test(e.message) ? e.message : 'error');
+    console.error('[analysis.ai] failed:', safeReason(e));
     await logUsage(deps, { submission_id: row.id, model: ai.model, input_tokens: 0, output_tokens: 0, ok: false });
     return template();
   }
