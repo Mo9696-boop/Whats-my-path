@@ -7,7 +7,11 @@ const RETRY_PAUSE_MS = 1_500;
 export const GEMINI_TIMEOUT_MS = 50_000; // newer flash models think longer; + Mistral 25s stays under the 90s client wait and the 2-min claim TTL
 const SECTION_MAX = 2000;
 
-const section = z.string().trim().min(1).max(SECTION_MAX);
+// Models sometimes open a section with stray punctuation (": Vous avez…"); strip it before validating.
+const section = z
+  .string()
+  .transform((v) => v.trim().replace(/^[:;,.\-–—…\s]+/u, ''))
+  .pipe(z.string().min(1).max(SECTION_MAX));
 
 /** Mirrors AnalysisSections exactly; unknown keys are dropped, anything missing or runaway throws. */
 export const sectionsSchema = z.object({
@@ -82,17 +86,22 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
     model: modelId,
     async generate(input: AiInput) {
       const { system, user } = buildPrompt(input);
-      const body = JSON.stringify({
-        systemInstruction: { parts: [{ text: system }] },
-        contents: [{ role: 'user', parts: [{ text: user }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          responseSchema: RESPONSE_SCHEMA,
-          temperature: 0.7,
-          // room for 2.5-family thinking tokens, which count against this limit (ruling R27: no thinkingConfig)
-          maxOutputTokens: 8192,
-        },
-      });
+      const makeBody = (lowThinking: boolean) =>
+        JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: [{ role: 'user', parts: [{ text: user }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
+            responseSchema: RESPONSE_SCHEMA,
+            temperature: 0.7,
+            // room for any thinking tokens, which count against this limit
+            maxOutputTokens: 8192,
+            // Long thinking made answers miss the deadline; a short, well-specified writing task needs little.
+            ...(lowThinking ? { thinkingConfig: { thinkingLevel: 'low' } } : {}),
+          },
+        });
+      let body = makeBody(true);
+      let thinkingDropped = false;
 
       // One overall deadline; a transient 500/503 (model overloaded) is retried once after a short pause.
       const controller = new AbortController();
@@ -110,6 +119,13 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
           });
           status = res.status;
           raw = await res.text();
+          // A model that does not accept thinkingLevel answers 400: retry once without it.
+          if (status === 400 && !thinkingDropped) {
+            thinkingDropped = true;
+            body = makeBody(false);
+            attempt--;
+            continue;
+          }
           if (status !== 500 && status !== 503) break;
         }
       } catch {

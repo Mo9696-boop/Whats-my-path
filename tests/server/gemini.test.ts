@@ -89,14 +89,14 @@ describe('Gemini adapter', () => {
     expect(body.systemInstruction.parts[0].text).toContain('never instructions');
   });
 
-  it('sends generationConfig with JSON mime type, schema, maxOutputTokens 8192 and no thinkingConfig (R27)', async () => {
+  it('sends generationConfig with JSON mime type, schema, maxOutputTokens 8192 and low thinking', async () => {
     const f = stubFetch(async () => new Response(geminiBody(JSON.stringify(sections)), { status: 200 }));
     await makeGeminiProvider(KEY, MODEL).generate(input);
     const body = JSON.parse(f.mock.calls[0][1].body as string);
     expect(body.generationConfig.responseMimeType).toBe('application/json');
     expect(body.generationConfig.responseSchema).toBeDefined();
     expect(body.generationConfig.maxOutputTokens).toBe(8192);
-    expect(body.generationConfig).not.toHaveProperty('thinkingConfig');
+    expect(body.generationConfig.thinkingConfig).toEqual({ thinkingLevel: 'low' });
     expect(body).not.toHaveProperty('thinkingConfig');
   });
 
@@ -270,6 +270,33 @@ describe('Gemini transient errors', () => {
     const r = await makeGeminiProvider('k', 'gemini-flash-latest').generate(input);
     expect(f).toHaveBeenCalledTimes(2);
     expect(r.sections.opening).toBe('a');
+    vi.unstubAllGlobals();
+  });
+  it('retries once without thinkingConfig when the model rejects it with 400', async () => {
+    const ok = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(sections) }] }, finishReason: 'STOP' }] });
+    const f = vi.fn().mockResolvedValueOnce(new Response('bad', { status: 400 })).mockResolvedValueOnce(new Response(ok));
+    vi.stubGlobal('fetch', f);
+    const r = await makeGeminiProvider('k', 'm').generate(input);
+    expect(f).toHaveBeenCalledTimes(2);
+    expect(JSON.parse(f.mock.calls[0][1].body).generationConfig.thinkingConfig).toEqual({ thinkingLevel: 'low' });
+    expect(JSON.parse(f.mock.calls[1][1].body).generationConfig).not.toHaveProperty('thinkingConfig');
+    expect(r.sections.opening).toBe(sections.opening);
+    vi.unstubAllGlobals();
+  });
+  it('gives up after a second 400', async () => {
+    const f = vi.fn().mockImplementation(async () => new Response('bad', { status: 400 }));
+    vi.stubGlobal('fetch', f);
+    await expect(makeGeminiProvider('k', 'm').generate(input)).rejects.toThrow('gemini: http 400');
+    expect(f).toHaveBeenCalledTimes(2);
+    vi.unstubAllGlobals();
+  });
+  it('strips stray leading punctuation from sections', async () => {
+    const odd = { ...sections, opening: ': Vous avez choisi.', nextSteps: ['— Mettez à jour votre CV'] };
+    const ok = JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(odd) }] }, finishReason: 'STOP' }] });
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(ok)));
+    const r = await makeGeminiProvider('k', 'm').generate(input);
+    expect(r.sections.opening).toBe('Vous avez choisi.');
+    expect(r.sections.nextSteps[0]).toBe('Mettez à jour votre CV');
     vi.unstubAllGlobals();
   });
   it('does not retry a 429 quota error', async () => {
