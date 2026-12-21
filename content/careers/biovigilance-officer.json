@@ -1,0 +1,244 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "biovigilance-officer",
+  "slug": "charge-biovigilance",
+  "updated": "2026-12-21",
+  "titles": [
+    "Correspondant local de biovigilance",
+    "Correspondant d'hémovigilance et de sécurité transfusionnelle",
+    "Coordonnateur régional d'hémovigilance",
+    "Biologiste QBD",
+    "Biologiste immuno-hématologie et délivrance"
+  ],
+  "search": "hémovigilance",
+  "research": false,
+  "related": [
+    "pharmacovigilance-specialist",
+    "materiovigilance-specialist",
+    "quality-systems-manager"
+  ],
+  "sources": [
+    {
+      "name": "Agence de la biomédecine, Guide de biovigilance (version de 2016)",
+      "year": 2016,
+      "url": "https://back.agence-biomedecine.fr/uploads/guide_de_biovigilance_2016_version1_1_afec41241e.pdf"
+    },
+    {
+      "name": "Agence de la biomédecine, page Biovigilance",
+      "year": 2026,
+      "url": "https://www.agence-biomedecine.fr/Biovigilance?lang=fr"
+    },
+    {
+      "name": "Ministère de la Santé, page Hémovigilance",
+      "year": 2026,
+      "url": "https://sante.gouv.fr/hemovigilance"
+    },
+    {
+      "name": "ANSM, Déclarer un correspondant local de vigilance en établissement de santé",
+      "year": 2026,
+      "url": "https://ansm.sante.fr/vos-demarches/professionel-de-sante/declarer-un-correspondant-de-vigilance"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Biologiste QBD, établissement public du sang, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/etablissement-francais-du-sang-1/jobs/biologiste-qbd-f-h_angers_EFDS_k3ZKq52",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biologiste responsable des activités immuno-hématologie et délivrance, établissement public du sang, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/etablissement-francais-du-sang-1/jobs/biologiste-responsable-des-activites-immuno-hematologie-et-delivrance-le-havre-f-h_le-havre",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé de biovigilance surveille les incidents et les effets indésirables liés au sang, aux organes, aux tissus et aux cellules, du prélèvement jusqu'à l'utilisation chez le patient. Les textes réservent les postes de correspondant à des professionnels de santé, médecins et pharmaciens, et pour la biovigilance, sous conditions, infirmiers : ce métier est donc surtout ouvert aux diplômés de santé, un docteur en sciences ne peut généralement pas y accéder directement.",
+    "week": [
+      "Recueillir les déclarations d'incidents et d'effets indésirables des équipes de soins et de laboratoire.",
+      "Investiguer les incidents graves et les effets indésirables inattendus avec les professionnels concernés.",
+      "Déclarer sans délai les cas graves : à l'Agence de la biomédecine pour les organes, les tissus et les cellules, au coordonnateur régional et à l'ANSM pour le sang.",
+      "Suivre la mise en place des mesures correctives et informer les autres correspondants de vigilance concernés.",
+      "Participer aux comités de vigilance et à la démarche qualité et de gestion des risques de l'établissement."
+    ],
+    "skills": [
+      {
+        "text": "Lecture critique de dossiers médicaux et biologiques",
+        "phd": true
+      },
+      {
+        "text": "Analyse des causes et des risques d'un incident",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de déclarations précises",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la chaîne du don à la greffe ou à la transfusion",
+        "phd": false
+      },
+      {
+        "text": "Connaissance de la réglementation de la biovigilance et de l'hémovigilance",
+        "phd": false
+      },
+      {
+        "text": "Qualité et gestion des risques",
+        "phd": false
+      },
+      {
+        "text": "Communication avec les équipes de soins et les autorités",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un diplôme de médecine ou de pharmacie : le guide de biovigilance de l'Agence de la biomédecine (version de deux mille seize) décrit le correspondant local de biovigilance comme un médecin, ou à défaut un pharmacien ou un infirmier ayant au moins trois ans d'expérience dans les domaines de la biovigilance.",
+      "Pour l'hémovigilance : le correspondant est un médecin ou un pharmacien (ministère de la Santé, ANSM), qui déclare les incidents au coordonnateur régional d'hémovigilance, à l'ANSM et à l'Établissement français du sang.",
+      "Par un poste de biologiste dans un établissement de transfusion : les deux offres de l'Établissement français du sang (Angers, Le Havre) demandent un doctorat de médecine ou de pharmacie avec une spécialisation en biologie médicale, et celle d'Angers inclut la remontée d'informations au réseau régional d'hémovigilance.",
+      "Aucune offre de correspondant ou de chargé de biovigilance ouverte à un docteur en sciences sans diplôme de santé n'a été trouvée."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'un chargé de biovigilance. La seule fourchette lue concerne un poste voisin, biologiste médical dans un établissement de transfusion, réservé aux médecins et aux pharmaciens ; elle figure dans l'offre citée plus bas."
+    },
+    "employers": [
+      "Établissement français du sang, qui recrute des biologistes médicaux et des correspondants d'hémovigilance.",
+      "Établissements de santé qui transfusent, greffent ou préparent des tissus et des cellules, où un correspondant est désigné.",
+      "Banques de tissus, autorisées par l'ANSM, qui reçoivent et transforment des tissus.",
+      "Agence de la biomédecine et ANSM, qui centralisent les déclarations de vigilance."
+    ],
+    "edge": [
+      "Un diplôme de santé complété par une formation à la qualité et à la gestion des risques, que le guide de l'Agence recommande pour les correspondants.",
+      "Une formation à la transfusion : l'offre d'Angers indique que l'établissement accompagne et forme le biologiste à sa prise de poste.",
+      "Une bonne vision de la chaîne complète, du don à la réception par le patient."
+    ],
+    "pitfalls": [
+      "Viser un poste de correspondant sans diplôme de médecine ou de pharmacie : les textes le réservent à ces professions, avec des exceptions limitées à la biovigilance.",
+      "Confondre les vigilances : le sang relève de l'hémovigilance, avec des déclarations à l'ANSM, et les organes, les tissus et les cellules de la biovigilance, confiée à l'Agence de la biomédecine."
+    ],
+    "notForYou": [
+      "Vous cherchez un métier ouvert à tous les docteurs en sciences : ici, le diplôme de santé est la clé.",
+      "Vous n'aimez pas la responsabilité d'alerter vite quand un incident peut toucher plusieurs patients."
+    ],
+    "thisWeek": "Lisez dans le guide de biovigilance de l'Agence de la biomédecine la partie consacrée au correspondant local (profil exigé, déclarations), puis notez si votre diplôme vous permet d'occuper ce poste ou s'il faut viser un poste voisin en qualité ou en gestion des risques.",
+    "jobAd": {
+      "title": "Biologiste médical en établissement de transfusion sanguine (sécurité des produits et vigilance)",
+      "employer": "Établissement français du sang (établissement public de collecte et de distribution de sang)",
+      "context": "Aucune offre intitulée chargé de biovigilance n'a été trouvée : cette fiche s'appuie sur deux offres de biologiste de l'Établissement français du sang, métier voisin. Le laboratoire garantit la sécurité des produits sanguins et des donneurs, et le biologiste remonte les informations utiles au réseau régional d'hémovigilance.",
+      "missions": [
+        "Valider et interpréter les résultats des analyses sur les dons et les produits sanguins.",
+        "Assurer la sécurité des produits sanguins et des donneurs, et remonter les informations utiles au réseau régional d'hémovigilance (offre d'Angers).",
+        "Suivre la compatibilité immuno-hématologique et la délivrance des produits aux dépôts des hôpitaux (offre du Havre).",
+        "Encadrer l'équipe technique du laboratoire et former les collègues.",
+        "Faire évoluer le système qualité du laboratoire pour répondre aux exigences réglementaires.",
+        "Mener des projets médico-techniques, informatiques ou d'organisation, et participer aux groupes de travail nationaux."
+      ],
+      "profile": [
+        "Un doctorat de médecine ou de pharmacie, avec une spécialisation en biologie médicale ; l'inscription à l'ordre professionnel est exigée dans l'offre du Havre.",
+        "Un doctorat en sciences ne suffit pas pour ces postes : les deux offres exigent un diplôme d'exercice médical ou pharmaceutique.",
+        "L'offre d'Angers prévoit un accompagnement et une formation à la prise de poste ; la vaccination contre l'hépatite B est obligatoire.",
+        "Les débutants sont acceptés à Angers ; plus d'un an d'expérience est demandé au Havre.",
+        "Qualités de management, d'autonomie, de rigueur et de sens des responsabilités."
+      ],
+      "conditions": [
+        "Salaire annoncé de 60 000 à 70 000 € par an selon le profil, pour un biologiste médical dans un laboratoire de qualification biologique du don (offre Biologiste QBD, Welcome to the Jungle, consultée en décembre 2026).",
+        "CDI dans les deux offres, à Angers et au Havre, avec télétravail fréquent à Angers.",
+        "Aucun salaire n'est indiqué dans l'offre du Havre."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A biovigilance officer monitors incidents and adverse effects linked to blood, organs, tissues and cells, from collection to use in the patient. The regulations reserve correspondent posts for healthcare professionals, physicians and pharmacists and, for biovigilance, under conditions, nurses: this career is therefore mainly open to health degree holders, and a science PhD generally cannot enter it directly.",
+    "week": [
+      "Collect incident and adverse effect reports from care and laboratory teams.",
+      "Investigate serious incidents and unexpected adverse effects with the professionals involved.",
+      "Report serious cases without delay: to the Agence de la biomédecine for organs, tissues and cells, to the regional coordinator and the ANSM for blood.",
+      "Follow the roll-out of corrective measures and inform the other vigilance correspondents concerned.",
+      "Take part in vigilance committees and in the facility's quality and risk management approach."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading of medical and biological records",
+        "phd": true
+      },
+      {
+        "text": "Analysing the causes and risks of an incident",
+        "phd": true
+      },
+      {
+        "text": "Writing precise reports",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of the chain from donation to transplant or transfusion",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of biovigilance and haemovigilance regulations",
+        "phd": false
+      },
+      {
+        "text": "Quality and risk management",
+        "phd": false
+      },
+      {
+        "text": "Communication with care teams and the authorities",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a medical or pharmacy degree: the Agence de la biomédecine's biovigilance guide (two thousand and sixteen version) describes the local biovigilance correspondent as a physician, or failing that a pharmacist or a nurse with at least three years of experience in biovigilance fields.",
+      "For haemovigilance: the correspondent is a physician or a pharmacist (Ministry of Health, ANSM), who reports incidents to the regional haemovigilance coordinator, the ANSM and the Établissement français du sang.",
+      "Through a biologist post in a transfusion establishment: the two Établissement français du sang ads (Angers, Le Havre) ask for a medical or pharmacy doctorate with a specialisation in medical biology, and the Angers one includes passing information to the regional haemovigilance network.",
+      "No correspondent or biovigilance officer ad open to a science PhD without a health degree was found."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the salary of a biovigilance officer. The only range read concerns a neighbouring post, medical biologist in a transfusion establishment, reserved for physicians and pharmacists; it appears in the ad cited below."
+    },
+    "employers": [
+      "Établissement français du sang, which recruits medical biologists and haemovigilance correspondents.",
+      "Healthcare facilities that transfuse, transplant or prepare tissues and cells, where a correspondent is appointed.",
+      "Tissue banks, authorised by the ANSM, which receive and process tissues.",
+      "The Agence de la biomédecine and the ANSM, which centralise vigilance reports."
+    ],
+    "edge": [
+      "A health degree completed by training in quality and risk management, which the Agency's guide recommends for correspondents.",
+      "Training in transfusion: the Angers ad indicates that the establishment supports and trains the biologist on arrival.",
+      "A good view of the whole chain, from donation to receipt by the patient."
+    ],
+    "pitfalls": [
+      "Aiming for a correspondent post without a medical or pharmacy degree: the texts reserve it for these professions, with limited exceptions for biovigilance.",
+      "Mixing up the vigilance systems: blood falls under haemovigilance, with reports to the ANSM, and organs, tissues and cells under biovigilance, entrusted to the Agence de la biomédecine."
+    ],
+    "notForYou": [
+      "You are looking for a career open to every science PhD: here, the health degree is the key.",
+      "You dislike the responsibility of raising the alarm quickly when an incident may affect several patients."
+    ],
+    "thisWeek": "Read, in the Agence de la biomédecine biovigilance guide, the part about the local correspondent (required profile, reporting), then note whether your degree lets you hold this post or whether you should aim for a neighbouring quality or risk management post.",
+    "jobAd": {
+      "title": "Medical Biologist in a Blood Transfusion Establishment (product safety and vigilance)",
+      "employer": "Établissement français du sang (public blood collection and distribution establishment)",
+      "context": "No ad titled biovigilance officer was found: this sheet is based on two biologist ads from the Établissement français du sang, a neighbouring career. The laboratory guarantees the safety of blood products and donors, and the biologist passes the relevant information to the regional haemovigilance network.",
+      "missions": [
+        "Validate and interpret the results of analyses on donations and blood products.",
+        "Ensure the safety of blood products and donors, and pass the relevant information to the regional haemovigilance network (Angers ad).",
+        "Follow immunohaematological compatibility and the delivery of products to hospital depots (Le Havre ad).",
+        "Lead the laboratory's technical team and train colleagues.",
+        "Develop the laboratory's quality system to meet regulatory requirements.",
+        "Lead medical-technical, IT or organisational projects, and take part in national working groups."
+      ],
+      "profile": [
+        "A medical or pharmacy doctorate, with a specialisation in medical biology; registration with the professional order is required in the Le Havre ad.",
+        "A science PhD is not enough for these posts: both ads require a medical or pharmaceutical practice degree.",
+        "The Angers ad provides support and training on arrival; hepatitis B vaccination is mandatory.",
+        "Beginners are accepted in Angers; more than one year of experience is asked for in Le Havre.",
+        "Management skills, autonomy, rigour and a sense of responsibility."
+      ],
+      "conditions": [
+        "Salary advertised at €60,000 to €70,000 per year depending on the profile, for a medical biologist in a donation biological qualification laboratory (Biologiste QBD ad, Welcome to the Jungle, consulted December 2026).",
+        "Permanent contracts in both ads, in Angers and Le Havre, with frequent remote work in Angers.",
+        "No salary is stated in the Le Havre ad."
+      ]
+    }
+  }
+}

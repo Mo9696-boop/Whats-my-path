@@ -1,0 +1,209 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "applied-mathematics-engineer",
+  "slug": "ingenieur-mathematicien",
+  "updated": "2026-12-21",
+  "titles": [
+    "Ingénieur mathématicien",
+    "Ingénieur en mathématiques appliquées",
+    "Ingénieur de recherche en mathématiques appliquées",
+    "Applied mathematician",
+    "Quantitative analyst"
+  ],
+  "search": "mathématiques appliquées",
+  "research": false,
+  "related": [
+    "quantitative-analyst",
+    "data-scientist",
+    "machine-learning-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur en mathématiques appliquées, groupe aérospatial ArianeGroup, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/arianegroup/jobs/cdi-ingenieure-ingenieur-mathematiques-appliquees_le-haillan",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Quantitative Credit Risk Analyst, fintech de paiement en plusieurs fois, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/alma/jobs/quantitative-credit-risk-analyst_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur mathématicien applique les mathématiques à des problèmes concrets d'une entreprise : modèles de substitution, propagation d'incertitudes, optimisation, apprentissage automatique. Il travaille avec des ingénieurs de domaine dans l'aérospatial, l'énergie, la finance ou l'industrie.",
+    "week": [
+      "Modéliser un problème physique ou économique et choisir la méthode adaptée.",
+      "Développer et valider des méthodes numériques, d'optimisation ou d'apprentissage automatique.",
+      "Programmer en Python et mettre les méthodes à disposition des ingénieurs.",
+      "Animer des formations et soutenir les utilisateurs des outils.",
+      "Suivre la littérature et faire évoluer la feuille de route de l'équipe."
+    ],
+    "skills": [
+      {
+        "text": "Mathématiques appliquées : probabilités, statistiques, optimisation, calcul numérique",
+        "phd": true
+      },
+      {
+        "text": "Modélisation d'un problème réel et choix d'une méthode adaptée",
+        "phd": true
+      },
+      {
+        "text": "Validation des méthodes numériques : propagation d'incertitudes, comparaison à des données ou à des codes de référence",
+        "phd": true
+      },
+      {
+        "text": "Animation de formations et support aux ingénieurs qui utilisent les outils de calcul",
+        "phd": true
+      },
+      {
+        "text": "Python solide et bibliothèques d'apprentissage automatique (TensorFlow, PyTorch, scikit-learn)",
+        "phd": false
+      },
+      {
+        "text": "Connaissance métier d'un secteur : aérospatial et défense, risque de crédit",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un bac plus cinq ou un diplôme d'ingénieur en mathématiques appliquées, avec au moins deux ans d'expérience dans l'annonce d'un groupe aérospatial ; un doctorat en mathématiques ou en physique appliquée est un atout naturel.",
+      "Pour la finance quantitative, un master en finance quantitative, mathématiques appliquées ou statistiques, avec au moins trois ans en modélisation du risque de crédit dans l'annonce d'une fintech.",
+      "Certains postes exigent une habilitation de défense : l'annonce d'ArianeGroup précise une habilitation du ministère des Armées et une enquête administrative, à anticiper."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Les deux annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Groupes aérospatiaux et de défense, comme ArianeGroup (équipe Advanced Numerical Methods), dont l'annonce a été consultée.",
+      "Fintechs de paiement et de crédit, comme Alma, dont l'annonce de risque de crédit quantitatif a été consultée."
+    ],
+    "edge": [
+      "Un projet qui relie une méthode mathématique à un problème de terrain, avec un code propre et reproductible.",
+      "Savoir expliquer un modèle de substitution ou une incertitude à un ingénieur sans jargon.",
+      "Une double compétence : mathématiques appliquées et connaissance d'un secteur."
+    ],
+    "pitfalls": [
+      "Rester dans la théorie sans montrer de code ni de résultat appliqué.",
+      "Ignorer que le titre varie : « data scientist », « ingénieur de recherche » ou « quantitative analyst » recouvrent des postes voisins.",
+      "Sous-estimer l'expérience demandée : les deux annonces consultées visent au moins deux ans et au moins trois ans."
+    ],
+    "notForYou": [
+      "Vous voulez démontrer des théorèmes plutôt que résoudre un problème d'ingénieur.",
+      "Vous n'aimez pas expliquer vos méthodes à des non-mathématiciens."
+    ],
+    "thisWeek": "Choisissez une méthode de votre thèse (optimisation, modèle de substitution, estimation d'incertitude), codez-la en Python sur un exemple réel et publiez-la avec un README qui explique à qui elle sert.",
+    "jobAd": {
+      "title": "Ingénieur en mathématiques appliquées",
+      "employer": "Groupe aérospatial et de défense, équipe de méthodes numériques avancées",
+      "context": "Le poste se situe dans l'équipe Advanced Numerical Methods. Il porte sur les mathématiques appliquées de la feuille de route de recherche et technologie, et sur les activités de modèles de langage, d'IA générative et d'agents du département.",
+      "missions": [
+        "Réaliser une partie des activités de mathématiques appliquées de la feuille de route de recherche et technologie.",
+        "Aider à animer des formations de mathématiques appliquées et soutenir les utilisateurs.",
+        "Contribuer au développement de nouvelles fonctionnalités du service.",
+        "Piloter les activités de modèles de langage, d'IA générative et d'agents du département.",
+        "Mettre à jour la feuille de route annuelle et assurer le lien avec les autres services."
+      ],
+      "profile": [
+        "Un bac plus cinq ou un diplôme d'ingénieur en mathématiques appliquées.",
+        "Au moins deux ans d'expérience en mathématiques appliquées (modèles de substitution, propagation d'incertitudes, optimisation numérique, science des données, apprentissage automatique) ; l'IA générative est un atout.",
+        "Python indispensable, avec une expérience de TensorFlow, PyTorch ou scikit-learn.",
+        "Anglais parlé.",
+        "Travail en équipe, capacité à expliquer des concepts techniques complexes, autonomie et curiosité."
+      ],
+      "conditions": [
+        "CDI au forfait en jours, au Haillan, près de Bordeaux.",
+        "Habilitation de défense du ministère des Armées requise, avec enquête administrative.",
+        "Salaire non précisé dans l'annonce."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An applied mathematics engineer applies mathematics to a company's concrete problems: surrogate models, uncertainty propagation, optimisation, machine learning. You work with domain engineers in aerospace, energy, finance or industry.",
+    "week": [
+      "Model a physical or economic problem and choose the suitable method.",
+      "Develop and validate numerical, optimisation or machine learning methods.",
+      "Program in Python and make the methods available to engineers.",
+      "Run training sessions and support the users of the tools.",
+      "Follow the literature and evolve the team's roadmap."
+    ],
+    "skills": [
+      {
+        "text": "Applied mathematics: probability, statistics, optimisation, numerical computing",
+        "phd": true
+      },
+      {
+        "text": "Modelling a real problem and choosing a suitable method",
+        "phd": true
+      },
+      {
+        "text": "Validation of numerical methods: uncertainty propagation, comparison with data or reference codes",
+        "phd": true
+      },
+      {
+        "text": "Running training sessions and supporting the engineers who use the computing tools",
+        "phd": true
+      },
+      {
+        "text": "Solid Python and machine learning libraries (TensorFlow, PyTorch, scikit-learn)",
+        "phd": false
+      },
+      {
+        "text": "Sector knowledge: aerospace and defence, credit risk",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A bac plus five or an engineering degree in applied mathematics, with at least two years of experience in the ad of an aerospace group; a doctorate in mathematics or applied physics is a natural asset.",
+      "For quantitative finance, a master's in quantitative finance, applied mathematics or statistics, with at least three years in credit risk modelling in a fintech's ad.",
+      "Some posts require a defence clearance: the ArianeGroup ad specifies a clearance from the Ministry of the Armed Forces and an administrative check, so plan ahead."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this job. The two ads consulted do not state a salary."
+    },
+    "employers": [
+      "Aerospace and defence groups, such as ArianeGroup (Advanced Numerical Methods team), whose ad was consulted.",
+      "Payment and credit fintechs, such as Alma, whose quantitative credit risk ad was consulted."
+    ],
+    "edge": [
+      "A project linking a mathematical method to a field problem, with clean, reproducible code.",
+      "Being able to explain a surrogate model or an uncertainty to an engineer without jargon.",
+      "A dual skill set: applied mathematics and knowledge of a sector."
+    ],
+    "pitfalls": [
+      "Staying in theory without showing code or an applied result.",
+      "Overlooking that the title varies: \"data scientist\", \"research engineer\" or \"quantitative analyst\" cover neighbouring posts.",
+      "Underestimating the experience asked for: the two ads consulted ask for at least two and at least three years."
+    ],
+    "notForYou": [
+      "You want to prove theorems rather than solve an engineer's problem.",
+      "You do not like explaining your methods to non-mathematicians."
+    ],
+    "thisWeek": "Choose one method from your PhD (optimisation, surrogate model, uncertainty estimation), code it in Python on a real example and publish it with a README explaining who it serves.",
+    "jobAd": {
+      "title": "Applied Mathematics Engineer",
+      "employer": "Aerospace and defence group, advanced numerical methods team",
+      "context": "The post sits in the Advanced Numerical Methods team. It covers the applied mathematics of the research and technology roadmap, and the department's language model, generative AI and agent activities.",
+      "missions": [
+        "Carry out part of the applied mathematics activities of the research and technology roadmap.",
+        "Help run applied mathematics training sessions and support users.",
+        "Contribute to developing new features of the service.",
+        "Lead the department's language model, generative AI and agent activities.",
+        "Update the annual roadmap and liaise with other services."
+      ],
+      "profile": [
+        "A bac plus five or an engineering degree in applied mathematics.",
+        "At least two years of applied mathematics experience (surrogate models, uncertainty propagation, numerical optimisation, data science, machine learning); generative AI is an asset.",
+        "Python essential, with experience of TensorFlow, PyTorch or scikit-learn.",
+        "Spoken English.",
+        "Teamwork, ability to explain complex technical concepts, autonomy and curiosity."
+      ],
+      "conditions": [
+        "Permanent contract on a days-based work arrangement, in Le Haillan near Bordeaux.",
+        "Defence clearance from the Ministry of the Armed Forces required, with an administrative check.",
+        "Salary not stated in the ad."
+      ]
+    }
+  }
+}

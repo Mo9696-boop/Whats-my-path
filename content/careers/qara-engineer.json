@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "qara-engineer",
+  "slug": "ingenieur-qualite-affaires-reglementaires",
+  "updated": "2026-12-21",
+  "titles": [
+    "Ingénieur qualité et affaires réglementaires",
+    "Ingénieur QARA",
+    "Chargé qualité et réglementaire",
+    "Ingénieur assurance qualité dispositifs médicaux",
+    "QARA engineer"
+  ],
+  "search": "ingénieur QARA",
+  "research": false,
+  "related": [
+    "regulatory-affairs-specialist",
+    "quality-systems-manager",
+    "regulatory-compliance-officer-prrc"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Responsable des affaires réglementaires",
+      "year": 2020,
+      "url": "https://www.snitem.fr/wp-content/uploads/2020/12/Responsable-des-affaires-reglementaires.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre QARA Engineer, Metyos (start-up de dispositifs médicaux), Snitem (offre retirée, mise à jour en février 2025)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/qara-engineer-f-h",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Manager Affaires Réglementaires et Assurance Qualité, start-up deeptech de dispositifs médicaux à Lyon via un cabinet de recrutement, Snitem (offre retirée)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/manager-affaires-reglementaires-et-assurance-qualite-f-h/",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chargé Assurance Qualité, client du secteur des dispositifs médicaux, Michael Page (intérim de six mois, Choisy-le-Roi)",
+      "url": "https://www.michaelpage.fr/job-detail/charge-assurance-qualite-fh/ref/jn-122026-7168354",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page de résultats Michael Page « medical devices » (plusieurs offres, pas d’annonce individuelle)",
+      "url": "https://www.michaelpage.fr/jobs/medical-devices",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur QARA, pour quality assurance et regulatory affairs, tient à la fois la qualité et la réglementation d'un fabricant de dispositifs médicaux. Dans une jeune entreprise, il est souvent l'une des rares personnes à connaître le règlement européen (MDR) et le système qualité. Le poste est plus accessible que celui de responsable : l'offre de Metyos convient aux débutants ou aux premières années dans le secteur.",
+    "week": [
+      "Tenir à jour les procédures du système qualité et les enregistrements.",
+      "Préparer la documentation technique et le dossier de marquage CE d'un produit selon le règlement européen (MDR).",
+      "Suivre les actions correctives et préventives et les réclamations.",
+      "Répondre à un organisme notifié ou à un client lors d'un audit.",
+      "Veiller aux changements de réglementation et aux conséquences pour le produit."
+    ],
+    "skills": [
+      {
+        "text": "Lecture critique de normes et du règlement européen",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de documentation technique",
+        "phd": true
+      },
+      {
+        "text": "Polyvalence et autonomie dans une petite équipe",
+        "phd": true
+      },
+      {
+        "text": "Connaissance du système de management de la qualité des dispositifs médicaux",
+        "phd": false
+      },
+      {
+        "text": "Marquage CE et documentation technique",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'ingénieur QARA de Metyos, une start-up parisienne de patch connecté, convient aux profils juniors ou en première expérience dans les dispositifs médicaux, avec un niveau master ou ingénieur.",
+      "L'offre de manager affaires réglementaires et assurance qualité d'une start-up lyonnaise demande cinq ans en dispositifs médicaux, dont la mise sur le marché d'un dispositif de classe IIa ou supérieure : c'est le palier suivant.",
+      "Pour le poste de responsable des affaires réglementaires, la fiche Snitem cite un master en affaires réglementaires, en ingénierie de la santé, en sciences de la vie ou en droit de la santé, et une expérience de cinq à huit ans dans la réglementation ou la qualité des dispositifs médicaux."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec «  les métiers de la qualité » : médiane de 51 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 76 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Famille Apec «  les métiers des brevets et affaires réglementaires » : médiane de 52 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 75 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre au poste d'ingénieur QARA. Ces familles regroupent des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Start-up et PME de dispositifs médicaux, y compris de logiciels médicaux et de dispositifs connectés.",
+      "Fabricants de dispositifs médicaux plus anciens, qui séparent parfois qualité et affaires réglementaires : le Snitem note que le périmètre du poste varie selon l'entreprise.",
+      "Cabinets de recrutement comme Michael Page ou Talents Solutions, qui publient ces postes sans nommer leur client."
+    ],
+    "edge": [
+      "Montrer que vous savez lire une norme et la traduire en procédure applicable.",
+      "Une première exposition à la documentation d'un produit, même en recherche appliquée.",
+      "Une familiarité avec le règlement européen sur les dispositifs médicaux."
+    ],
+    "pitfalls": [
+      "Croire que le poste est de la recherche appliquée : l'essentiel est de la documentation et du suivi de conformité.",
+      "Sous-estimer le rythme d'une petite entreprise, où vous tenez qualité, réglementation et soumissions avec très peu de collègues."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir le produit plutôt que le documenter.",
+      "Vous préférez une spécialité étroite à une fonction large."
+    ],
+    "thisWeek": "Lisez la fiche Snitem «  responsable des affaires réglementaires » et notez les cinq termes que vous ne maîtrisez pas encore, puis cherchez chacun.",
+    "jobAd": {
+      "title": "Ingénieur(e) QARA (dispositifs médicaux)",
+      "employer": "Start-up de dispositifs médicaux",
+      "context": "Une jeune entreprise de dispositifs médicaux a besoin d'une personne pour tenir ensemble qualité et réglementation avant et après la mise sur le marché, en lien direct avec la direction.",
+      "missions": [
+        "Mettre en place et maintenir un système qualité conforme aux exigences européennes, américaines (FDA) et internationales.",
+        "Vérifier que les produits et leur étiquetage respectent les réglementations nationales et internationales.",
+        "Piloter la mise sur le marché : préparer et déposer les dossiers réglementaires et la documentation de marquage CE.",
+        "Gérer les actions correctives et préventives (CAPA), la gestion des changements, les fournisseurs et les réclamations.",
+        "Préparer les audits des organismes notifiés et des clients.",
+        "Définir la stratégie qualité et réglementaire avec la direction."
+      ],
+      "profile": [
+        "Un niveau master ou un diplôme d'ingénieur (Metyos) ; un master en affaires réglementaires, en ingénierie de la santé ou en sciences de la vie est cité par le Snitem.",
+        "Débutant ou premières années dans les dispositifs médicaux pour le poste d'ingénieur ; cinq ans pour le poste de manager.",
+        "Connaissance du règlement européen sur les dispositifs médicaux (MDR) et des normes de qualité du secteur.",
+        "Sens de la rédaction et capacité à travailler en direct avec la direction.",
+        "Anglais courant exigé, français apprécié."
+      ],
+      "conditions": [
+        "CDI à Paris pour une start-up de dispositifs médicaux.",
+        "Salaire annoncé de 40 000 à 50 000 € brut annuels (offre QARA Engineer, Snitem, consultée en décembre 2026).",
+        "Pour comparaison, le poste de manager à Lyon affiche 60 à 70 k€ (offre Manager Affaires Réglementaires et Assurance Qualité, Snitem, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The QARA engineer, for quality assurance and regulatory affairs, holds both quality and regulation for a medical device manufacturer. In a young company, they are often one of the few people who know the European regulation (MDR) and the quality system. The post is more accessible than the manager one: the Metyos ad suits beginners or people in their first years in the sector.",
+    "week": [
+      "Keep the quality system procedures and records up to date.",
+      "Prepare the technical documentation and CE marking file of a product under the European regulation (MDR).",
+      "Follow corrective and preventive actions and complaints.",
+      "Answer a notified body or a customer during an audit.",
+      "Watch regulatory changes and their consequences for the product."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading of standards and of the European regulation",
+        "phd": true
+      },
+      {
+        "text": "Writing technical documentation",
+        "phd": true
+      },
+      {
+        "text": "Versatility and autonomy in a small team",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of the medical device quality management system",
+        "phd": false
+      },
+      {
+        "text": "CE marking and technical documentation",
+        "phd": false
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The QARA engineer ad from Metyos, a Paris connected-patch start-up, suits junior profiles or people in a first experience in medical devices, at master's or engineering level.",
+      "The regulatory affairs and quality assurance manager ad from a Lyon start-up asks for five years in medical devices, including bringing at least one class IIa or higher device to market: this is the next step.",
+      "For the regulatory affairs manager post, the Snitem sheet cites a master's in regulatory affairs, health engineering, life sciences or health law, and five to eight years of experience in regulation or quality for medical devices."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"quality jobs\": median €51k gross per year among private-sector managers; 80% earn between €38k and €76k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec family \"patents and regulatory affairs\": median €52k gross per year among private-sector managers; 80% earn between €38k and €75k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the QARA engineer post. These families group managers already in post, all ages together; they are not starting salaries."
+    },
+    "employers": [
+      "Medical device start-ups and SMEs, including medical software and connected devices.",
+      "Older medical device manufacturers, which sometimes separate quality and regulatory affairs: Snitem notes that the scope of the post varies by company.",
+      "Recruitment firms such as Michael Page or Talents Solutions, which publish these posts without naming their client."
+    ],
+    "edge": [
+      "Showing that you can read a standard and turn it into a workable procedure.",
+      "A first exposure to a product's documentation, even in applied research.",
+      "Familiarity with the European medical device regulation."
+    ],
+    "pitfalls": [
+      "Believing the job is applied research: most of it is documentation and compliance follow-up.",
+      "Underestimating the pace of a small company, where you handle quality, regulation and submissions with very few colleagues."
+    ],
+    "notForYou": [
+      "You want to design the product rather than document it.",
+      "You prefer a narrow specialty to a wide function."
+    ],
+    "thisWeek": "Read the Snitem sheet on the regulatory affairs manager and note the five terms you do not yet master, then look each one up.",
+    "jobAd": {
+      "title": "QARA Engineer (medical devices)",
+      "employer": "Medical device start-up",
+      "context": "A young medical device company needs someone to hold quality and regulation together before and after market launch, working directly with management.",
+      "missions": [
+        "Set up and maintain a quality system that meets European, American (FDA) and international requirements.",
+        "Check that products and their labelling comply with national and international regulations.",
+        "Run market launch: prepare and file the regulatory dossiers and the CE marking documentation.",
+        "Manage corrective and preventive actions (CAPA), change control, suppliers and complaints.",
+        "Prepare notified body and customer audits.",
+        "Define the quality and regulatory strategy with management."
+      ],
+      "profile": [
+        "A master's level or an engineering degree (Metyos); a master's in regulatory affairs, health engineering or life sciences is cited by Snitem.",
+        "Beginner or first years in medical devices for the engineer post; five years for the manager post.",
+        "Knowledge of the European medical device regulation (MDR) and of the sector's quality standards.",
+        "Writing skills and the ability to work directly with management.",
+        "Fluent English required, French appreciated."
+      ],
+      "conditions": [
+        "Permanent contract in Paris for a medical device start-up.",
+        "Salary advertised at €40,000 to €50,000 gross per year (QARA Engineer ad, Snitem, consulted December 2026).",
+        "For comparison, the manager post in Lyon advertises €60k to €70k (Manager Affaires Réglementaires et Assurance Qualité ad, Snitem, consulted December 2026)."
+      ]
+    }
+  }
+}

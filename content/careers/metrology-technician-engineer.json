@@ -1,0 +1,222 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "metrology-technician-engineer",
+  "slug": "metrologue",
+  "updated": "2026-12-21",
+  "titles": [
+    "Métrologue",
+    "Technicien métrologue",
+    "Ingénieur métrologue",
+    "Responsable métrologie",
+    "Metrologist"
+  ],
+  "search": "métrologue",
+  "research": false,
+  "related": [
+    "quality-control-technician",
+    "qualification-validation-officer",
+    "quality-assurance-technician"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien métrologie, fabricant de dispositifs médicaux à Bois-d'Arcy, Michael Page (intérim à temps partiel)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-metrologie-hf/ref/jn-122026-7158539",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien métrologie, fabricant d'outillage à Savigny-sur-Orge (hors santé), Michael Page (CDI)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-m%C3%A9trologie-hf/ref/jn-042025-6725177",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Leem « Métrologue » (référentiel des entreprises du médicament, pas une annonce)",
+      "url": "https://www.leem.org/sites/default/files/2024-07/Metrologue.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le métrologue garantit que les mesures sont justes : il étalonne et vérifie les instruments, tient leur suivi et conseille sur l'incertitude des résultats. Dans l'industrie de santé, il intervient dans les laboratoires de contrôle, la production et les dispositifs médicaux. Le Leem présente le métier comme accessible aux débutants qui ont une formation complémentaire.",
+    "week": [
+      "Étalonner et vérifier, selon le planning, des instruments de température, de pression et de dimension raccordés aux étalons nationaux.",
+      "Calculer l'incertitude de mesure d'un instrument et décider s'il reste adapté à son usage.",
+      "Mettre à jour la GMAO : planning d'étalonnage, certificats, équipements hors tolérance.",
+      "Rédiger ou relire une procédure de mesure et suivre les sous-traitants d'étalonnage.",
+      "Conseiller la production ou le laboratoire sur la précision attendue et répondre aux audits."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension de l'erreur et de l'incertitude de mesure",
+        "phd": true
+      },
+      {
+        "text": "Statistiques appliquées",
+        "phd": true
+      },
+      {
+        "text": "Rigueur dans le suivi de la documentation",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des méthodes d'étalonnage et des équipements de mesure",
+        "phd": false
+      },
+      {
+        "text": "Respect des procédures et de la traçabilité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem présente le métier comme accessible aux débutants avec une formation complémentaire : les diplômes cités vont du BTS (techniques physiques pour l'industrie et le laboratoire, métiers de la mesure) au CQPM de technicien métrologue.",
+      "Les deux offres consultées sont des postes de technicien, avec une formation technique du baccalauréat à la licence, idéalement en mesures physiques ou en métrologie.",
+      "Les évolutions citées vont vers un poste de responsable qualité ou d'ingénieur métrologue, avec une formation complémentaire."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Aucun chiffre propre à ce métier. Famille Apec « les métiers de l'instrumentation et des essais », qui inclut le métrologue : médiane de 49 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 38 et 70 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, alors que beaucoup de postes de métrologue sont des postes de technicien, moins rémunérés ; ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et leurs sites de production.",
+      "Fabricants de dispositifs médicaux.",
+      "Industries qui disposent d'un parc d'instruments de mesure à tenir à jour."
+    ],
+    "edge": [
+      "Le calcul d'incertitude de mesure, demandé explicitement dans l'offre de fabricant de dispositifs médicaux consultée.",
+      "Une formation complémentaire en métrologie, que le Leem juge utile."
+    ],
+    "pitfalls": [
+      "Viser le titre d'ingénieur sans expérience de technicien : les offres consultées sont des postes de technicien.",
+      "Sous-estimer la place de l'administratif, des certificats et de la GMAO."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir de nouveaux protocoles scientifiques.",
+      "Vous n'aimez pas la maintenance et le suivi d'équipements."
+    ],
+    "thisWeek": "Lisez la fiche Leem du métrologue et listez les instruments de votre laboratoire dont vous connaissez la dernière vérification.",
+    "jobAd": {
+      "title": "Technicien(ne) métrologue (industrie de santé)",
+      "employer": "Fabricant de dispositifs médicaux ou industriel pharmaceutique",
+      "context": "Le service qualité ou le laboratoire cherche un technicien pour garantir la fiabilité d'un parc de plus de huit cents instruments de mesure, dans un environnement de production réglementé.",
+      "missions": [
+        "Gérer le suivi métrologique du parc d'équipements de mesure.",
+        "Contrôler la température, la pression et les dimensions.",
+        "Calculer les incertitudes de mesure et rédiger les rapports.",
+        "Vérifier le raccordement aux étalons nationaux et internationaux.",
+        "Élaborer les procédures de métrologie et suivre les sous-traitants.",
+        "Contribuer à la GMAO et gérer les consommables.",
+        "Suivre au quotidien les paramètres environnementaux."
+      ],
+      "profile": [
+        "Une formation technique du baccalauréat à la licence, idéalement en mesures physiques ou en métrologie.",
+        "Maîtrise des calculs d'incertitude et de la GMAO.",
+        "Connaissance des exigences d'accréditation de type COFRAC.",
+        "Rigueur et sens de la documentation."
+      ],
+      "conditions": [
+        "Intérim à temps partiel (trois jours par semaine) pendant six mois à Bois-d'Arcy pour l'offre de fabricant de dispositifs médicaux ; CDI à Savigny-sur-Orge pour l'offre d'outillage.",
+        "Salaire annoncé de 40 000 à 45 000 € brut annuels pour l'intérim à Bois-d'Arcy (offre Technicien métrologie, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 30 000 à 31 000 € brut annuels pour le CDI à Savigny-sur-Orge (offre Technicien métrologie, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The metrologist makes sure measurements are right: they calibrate and check instruments, keep track of them and advise on the uncertainty of results. In the health industry, they work in control laboratories, production and medical devices. Leem presents the job as open to beginners with complementary training.",
+    "week": [
+      "Calibrate and check, on schedule, temperature, pressure and dimension instruments traceable to national standards.",
+      "Calculate the measurement uncertainty of an instrument and decide whether it remains fit for its use.",
+      "Update the maintenance management system (CMMS): calibration schedule, certificates, out-of-tolerance equipment.",
+      "Write or review a measurement procedure and follow the calibration subcontractors.",
+      "Advise production or the laboratory on the accuracy needed and answer audits."
+    ],
+    "skills": [
+      {
+        "text": "Understanding measurement error and uncertainty",
+        "phd": true
+      },
+      {
+        "text": "Applied statistics",
+        "phd": true
+      },
+      {
+        "text": "Rigour in following documentation",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of calibration methods and measuring equipment",
+        "phd": false
+      },
+      {
+        "text": "Respect for procedures and traceability",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem presents the job as open to beginners with complementary training: the qualifications named range from the BTS (physical techniques for industry and the laboratory, measurement jobs) to the CQPM metrology technician.",
+      "Both ads consulted are technician posts, with technical training from the baccalaureate to the bachelor's level, ideally in physical measurement or metrology.",
+      "The career paths named lead to a quality manager or metrology engineer post, with complementary training."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "No figure specific to this career. Apec family \"instrumentation and testing jobs\", which includes the metrologist: median €49k gross per year (fixed and variable) among private-sector managers; 80% earn between €38k and €70k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, while many metrologist posts are lower-paid technician posts; they are not starting salaries."
+    },
+    "employers": [
+      "Pharmaceutical companies and their production sites.",
+      "Medical device manufacturers.",
+      "Industries with a fleet of measuring instruments to keep up to date."
+    ],
+    "edge": [
+      "Measurement uncertainty calculation, explicitly asked for in the medical device manufacturer ad consulted.",
+      "Complementary training in metrology, which Leem finds useful."
+    ],
+    "pitfalls": [
+      "Aiming for the engineer title without technician experience: the ads consulted are technician posts.",
+      "Underestimating the place of paperwork, certificates and the CMMS."
+    ],
+    "notForYou": [
+      "You want to design new scientific protocols.",
+      "You dislike maintenance and equipment follow-up."
+    ],
+    "thisWeek": "Read the Leem sheet on the metrologist and list the instruments in your lab whose last check you know.",
+    "jobAd": {
+      "title": "Metrology Technician (health industry)",
+      "employer": "Medical device manufacturer or pharmaceutical company",
+      "context": "The quality department or laboratory is looking for a technician to keep a fleet of more than eight hundred measuring instruments reliable, in a regulated production environment.",
+      "missions": [
+        "Manage the metrological follow-up of the measuring equipment fleet.",
+        "Check temperature, pressure and dimensions.",
+        "Calculate measurement uncertainties and write the reports.",
+        "Check traceability to national and international standards.",
+        "Draw up metrology procedures and follow subcontractors.",
+        "Contribute to the CMMS and manage consumables.",
+        "Follow the environmental parameters daily."
+      ],
+      "profile": [
+        "Technical training from the baccalaureate to the bachelor's level, ideally in physical measurement or metrology.",
+        "Command of uncertainty calculations and of the CMMS.",
+        "Knowledge of COFRAC-type accreditation requirements.",
+        "Rigour and a sense of documentation."
+      ],
+      "conditions": [
+        "Part-time temp contract (three days a week) for six months in Bois-d'Arcy for the medical device manufacturer ad; permanent contract in Savigny-sur-Orge for the tooling ad.",
+        "Salary advertised at €40,000 to €45,000 gross per year for the Bois-d'Arcy temp post (Technicien métrologie ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €30,000 to €31,000 gross per year for the Savigny-sur-Orge permanent post (Technicien métrologie ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

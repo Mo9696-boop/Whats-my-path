@@ -1,0 +1,236 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "r-d-engineer",
+  "slug": "ingenieur-rd",
+  "updated": "2026-12-21",
+  "titles": [
+    "Ingénieur R&D",
+    "Ingénieur(e) de recherche et développement",
+    "R&D Engineer",
+    "R&D Scientist / Engineer",
+    "Ingénieur développement de tests"
+  ],
+  "search": "ingénieur R&D",
+  "research": false,
+  "related": [
+    "applied-research-engineer",
+    "r-d-project-manager",
+    "biotechnology-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre System Verification & Assay development R&D Scientist / Engineer, société d'instrumentation en sciences de la vie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/stilla-technologies/jobs/system-verification-assay-development-r-d-scientist-engineer-h-f_villejuif",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Product Development Scientist, Stem Cell, fournisseur de milieux de culture cellulaire, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/takara-bio/jobs/function-title-product-development-scientist-stem-cell_saint-germain-en-laye",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Ingénieur R&D (services de validation), groupe pharmaceutique et scientifique, Connexion-Emploi (offre archivée)",
+      "url": "https://www.connexion-emploi.com/fr/o/ingenieur-r-d-f-h-molsheim",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur R&D conçoit, teste et améliore des produits ou des méthodes en entreprise, dans la santé, le diagnostic ou la chimie. Vous menez des essais, vous comparez les résultats à un cahier des charges et vous rédigez la documentation technique qui permet de passer à la production.",
+    "week": [
+      "Définir et lancer les essais qui valident une version d'un produit, d'un réactif ou d'une méthode.",
+      "Analyser les données de performance et les comparer aux exigences de qualité, de réglementation ou des clients.",
+      "Résoudre les problèmes rencontrés avec les équipes de biologie, d'ingénierie et de logiciel.",
+      "Rédiger les protocoles, les rapports d'essais et les procédures de développement.",
+      "Présenter l'avancement au responsable de projet et préparer le transfert vers la production."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'essais et analyse critique des données",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise pratique d'une famille de techniques de laboratoire, par exemple la biologie moléculaire ou la chimie analytique",
+        "phd": true
+      },
+      {
+        "text": "Dépannage méthodique d'un protocole ou d'un instrument",
+        "phd": true
+      },
+      {
+        "text": "Documentation rigoureuse et traçabilité des essais",
+        "phd": false
+      },
+      {
+        "text": "Cadre réglementaire du diagnostic : règlement européen sur les dispositifs médicaux de diagnostic in vitro (IVDR) et norme de qualité des dispositifs médicaux",
+        "phd": false
+      },
+      {
+        "text": "Travail avec les équipes de biologie, d'ingénierie, d'optique et de logiciel, et avec la qualité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un premier poste de laboratoire en entreprise : plusieurs offres consultées demandent une expérience industrielle en développement de tests ou de produits, que l'on acquiert en CDD ou en stage de fin d'études.",
+      "Après une thèse CIFRE, qui se déroule dans une entreprise : le doctorant y est salarié et sa mission de recherche devient le sujet de la thèse, ce qui donne l'expérience industrielle que les offres demandent.",
+      "Par un poste de validation ou de documentation technique dans un groupe pharmaceutique : l'offre de Merck consultée ne fixait pas d'années d'expérience, mais demandait un master ou un diplôme d'ingénieur et l'habitude des normes de qualité exigeantes."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie R&D » chez les cadres du privé : médiane de 46 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 36 et 63 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Sociétés d'instruments et de diagnostic en sciences de la vie, par exemple Stilla Technologies ou bioMérieux.",
+      "Fournisseurs de réactifs et de milieux de culture, par exemple Takara Bio Europe.",
+      "Groupes pharmaceutiques et scientifiques, par exemple Merck, dont une offre d'ingénieur R&D portait sur les documents de validation destinés aux clients.",
+      "Start-up de biotechnologies et de technologies de la santé."
+    ],
+    "edge": [
+      "Présenter un essai que vous avez conçu de bout en bout, avec le résultat que vous en avez tiré.",
+      "Parler le langage de la qualité : traçabilité, procédures, validation.",
+      "Un anglais technique solide, que plusieurs offres demandent en plus du français."
+    ],
+    "pitfalls": [
+      "Décrire votre sujet de thèse au lieu de ce que vous savez faire : techniques, essais menés, résultats.",
+      "Négliger la documentation et la qualité, très présentes dans les missions.",
+      "Ne regarder que les offres « junior » : les offres consultées demandent déjà deux ans d'expérience en entreprise."
+    ],
+    "notForYou": [
+      "Vous voulez poser vos propres questions de recherche sans cahier des charges.",
+      "Rédiger des procédures et des rapports de validation vous ennuie."
+    ],
+    "thisWeek": "Lisez trois offres d'ingénieur R&D qui vous plaisent, notez les techniques qui reviennent, puis réécrivez deux lignes de votre CV avec ces mots exacts, à condition qu'ils correspondent à ce que vous avez réellement fait.",
+    "jobAd": {
+      "title": "Ingénieur(e) R&D, développement de tests et vérification de systèmes de diagnostic",
+      "employer": "Entreprise de biotechnologies et d'instruments de diagnostic, de taille moyenne, en région parisienne",
+      "context": "L'équipe de développement produit, qui réunit biologie, ingénierie, optique et logiciel, recrute pour faire évoluer ses instruments, ses consommables et ses réactifs. Le poste combine la vérification des systèmes et le développement de tests.",
+      "missions": [
+        "Concevoir et exécuter des protocoles de vérification et de validation pour les instruments, les consommables et les réactifs.",
+        "Analyser les données de performance par rapport aux exigences de qualité, de réglementation et des clients.",
+        "Concevoir, réaliser et analyser des expériences de développement de nouvelles formulations de réactifs et de nouveaux tests.",
+        "Résoudre les problèmes avec les équipes de biologie, d'ingénierie et de logiciel, et contribuer aux analyses de risques.",
+        "Rédiger et mettre à jour les protocoles de laboratoire et les procédures de développement.",
+        "Participer à l'ingénierie de maintien des produits et aux activités après mise sur le marché."
+      ],
+      "profile": [
+        "Un master, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologies, biochimie ou domaine proche.",
+        "Une expérience en développement de tests, en développement de produits ou en vérification de systèmes, de deux à cinq ans dans l'offre de référence ; le diagnostic ou le dispositif médical est un plus.",
+        "Une pratique concrète des techniques de biologie moléculaire, comme la PCR et le séquençage.",
+        "Rigueur, esprit d'analyse et sens du dépannage, en autonomie comme en équipe.",
+        "Un bon niveau de communication écrite en français et en anglais."
+      ],
+      "conditions": [
+        "CDI, statut cadre, avec une présence au laboratoire.",
+        "Télétravail occasionnel, un à deux jours par semaine dans l'une des offres consultées.",
+        "Salaire annoncé de 40 à 45 k€ (offre System Verification & Assay development R&D Scientist / Engineer, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An R&D engineer designs, tests and improves products or methods in a company, in health, diagnostics or chemistry. You run trials, compare the results with a specification and write the technical documentation that allows the move to production.",
+    "week": [
+      "Define and launch the trials that validate a version of a product, a reagent or a method.",
+      "Analyse performance data and compare it with quality, regulatory or customer requirements.",
+      "Solve the problems that come up with the biology, engineering and software teams.",
+      "Write protocols, trial reports and development procedures.",
+      "Present progress to the project lead and prepare the transfer to production."
+    ],
+    "skills": [
+      {
+        "text": "Trial design and critical analysis of data",
+        "phd": true
+      },
+      {
+        "text": "Hands-on command of a family of lab techniques, for example molecular biology or analytical chemistry",
+        "phd": true
+      },
+      {
+        "text": "Methodical troubleshooting of a protocol or an instrument",
+        "phd": true
+      },
+      {
+        "text": "Rigorous documentation and traceability of trials",
+        "phd": false
+      },
+      {
+        "text": "Regulatory framework of diagnostics: the European regulation on in vitro diagnostic medical devices (IVDR) and the quality standard for medical devices",
+        "phd": false
+      },
+      {
+        "text": "Working with the biology, engineering, optics and software teams, and with quality",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a first lab post in a company: several ads consulted ask for industry experience in assay or product development, which you build in a fixed-term contract or a final-year internship.",
+      "After a CIFRE PhD, which takes place in a company: the doctoral student is an employee there and the research assignment becomes the thesis subject, which gives the industry experience the ads ask for.",
+      "Through a validation or technical documentation post in a pharmaceutical group: the Merck ad consulted set no years of experience, but asked for a master's or an engineering degree and familiarity with demanding quality standards."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"R&D engineering\" family among private-sector managers: median €46k gross per year (fixed and variable); 80% earn between €36k and €63k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Life-science instrument and diagnostics companies, for example Stilla Technologies or bioMérieux.",
+      "Suppliers of reagents and culture media, for example Takara Bio Europe.",
+      "Pharmaceutical and scientific groups, for example Merck, one of whose R&D engineer ads covered validation documents for customers.",
+      "Biotech and health technology start-ups."
+    ],
+    "edge": [
+      "Presenting a trial you designed from start to finish, with the result you drew from it.",
+      "Speaking the language of quality: traceability, procedures, validation.",
+      "Solid technical English, which several ads ask for in addition to French."
+    ],
+    "pitfalls": [
+      "Describing your PhD topic instead of what you can do: techniques, trials run, results.",
+      "Neglecting documentation and quality, which are prominent in the tasks.",
+      "Looking only at \"junior\" ads: the ads consulted already ask for two years of experience in a company."
+    ],
+    "notForYou": [
+      "You want to pose your own research questions without a specification.",
+      "Writing procedures and validation reports bores you."
+    ],
+    "thisWeek": "Read three R&D engineer ads that appeal to you, note the techniques that come up again and again, then rewrite two lines of your CV with those exact words, provided they match what you really did.",
+    "jobAd": {
+      "title": "R&D Engineer, assay development and diagnostic system verification",
+      "employer": "Mid-sized biotech and diagnostic instrument company in the Paris region",
+      "context": "The product development team, which brings together biology, engineering, optics and software, is hiring to develop its instruments, consumables and reagents. The role combines system verification and assay development.",
+      "missions": [
+        "Design and run verification and validation protocols for instruments, consumables and reagents.",
+        "Analyse performance data against quality, regulatory and customer requirements.",
+        "Design, run and analyse experiments to develop new reagent formulations and new assays.",
+        "Solve problems with the biology, engineering and software teams, and contribute to risk analyses.",
+        "Write and update lab protocols and development procedures.",
+        "Take part in sustaining engineering and post-market activities."
+      ],
+      "profile": [
+        "A master's, an engineering degree or a PhD in molecular biology, biotechnology, biochemistry or a related field.",
+        "Experience in assay development, product development or system verification, two to five years in the reference ad; diagnostics or medical devices are a plus.",
+        "Hands-on command of molecular biology techniques, such as PCR and sequencing.",
+        "Rigour, analytical mind and a knack for troubleshooting, alone or in a team.",
+        "Good written communication in French and English."
+      ],
+      "conditions": [
+        "Permanent contract, manager status, with presence in the lab.",
+        "Occasional remote work, one to two days a week in one of the ads consulted.",
+        "Salary advertised at €40k to €45k (System Verification & Assay development R&D Scientist / Engineer ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

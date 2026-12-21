@@ -1,0 +1,255 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "health-outcomes-researcher",
+  "slug": "charge-etudes-pharmaco-economiques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Consultant HEOR",
+    "HEOR Manager",
+    "Consultant Health Economics & HTA",
+    "Expert médico-économie HEOR",
+    "Responsable des études pharmaco-économiques"
+  ],
+  "search": "HEOR",
+  "research": false,
+  "related": [
+    "market-access-manager",
+    "pharmacoepidemiology-rwe-lead",
+    "biostatistician"
+  ],
+  "sources": [
+    {
+      "name": "Université Paris Dauphine-PSL, fiche métier Consultant en économie de la santé",
+      "year": 2026,
+      "url": "https://dauphine.psl.eu/en/training/jobs/health-economics-consultant"
+    },
+    {
+      "name": "Offre Associate Principal, Health Economics, Health Technology Assessment, IQVIA, Paris",
+      "year": 2026,
+      "url": "https://jobs.iqvia.com/en/jobs/R1559297-7"
+    },
+    {
+      "name": "IQVIA France, L'évaluation médico-économique en France (bilan de la commission d'évaluation économique)",
+      "year": 2026,
+      "url": "https://www.iqvia.com/locations/france/blogs/2026/07/evaluation-medico-economique-en-france"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Associate Principal, Health Economics, Health Technology Assessment, cabinet de conseil et de données de santé, IQVIA, Paris",
+      "url": "https://jobs.iqvia.com/en/jobs/R1559297-7",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior MA and HEOR Biostatistician, Gif-sur-Yvette, laboratoire pharmaceutique, Servier (publiée en novembre 2026)",
+      "url": "https://jobs.servier.com/job/Gif-sur-Yvette-Medical-Affairs-and-HEOR-Biostatistics-Project-Lead-91190/1354104455/",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études pharmaco-économiques évalue la valeur économique et clinique d'un produit de santé : il construit des modèles coût-efficacité, analyse des données de qualité de vie et d'usage, et prépare les dossiers destinés aux autorités qui décident du remboursement. Il travaille en laboratoire pharmaceutique, en cabinet de conseil spécialisé ou en société d'études.",
+    "week": [
+      "Construire ou adapter un modèle coût-efficacité ou d'impact budgétaire pour un produit, avec les équipes médicales et les statisticiens.",
+      "Réaliser des revues systématiques de la littérature et des comparaisons indirectes entre traitements.",
+      "Analyser des données de qualité de vie, de coûts et d'usage en vie réelle.",
+      "Rédiger des dossiers de valeur et des soumissions pour les autorités d'évaluation des technologies de santé.",
+      "Suivre l'évolution des exigences de ces autorités et présenter les résultats et leurs limites aux équipes d'accès au marché, aux clients ou à la direction."
+    ],
+    "skills": [
+      {
+        "text": "Statistiques et programmation en R ou en SAS",
+        "phd": true
+      },
+      {
+        "text": "Revue systématique de la littérature et synthèse des preuves",
+        "phd": true
+      },
+      {
+        "text": "Rédaction scientifique claire, y compris en anglais",
+        "phd": true
+      },
+      {
+        "text": "Modélisation médico-économique (coût-efficacité, impact budgétaire)",
+        "phd": false
+      },
+      {
+        "text": "Comparaisons indirectes de traitements",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du système de santé et des procédures d'évaluation des produits de santé",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet et relation avec les clients ou les équipes internes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un master en économie de la santé ou en évaluation des technologies de santé, orienté accès au marché : l'offre d'IQVIA à Paris exige un master ou équivalent.",
+      "Un doctorat en économie de la santé, en santé publique ou en statistique : IQVIA le juge apprécié sans l'exiger, et Servier accepte un master ou un doctorat pour son poste de biostatisticien HEOR.",
+      "Une première expérience en cabinet de conseil spécialisé : l'offre d'IQVIA vise déjà un poste confirmé, ce qui montre que l'on y arrive après plusieurs années dans le domaine."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Consultant en économie de la santé : médiane de 37 800 € brut annuel en fin d'études ; autour de dix ans d'expérience, de 45 000 à 55 000 € (Université Paris Dauphine-PSL).",
+          "source": 0
+        },
+        {
+          "text": "Offre d'un cabinet de conseil et de données de santé, Associate Principal en économie de la santé et évaluation des technologies de santé à Paris, pour sept à dix ans d'expérience : de 74 300 à 126 500 € de salaire de base annuel (offre consultée en décembre 2026).",
+          "source": 1
+        }
+      ],
+      "note": "Le premier chiffre décrit un consultant en économie de la santé auprès d'organisations de santé, plutôt en conseil de gestion que dans un poste HEOR ; le second un poste confirmé en cabinet de conseil. Aucun ne décrit un premier poste en laboratoire pharmaceutique, pour lequel je n'ai pas trouvé de chiffre public."
+    },
+    "employers": [
+      "Cabinets de conseil et sociétés d'études en santé, comme IQVIA.",
+      "Laboratoires pharmaceutiques, dans les équipes d'évaluation économique, d'accès au marché et d'affaires médicales, par exemple chez Servier.",
+      "Organisations de santé publiques et privées, qui font appel à des économistes de la santé."
+    ],
+    "edge": [
+      "Un projet de modélisation reproductible, dans un tableur documenté ou en R, sur des données publiques, avec ses hypothèses affichées.",
+      "Savoir expliquer à quelqu'un qui n'est pas économiste ce qu'est un rapport coût-efficacité et ses limites.",
+      "Savoir que, dans les avis de la commission française d'évaluation économique, la modélisation est la première source de réserves méthodologiques majeures : c'est là qu'un candidat rigoureux se distingue."
+    ],
+    "pitfalls": [
+      "Présenter des modèles sans préciser leurs hypothèses : l'évaluation porte d'abord sur la qualité de la modélisation.",
+      "Ne parler que de statistiques : les offres attendent aussi de la synthèse de la littérature, de la rédaction de dossiers et du dialogue avec des non-spécialistes.",
+      "Viser seulement le titre «  chargé d'études pharmaco-économiques » alors que les offres disent plutôt «  HEOR », «  évaluation économique » ou «  accès au marché »."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas passer de longues heures sur des hypothèses chiffrées et du code de modélisation.",
+      "Vous préférez les questions de recherche ouvertes aux délais d'un dossier à déposer."
+    ],
+    "thisWeek": "Choisissez un traitement bien documenté et construisez un modèle simple à trois états de santé dans un tableur : coûts, années de vie ajustées sur la qualité, hypothèses affichées. Rédigez ensuite une demi-page sur ses limites.",
+    "jobAd": {
+      "title": "Chargé d'études en économie de la santé (HEOR)",
+      "employer": "Cabinet de conseil en santé, ou département d'évaluation économique d'un laboratoire pharmaceutique",
+      "context": "L'équipe aide les entreprises de santé à démontrer la valeur de leurs produits auprès des autorités qui décident du remboursement. Le poste mêle modélisation, synthèse de la littérature et rédaction de dossiers.",
+      "missions": [
+        "Piloter des équipes projet et livrer les études des clients dans les délais et le budget, en étant leur interlocuteur principal.",
+        "Construire des modèles médico-économiques et mener des revues systématiques de la littérature.",
+        "Réaliser des comparaisons indirectes entre traitements et définir la stratégie de preuves pour l'évaluation des technologies de santé.",
+        "Préparer les dossiers de valeur et les soumissions aux payeurs, ainsi que les dossiers d'évaluation clinique commune et les consultations scientifiques conjointes européennes.",
+        "Apporter l'expertise méthodologique et statistique aux plans de génération de preuves en affaires médicales et en HEOR.",
+        "Soutenir le développement commercial et les propositions, et encadrer des juniors.",
+        "Superviser des prestataires externes et suivre les ressources et le planning des projets."
+      ],
+      "profile": [
+        "Master ou équivalent exigé, doctorat apprécié sans être obligatoire (IQVIA) ; master ou doctorat en biostatistique ou en statistique chez Servier.",
+        "Sept à dix ans d'expérience en HEOR ou en évaluation des technologies de santé pour le poste confirmé d'IQVIA ; au moins cinq ans chez Servier pour le poste de biostatisticien.",
+        "Maîtrise de SAS et de R, comparaisons indirectes de traitements et connaissance de la preuve en vie réelle (Servier).",
+        "Anglais courant à l'oral et à l'écrit, obligatoire chez Servier.",
+        "Connaissance des cadres d'évaluation des technologies de santé et du règlement européen sur l'évaluation des technologies de santé."
+      ],
+      "conditions": [
+        "Poste à temps plein, en mode hybride, à Paris chez IQVIA ; CDI à Gif-sur-Yvette chez Servier.",
+        "Déplacements possibles, moins d'un quart du temps pour le poste confirmé d'IQVIA."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The pharmaco-economic studies officer assesses the economic and clinical value of a health product: building cost-effectiveness models, analysing quality-of-life and usage data, and preparing the dossiers for the authorities that decide on reimbursement. The role sits in a pharmaceutical company, a specialised consultancy or a research firm.",
+    "week": [
+      "Build or adapt a cost-effectiveness or budget impact model for a product, with medical teams and statisticians.",
+      "Run systematic literature reviews and indirect comparisons between treatments.",
+      "Analyse quality-of-life, cost and real-world usage data.",
+      "Write value dossiers and submissions for health technology assessment authorities.",
+      "Follow changes in these authorities' requirements and present results and their limits to market access teams, clients or management."
+    ],
+    "skills": [
+      {
+        "text": "Statistics and programming in R or SAS",
+        "phd": true
+      },
+      {
+        "text": "Systematic literature review and evidence synthesis",
+        "phd": true
+      },
+      {
+        "text": "Clear scientific writing, including in English",
+        "phd": true
+      },
+      {
+        "text": "Health economic modelling (cost-effectiveness, budget impact)",
+        "phd": false
+      },
+      {
+        "text": "Indirect treatment comparisons",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of the health system and of health product assessment procedures",
+        "phd": false
+      },
+      {
+        "text": "Project management and dealing with clients or internal teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A master's in health economics or health technology assessment, oriented towards market access: the IQVIA ad in Paris requires a master's or equivalent.",
+      "A PhD in health economics, public health or statistics: IQVIA sees it as a plus without requiring it, and Servier accepts a master's or a doctorate for its HEOR biostatistician post.",
+      "A first experience at a specialised consultancy: the IQVIA ad already targets an experienced post, which shows that you get there after several years in the field."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Health economics consultant: median of €37,800 gross per year at the end of studies; around ten years of experience, €45,000 to €55,000 (Paris Dauphine-PSL).",
+          "source": 0
+        },
+        {
+          "text": "Ad from a health consulting and data firm, Associate Principal in health economics and health technology assessment in Paris, for seven to ten years of experience: €74,300 to €126,500 base salary per year (ad consulted December 2026).",
+          "source": 1
+        }
+      ],
+      "note": "The first figure describes a health economics consultant for health organisations, closer to management consulting than to a HEOR post; the second an experienced post at a consultancy. Neither describes a first job at a pharmaceutical company, for which I have not found a public figure."
+    },
+    "employers": [
+      "Health consultancies and research firms, such as IQVIA.",
+      "Pharmaceutical companies, in economic evaluation, market access and medical affairs teams, for example at Servier.",
+      "Public and private health organisations, which hire health economists."
+    ],
+    "edge": [
+      "A reproducible modelling project, in a documented spreadsheet or in R, on public data, with its assumptions on display.",
+      "Being able to explain to a non-economist what a cost-effectiveness ratio is and what its limits are.",
+      "Knowing that, in the opinions of the French economic evaluation committee, modelling is the main source of major methodological reservations: that is where a rigorous candidate stands out."
+    ],
+    "pitfalls": [
+      "Presenting models without stating their assumptions: assessment looks first at the quality of the modelling.",
+      "Talking only about statistics: ads also expect literature synthesis, dossier writing and dialogue with non-specialists.",
+      "Aiming only at the title \"pharmaco-economic studies officer\" when ads more often say \"HEOR\", \"economic evaluation\" or \"market access\"."
+    ],
+    "notForYou": [
+      "You do not enjoy long hours on numerical assumptions and modelling code.",
+      "You prefer open research questions to the deadlines of a dossier to submit."
+    ],
+    "thisWeek": "Pick a well-documented treatment and build a simple three-health-state model in a spreadsheet: costs, quality-adjusted life years, assumptions on display. Then write half a page on its limits.",
+    "jobAd": {
+      "title": "Health economics and outcomes research (HEOR) analyst",
+      "employer": "Health consultancy, or economic evaluation department of a pharmaceutical company",
+      "context": "The team helps health companies demonstrate the value of their products to the authorities that decide on reimbursement. The role mixes modelling, literature synthesis and dossier writing.",
+      "missions": [
+        "Lead project teams and deliver client studies on time and within budget, as the main client contact.",
+        "Build health economic models and run systematic literature reviews.",
+        "Carry out indirect treatment comparisons and define the evidence strategy for health technology assessment.",
+        "Prepare value dossiers and payer submissions, as well as the European joint clinical assessment dossiers and joint scientific consultations.",
+        "Provide methodological and statistical expertise for evidence generation plans in medical affairs and HEOR.",
+        "Support business development and proposals, and coach juniors.",
+        "Oversee external vendors and follow project resources and planning."
+      ],
+      "profile": [
+        "Master's or equivalent required, doctorate appreciated but not mandatory (IQVIA); master's or doctorate in biostatistics or statistics at Servier.",
+        "Seven to ten years of experience in HEOR or health technology assessment for the experienced IQVIA post; at least five years at Servier for the biostatistician post.",
+        "Command of SAS and R, indirect treatment comparisons and knowledge of real-world evidence (Servier).",
+        "Fluent English, spoken and written, mandatory at Servier.",
+        "Knowledge of health technology assessment frameworks and of the European health technology assessment regulation."
+      ],
+      "conditions": [
+        "Full-time post, hybrid, in Paris at IQVIA; permanent contract in Gif-sur-Yvette at Servier.",
+        "Travel possible, less than a quarter of the time for the experienced IQVIA post."
+      ]
+    }
+  }
+}

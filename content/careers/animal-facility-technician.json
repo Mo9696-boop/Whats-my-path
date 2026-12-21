@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "animal-facility-technician",
+  "slug": "animalier-de-laboratoire",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien animalier",
+    "Animalier de laboratoire",
+    "Technicien en expérimentation animale",
+    "Zootechnicien",
+    "Animal Technician"
+  ],
+  "search": "technicien animalier",
+  "research": false,
+  "related": [
+    "r-d-lab-technician",
+    "study-director-glp",
+    "non-clinical-toxicologist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien Animalier, cabinet de recrutement pour une société d'études précliniques, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83067498.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Animalier Contrat Week-End Vsdl Rongeurs, société de recherche sous contrat, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86130088.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Animalier Rongeurs, institut de recherche biomédicale, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86107794.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'animalier de laboratoire prend soin des animaux utilisés dans les études, surveille leur santé et leur bien-être, et réalise les gestes techniques prévus par les protocoles. C'est un poste de terrain, dans la réglementation de l'expérimentation animale, que l'on trouve en société de recherche préclinique comme en institut de recherche.",
+    "week": [
+      "Suivre l'état clinique et le bien-être des animaux inclus dans les études.",
+      "Réaliser les gestes techniques prévus : contention, administration, prélèvements, examens.",
+      "Assurer l'entretien quotidien des locaux d'hébergement, des cages et de l'alimentation.",
+      "Enregistrer les données et les événements dans le système informatique de l'animalerie, par exemple PyRat.",
+      "Gérer les stocks de consommables et préparer les documents liés au fonctionnement de l'animalerie."
+    ],
+    "skills": [
+      {
+        "text": "Gestes techniques sur rongeurs : contention, administration, prélèvement",
+        "phd": true
+      },
+      {
+        "text": "Surveillance clinique des animaux et alerte en cas d'anomalie",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la réglementation de l'expérimentation animale",
+        "phd": true
+      },
+      {
+        "text": "Travail sous procédures strictes, bonnes pratiques de laboratoire et standards AAALAC",
+        "phd": false
+      },
+      {
+        "text": "Saisie rigoureuse des données dans une base d'animalerie comme PyRat, et traçabilité",
+        "phd": false
+      },
+      {
+        "text": "Rigueur d'hygiène et travail en zone protégée",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par une formation à l'expérimentation animale : une offre consultée exigeait une certification de niveau II, une autre la souhaitait au niveau A ou II sans l'imposer.",
+      "Avec un bac professionnel de technicien en expérimentation animale, un BTS ou une licence, comme le demande une offre.",
+      "En valorisant l'expérience acquise en animalerie pendant un master ou une thèse, que plusieurs offres demandent dès une première expérience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Sociétés de recherche préclinique sous contrat, par exemple Charles River Laboratories sur son site du Rhône, en toxicologie.",
+      "Instituts de recherche biomédicale, par exemple l'Institut Pasteur, dont l'animalerie Lwoff élève des souris et des rats.",
+      "Sociétés de services qui réalisent des études précliniques pour les laboratoires pharmaceutiques, les biotechs et les laboratoires académiques, recrutées par des cabinets de recrutement."
+    ],
+    "edge": [
+      "Une formation à l'expérimentation animale à jour, avec les gestes que vous maîtrisez.",
+      "Une connaissance des standards AAALAC et des bonnes pratiques de laboratoire, citée dans l'offre lyonnaise.",
+      "Une première expérience réussie dans une animalerie, même pendant vos études."
+    ],
+    "pitfalls": [
+      "Oublier de mentionner votre formation à l'expérimentation animale, souvent exigée.",
+      "Ne pas regarder les horaires : un contrat de fin de semaine, du vendredi au lundi, existe chez un employeur de recherche sous contrat.",
+      "Ne pas vérifier l'accès au site : une offre précisait qu'un véhicule personnel est indispensable."
+    ],
+    "notForYou": [
+      "Le contact quotidien avec des animaux de laboratoire et les gestes techniques vous mettent mal à l'aise.",
+      "Vous cherchez un poste de conception d'études plutôt que de soins et de gestes techniques."
+    ],
+    "thisWeek": "Retrouvez votre attestation de formation à l'expérimentation animale (le niveau II est exigé dans l'offre de Lyon), notez les espèces et les gestes que vous maîtrisez, puis créez une rubrique « Expérimentation animale » dans votre CV.",
+    "jobAd": {
+      "title": "Technicien(ne) animalier(ère), études précliniques sur rongeurs",
+      "employer": "Société de recherche préclinique sous contrat ou animalerie d'un institut de recherche",
+      "context": "L'animalerie héberge des rongeurs utilisés dans des études précliniques de toxicologie ou des projets de recherche biomédicale. Le technicien applique des procédures strictes, dans le respect du bien-être animal.",
+      "missions": [
+        "Assurer le suivi clinique des animaux d'étude et veiller à leur bien-être.",
+        "Réaliser les gestes techniques prévus par les protocoles : contention, administration de traitements, prélèvements, examens.",
+        "Procéder à l'anesthésie et au suivi des animaux anesthésiés, selon les offres.",
+        "Entretenir chaque jour les locaux, les cages et l'alimentation, et gérer le stock de consommables.",
+        "Saisir et vérifier les données dans le système informatique de l'animalerie, par exemple PyRat.",
+        "Préparer les documents liés au fonctionnement de l'animalerie."
+      ],
+      "profile": [
+        "Un niveau bac, bac professionnel, BTS ou licence, avec une formation à l'expérimentation animale, de niveau II dans une des offres.",
+        "Une première expérience en animalerie ou comme technicien de laboratoire, de zéro à sept ans selon les offres.",
+        "Une connaissance de la réglementation de l'expérimentation animale et des bonnes pratiques de laboratoire.",
+        "Rigueur, sens de l'organisation et attachement au bien-être animal.",
+        "Capacité à travailler en équipe sous des procédures strictes."
+      ],
+      "conditions": [
+        "CDI dans deux offres, CDD dans l'autre ; horaires de jour en semaine dans l'une, cycles incluant le week-end dans une autre.",
+        "Un site de recherche sous contrat n'est pas desservi par les transports en commun : un véhicule personnel est indispensable.",
+        "Salaire annoncé de 25 à 30 k€ annuels pour un poste en CDI à Lyon (offre Technicien Animalier, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A lab animal technician cares for the animals used in studies, monitors their health and welfare, and carries out the technical procedures set by the protocols. It is a hands-on post under animal experimentation rules, found in preclinical contract research companies as well as research institutes.",
+    "week": [
+      "Monitor the clinical condition and welfare of the animals included in studies.",
+      "Perform the planned procedures: restraint, dosing, sampling, examinations.",
+      "Handle daily upkeep of the housing, cages and feed.",
+      "Record data and events in the animal facility's computer system, for example PyRat.",
+      "Manage consumable stocks and prepare the documents related to the facility's operation."
+    ],
+    "skills": [
+      {
+        "text": "Technical procedures on rodents: restraint, dosing, sampling",
+        "phd": true
+      },
+      {
+        "text": "Clinical monitoring of animals and alerting on anomalies",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of animal experimentation regulations",
+        "phd": true
+      },
+      {
+        "text": "Working under strict procedures, good lab practice and AAALAC standards",
+        "phd": false
+      },
+      {
+        "text": "Rigorous data entry in an animal facility database such as PyRat, and traceability",
+        "phd": false
+      },
+      {
+        "text": "Hygiene discipline and work in protected areas",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through animal experimentation training: one ad read required level II certification, another wished for level A or II without making it compulsory.",
+      "With a vocational baccalaureate as an animal experimentation technician, a two-year technical degree or a bachelor's, as one ad asks.",
+      "By highlighting the animal facility experience gained during a master's or a PhD, which several ads ask for as a first experience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this career. The salaries advertised in the ads read are given below, in the typical job ad."
+    },
+    "employers": [
+      "Preclinical contract research companies, for example Charles River Laboratories at its Rhône site, in toxicology.",
+      "Biomedical research institutes, for example the Institut Pasteur, whose Lwoff animal facility breeds mice and rats.",
+      "Service companies that run preclinical studies for pharmaceutical companies, biotechs and academic labs, recruited through recruitment firms."
+    ],
+    "edge": [
+      "Up-to-date animal experimentation training, with the procedures you master.",
+      "Knowledge of AAALAC standards and good lab practice, cited in the Lyon ad.",
+      "A first successful experience in an animal facility, even during your studies."
+    ],
+    "pitfalls": [
+      "Forgetting to mention your animal experimentation training, often required.",
+      "Not checking the working hours: a weekend contract, Friday to Monday, exists at a contract research employer.",
+      "Not checking site access: one ad specified that a personal vehicle is essential."
+    ],
+    "notForYou": [
+      "Daily contact with lab animals and technical procedures make you uncomfortable.",
+      "You are looking for a study design post rather than care and technical procedures."
+    ],
+    "thisWeek": "Find your animal experimentation training certificate (level II is required in the Lyon ad), note the species and procedures you master, then create an \"Animal experimentation\" section in your CV.",
+    "jobAd": {
+      "title": "Animal Technician, preclinical studies on rodents",
+      "employer": "Preclinical contract research company or research institute animal facility",
+      "context": "The animal facility houses rodents used in preclinical toxicology studies or biomedical research projects. The technician applies strict procedures, respecting animal welfare.",
+      "missions": [
+        "Ensure the clinical monitoring of study animals and watch over their welfare.",
+        "Perform the technical procedures set by the protocols: restraint, dosing, sampling, examinations.",
+        "Carry out anaesthesia and monitor anaesthetised animals, depending on the ads.",
+        "Maintain premises, cages and feed every day, and manage the consumable stock.",
+        "Enter and check data in the animal facility's computer system, for example PyRat.",
+        "Prepare the documents related to the facility's operation."
+      ],
+      "profile": [
+        "A baccalaureate, vocational baccalaureate, two-year technical degree or bachelor's level, with animal experimentation training, level II in one of the ads.",
+        "A first experience in an animal facility or as a lab technician, from none to seven years depending on the ads.",
+        "Knowledge of animal experimentation regulations and good lab practice.",
+        "Rigour, organisation and commitment to animal welfare.",
+        "Ability to work in a team under strict procedures."
+      ],
+      "conditions": [
+        "Permanent contract in two ads, fixed-term in the other; weekday daytime hours in one, cycles including weekends in another.",
+        "One contract research site is not served by public transport: a personal vehicle is essential.",
+        "Salary advertised at €25k to €30k per year for a permanent post in Lyon (Technicien Animalier ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

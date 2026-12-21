@@ -1,0 +1,226 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "health-life-sciences-legal-counsel",
+  "slug": "juriste-droit-de-la-sante",
+  "updated": "2026-12-21",
+  "titles": [
+    "Juriste en droit de la santé",
+    "Juriste en sciences de la vie",
+    "Juriste contrats de recherche et d'innovation",
+    "Juriste industrie pharmaceutique",
+    "Health law counsel"
+  ],
+  "search": "juriste droit de la santé",
+  "research": false,
+  "related": [
+    "data-protection-officer-health",
+    "regulatory-affairs-specialist",
+    "market-access-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Juriste droit de la santé (intérim, client du secteur de la santé non nommé), Michael Page",
+      "url": "https://michaelpage.fr/job-detail/juriste-droit-de-la-sante-h-f/ref/jn-102026-7124889",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page de résultats Michael Page « juriste santé » (plusieurs offres, pas d’annonce individuelle)",
+      "url": "https://www.michaelpage.fr/jobs/juriste-sant%C3%A9",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Juriste en droit du numérique et Délégué à la protection des données, autorité publique de santé (HAS), site de la HAS (offre close le 6 novembre 2026)",
+      "url": "https://has-sante.fr/jcms/p_4549189/fr/juriste-en-droit-du-numerique-et-delegue-a-la-protection-des-donnees-h/f-cdi",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le juriste en droit de la santé conseille une entreprise ou une institution de santé sur ses contrats, sa conformité et ses risques : essais cliniques, contrats de recherche, données personnelles, relations avec les autorités. Le doctorat scientifique n'ouvre pas ce métier à lui seul, car les offres demandent un master de droit. Il convient surtout à ceux qui ont une double formation scientifique et juridique, ou qui veulent la construire.",
+    "week": [
+      "Relire et négocier un contrat d'essai clinique ou de recherche.",
+      "Répondre à une question juridique de la recherche ou du médical.",
+      "Accompagner un projet qui touche à des données de santé.",
+      "Suivre l'évolution de la loi et en tirer les conséquences pour l'entreprise.",
+      "Rédiger un avis juridique pour la direction."
+    ],
+    "skills": [
+      {
+        "text": "Lecture précise de textes et de contrats",
+        "phd": true
+      },
+      {
+        "text": "Notions de RGPD et de protection des données de santé, exigées par l'offre de la HAS",
+        "phd": false
+      },
+      {
+        "text": "Compréhension d'un projet de recherche ou d'un essai clinique",
+        "phd": true
+      },
+      {
+        "text": "Droit des contrats appliqué aux essais cliniques et aux collaborations de recherche",
+        "phd": false
+      },
+      {
+        "text": "Anglais juridique",
+        "phd": false
+      },
+      {
+        "text": "Conseil à des non-juristes dans un langage simple",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre Michael Page de juriste en droit de la santé demande un master deux en droit de la santé, avec environ quatre ans d'expérience en industrie pharmaceutique, en institution de santé ou en cabinet d'avocats.",
+      "L'offre de juriste en droit du numérique et délégué à la protection des données de la HAS demande un master deux en droit du numérique ou des données personnelles (ou en droit public ou de la santé avec une spécialisation RGPD), un diplôme universitaire ou un certificat de DPO, et au moins deux ans d'expérience.",
+      "Un doctorat scientifique n'ouvre pas à lui seul ce métier : il faut un diplôme de droit, par un master ou une formation complémentaire."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Pas de chiffre propre à ce métier. Famille Apec « les métiers juridiques », qui regroupe juristes et responsables juridiques : médiane de 52 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 40 et 80 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur l'ensemble des métiers juridiques ; ce ne sont pas des salaires d'embauche en droit de la santé."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et entreprises de biotechnologie, qui ont besoin de juristes pour les essais et les contrats de recherche.",
+      "Institutions et autorités publiques de santé.",
+      "Cabinets d'avocats spécialisés en santé."
+    ],
+    "edge": [
+      "Une double formation scientifique et juridique, rare et recherchée.",
+      "Une expérience des essais cliniques et des contrats de recherche, que l'offre Michael Page place parmi les compétences exigées.",
+      "L'anglais juridique écrit, exigé par l'offre Michael Page."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat suffit : les deux offres consultées demandent un master de droit.",
+      "Négliger la durée du chemin, car il faut à la fois la formation et plusieurs années d'expérience."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas suivre un master de droit de la santé : les deux offres consultées l'exigent.",
+      "Vous voulez rester dans la recherche : le juriste lit et négocie des clauses (propriété des résultats, publication, responsabilité) plutôt que de produire des données."
+    ],
+    "thisWeek": "Repérez deux masters ou diplômes universitaires de droit de la santé ouverts aux scientifiques, et notez leurs conditions d'accès, puis comparez-les avec les diplômes demandés par les offres de Michael Page et de la HAS.",
+    "jobAd": {
+      "title": "Juriste en droit de la santé",
+      "employer": "Acteur de la santé, industrie pharmaceutique ou institution",
+      "context": "Le service juridique d'un acteur de la santé cherche un juriste pour accompagner la recherche, l'innovation et les projets cliniques.",
+      "missions": [
+        "Rédiger, négocier et gérer des contrats de recherche et d'innovation : essais cliniques, collaborations de recherche, transferts d'échantillons.",
+        "Accompagner les essais cliniques sur leurs aspects juridiques.",
+        "Conseiller les équipes opérationnelles sur le droit de la santé et rédiger des conventions avec des établissements et des professionnels de santé.",
+        "Suivre les évolutions du droit de la santé et vérifier la conformité de l'entreprise, y compris pour les données personnelles.",
+        "Rédiger des notes et avis juridiques."
+      ],
+      "profile": [
+        "Un master deux en droit de la santé.",
+        "Environ quatre ans d'expérience en industrie pharmaceutique, institution de santé ou cabinet d'avocats.",
+        "Maîtrise du droit des contrats et des obligations, des contrats de recherche et des essais cliniques.",
+        "Anglais juridique."
+      ],
+      "conditions": [
+        "Mission d'intérim de quatre mois à Saint-Ouen.",
+        "Salaire annoncé de 55 000 à 70 000 € brut annuels (offre Juriste droit de la santé, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The health law counsel advises a company or a health institution on contracts, compliance and risks: clinical trials, research contracts, personal data, relations with authorities. A scientific doctorate does not open this career by itself, as the ads ask for a master's in law. It mainly suits those with dual scientific and legal training, or who want to build it.",
+    "week": [
+      "Review and negotiate a clinical trial or research contract.",
+      "Answer a legal question from research or the medical team.",
+      "Support a project that touches health data.",
+      "Follow changes in law and draw the consequences for the company.",
+      "Write a legal opinion for management."
+    ],
+    "skills": [
+      {
+        "text": "Precise reading of texts and contracts",
+        "phd": true
+      },
+      {
+        "text": "Notions of GDPR and health data protection, required by the HAS ad",
+        "phd": false
+      },
+      {
+        "text": "Understanding a research project or a clinical trial",
+        "phd": true
+      },
+      {
+        "text": "Contract law applied to clinical trials and research collaborations",
+        "phd": false
+      },
+      {
+        "text": "Legal English",
+        "phd": false
+      },
+      {
+        "text": "Advising non-lawyers in plain language",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Michael Page health law counsel ad asks for a master's year two in health law, with about four years of experience in the pharmaceutical industry, a health institution or a law firm.",
+      "The digital law counsel and data protection officer ad from the HAS asks for a master's year two in digital or personal data law (or in public or health law with a GDPR specialisation), a university diploma or DPO certificate, and at least two years of experience.",
+      "A scientific doctorate does not open this career by itself: you need a law degree, through a master's or additional training."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "No figure specific to this career. The closest Apec family, \"legal jobs\", which groups legal counsels and heads of legal: median €52k gross per year (fixed and variable) among private-sector managers; 80% earn between €40k and €80k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and all legal jobs together; they are not starting salaries in health law."
+    },
+    "employers": [
+      "Pharmaceutical companies and biotechnology firms, which need lawyers for trials and research contracts.",
+      "Public health institutions and authorities.",
+      "Law firms specialised in health."
+    ],
+    "edge": [
+      "Dual scientific and legal training, rare and sought after.",
+      "Experience of clinical trials and research contracts, which the Michael Page ad lists among the required skills.",
+      "Written legal English, required by the Michael Page ad."
+    ],
+    "pitfalls": [
+      "Believing the doctorate is enough: both ads consulted ask for a master's in law.",
+      "Neglecting the length of the path, as you need both the training and several years of experience."
+    ],
+    "notForYou": [
+      "You do not want to take a health law master's: both ads consulted require one.",
+      "You want to stay in research: the lawyer reads and negotiates clauses (ownership of results, publication, liability) rather than producing data."
+    ],
+    "thisWeek": "Find two university master's or diplomas in health law open to scientists and note their entry conditions, then compare them with the degrees asked for by the Michael Page and HAS ads.",
+    "jobAd": {
+      "title": "Health Law Counsel",
+      "employer": "Health organisation, pharmaceutical industry or institution",
+      "context": "The legal department of a health organisation is looking for a lawyer to support research, innovation and clinical projects.",
+      "missions": [
+        "Write, negotiate and manage research and innovation contracts: clinical trials, research collaborations, sample transfers.",
+        "Support clinical trials on their legal aspects.",
+        "Advise operational teams on health law and draft agreements with healthcare institutions and professionals.",
+        "Follow changes in health law and check the company's compliance, including for personal data.",
+        "Write legal notes and opinions."
+      ],
+      "profile": [
+        "A master's year two in health law.",
+        "About four years of experience in the pharmaceutical industry, a health institution or a law firm.",
+        "Command of contract and obligations law, research contracts and clinical trials.",
+        "Legal English."
+      ],
+      "conditions": [
+        "Four-month temp assignment in Saint-Ouen.",
+        "Salary advertised at €55,000 to €70,000 gross per year (Juriste droit de la santé ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

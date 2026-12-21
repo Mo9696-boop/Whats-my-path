@@ -1,0 +1,230 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "non-clinical-toxicologist",
+  "slug": "toxicologue-preclinique",
+  "updated": "2026-12-21",
+  "titles": [
+    "Toxicologue préclinique",
+    "Toxicologue réglementaire",
+    "Non-Clinical Toxicologist",
+    "Consultant préclinique toxicologie",
+    "Toxicologue produits finis"
+  ],
+  "search": "toxicologue",
+  "research": false,
+  "related": [
+    "study-director-glp",
+    "animal-facility-technician",
+    "immunology-oncology-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Consultant Préclinique Toxicologie, cabinet de recrutement Tempopharma, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86178111.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Toxicologue Produits Finis, Chanel, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86007064.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Toxicologist Study Director, Bayer, Connexion Emploi",
+      "url": "https://connexion-emploi.com/fr/o/toxicologist-study-director-f-h-d-sophia",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le toxicologue préclinique évalue la sécurité d'une molécule ou d'un produit avant son usage chez l'homme : il conçoit les études, suit les prestataires, interprète les résultats et rédige les parties « sécurité » des dossiers réglementaires. Les offres consultées demandent entre trois et sept ans d'expérience, et un doctorat peut remplacer une partie de cette expérience.",
+    "week": [
+      "Définir le plan de développement non clinique d'un candidat médicament avec les équipes de développement.",
+      "Suivre les études réalisées par des sociétés de recherche sous contrat, du protocole au rapport, et gérer leurs budgets et leurs délais.",
+      "Évaluer les données de toxicologie, de pharmacologie et de pharmacocinétique et évaluer le risque pour l'homme.",
+      "Rédiger ou relire les parties non cliniques des dossiers d'essai clinique et d'autorisation, par exemple le dossier du médicament expérimental ou le document technique commun.",
+      "Répondre aux questions des autorités et des équipes réglementaires."
+    ],
+    "skills": [
+      {
+        "text": "Toxicologie générale et évaluation du risque pour l'homme",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique d'études de toxicologie, de rapports d'histopathologie et de pharmacocinétique",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de dossiers réglementaires non cliniques : médicament, cosmétique (rapport de sécurité du produit cosmétique), biocide, dispositif médical (rapport d'évaluation biologique)",
+        "phd": false
+      },
+      {
+        "text": "Pilotage de prestataires de recherche sous contrat et audit qualité de sous-traitants",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques de laboratoire et systèmes qualité",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des réglementations cosmétiques européenne et internationale",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, scientifique et réglementaire",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un bac plus cinq et une expertise confirmée en toxicologie, plus au moins trois ans d'expérience en développement préclinique : c'est le niveau d'une offre de consultant en toxicologie consultée.",
+      "Avec un doctorat en toxicologie ou en science proche : une offre de toxicologue d'un groupe pharmaceutique consultée l'accepte à la place de sept ans d'expérience.",
+      "Par la toxicologie des cosmétiques : une offre d'une maison de cosmétiques demande au moins cinq ans d'expérience dans l'évaluation de la sécurité des produits cosmétiques et des matières premières."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Groupes pharmaceutiques, par exemple Bayer à Sophia Antipolis pour des études de toxicologie in vitro et in vivo.",
+      "Cabinets de recrutement et sociétés de conseil spécialisés en santé, par exemple Tempopharma, qui place des postes chez des groupes pharmaceutiques internationaux.",
+      "Maisons de cosmétiques, par exemple Chanel à Pantin, pour la sécurité des produits finis.",
+      "Sociétés de recherche sous contrat et biotechs."
+    ],
+    "edge": [
+      "Avoir rédigé ou relu des parties non cliniques de dossiers réglementaires, par exemple pour une demande d'essai clinique.",
+      "Une connaissance des dispositifs médicaux (biocompatibilité) ou des cosmétiques (rapport de sécurité du produit cosmétique), citée comme atout dans les offres consultées.",
+      "Une expérience de cosmétovigilance, citée comme atout dans l'offre cosmétique.",
+      "Avoir déjà suivi une société de recherche sous contrat, de la rédaction du protocole au rapport."
+    ],
+    "pitfalls": [
+      "Viser un poste de toxicologue sans avoir lu ni rédigé un seul document réglementaire non clinique.",
+      "Ignorer la toxicologie des cosmétiques et des produits de consommation, qui recrute aussi des profils expérimentés.",
+      "Ne pas savoir distinguer les dossiers : essai clinique, autorisation de mise sur le marché, biocide, cosmétique, dispositif médical.",
+      "Postuler à un poste senior demandant plusieurs années d'expérience sans mettre en avant votre doctorat comme équivalent partiel."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas rédiger des dossiers longs et standardisés, comme un rapport de sécurité de produit cosmétique ou un résumé non clinique.",
+      "Signer une conclusion de sécurité qui engage le produit et l'entreprise vous pèse."
+    ],
+    "thisWeek": "Téléchargez sur le site de l'Agence européenne des médicaments un rapport public d'évaluation (EPAR) d'un médicament récent, lisez sa partie non clinique et notez les études de toxicologie citées, pour construire le vocabulaire de votre CV.",
+    "jobAd": {
+      "title": "Consultant(e) préclinique, toxicologie et sécurité des produits",
+      "employer": "Cabinet de recrutement spécialisé en santé, poste chez un groupe pharmaceutique international, Paris",
+      "context": "Le poste est rattaché aux affaires médicales, en lien avec le médical, la R&D et les affaires réglementaires, et couvre les médicaments, les dispositifs médicaux, les cosmétiques et les biocides, avec un focus sur la sécurité non clinique.",
+      "missions": [
+        "Définir les plans de développement non clinique et apporter l'expertise en toxicologie, pharmacologie et pharmacocinétique, y compris l'évaluation du risque environnemental.",
+        "Évaluer la sécurité des ingrédients et superviser les études externes.",
+        "Sélectionner et coordonner les sociétés de recherche sous contrat et les sous-traitants, avec leurs budgets et leurs délais.",
+        "Rédiger ou relire les parties non cliniques des dossiers d'essai clinique, de médicament expérimental et de demande d'autorisation, et contribuer aux dossiers de sécurité des biocides et des cosmétiques.",
+        "Rédiger ou relire les rapports d'évaluation biologique des dispositifs médicaux et préparer les réponses aux autorités et aux organismes notifiés.",
+        "Participer aux audits qualité des sous-traitants et à la veille scientifique et réglementaire."
+      ],
+      "profile": [
+        "Un bac plus cinq avec une expertise confirmée en toxicologie.",
+        "Une expérience significative en développement préclinique et en évaluation de la sécurité des produits, d'au moins trois ans.",
+        "Une expérience solide de la conduite d'études non cliniques et de la rédaction de dossiers réglementaires.",
+        "Une connaissance de l'environnement des biocides et de l'évaluation du risque environnemental ; la biocompatibilité des dispositifs médicaux ou la sécurité des cosmétiques sont un plus.",
+        "Une maîtrise des bonnes pratiques de laboratoire et de fabrication et des systèmes qualité, et un anglais courant."
+      ],
+      "conditions": [
+        "CDI cadre à Paris dans le quinzième arrondissement, prise de poste prévue début de l'année suivante.",
+        "Salaire non communiqué dans cette offre ni dans les deux autres offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A non-clinical toxicologist assesses the safety of a molecule or product before human use: designing studies, following providers, interpreting results and writing the \"safety\" parts of regulatory files. The ads consulted ask for between three and seven years of experience, and a PhD can replace part of it.",
+    "week": [
+      "Define the non-clinical development plan of a drug candidate with the development teams.",
+      "Follow the studies run by contract research companies, from protocol to report, and manage their budgets and timelines.",
+      "Evaluate toxicology, pharmacology and pharmacokinetics data and assess the risk to humans.",
+      "Write or review the non-clinical parts of clinical trial and marketing authorisation files, for example the investigational medicinal product dossier or the common technical document.",
+      "Answer the questions of authorities and regulatory teams."
+    ],
+    "skills": [
+      {
+        "text": "General toxicology and human risk assessment",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of toxicology studies, histopathology and pharmacokinetics reports",
+        "phd": true
+      },
+      {
+        "text": "Writing non-clinical regulatory files: medicine, cosmetic (cosmetic product safety report), biocide, medical device (biological evaluation report)",
+        "phd": false
+      },
+      {
+        "text": "Managing contract research providers and quality audits of subcontractors",
+        "phd": false
+      },
+      {
+        "text": "Good laboratory practice and quality systems",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of European and international cosmetics regulations",
+        "phd": false
+      },
+      {
+        "text": "Fluent scientific and regulatory English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a master's and confirmed expertise in toxicology, plus at least three years of experience in preclinical development: this is the level of a toxicology consultant ad consulted.",
+      "With a PhD in toxicology or a related science: a toxicologist ad from a pharmaceutical group consulted accepts it in place of seven years of experience.",
+      "Through cosmetics toxicology: an ad from a cosmetics house asks for at least five years of experience in the safety assessment of cosmetic products and raw materials."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this career. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Pharmaceutical groups, for example Bayer in Sophia Antipolis for in vitro and in vivo toxicology studies.",
+      "Recruitment firms and consultancies specialised in health, for example Tempopharma, which places posts in international pharmaceutical groups.",
+      "Cosmetics houses, for example Chanel in Pantin, for the safety of finished products.",
+      "Contract research companies and biotechs."
+    ],
+    "edge": [
+      "Having written or reviewed non-clinical parts of regulatory files, for example for a clinical trial application.",
+      "Knowledge of medical devices (biocompatibility) or cosmetics (cosmetic product safety report), cited as an asset in the ads consulted.",
+      "Experience in cosmetovigilance, cited as an asset in the cosmetics ad.",
+      "Having already followed a contract research company, from writing the protocol to the report."
+    ],
+    "pitfalls": [
+      "Aiming at a toxicologist post without having read or written a single non-clinical regulatory document.",
+      "Ignoring cosmetics and consumer product toxicology, which also recruits experienced profiles.",
+      "Not knowing how to tell the files apart: clinical trial, marketing authorisation, biocide, cosmetic, medical device.",
+      "Applying to a senior post asking for several years of experience without putting forward your PhD as a partial equivalent."
+    ],
+    "notForYou": [
+      "You do not like writing long, standardised files, such as a cosmetic product safety report or a non-clinical summary.",
+      "Signing a safety conclusion that commits the product and the company weighs on you."
+    ],
+    "thisWeek": "Download from the European Medicines Agency website a public assessment report (EPAR) of a recent medicine, read its non-clinical part and note the toxicology studies cited, to build the vocabulary of your CV.",
+    "jobAd": {
+      "title": "Preclinical Consultant, toxicology and product safety",
+      "employer": "Recruitment firm specialised in health, post in an international pharmaceutical group, Paris",
+      "context": "The post reports to medical affairs, working with medical, R&D and regulatory affairs, and covers medicines, medical devices, cosmetics and biocides, with a focus on non-clinical safety.",
+      "missions": [
+        "Define non-clinical development plans and provide toxicology, pharmacology and pharmacokinetics expertise, including environmental risk assessment.",
+        "Assess the safety of ingredients and oversee external studies.",
+        "Select and coordinate contract research companies and subcontractors, with their budgets and timelines.",
+        "Write or review the non-clinical parts of clinical trial, investigational medicinal product and marketing authorisation files, and contribute to biocide and cosmetic safety files.",
+        "Write or review biological evaluation reports for medical devices and prepare responses to authorities and notified bodies.",
+        "Take part in quality audits of subcontractors and in scientific and regulatory watch."
+      ],
+      "profile": [
+        "A master's with confirmed expertise in toxicology.",
+        "Significant experience in preclinical development and product safety assessment, of at least three years.",
+        "Solid experience running non-clinical studies and writing regulatory files.",
+        "Knowledge of the biocide environment and of environmental risk assessment; medical device biocompatibility or cosmetic safety are a plus.",
+        "Mastery of good laboratory and manufacturing practice and quality systems, and fluent English."
+      ],
+      "conditions": [
+        "Permanent contract for an executive in Paris, in the fifteenth district, start planned early the following year.",
+        "Salary not stated in this ad nor in the two other ads consulted."
+      ]
+    }
+  }
+}

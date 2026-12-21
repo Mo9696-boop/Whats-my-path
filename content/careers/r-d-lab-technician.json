@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "r-d-lab-technician",
+  "slug": "technicien-recherche",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien de recherche",
+    "Technicien R&D",
+    "R&D Lab Technician",
+    "Technicien biologie cellulaire",
+    "Senior Lab Technician"
+  ],
+  "search": "technicien R&D biologie",
+  "research": false,
+  "related": [
+    "molecular-cell-biologist",
+    "r-d-engineer",
+    "microbiologist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre R&D Lab Technician, société de biotechnologies en oncologie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/orakl-oncology/jobs/r-d-lab-technician",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Biologie Cellulaire, société de thérapies cellulaires, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/astraveus-1/jobs/technicien-biologie-cellulaire_le-kremlin-bicetre",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien R&D Biologie cellulaire et Biochimie, accélérateur de transfert de technologie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/satt-axlr/jobs/technicien-r-d-biologie-cellulaire-et-biochimie-h-f_montpellier",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Supérieur Biotechnologie Immunoanalyses, organisme public de recherche technologique, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86618347.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de recherche réalise au laboratoire les manipulations et les essais d'un projet de recherche et développement, selon des protocoles, et consigne les résultats avec rigueur. Pour un diplômé de master, c'est une porte d'entrée dans une entreprise de biotechnologies, à condition de ne pas se présenter comme trop qualifié.",
+    "week": [
+      "Préparer les milieux de culture, les échantillons et les réactifs.",
+      "Réaliser les cultures cellulaires et les tests prévus, en suivant les protocoles.",
+      "Tenir le cahier de laboratoire et assurer la traçabilité de chaque expérience.",
+      "Surveiller les stocks de réactifs et de consommables et entretenir le matériel.",
+      "Rendre compte des résultats à l'ingénieur ou au scientifique responsable."
+    ],
+    "skills": [
+      {
+        "text": "Culture cellulaire de mammifères, y compris sur cellules primaires ou en trois dimensions",
+        "phd": true
+      },
+      {
+        "text": "Tests de viabilité, biologie moléculaire et biochimie : Western blot, ELISA, SDS-PAGE",
+        "phd": true
+      },
+      {
+        "text": "Cytométrie en flux et microscopie",
+        "phd": true
+      },
+      {
+        "text": "Technique stérile, bonnes pratiques de laboratoire et traçabilité des données",
+        "phd": false
+      },
+      {
+        "text": "Logiciels d'analyse de base comme FlowJo ou GraphPad",
+        "phd": true
+      },
+      {
+        "text": "Anglais pour lire les protocoles et les fiches techniques",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Directement avec un BTS, un BUT ou une licence en biologie ou en biotechnologie, ou avec un master : les offres consultées vont du niveau bac plus deux au niveau bac plus quatre.",
+      "Par un CDD : une offre consultée était un CDD de six mois pouvant déboucher sur un CDI, une autre un CDD de dix-huit mois dans un organisme de recherche.",
+      "Par une expérience de culture cellulaire ou de biologie moléculaire, y compris pendant un stage ou une thèse, que vous mettez en avant au lieu de votre sujet."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les quatre offres consultées ne mentionnent pas de salaire."
+    },
+    "employers": [
+      "Biotechs en oncologie ou en thérapies cellulaires, par exemple Orakl Oncology, qui travaille sur des modèles d'organoïdes de tumeurs de patients, ou Astraveus, qui produit des lots de cellules pour thérapie cellulaire.",
+      "Accélérateurs de transfert de technologie, comme AxLR SATT, qui travaillent avec des laboratoires publics.",
+      "Organismes de recherche technologique, comme le CEA, qui recrutent des techniciens supérieurs en biotechnologie pour produire et caractériser des anticorps."
+    ],
+    "edge": [
+      "Une pratique précise de la culture cellulaire : types de cellules, volumes, tests réalisés.",
+      "Le sérieux sur les protocoles, le cahier de laboratoire et la traçabilité, que les quatre offres demandent.",
+      "Une épreuve pratique réussie : l'un des recrutements consultés comprenait un cas de laboratoire en présence, d'une heure."
+    ],
+    "pitfalls": [
+      "Dire que vous êtes surqualifié : l'employeur cherche quelqu'un qui aime le travail à la paillasse.",
+      "Ne pas détailler vos techniques : les offres citent la culture en trois dimensions, les cellules primaires, le Western blot, l'ELISA, la cytométrie en flux.",
+      "Négliger l'anglais, demandé pour travailler dans une équipe internationale ou pour lire la littérature, dans plusieurs offres."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir les expériences plutôt qu'exécuter celles d'un scientifique ou d'un ingénieur.",
+      "Tenir un cahier de laboratoire, refaire les mêmes dosages ELISA ou Western blot et suivre les stocks de réactifs vous pèserait."
+    ],
+    "thisWeek": "Listez cinq techniques parmi la culture cellulaire, le Western blot, l'ELISA, la cytométrie en flux et la microscopie que vous avez pratiquées, avec la fréquence et les lignées ou les échantillons concernés, et mettez cette liste en tête de votre CV.",
+    "jobAd": {
+      "title": "Technicien(ne) R&D en biologie cellulaire",
+      "employer": "Biotech en oncologie ou en thérapies cellulaires, quelques dizaines de salariés, en Île-de-France",
+      "context": "Le poste soutient les projets de recherche et développement de l'entreprise et la préparation de ses plateformes de culture. Il est rattaché à un scientifique associé ou à un ingénieur de l'équipe.",
+      "missions": [
+        "Traiter des échantillons de patients pour la culture cellulaire, préparer les milieux et conduire plusieurs lignées en parallèle.",
+        "Réaliser les tests de viabilité et de criblage de molécules sur les modèles cellulaires, ou entretenir et amplifier des lignées d'hybridomes.",
+        "Contribuer à l'enrichissement d'une biobanque ou à la production de lots à petite échelle.",
+        "Effectuer des analyses de biologie cellulaire et moléculaire, comme le Western blot ou l'ELISA, interpréter les résultats et les présenter à l'équipe.",
+        "Tenir le cahier de laboratoire, rédiger et mettre à jour les protocoles.",
+        "Surveiller les stocks de réactifs et de consommables, et assurer la traçabilité."
+      ],
+      "profile": [
+        "Un BTS, un BUT ou une licence, jusqu'au niveau bac plus quatre, en biologie cellulaire ou en biotechnologie.",
+        "Une pratique de la culture cellulaire de mammifères, idéalement en trois dimensions ou sur cellules primaires, et des tests de viabilité.",
+        "Une technique stérile solide et les bonnes pratiques de laboratoire.",
+        "Rigueur, organisation et esprit d'équipe.",
+        "Une bonne compréhension de l'anglais ; FlowJo ou GraphPad sont cités."
+      ],
+      "conditions": [
+        "CDI dans deux des offres consultées, CDD de six mois dans une autre et de dix-huit mois dans la quatrième.",
+        "Présence au laboratoire, sans télétravail dans deux offres ; l'offre du CEA évoque du télétravail jusqu'à trois jours par semaine.",
+        "Recrutement avec un entretien technique et un cas de laboratoire en présence dans une offre ; salaire non communiqué."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A research technician carries out, in the lab, the manipulations and trials of a research and development project, following protocols, and records the results carefully. For a master's graduate, it is a way into a biotech company, provided you do not present yourself as overqualified.",
+    "week": [
+      "Prepare culture media, samples and reagents.",
+      "Run the cell cultures and the planned assays, following protocols.",
+      "Keep the lab notebook and ensure the traceability of each experiment.",
+      "Monitor reagent and consumable stocks and maintain equipment.",
+      "Report results to the responsible engineer or scientist."
+    ],
+    "skills": [
+      {
+        "text": "Mammalian cell culture, including primary cells or three-dimensional culture",
+        "phd": true
+      },
+      {
+        "text": "Viability assays, molecular biology and biochemistry: Western blot, ELISA, SDS-PAGE",
+        "phd": true
+      },
+      {
+        "text": "Flow cytometry and microscopy",
+        "phd": true
+      },
+      {
+        "text": "Sterile technique, good lab practice and data traceability",
+        "phd": false
+      },
+      {
+        "text": "Basic analysis software such as FlowJo or GraphPad",
+        "phd": true
+      },
+      {
+        "text": "English to read protocols and technical sheets",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Directly with a two-year technical degree, a three-year university technical degree or a bachelor's in biology or biotechnology, or with a master's: the ads consulted range from two-year to four-year degree level.",
+      "Through a fixed-term contract: one ad consulted was a six-month fixed-term contract that could lead to a permanent one, another an eighteen-month fixed-term contract in a research organisation.",
+      "Through experience in cell culture or molecular biology, including during an internship or a PhD, which you highlight instead of your topic."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this career. The four ads consulted state no salary."
+    },
+    "employers": [
+      "Oncology or cell therapy biotechs, for example Orakl Oncology, which works on patient tumour organoid models, or Astraveus, which produces cell batches for cell therapy.",
+      "Technology transfer accelerators, such as AxLR SATT, which work with public labs.",
+      "Technological research organisations, such as the CEA, which hire senior biotechnology technicians to produce and characterise antibodies."
+    ],
+    "edge": [
+      "Precise cell culture practice: cell types, volumes, assays run.",
+      "Seriousness about protocols, the lab notebook and traceability, which all four ads ask for.",
+      "A successful practical test: one of the recruitments consulted included an in-person, one-hour lab case."
+    ],
+    "pitfalls": [
+      "Saying you are overqualified: the employer wants someone who likes bench work.",
+      "Not detailing your techniques: the ads name three-dimensional culture, primary cells, Western blot, ELISA and flow cytometry.",
+      "Neglecting English, asked for in several ads to work in an international team or to read the literature."
+    ],
+    "notForYou": [
+      "You want to design experiments rather than run those of a scientist or an engineer.",
+      "Keeping a lab notebook, repeating the same ELISA or Western blot assays and tracking reagent stocks would weigh on you."
+    ],
+    "thisWeek": "List five techniques among cell culture, Western blot, ELISA, flow cytometry and microscopy that you have practised, with the frequency and the lines or samples involved, and put that list at the top of your CV.",
+    "jobAd": {
+      "title": "R&D Lab Technician in cell biology",
+      "employer": "Oncology or cell therapy biotech, a few dozen employees, in the Paris region",
+      "context": "The role supports the company's research and development projects and the preparation of its culture platforms. It reports to an associate scientist or an engineer of the team.",
+      "missions": [
+        "Process patient samples for cell culture, prepare media and maintain several lines in parallel.",
+        "Run the viability and compound screening assays on cell models, or maintain and expand hybridoma lines.",
+        "Contribute to expanding a biobank or to producing small-scale batches.",
+        "Carry out cell and molecular biology analyses, such as Western blot or ELISA, interpret the results and present them to the team.",
+        "Keep the lab notebook, write and update the protocols.",
+        "Monitor reagent and consumable stocks, and ensure traceability."
+      ],
+      "profile": [
+        "A two-year technical degree, a three-year university technical degree or a bachelor's, up to four-year degree level, in cell biology or biotechnology.",
+        "Practice in mammalian cell culture, ideally in three dimensions or on primary cells, and in viability assays.",
+        "Solid sterile technique and good lab practice.",
+        "Rigour, organisation and team spirit.",
+        "A good understanding of English; FlowJo or GraphPad are cited."
+      ],
+      "conditions": [
+        "Permanent contract in two of the ads consulted, six-month fixed-term contract in another and eighteen months in the fourth.",
+        "Presence in the lab, no remote work in two ads; the CEA ad mentions remote work up to three days a week.",
+        "Recruitment with a technical interview and an in-person lab case in one ad; salary not stated."
+      ]
+    }
+  }
+}

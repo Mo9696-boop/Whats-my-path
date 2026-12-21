@@ -1,0 +1,219 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "computational-biologist-chemoinformatician",
+  "slug": "biologiste-computationnel-chemo-informaticien",
+  "updated": "2026-12-21",
+  "titles": [
+    "Computational biologist",
+    "Biologiste computationnel",
+    "Chémo-informaticien",
+    "Cheminformatician",
+    "Scientific software developer"
+  ],
+  "search": "computational biologist",
+  "research": false,
+  "related": [
+    "bioinformatician",
+    "machine-learning-scientist",
+    "data-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Computational Biologist, techno de thérapie génique et cellulaire, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/whitelab-genomics/jobs/computational-biologist-scientist-i_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Scientific Software Developer chémo-informatique, deeptech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/aqemia/jobs/senior-scientific-software-developer-cheminformatician_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le biologiste computationnel ou le chémo-informaticien utilise le calcul pour répondre à des questions de biologie ou de chimie : analyser des données omiques, prédire les propriétés de molécules, trier des bibliothèques de composés. Vous travaillez avec les biologistes ou les chimistes de laboratoire, mais votre outil est le code.",
+    "week": [
+      "Analyser des données omiques (ARN monocellulaire, ATAC-seq) ou moléculaires avec des méthodes statistiques et d'apprentissage automatique.",
+      "Développer ou améliorer les chaînes d'analyse internes, ou des workflows de criblage virtuel et de prédiction de propriétés de molécules.",
+      "Discuter avec les chimistes ou les biologistes des hypothèses à tester et des expériences à lancer.",
+      "Valider des modèles prédictifs et en présenter les limites.",
+      "Suivre la littérature et adopter les bonnes pratiques et les outils utiles à l'équipe."
+    ],
+    "skills": [
+      {
+        "text": "Python ou R pour l'analyse de données omiques (Bioconductor, Scanpy, Seurat, scikit-learn)",
+        "phd": true
+      },
+      {
+        "text": "Statistiques solides et validation rigoureuse des modèles prédictifs",
+        "phd": true
+      },
+      {
+        "text": "Biologie moléculaire et données de séquençage : ARN monocellulaire, ATAC-seq, bases Ensembl, UniProt, NCBI",
+        "phd": true
+      },
+      {
+        "text": "Chimie médicinale ou computationnelle : criblage virtuel, prédiction de propriétés de molécules, conception de bibliothèques de composés",
+        "phd": false
+      },
+      {
+        "text": "Chémo-informatique : RDKit, OpenEye ou plateforme équivalente, mécanique moléculaire et champs de force",
+        "phd": false
+      },
+      {
+        "text": "Présenter des résultats techniques à des chimistes, des biologistes et des équipes d'apprentissage automatique",
+        "phd": true
+      },
+      {
+        "text": "Chaînes reproductibles (Nextflow, Snakemake) et conteneurs (Docker, Singularity)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un doctorat récent ou un master en bioinformatique, biologie computationnelle ou biostatistique est accepté dans l'annonce d'une start-up de thérapie génique, avec une à quatre années d'expérience en analyse de données biologiques.",
+      "Pour la chémo-informatique, l'annonce d'une deeptech de découverte de médicaments demande un doctorat en chimie, en chimie computationnelle ou en chémo-informatique et au moins quatre ans de pratique d'outils comme RDKit.",
+      "Une thèse CIFRE ou un premier poste de scientifique junior dans une équipe de modélisation sert de passerelle quand votre thèse est surtout expérimentale."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier précis. Les deux annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Start-up qui appliquent l'IA à la médecine génomique et à la conception de thérapies, comme Whitelab Genomics, d'après son annonce.",
+      "Deeptech de découverte de médicaments qui combinent IA et physique d'inspiration quantique, comme Aqemia, d'après son annonce.",
+      "Groupes pharmaceutiques et biotech qui ont des équipes de modélisation moléculaire."
+    ],
+    "edge": [
+      "Montrer que vous comprenez la biologie ou la chimie derrière les données, pas seulement les algorithmes.",
+      "Un dépôt public avec une analyse monocellulaire (Scanpy ou Seurat) ou un petit workflow RDKit reproductible.",
+      "Savoir expliquer à un chimiste ou à un biologiste ce que votre modèle peut et ne peut pas dire."
+    ],
+    "pitfalls": [
+      "Confondre l'utilisation d'outils prêts à l'emploi et la capacité de développer des méthodes.",
+      "Oublier que l'annonce de chémo-informatique demande plusieurs années de pratique : ciblez d'abord les postes de biologie computationnelle d'entrée (« scientist I »).",
+      "Négliger l'ingénierie logicielle : un code non reproductible ne passe pas en production."
+    ],
+    "notForYou": [
+      "Vous voulez conduire vous-même les expériences : ici, vos hypothèses sont testées par les équipes de laboratoire.",
+      "Vous n'aimez pas maintenir au quotidien des chaînes d'analyse internes : une part des missions y est consacrée."
+    ],
+    "thisWeek": "Choisissez un jeu de données monocellulaire public, refaites une analyse complète avec Scanpy ou Seurat dans un notebook documenté et publiez-la avec un court README qui explique la question et le résultat.",
+    "jobAd": {
+      "title": "Computational Biologist, thérapies géniques et cellulaires",
+      "employer": "Start-up de santé numérique qui utilise l'IA pour concevoir des thérapies géniques et cellulaires",
+      "context": "L'entreprise applique l'IA à la médecine génomique et à la conception de thérapies. Le poste fournit des analyses bioinformatiques aux projets de recherche et aux projets clients, en lien avec les biologistes de laboratoire et l'équipe d'apprentissage automatique.",
+      "missions": [
+        "Fournir des analyses bioinformatiques aux projets de recherche et aux projets clients, surtout sur des données multi-omiques.",
+        "Développer des algorithmes et des méthodes statistiques pour intégrer et interpréter ces données.",
+        "Maintenir et améliorer les chaînes d'analyse internes.",
+        "Aider à valider des solutions d'apprentissage automatique pour la conception de vecteurs et de promoteurs synthétiques.",
+        "Contribuer à la formulation d'hypothèses, au plan d'expériences et à la présentation des résultats à l'équipe."
+      ],
+      "profile": [
+        "Un doctorat récent ou un master en bioinformatique, biologie computationnelle, biostatistique ou domaine proche.",
+        "Une à quatre années d'expérience en analyse de données biologiques ; plusieurs années de chémo-informatique pour les postes de chimie.",
+        "Python ou R, avec des bibliothèques comme Bioconductor, Scanpy, Seurat ou scikit-learn.",
+        "Séquençage ARN monocellulaire, ATAC-seq et autres données de séquençage ; bases Ensembl, UniProt, NCBI.",
+        "Nextflow, Snakemake, Docker ou Singularity appréciés."
+      ],
+      "conditions": [
+        "CDI à temps plein, à Paris.",
+        "Télétravail fréquent, de deux à trois jours par semaine selon les avantages cités.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A computational biologist or cheminformatician uses computing to answer biology or chemistry questions: analysing omics data, predicting molecule properties, screening compound libraries. You work with lab biologists or chemists, but your tool is code.",
+    "week": [
+      "Analyse omics data (single-cell RNA, ATAC-seq) or molecular data with statistical and machine-learning methods.",
+      "Develop or improve in-house analysis pipelines, or virtual screening and molecular property prediction workflows.",
+      "Discuss with chemists or biologists which hypotheses to test and which experiments to run.",
+      "Validate predictive models and present their limits.",
+      "Follow the literature and adopt the best practices and tools useful to the team."
+    ],
+    "skills": [
+      {
+        "text": "Python or R for omics data analysis (Bioconductor, Scanpy, Seurat, scikit-learn)",
+        "phd": true
+      },
+      {
+        "text": "Solid statistics and rigorous validation of predictive models",
+        "phd": true
+      },
+      {
+        "text": "Molecular biology and sequencing data: single-cell RNA, ATAC-seq, Ensembl, UniProt, NCBI databases",
+        "phd": true
+      },
+      {
+        "text": "Medicinal or computational chemistry: virtual screening, molecular property prediction, compound library design",
+        "phd": false
+      },
+      {
+        "text": "Cheminformatics: RDKit, OpenEye or an equivalent platform, molecular mechanics and force fields",
+        "phd": false
+      },
+      {
+        "text": "Presenting technical results to chemists, biologists and machine-learning teams",
+        "phd": true
+      },
+      {
+        "text": "Reproducible pipelines (Nextflow, Snakemake) and containers (Docker, Singularity)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A recent doctorate or a master's in bioinformatics, computational biology or biostatistics is accepted in a gene therapy start-up ad, with one to four years of experience in biological data analysis.",
+      "For cheminformatics, a drug discovery deeptech ad asks for a doctorate in chemistry, computational chemistry or cheminformatics and at least four years of practice with tools like RDKit.",
+      "A CIFRE PhD or a first junior scientist post in a modelling team is a bridge when your PhD was mostly experimental."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary survey) for the entry salary of this specific job. The two ads consulted do not state a salary."
+    },
+    "employers": [
+      "Start-ups applying AI to genomic medicine and therapy design, such as Whitelab Genomics, according to its ad.",
+      "Drug discovery deeptechs combining AI and quantum-inspired physics, such as Aqemia, according to its ad.",
+      "Pharmaceutical and biotech groups with molecular modelling teams."
+    ],
+    "edge": [
+      "Show that you understand the biology or chemistry behind the data, not only the algorithms.",
+      "A public repository with a single-cell analysis (Scanpy or Seurat) or a small reproducible RDKit workflow.",
+      "Being able to explain to a chemist or a biologist what your model can and cannot say."
+    ],
+    "pitfalls": [
+      "Confusing the use of ready-made tools with the ability to develop methods.",
+      "Forgetting that the cheminformatics ad asks for several years of practice: target entry-level computational biology posts (\"scientist I\") first.",
+      "Neglecting software engineering: code that is not reproducible does not go into production."
+    ],
+    "notForYou": [
+      "You want to run the experiments yourself: here, your hypotheses are tested by the lab teams.",
+      "You do not like maintaining in-house analysis pipelines day to day: part of the missions is devoted to it."
+    ],
+    "thisWeek": "Pick a public single-cell dataset, redo a complete analysis with Scanpy or Seurat in a documented notebook and publish it with a short README explaining the question and the result.",
+    "jobAd": {
+      "title": "Computational Biologist, gene and cell therapies",
+      "employer": "Digital health start-up using AI to design gene and cell therapies",
+      "context": "The company applies AI to genomic medicine and therapy design. The post provides bioinformatics analyses for research and customer projects, working with the lab biologists and the machine-learning team.",
+      "missions": [
+        "Provide bioinformatics analyses for research and customer projects, mostly on multi-omics data.",
+        "Develop algorithms and statistical methods to integrate and interpret these data.",
+        "Maintain and improve the in-house analysis pipelines.",
+        "Help validate machine-learning solutions for vector and synthetic promoter design.",
+        "Contribute to hypothesis generation, experimental design and presenting results to the team."
+      ],
+      "profile": [
+        "A recent doctorate or a master's in bioinformatics, computational biology, biostatistics or a related field.",
+        "One to four years of experience in biological data analysis; several years of cheminformatics for chemistry posts.",
+        "Python or R, with libraries such as Bioconductor, Scanpy, Seurat or scikit-learn.",
+        "Single-cell RNA sequencing, ATAC-seq and other sequencing data; Ensembl, UniProt, NCBI databases.",
+        "Nextflow, Snakemake, Docker or Singularity appreciated."
+      ],
+      "conditions": [
+        "Permanent full-time contract in Paris.",
+        "Frequent remote work, two to three days a week according to the benefits listed.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

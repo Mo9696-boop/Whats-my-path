@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "machine-learning-scientist",
   "slug": "chercheur-machine-learning",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "titles": [
     "Machine learning scientist",
     "Ingénieur machine learning",
@@ -33,17 +33,17 @@
     {
       "name": "Offre Applied AI Scientist, deeptech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
       "url": "https://www.welcometothejungle.com/fr/companies/aqemia/jobs/applied-ai-scientist_paris",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     },
     {
       "name": "Offre Senior Data Scientist, deeptech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
       "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/senior-staff-data-scientist_paris",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     },
     {
-      "name": "Offre AI Research Scientist, Machine Learning / Foundation Models, deeptech IA, Collective.work",
+      "name": "Offre AI Research Scientist, Machine Learning / Foundation Models, entreprise d'IA, Collective.work",
       "url": "https://www.collective.work/jobs/fr/ai-research-scientist-machine-learning-foundation-models-0bo7",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     }
   ],
   "fr": {
@@ -61,7 +61,7 @@
         "phd": true
       },
       {
-        "text": "Statistiques et validation rigoureuse des résultats",
+        "text": "Évaluation rigoureuse des modèles : jeux de validation, métriques, protocoles d'évaluation fiables",
         "phd": true
       },
       {
@@ -69,11 +69,11 @@
         "phd": true
       },
       {
-        "text": "Expertise dans un domaine scientifique appliqué",
+        "text": "Expertise dans un domaine scientifique appliqué (chimie, biologie, physique) pour comprendre les données",
         "phd": true
       },
       {
-        "text": "Frameworks d’apprentissage profond (PyTorch, JAX)",
+        "text": "Frameworks d'apprentissage profond (PyTorch, JAX, TensorFlow, scikit-learn)",
         "phd": false
       },
       {
@@ -97,18 +97,18 @@
           "source": 1
         }
       ],
-      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les deux annonces consultées de découverte de médicaments ne publient pas de salaire."
     },
     "employers": [
-      "Laboratoires industriels d’IA et grandes entreprises technologiques.",
-      "Pharmacie, biotech et santé : Sanofi, ainsi que des start-up de découverte de médicaments.",
-      "Industrie et défense : Thales, Dassault Systèmes, Airbus.",
+      "Biotech de découverte de médicaments par le calcul, comme Aqemia, dont l'annonce a été consultée.",
+      "Entreprises d'IA qui entraînent leurs propres modèles de fondation, comme Almatech, dont l'annonce a été consultée sur Collective.work.",
       "Éditeurs de logiciels et sociétés de services numériques qui développent leurs propres modèles."
     ],
     "edge": [
       "Du code public et lisible (dépôt GitHub) sur un problème réel, pas seulement des tutoriels.",
       "Savoir expliquer pourquoi un modèle simple suffit parfois.",
-      "Une double compétence : apprentissage automatique et domaine scientifique de l’entreprise."
+      "Une double compétence : apprentissage automatique et domaine scientifique de l’entreprise.",
+      "Pour les postes de recherche, des publications dans les grandes conférences d'apprentissage automatique : l'annonce Collective.work les exige."
     ],
     "pitfalls": [
       "Se présenter avec des outils plutôt qu’avec des problèmes résolus.",
@@ -121,29 +121,28 @@
     ],
     "thisWeek": "Choisissez une analyse de votre thèse, nettoyez le code, ajoutez un court fichier README qui explique le problème et le résultat, et publiez-le sur GitHub.",
     "jobAd": {
-      "title": "Machine Learning Scientist, IA appliquée à la découverte de médicaments",
-      "employer": "Start-up deeptech en santé qui conçoit des candidats-médicaments par le calcul",
-      "context": "L'équipe IA développe des modèles qui aident les chimistes à choisir les molécules à synthétiser. Le poste partage son temps entre recherche méthodologique et application aux projets.",
+      "title": "Applied AI Scientist, IA appliquée à la découverte de médicaments",
+      "employer": "Start-up deeptech de découverte de médicaments par le calcul",
+      "context": "Le poste partage son temps à parts égales entre l'apprentissage automatique appliqué aux programmes de découverte de médicaments et la recherche de nouvelles méthodes.",
       "missions": [
-        "Concevoir, entraîner et évaluer des modèles d'apprentissage automatique sur des données moléculaires et expérimentales.",
-        "Explorer de nouvelles approches, comme l'apprentissage profond, les réseaux de graphes ou les modèles génératifs.",
-        "Construire des jeux de données propres et des protocoles d'évaluation fiables.",
-        "Travailler avec les chimistes et les biologistes pour transformer les prédictions en décisions de projet.",
-        "Mettre les modèles à disposition des utilisateurs internes sous une forme simple à utiliser.",
-        "Suivre la littérature scientifique et partager les avancées utiles avec l'équipe."
+        "Piloter des chantiers d'apprentissage automatique pour des programmes de découverte de médicaments.",
+        "Traiter des jeux de données moléculaires et construire des modèles de relation structure-activité (QSAR), de régression et de classement.",
+        "Concevoir de nouvelles méthodes : réseaux de neurones sur graphes, modèles génératifs, modèles fondés sur la physique.",
+        "Travailler avec les chimistes pour transformer les prédictions en décisions de projet.",
+        "Rendre les modèles utilisables par les utilisateurs internes.",
+        "Suivre la littérature scientifique."
       ],
       "profile": [
-        "Un doctorat en apprentissage automatique, informatique, mathématiques, physique ou domaine proche est exigé pour les postes orientés recherche et apprécié pour les postes plus appliqués.",
-        "Une expérience concrète de la conception et de l'entraînement de modèles est attendue, au-delà de l'usage d'outils existants.",
-        "Excellente maîtrise de Python et des bibliothèques d'apprentissage profond, comme PyTorch.",
-        "Des publications dans des conférences ou des revues reconnues sont un atout.",
-        "Une connaissance des données de chimie ou de biologie est un plus.",
-        "Anglais courant, langue de travail de l'équipe."
+        "Un master ou un doctorat en informatique, apprentissage automatique, mathématiques, physique ou domaine proche.",
+        "Environ trois à cinq ans d'expérience d'apprentissage automatique appliqué à des problèmes scientifiques ou industriels.",
+        "Python solide et bibliothèques de calcul scientifique, avec PyTorch, TensorFlow ou scikit-learn.",
+        "Autonomie, sens du problème à résoudre et esprit collaboratif.",
+        "Une expérience des données de biologie ou de santé est un plus."
       ],
       "conditions": [
         "CDI à temps plein, à Paris.",
-        "Organisation hybride, avec une partie du temps en télétravail.",
-        "Salaire fixe annoncé de 70 000 à 100 000 € brut annuels selon l'expérience (offre AI Research Scientist, Collective.work, consultée en décembre 2026)."
+        "Télétravail fréquent, jusqu'à deux jours par semaine.",
+        "Salaire non précisé dans l'annonce."
       ]
     }
   },
@@ -162,7 +161,7 @@
         "phd": true
       },
       {
-        "text": "Statistics and rigorous validation of results",
+        "text": "Rigorous model evaluation: validation sets, metrics, reliable evaluation protocols",
         "phd": true
       },
       {
@@ -170,11 +169,11 @@
         "phd": true
       },
       {
-        "text": "Expertise in an applied scientific field",
+        "text": "Expertise in an applied scientific field (chemistry, biology, physics) to understand the data",
         "phd": true
       },
       {
-        "text": "Deep learning frameworks (PyTorch, JAX)",
+        "text": "Deep learning frameworks (PyTorch, JAX, TensorFlow, scikit-learn)",
         "phd": false
       },
       {
@@ -198,18 +197,18 @@
           "source": 1
         }
       ],
-      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The two drug discovery ads consulted do not state a salary."
     },
     "employers": [
-      "Industrial AI labs and large technology companies.",
-      "Pharma, biotech and health: Sanofi, and drug discovery start-ups.",
-      "Industry and defence: Thales, Dassault Systèmes, Airbus.",
+      "Computational drug discovery biotechs, such as Aqemia, whose ad was consulted.",
+      "AI companies that train their own foundation models, such as Almatech, whose ad was consulted on Collective.work.",
       "Software publishers and digital services companies that build their own models."
     ],
     "edge": [
       "Public, readable code (a GitHub repository) on a real problem, not just tutorials.",
       "Being able to explain why a simple model is sometimes enough.",
-      "A dual skill set: machine learning and the company's scientific field."
+      "A dual skill set: machine learning and the company's scientific field.",
+      "For research posts, publications at major machine learning conferences: the Collective.work ad requires them."
     ],
     "pitfalls": [
       "Presenting yourself with tools rather than with problems solved.",
@@ -222,29 +221,28 @@
     ],
     "thisWeek": "Pick one analysis from your PhD, clean up the code, add a short README explaining the problem and the result, and publish it on GitHub.",
     "jobAd": {
-      "title": "Machine Learning Scientist, AI for drug discovery",
-      "employer": "Health deeptech start-up designing drug candidates computationally",
-      "context": "The AI team builds models that help chemists choose which molecules to synthesise. The role splits its time between methodological research and applying models to projects.",
+      "title": "Applied AI Scientist, AI for drug discovery",
+      "employer": "Deeptech start-up for computational drug discovery",
+      "context": "The role splits its time equally between machine learning applied to drug discovery programmes and research on new methods.",
       "missions": [
-        "Design, train and evaluate machine learning models on molecular and experimental data.",
-        "Explore new approaches such as deep learning, graph neural networks or generative models.",
-        "Build clean datasets and reliable evaluation protocols.",
-        "Work with chemists and biologists to turn predictions into project decisions.",
-        "Make models available to internal users in an easy-to-use form.",
-        "Follow the scientific literature and share useful advances with the team."
+        "Own machine learning workstreams for drug discovery programmes.",
+        "Process molecular datasets and build quantitative structure-activity relationship (QSAR), regression and ranking models.",
+        "Design new methods: graph neural networks, generative models, physics-based models.",
+        "Work with chemists to turn predictions into project decisions.",
+        "Make models usable by internal users.",
+        "Follow the scientific literature."
       ],
       "profile": [
-        "A PhD in machine learning, computer science, mathematics, physics or a related field is required for research-oriented roles and valued for more applied ones.",
-        "Hands-on experience designing and training models is expected, beyond using existing tools.",
-        "Excellent command of Python and deep learning libraries such as PyTorch.",
-        "Publications at recognised conferences or in journals are an asset.",
-        "Familiarity with chemistry or biology data is a plus.",
-        "Fluent English, the team's working language."
+        "A master's or PhD in computer science, machine learning, mathematics, physics or a related field.",
+        "Around three to five years of applied machine learning experience on scientific or industrial problems.",
+        "Solid Python and scientific computing libraries, with PyTorch, TensorFlow or scikit-learn.",
+        "Autonomy, a problem-solving mindset and a collaborative spirit.",
+        "Experience with biology or health data is a plus."
       ],
       "conditions": [
         "Permanent full-time contract in Paris.",
-        "Hybrid set-up, with part of the time remote.",
-        "Fixed salary advertised at €70,000 to €100,000 gross per year depending on experience (AI Research Scientist ad, Collective.work, consulted December 2026)."
+        "Frequent remote work, up to two days a week.",
+        "Salary not stated in the ad."
       ]
     }
   }

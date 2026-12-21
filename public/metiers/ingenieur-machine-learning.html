@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Machine Learning Engineer / Ingénieur(e) ML : fiche métier pour docteurs · L'Après-Thèse</title>
+<meta name="description" content="L'ingénieur machine learning prend un modèle d'apprentissage automatique et le fait fonctionner en production : entraînement orchestré, déploiement, suivi, amélioration. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:title" content="Machine Learning Engineer / Ingénieur(e) ML : fiche métier pour docteurs · L'Après-Thèse">
+<meta property="og:description" content="L'ingénieur machine learning prend un modèle d'apprentissage automatique et le fait fonctionner en production : entraînement orchestré, déploiement, suivi, amélioration. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/ingenieur-machine-learning">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/ingenieur-machine-learning">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Occupation","name":"Machine Learning Engineer / Ingénieur(e) ML","alternateName":["Machine Learning Engineer","Machine learning engineer","Ingénieur ML","Senior machine learning engineer","ML engineer","Ingénieur machine learning"],"description":"Faites passer les modèles d'apprentissage automatique du prototype à la production. Vous préparez les données, entraînez et optimisez les modèles, écrivez un code robuste et testé et surveillez leur comportement une fois déployés, dans une start-up, chez un éditeur de logiciels ou dans l'équipe data d'un industriel.","occupationLocation":{"@type":"Country","name":"France"},"qualifications":"Doctorat","skills":"Python et PyTorch ou TensorFlow, cadres d'apprentissage profond demandés dans les annonces ; Modélisation de séries temporelles ou d'élasticité-prix, citée comme atout par un éditeur de logiciels ; Validation des modèles : jeux de test, tests A/B, lecture critique des résultats ; Entraînement orchestré et suivi des expériences : Argo, MLflow ; Mise en production : API FastAPI, Docker, cloud (AWS ou GCP), intégration et déploiement continus ; Systèmes à base de modèles de langage : agents (LangChain, LangGraph), génération augmentée par la recherche, évaluation","url":"https://apres-these.pages.dev/metiers/ingenieur-machine-learning"}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a><span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="Tous les métiers" data-en="All careers">Tous les métiers</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<p class="kicker">Bio-informatique, biostatistique, techbio et science des données</p>
+<h1>Machine Learning Engineer / Ingénieur(e) ML</h1>
+<p class="meta"><strong>Ouvert à :</strong> Informatique et données, Mathématiques et statistiques, Physique et ingénierie</p>
+<p class="lead">Faites passer les modèles d'apprentissage automatique du prototype à la production. Vous préparez les données, entraînez et optimisez les modèles, écrivez un code robuste et testé et surveillez leur comportement une fois déployés, dans une start-up, chez un éditeur de logiciels ou dans l'équipe data d'un industriel.</p>
+
+<h2>En bref</h2>
+<p>L'ingénieur machine learning prend un modèle d'apprentissage automatique et le fait fonctionner en production : entraînement orchestré, déploiement, suivi, amélioration. Il est à la frontière entre la data science et l'ingénierie logicielle.</p>
+
+<h2>Une semaine type</h2>
+<ul>
+<li>Développer et maintenir le cadre d'entraînement des modèles (orchestration avec Argo, suivi avec MLflow).</li>
+<li>Déployer les modèles en production et surveiller leur comportement.</li>
+<li>Construire des outils d'analyse et de tests A/B.</li>
+<li>Encadrer la mise en place des nouveaux clients sur les modèles.</li>
+<li>Construire et faire évoluer des fonctionnalités à base de modèles de langage : orchestration d'agents, jeux d'évaluation.</li>
+</ul>
+
+<h2>Compétences et outils</h2>
+<ul>
+<li>Python et PyTorch ou TensorFlow, cadres d'apprentissage profond demandés dans les annonces <span class="badge">acquis en thèse</span></li>
+<li>Modélisation de séries temporelles ou d'élasticité-prix, citée comme atout par un éditeur de logiciels <span class="badge">acquis en thèse</span></li>
+<li>Validation des modèles : jeux de test, tests A/B, lecture critique des résultats <span class="badge">acquis en thèse</span></li>
+<li>Entraînement orchestré et suivi des expériences : Argo, MLflow</li>
+<li>Mise en production : API FastAPI, Docker, cloud (AWS ou GCP), intégration et déploiement continus</li>
+<li>Systèmes à base de modèles de langage : agents (LangChain, LangGraph), génération augmentée par la recherche, évaluation</li>
+</ul>
+
+<h2>Intitulés à chercher</h2>
+<ul class="chips">
+<li>Machine learning engineer</li>
+<li>Ingénieur ML</li>
+<li>Senior machine learning engineer</li>
+<li>ML engineer</li>
+<li>Ingénieur machine learning</li>
+</ul>
+
+<h2>Comment un docteur y entre</h2>
+<ul>
+<li>Un diplôme de niveau bac plus cinq (master ou école d'ingénieur) est demandé dans les annonces consultées.</li>
+<li>Les annonces consultées demandent de deux à trois ans d'expérience pour la plus accessible, cinq ans ou plus pour les postes seniors : ciblez d'abord un poste de data scientist ou un poste junior pour acquérir l'expérience de production.</li>
+<li>Les employeurs des annonces consultées sont des éditeurs de logiciels et des sociétés d'IA basés à Paris.</li>
+</ul>
+
+<h2>Salaire d'embauche</h2>
+<p class="note">Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Une annonce consultée indique une fourchette pour un poste senior, rapportée dans la fiche de poste type.</p>
+
+<h2>Employeurs types en France</h2>
+<ul>
+<li>Éditeurs de logiciels SaaS en mobilité et en transport, comme Wiremind (annonce consultée).</li>
+<li>Éditeurs d'IA commerciale, comme Modjo (annonce consultée).</li>
+<li>Sociétés qui construisent des agents d'IA métier sur mesure, comme Craft AI (annonce consultée).</li>
+</ul>
+
+<h2>Ce qui fait la différence au recrutement</h2>
+<ul>
+<li>Un modèle entraîné, déployé et surveillé de bout en bout, pas seulement un notebook.</li>
+<li>Une connaissance des séries temporelles ou de l'élasticité-prix, citée comme atout dans l'annonce de Wiremind.</li>
+<li>Une première expérience d'un système à base de modèles de langage évalué sur un jeu de test (agent ou génération augmentée), attendue pour les postes seniors.</li>
+</ul>
+
+<h2>Les pièges</h2>
+<ul>
+<li>Se limiter à l'entraînement de modèles sans savoir les déployer.</li>
+<li>Viser un poste senior sans expérience de production : l'annonce la plus exigeante demande cinq ans de déploiement de systèmes d'apprentissage automatique ou de modèles de langage.</li>
+<li>Négliger l'ingénierie logicielle : tests, FastAPI, Docker, déploiement automatisé.</li>
+</ul>
+
+<h2>Ce n'est pas pour vous si…</h2>
+<ul>
+<li>Vous voulez explorer des modèles sans vous occuper de leur mise en service ni de leur surveillance.</li>
+<li>Vous n'aimez pas accompagner les équipes produit et les clients sur les contraintes d'usage d'un modèle.</li>
+</ul>
+
+<h2>Cette semaine</h2>
+<div class="week"><p>Reprenez un modèle de votre thèse, suivez ses expériences avec MLflow, exposez-le par une API FastAPI dans un conteneur Docker et publiez le tout sur GitHub.</p></div>
+
+<details class="ad">
+<summary>Voir une fiche de poste type</summary>
+<div class="ad-body">
+<p class="ad-note">Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.</p>
+<h3 class="ad-title">Machine Learning Engineer</h3>
+<p><strong>Type d'employeur :</strong> Éditeur de logiciels SaaS qui utilise l'apprentissage automatique pour l'optimisation et la prévision</p>
+<h3>Contexte</h3>
+<p>Le poste est dans l'équipe de data science qui construit et maintient les modèles du produit. Les modèles sont entraînés avec Argo et suivis avec MLflow, puis déployés chez les clients.</p>
+<h3>Missions</h3>
+<ul>
+<li>Développer et maintenir le cadre d'entraînement des modèles.</li>
+<li>Déployer les modèles en production et les surveiller.</li>
+<li>Encadrer la mise en place des nouveaux clients.</li>
+<li>Créer des outils d'analyse et de tests A/B.</li>
+<li>Concevoir des applications et des modèles basés sur les modèles de langage pour les besoins du produit.</li>
+<li>Concevoir des chaînes de données évolutives et contribuer à la feuille de route produit.</li>
+</ul>
+<h3>Profil recherché</h3>
+<ul>
+<li>Un diplôme de niveau bac plus cinq.</li>
+<li>Deux à trois ans d'expérience en data science ou dans un domaine proche, cinq ans ou plus pour un poste senior.</li>
+<li>Pratique d'un cadre d'apprentissage profond comme TensorFlow ou PyTorch.</li>
+<li>Pour les postes sur les modèles de langage : expérience en production d'agents (LangChain, LangGraph) ou de génération augmentée par la recherche.</li>
+<li>Expérience des séries temporelles ou de l'élasticité-prix appréciée.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>CDI à Paris.</li>
+<li>Télétravail fréquent, deux à trois jours par semaine.</li>
+<li>Salaire annoncé de 50 000 à 85 000 € par an pour un poste senior (offre Senior Machine Learning Engineer, Modjo, consultée en décembre 2026).</li>
+</ul>
+<h3>Offres consultées</h3>
+<ul class="ad-src">
+<li>Offre ML Engineer, éditeur de logiciels d'optimisation Wiremind, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/wiremind/jobs/ml-engineer-m-f-cdi-paris_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior Machine Learning Engineer, éditeur d'IA commerciale Modjo, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/en/companies/modjo/jobs/machine-learning-engineer_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior ML / LLM Engineer, éditeur d'agents IA Craft AI, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/craft-ai/jobs/senior-machine-learning-engineer_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>Voir des offres</h2>
+<p class="hint">Recherches préremplies avec « machine learning engineer ». Elles s'ouvrent dans un nouvel onglet.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=machine%20learning%20engineer" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=machine%20learning%20engineer" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=machine%20learning%20engineer" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=machine%20learning%20engineer&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (tapez l'intitulé dans la recherche)</a></li>
+</ul>
+
+<h2>Métiers proches</h2>
+<ul>
+<li><a href="/metiers/ingenieur-ia">Ingénieur(e) en IA</a></li>
+<li><a href="/metiers/ingenieur-mlops">MLOps Engineer</a></li>
+<li><a href="/metiers/data-scientist">Data scientist / Analyste des données de santé</a></li>
+</ul>
+<p>Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.</p>
+<a class="cta" href="/">Faire le diagnostic</a>
+
+<h2>Sources</h2>
+<p class="note">Cette fiche ne cite aucun chiffre, donc aucune source chiffrée.</p>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<p class="kicker">Bioinformatics, Biostatistics, TechBio &amp; Data Science</p>
+<h1>Machine Learning Engineer</h1>
+<p class="meta"><strong>Open to:</strong> Computer Science &amp; Data, Mathematics &amp; Statistics, Physics &amp; Engineering</p>
+<p class="lead">Take machine learning models from prototype to production. You prepare data, train and tune models, write robust tested code and monitor how they behave once deployed at a start-up, a software publisher or a manufacturer's data team.</p>
+
+<h2>In short</h2>
+<p>A machine learning engineer takes a machine learning model and makes it work in production: orchestrated training, deployment, monitoring, improvement. The job sits at the frontier between data science and software engineering.</p>
+
+<h2>A typical week</h2>
+<ul>
+<li>Develop and maintain the model training framework (orchestration with Argo, tracking with MLflow).</li>
+<li>Deploy models to production and monitor their behaviour.</li>
+<li>Build analysis and A/B testing tools.</li>
+<li>Guide new customers through setting up the models.</li>
+<li>Build and evolve language-model features: agent orchestration, evaluation sets.</li>
+</ul>
+
+<h2>Skills and tools</h2>
+<ul>
+<li>Python and PyTorch or TensorFlow, the deep learning frameworks asked for in the ads <span class="badge">from your PhD</span></li>
+<li>Time-series or price-elasticity modelling, cited as an asset by a software publisher <span class="badge">from your PhD</span></li>
+<li>Model validation: test sets, A/B tests, critical reading of results <span class="badge">from your PhD</span></li>
+<li>Orchestrated training and experiment tracking: Argo, MLflow</li>
+<li>Going to production: FastAPI APIs, Docker, cloud (AWS or GCP), continuous integration and deployment</li>
+<li>Language-model systems: agents (LangChain, LangGraph), retrieval-augmented generation, evaluation</li>
+</ul>
+
+<h2>Job titles to search for</h2>
+<ul class="chips">
+<li>Machine learning engineer</li>
+<li>Ingénieur ML</li>
+<li>Senior machine learning engineer</li>
+<li>ML engineer</li>
+<li>Ingénieur machine learning</li>
+</ul>
+
+<h2>How a PhD gets in</h2>
+<ul>
+<li>A five-year degree level (master's or engineering school) is asked for in the ads consulted.</li>
+<li>The ads consulted ask for two to three years of experience for the most accessible one, five years or more for senior posts: target a data scientist or junior post first to gain production experience.</li>
+<li>The employers in the ads consulted are software publishers and AI companies based in Paris.</li>
+</ul>
+
+<h2>Starting salary</h2>
+<p class="note">I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this job. One ad consulted states a range for a senior post, reported in the typical job ad.</p>
+
+<h2>Typical employers in France</h2>
+<ul>
+<li>SaaS software publishers in mobility and transport, such as Wiremind (ad consulted).</li>
+<li>Sales AI publishers, such as Modjo (ad consulted).</li>
+<li>Companies building custom business AI agents, such as Craft AI (ad consulted).</li>
+</ul>
+
+<h2>What makes the difference when hiring</h2>
+<ul>
+<li>A model trained, deployed and monitored end to end, not just a notebook.</li>
+<li>Knowledge of time series or price elasticity, cited as an asset in the Wiremind ad.</li>
+<li>A first experience of a language-model system evaluated on a test set (agent or retrieval-augmented generation), expected for senior posts.</li>
+</ul>
+
+<h2>Pitfalls</h2>
+<ul>
+<li>Staying with model training without knowing how to deploy.</li>
+<li>Aiming for a senior post without production experience: the most demanding ad asks for five years of deploying machine learning or language-model systems.</li>
+<li>Neglecting software engineering: tests, FastAPI, Docker, automated deployment.</li>
+</ul>
+
+<h2>Not for you if…</h2>
+<ul>
+<li>You want to explore models without taking care of putting them into service or monitoring them.</li>
+<li>You do not like supporting product teams and customers on the usage constraints of a model.</li>
+</ul>
+
+<h2>This week</h2>
+<div class="week"><p>Take a model from your PhD, track its experiments with MLflow, expose it through a FastAPI API in a Docker container and publish everything on GitHub.</p></div>
+
+<details class="ad">
+<summary>See a typical job ad</summary>
+<div class="ad-body">
+<p class="ad-note">A typical job ad, written from several real ads consulted in December 2026.</p>
+<h3 class="ad-title">Machine Learning Engineer</h3>
+<p><strong>Type of employer:</strong> SaaS software publisher using machine learning for optimisation and forecasting</p>
+<h3>Context</h3>
+<p>The role is in the data science team that builds and maintains the product's models. Models are trained with Argo and tracked with MLflow, then deployed at customers.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Develop and maintain the model training framework.</li>
+<li>Deploy models to production and monitor them.</li>
+<li>Guide new customers through their setup.</li>
+<li>Create analysis and A/B testing tools.</li>
+<li>Design applications and models based on language models for the product's needs.</li>
+<li>Design scalable data pipelines and contribute to the product roadmap.</li>
+</ul>
+<h3>What they look for</h3>
+<ul>
+<li>A five-year degree level.</li>
+<li>Two to three years of experience in data science or a related field, five years or more for a senior post.</li>
+<li>Practice with a deep learning framework such as TensorFlow or PyTorch.</li>
+<li>For language-model posts: production experience of agents (LangChain, LangGraph) or retrieval-augmented generation.</li>
+<li>Experience of time series or price elasticity appreciated.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Permanent contract in Paris.</li>
+<li>Frequent remote work, two to three days a week.</li>
+<li>Salary advertised at €50,000 to €85,000 per year for a senior post (Senior Machine Learning Engineer ad, Modjo, consulted December 2026).</li>
+</ul>
+<h3>Ads consulted</h3>
+<ul class="ad-src">
+<li>Offre ML Engineer, éditeur de logiciels d'optimisation Wiremind, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/wiremind/jobs/ml-engineer-m-f-cdi-paris_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior Machine Learning Engineer, éditeur d'IA commerciale Modjo, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/en/companies/modjo/jobs/machine-learning-engineer_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior ML / LLM Engineer, éditeur d'agents IA Craft AI, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/craft-ai/jobs/senior-machine-learning-engineer_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>See job offers</h2>
+<p class="hint">Searches prefilled with &quot;machine learning engineer&quot;. They open in a new tab.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=machine%20learning%20engineer" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=machine%20learning%20engineer" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=machine%20learning%20engineer" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=machine%20learning%20engineer&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (type the job title in the search)</a></li>
+</ul>
+
+<h2>Related careers</h2>
+<ul>
+<li><a href="/metiers/ingenieur-ia">Artificial Intelligence (AI) Engineer</a></li>
+<li><a href="/metiers/ingenieur-mlops">MLOps Engineer</a></li>
+<li><a href="/metiers/data-scientist">Data Scientist / Health Data Analyst</a></li>
+</ul>
+<p>Torn between several paths? The free assessment ranks the careers for your profile.</p>
+<a class="cta" href="/">Take the assessment</a>
+
+<h2>Sources</h2>
+<p class="note">This page quotes no figure, so it cites no figure source.</p>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Machine Learning Engineer / Ingénieur(e) ML : fiche métier pour docteurs · L'Après-Thèse","en":"Machine Learning Engineer: career guide for PhDs · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

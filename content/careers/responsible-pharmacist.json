@@ -1,0 +1,204 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "responsible-pharmacist",
+  "slug": "pharmacien-responsable",
+  "updated": "2026-12-21",
+  "titles": [
+    "Pharmacien responsable",
+    "Pharmacien délégué",
+    "Pharmacien responsable intérimaire",
+    "Pharmacien industriel",
+    "Responsible pharmacist"
+  ],
+  "search": "pharmacien responsable",
+  "research": false,
+  "related": [
+    "quality-assurance-specialist-gmp",
+    "cmc-regulatory-affairs-manager",
+    "gmp-quality-auditor"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Pharmacien Assurance Qualité, client du secteur pharmaceutique non nommé, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/pharmacien-assurance-qualit%C3%A9-fh/ref/jn-092026-7095406",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Pharmacien délégué intérimaire à l'établissement pharmaceutique, Santé publique France (Direction Alerte et Crise)",
+      "url": "https://www.santepubliquefrance.fr/offres-demploi/pharmacien-delegue-interimaire-a-letablissement-pharmaceutique",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page ANSM « Pharmacien responsable : déclaration de nomination et rappel des missions » (page officielle, pas une annonce)",
+      "url": "https://ansm.sante.fr/page/impression/14",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le pharmacien responsable engage la responsabilité pharmaceutique d'un établissement pharmaceutique : il veille à la conformité de la fabrication, de la libération des lots et des autres activités. Ce métier est réservé aux pharmaciens, ce qui le distingue de la plupart des autres fiches de ce site. Si vous n'avez pas le diplôme de docteur en pharmacie, il n'est pas accessible, et d'autres postes de la qualité le sont.",
+    "week": [
+      "Décider de la libération des lots de médicaments après revue du dossier de lot, en tant que personne qualifiée.",
+      "Traiter une déviation grave ou un rappel de lots avec la qualité.",
+      "Superviser les audits, les inspections et les réponses aux autorités.",
+      "Vérifier le respect des bonnes pratiques de fabrication et de distribution.",
+      "Prendre des décisions qui engagent la responsabilité de l'établissement."
+    ],
+    "skills": [
+      {
+        "text": "Jugement fondé sur la lecture de données de qualité",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de décisions et de rapports précis",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des bonnes pratiques de fabrication, de distribution et des textes du code de la santé publique",
+        "phd": false
+      },
+      {
+        "text": "Responsabilité légale et capacité à décider sous pression",
+        "phd": false
+      },
+      {
+        "text": "Relations avec les autorités, notamment l'ANSM",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le pharmacien responsable est un pharmacien : titulaire du diplôme d'État de docteur en pharmacie et inscrit à l'Ordre national des pharmaciens. L'ANSM exige le certificat d'inscription à l'Ordre pour déclarer sa nomination, dans le mois qui suit.",
+      "L'offre de pharmacien assurance qualité consultée demande un pharmacien inscrit à l'Ordre en section B (industrie), avec une spécialisation en assurance qualité de préférence et une expérience de gestion de systèmes qualité et d'audits.",
+      "Un doctorat de sciences, même en pharmacologie, ne remplace pas le diplôme de pharmacien pour ce poste. L'Ordre des pharmaciens demande en outre au pharmacien responsable et au pharmacien délégué une expérience pratique dans un établissement pharmaceutique."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un pharmacien responsable (la fonction varie selon l'entreprise et son statut de dirigeant). Seule l'annonce de pharmacien assurance qualité citée plus bas affiche un montant, et une annonce n'est pas une statistique."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et leurs sites de production.",
+      "Établissements pharmaceutiques publics, comme Santé publique France (offre de pharmacien délégué intérimaire consultée).",
+      "Grossistes-répartiteurs et distributeurs de médicaments."
+    ],
+    "edge": [
+      "Pour un pharmacien, un parcours en assurance qualité en site de production.",
+      "Une spécialisation en assurance qualité, souhaitée par l'offre consultée.",
+      "Une expérience de gestion d'inspections."
+    ],
+    "pitfalls": [
+      "Viser ce poste sans le diplôme de pharmacien : il est impossible.",
+      "Ne pas mesurer la portée de la responsabilité personnelle et légale."
+    ],
+    "notForYou": [
+      "Vous n'êtes pas pharmacien.",
+      "Vous ne voulez pas assumer seul des décisions engageant la responsabilité de l'établissement."
+    ],
+    "thisWeek": "Si vous êtes pharmacien, lisez la page de l'ANSM sur les missions et la responsabilité du pharmacien responsable ; sinon, regardez les fiches qualité de ce site (assurance qualité GMP, auditeur qualité), accessibles sans ce diplôme.",
+    "jobAd": {
+      "title": "Pharmacien(ne) délégué(e) ou pharmacien(ne) assurance qualité",
+      "employer": "Établissement pharmaceutique privé ou public",
+      "context": "Un établissement pharmaceutique cherche un pharmacien pour garantir la conformité de ses activités et la libération de ses lots.",
+      "missions": [
+        "Assurer la responsabilité pharmaceutique de l'établissement ou la suppléer.",
+        "Gérer les déviations, les actions correctives et préventives et les réclamations.",
+        "Suivre la documentation qualité, la formation et la veille réglementaire.",
+        "Préparer et suivre les audits et les inspections.",
+        "Contribuer à la libération des lots.",
+        "Assurer des astreintes, suivre la chaîne du froid et la rotation des stocks (offre de Santé publique France)."
+      ],
+      "profile": [
+        "Pharmacien inscrit à l'Ordre, en section B pour l'offre de pharmacien assurance qualité consultée.",
+        "Spécialisation en assurance qualité souhaitée.",
+        "Connaissance des bonnes pratiques de fabrication et de distribution.",
+        "Rigueur, sens de la décision et esprit d'analyse."
+      ],
+      "conditions": [
+        "CDD de douze mois à Orléans pour l'offre de pharmacien assurance qualité consultée.",
+        "Salaire annoncé de 50 000 à 70 000 € brut annuels pour ce poste en CDD (offre Pharmacien Assurance Qualité, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The responsible pharmacist commits the pharmaceutical responsibility of a pharmaceutical establishment: they ensure compliance of manufacturing, batch release and other activities. The job is reserved for pharmacists, which sets it apart from most other sheets on this site. If you do not hold the pharmacy doctorate, it is not accessible, but other quality posts are.",
+    "week": [
+      "Decide on the release of medicine batches after reviewing the batch file, as qualified person.",
+      "Handle a serious deviation or a batch recall with quality.",
+      "Oversee audits, inspections and answers to the authorities.",
+      "Check compliance with good manufacturing and distribution practice.",
+      "Take decisions that commit the establishment's responsibility."
+    ],
+    "skills": [
+      {
+        "text": "Judgement grounded in reading quality data",
+        "phd": true
+      },
+      {
+        "text": "Writing precise decisions and reports",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of good manufacturing and distribution practice and of the public health code",
+        "phd": false
+      },
+      {
+        "text": "Legal responsibility and the ability to decide under pressure",
+        "phd": false
+      },
+      {
+        "text": "Relations with the authorities, notably the ANSM",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The responsible pharmacist is a pharmacist: holder of the state doctorate in pharmacy and registered with the national Order of Pharmacists. The ANSM requires the Order registration certificate to declare the appointment, within the following month.",
+      "The quality assurance pharmacist ad consulted asks for a pharmacist registered with the Order in section B (industry), preferably with a quality assurance specialisation and experience in managing quality systems and audits.",
+      "A science doctorate, even in pharmacology, does not replace the pharmacist degree for this post. The Order of Pharmacists also asks the responsible pharmacist and the delegated pharmacist for practical experience in a pharmaceutical establishment."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of a responsible pharmacist (the function varies by company and by executive status). Only the quality assurance pharmacist ad quoted below states an amount, and an ad is not a statistic."
+    },
+    "employers": [
+      "Pharmaceutical companies and their production sites.",
+      "Public pharmaceutical establishments, like Santé publique France (interim delegated pharmacist ad consulted).",
+      "Wholesaler-distributors and medicine distributors."
+    ],
+    "edge": [
+      "For a pharmacist, a career in quality assurance at a production site.",
+      "A quality assurance specialisation, preferred by the ad consulted.",
+      "Experience of handling inspections."
+    ],
+    "pitfalls": [
+      "Aiming for this post without the pharmacist degree: it is impossible.",
+      "Not measuring the scope of personal and legal responsibility."
+    ],
+    "notForYou": [
+      "You are not a pharmacist.",
+      "You do not want to take decisions alone that commit the establishment's responsibility."
+    ],
+    "thisWeek": "If you are a pharmacist, read the ANSM page on the missions and responsibility of the responsible pharmacist; otherwise, look at the quality sheets on this site (GMP quality assurance, quality auditor), which are open without this degree.",
+    "jobAd": {
+      "title": "Delegated Pharmacist or Quality Assurance Pharmacist",
+      "employer": "Private or public pharmaceutical establishment",
+      "context": "A pharmaceutical establishment is looking for a pharmacist to guarantee the compliance of its activities and the release of its batches.",
+      "missions": [
+        "Hold the pharmaceutical responsibility of the establishment or stand in for it.",
+        "Manage deviations, corrective and preventive actions and complaints.",
+        "Follow quality documentation, training and regulatory watch.",
+        "Prepare and follow audits and inspections.",
+        "Contribute to batch release.",
+        "Cover on-call duty, follow the cold chain and stock rotation (Santé publique France ad)."
+      ],
+      "profile": [
+        "A pharmacist registered with the Order, in section B for the quality assurance pharmacist ad consulted.",
+        "Quality assurance specialisation preferred.",
+        "Knowledge of good manufacturing and distribution practice.",
+        "Rigour, decision-making and analytical thinking."
+      ],
+      "conditions": [
+        "Twelve-month fixed-term contract in Orléans for the quality assurance pharmacist ad consulted.",
+        "Salary advertised at €50,000 to €70,000 gross per year for this fixed-term post (Pharmacien Assurance Qualité ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

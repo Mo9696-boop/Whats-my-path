@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Data scientist / Analyste des données de santé : fiche métier pour docteurs · L'Après-Thèse</title>
+<meta name="description" content="Le data scientist transforme des données en décisions : il explore, modélise et prédit, puis explique ses résultats à ceux qui doivent agir. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:title" content="Data scientist / Analyste des données de santé : fiche métier pour docteurs · L'Après-Thèse">
+<meta property="og:description" content="Le data scientist transforme des données en décisions : il explore, modélise et prédit, puis explique ses résultats à ceux qui doivent agir. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/data-scientist">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/data-scientist">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Occupation","name":"Data scientist / Analyste des données de santé","alternateName":["Data Scientist / Health Data Analyst","Data scientist","Data scientist santé","Senior data scientist","Analyste des données de santé","Health data scientist"],"description":"Exploitez des données complexes, notamment de santé, pour répondre à des questions concrètes. Vous nettoyez et explorez les jeux de données, construisez des modèles statistiques ou d'apprentissage automatique et présentez les résultats aux équipes métier, dans une entreprise de santé, une start-up, un cabinet de conseil ou tout autre secteur.","occupationLocation":{"@type":"Country","name":"France"},"qualifications":"Doctorat","skills":"Python et SQL, avec les bibliothèques d'analyse et de modélisation ; Statistiques et validation rigoureuse des résultats ; Signaux de capteurs (vidéo, audio, mouvement) ou texte médical (traitement du langage, transformeurs), selon le poste ; Traduire une question médicale ou produit en problème mathématique ; Présenter des résultats et leurs limites à des médecins et à des équipes produit ; Déploiement de modèles en production : MLOps, cloud, infrastructure comme code ; Données de santé et cadre réglementaire : confidentialité, règles applicables à l'IA et aux données de santé","url":"https://apres-these.pages.dev/metiers/data-scientist"}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a><span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="Tous les métiers" data-en="All careers">Tous les métiers</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<p class="kicker">Bio-informatique, biostatistique, techbio et science des données</p>
+<h1>Data scientist / Analyste des données de santé</h1>
+<p class="meta"><strong>Ouvert à :</strong> Informatique et données, Mathématiques et statistiques, Physique et ingénierie, Sciences de la vie et biologie</p>
+<p class="lead">Exploitez des données complexes, notamment de santé, pour répondre à des questions concrètes. Vous nettoyez et explorez les jeux de données, construisez des modèles statistiques ou d'apprentissage automatique et présentez les résultats aux équipes métier, dans une entreprise de santé, une start-up, un cabinet de conseil ou tout autre secteur.</p>
+
+<h2>En bref</h2>
+<p>Le data scientist transforme des données en décisions : il explore, modélise et prédit, puis explique ses résultats à ceux qui doivent agir. En santé, il travaille sur des données de patients, de capteurs, de texte médical ou de parcours de soins, avec des contraintes de confidentialité fortes.</p>
+
+<h2>Une semaine type</h2>
+<ul>
+<li>Explorer et nettoyer des données de santé (signaux de capteurs, texte médical, parcours de soins) avec les équipes produit, médicales ou métier.</li>
+<li>Construire, tester et comparer des modèles statistiques ou d'apprentissage automatique en Python.</li>
+<li>Mettre un modèle ou une analyse à disposition de l'équipe produit ou des partenaires hospitaliers.</li>
+<li>Livrer des indicateurs et des tableaux de bord à des interlocuteurs non techniques.</li>
+<li>Présenter les résultats et en discuter les limites.</li>
+</ul>
+
+<h2>Compétences et outils</h2>
+<ul>
+<li>Python et SQL, avec les bibliothèques d'analyse et de modélisation <span class="badge">acquis en thèse</span></li>
+<li>Statistiques et validation rigoureuse des résultats <span class="badge">acquis en thèse</span></li>
+<li>Signaux de capteurs (vidéo, audio, mouvement) ou texte médical (traitement du langage, transformeurs), selon le poste</li>
+<li>Traduire une question médicale ou produit en problème mathématique <span class="badge">acquis en thèse</span></li>
+<li>Présenter des résultats et leurs limites à des médecins et à des équipes produit <span class="badge">acquis en thèse</span></li>
+<li>Déploiement de modèles en production : MLOps, cloud, infrastructure comme code</li>
+<li>Données de santé et cadre réglementaire : confidentialité, règles applicables à l'IA et aux données de santé</li>
+</ul>
+
+<h2>Intitulés à chercher</h2>
+<ul class="chips">
+<li>Data scientist</li>
+<li>Data scientist santé</li>
+<li>Senior data scientist</li>
+<li>Analyste des données de santé</li>
+<li>Health data scientist</li>
+</ul>
+
+<h2>Comment un docteur y entre</h2>
+<ul>
+<li>Le CIDJ indique en principe un bac plus quatre ou plus cinq en informatique, management, statistiques ou marketing et ne cite pas le doctorat ; dans les annonces de santé, une thèse compte comme expérience.</li>
+<li>Après une thèse en santé, en biologie ou en épidémiologie avec de l'analyse de données : visez les entreprises de santé numérique et les éditeurs de logiciels médicaux, dont une annonce demande de bac plus cinq à bac plus huit.</li>
+<li>Les annonces consultées demandent de trois à plus de sept ans d'expérience : visez d'abord un poste junior, un poste d'analyste ou une thèse CIFRE comme passerelle.</li>
+</ul>
+
+<h2>Salaire d'embauche</h2>
+<ul class="salary">
+<li>Data analyst ou data scientist débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026). <a class="ref" href="#src-fr-1" aria-label="source 1">[1]</a></li>
+<li>Famille « big data » (dont data scientist, data analyst, data engineer, architecte Big Data et chercheur en informatique et mathématiques) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025). <a class="ref" href="#src-fr-2" aria-label="source 2">[2]</a></li>
+</ul>
+<p class="note">Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les annonces consultées ne publient pas de salaire.</p>
+
+<h2>Employeurs types en France</h2>
+<ul>
+<li>Éditeurs de logiciels et de dispositifs numériques de santé, comme Doctolib, Cureety ou Ad Scientiam, d'après leurs annonces.</li>
+<li>Industrie, grandes entreprises, commerce, finance et organisations médicales, selon le CIDJ.</li>
+<li>Laboratoires pharmaceutiques et biotech qui ont des équipes de données.</li>
+</ul>
+
+<h2>Ce qui fait la différence au recrutement</h2>
+<ul>
+<li>Un projet de modélisation de bout en bout sur des données réelles, du nettoyage à la mise à disposition.</li>
+<li>Savoir expliquer un résultat et ses limites à un médecin ou à un chef de produit.</li>
+<li>Une expertise de domaine en santé : peu de candidats connaissent à la fois les données médicales et la modélisation.</li>
+</ul>
+
+<h2>Les pièges</h2>
+<ul>
+<li>Se présenter avec des algorithmes plutôt qu'avec des problèmes résolus.</li>
+<li>Négliger le déploiement : l'annonce senior d'un éditeur de logiciels demande d'amener un modèle jusqu'à la production.</li>
+<li>Ignorer que des postes titrés « data scientist » parlent surtout d'analyse, d'indicateurs et d'entrepôt de données : lisez le contenu des missions.</li>
+</ul>
+
+<h2>Ce n'est pas pour vous si…</h2>
+<ul>
+<li>Vous n'aimez pas écrire du code Python et des requêtes SQL tous les jours.</li>
+<li>Vous préférez approfondir une seule question pendant des années plutôt que d'enchaîner des projets pour des équipes produit.</li>
+</ul>
+
+<h2>Cette semaine</h2>
+<div class="week"><p>Choisissez une analyse de votre thèse, nettoyez-la, ajoutez un README qui explique le problème, la méthode et le résultat, et publiez le dépôt sur GitHub.</p></div>
+
+<details class="ad">
+<summary>Voir une fiche de poste type</summary>
+<div class="ad-body">
+<p class="ad-note">Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.</p>
+<h3 class="ad-title">Data Scientist, santé numérique</h3>
+<p><strong>Type d'employeur :</strong> Éditeur de logiciel ou de dispositif numérique de santé</p>
+<h3>Contexte</h3>
+<p>L'équipe de données développe des algorithmes et des fonctionnalités d'intelligence artificielle (biomarqueurs numériques, traitement de texte médical, suivi à distance) pour des produits utilisés par des soignants et des patients. Le poste travaille avec les équipes produit et médicales et, selon l'annonce, avec des partenaires hospitaliers.</p>
+<h3>Missions</h3>
+<ul>
+<li>Identifier et valider des biomarqueurs numériques à partir de signaux de capteurs (vidéo, audio, mouvement), ou construire des modèles de traitement du texte médical.</li>
+<li>Concevoir, tester et documenter des bibliothèques d'analyse en Python.</li>
+<li>Construire et déployer des modèles d'apprentissage automatique, du prototype à la production.</li>
+<li>Livrer des indicateurs et des analyses aux équipes produit et métier.</li>
+<li>Préparer des cohortes et des jeux de données pour des partenaires hospitaliers et des études cliniques.</li>
+<li>Accompagner d'autres data scientists et présenter les travaux en interne et aux partenaires.</li>
+</ul>
+<h3>Profil recherché</h3>
+<ul>
+<li>Un diplôme de bac plus cinq à bac plus huit (master, école d'ingénieur ou doctorat) en mathématiques appliquées, informatique, statistique ou physique.</li>
+<li>De trois à cinq ans d'expérience en science des données, thèse comprise dans une annonce ; sept ans ou plus d'apprentissage automatique pour le poste senior de traitement du texte.</li>
+<li>Python et SQL solides ; outils de visualisation.</li>
+<li>Capacité à parler à des interlocuteurs techniques comme non techniques, médecins compris.</li>
+<li>Anglais courant ; expérience de la santé ou d'un environnement réglementé appréciée.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>CDI à temps plein, à Paris.</li>
+<li>Télétravail fréquent dans deux annonces ; organisation hybride avec trois jours au bureau dans l'autre.</li>
+<li>Salaire non précisé dans les annonces consultées.</li>
+</ul>
+<h3>Offres consultées</h3>
+<ul class="ad-src">
+<li>Offre Data Scientist, éditeur de dispositifs numériques de santé, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/adscientiam/jobs/data-scientist-h-f_paris_AS_VkkOV4p" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior Data Scientist NLP, éditeur de logiciels de santé, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://welcometothejungle.com/fr/companies/doctolib/jobs/senior-data-scientist-nlp-x-f-m-ai-teams_paris" target="_blank" rel="noopener">welcometothejungle.com</a></li>
+<li>Offre Data Analyst senior, logiciel de suivi à distance en oncologie, Welcome to the Jungle, consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/data-scientist-h-f_paris_CUREE_5wZY14O" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>Voir des offres</h2>
+<p class="hint">Recherches préremplies avec « data scientist ». Elles s'ouvrent dans un nouvel onglet.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=data%20scientist" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=data%20scientist" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=data%20scientist" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=data%20scientist&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (tapez l'intitulé dans la recherche)</a></li>
+</ul>
+
+<h2>Métiers proches</h2>
+<ul>
+<li><a href="/metiers/data-analyst">Data analyst</a></li>
+<li><a href="/metiers/ingenieur-machine-learning">Machine Learning Engineer / Ingénieur(e) ML</a></li>
+<li><a href="/metiers/biostatisticien">Biostatisticien(ne) / Responsable biostatisticien(ne)</a></li>
+</ul>
+<p>Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.</p>
+<a class="cta" href="/">Faire le diagnostic</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-fr-1">CIDJ, fiche métier Data analyst / Data scientist, 2026. <a href="https://www.cidj.com/s-orienter/metiers/data-analyst-data-scientist" target="_blank" rel="noopener">www.cidj.com</a></li>
+<li id="src-fr-2">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<p class="kicker">Bioinformatics, Biostatistics, TechBio &amp; Data Science</p>
+<h1>Data Scientist / Health Data Analyst</h1>
+<p class="meta"><strong>Open to:</strong> Computer Science &amp; Data, Mathematics &amp; Statistics, Physics &amp; Engineering, Life Sciences &amp; Biology</p>
+<p class="lead">Use complex data, health data included, to answer concrete questions. You clean and explore datasets, build statistical or machine learning models and present findings to business teams at a health company, a start-up, a consultancy or in any other sector.</p>
+
+<h2>In short</h2>
+<p>A data scientist turns data into decisions: exploring, modelling and predicting, then explaining the results to those who must act. In health, you work with patient data, sensors, medical text or care pathways, under strict confidentiality constraints.</p>
+
+<h2>A typical week</h2>
+<ul>
+<li>Explore and clean health data (sensor signals, medical text, care pathways) with product, medical or business teams.</li>
+<li>Build, test and compare statistical or machine-learning models in Python.</li>
+<li>Make a model or an analysis available to the product team or to hospital partners.</li>
+<li>Deliver indicators and dashboards to non-technical stakeholders.</li>
+<li>Present the results and discuss their limits.</li>
+</ul>
+
+<h2>Skills and tools</h2>
+<ul>
+<li>Python and SQL, with analysis and modelling libraries <span class="badge">from your PhD</span></li>
+<li>Statistics and rigorous validation of results <span class="badge">from your PhD</span></li>
+<li>Sensor signals (video, audio, movement) or medical text (language processing, transformers), depending on the post</li>
+<li>Turning a medical or product question into a mathematical problem <span class="badge">from your PhD</span></li>
+<li>Presenting results and their limits to physicians and product teams <span class="badge">from your PhD</span></li>
+<li>Deploying models to production: MLOps, cloud, infrastructure as code</li>
+<li>Health data and regulatory framework: confidentiality, rules applying to AI and health data</li>
+</ul>
+
+<h2>Job titles to search for</h2>
+<ul class="chips">
+<li>Data scientist</li>
+<li>Data scientist santé</li>
+<li>Senior data scientist</li>
+<li>Analyste des données de santé</li>
+<li>Health data scientist</li>
+</ul>
+
+<h2>How a PhD gets in</h2>
+<ul>
+<li>The CIDJ states in principle a four or five-year degree in computing, management, statistics or marketing and does not mention the doctorate; in health ads, a thesis counts as experience.</li>
+<li>After a PhD in health, biology or epidemiology with data analysis: target digital health companies and medical software publishers, one of whose ads asks for bac plus five to bac plus eight.</li>
+<li>The ads consulted ask for three to more than seven years of experience: aim first for a junior post, an analyst post or a CIFRE PhD as a bridge.</li>
+</ul>
+
+<h2>Starting salary</h2>
+<ul class="salary">
+<li>Entry-level data analyst or data scientist: from €3,000 gross per month, according to the CIDJ career sheet (published 2026). <a class="ref" href="#src-en-1" aria-label="source 1">[1]</a></li>
+<li>The &quot;Big Data&quot; family (including data scientist, data analyst, data engineer, Big Data architect and computer science and mathematics researcher) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition). <a class="ref" href="#src-en-2" aria-label="source 2">[2]</a></li>
+</ul>
+<p class="note">The Apec figures cover managers already in post, all ages together, not starting salaries. The ads consulted do not state a salary.</p>
+
+<h2>Typical employers in France</h2>
+<ul>
+<li>Health software and digital device publishers, such as Doctolib, Cureety or Ad Scientiam, according to their ads.</li>
+<li>Industry, large companies, retail, finance and medical organisations, according to the CIDJ.</li>
+<li>Pharmaceutical and biotech companies with data teams.</li>
+</ul>
+
+<h2>What makes the difference when hiring</h2>
+<ul>
+<li>An end-to-end modelling project on real data, from cleaning to making it available.</li>
+<li>Being able to explain a result and its limits to a physician or a product manager.</li>
+<li>Domain expertise in health: few candidates know both medical data and modelling.</li>
+</ul>
+
+<h2>Pitfalls</h2>
+<ul>
+<li>Presenting yourself with algorithms rather than solved problems.</li>
+<li>Neglecting deployment: the senior ad from a software publisher asks to take a model all the way to production.</li>
+<li>Overlooking that posts titled &quot;data scientist&quot; are mostly about analysis, indicators and a data warehouse: read the content of the missions.</li>
+</ul>
+
+<h2>Not for you if…</h2>
+<ul>
+<li>You do not like writing Python code and SQL queries every day.</li>
+<li>You prefer to dig into a single question for years rather than moving through projects for product teams.</li>
+</ul>
+
+<h2>This week</h2>
+<div class="week"><p>Choose one analysis from your PhD, clean it up, add a README explaining the problem, the method and the result, and publish the repository on GitHub.</p></div>
+
+<details class="ad">
+<summary>See a typical job ad</summary>
+<div class="ad-body">
+<p class="ad-note">A typical job ad, written from several real ads consulted in December 2026.</p>
+<h3 class="ad-title">Data Scientist, digital health</h3>
+<p><strong>Type of employer:</strong> Health software or digital device publisher</p>
+<h3>Context</h3>
+<p>The data team develops algorithms and artificial intelligence features (digital biomarkers, medical text processing, remote monitoring) for products used by caregivers and patients. The post works with the product and medical teams and, depending on the ad, with hospital partners.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Identify and validate digital biomarkers from sensor signals (video, audio, movement), or build medical text processing models.</li>
+<li>Design, test and document analysis libraries in Python.</li>
+<li>Build and deploy machine-learning models, from prototype to production.</li>
+<li>Deliver indicators and analyses to the product and business teams.</li>
+<li>Prepare cohorts and datasets for hospital partners and clinical studies.</li>
+<li>Mentor other data scientists and present the work internally and to partners.</li>
+</ul>
+<h3>What they look for</h3>
+<ul>
+<li>A bac plus five to bac plus eight degree (master's, engineering degree or doctorate) in applied mathematics, computing, statistics or physics.</li>
+<li>Three to five years of experience in data science, a thesis included in one ad; seven years or more of machine learning for the senior text-processing post.</li>
+<li>Solid Python and SQL; visualisation tools.</li>
+<li>Ability to speak to technical and non-technical stakeholders, physicians included.</li>
+<li>Fluent English; experience in health or in a regulated environment appreciated.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Permanent full-time contract in Paris.</li>
+<li>Frequent remote work in two ads; hybrid organisation with three days in the office in the other.</li>
+<li>Salary not stated in the ads consulted.</li>
+</ul>
+<h3>Ads consulted</h3>
+<ul class="ad-src">
+<li>Offre Data Scientist, éditeur de dispositifs numériques de santé, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/adscientiam/jobs/data-scientist-h-f_paris_AS_VkkOV4p" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Senior Data Scientist NLP, éditeur de logiciels de santé, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://welcometothejungle.com/fr/companies/doctolib/jobs/senior-data-scientist-nlp-x-f-m-ai-teams_paris" target="_blank" rel="noopener">welcometothejungle.com</a></li>
+<li>Offre Data Analyst senior, logiciel de suivi à distance en oncologie, Welcome to the Jungle, consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/data-scientist-h-f_paris_CUREE_5wZY14O" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>See job offers</h2>
+<p class="hint">Searches prefilled with &quot;data scientist&quot;. They open in a new tab.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=data%20scientist" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=data%20scientist" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=data%20scientist" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=data%20scientist&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (type the job title in the search)</a></li>
+</ul>
+
+<h2>Related careers</h2>
+<ul>
+<li><a href="/metiers/data-analyst">Data Analyst</a></li>
+<li><a href="/metiers/ingenieur-machine-learning">Machine Learning Engineer</a></li>
+<li><a href="/metiers/biostatisticien">Biostatistician / Lead Biostatistician</a></li>
+</ul>
+<p>Torn between several paths? The free assessment ranks the careers for your profile.</p>
+<a class="cta" href="/">Take the assessment</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-en-1">CIDJ, fiche métier Data analyst / Data scientist, 2026. <a href="https://www.cidj.com/s-orienter/metiers/data-analyst-data-scientist" target="_blank" rel="noopener">www.cidj.com</a></li>
+<li id="src-en-2">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Data scientist / Analyste des données de santé : fiche métier pour docteurs · L'Après-Thèse","en":"Data Scientist / Health Data Analyst: career guide for PhDs · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

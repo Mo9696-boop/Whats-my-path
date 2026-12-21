@@ -1,0 +1,213 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "quality-control-technician",
+  "slug": "technicien-controle-qualite",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien contrôle qualité",
+    "Technicien de laboratoire de contrôle",
+    "Analyste contrôle qualité",
+    "Technicien laboratoire physico-chimie",
+    "Quality control technician",
+    "QC analyst"
+  ],
+  "search": "technicien contrôle qualité",
+  "research": false,
+  "related": [
+    "quality-control-scientist",
+    "quality-assurance-technician",
+    "metrology-technician-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien de laboratoire physique-chimie (F/H), laboratoire pharmaceutique, Maincy, Michael Page (offre en ligne à la consultation, publiée en juin 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-de-laboratoire-physique-chimie-fh/ref/jn-042026-6998805",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien laboratoire chimie Développement (F/H), groupe pharmaceutique international, service Contrôle Qualité, Belleville, Michael Page (intérim)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-laboratoire-chimie-d%C3%A9veloppement-fh/ref/jn-062026-7031799",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Leem « Technicien de laboratoire de contrôle » (référentiel des entreprises du médicament, pas une annonce)",
+      "url": "https://leem.org/sites/default/files/2024-07/Technicien%20labo%20controle.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de contrôle qualité analyse les matières premières, les produits en cours de fabrication et les produits finis pour vérifier qu'ils respectent les spécifications. Vous gardez le geste de laboratoire, mais dans un cadre de procédures strictes, avec des comptes rendus écrits et des instruments étalonnés. C'est un métier d'entrée, accessible aux jeunes diplômés selon le Leem.",
+    "week": [
+      "Réaliser des analyses (HPLC, chromatographie en phase gazeuse, spectrométrie UV et IR, titrages) sur des matières premières, des produits en cours de fabrication et des produits finis.",
+      "Tracer chaque échantillon et chaque résultat dans le respect des BPF, puis rédiger le compte rendu d'analyse de contrôle.",
+      "Étalonner des instruments de mesure et participer à la qualification des équipements de contrôle.",
+      "Contrôler la qualité des matières premières et des produits aux différents stades de la production.",
+      "Travailler avec la production quand un problème qualité apparaît."
+    ],
+    "skills": [
+      {
+        "text": "Technique de laboratoire : préparation d'échantillons, mesures, chromatographie",
+        "phd": true
+      },
+      {
+        "text": "Rigueur dans la lecture et l'application d'un mode opératoire",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de résultats et repérage d'une valeur aberrante",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de comptes rendus d'analyse conformes",
+        "phd": false
+      },
+      {
+        "text": "Respect des règles d'hygiène, de sécurité et de qualité du site",
+        "phd": false
+      },
+      {
+        "text": "Utilisation de logiciels de laboratoire",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem recommande un niveau bac plus deux à bac plus trois avec une spécialisation technique ou scientifique, en sciences de la vie ou en chimie, et présente le métier comme accessible aux jeunes diplômés.",
+      "Beaucoup d'offres de techniciens de laboratoire sur la page Michael Page sont des missions d'intérim, comme celle de Belleville (douze mois) : c'est une première étape dans un laboratoire pharmaceutique.",
+      "Le Leem cite comme passerelles le technicien de laboratoire de recherche et l'auditeur qualité."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'embauche d'un technicien de contrôle qualité (l'étude Apec ne porte que sur les cadres). Les fourchettes des annonces lues figurent dans la fiche de poste type, mais une annonce n'est pas une statistique."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et leurs sites de production.",
+      "Laboratoires d'analyse sous-traitants pour l'industrie.",
+      "Industries chimiques, cosmétiques et agroalimentaires, qui recrutent aussi des techniciens de laboratoire de contrôle."
+    ],
+    "edge": [
+      "Une expérience concrète de la HPLC, citée dans les deux offres de laboratoire pharmaceutique consultées, avec la chromatographie en phase gazeuse et la spectrométrie UV et IR.",
+      "Un sens du détail prouvé : préparer, mesurer et consigner sans erreur."
+    ],
+    "pitfalls": [
+      "Chercher un poste de conception de méthodes alors que le technicien applique surtout des méthodes déjà validées.",
+      "Ne pas regarder la durée de la mission : beaucoup d'offres sont en intérim."
+    ],
+    "notForYou": [
+      "Vous voulez diriger un projet de recherche ou choisir vos propres questions.",
+      "Vous refusez de dérouler un mode opératoire sans le modifier et de tracer chaque étape : en contrôle qualité, un écart se signale, il ne se corrige pas seul."
+    ],
+    "thisWeek": "Repérez dans votre laboratoire une analyse que vous avez faite selon un protocole écrit, et rédigez-en le compte rendu comme le ferait un laboratoire de contrôle : échantillon, méthode, résultat, écart éventuel.",
+    "jobAd": {
+      "title": "Technicien(ne) de laboratoire de contrôle qualité (physico-chimie)",
+      "employer": "Laboratoire pharmaceutique ou groupe pharmaceutique international",
+      "context": "Le service Contrôle Qualité d'un laboratoire pharmaceutique ou d'un groupe pharmaceutique international renforce son équipe : analyses de matières premières, d'intermédiaires et de produits finis, stabilité commerciale, validation et transfert de méthodes.",
+      "missions": [
+        "Réaliser des analyses physico-chimiques (titrages, HPLC, chromatographie en phase gazeuse, spectrométrie UV et IR) sur des matières premières, des intermédiaires et des produits finis.",
+        "Réaliser des analyses de stabilité commerciale et pour l'introduction de nouveaux produits (offre de Belleville).",
+        "Participer à la validation et au transfert de méthodes analytiques.",
+        "Rédiger et mettre à jour les documents techniques et les rapports d'analyse, avec la traçabilité des échantillons et des résultats (bonnes pratiques de laboratoire, BPF).",
+        "Assurer la maintenance préventive des équipements du laboratoire (offre de Maincy).",
+        "Contribuer à l'amélioration des processus analytiques."
+      ],
+      "profile": [
+        "Un diplôme en chimie ou en biologie : au moins bac plus deux en chimie dans l'offre de Belleville.",
+        "De l'expérience en laboratoire de contrôle qualité ou de développement analytique, en pharmacie ou en chimie : au moins un an à Belleville, une expérience significative à Maincy.",
+        "La maîtrise de la HPLC, de la chromatographie en phase gazeuse et de la spectrométrie UV et IR, et des BPF (offre de Belleville).",
+        "Aisance avec les logiciels de laboratoire et rigueur dans l'application des modes opératoires."
+      ],
+      "conditions": [
+        "CDI à Maincy (Seine-et-Marne) dans l'une des offres ; mission d'intérim à Belleville dans l'autre.",
+        "Salaire annoncé de 27 000 à 33 000 € brut annuels en CDI (offre Technicien de laboratoire physique-chimie (F/H), Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 30 000 à 33 000 € brut annuels pour une mission d'intérim en laboratoire de développement (offre Technicien laboratoire chimie Développement (F/H), Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The quality control technician analyses raw materials, intermediate products and finished products to check that they meet specifications. You keep the lab work, but within a strict framework of procedures, with written reports and calibrated instruments. It is an entry job, open to young graduates according to Leem.",
+    "week": [
+      "Run analyses (HPLC, gas chromatography, UV and IR spectrometry, titrations) on raw materials, in-process products and finished products.",
+      "Trace every sample and every result in line with GMP (BPF), then write the control analysis report.",
+      "Calibrate measuring instruments and take part in the qualification of control equipment.",
+      "Check the quality of raw materials and products at the various stages of production.",
+      "Work with production when a quality problem appears."
+    ],
+    "skills": [
+      {
+        "text": "Lab technique: sample preparation, measurement, chromatography",
+        "phd": true
+      },
+      {
+        "text": "Rigour in reading and applying a written procedure",
+        "phd": true
+      },
+      {
+        "text": "Interpreting results and spotting an outlier",
+        "phd": true
+      },
+      {
+        "text": "Writing compliant analysis reports",
+        "phd": false
+      },
+      {
+        "text": "Following the site's hygiene, safety and quality rules",
+        "phd": false
+      },
+      {
+        "text": "Using laboratory software",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem recommends a two- to three-year higher-education level with a technical or scientific specialisation, in life sciences or chemistry, and presents the job as open to young graduates.",
+      "Many laboratory technician ads on the Michael Page page are temp assignments, like the Belleville one (twelve months): a first step in a pharmaceutical laboratory.",
+      "Leem names the research laboratory technician and the quality auditor as next steps."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the starting salary of a quality control technician (the Apec study covers managers only). The ranges quoted in the ads read appear in the typical job ad, but an ad is not a statistic."
+    },
+    "employers": [
+      "Pharmaceutical companies and their production sites.",
+      "Subcontracted analytical laboratories serving industry.",
+      "Chemical, cosmetics and food industries, which also hire quality control laboratory technicians."
+    ],
+    "edge": [
+      "Hands-on experience of HPLC, mentioned in both pharmaceutical laboratory ads consulted, along with gas chromatography and UV and IR spectrometry.",
+      "A proven eye for detail: preparing, measuring and recording without error."
+    ],
+    "pitfalls": [
+      "Looking for a method design post when the technician mostly applies methods that are already validated.",
+      "Not checking the length of the assignment: many ads are temp contracts."
+    ],
+    "notForYou": [
+      "You want to lead a research project or choose your own questions.",
+      "You refuse to follow a procedure without changing it and to trace every step: in quality control, a deviation is reported, not quietly fixed."
+    ],
+    "thisWeek": "Pick an analysis you ran in your lab from a written protocol and write the report as a control laboratory would: sample, method, result, any deviation.",
+    "jobAd": {
+      "title": "Quality Control Laboratory Technician (physico-chemistry)",
+      "employer": "Pharmaceutical laboratory or international pharmaceutical group",
+      "context": "The Quality Control department of a pharmaceutical laboratory or international pharmaceutical group is strengthening its team: analyses of raw materials, intermediates and finished products, commercial stability, method validation and transfer.",
+      "missions": [
+        "Run physico-chemical analyses (titrations, HPLC, gas chromatography, UV and IR spectrometry) on raw materials, intermediates and finished products.",
+        "Run commercial stability analyses and analyses for new product introductions (Belleville ad).",
+        "Take part in analytical method validation and transfer.",
+        "Write and update technical documents and analysis reports, with traceability of samples and results (good laboratory practice, GMP).",
+        "Carry out preventive maintenance of laboratory equipment (Maincy ad).",
+        "Contribute to improving analytical processes."
+      ],
+      "profile": [
+        "A degree in chemistry or biology: at least a two-year degree in chemistry in the Belleville ad.",
+        "Experience in a quality control or analytical development laboratory, in pharma or chemicals: at least one year in Belleville, significant experience in Maincy.",
+        "Command of HPLC, gas chromatography and UV and IR spectrometry, and of GMP (BPF) (Belleville ad).",
+        "Comfort with laboratory software and rigour in applying procedures."
+      ],
+      "conditions": [
+        "Permanent contract in Maincy (Seine-et-Marne) in one ad; temp assignment in Belleville in the other.",
+        "Salary advertised at €27,000 to €33,000 gross per year on a permanent contract (Technicien de laboratoire physique-chimie (F/H) ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €30,000 to €33,000 gross per year for a temp assignment in a development laboratory (Technicien laboratoire chimie Développement (F/H) ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

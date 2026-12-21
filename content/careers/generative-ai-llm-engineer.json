@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "generative-ai-llm-engineer",
+  "slug": "ingenieur-ia-generative",
+  "updated": "2026-12-21",
+  "titles": [
+    "LLM engineer",
+    "Ingénieur IA générative",
+    "Generative AI engineer",
+    "Lead IA générative",
+    "Data scientist LLM engineer"
+  ],
+  "search": "LLM engineer",
+  "research": false,
+  "related": [
+    "ai-engineer",
+    "machine-learning-engineer",
+    "mlops-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Lead Gen AI, éditeur de logiciels d'optimisation Wiremind, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/en/companies/wiremind/jobs/lead-gen-ai-m-f-cdi-paris_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Middle Data Scientist LLM Engineer, éditeur de logiciels de centre de contacts Diabolocom, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/diabolocom/jobs/middle-data-scientist-llm-engineer_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior ML / LLM Engineer, éditeur d'agents IA Craft AI, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/craft-ai/jobs/senior-machine-learning-engineer_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en IA générative intègre des modèles de langage dans des produits réels : fonctionnalités, agents, outils d'évaluation. Le métier est jeune et change vite : les annonces demandent surtout du code solide et de l'expérience de mise en production.",
+    "week": [
+      "Explorer et prototyper des fonctionnalités à base de modèles de langage pour les clients.",
+      "Affiner des instructions (prompts) et des schémas de sortie JSON, et écrire du code Python pour tester les corrections du modèle.",
+      "Construire des jeux de test de référence, des données synthétiques et des mesures de précision.",
+      "Transformer une expérience réussie en fonctionnalité prête pour la production.",
+      "Faire connaître les pratiques d'IA générative à l'équipe et améliorer la pile technique."
+    ],
+    "skills": [
+      {
+        "text": "Traitement du langage et modèles de transformeurs : lecture critique, adaptation de modèles propriétaires et ouverts",
+        "phd": true
+      },
+      {
+        "text": "Évaluation rigoureuse : jeux de test de référence, données synthétiques, mesures de précision",
+        "phd": true
+      },
+      {
+        "text": "Python de production : backend sur de gros codes, tests, revues de code",
+        "phd": false
+      },
+      {
+        "text": "Génération augmentée par la recherche, instructions, schémas JSON, agents",
+        "phd": false
+      },
+      {
+        "text": "PyTorch ou TensorFlow, et vLLM pour servir des modèles ouverts",
+        "phd": false
+      },
+      {
+        "text": "Déploiement : Docker, cloud (AWS ou GCP), supervision",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un master ou un doctorat en informatique ou en science des données est demandé dans l'annonce de data scientist LLM ; un diplôme d'ingénieur dans celle du poste de lead.",
+      "Les trois annonces consultées demandent cinq ans d'expérience ou plus : il n'y a pas de passage direct depuis la thèse, ciblez d'abord un poste de data scientist ou d'ingénieur ML.",
+      "Un projet public (recherche dans des documents, évaluation de modèles) est la meilleure façon de montrer votre pratique."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier récent. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Éditeurs de logiciels qui intègrent l'IA générative dans leur produit, comme Wiremind (mobilité et transport) ou Diabolocom (centre de contacts), annonces consultées.",
+      "Sociétés qui construisent des agents d'IA métier sur mesure, comme Craft AI (annonce consultée).",
+      "Éditeurs d'IA commerciale qui construisent des systèmes d'agents, comme Modjo (annonce de la fiche ingénieur machine learning)."
+    ],
+    "edge": [
+      "Un projet public qui évalue sérieusement un système à base de modèle de langage, pas seulement une démonstration.",
+      "Une expertise de domaine (biologie, médecine, droit) qui permet de juger si les réponses sont correctes.",
+      "Des habitudes de développement logiciel : tests, suivi, documentation."
+    ],
+    "pitfalls": [
+      "Se présenter avec des instructions bien écrites sans pouvoir mesurer la qualité.",
+      "Chercher un poste de recherche : les annonces consultées visent l'intégration et la mise en production.",
+      "Sous-estimer l'expérience demandée : visez les postes de data scientist ou d'ingénieur ML comme étape."
+    ],
+    "notForYou": [
+      "Vous voulez inventer de nouvelles architectures plutôt que les intégrer dans des produits.",
+      "Vous n'aimez pas travailler sur une technique qui change tous les trimestres."
+    ],
+    "thisWeek": "Construisez un petit système de questions-réponses sur un corpus de votre domaine, avec un jeu de test de vingt questions et une mesure simple de la qualité, et publiez le code et les résultats.",
+    "jobAd": {
+      "title": "LLM Engineer",
+      "employer": "Éditeur de logiciels qui intègre l'IA générative dans son produit",
+      "context": "Le poste est le premier ingénieur d'IA générative de l'entreprise. Il travaille sur des preuves de concept pour les clients et diffuse les bonnes pratiques à l'équipe.",
+      "missions": [
+        "Explorer et prototyper des fonctionnalités à base de modèles de langage.",
+        "Travailler avec des modèles propriétaires et ouverts.",
+        "Construire des données synthétiques et des mesures de précision pour évaluer les modèles.",
+        "Affiner les instructions et les schémas de sortie JSON, et améliorer les jeux de test de référence.",
+        "Transformer les expériences réussies en fonctionnalités prêtes pour la production.",
+        "Faire connaître l'IA générative à l'équipe et améliorer la pile technique."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur, un master ou un doctorat en informatique ou en science des données.",
+        "Cinq ans ou plus de développement backend en Python sur de gros codes, avec une première expérience d'IA générative en production.",
+        "Expérience de traitement du langage, de génération augmentée par la recherche et de PyTorch ou TensorFlow.",
+        "Fort intérêt pour les problèmes métier et exigence de qualité.",
+        "Français et anglais courants ; développement piloté par les tests et flux d'agents appréciés."
+      ],
+      "conditions": [
+        "CDI à Paris.",
+        "Télétravail hybride, deux jours par semaine, ou complet avec venues occasionnelles au bureau selon l'annonce.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A generative AI engineer integrates language models into real products: features, agents, evaluation tools. The job is young and changes fast: the ads mostly ask for solid code and production experience.",
+    "week": [
+      "Explore and prototype language-model features for customers.",
+      "Refine prompts and JSON output schemas, and write Python code to test model corrections.",
+      "Build reference test sets, synthetic data and accuracy metrics.",
+      "Turn a successful experiment into a production-ready feature.",
+      "Share generative AI practices with the team and improve the technical stack."
+    ],
+    "skills": [
+      {
+        "text": "Language processing and transformer models: critical reading, adapting proprietary and open models",
+        "phd": true
+      },
+      {
+        "text": "Rigorous evaluation: reference test sets, synthetic data, accuracy metrics",
+        "phd": true
+      },
+      {
+        "text": "Production Python: backend on large codebases, tests, code reviews",
+        "phd": false
+      },
+      {
+        "text": "Retrieval-augmented generation, prompts, JSON schemas, agents",
+        "phd": false
+      },
+      {
+        "text": "PyTorch or TensorFlow, and vLLM to serve open models",
+        "phd": false
+      },
+      {
+        "text": "Deployment: Docker, cloud (AWS or GCP), monitoring",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A master's or a doctorate in computer science or data science is asked for in the LLM data scientist ad; an engineering degree in the lead post ad.",
+      "The three ads consulted ask for five years of experience or more: there is no direct path from the PhD, target a data scientist or ML engineer post first.",
+      "A public project (document search, model evaluation) is the best way to show your practice."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this recent job. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Software publishers integrating generative AI into their product, such as Wiremind (mobility and transport) or Diabolocom (contact centre), ads consulted.",
+      "Companies building custom business AI agents, such as Craft AI (ad consulted).",
+      "Sales AI publishers building agent systems, such as Modjo (ad from the machine learning engineer profile)."
+    ],
+    "edge": [
+      "A public project that seriously evaluates a language-model-based system, not just a demo.",
+      "Domain expertise (biology, medicine, law) that lets you judge whether the answers are correct.",
+      "Software development habits: tests, monitoring, documentation."
+    ],
+    "pitfalls": [
+      "Showing up with well-written prompts but no way to measure quality.",
+      "Looking for a research post: the ads consulted target integration and production.",
+      "Underestimating the experience asked for: aim for data scientist or ML engineer posts as a stepping stone."
+    ],
+    "notForYou": [
+      "You want to invent new architectures rather than integrate them into products.",
+      "You do not like working on a technique that changes every quarter."
+    ],
+    "thisWeek": "Build a small question-answering system on a corpus from your field, with a test set of twenty questions and a simple quality measure, and publish the code and the results.",
+    "jobAd": {
+      "title": "LLM Engineer",
+      "employer": "Software publisher integrating generative AI into its product",
+      "context": "The role is the company's first generative AI engineer. It works on proofs of concept for customers and spreads good practices to the team.",
+      "missions": [
+        "Explore and prototype language-model features.",
+        "Work with proprietary and open models.",
+        "Build synthetic data and accuracy metrics to evaluate the models.",
+        "Refine prompts and JSON output schemas, and improve reference test sets.",
+        "Turn successful experiments into production-ready features.",
+        "Spread generative AI practices to the team and improve the technical stack."
+      ],
+      "profile": [
+        "An engineering degree, a master's or a doctorate in computer science or data science.",
+        "Five years or more of Python backend development on large codebases, with a first experience of generative AI in production.",
+        "Experience of language processing, retrieval-augmented generation and PyTorch or TensorFlow.",
+        "Strong interest in business problems and high quality standards.",
+        "Fluent French and English; test-driven development and agentic workflows appreciated."
+      ],
+      "conditions": [
+        "Permanent contract in Paris.",
+        "Hybrid remote work, two days a week, or full remote with occasional office visits depending on the ad.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "r-d-department-director",
+  "slug": "responsable-departement-rd",
+  "updated": "2026-12-21",
+  "titles": [
+    "Responsable R&D",
+    "Directeur R&D",
+    "Head of R&D",
+    "Head of Laboratory Operations",
+    "Responsable de laboratoire"
+  ],
+  "search": "responsable R&D",
+  "research": false,
+  "related": [
+    "phd-research-scientist-industry",
+    "r-d-project-manager",
+    "in-vitro-pharmacologist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Head of Laboratory Operations Cell Biology & Genomics, start-up de données pour la découverte de médicaments, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/rivercell/jobs/fb848b05-eb87-4a6d-86d5-e2ace77d019a",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Responsable R&D Caractérisation de Collection Microbienne, groupe de diagnostic, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86485494.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biology Discovery Lead, biotech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable de département ou de laboratoire R&D organise le travail d'une équipe de scientifiques et de techniciens, fixe les priorités, tient le budget et répond de la qualité des résultats. Ce n'est pas un premier poste : les offres consultées demandent une expérience d'encadrement et plusieurs années en entreprise.",
+    "week": [
+      "Définir les priorités de l'équipe et répartir les ressources entre les projets.",
+      "Planifier les charges de travail, les instruments et les consommables.",
+      "Suivre le budget, les fournisseurs et les prestataires externes.",
+      "Veiller à la qualité, aux bonnes pratiques de laboratoire, à l'hygiène et à la sécurité, et à la conformité réglementaire, par exemple celle des dispositifs médicaux de diagnostic in vitro.",
+      "Accompagner, évaluer et faire monter en compétences les membres de l'équipe."
+    ],
+    "skills": [
+      {
+        "text": "Compétence scientifique reconnue dans votre domaine",
+        "phd": true
+      },
+      {
+        "text": "Capacité à interpréter des données et à décider avec elles",
+        "phd": true
+      },
+      {
+        "text": "Encadrement d'une équipe de scientifiques et de techniciens",
+        "phd": false
+      },
+      {
+        "text": "Gestion d'un budget et de prestataires externes",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du cadre qualité et réglementaire du secteur, par exemple les dispositifs médicaux de diagnostic in vitro ou les autorisations d'un laboratoire de classe deux",
+        "phd": false
+      },
+      {
+        "text": "Communication claire avec la direction et les équipes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par la progression interne : scientifique, puis responsable d'un projet, puis responsable d'équipe ou de laboratoire.",
+      "Par une première expérience de création ou de développement d'un laboratoire dans une jeune entreprise, où l'on prend vite des responsabilités.",
+      "Après une thèse CIFRE, qui raccourcit la phase d'apprentissage de l'entreprise."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « direction en études, R&D » chez les cadres du privé (responsable R&D, directeur R&D, responsable de laboratoire d'analyses R&D) : médiane de 65 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 43 et 104 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Start-up de biotechnologies et de données pour la découverte de médicaments, par exemple Rivercell.",
+      "Groupes de diagnostic, par exemple bioMérieux.",
+      "Biotechs de découverte de médicaments, par exemple Generare Bioscience.",
+      "Groupes pharmaceutiques et sociétés de recherche sous contrat."
+    ],
+    "edge": [
+      "Avoir déjà encadré des techniciens ou des scientifiques, même sur une petite équipe.",
+      "Avoir mis en place ou fait évoluer un laboratoire, une procédure ou une plateforme.",
+      "Savoir parler budget, délais et qualité autant que science."
+    ],
+    "pitfalls": [
+      "Postuler à un poste de direction sans aucune expérience d'encadrement en entreprise.",
+      "Décrire votre expertise scientifique sans parler de livraison, de délais et de budget.",
+      "Penser que l'on quitte la paillasse : plusieurs offres demandent de rester praticien."
+    ],
+    "notForYou": [
+      "Vous préférez la recherche individuelle à l'arbitrage entre des projets.",
+      "Gérer des budgets, des plannings et des conflits d'équipe vous rebute."
+    ],
+    "thisWeek": "Listez par écrit toutes les situations où vous avez encadré, formé ou coordonné quelqu'un pendant votre thèse, avec le résultat obtenu, puis confrontez cette liste à la section « Profil » de l'offre Responsable R&D Caractérisation de Collection Microbienne sur Hellowork pour préparer la ligne « encadrement » de votre CV.",
+    "jobAd": {
+      "title": "Responsable de laboratoire et d'équipe R&D en biologie",
+      "employer": "Entreprise de biotechnologies ou de diagnostic, de la jeune pousse au groupe",
+      "context": "Le poste consiste à diriger une équipe multidisciplinaire qui réalise des analyses et des études de laboratoire, et à garantir leur qualité scientifique, leur conformité et leur livraison dans les délais. Dans l'une des offres, il s'agit de construire et de faire fonctionner le laboratoire parisien d'une jeune entreprise.",
+      "missions": [
+        "Encadrer, accompagner et faire évoluer une équipe de techniciens et de scientifiques.",
+        "Définir les priorités, répartir les ressources et planifier les tâches, les instruments et les consommables.",
+        "Réaliser ou superviser les études de laboratoire, en restant praticien.",
+        "Veiller au respect des procédures qualité, des bonnes pratiques de laboratoire et des règles d'hygiène et de sécurité.",
+        "Gérer le budget, les fournisseurs et les partenaires externes, comme les prestataires de séquençage ou de recherche sous contrat.",
+        "Assurer la conformité avec les exigences réglementaires applicables au secteur."
+      ],
+      "profile": [
+        "Un master ou un doctorat en biologie ou domaine proche, ou une expérience équivalente en entreprise.",
+        "Plusieurs années d'expérience en entreprise, de un an à plus de sept ans selon les offres, en société de recherche sous contrat, en groupe pharmaceutique ou en biotech.",
+        "Une expérience d'encadrement de scientifiques ou de techniciens au quotidien.",
+        "Une pratique concrète des techniques du laboratoire concerné et du dépannage.",
+        "Un anglais courant ; le français professionnel est apprécié."
+      ],
+      "conditions": [
+        "CDI, avec une présence sur site et un télétravail au mieux occasionnel.",
+        "Salaire non communiqué dans les offres consultées ; l'une d'elles évoque une rémunération compétitive avec des actions de la société."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The R&D department or lab head organises the work of a team of scientists and technicians, sets priorities, manages the budget and answers for the quality of results. It is not a first post: the ads consulted ask for management experience and several years in industry.",
+    "week": [
+      "Define the team's priorities and allocate resources between projects.",
+      "Plan workloads, instruments and consumables.",
+      "Track the budget, suppliers and external providers.",
+      "Ensure quality, good laboratory practice, hygiene and safety, and regulatory compliance, for example for in vitro diagnostic medical devices.",
+      "Coach, assess and develop the members of the team."
+    ],
+    "skills": [
+      {
+        "text": "Recognised scientific expertise in your field",
+        "phd": true
+      },
+      {
+        "text": "Ability to interpret data and to decide with it",
+        "phd": true
+      },
+      {
+        "text": "Leading a team of scientists and technicians",
+        "phd": false
+      },
+      {
+        "text": "Managing a budget and external providers",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of the quality and regulatory framework of the sector, for example in vitro diagnostic medical devices or the authorisations of a class two laboratory",
+        "phd": false
+      },
+      {
+        "text": "Clear communication with management and teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through internal progression: scientist, then project lead, then team or lab lead.",
+      "Through a first experience of setting up or developing a lab in a young company, where responsibility comes quickly.",
+      "After a CIFRE PhD, which shortens the company learning phase."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"R&D and studies management\" family among private-sector managers (R&D manager, R&D director, R&D analytical lab manager): median €65k gross per year (fixed and variable); 80% earn between €43k and €104k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Biotech and data start-ups for drug discovery, for example Rivercell.",
+      "Diagnostics groups, for example bioMérieux.",
+      "Drug discovery biotechs, for example Generare Bioscience.",
+      "Pharmaceutical groups and contract research companies."
+    ],
+    "edge": [
+      "Having already led technicians or scientists, even in a small team.",
+      "Having set up or developed a lab, a procedure or a platform.",
+      "Being able to talk budget, deadlines and quality as much as science."
+    ],
+    "pitfalls": [
+      "Applying for a management post with no leadership experience in a company.",
+      "Describing your scientific expertise without mentioning delivery, deadlines and budget.",
+      "Thinking you leave the bench: several ads ask you to stay hands-on."
+    ],
+    "notForYou": [
+      "You prefer individual research to arbitrating between projects.",
+      "Managing budgets, schedules and team conflicts puts you off."
+    ],
+    "thisWeek": "List in writing every situation in which you supervised, trained or coordinated someone during your PhD, with the result achieved, then compare that list with the \"Profile\" section of the Responsable R&D Caractérisation de Collection Microbienne ad on Hellowork to prepare the \"management\" line of your CV.",
+    "jobAd": {
+      "title": "R&D Lab and Team Lead in biology",
+      "employer": "Biotech or diagnostics company, from young start-up to large group",
+      "context": "The role is to lead a multidisciplinary team that carries out laboratory analyses and studies, and to guarantee their scientific quality, compliance and on-time delivery. In one of the ads, it means building and running the Paris lab of a young company.",
+      "missions": [
+        "Lead, coach and develop a team of technicians and scientists.",
+        "Define priorities, allocate resources and plan tasks, instruments and consumables.",
+        "Run or supervise the lab studies, while staying hands-on.",
+        "Make sure quality procedures, good lab practice and health and safety rules are followed.",
+        "Manage the budget, suppliers and external partners, such as sequencing or contract research providers.",
+        "Ensure compliance with the regulatory requirements that apply to the sector."
+      ],
+      "profile": [
+        "A master's or a PhD in biology or a related field, or equivalent experience in a company.",
+        "Several years of experience in industry, from one year to more than seven depending on the ads, in a contract research organisation, a pharmaceutical group or a biotech.",
+        "Experience leading scientists or technicians day to day.",
+        "Hands-on command of the techniques of the lab concerned and of troubleshooting.",
+        "Fluent English; professional French is valued."
+      ],
+      "conditions": [
+        "Permanent contract, with on-site presence and remote work at best occasional.",
+        "Salary not stated in the ads consulted; one of them mentions competitive pay with company equity."
+      ]
+    }
+  }
+}

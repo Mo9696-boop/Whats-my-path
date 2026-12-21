@@ -1,0 +1,242 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "immunology-oncology-scientist",
+  "slug": "chercheur-immunologie-oncologie",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chercheur en immunologie",
+    "Chercheur en oncologie",
+    "Immuno-oncology Scientist",
+    "Scientifique immunologie",
+    "Biologiste immuno-oncologie"
+  ],
+  "search": "immuno-oncologie scientist",
+  "research": true,
+  "related": [
+    "in-vitro-pharmacologist",
+    "phd-research-scientist-industry",
+    "molecular-cell-biologist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Biology Discovery Lead, Generare Bioscience, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Principal Biologist, Aqemia, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/principal-biologist_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Directeur Études en Immunologie, Charles River Laboratories, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83447570.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chercheur en immunologie ou en oncologie travaille sur des programmes de médicaments contre le cancer ou les maladies immunitaires : cascade de criblage, validation de cibles, essais cellulaires, interprétation de données. Les offres consultées en biotech demandent un doctorat et, selon le poste, de deux à huit ans d'expérience en découverte de médicaments ; une société de recherche sous contrat recrute aussi des scientifiques en immunologie.",
+    "week": [
+      "Concevoir et maintenir la cascade de criblage, des tests primaires aux tests de mécanisme d'action.",
+      "Identifier, valider et sélectionner des cibles biologiques répondant à un besoin médical.",
+      "Interpréter des données complexes pour décider du devenir d'une molécule, de la touche à la validation du candidat.",
+      "Suivre les sociétés de recherche sous contrat qui réalisent une partie des études.",
+      "Travailler avec la chimie médicinale et la modélisation, et présenter l'avancement à la direction scientifique."
+    ],
+    "skills": [
+      {
+        "text": "Immunologie et biologie du cancer au niveau cellulaire et moléculaire",
+        "phd": true
+      },
+      {
+        "text": "Tests phénotypiques sur cellules et tests ciblés, de la touche au candidat",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de données complexes, dont transcriptomique et protéomique",
+        "phd": true
+      },
+      {
+        "text": "Modèles in vivo syngéniques ou xénogreffes, selon le poste",
+        "phd": true
+      },
+      {
+        "text": "Pilotage de prestataires de recherche sous contrat",
+        "phd": false
+      },
+      {
+        "text": "Collaboration avec la chimie médicinale et la modélisation",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un bac plus cinq ou un doctorat en biologie, pharmacologie ou immunologie et plus de deux ans d'expérience : c'est le niveau d'une offre de responsable de la biologie de découverte en oncologie consultée.",
+      "Avec un doctorat en science biologique et de longues années de découverte de médicaments, huit ans ou plus, ou l'expérience équivalente en industrie : c'est le niveau d'une offre de biologiste principal consultée.",
+      "Par une société de recherche sous contrat : l'offre de directeur d'études en immunologie consultée demande un master scientifique ou un doctorat, au moins trois ans d'expérience et une spécialisation en immunologie."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025). C'est la famille la plus proche du poste, elle ne l'isole pas.",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Biotechs de découverte en oncologie et en immuno-oncologie, par exemple Generare Bioscience à Paris.",
+      "Biotechs de découverte de médicaments par intelligence artificielle, par exemple Aqemia à Paris.",
+      "Sociétés de recherche sous contrat, par exemple Charles River Laboratories à Évreux."
+    ],
+    "edge": [
+      "Une pratique des tests phénotypiques et ciblés en oncologie ou en immuno-oncologie, exigée dans l'offre de Generare Bioscience.",
+      "Avoir fait avancer un programme de la touche à la validation du candidat, avec des décisions d'arrêt ou de poursuite que vous pouvez raconter.",
+      "Une expérience de modèles in vivo et de lecture de données multi-omiques, citée comme atout.",
+      "La capacité d'expliquer vos résultats à des chimistes et à des modélisateurs, citée dans les offres de biotech."
+    ],
+    "pitfalls": [
+      "Viser un poste de responsable ou de biologiste principal sans l'expérience d'industrie demandée, de deux à huit ans.",
+      "Ne pas préciser vos modèles : lignées, cellules primaires, modèles syngéniques, xénogreffes.",
+      "Rester sur le mot « chercheur » : les offres disent « scientist », « biologist » ou « discovery lead »."
+    ],
+    "notForYou": [
+      "Vous voulez garder la liberté de choisir vos questions sans décision d'arrêt ou de poursuite imposée par un comité de programme.",
+      "Voir un programme abandonné au passage touche vers candidat, ou des priorités qui changent, vous déstabilise."
+    ],
+    "thisWeek": "Écrivez en cinq lignes votre programme de thèse comme un programme de médicament : cible, modèle (lignée, cellules primaires ou modèle animal), essai principal, décision que vos résultats ont permis de prendre.",
+    "jobAd": {
+      "title": "Responsable de biologie de découverte en oncologie et immuno-oncologie",
+      "employer": "Biotech de découverte de médicaments, à Paris",
+      "context": "Le poste rejoint l'équipe de biologie qui conçoit la cascade de criblage et conduit les programmes d'oncologie et d'immuno-oncologie de la confirmation de la touche à la validation du candidat. Il travaille avec la chimie, la modélisation et les sociétés de recherche sous contrat.",
+      "missions": [
+        "Concevoir et conduire la cascade de criblage, des tests primaires aux tests de mécanisme d'action.",
+        "Conduire les études de mécanisme d'action et de déconvolution de cible des molécules actives.",
+        "Identifier, valider et sélectionner de nouvelles cibles biologiques.",
+        "Conduire les programmes de la confirmation de la touche à la validation du candidat, avec les décisions d'arrêt ou de poursuite.",
+        "Collaborer avec la chimie médicinale, la modélisation et les plateformes.",
+        "Piloter des sociétés de recherche sous contrat et leurs études."
+      ],
+      "profile": [
+        "Un doctorat en biologie, pharmacologie ou immunologie, ou équivalent.",
+        "Une expérience de découverte de médicaments, de plus de deux ans à huit ans selon le poste, avec un programme mené de la touche au candidat.",
+        "Une pratique des tests en oncologie ou en immuno-oncologie, phénotypiques et ciblés.",
+        "Un atout : modèles in vivo, données multi-omiques, expérience de start-up.",
+        "Un anglais courant."
+      ],
+      "conditions": [
+        "CDI à Paris, télétravail occasionnel dans une offre.",
+        "Salaire non communiqué dans les offres de biotech consultées ; l'offre de directeur d'études en immunologie d'une société de recherche sous contrat annonce à partir de 38 000 € bruts par an sur treize mois (offre Directeur Études en Immunologie, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An immunology or oncology scientist works on drug programmes against cancer or immune diseases: screening cascade, target validation, cell assays, data interpretation. The biotech ads consulted ask for a PhD and, depending on the post, two to eight years of drug discovery experience; a contract research company also recruits immunology scientists.",
+    "week": [
+      "Design and maintain the screening cascade, from primary assays to mechanism-of-action assays.",
+      "Identify, validate and select biological targets answering a medical need.",
+      "Interpret complex data to decide the fate of a molecule, from hit to candidate validation.",
+      "Follow the contract research companies that run part of the studies.",
+      "Work with medicinal chemistry and modelling, and present progress to scientific management."
+    ],
+    "skills": [
+      {
+        "text": "Immunology and cancer biology at the cellular and molecular level",
+        "phd": true
+      },
+      {
+        "text": "Phenotypic cell assays and target-based assays, from hit to candidate",
+        "phd": true
+      },
+      {
+        "text": "Interpreting complex data, including transcriptomics and proteomics",
+        "phd": true
+      },
+      {
+        "text": "Syngeneic or xenograft in vivo models, depending on the post",
+        "phd": true
+      },
+      {
+        "text": "Managing contract research providers",
+        "phd": false
+      },
+      {
+        "text": "Working with medicinal chemistry and modelling",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a master's or a PhD in biology, pharmacology or immunology and more than two years of experience: this is the level of an oncology discovery biology lead ad consulted.",
+      "With a PhD in a biological science and long years of drug discovery, eight or more, or the equivalent industry experience: this is the level of a principal biologist ad consulted.",
+      "Through a contract research company: the study director ad in immunology consulted asks for a scientific master's or a PhD, at least three years of experience and an immunology specialisation."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition). It is the closest family to the post, not an isolated figure.",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Oncology and immuno-oncology discovery biotechs, for example Generare Bioscience in Paris.",
+      "Artificial intelligence drug discovery biotechs, for example Aqemia in Paris.",
+      "Contract research companies, for example Charles River Laboratories in Évreux."
+    ],
+    "edge": [
+      "Practice of phenotypic and target-based assays in oncology or immuno-oncology, required in the Generare Bioscience ad.",
+      "Having moved a programme from hit to candidate validation, with go or no-go decisions you can tell.",
+      "Experience of in vivo models and reading multi-omics data, cited as an asset.",
+      "The ability to explain your results to chemists and modellers, cited in the biotech ads."
+    ],
+    "pitfalls": [
+      "Aiming at a lead or principal biologist post without the industry experience asked for, from two to eight years.",
+      "Not specifying your models: cell lines, primary cells, syngeneic models, xenografts.",
+      "Sticking to the word \"researcher\": the ads say \"scientist\", \"biologist\" or \"discovery lead\"."
+    ],
+    "notForYou": [
+      "You want to keep the freedom to choose your questions without a go or no-go decision imposed by a programme committee.",
+      "Seeing a programme dropped between hit and candidate, or priorities changing, unsettles you."
+    ],
+    "thisWeek": "Write your thesis project in five lines as a drug programme: target, model (cell line, primary cells or animal model), main assay, decision your results allowed.",
+    "jobAd": {
+      "title": "Discovery biology lead in oncology and immuno-oncology",
+      "employer": "Drug discovery biotech, in Paris",
+      "context": "The post joins the biology team that designs the screening cascade and runs oncology and immuno-oncology programmes from hit confirmation to candidate validation. It works with chemistry, modelling and contract research companies.",
+      "missions": [
+        "Design and run the screening cascade, from primary assays to mechanism-of-action assays.",
+        "Run mechanism-of-action and target deconvolution studies on active molecules.",
+        "Identify, validate and select new biological targets.",
+        "Drive programmes from hit confirmation to candidate validation, with go or no-go decisions.",
+        "Collaborate with medicinal chemistry, modelling and platforms.",
+        "Manage contract research companies and their studies."
+      ],
+      "profile": [
+        "A PhD in biology, pharmacology or immunology, or equivalent.",
+        "Drug discovery experience, from more than two years to eight years depending on the post, with a programme taken from hit to candidate.",
+        "Practice of oncology or immuno-oncology assays, phenotypic and target-based.",
+        "A plus: in vivo models, multi-omics data, start-up experience.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris, occasional remote work in one ad.",
+        "Salary not stated in the biotech ads consulted; the immunology study director ad from a contract research company advertises from €38,000 gross per year over thirteen months (Directeur Études en Immunologie ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "medical-ethics-compliance-officer",
+  "slug": "charge-ethique-deontologie",
+  "updated": "2026-12-21",
+  "titles": [
+    "Responsable éthique et conformité",
+    "Chargé de conformité santé",
+    "Responsable DMOS et transparence",
+    "Chef de projets DMOS et transparence",
+    "Compliance Officer"
+  ],
+  "search": "compliance DMOS transparence",
+  "research": false,
+  "related": [
+    "regulatory-compliance-officer-prrc",
+    "data-protection-officer-health",
+    "regulatory-affairs-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Choose and Connect, fiche métier Responsable éthique-déontologie-conformité en industrie pharmaceutique",
+      "year": 2026,
+      "url": "https://www.chooseandconnect.com/explorer-metiers/responsable-ethique-deontologie-conformite-en-industrie-pharmaceutique"
+    },
+    {
+      "name": "Opcodirect, fiche métier Responsable éthique-déontologie-conformité en industrie pharmaceutique (code Rome H1519)",
+      "year": 2026,
+      "url": "https://opcodirect.fr/metier/responsable-ethique-deontologie-conformite-en-industrie-phar"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Compliance Officer, laboratoire pharmaceutique, Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/sandoz/job/resp-conformite-compliance-officer",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Responsable DMOS et Transparence, fabricant de dispositifs médicaux, Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/abbott/job/responsable-dmos-et-transparence-h-f",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de projets DMOS et Transparence, laboratoire pharmaceutique, Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/roche/job/chef-de-projets-dmos-et-transparence-h-f",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'éthique et de déontologie veille à ce que les relations entre l'entreprise et les professionnels de santé respectent les règles : cadeaux, invitations, contrats, déclarations publiques. Il forme les équipes, contrôle les pratiques et gère les déclarations de transparence. Les offres lues demandent une formation en droit, en santé ou en sciences et plusieurs années d'expérience.",
+    "week": [
+      "Valider, au regard du dispositif anti-cadeaux du code de la santé publique, les invitations, les contrats de collaboration et la participation de professionnels de santé à des congrès avant qu'ils ne soient engagés.",
+      "Préparer et déposer les dossiers auprès des instances ordinales, et répondre à leurs demandes.",
+      "Collecter et contrôler les données à publier sur le site public de transparence.",
+      "Former les équipes commerciales, médicales et marketing, et les conseiller avant qu'elles n'agissent.",
+      "Contrôler les pratiques, mener des enquêtes internes après une alerte et proposer des plans d'action.",
+      "Suivre l'évolution des règles et ajuster les procédures."
+    ],
+    "skills": [
+      {
+        "text": "Esprit d'analyse et de synthèse pour juger vite un dossier",
+        "phd": true
+      },
+      {
+        "text": "Rédaction claire et précise",
+        "phd": true
+      },
+      {
+        "text": "Rigueur dans le contrôle de données",
+        "phd": true
+      },
+      {
+        "text": "Lecture et application de textes réglementaires",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des règles sur les avantages et sur la transparence des liens d'intérêts",
+        "phd": false
+      },
+      {
+        "text": "Pédagogie pour former des équipes qui ne sont pas juristes",
+        "phd": false
+      },
+      {
+        "text": "Indépendance et capacité à dire non",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un master en droit (droit de la santé ou des affaires), en pharmacie ou en sciences de la vie : ce sont les parcours que cite la fiche de Choose and Connect, avec des écoles de commerce à spécialisation conformité. Le métier n'est pas réglementé et il n'existe pas de parcours unique, d'après la fiche associée au code Rome de ce métier.",
+      "Par une première expérience en affaires juridiques, en affaires réglementaires, en qualité ou en audit interne : la même fiche indique que la plupart des postes demandent de deux à quatre ans dans un métier voisin, et deux des offres lues demandent trois ans ou plus.",
+      "Par un poste de gestion de la transparence et des déclarations chez un laboratoire ou un fabricant de dispositifs médicaux (offres Abbott et Roche), avant d'élargir vers l'éthique et la conformité en général (offre Sandoz)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Estimation pour un responsable éthique-déontologie-conformité débutant, de moins de 35 ans : environ 3 885 € brut par mois, soit environ 2 990 € net (Choose and Connect, 2026).",
+          "source": 0
+        }
+      ],
+      "note": "C'est une estimation d'un site d'orientation, fondée sur des données de France Travail plus anciennes que l'année affichée, et non un salaire lu dans une offre. Aucune des trois offres lues n'indique de salaire."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques, comme Sandoz et Roche (offres lues).",
+      "Fabricants de dispositifs médicaux, comme Abbott (offre lue).",
+      "Sociétés de biotechnologie, organismes de recherche sous contrat et cabinets de conseil en conformité, que cite la fiche de Choose and Connect.",
+      "Groupes de cliniques et d'établissements de santé, cités par la même fiche."
+    ],
+    "edge": [
+      "Votre diplôme scientifique : l'offre Roche lue accepte un diplôme de droit, de sciences ou de pharmacie de niveau master.",
+      "Une formation en droit de la santé pour compléter un profil scientifique : un master de droit de la santé est cité parmi les parcours.",
+      "Un raisonnement concret sur un cas, par exemple une invitation à un congrès : ce qui est permis, ce qui doit être déclaré, ce qu'il faut refuser."
+    ],
+    "pitfalls": [
+      "Viser un poste confirmé sans expérience : les offres lues demandent trois ans ou plus dans une fonction voisine.",
+      "Imaginer un rôle de contrôleur : la fiche de Choose and Connect décrit un métier de conseil, qui doit aussi savoir dire non à des collègues pressés.",
+      "Sous-estimer la part de dossiers et de données : dossiers ordinaux, données à publier, notes de frais, procédures."
+    ],
+    "notForYou": [
+      "Vous voulez rester proche de la paillasse ou de l'analyse scientifique.",
+      "Vous supportez mal de refuser une demande, parfois face à des collègues sous pression."
+    ],
+    "thisWeek": "Parcourez la base publique de transparence tenue par le ministère de la Santé, repérez un laboratoire que vous connaissez et notez quels types de conventions et d'avantages y figurent. Puis relisez l'offre Roche ou Abbott citée dans les sources de cette fiche et listez les missions que vous avez déjà exercées sans les nommer.",
+    "jobAd": {
+      "title": "Chargé de conformité santé, transparence et relations avec les professionnels de santé",
+      "employer": "Laboratoire pharmaceutique ou fabricant de dispositifs médicaux, au sein de la direction juridique et conformité",
+      "context": "L'entreprise collabore avec des professionnels de santé : congrès, contrats, formations. Le poste garantit que ces échanges respectent les règles sur les avantages, appelées DMOS dans les offres, et que les liens d'intérêts sont déclarés puis publiés.",
+      "missions": [
+        "Examiner et valider les interactions avec les professionnels de santé : invitations, contrats de collaboration, dons et partenariats.",
+        "Préparer les dossiers soumis aux instances ordinales et répondre à leurs avis.",
+        "Collecter, contrôler et publier les données de transparence sur la plateforme publique du ministère de la Santé, dans les délais.",
+        "Former les équipes, y compris à l'arrivée des nouveaux collaborateurs, et les conseiller au quotidien.",
+        "Identifier les risques de non-conformité, réaliser des contrôles annuels et rendre compte à la direction.",
+        "Soutenir les audits et les enquêtes internes, et proposer des plans de correction.",
+        "Suivre l'évolution de la réglementation et améliorer les procédures et les outils."
+      ],
+      "profile": [
+        "Une formation en droit, en sciences ou en pharmacie, de niveau master dans deux des offres, de niveau licence en droit, en droit de la santé ou en affaires réglementaires dans la troisième.",
+        "Le doctorat n'est mentionné dans aucune des offres lues.",
+        "De trois à cinq ans d'expérience en conformité, en transparence ou dans une fonction voisine ; au moins trois ans dans deux des offres.",
+        "Connaissance des règles sur les cadeaux et sur la transparence des liens d'intérêts dans le droit de la santé.",
+        "Bonne maîtrise d'Excel et de bases de données, parfois d'un progiciel de gestion, et anglais courant pour échanger avec le groupe.",
+        "Pédagogie, rigueur, autonomie et sens de l'éthique."
+      ],
+      "conditions": [
+        "CDI dans les offres qui précisent le contrat ; postes à Rungis et à Boulogne-Billancourt, ou en France pour l'une des offres.",
+        "Aucun salaire n'est indiqué dans les trois offres lues."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A medical ethics and compliance officer makes sure that the company's relations with healthcare professionals follow the rules: gifts, invitations, contracts, public disclosures. They train teams, audit practices and manage transparency disclosures. The ads read ask for training in law, health or science and several years of experience.",
+    "week": [
+      "Validate, under the anti-gifts rules of the public health code, invitations, collaboration contracts and the participation of healthcare professionals in congresses before they are committed.",
+      "Prepare and file the files with the professional ethics bodies, and answer their requests.",
+      "Collect and check the data to publish on the public transparency website.",
+      "Train the sales, medical and marketing teams, and advise them before they act.",
+      "Audit practices, run internal investigations after an alert and propose action plans.",
+      "Follow rule changes and adjust procedures."
+    ],
+    "skills": [
+      {
+        "text": "Analytical and synthesis skills to judge a file quickly",
+        "phd": true
+      },
+      {
+        "text": "Clear, precise writing",
+        "phd": true
+      },
+      {
+        "text": "Rigour in checking data",
+        "phd": true
+      },
+      {
+        "text": "Reading and applying regulatory texts",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of the rules on benefits and on transparency of conflicts of interest",
+        "phd": false
+      },
+      {
+        "text": "Teaching skills to train teams that are not lawyers",
+        "phd": false
+      },
+      {
+        "text": "Independence and the ability to say no",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a master's in law (health or business law), pharmacy or life sciences: these are the paths cited in the Choose and Connect sheet, together with business schools with a compliance specialisation. The job is not regulated and there is no single path, according to the sheet tied to the job's Rome code.",
+      "Through a first job in legal affairs, regulatory affairs, quality or internal audit: the same sheet indicates that most posts ask for two to four years in a neighbouring job, and two of the ads read ask for three years or more.",
+      "Through a post managing transparency and filings at a pharma company or a device manufacturer (Abbott and Roche ads), before widening towards ethics and compliance in general (Sandoz ad)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Estimate for a junior ethics, deontology and compliance manager under 35: about €3,885 gross per month, or about €2,990 net (Choose and Connect, 2026).",
+          "source": 0
+        }
+      ],
+      "note": "This is an estimate from a careers guidance site, based on France Travail data older than the year displayed, not a salary read in an ad. None of the three ads read states a salary."
+    },
+    "employers": [
+      "Pharmaceutical companies, such as Sandoz and Roche (ads read).",
+      "Medical device manufacturers, such as Abbott (ad read).",
+      "Biotech companies, contract research organisations and compliance consultancies, which the Choose and Connect sheet cites.",
+      "Clinic and healthcare institution groups, cited by the same sheet."
+    ],
+    "edge": [
+      "Your scientific degree: the Roche ad read accepts a law, science or pharmacy degree at master's level.",
+      "Training in health law to complete a scientific profile: a master's in health law is cited among the paths.",
+      "Concrete reasoning on a case, for example an invitation to a congress: what is allowed, what must be declared, what must be refused."
+    ],
+    "pitfalls": [
+      "Aiming for an experienced post without experience: the ads read ask for three years or more in a neighbouring function.",
+      "Imagining a policing role: the Choose and Connect sheet describes an advisory job, which must also know how to say no to colleagues in a hurry.",
+      "Underestimating the share of files and data: ethics body files, data to publish, expense reports, procedures."
+    ],
+    "notForYou": [
+      "You want to stay close to the bench or to scientific analysis.",
+      "You dislike refusing a request, sometimes in front of colleagues under pressure."
+    ],
+    "thisWeek": "Browse the public transparency database run by the health ministry, pick a company you know and note which types of agreements and benefits appear. Then reread the Roche or Abbott ad cited in this sheet's sources and list the tasks you have already done without naming them.",
+    "jobAd": {
+      "title": "Healthcare Compliance Officer (transparency and relations with healthcare professionals)",
+      "employer": "Pharmaceutical company or medical device manufacturer, within the legal and compliance department",
+      "context": "The company works with healthcare professionals: congresses, contracts, training. The role ensures that these exchanges follow the rules on benefits, called DMOS in the ads, and that conflicts of interest are declared and then published.",
+      "missions": [
+        "Review and validate interactions with healthcare professionals: invitations, collaboration contracts, donations and partnerships.",
+        "Prepare the files submitted to the professional ethics bodies and answer their opinions.",
+        "Collect, check and publish the transparency data on the health ministry's public platform, on time.",
+        "Train the teams, including when new colleagues join, and advise them day to day.",
+        "Identify non-compliance risks, carry out annual checks and report to management.",
+        "Support audits and internal investigations, and propose remediation plans.",
+        "Follow regulatory changes and improve procedures and tools."
+      ],
+      "profile": [
+        "A degree in law, science or pharmacy, at master's level in two of the ads, at bachelor's level in law, health law or regulatory affairs in the third.",
+        "None of the ads read mentions a PhD.",
+        "Three to five years of experience in compliance, transparency or a neighbouring function; at least three years in two of the ads.",
+        "Knowledge of the rules on gifts and on transparency of conflicts of interest in health law.",
+        "Good command of Excel and databases, sometimes of an enterprise software package, and fluent English to work with the group.",
+        "Teaching skills, rigour, autonomy and a sense of ethics."
+      ],
+      "conditions": [
+        "Permanent contracts in the ads that state the contract; posts in Rungis and Boulogne-Billancourt, or in France for one of the ads.",
+        "No salary is stated in the three ads read."
+      ]
+    }
+  }
+}

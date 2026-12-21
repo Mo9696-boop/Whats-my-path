@@ -1,0 +1,235 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "medicinal-chemist",
+  "slug": "chimiste-medicinal",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chimiste médicinal",
+    "Ingénieur chimie médicinale",
+    "Medicinal Chemist",
+    "Ingénieur synthèse organique",
+    "Chemical Scientist"
+  ],
+  "search": "chimiste médicinal",
+  "research": true,
+  "related": [
+    "analytical-development-scientist",
+    "formulation-galenical-scientist",
+    "phd-research-scientist-industry"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chemical Scientist, groupe pharmaceutique, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86619335.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chimiste Organicien R&D Doctorat, start-up de chimie et d'intelligence artificielle, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84607864.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chimiste médicinal ou de synthèse organique conçoit et fabrique des molécules, les améliore au vu des résultats biologiques et fait passer la synthèse du laboratoire à une échelle plus grande. C'est le poste le plus proche d'une thèse de chimie organique, mais les annonces consultées sont rares et relèvent surtout de la chimie de développement dans un groupe pharmaceutique ou de la synthèse dans une start-up de matériaux.",
+    "week": [
+      "Réaliser des synthèses organiques en plusieurs étapes et purifier les produits, par chromatographie sur colonne ou par cristallisation.",
+      "Caractériser les composés par résonance magnétique nucléaire, chromatographie liquide ou gazeuse couplée à la spectrométrie de masse, et infrarouge.",
+      "Proposer des voies de synthèse nouvelles pour de nouvelles entités chimiques, après une revue de littérature approfondie.",
+      "Développer et optimiser des modes opératoires pour passer au kilo-laboratoire, puis les transférer à l'échelle pilote.",
+      "Discuter les résultats biologiques avec les équipes de biologie pour décider des molécules à synthétiser ensuite, selon le cycle conception, synthèse, test de la chimie médicinale.",
+      "Rédiger les rapports scientifiques et les protocoles, et appliquer les règles de sécurité chimique."
+    ],
+    "skills": [
+      {
+        "text": "Synthèse organique en plusieurs étapes, y compris de composés sensibles à l'air",
+        "phd": true
+      },
+      {
+        "text": "Purification : chromatographie automatisée sur colonne, cristallisation",
+        "phd": true
+      },
+      {
+        "text": "Caractérisation : résonance magnétique nucléaire, LC-MS, GC-MS, HPLC, infrarouge",
+        "phd": true
+      },
+      {
+        "text": "Rétrosynthèse et maîtrise des mécanismes réactionnels pour expliquer les résultats",
+        "phd": true
+      },
+      {
+        "text": "Logiciels ChemDraw et MestReNova",
+        "phd": true
+      },
+      {
+        "text": "Développement et optimisation de procédés : rendement, pureté, montée en échelle au kilo-laboratoire, plans d'expériences",
+        "phd": false
+      },
+      {
+        "text": "Sécurité chimique : REACH, CLP, fiches de données de sécurité, gestion des déchets de solvants",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un doctorat en chimie organique, suivi d'une première expérience de recherche : l'offre d'un groupe pharmaceutique, en CDD de dix-huit mois, la demande, et tient une expérience à l'international pour un atout fort.",
+      "Par une start-up de chimie et d'intelligence artificielle : l'offre de Synboli, à Mérignac, accepte un doctorat en chimie organique, des polymères ou médicinale, avec au moins trois ans d'expérience après le doctorat, dont une expérience industrielle obligatoire.",
+      "Par le développement de procédés : l'offre du groupe pharmaceutique se situe dans l'entité de développement chimique d'un centre de recherche industrielle, et non dans un laboratoire de découverte."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025). Cette famille cite notamment l'ingénieur chimiste, mais ne désigne pas explicitement le chimiste médicinal.",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les salaires annoncés dans les offres consultées figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Groupes pharmaceutiques dotés d'équipes de développement chimique en France, comme Servier à Bolbec.",
+      "Start-up de chimie et d'intelligence artificielle, comme Synboli à Mérignac, qui synthétisent des monomères et des molécules fonctionnelles.",
+      "Façonniers et sociétés de recherche sous contrat en chimie."
+    ],
+    "edge": [
+      "Une synthèse en plusieurs étapes menée de bout en bout, avec le nombre d'étapes, le rendement global et la difficulté principale.",
+      "Une pratique des techniques de l'offre : RMN, LC-MS, GC-MS, HPLC, et de la manipulation de composés sensibles à l'air avec boîte à gants et rampe de Schlenk.",
+      "Un anglais courant, exigé dans les deux offres consultées."
+    ],
+    "pitfalls": [
+      "Chercher uniquement sous le titre « chimiste médicinal » : les offres consultées s'intitulent « Chemical Scientist » ou « Chimiste Organicien R&D ».",
+      "Décrire votre thèse sans parler de rendement, de montée en échelle au kilo-laboratoire ou de sécurité chimique.",
+      "Ignorer l'exigence d'expérience industrielle : trois ans après le doctorat dans l'offre de la start-up."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir des molécules sans passer de temps à la paillasse : les offres consultées sont des postes de synthèse et de purification.",
+      "Les règles de sécurité chimique, REACH, CLP et la gestion des déchets de solvants, et la tenue rigoureuse des protocoles vous freinent."
+    ],
+    "thisWeek": "Écrivez la liste des synthèses en plusieurs étapes que vous avez menées, avec le nombre d'étapes, le rendement global et la difficulté principale, puis repérez dans l'offre « Chemical Scientist » de Servier sur Hellowork les missions (voies de synthèse, kilo-laboratoire) que ces exemples illustrent.",
+    "jobAd": {
+      "title": "Scientifique chimiste, synthèse organique et développement de procédés",
+      "employer": "Groupe pharmaceutique, entité de développement chimique d'un centre de recherche industrielle en Normandie, contrat à durée déterminée",
+      "context": "Le poste se situe dans l'entité de développement chimique d'un centre de recherche industrielle, sur des candidats médicaments en oncologie, en maladies cardiovasculaires, en maladies immuno-inflammatoires et en diabète. C'est un contrat à durée déterminée de dix-huit mois.",
+      "missions": [
+        "Concevoir, réaliser et interpréter des études expérimentales pour produire les premiers lots de matière.",
+        "Mener des revues de littérature approfondies pour appuyer la stratégie et les décisions du projet.",
+        "Proposer des voies de synthèse innovantes et efficaces pour de nouvelles entités chimiques.",
+        "Développer et optimiser des modes opératoires pour la montée en échelle au kilo-laboratoire, puis les transférer à l'échelle pilote.",
+        "Assumer ses études : fiabilité des résultats, respect des délais, rapports scientifiques clairs."
+      ],
+      "profile": [
+        "Un doctorat en chimie organique, suivi d'une expérience de recherche après le doctorat, dont une expérience internationale est un atout fort.",
+        "Une synthèse organique solide, y compris en plusieurs étapes, et la maîtrise des mécanismes réactionnels pour expliquer les résultats.",
+        "Le développement et l'optimisation de procédés à l'échelle du laboratoire.",
+        "La connaissance des exigences de sécurité, de qualité et de réglementation du développement chimique.",
+        "Un anglais courant ; le français est un plus."
+      ],
+      "conditions": [
+        "CDD de dix-huit mois à Bolbec, en Seine-Maritime, avec télétravail partiel selon le poste.",
+        "Salaire non communiqué dans l'offre du groupe pharmaceutique ; une start-up de chimie et d'intelligence artificielle annonce un salaire à partir de 40 k€ brut par an pour un chimiste organicien docteur (offre Chimiste Organicien R&D Doctorat, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The medicinal or organic synthesis chemist designs and makes molecules, improves them in light of biological results and takes the synthesis from the lab to a larger scale. It is the post closest to an organic chemistry PhD, but the ads consulted are few and are mostly in development chemistry at a pharmaceutical group or in synthesis at a materials start-up.",
+    "week": [
+      "Carry out multi-step organic syntheses and purify the products, by column chromatography or crystallisation.",
+      "Characterise compounds by nuclear magnetic resonance, liquid or gas chromatography coupled to mass spectrometry, and infrared.",
+      "Propose new synthetic routes for new chemical entities, after an in-depth literature review.",
+      "Develop and optimise operating procedures to move to the kilo-lab, then transfer them to pilot scale.",
+      "Discuss biological results with the biology teams to decide which molecules to make next, following the design, make, test cycle of medicinal chemistry.",
+      "Write scientific reports and protocols, and apply chemical safety rules."
+    ],
+    "skills": [
+      {
+        "text": "Multi-step organic synthesis, including air-sensitive compounds",
+        "phd": true
+      },
+      {
+        "text": "Purification: automated column chromatography, crystallisation",
+        "phd": true
+      },
+      {
+        "text": "Characterisation: nuclear magnetic resonance, LC-MS, GC-MS, HPLC, infrared",
+        "phd": true
+      },
+      {
+        "text": "Retrosynthesis and command of reaction mechanisms to explain results",
+        "phd": true
+      },
+      {
+        "text": "ChemDraw and MestReNova software",
+        "phd": true
+      },
+      {
+        "text": "Process development and optimisation: yield, purity, kilo-lab scale-up, experimental design",
+        "phd": false
+      },
+      {
+        "text": "Chemical safety: REACH, CLP, safety data sheets, solvent waste management",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a PhD in organic chemistry, followed by a first research experience: a pharmaceutical group's ad, on an eighteen-month fixed-term contract, asks for it, and treats international experience as a strong advantage.",
+      "Through a chemistry and artificial intelligence start-up: Synboli's ad, in Mérignac, accepts a PhD in organic, polymer or medicinal chemistry, with at least three years of experience after the PhD, including mandatory industrial experience.",
+      "Through process development: the pharmaceutical group's ad sits in the chemical development unit of an industrial research centre, not in a discovery laboratory."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition). This family notably lists the chemist engineer, but does not explicitly name the medicinal chemist.",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The salaries advertised in the ads consulted appear in the typical job ad."
+    },
+    "employers": [
+      "Pharmaceutical groups with chemical development teams in France, such as Servier in Bolbec.",
+      "Chemistry and artificial intelligence start-ups, such as Synboli in Mérignac, which synthesise monomers and functional molecules.",
+      "Contract manufacturers and contract research organisations in chemistry."
+    ],
+    "edge": [
+      "A multi-step synthesis carried out end to end, with the number of steps, the overall yield and the main difficulty.",
+      "Practice of the techniques in the ads: NMR, LC-MS, GC-MS, HPLC, and handling of air-sensitive compounds with a glovebox and a Schlenk line.",
+      "Fluent English, required in both ads consulted."
+    ],
+    "pitfalls": [
+      "Searching only under the title \"medicinal chemist\": the ads consulted are titled \"Chemical Scientist\" or \"Chimiste Organicien R&D\".",
+      "Describing your thesis without mentioning yield, kilo-lab scale-up or chemical safety.",
+      "Ignoring the industrial experience requirement: three years after the PhD in the start-up's ad."
+    ],
+    "notForYou": [
+      "You want to design molecules without spending time at the bench: the ads consulted are synthesis and purification posts.",
+      "Chemical safety rules, REACH, CLP and solvent waste management, and rigorous record-keeping of protocols hold you back."
+    ],
+    "thisWeek": "Write the list of multi-step syntheses you have carried out, with the number of steps, the overall yield and the main difficulty, then find in Servier's \"Chemical Scientist\" ad on Hellowork the missions (synthetic routes, kilo-lab) that these examples illustrate.",
+    "jobAd": {
+      "title": "Chemical Scientist, organic synthesis and process development",
+      "employer": "Pharmaceutical group, chemical development unit of an industrial research centre in Normandy, fixed-term contract",
+      "context": "The post sits in the chemical development unit of an industrial research centre, on drug candidates in oncology, cardiovascular disease, immuno-inflammatory disease and diabetes. It is an eighteen-month fixed-term contract.",
+      "missions": [
+        "Design, run and interpret experimental studies to produce the first batches of material.",
+        "Carry out in-depth literature reviews to support project strategy and decisions.",
+        "Propose innovative and efficient synthetic routes for new chemical entities.",
+        "Develop and optimise operating procedures for kilo-lab scale-up, then transfer them to pilot scale.",
+        "Own your studies: reliable results, met deadlines, clear scientific reports."
+      ],
+      "profile": [
+        "A PhD in organic chemistry, followed by research experience after the PhD, with international experience a strong advantage.",
+        "Solid organic synthesis, including multi-step, and command of reaction mechanisms to explain results.",
+        "Development and optimisation of processes at lab scale.",
+        "Knowledge of the safety, quality and regulatory requirements of chemical development.",
+        "Fluent English; French is a plus."
+      ],
+      "conditions": [
+        "Eighteen-month fixed-term contract in Bolbec, in Seine-Maritime, with partial remote work depending on the role.",
+        "Salary not stated in the pharmaceutical group's ad; a chemistry and artificial intelligence start-up advertises a salary from €40k gross per year for a PhD organic chemist (Chimiste Organicien R&D Doctorat ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "biotechnology-engineer",
+  "slug": "ingenieur-biotechnologies",
+  "updated": "2026-12-21",
+  "titles": [
+    "Ingénieur en biotechnologies",
+    "Ingénieur(e) biotechnologies",
+    "Biotechnology Engineer",
+    "Product Development Scientist",
+    "Ingénieur développement de tests"
+  ],
+  "search": "ingénieur biotechnologies",
+  "research": false,
+  "related": [
+    "r-d-engineer",
+    "molecular-cell-biologist",
+    "applied-research-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Product Development Scientist, Stem Cell, fournisseur de milieux de culture cellulaire, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/takara-bio/jobs/function-title-product-development-scientist-stem-cell_saint-germain-en-laye",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre System Verification & Assay development R&D Scientist / Engineer, société d'instrumentation en sciences de la vie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/stilla-technologies/jobs/system-verification-assay-development-r-d-scientist-engineer-h-f_villejuif",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en biotechnologies met au point et améliore des outils biologiques, comme des milieux de culture, des réactifs ou des tests, pour la santé ou la recherche. Vous menez des études de biologie cellulaire et moléculaire, vous les transformez en produit contrôlé et vous les transférez à la production.",
+    "week": [
+      "Planifier et réaliser des études de biologie cellulaire sur un produit en développement.",
+      "Développer et optimiser des tests cellulaires et analytiques.",
+      "Réaliser les contrôles fonctionnels des produits existants.",
+      "Analyser les données, rédiger les rapports et les procédures, présenter en interne.",
+      "Travailler avec les équipes de développement, de marketing et de qualité pour le transfert vers la production."
+    ],
+    "skills": [
+      {
+        "text": "Culture cellulaire de mammifères et biologie moléculaire",
+        "phd": true
+      },
+      {
+        "text": "Conception expérimentale, dépannage et analyse de données",
+        "phd": true
+      },
+      {
+        "text": "Techniques d'analyse comme la cytométrie en flux, les immunodosages et le séquençage",
+        "phd": true
+      },
+      {
+        "text": "Gestion de plusieurs projets en parallèle",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de procédures et intégrité des données",
+        "phd": false
+      },
+      {
+        "text": "Notions de qualité et de réglementation des produits de diagnostic, comme les normes qualité des dispositifs médicaux et le règlement européen IVDR",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un master et un doctorat, ou trois à cinq ans de recherche équivalente, plus au moins deux ans de laboratoire en entreprise : c'est le profil décrit dans une offre de développement de milieux de culture.",
+      "Avec un master ou un diplôme d'ingénieur en biologie moléculaire, biotechnologie ou biochimie et deux à cinq ans de développement de tests ou de vérification de produits, de préférence en dispositifs médicaux ou en diagnostic : c'est le profil d'une offre de diagnostic consultée.",
+      "Par un poste de laboratoire en entreprise de biotechnologies, où les offres demandent au moins deux ans, puis une évolution vers le développement de produits."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » chez les cadres du privé, qui inclut l'ingénieur en biotechnologies : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Fournisseurs de réactifs et de milieux de culture, par exemple Takara Bio Europe, dont le laboratoire de développement est au Genopole d'Évry.",
+      "Sociétés d'instruments et de tests de diagnostic, par exemple Stilla Technologies, spécialisée dans la PCR digitale, à Villejuif."
+    ],
+    "edge": [
+      "Une pratique solide de la culture cellulaire de mammifères ou de cellules souches, citée comme atout dans l'offre de milieux de culture.",
+      "Une première expérience en environnement qualité ou réglementé, avec les normes qualité des dispositifs médicaux pour le diagnostic.",
+      "Une maîtrise de FlowJo, de R ou de Python pour analyser vos données de cytométrie ou de séquençage."
+    ],
+    "pitfalls": [
+      "Ne pas préciser vos techniques : les offres citent précisément la cytométrie, les immunodosages, la biologie moléculaire ou le séquençage.",
+      "Ignorer l'aspect produit : le but est un outil fiable et reproductible, pas une découverte.",
+      "Négliger l'anglais et le français écrits : une offre demande une documentation claire dans les deux langues, une autre un anglais courant."
+    ],
+    "notForYou": [
+      "Vous voulez garder le sujet scientifique que vous avez choisi pendant votre thèse : ici, le projet est fixé par le produit à livrer.",
+      "Le contrôle fonctionnel routinier des lots et la rédaction de procédures vous ennuient."
+    ],
+    "thisWeek": "Relevez dans votre thèse trois techniques parmi la culture cellulaire, la cytométrie en flux, les immunodosages, la PCR ou le séquençage, notez pour chacune le logiciel d'analyse utilisé (FlowJo, R ou Python), puis écrivez une phrase de CV avec le volume ou le résultat associé.",
+    "jobAd": {
+      "title": "Scientifique développement de produits, milieux de culture cellulaire",
+      "employer": "Filiale européenne d'un fournisseur de réactifs et de milieux de culture, de taille moyenne, en Essonne",
+      "context": "Le poste contribue au développement de milieux de culture et de technologies associées, principalement pour la recherche sur les cellules souches et les thérapies avancées. Il est situé dans un laboratoire de développement du pôle de biotechnologies d'Évry.",
+      "missions": [
+        "Contribuer aux projets de milieux de culture, de la preuve de concept au transfert vers les opérations.",
+        "Planifier et réaliser des études de biologie cellulaire, et développer des tests cellulaires et analytiques.",
+        "Réaliser les contrôles fonctionnels de qualité des milieux existants.",
+        "Établir et tenir à jour les méthodes, les processus et les procédures.",
+        "Analyser les données, rédiger rapports et protocoles, et présenter les travaux aux parties prenantes.",
+        "Participer au transfert de technologie et aux livrables de réglementation et de propriété intellectuelle."
+      ],
+      "profile": [
+        "Un master en biologie cellulaire, moléculaire, biochimie ou biotechnologie, et un doctorat ou trois à cinq ans de recherche équivalente.",
+        "Au moins deux ans de laboratoire en entreprise, en recherche ou en développement de procédés.",
+        "Une pratique de la culture cellulaire de mammifères, de la cytométrie en flux, des immunodosages et de la biologie moléculaire ; le séquençage est un plus.",
+        "Des outils d'analyse de données, comme FlowJo, RStudio, ImageJ ou Python.",
+        "Un anglais courant, à l'oral comme à l'écrit, et la capacité de mener plusieurs projets en parallèle."
+      ],
+      "conditions": [
+        "CDI en laboratoire de développement, avec un télétravail occasionnel et des déplacements ponctuels.",
+        "Salaire non communiqué dans l'offre ; une autre offre de développement de tests annonce 40 à 45 k€ (offre System Verification & Assay development R&D Scientist / Engineer, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A biotechnology engineer develops and improves biological tools, such as culture media, reagents or assays, for health or research. You run cell and molecular biology studies, turn them into a controlled product and transfer it to production.",
+    "week": [
+      "Plan and run cell biology studies on a product under development.",
+      "Develop and optimise cell-based and analytical assays.",
+      "Run the functional controls of existing products.",
+      "Analyse data, write reports and procedures, present internally.",
+      "Work with the development, marketing and quality teams on the transfer to production."
+    ],
+    "skills": [
+      {
+        "text": "Mammalian cell culture and molecular biology",
+        "phd": true
+      },
+      {
+        "text": "Experimental design, troubleshooting and data analysis",
+        "phd": true
+      },
+      {
+        "text": "Analytical techniques such as flow cytometry, immunoassays and sequencing",
+        "phd": true
+      },
+      {
+        "text": "Managing several projects in parallel",
+        "phd": false
+      },
+      {
+        "text": "Writing procedures and data integrity",
+        "phd": false
+      },
+      {
+        "text": "Basics of quality and regulation for diagnostic products, such as medical device quality standards and the European IVDR regulation",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a master's and a PhD, or three to five years of equivalent research, plus at least two years of lab work in a company: this is the profile described in a culture media development ad.",
+      "With a master's or an engineering degree in molecular biology, biotechnology or biochemistry and two to five years of assay development or product verification, preferably in medical devices or diagnostics: this is the profile of a diagnostics ad consulted.",
+      "Through a lab post in a biotech company, where the ads ask for at least two years, then a move into product development."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family among private-sector managers, which includes the biotechnology engineer: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Suppliers of reagents and culture media, for example Takara Bio Europe, whose development lab is at the Genopole in Évry.",
+      "Instrument and diagnostic test companies, for example Stilla Technologies, specialised in digital PCR, in Villejuif."
+    ],
+    "edge": [
+      "Solid practice in mammalian or stem cell culture, cited as a plus in the culture media ad.",
+      "A first experience in a quality or regulated environment, with medical device quality standards for diagnostics.",
+      "Command of FlowJo, R or Python to analyse your cytometry or sequencing data."
+    ],
+    "pitfalls": [
+      "Not spelling out your techniques: the ads name flow cytometry, immunoassays, molecular biology or sequencing precisely.",
+      "Ignoring the product side: the goal is a reliable, reproducible tool, not a discovery.",
+      "Neglecting written English and French: one ad asks for clear documentation in both languages, another for fluent English."
+    ],
+    "notForYou": [
+      "You want to keep the scientific subject you chose during your PhD: here, the product to deliver sets the project.",
+      "Routine functional batch control and writing procedures bore you."
+    ],
+    "thisWeek": "List three techniques from your PhD among cell culture, flow cytometry, immunoassays, PCR or sequencing, note the analysis software used for each (FlowJo, R or Python), then write a CV sentence with the associated volume or result.",
+    "jobAd": {
+      "title": "Product Development Scientist, cell culture media",
+      "employer": "Mid-sized European subsidiary of a reagent and culture media supplier, in the Essonne",
+      "context": "The role contributes to the development of culture media and related technologies, mainly for stem cell and advanced therapy research. It is based in a development lab in the Évry biotech hub.",
+      "missions": [
+        "Contribute to culture media projects, from proof of concept to transfer to operations.",
+        "Plan and run cell biology studies, and develop cell-based and analytical assays.",
+        "Run the functional quality controls of existing media.",
+        "Set up and maintain methods, processes and procedures.",
+        "Analyse data, write reports and protocols, and present the work to stakeholders.",
+        "Take part in technology transfer and in regulatory and intellectual property deliverables."
+      ],
+      "profile": [
+        "A master's in cell biology, molecular biology, biochemistry or biotechnology, and a PhD or three to five years of equivalent research.",
+        "At least two years of lab work in a company, in research or process development.",
+        "Practice in mammalian cell culture, flow cytometry, immunoassays and molecular biology; sequencing is a plus.",
+        "Data analysis tools, such as FlowJo, RStudio, ImageJ or Python.",
+        "Fluent English, spoken and written, and the ability to run several projects in parallel."
+      ],
+      "conditions": [
+        "Permanent contract in a development lab, with occasional remote work and occasional travel.",
+        "Salary not stated in the ad; another assay development ad states €40k to €45k (System Verification & Assay development R&D Scientist / Engineer ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

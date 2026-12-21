@@ -1,0 +1,224 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-data-manager",
+  "slug": "data-manager-clinique",
+  "updated": "2026-12-21",
+  "titles": [
+    "Data manager",
+    "Clinical data manager",
+    "Gestionnaire de données cliniques",
+    "Clinical data manager senior",
+    "Responsable data management"
+  ],
+  "search": "clinical data manager",
+  "research": false,
+  "related": [
+    "biostatistician",
+    "data-analyst",
+    "data-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Clinical Data Manager Phase IV, société de recherche sous contrat, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85560793.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Data Manager Phase IV, société de recherche sous contrat, page recrutement de l'employeur (même offre)",
+      "url": "https://apply.workable.com/excelya/jobs/view/721B15A5CE.md",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Data & Quality Manager, société de suivi à distance des patients, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/clinical-data-quality-manager_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le data manager clinique veille à ce que les données d'une étude clinique soient complètes, cohérentes et prêtes pour l'analyse : cahier d'observation électronique, contrôles de qualité, gel de la base. C'est un métier de rigueur et de coordination, entre les équipes médicales, la biostatistique et les prestataires.",
+    "week": [
+      "Relire et valider les plans de gestion des données, les spécifications de transfert de données et les plans de revue.",
+      "Participer à la conception, à la revue et aux tests d'acceptation utilisateur du cahier d'observation électronique (eCRF) dans un système de recueil de données (EDC).",
+      "Suivre les jalons et la performance des prestataires avec des tableaux de bord et des indicateurs.",
+      "Faire la revue des données et traiter les incohérences avec les équipes d'étude.",
+      "Préparer le gel de la base de données dans les délais prévus."
+    ],
+    "skills": [
+      {
+        "text": "Revue de données : requêtes de cohérence, traitement des incohérences, nettoyage de données volumineuses",
+        "phd": true
+      },
+      {
+        "text": "Cycle de vie d'un essai clinique et vocabulaire médical",
+        "phd": false
+      },
+      {
+        "text": "Anglais écrit et oral courant",
+        "phd": true
+      },
+      {
+        "text": "Coordination de la biométrie, des affaires médicales, des opérations cliniques et des prestataires",
+        "phd": false
+      },
+      {
+        "text": "Systèmes de recueil électronique (Medidata Rave, Veeva, Oracle) et développement d'eCRF",
+        "phd": false
+      },
+      {
+        "text": "Standards et règles de qualité des données : CDISC (apprécié), ALCOA+",
+        "phd": false
+      },
+      {
+        "text": "Supervision de prestataires et de sociétés de recherche sous contrat",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un diplôme de bac plus cinq en sciences de la vie, pharmacie, biostatistique ou gestion de données est demandé dans l'annonce d'une société de recherche sous contrat ; un doctorat en santé ou en biologie entre dans ce cadre.",
+      "Plusieurs années de gestion de données cliniques, avec supervision de prestataires, sont attendues, et cinq ans pour l'annonce d'un poste de qualité des données cliniques : ciblez d'abord un poste junior en société de recherche sous contrat.",
+      "L'expérience des études en vie réelle ou non interventionnelles est un atout cité par l'annonce : votre thèse sur cohortes ou sur données de santé peut le montrer."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Aucune des annonces consultées ne publie de salaire."
+    },
+    "employers": [
+      "Sociétés de recherche sous contrat, comme Excelya, d'après son annonce.",
+      "Entreprises de santé numérique qui mènent leurs propres études cliniques, comme Resilience Care, d'après son annonce.",
+      "Promoteurs d'études cliniques (laboratoires pharmaceutiques, biotech et dispositifs médicaux) dont les prestataires sont supervisés, selon l'annonce d'une société de recherche sous contrat."
+    ],
+    "edge": [
+      "Montrer que vous avez géré des données de cohorte ou d'essai pendant votre thèse : nettoyage, requêtes, contrôle de cohérence.",
+      "Avoir construit un cahier d'observation ou manipulé un système de recueil, même sur une étude de thèse (REDCap, par exemple).",
+      "Parler anglais couramment : les annonces l'exigent et les études sont souvent internationales."
+    ],
+    "pitfalls": [
+      "Ne pas distinguer gestion de données et analyse statistique : ce sont deux métiers voisins mais différents.",
+      "Négliger les outils de recueil électronique : les annonces les citent parmi les compétences attendues.",
+      "Viser un poste senior sans avoir encadré de prestataires : commencez par un poste d'entrée."
+    ],
+    "notForYou": [
+      "Vous détestez le suivi de jalons, les tableaux de bord et le travail documentaire.",
+      "Vous voulez créer de la connaissance scientifique nouvelle plutôt que garantir la qualité de données."
+    ],
+    "thisWeek": "Prenez un protocole d'essai public sur ClinicalTrials.gov, listez les contrôles de cohérence que vous appliqueriez à ses variables clés (dates, doses, événements indésirables) et gardez le document pour vos candidatures.",
+    "jobAd": {
+      "title": "Clinical Data Manager, phase IV et études en vie réelle",
+      "employer": "Société de recherche sous contrat qui accompagne des laboratoires pharmaceutiques et des biotech",
+      "context": "Le poste supervise la gestion des données d'études cliniques menées pour le compte de promoteurs, en lien avec la biométrie, les affaires médicales, les opérations cliniques et des prestataires externes, dans un environnement international.",
+      "missions": [
+        "Superviser les livrables de gestion de données produits par les prestataires : plans de gestion, spécifications de transfert, plans de revue, rapports.",
+        "Participer à la conception, à la revue et aux tests d'acceptation du cahier d'observation électronique.",
+        "Suivre les jalons de gestion des données et la performance des prestataires avec des tableaux de bord.",
+        "Garantir la qualité de la revue des données et le gel des bases dans les délais.",
+        "Participer à la sélection des prestataires et à l'analyse des appels d'offres."
+      ],
+      "profile": [
+        "Un diplôme de bac plus cinq en sciences de la vie, pharmacie, biostatistique, gestion de données ou domaine proche.",
+        "Plusieurs années de gestion de données cliniques, avec supervision de prestataires ou d'équipes.",
+        "Connaissance du cycle de vie des essais, des standards du secteur et des systèmes de recueil électronique.",
+        "Gestion de projet ; anglais courant, écrit et oral.",
+        "Expérience des études en vie réelle ou non interventionnelles très appréciée."
+      ],
+      "conditions": [
+        "CDI à Paris.",
+        "Organisation hybride.",
+        "Salaire non précisé par l'employeur dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A clinical data manager makes sure the data of a clinical study is complete, consistent and ready for analysis: electronic case report form, quality checks, database lock. It is a job of rigour and coordination, between medical teams, biostatistics and vendors.",
+    "week": [
+      "Review and validate data management plans, data transfer specifications and review plans.",
+      "Take part in the design, review and user acceptance testing of the electronic case report form (eCRF) in an electronic data capture (EDC) system.",
+      "Track milestones and vendor performance with dashboards and indicators.",
+      "Review the data and resolve inconsistencies with the study teams.",
+      "Prepare the database lock on schedule."
+    ],
+    "skills": [
+      {
+        "text": "Data review: consistency queries, resolving inconsistencies, cleaning large datasets",
+        "phd": true
+      },
+      {
+        "text": "Clinical trial life cycle and medical vocabulary",
+        "phd": false
+      },
+      {
+        "text": "Fluent written and spoken English",
+        "phd": true
+      },
+      {
+        "text": "Coordinating biometrics, medical affairs, clinical operations and vendors",
+        "phd": false
+      },
+      {
+        "text": "Electronic data capture systems (Medidata Rave, Veeva, Oracle) and eCRF development",
+        "phd": false
+      },
+      {
+        "text": "Data standards and quality rules: CDISC (appreciated), ALCOA+",
+        "phd": false
+      },
+      {
+        "text": "Supervising vendors and contract research organisations",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A bac plus five degree in life sciences, pharmacy, biostatistics or data management is asked for in a contract research organisation ad; a doctorate in health or biology falls within this frame.",
+      "Several years of clinical data management, with vendor supervision, are expected, and five years for a clinical data quality post ad: target a junior post in a contract research organisation first.",
+      "Experience with real-world or non-interventional studies is an asset cited in the ad: your thesis on cohorts or health data can show it."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary survey) for the entry salary of this job. None of the ads consulted states a salary."
+    },
+    "employers": [
+      "Contract research organisations, such as Excelya, according to its ad.",
+      "Digital health companies running their own clinical studies, such as Resilience Care, according to its ad.",
+      "Clinical study sponsors (pharmaceutical laboratories, biotech and medical device companies) whose vendors are supervised, according to a contract research organisation ad."
+    ],
+    "edge": [
+      "Show that you managed cohort or trial data during your PhD: cleaning, queries, consistency checks.",
+      "Having built a case report form or handled a data capture system, even on a thesis study (REDCap, for example).",
+      "Speak fluent English: the ads require it and studies are often international."
+    ],
+    "pitfalls": [
+      "Not distinguishing data management from statistical analysis: they are neighbouring but different jobs.",
+      "Neglecting electronic data capture tools: the ads list them among the skills expected.",
+      "Aiming for a senior post without having supervised vendors: start with an entry post."
+    ],
+    "notForYou": [
+      "You hate milestone tracking, dashboards and documentation work.",
+      "You want to create new scientific knowledge rather than guarantee data quality."
+    ],
+    "thisWeek": "Take a public trial protocol on ClinicalTrials.gov, list the consistency checks you would apply to its key variables (dates, doses, adverse events) and keep the document for your applications.",
+    "jobAd": {
+      "title": "Clinical Data Manager, phase IV and real-world studies",
+      "employer": "Contract research organisation supporting pharmaceutical and biotech companies",
+      "context": "The post oversees the data management of clinical studies run for sponsors, in liaison with biometrics, medical affairs, clinical operations and external vendors, in an international environment.",
+      "missions": [
+        "Oversee the data management deliverables produced by vendors: management plans, transfer specifications, review plans, reports.",
+        "Take part in the design, review and acceptance testing of the electronic case report form.",
+        "Track data management milestones and vendor performance with dashboards.",
+        "Ensure the quality of data review and database lock on time.",
+        "Take part in vendor selection and the analysis of tenders."
+      ],
+      "profile": [
+        "A bac plus five degree in life sciences, pharmacy, biostatistics, data management or a related field.",
+        "Several years of clinical data management, with supervision of vendors or teams.",
+        "Knowledge of the trial life cycle, industry standards and electronic data capture systems.",
+        "Project management; fluent English, written and spoken.",
+        "Experience with real-world or non-interventional studies highly appreciated."
+      ],
+      "conditions": [
+        "Permanent contract in Paris.",
+        "Hybrid organisation.",
+        "Salary not stated by the employer in the ads consulted."
+      ]
+    }
+  }
+}

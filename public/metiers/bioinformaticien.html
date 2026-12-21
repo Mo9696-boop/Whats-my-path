@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Bioinformaticien(ne) : fiche métier pour docteurs · L'Après-Thèse</title>
+<meta name="description" content="Le bioinformaticien organise et analyse les données biologiques (séquençage, génomique, protéomique) pour qu'elles répondent à une question de recherche ou de développement. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:title" content="Bioinformaticien(ne) : fiche métier pour docteurs · L'Après-Thèse">
+<meta property="og:description" content="Le bioinformaticien organise et analyse les données biologiques (séquençage, génomique, protéomique) pour qu'elles répondent à une question de recherche ou de développement. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/bioinformaticien">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/bioinformaticien">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Occupation","name":"Bioinformaticien(ne)","alternateName":["Bioinformatician","Bioinformaticien","Ingénieur bio-informaticien","Bioinformatics scientist","Senior bioinformatician","Bioinformatics engineer"],"description":"Développez et appliquez les outils informatiques qui donnent du sens aux données biologiques, du séquençage à la protéomique. Vous construisez des chaînes d'analyse reproductibles, interprétez les résultats avec les biologistes et maintenez les bases de données, dans une biotech, un laboratoire pharmaceutique, une entreprise de diagnostic ou une plateforme de séquençage privée.","occupationLocation":{"@type":"Country","name":"France"},"qualifications":"Doctorat","skills":"Python ou R pour l'analyse de données biologiques (pandas, Bioconductor, Scanpy ou Seurat selon les annonces) ; Statistiques appliquées : plan d'expérience, tests multiples, esprit critique sur la qualité des données ; Connaissance du domaine biologique : génomique, transcriptomique, séquençage ; Capacité à travailler avec des biologistes de laboratoire et à traduire leurs questions en analyses ; Chaînes reproductibles avec Nextflow (nf-core) ou Snakemake, calcul sur serveur (SLURM) ou en cloud, ligne de commande Linux ; Chaînes de variants standard : bonnes pratiques GATK, annotation, bases publiques (gnomAD, ClinVar, Ensembl) ; Bonnes pratiques logicielles : Git, tests, conteneurs, documentation","url":"https://apres-these.pages.dev/metiers/bioinformaticien"}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a><span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="Tous les métiers" data-en="All careers">Tous les métiers</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<p class="kicker">Bio-informatique, biostatistique, techbio et science des données</p>
+<h1>Bioinformaticien(ne)</h1>
+<p class="meta"><strong>Ouvert à :</strong> Sciences de la vie et biologie, Informatique et données</p>
+<p class="lead">Développez et appliquez les outils informatiques qui donnent du sens aux données biologiques, du séquençage à la protéomique. Vous construisez des chaînes d'analyse reproductibles, interprétez les résultats avec les biologistes et maintenez les bases de données, dans une biotech, un laboratoire pharmaceutique, une entreprise de diagnostic ou une plateforme de séquençage privée.</p>
+
+<h2>En bref</h2>
+<p>Le bioinformaticien organise et analyse les données biologiques (séquençage, génomique, protéomique) pour qu'elles répondent à une question de recherche ou de développement. C'est un métier hybride, entre la biologie et le code, où l'on construit des chaînes d'analyse reproductibles pour des équipes qui ne programment pas.</p>
+
+<h2>Une semaine type</h2>
+<ul>
+<li>Construire et faire tourner des chaînes d'analyse de séquençage, du fichier FASTQ au fichier VCF annoté, sur un serveur de calcul ou dans le cloud.</li>
+<li>Contrôler la qualité des lectures et des échantillons avant toute interprétation.</li>
+<li>Cadrer avec les biologistes de laboratoire la question posée et le plan d'expérience.</li>
+<li>Versionner, tester et documenter les outils pour que d'autres les utilisent.</li>
+<li>Présenter les résultats et leurs limites à des collègues non spécialistes.</li>
+</ul>
+
+<h2>Compétences et outils</h2>
+<ul>
+<li>Python ou R pour l'analyse de données biologiques (pandas, Bioconductor, Scanpy ou Seurat selon les annonces) <span class="badge">acquis en thèse</span></li>
+<li>Statistiques appliquées : plan d'expérience, tests multiples, esprit critique sur la qualité des données <span class="badge">acquis en thèse</span></li>
+<li>Connaissance du domaine biologique : génomique, transcriptomique, séquençage <span class="badge">acquis en thèse</span></li>
+<li>Capacité à travailler avec des biologistes de laboratoire et à traduire leurs questions en analyses <span class="badge">acquis en thèse</span></li>
+<li>Chaînes reproductibles avec Nextflow (nf-core) ou Snakemake, calcul sur serveur (SLURM) ou en cloud, ligne de commande Linux</li>
+<li>Chaînes de variants standard : bonnes pratiques GATK, annotation, bases publiques (gnomAD, ClinVar, Ensembl)</li>
+<li>Bonnes pratiques logicielles : Git, tests, conteneurs, documentation</li>
+</ul>
+
+<h2>Intitulés à chercher</h2>
+<ul class="chips">
+<li>Bioinformaticien</li>
+<li>Ingénieur bio-informaticien</li>
+<li>Bioinformatics scientist</li>
+<li>Senior bioinformatician</li>
+<li>Bioinformatics engineer</li>
+</ul>
+
+<h2>Comment un docteur y entre</h2>
+<ul>
+<li>Un master ou un diplôme d'ingénieur avec une double compétence biologie et informatique est indispensable selon le CIDJ ; le doctorat figure parmi les parcours possibles au niveau bac plus cinq et au-delà.</li>
+<li>Après une thèse en biologie, en génétique ou en oncologie avec une vraie part d'analyse de données : l'annonce d'une start-up de thérapie génique accepte un doctorat récent ou un master pour un poste de biologie computationnelle d'entrée.</li>
+<li>Pour les postes seniors, les annonces consultées demandent trois ans ou plus après le diplôme ou le doctorat, et cinq ans ou plus en génomique pour l'une d'elles : un premier poste junior ou une thèse très computationnelle sert de marchepied.</li>
+</ul>
+
+<h2>Salaire d'embauche</h2>
+<ul class="salary">
+<li>Bio-informaticien débutant : 2 400 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026). <a class="ref" href="#src-fr-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">Le CIDJ ne précise ni le statut ni le niveau de diplôme visé par ce chiffre. Les annonces consultées ne publient pas de salaire.</p>
+
+<h2>Employeurs types en France</h2>
+<ul>
+<li>Start-up de biotech et de santé numérique qui développent des plateformes d'analyse génomique ou de découverte thérapeutique, comme Adlin-Science, Generare Bioscience ou Whitelab Genomics, d'après leurs annonces.</li>
+<li>Groupes pharmaceutiques, agrochimiques et agroalimentaires, selon le CIDJ.</li>
+<li>Sociétés de recherche clinique, laboratoires d'analyse et sites de production de biotechnologies, selon le CIDJ.</li>
+</ul>
+
+<h2>Ce qui fait la différence au recrutement</h2>
+<ul>
+<li>Un dépôt public avec une chaîne d'analyse complète (nf-core ou Snakemake), documentée et testée, sur des données publiques de séquençage.</li>
+<li>Savoir dire à un biologiste pourquoi un résultat est fragile : couverture, biais d'échantillon, effet de lot.</li>
+<li>Avoir fait de la paillasse : vous comprenez d'où viennent les erreurs dans les données de séquençage.</li>
+</ul>
+
+<h2>Les pièges</h2>
+<ul>
+<li>Se présenter comme un utilisateur d'outils clés en main plutôt que comme quelqu'un qui construit et valide des chaînes d'analyse.</li>
+<li>Négliger la reproductibilité : un script qui ne tourne que sur votre ordinateur ne convainc pas.</li>
+<li>Viser seulement le titre « bioinformaticien » alors que des annonces disent « computational biologist » ou « data scientist ».</li>
+</ul>
+
+<h2>Ce n'est pas pour vous si…</h2>
+<ul>
+<li>Vous voulez rester au contact des échantillons : ce poste vous place devant des fichiers de séquençage, pas devant une paillasse.</li>
+<li>Vous n'aimez pas déboguer en ligne de commande des chaînes d'analyse qui plantent sur un serveur de calcul ou dans le cloud.</li>
+</ul>
+
+<h2>Cette semaine</h2>
+<div class="week"><p>Passez un petit jeu de données de séquençage public dans une chaîne nf-core (par exemple sarek) ou dans un workflow Snakemake, puis publiez le dépôt sur GitHub avec un README et un fichier d'environnement.</p></div>
+
+<details class="ad">
+<summary>Voir une fiche de poste type</summary>
+<div class="ad-body">
+<p class="ad-note">Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.</p>
+<h3 class="ad-title">Bioinformaticien senior, analyse de données génomiques</h3>
+<p><strong>Type d'employeur :</strong> Start-up de biotech ou de santé numérique qui développe une plateforme d'analyse multi-omique ou de découverte thérapeutique</p>
+<h3>Contexte</h3>
+<p>Le poste est un rôle de contributeur individuel dans une jeune entreprise : cadrer la question biologique avec les équipes de laboratoire, construire les chaînes d'analyse, puis remettre des outils utilisables par d'autres.</p>
+<h3>Missions</h3>
+<ul>
+<li>Construire et optimiser des chaînes d'analyse de génome entier, du fichier FASTQ au fichier VCF annoté, selon les bonnes pratiques GATK (Nextflow, nf-core).</li>
+<li>Intégrer et versionner des bases de référence (gnomAD, ClinVar, Ensembl, dbSNP, TCGA) et développer des flux de priorisation de variants avec rapports d'interprétation automatisés.</li>
+<li>Analyser des données de séquençage Nanopore (amplicons et génomes entiers), de la lecture brute au résultat.</li>
+<li>Contribuer à des méthodes d'analyse de qualité clinique, conformes aux exigences des essais et de la réglementation.</li>
+<li>Développer des composants logiciels pour le flux de production, les lancer sur serveur de calcul (SLURM) ou en cloud, puis les documenter et les remettre à l'équipe.</li>
+<li>Cadrer les questions biologiques avec les équipes de laboratoire et mener plusieurs projets en parallèle.</li>
+</ul>
+<h3>Profil recherché</h3>
+<ul>
+<li>Un diplôme ou un doctorat en bioinformatique, biologie computationnelle ou domaine proche.</li>
+<li>Trois à cinq ans d'expérience après le diplôme ou le doctorat selon l'annonce, dont au moins un livrable utilisé par d'autres ; un poste de biologie computationnelle d'entrée accepte un doctorat récent.</li>
+<li>Python (pandas, NumPy) ou R solides, avec des statistiques rigoureuses ; GATK et chaînes de variants pour les postes de génomique.</li>
+<li>Git, tests, conteneurs et documentation ; Nextflow ou Snakemake ; calcul sur serveur ou en cloud.</li>
+<li>Communication avec des biologistes, adaptabilité et sens du produit.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>CDI à temps plein, à Paris.</li>
+<li>Télétravail fréquent ; une annonce propose le télétravail complet depuis toute la France, avec un jour par mois sur site à Paris.</li>
+<li>Salaire non précisé dans les annonces consultées.</li>
+</ul>
+<h3>Offres consultées</h3>
+<ul class="ad-src">
+<li>Offre Bioinformaticien senior, analyse de données génomiques, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/adlin-science-1/jobs/bioinformaticien-ne-senior-experimente-en-traitement-de-donnees-genomiques_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Bioinformaticien senior, plateforme de découverte de solutions thérapeutiques, Welcome to the Jungle, consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/en/companies/generare-bioscience/jobs/bioinformaticien-senior_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Computational Biologist, techno de thérapie génique et cellulaire, Welcome to the Jungle (offre clôturée), consultée le 21 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/whitelab-genomics/jobs/computational-biologist-scientist-i_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>Voir des offres</h2>
+<p class="hint">Recherches préremplies avec « bioinformaticien ». Elles s'ouvrent dans un nouvel onglet.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=bioinformaticien" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=bioinformaticien" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=bioinformaticien" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=bioinformaticien&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (tapez l'intitulé dans la recherche)</a></li>
+</ul>
+
+<h2>Métiers proches</h2>
+<ul>
+<li><a href="/metiers/biologiste-computationnel-chemo-informaticien">Biologiste computationnel(le) / Chémo-informaticien(ne)</a></li>
+<li><a href="/metiers/biostatisticien">Biostatisticien(ne) / Responsable biostatisticien(ne)</a></li>
+<li><a href="/metiers/data-scientist">Data scientist / Analyste des données de santé</a></li>
+</ul>
+<p>Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.</p>
+<a class="cta" href="/">Faire le diagnostic</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-fr-1">CIDJ, fiche métier Bio-informaticien / Bio-informaticienne, 2026. <a href="https://www.cidj.com/s-orienter/metiers/bio-informaticien-bio-informaticienne" target="_blank" rel="noopener">www.cidj.com</a></li>
+</ol>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<p class="kicker">Bioinformatics, Biostatistics, TechBio &amp; Data Science</p>
+<h1>Bioinformatician</h1>
+<p class="meta"><strong>Open to:</strong> Life Sciences &amp; Biology, Computer Science &amp; Data</p>
+<p class="lead">Build and apply the software tools that make sense of biological data, from sequencing to proteomics. You create reproducible analysis pipelines, interpret results with biologists and maintain databases at a biotech, a pharmaceutical company, a diagnostics firm or a private sequencing provider.</p>
+
+<h2>In short</h2>
+<p>A bioinformatician organises and analyses biological data (sequencing, genomics, proteomics) so that it answers a research or development question. It is a hybrid job between biology and code, building reproducible analysis pipelines for teams that do not program.</p>
+
+<h2>A typical week</h2>
+<ul>
+<li>Build and run sequencing analysis pipelines, from the FASTQ file to the annotated VCF file, on a compute server or in the cloud.</li>
+<li>Check the quality of reads and samples before any interpretation.</li>
+<li>Scope the question and the experimental design with the lab biologists.</li>
+<li>Version, test and document tools so that others can use them.</li>
+<li>Present results and their limits to non-specialist colleagues.</li>
+</ul>
+
+<h2>Skills and tools</h2>
+<ul>
+<li>Python or R for biological data analysis (pandas, Bioconductor, Scanpy or Seurat depending on the ads) <span class="badge">from your PhD</span></li>
+<li>Applied statistics: experimental design, multiple testing, a critical eye on data quality <span class="badge">from your PhD</span></li>
+<li>Knowledge of the biological field: genomics, transcriptomics, sequencing <span class="badge">from your PhD</span></li>
+<li>Ability to work with lab biologists and turn their questions into analyses <span class="badge">from your PhD</span></li>
+<li>Reproducible pipelines with Nextflow (nf-core) or Snakemake, computing on a server (SLURM) or in the cloud, Linux command line</li>
+<li>Standard variant pipelines: GATK best practices, annotation, public databases (gnomAD, ClinVar, Ensembl)</li>
+<li>Software practice: Git, testing, containers, documentation</li>
+</ul>
+
+<h2>Job titles to search for</h2>
+<ul class="chips">
+<li>Bioinformaticien</li>
+<li>Ingénieur bio-informaticien</li>
+<li>Bioinformatics scientist</li>
+<li>Senior bioinformatician</li>
+<li>Bioinformatics engineer</li>
+</ul>
+
+<h2>How a PhD gets in</h2>
+<ul>
+<li>According to the CIDJ, a master's or an engineering degree with a dual skill set in biology and computing is essential; a doctorate is one of the possible routes at bac plus five level and above.</li>
+<li>After a PhD in biology, genetics or oncology with a real share of data analysis: a gene therapy start-up ad accepts a recent doctorate or a master's for an entry-level computational biology post.</li>
+<li>For senior posts, the ads consulted ask for three years or more after the degree or doctorate, and five years or more in genomics for one of them: a first junior post or a very computational PhD is the stepping stone.</li>
+</ul>
+
+<h2>Starting salary</h2>
+<ul class="salary">
+<li>Entry-level bioinformatician: €2,400 gross per month, according to the CIDJ career sheet (published 2026). <a class="ref" href="#src-en-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">The CIDJ does not say which status or level of degree this figure covers. The ads consulted do not state a salary.</p>
+
+<h2>Typical employers in France</h2>
+<ul>
+<li>Biotech and digital health start-ups building genomic analysis or therapeutic discovery platforms, such as Adlin-Science, Generare Bioscience or Whitelab Genomics, according to their ads.</li>
+<li>Pharmaceutical, agrochemical and food-industry groups, according to the CIDJ.</li>
+<li>Clinical research companies, analysis laboratories and biotechnology production sites, according to the CIDJ.</li>
+</ul>
+
+<h2>What makes the difference when hiring</h2>
+<ul>
+<li>A public repository with a complete, documented and tested pipeline (nf-core or Snakemake) on public sequencing data.</li>
+<li>Being able to tell a biologist why a result is fragile: coverage, sample bias, batch effect.</li>
+<li>Having done bench work: you understand where errors in sequencing data come from.</li>
+</ul>
+
+<h2>Pitfalls</h2>
+<ul>
+<li>Presenting yourself as a user of turnkey tools rather than someone who builds and validates analysis pipelines.</li>
+<li>Neglecting reproducibility: a script that only runs on your own computer does not convince.</li>
+<li>Searching only for the title &quot;bioinformatician&quot; when some ads say &quot;computational biologist&quot; or &quot;data scientist&quot;.</li>
+</ul>
+
+<h2>Not for you if…</h2>
+<ul>
+<li>You want to stay in contact with samples: this job puts you in front of sequencing files, not at a bench.</li>
+<li>You do not like debugging, on the command line, analysis pipelines that crash on a compute server or in the cloud.</li>
+</ul>
+
+<h2>This week</h2>
+<div class="week"><p>Run a small public sequencing dataset through an nf-core pipeline (for example sarek) or a Snakemake workflow, then publish the repository on GitHub with a README and an environment file.</p></div>
+
+<details class="ad">
+<summary>See a typical job ad</summary>
+<div class="ad-body">
+<p class="ad-note">A typical job ad, written from several real ads consulted in December 2026.</p>
+<h3 class="ad-title">Senior Bioinformatician, genomic data analysis</h3>
+<p><strong>Type of employer:</strong> Biotech or digital health start-up building a multi-omics analysis or therapeutic discovery platform</p>
+<h3>Context</h3>
+<p>The post is an individual contributor role in a young company: scoping the biological question with the lab teams, building the analysis pipelines, then handing over tools that others can use.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Build and optimise whole-genome analysis pipelines, from the FASTQ file to the annotated VCF file, following GATK best practices (Nextflow, nf-core).</li>
+<li>Integrate and version reference databases (gnomAD, ClinVar, Ensembl, dbSNP, TCGA) and develop variant prioritisation workflows with automated interpretation reports.</li>
+<li>Analyse Nanopore sequencing data (amplicons and whole genomes), from raw reads to results.</li>
+<li>Contribute to clinical-grade analysis methods that meet trial and regulatory requirements.</li>
+<li>Develop software components for the production workflow, run them on a compute server (SLURM) or in the cloud, then document them and hand them over to the team.</li>
+<li>Scope biological questions with the lab teams and run several projects in parallel.</li>
+</ul>
+<h3>What they look for</h3>
+<ul>
+<li>A degree or a doctorate in bioinformatics, computational biology or a related field.</li>
+<li>Three to five years of experience after the degree or doctorate depending on the ad, including at least one deliverable used by others; an entry-level computational biology post accepts a recent doctorate.</li>
+<li>Solid Python (pandas, NumPy) or R, with rigorous statistics; GATK and variant pipelines for genomics posts.</li>
+<li>Git, testing, containers and documentation; Nextflow or Snakemake; computing on a server or in the cloud.</li>
+<li>Communication with biologists, adaptability and product sense.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Permanent full-time contract in Paris.</li>
+<li>Frequent remote work; one ad offers fully remote work from anywhere in France, with one day a month on site in Paris.</li>
+<li>Salary not stated in the ads consulted.</li>
+</ul>
+<h3>Ads consulted</h3>
+<ul class="ad-src">
+<li>Offre Bioinformaticien senior, analyse de données génomiques, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/adlin-science-1/jobs/bioinformaticien-ne-senior-experimente-en-traitement-de-donnees-genomiques_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Bioinformaticien senior, plateforme de découverte de solutions thérapeutiques, Welcome to the Jungle, consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/en/companies/generare-bioscience/jobs/bioinformaticien-senior_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Computational Biologist, techno de thérapie génique et cellulaire, Welcome to the Jungle (offre clôturée), consulted on 21 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/whitelab-genomics/jobs/computational-biologist-scientist-i_paris" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>See job offers</h2>
+<p class="hint">Searches prefilled with &quot;bioinformaticien&quot;. They open in a new tab.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=bioinformaticien" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=bioinformaticien" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=bioinformaticien" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=bioinformaticien&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (type the job title in the search)</a></li>
+</ul>
+
+<h2>Related careers</h2>
+<ul>
+<li><a href="/metiers/biologiste-computationnel-chemo-informaticien">Computational Biologist / Chemoinformatician</a></li>
+<li><a href="/metiers/biostatisticien">Biostatistician / Lead Biostatistician</a></li>
+<li><a href="/metiers/data-scientist">Data Scientist / Health Data Analyst</a></li>
+</ul>
+<p>Torn between several paths? The free assessment ranks the careers for your profile.</p>
+<a class="cta" href="/">Take the assessment</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-en-1">CIDJ, fiche métier Bio-informaticien / Bio-informaticienne, 2026. <a href="https://www.cidj.com/s-orienter/metiers/bio-informaticien-bio-informaticienne" target="_blank" rel="noopener">www.cidj.com</a></li>
+</ol>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Bioinformaticien(ne) : fiche métier pour docteurs · L'Après-Thèse","en":"Bioinformatician: career guide for PhDs · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

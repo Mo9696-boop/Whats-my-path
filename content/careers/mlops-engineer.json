@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "mlops-engineer",
+  "slug": "ingenieur-mlops",
+  "updated": "2026-12-21",
+  "titles": [
+    "MLOps engineer",
+    "Senior MLOps engineer",
+    "Ingénieur MLOps",
+    "Data engineer MLOps",
+    "ML platform engineer"
+  ],
+  "search": "MLOps",
+  "research": false,
+  "related": [
+    "machine-learning-engineer",
+    "data-engineer",
+    "ai-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre MLOps Engineer, éditeur de logiciels d'optimisation Wiremind, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/wiremind/jobs/mlops-engineer-m-f-cdi-paris_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre MLOps Engineer, société de télésurveillance cardiaque Implicity, Welcome to the Jungle (offre clôturée, ancienne)",
+      "url": "https://welcometothejungle.com/en/companies/implicity/jobs/mlops-engineer_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior MLOps Engineer R&Pd, cabinet de conseil Ekimetrics, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86393311.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur MLOps construit et exploite la plateforme qui permet de déployer, surveiller et réentraîner des modèles d'apprentissage automatique en production. C'est un métier d'ingénierie : l'objectif est la fiabilité, la rapidité de livraison et le coût maîtrisé.",
+    "week": [
+      "Maintenir et améliorer la plateforme d'entraînement et de déploiement des modèles, avec le réentraînement automatique.",
+      "Mettre en place le suivi des modèles en production : registre de modèles, détection de dérive, supervision.",
+      "Construire les chaînes de déploiement automatisé avec contrôles de qualité et retour arrière.",
+      "Analyser les coûts d'infrastructure, proposer des optimisations et renforcer la sécurité.",
+      "Analyser les pannes en production et accompagner les data scientists au quotidien."
+    ],
+    "skills": [
+      {
+        "text": "Python et pratiques logicielles : tests (pytest), revues, Git",
+        "phd": true
+      },
+      {
+        "text": "Compréhension du cycle de vie des modèles : entraînement, inférence par lots ou en ligne, dérive des données",
+        "phd": true
+      },
+      {
+        "text": "Documentation et traçabilité des modèles et des expériences",
+        "phd": true
+      },
+      {
+        "text": "Conteneurs et orchestration : Docker, Kubernetes, Helm",
+        "phd": false
+      },
+      {
+        "text": "Cloud et infrastructure en code : AWS, Azure ou GCP, Terraform",
+        "phd": false
+      },
+      {
+        "text": "Orchestration de chaînes et suivi des modèles : Argo Workflows, Airflow, Kubeflow, MLflow ; supervision avec Prometheus et Grafana",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un diplôme d'école d'ingénieur ou un master en IA, science des données ou génie logiciel est demandé dans les annonces consultées ; un doctorat est accepté dans l'une d'elles.",
+      "Les annonces consultées demandent de trois à cinq ans d'expérience, cinq ans ou plus pour un poste senior et plus de sept ans pour la plus ancienne : il n'y a pas de porte d'entrée directe depuis la thèse.",
+      "Un poste de data engineer ou d'ingénieur ML sert de marchepied : on y apprend le déploiement et l'exploitation."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Une annonce consultée indique un salaire pour un poste senior, rapporté dans la fiche de poste type."
+    },
+    "employers": [
+      "Éditeurs de logiciels, comme Wiremind (mobilité et transport), annonce consultée.",
+      "Sociétés de santé numérique, comme Implicity (télésurveillance cardiaque), annonce consultée.",
+      "Cabinets de conseil en data science et IA, comme Ekimetrics, annonce consultée."
+    ],
+    "edge": [
+      "Un déploiement automatisé complet d'un modèle, avec suivi et réentraînement, publié sur GitHub.",
+      "Une expérience de la détection de dérive et du déclenchement d'un réentraînement (par exemple avec Evidently, Prometheus et Grafana).",
+      "Avoir déployé un modèle dans un contexte sensible comme la santé, où l'un des employeurs consultés est actif."
+    ],
+    "pitfalls": [
+      "Se limiter à l'entraînement de modèles sans compétences d'infrastructure.",
+      "Viser ce poste sans expérience d'ingénierie : les annonces demandent plusieurs années de MLOps, de génie logiciel ou d'ingénierie des données.",
+      "Négliger la sécurité et la gestion des coûts, qui figurent dans les missions."
+    ],
+    "notForYou": [
+      "Vous préférez concevoir des modèles plutôt que fiabiliser leur exploitation.",
+      "Vous n'aimez pas la supervision, les alertes et l'analyse des pannes en production."
+    ],
+    "thisWeek": "Prenez un modèle simple, mettez en place un suivi des expériences avec MLflow et un déploiement automatisé dans un conteneur Docker avec GitHub Actions, et décrivez la chaîne dans un README.",
+    "jobAd": {
+      "title": "MLOps Engineer",
+      "employer": "Éditeur de logiciels, cabinet de conseil en IA ou entreprise de santé numérique qui met des modèles d'apprentissage automatique en production",
+      "context": "Le poste se situe dans l'équipe de données et travaille avec les data scientists et les ingénieurs d'exploitation. La plateforme repose sur Kubernetes, des chaînes automatisées (Argo Workflows, Airflow) et un suivi des modèles (MLflow).",
+      "missions": [
+        "Maintenir et améliorer la plateforme existante, avec le réentraînement automatique des modèles.",
+        "Déployer et surveiller des produits de données et des modèles en production.",
+        "Industrialiser les chaînes d'apprentissage automatique de bout en bout, avec registre de modèles et détection de dérive.",
+        "Construire les chaînes de déploiement automatisé avec contrôles de qualité.",
+        "Analyser les coûts, proposer des optimisations et renforcer la sécurité.",
+        "Soutenir l'équipe d'apprentissage automatique, accompagner des profils juniors et réduire la dette technique."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou un master en IA, science des données ou génie logiciel.",
+        "Entre trois et cinq ans d'expérience, cinq ans ou plus pour un poste senior, en MLOps, en génie logiciel ou en ingénierie des données.",
+        "Python solide, conteneurs, orchestration, déploiement automatisé et cloud.",
+        "Outils de suivi de modèles et de supervision.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI à Paris.",
+        "Télétravail hybride : environ deux jours par semaine chez l'éditeur de logiciels, trois jours de présence tous les quinze jours chez le cabinet de conseil.",
+        "Salaire annoncé de 58 000 à 67 000 € par an pour un poste senior (offre Senior MLOps Engineer R&Pd, Ekimetrics, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An MLOps engineer builds and runs the platform that lets machine learning models be deployed, monitored and retrained in production. It is an engineering job: the goals are reliability, delivery speed and controlled cost.",
+    "week": [
+      "Maintain and improve the model training and deployment platform, including automatic retraining.",
+      "Set up production model monitoring: model registry, drift detection, supervision.",
+      "Build automated deployment pipelines with quality checks and rollback.",
+      "Analyse infrastructure costs, propose optimisations and strengthen security.",
+      "Run root-cause analysis on production failures and support data scientists day to day."
+    ],
+    "skills": [
+      {
+        "text": "Python and software practices: tests (pytest), reviews, Git",
+        "phd": true
+      },
+      {
+        "text": "Understanding of the model lifecycle: training, batch or online inference, data drift",
+        "phd": true
+      },
+      {
+        "text": "Documentation and traceability of models and experiments",
+        "phd": true
+      },
+      {
+        "text": "Containers and orchestration: Docker, Kubernetes, Helm",
+        "phd": false
+      },
+      {
+        "text": "Cloud and infrastructure as code: AWS, Azure or GCP, Terraform",
+        "phd": false
+      },
+      {
+        "text": "Pipeline orchestration and model tracking: Argo Workflows, Airflow, Kubeflow, MLflow; monitoring with Prometheus and Grafana",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "An engineering school degree or a master's in AI, data science or software engineering is asked for in the ads consulted; a doctorate is accepted in one of them.",
+      "The ads consulted ask for three to five years of experience, five years or more for a senior post and over seven years for the oldest: there is no direct entry from the PhD.",
+      "A data engineer or ML engineer post is a stepping stone: you learn deployment and operations there."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this job. One ad consulted states a salary for a senior post, reported in the typical job ad."
+    },
+    "employers": [
+      "Software publishers, such as Wiremind (mobility and transport), ad consulted.",
+      "Digital health companies, such as Implicity (remote cardiac monitoring), ad consulted.",
+      "Data science and AI consulting firms, such as Ekimetrics, ad consulted."
+    ],
+    "edge": [
+      "A complete automated model deployment, with monitoring and retraining, published on GitHub.",
+      "Experience of drift detection and of triggering retraining (for example with Evidently, Prometheus and Grafana).",
+      "Having deployed a model in a sensitive context such as health, where one of the employers consulted operates."
+    ],
+    "pitfalls": [
+      "Staying with model training without infrastructure skills.",
+      "Aiming for this post without engineering experience: the ads ask for several years of MLOps, software engineering or data engineering.",
+      "Neglecting security and cost management, which appear in the missions."
+    ],
+    "notForYou": [
+      "You prefer designing models to making their operation reliable.",
+      "You do not like monitoring, alerts and analysing production failures."
+    ],
+    "thisWeek": "Take a simple model, set up experiment tracking with MLflow and automated deployment in a Docker container with GitHub Actions, and describe the pipeline in a README.",
+    "jobAd": {
+      "title": "MLOps Engineer",
+      "employer": "Software publisher, AI consulting firm or digital health company putting machine learning models into production",
+      "context": "The role is in the data team and works with data scientists and operations engineers. The platform relies on Kubernetes, automated pipelines (Argo Workflows, Airflow) and model tracking (MLflow).",
+      "missions": [
+        "Maintain and improve the existing platform, with automatic model retraining.",
+        "Deploy and monitor data products and models in production.",
+        "Industrialise machine learning pipelines end to end, with a model registry and drift detection.",
+        "Build automated deployment pipelines with quality checks.",
+        "Analyse costs, propose optimisations and strengthen security.",
+        "Support the machine learning team, mentor junior profiles and reduce technical debt."
+      ],
+      "profile": [
+        "An engineering degree or a master's in AI, data science or software engineering.",
+        "Between three and five years of experience, five years or more for a senior post, in MLOps, software engineering or data engineering.",
+        "Solid Python, containers, orchestration, automated deployment and cloud.",
+        "Model tracking and monitoring tools.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris.",
+        "Hybrid remote work: about two days a week at the software publisher, three days on site every two weeks at the consulting firm.",
+        "Salary advertised at €58,000 to €67,000 per year for a senior post (Senior MLOps Engineer R&Pd ad, Ekimetrics, consulted December 2026)."
+      ]
+    }
+  }
+}

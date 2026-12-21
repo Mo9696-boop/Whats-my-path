@@ -1,0 +1,247 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "quantitative-analyst",
+  "slug": "actuaire-ingenieur-quantitatif",
+  "updated": "2026-12-21",
+  "titles": [
+    "Actuaire",
+    "Actuaire provisionnement",
+    "Ingénieur quantitatif",
+    "Quantitative analyst",
+    "Quantitative risk analyst"
+  ],
+  "search": "actuaire",
+  "research": false,
+  "related": [
+    "applied-mathematics-engineer",
+    "data-scientist",
+    "head-of-data"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Actuaire",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/actuaire"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Actuaire provisionnement IARD/Santé, assureur recruté par Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/actuaire-provisionnement-iardsant%C3%A9-hf/ref/jn-062026-7045867",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Quantitative Credit Risk Analyst, fintech de paiement en plusieurs fois, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/alma/jobs/quantitative-credit-risk-analyst_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Quantitative Analyst Finance, fintech de crédit à la consommation, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/younited/jobs/quantitative-analyst-finance-f-m_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'actuaire et l'ingénieur quantitatif modélisent le risque financier : provisions d'une compagnie d'assurance, tarification, risque de crédit, risque de marché. Le métier combine probabilités, statistiques et programmation, dans un cadre réglementaire strict.",
+    "week": [
+      "Évaluer des provisions ou un risque de crédit avec des modèles statistiques.",
+      "Améliorer les méthodes et les outils de calcul, et automatiser les clôtures.",
+      "Suivre les tendances des sinistres ou des défauts et signaler les anomalies.",
+      "Documenter les hypothèses et les méthodes pour les audits et les régulateurs.",
+      "Présenter les résultats aux équipes de tarification, de souscription ou de risque."
+    ],
+    "skills": [
+      {
+        "text": "Probabilités et statistiques appliquées au risque",
+        "phd": true
+      },
+      {
+        "text": "Programmation en Python, R ou SQL pour la modélisation",
+        "phd": true
+      },
+      {
+        "text": "Provisionnement des sinistres, marge de prudence et documentation des hypothèses pour les audits",
+        "phd": true
+      },
+      {
+        "text": "Cadres réglementaires de l'assurance et de la banque (Solvabilité II, IFRS)",
+        "phd": false
+      },
+      {
+        "text": "Apprentissage automatique appliqué au risque de crédit",
+        "phd": false
+      },
+      {
+        "text": "Excel avancé et VBA pour les outils de provisionnement et de clôture",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Pour le titre d'actuaire, le CIDJ indique un bac plus cinq à dominante mathématique, statistique et économique, avec huit formations reconnues par l'Institut des actuaires, dont l'Isfa, l'Isup, l'Ensae et l'Essec : un doctorat seul ne remplace pas cette formation.",
+      "Pour les postes d'analyste quantitatif en risque de crédit, l'annonce consultée demande un master en finance quantitative, mathématiques appliquées ou statistiques, et au moins trois ans en modélisation du risque.",
+      "Un doctorat en mathématiques, en statistique ou en physique appliquée reste un atout pour les équipes de modélisation ; visez d'abord des postes d'entrée en modélisation avant les titres réglementés."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Actuaire débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille « métiers de l'actuariat » (actuaires, chargés d'études actuarielles) chez les cadres du privé : médiane de 64 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 48 et 79 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une annonce consultée publie un salaire pour un poste d'actuaire senior, rapporté dans la fiche de poste type."
+    },
+    "employers": [
+      "Sièges de sociétés d'assurances, banques, caisses de retraite et de prévoyance, selon le CIDJ.",
+      "Fintechs de crédit et de paiement, comme Alma (paiement en plusieurs fois) et Younited (crédit à la consommation), dont les annonces ont été consultées.",
+      "Sociétés de bourse, institutions financières et services d'études économiques, selon le CIDJ."
+    ],
+    "edge": [
+      "Un projet de modélisation du risque avec des données réelles ou publiques, bien documenté et validé.",
+      "La connaissance du vocabulaire réglementaire de l'assurance ou de la banque.",
+      "Savoir expliquer un modèle à un décideur non technicien."
+    ],
+    "pitfalls": [
+      "Viser le titre d'actuaire sans la formation reconnue : une thèse ne la remplace pas.",
+      "Ignorer le cadre réglementaire, central dans les annonces consultées (Solvabilité II, IFRS).",
+      "Négliger la programmation : les annonces consultées citent Python, R, SQL, VBA ou SAS."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas les environnements très réglementés et la documentation systématique.",
+      "Vous cherchez une carrière de recherche pure en probabilités."
+    ],
+    "thisWeek": "Modélisez un petit problème de risque (provisionnement ou défaut de crédit) sur un jeu de données public, avec un README qui présente les hypothèses et la validation.",
+    "jobAd": {
+      "title": "Actuaire senior provisionnement, assurance non-vie et santé",
+      "employer": "Compagnie d'assurance, recrutée par un cabinet de recrutement",
+      "context": "Poste d'actuaire senior chargé de sécuriser les provisions techniques en assurance non-vie et santé et d'améliorer les méthodes et outils de provisionnement.",
+      "missions": [
+        "Évaluer les provisions techniques selon les normes locales et Solvabilité II.",
+        "Suivre l'évolution de la marge de prudence.",
+        "Renforcer les méthodes et les outils de provisionnement.",
+        "Documenter les hypothèses et les méthodes, et automatiser la clôture annuelle.",
+        "Suivre les tendances de sinistralité et signaler les évolutions inhabituelles.",
+        "Travailler avec les équipes de tarification, de souscription et de gestion des sinistres, et challenger les hypothèses techniques des projections financières."
+      ],
+      "profile": [
+        "Une formation actuarielle ou un diplôme d'école d'ingénieur.",
+        "De solides statistiques appliquées à l'assurance non-vie.",
+        "La connaissance du provisionnement et des cadres réglementaires.",
+        "Excel avancé et programmation en VBA, R, Python ou SAS.",
+        "Rigueur, autonomie, esprit d'analyse et sens de la communication."
+      ],
+      "conditions": [
+        "CDI à Bois-Colombes, en proche banlieue parisienne.",
+        "Télétravail jusqu'à deux jours et demi par semaine, selon accord.",
+        "Salaire annoncé de 65 000 à 85 000 € brut annuel, partie fixe et part variable (offre Actuaire provisionnement IARD/Santé, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An actuary or quantitative engineer models financial risk: insurance company provisions, pricing, credit risk, market risk. The job combines probability, statistics and programming, in a strict regulatory framework.",
+    "week": [
+      "Assess provisions or credit risk with statistical models.",
+      "Improve calculation methods and tools, and automate closings.",
+      "Track claims or default trends and flag anomalies.",
+      "Document assumptions and methods for audits and regulators.",
+      "Present results to pricing, underwriting or risk teams."
+    ],
+    "skills": [
+      {
+        "text": "Probability and statistics applied to risk",
+        "phd": true
+      },
+      {
+        "text": "Programming in Python, R or SQL for modelling",
+        "phd": true
+      },
+      {
+        "text": "Claims provisioning, prudence margin and documentation of assumptions for audits",
+        "phd": true
+      },
+      {
+        "text": "Regulatory frameworks of insurance and banking (Solvency II, IFRS)",
+        "phd": false
+      },
+      {
+        "text": "Machine learning applied to credit risk",
+        "phd": false
+      },
+      {
+        "text": "Advanced Excel and VBA for provisioning and closing tools",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "For the actuary title, the CIDJ states a five-year degree with a mathematics, statistics and economics focus, with eight programmes recognised by the Institut des actuaires, including Isfa, Isup, Ensae and Essec: a doctorate alone does not replace that training.",
+      "For quantitative credit risk analyst posts, the ad consulted asks for a master's in quantitative finance, applied mathematics or statistics, and at least three years in risk modelling.",
+      "A doctorate in mathematics, statistics or applied physics remains an asset for modelling teams; aim first for entry-level modelling posts before the regulated titles."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level actuary: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        },
+        {
+          "text": "The \"actuarial jobs\" family (actuaries, actuarial analysts) among private-sector managers: median €64k gross per year (fixed and variable); 80% earn between €48k and €79k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. One ad consulted states a salary for a senior actuary post, reported in the typical job ad."
+    },
+    "employers": [
+      "Head offices of insurance companies, banks, pension and provident funds, according to the CIDJ.",
+      "Credit and payment fintechs, like Alma (instalment payments) and Younited (consumer credit), whose ads were consulted.",
+      "Brokerage firms, financial institutions and economic research departments, according to the CIDJ."
+    ],
+    "edge": [
+      "A risk modelling project on real or public data, well documented and validated.",
+      "Knowing the regulatory vocabulary of insurance or banking.",
+      "Being able to explain a model to a non-technical decision-maker."
+    ],
+    "pitfalls": [
+      "Aiming for the actuary title without the recognised training: a PhD does not replace it.",
+      "Ignoring the regulatory framework, central in the ads consulted (Solvency II, IFRS).",
+      "Neglecting programming: the ads consulted cite Python, R, SQL, VBA or SAS."
+    ],
+    "notForYou": [
+      "You do not like heavily regulated environments and systematic documentation.",
+      "You are looking for a career in pure research in probability."
+    ],
+    "thisWeek": "Model a small risk problem (provisioning or credit default) on a public dataset, with a README presenting the assumptions and the validation.",
+    "jobAd": {
+      "title": "Senior Actuary, provisioning, non-life and health insurance",
+      "employer": "Insurance company, hired through a recruitment firm",
+      "context": "Senior actuary post responsible for securing technical provisions in non-life and health insurance and improving provisioning methods and tools.",
+      "missions": [
+        "Assess technical provisions under local standards and Solvency II.",
+        "Monitor changes in the prudence margin.",
+        "Strengthen provisioning methods and tools.",
+        "Document assumptions and methods, and automate the year-end closing.",
+        "Track claims trends and flag unusual developments.",
+        "Work with the pricing, underwriting and claims teams, and challenge the technical assumptions of financial projections."
+      ],
+      "profile": [
+        "Actuarial training or an engineering school degree.",
+        "Solid statistics applied to non-life insurance.",
+        "Knowledge of provisioning and regulatory frameworks.",
+        "Advanced Excel and programming in VBA, R, Python or SAS.",
+        "Rigour, autonomy, analytical mind and communication skills."
+      ],
+      "conditions": [
+        "Permanent contract in Bois-Colombes, near Paris.",
+        "Remote work up to two and a half days a week, subject to agreement.",
+        "Salary advertised at €65,000 to €85,000 gross per year, fixed part plus variable pay (Actuaire provisionnement IARD/Santé ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

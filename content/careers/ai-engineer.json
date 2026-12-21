@@ -1,0 +1,232 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ai-engineer",
+  "slug": "ingenieur-ia",
+  "updated": "2026-12-21",
+  "titles": [
+    "Ingénieur IA",
+    "Ingénieur en intelligence artificielle",
+    "AI engineer",
+    "Junior AI engineer",
+    "Ingénieur IA et data"
+  ],
+  "search": "ingénieur IA",
+  "research": false,
+  "related": [
+    "machine-learning-engineer",
+    "generative-ai-llm-engineer",
+    "mlops-engineer"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Ingénieur en intelligence artificielle",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/ingenieur-en-intelligence-artificielle"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre AI Engineer, cabinet de conseil en IA agentique Polynom, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/polynom/jobs/ai-engineer_rueil-malmaison",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Ingénieur IA, entreprise de foodtech EAT THE TRUTH, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/the-mediterranean-food-lab/jobs/ai-engineer_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre AI Engineer junior, éditeur de places de marché en ligne Mirakl, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/mirakl/jobs/junior-ai-engineer_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur IA conçoit et met en production des systèmes d'intelligence artificielle : applications, modèles de langage, chaînes de données. Il est plus proche du logiciel que de la recherche : son travail doit tourner de façon fiable chez des utilisateurs réels.",
+    "week": [
+      "Développer des interfaces de programmation et des services qui exposent des modèles d'IA.",
+      "Construire des applications qui utilisent des modèles de langage ou des agents.",
+      "Mettre en place des chaînes de données, des tests et le déploiement automatisé.",
+      "Travailler avec des spécialistes du domaine pour traduire un besoin en solution technique.",
+      "Surveiller la performance et la sécurité des systèmes en production."
+    ],
+    "skills": [
+      {
+        "text": "Python solide, avec FastAPI, Git et tests automatisés",
+        "phd": true
+      },
+      {
+        "text": "Comprendre les modèles d'apprentissage automatique et de langage (PyTorch, évaluation, limites) pour les intégrer sans les surestimer",
+        "phd": true
+      },
+      {
+        "text": "Traduire un besoin d'expert (chimiste, biologiste, juriste) en spécification technique",
+        "phd": true
+      },
+      {
+        "text": "Développer des interfaces de programmation, des services et des connecteurs, avec SQL et une base comme PostgreSQL ou une base de graphes",
+        "phd": false
+      },
+      {
+        "text": "Conteneurs, déploiement automatisé et supervision : Docker, Kubernetes, GitHub Actions, Grafana",
+        "phd": false
+      },
+      {
+        "text": "Applications à base de modèles de langage et d'agents (LangChain, LangGraph)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Une licence en mathématiques ou en informatique, puis un master, un diplôme d'ingénieur, un mastère spécialisé ou un doctorat avec une spécialisation en IA, selon le CIDJ, qui indique un niveau bac plus cinq minimum avec expérience.",
+      "Après un doctorat en informatique, en mathématiques ou en physique avec du code sérieux : les annonces consultées demandent un diplôme d'ingénieur ou bac plus cinq en informatique et de trois à cinq ans d'expérience, sauf une annonce junior (jusqu'à deux ans).",
+      "Un premier poste en société de conseil ou de services numériques sert de passerelle : on y développe vite l'expérience de production demandée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur en intelligence artificielle débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Les trois annonces consultées ne publient pas de salaire, et deux d'entre elles visent des profils avec plusieurs années d'expérience."
+    },
+    "employers": [
+      "Cabinets de conseil et d'ingénierie en IA qui interviennent chez de grandes entreprises, comme Polynom, dont l'annonce a été consultée.",
+      "Éditeurs de logiciels en ligne, comme Mirakl (places de marché), et petites entreprises qui construisent leur propre plateforme d'IA, comme EAT THE TRUTH (foodtech), dont les annonces ont été consultées.",
+      "Sociétés de services numériques et sociétés informatiques, défense, production industrielle, sécurité et automatismes, selon le CIDJ."
+    ],
+    "edge": [
+      "Un projet public qui va de la donnée à une application utilisable : API FastAPI, tests, conteneur Docker, déploiement.",
+      "Des connaissances en modèles de langage et en agents (LangChain, LangGraph), citées dans l'annonce du cabinet de conseil.",
+      "Un domaine d'expertise que l'équipe ne possède pas : l'annonce de la foodtech demande de servir des scientifiques du goût et des cuisiniers, d'autres équipes auraient besoin de biologie, de chimie ou de médecine."
+    ],
+    "pitfalls": [
+      "Confondre ce poste avec un poste de recherche : on vous demande surtout du code qui tourne.",
+      "Négliger les compétences de développement logiciel (API, tests, intégration continue) au profit des seuls modèles.",
+      "Ignorer l'expérience demandée : deux annonces sur trois visent trois à cinq ans ou plus ; ciblez d'abord les postes juniors."
+    ],
+    "notForYou": [
+      "Vous préférez explorer des questions ouvertes plutôt que livrer des systèmes.",
+      "Vous n'aimez pas la maintenance, la supervision de modèles en production et le support aux utilisateurs métier."
+    ],
+    "thisWeek": "Construisez une petite application avec FastAPI qui appelle un modèle de langage ou un modèle de votre domaine sur un jeu de données ouvert, ajoutez des tests pytest, un Dockerfile et un README, et publiez-la sur GitHub.",
+    "jobAd": {
+      "title": "AI Engineer",
+      "employer": "Cabinet de conseil et d'ingénierie spécialisé dans l'IA, qui intervient chez de grandes entreprises",
+      "context": "L'équipe renforce ses effectifs pour accompagner son développement. Les projets portent sur des processus métier critiques, avec une dominante d'IA agentique, mais aussi des missions de données ou de développement sans composante d'IA.",
+      "missions": [
+        "Concevoir des architectures logicielles, de données et de plateformes d'IA, y compris des architectures de type lakehouse.",
+        "Développer des chaînes de données de bout en bout, avec gouvernance, qualité et contrôle d'accès.",
+        "Construire des applications à base de modèles de langage, d'agents et de systèmes multi-agents, avec supervision humaine.",
+        "Développer des services, des interfaces de programmation et des connecteurs entre les agents, les données et les outils métier.",
+        "Industrialiser et exploiter les solutions : tests, déploiement automatisé, conteneurs, observabilité."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou bac plus cinq en informatique, avec plus de trois ans d'expérience ; une annonce junior accepte jusqu'à deux ans.",
+        "Bonne maîtrise de Python et de SQL, solides connaissances en algorithmique, conception logicielle et bases de données, pratique de Git, des interfaces de programmation et des tests.",
+        "Expérience des systèmes agentiques et des enjeux de données modernes (LangGraph, LangChain, modèles d'OpenAI, d'Anthropic, de Mistral ou de Google, AWS, Azure ou GCP).",
+        "Disponibilité pour travailler chez les clients, y compris sur site.",
+        "Dans l'annonce junior : Python, SQL et pandas pour évaluer des contenus générés par des modèles de langage et construire des outils de contrôle qualité."
+      ],
+      "conditions": [
+        "CDI à Rueil-Malmaison ou à Paris.",
+        "Télétravail fréquent, un à deux jours par semaine selon l'employeur.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An AI engineer designs and puts artificial intelligence systems into production: applications, language models, data pipelines. The job is closer to software than to research: your work must run reliably for real users.",
+    "week": [
+      "Develop programming interfaces and services that expose AI models.",
+      "Build applications that use language models or agents.",
+      "Set up data pipelines, tests and automated deployment.",
+      "Work with domain specialists to turn a need into a technical solution.",
+      "Monitor the performance and security of systems in production."
+    ],
+    "skills": [
+      {
+        "text": "Solid Python, with FastAPI, Git and automated tests",
+        "phd": true
+      },
+      {
+        "text": "Understanding machine learning and language models (PyTorch, evaluation, limits) to integrate them without overrating them",
+        "phd": true
+      },
+      {
+        "text": "Translating an expert's need (chemist, biologist, lawyer) into a technical specification",
+        "phd": true
+      },
+      {
+        "text": "Developing programming interfaces, services and connectors, with SQL and a database such as PostgreSQL or a graph database",
+        "phd": false
+      },
+      {
+        "text": "Containers, automated deployment and monitoring: Docker, Kubernetes, GitHub Actions, Grafana",
+        "phd": false
+      },
+      {
+        "text": "Applications built on language models and agents (LangChain, LangGraph)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A bachelor's in mathematics or computing, then a master's, an engineering degree, a specialised master's or a doctorate with an AI specialisation, according to the CIDJ, which states a minimum five-year level with experience.",
+      "After a doctorate in computer science, mathematics or physics with serious code: the ads consulted ask for an engineering degree or a five-year degree in computing and three to five years of experience, except one junior ad (up to two years).",
+      "A first post at a consulting or digital services company is a bridge: you quickly build the production experience asked for."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level artificial intelligence engineer: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        }
+      ],
+      "note": "The three ads consulted do not publish a salary, and two of them target profiles with several years of experience."
+    },
+    "employers": [
+      "AI consulting and engineering firms working for large companies, such as Polynom, whose ad was consulted.",
+      "Online software publishers, such as Mirakl (marketplaces), and small companies building their own AI platform, such as EAT THE TRUTH (foodtech), whose ads were consulted.",
+      "Digital services and IT companies, defence, industrial production, security and automation, according to the CIDJ."
+    ],
+    "edge": [
+      "A public project that goes from data to a usable application: FastAPI API, tests, Docker container, deployment.",
+      "Knowledge of language models and agents (LangChain, LangGraph), named in the consulting firm's ad.",
+      "A domain of expertise the team does not have: the foodtech ad asks to serve flavour scientists and chefs, and other teams would need biology, chemistry or medicine."
+    ],
+    "pitfalls": [
+      "Confusing this post with a research post: you are mostly asked for code that runs.",
+      "Neglecting software development skills (APIs, tests, continuous integration) in favour of models alone.",
+      "Ignoring the experience asked for: two ads out of three target three to five years or more; aim for junior posts first."
+    ],
+    "notForYou": [
+      "You prefer to explore open questions rather than ship systems.",
+      "You do not like maintenance, monitoring models in production and support for business users."
+    ],
+    "thisWeek": "Build a small FastAPI application that calls a language model or a model from your field on an open dataset, add pytest tests, a Dockerfile and a README, and publish it on GitHub.",
+    "jobAd": {
+      "title": "AI Engineer",
+      "employer": "Consulting and engineering firm specialising in AI, working for large companies",
+      "context": "The team is growing to support its development. Projects deal with critical business processes, with a focus on agentic AI, but also data or development assignments without an AI component.",
+      "missions": [
+        "Design software, data and AI platform architectures, including lakehouse-type architectures.",
+        "Develop end-to-end data pipelines, with governance, quality and access control.",
+        "Build applications based on language models, agents and multi-agent systems, with human oversight.",
+        "Develop services, programming interfaces and connectors between agents, data and business tools.",
+        "Industrialise and run the solutions: tests, automated deployment, containers, observability."
+      ],
+      "profile": [
+        "An engineering degree or a five-year degree in computing, with more than three years of experience; one junior ad accepts up to two years.",
+        "Good command of Python and SQL, solid knowledge of algorithms, software design and databases, practice with Git, programming interfaces and testing.",
+        "Experience of agentic systems and modern data issues (LangGraph, LangChain, models from OpenAI, Anthropic, Mistral or Google, AWS, Azure or GCP).",
+        "Availability to work at client sites, including on site.",
+        "In the junior ad: Python, SQL and pandas to evaluate content generated by language models and build quality control tools."
+      ],
+      "conditions": [
+        "Permanent contract in Rueil-Malmaison or Paris.",
+        "Frequent remote work, one to two days a week depending on the employer.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "data-scientist",
+  "slug": "data-scientist",
+  "updated": "2026-12-21",
+  "titles": [
+    "Data scientist",
+    "Data scientist santé",
+    "Senior data scientist",
+    "Analyste des données de santé",
+    "Health data scientist"
+  ],
+  "search": "data scientist",
+  "research": false,
+  "related": [
+    "data-analyst",
+    "machine-learning-engineer",
+    "biostatistician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Data analyst / Data scientist",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/data-analyst-data-scientist"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Data Scientist, éditeur de dispositifs numériques de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/adscientiam/jobs/data-scientist-h-f_paris_AS_VkkOV4p",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Data Scientist NLP, éditeur de logiciels de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/doctolib/jobs/senior-data-scientist-nlp-x-f-m-ai-teams_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Data Analyst senior, logiciel de suivi à distance en oncologie, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/data-scientist-h-f_paris_CUREE_5wZY14O",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le data scientist transforme des données en décisions : il explore, modélise et prédit, puis explique ses résultats à ceux qui doivent agir. En santé, il travaille sur des données de patients, de capteurs, de texte médical ou de parcours de soins, avec des contraintes de confidentialité fortes.",
+    "week": [
+      "Explorer et nettoyer des données de santé (signaux de capteurs, texte médical, parcours de soins) avec les équipes produit, médicales ou métier.",
+      "Construire, tester et comparer des modèles statistiques ou d'apprentissage automatique en Python.",
+      "Mettre un modèle ou une analyse à disposition de l'équipe produit ou des partenaires hospitaliers.",
+      "Livrer des indicateurs et des tableaux de bord à des interlocuteurs non techniques.",
+      "Présenter les résultats et en discuter les limites."
+    ],
+    "skills": [
+      {
+        "text": "Python et SQL, avec les bibliothèques d'analyse et de modélisation",
+        "phd": true
+      },
+      {
+        "text": "Statistiques et validation rigoureuse des résultats",
+        "phd": true
+      },
+      {
+        "text": "Signaux de capteurs (vidéo, audio, mouvement) ou texte médical (traitement du langage, transformeurs), selon le poste",
+        "phd": false
+      },
+      {
+        "text": "Traduire une question médicale ou produit en problème mathématique",
+        "phd": true
+      },
+      {
+        "text": "Présenter des résultats et leurs limites à des médecins et à des équipes produit",
+        "phd": true
+      },
+      {
+        "text": "Déploiement de modèles en production : MLOps, cloud, infrastructure comme code",
+        "phd": false
+      },
+      {
+        "text": "Données de santé et cadre réglementaire : confidentialité, règles applicables à l'IA et aux données de santé",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le CIDJ indique en principe un bac plus quatre ou plus cinq en informatique, management, statistiques ou marketing et ne cite pas le doctorat ; dans les annonces de santé, une thèse compte comme expérience.",
+      "Après une thèse en santé, en biologie ou en épidémiologie avec de l'analyse de données : visez les entreprises de santé numérique et les éditeurs de logiciels médicaux, dont une annonce demande de bac plus cinq à bac plus huit.",
+      "Les annonces consultées demandent de trois à plus de sept ans d'expérience : visez d'abord un poste junior, un poste d'analyste ou une thèse CIFRE comme passerelle."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Data analyst ou data scientist débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille « big data » (dont data scientist, data analyst, data engineer, architecte Big Data et chercheur en informatique et mathématiques) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Éditeurs de logiciels et de dispositifs numériques de santé, comme Doctolib, Cureety ou Ad Scientiam, d'après leurs annonces.",
+      "Industrie, grandes entreprises, commerce, finance et organisations médicales, selon le CIDJ.",
+      "Laboratoires pharmaceutiques et biotech qui ont des équipes de données."
+    ],
+    "edge": [
+      "Un projet de modélisation de bout en bout sur des données réelles, du nettoyage à la mise à disposition.",
+      "Savoir expliquer un résultat et ses limites à un médecin ou à un chef de produit.",
+      "Une expertise de domaine en santé : peu de candidats connaissent à la fois les données médicales et la modélisation."
+    ],
+    "pitfalls": [
+      "Se présenter avec des algorithmes plutôt qu'avec des problèmes résolus.",
+      "Négliger le déploiement : l'annonce senior d'un éditeur de logiciels demande d'amener un modèle jusqu'à la production.",
+      "Ignorer que des postes titrés « data scientist » parlent surtout d'analyse, d'indicateurs et d'entrepôt de données : lisez le contenu des missions."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas écrire du code Python et des requêtes SQL tous les jours.",
+      "Vous préférez approfondir une seule question pendant des années plutôt que d'enchaîner des projets pour des équipes produit."
+    ],
+    "thisWeek": "Choisissez une analyse de votre thèse, nettoyez-la, ajoutez un README qui explique le problème, la méthode et le résultat, et publiez le dépôt sur GitHub.",
+    "jobAd": {
+      "title": "Data Scientist, santé numérique",
+      "employer": "Éditeur de logiciel ou de dispositif numérique de santé",
+      "context": "L'équipe de données développe des algorithmes et des fonctionnalités d'intelligence artificielle (biomarqueurs numériques, traitement de texte médical, suivi à distance) pour des produits utilisés par des soignants et des patients. Le poste travaille avec les équipes produit et médicales et, selon l'annonce, avec des partenaires hospitaliers.",
+      "missions": [
+        "Identifier et valider des biomarqueurs numériques à partir de signaux de capteurs (vidéo, audio, mouvement), ou construire des modèles de traitement du texte médical.",
+        "Concevoir, tester et documenter des bibliothèques d'analyse en Python.",
+        "Construire et déployer des modèles d'apprentissage automatique, du prototype à la production.",
+        "Livrer des indicateurs et des analyses aux équipes produit et métier.",
+        "Préparer des cohortes et des jeux de données pour des partenaires hospitaliers et des études cliniques.",
+        "Accompagner d'autres data scientists et présenter les travaux en interne et aux partenaires."
+      ],
+      "profile": [
+        "Un diplôme de bac plus cinq à bac plus huit (master, école d'ingénieur ou doctorat) en mathématiques appliquées, informatique, statistique ou physique.",
+        "De trois à cinq ans d'expérience en science des données, thèse comprise dans une annonce ; sept ans ou plus d'apprentissage automatique pour le poste senior de traitement du texte.",
+        "Python et SQL solides ; outils de visualisation.",
+        "Capacité à parler à des interlocuteurs techniques comme non techniques, médecins compris.",
+        "Anglais courant ; expérience de la santé ou d'un environnement réglementé appréciée."
+      ],
+      "conditions": [
+        "CDI à temps plein, à Paris.",
+        "Télétravail fréquent dans deux annonces ; organisation hybride avec trois jours au bureau dans l'autre.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A data scientist turns data into decisions: exploring, modelling and predicting, then explaining the results to those who must act. In health, you work with patient data, sensors, medical text or care pathways, under strict confidentiality constraints.",
+    "week": [
+      "Explore and clean health data (sensor signals, medical text, care pathways) with product, medical or business teams.",
+      "Build, test and compare statistical or machine-learning models in Python.",
+      "Make a model or an analysis available to the product team or to hospital partners.",
+      "Deliver indicators and dashboards to non-technical stakeholders.",
+      "Present the results and discuss their limits."
+    ],
+    "skills": [
+      {
+        "text": "Python and SQL, with analysis and modelling libraries",
+        "phd": true
+      },
+      {
+        "text": "Statistics and rigorous validation of results",
+        "phd": true
+      },
+      {
+        "text": "Sensor signals (video, audio, movement) or medical text (language processing, transformers), depending on the post",
+        "phd": false
+      },
+      {
+        "text": "Turning a medical or product question into a mathematical problem",
+        "phd": true
+      },
+      {
+        "text": "Presenting results and their limits to physicians and product teams",
+        "phd": true
+      },
+      {
+        "text": "Deploying models to production: MLOps, cloud, infrastructure as code",
+        "phd": false
+      },
+      {
+        "text": "Health data and regulatory framework: confidentiality, rules applying to AI and health data",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The CIDJ states in principle a four or five-year degree in computing, management, statistics or marketing and does not mention the doctorate; in health ads, a thesis counts as experience.",
+      "After a PhD in health, biology or epidemiology with data analysis: target digital health companies and medical software publishers, one of whose ads asks for bac plus five to bac plus eight.",
+      "The ads consulted ask for three to more than seven years of experience: aim first for a junior post, an analyst post or a CIFRE PhD as a bridge."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level data analyst or data scientist: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        },
+        {
+          "text": "The \"Big Data\" family (including data scientist, data analyst, data engineer, Big Data architect and computer science and mathematics researcher) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Health software and digital device publishers, such as Doctolib, Cureety or Ad Scientiam, according to their ads.",
+      "Industry, large companies, retail, finance and medical organisations, according to the CIDJ.",
+      "Pharmaceutical and biotech companies with data teams."
+    ],
+    "edge": [
+      "An end-to-end modelling project on real data, from cleaning to making it available.",
+      "Being able to explain a result and its limits to a physician or a product manager.",
+      "Domain expertise in health: few candidates know both medical data and modelling."
+    ],
+    "pitfalls": [
+      "Presenting yourself with algorithms rather than solved problems.",
+      "Neglecting deployment: the senior ad from a software publisher asks to take a model all the way to production.",
+      "Overlooking that posts titled \"data scientist\" are mostly about analysis, indicators and a data warehouse: read the content of the missions."
+    ],
+    "notForYou": [
+      "You do not like writing Python code and SQL queries every day.",
+      "You prefer to dig into a single question for years rather than moving through projects for product teams."
+    ],
+    "thisWeek": "Choose one analysis from your PhD, clean it up, add a README explaining the problem, the method and the result, and publish the repository on GitHub.",
+    "jobAd": {
+      "title": "Data Scientist, digital health",
+      "employer": "Health software or digital device publisher",
+      "context": "The data team develops algorithms and artificial intelligence features (digital biomarkers, medical text processing, remote monitoring) for products used by caregivers and patients. The post works with the product and medical teams and, depending on the ad, with hospital partners.",
+      "missions": [
+        "Identify and validate digital biomarkers from sensor signals (video, audio, movement), or build medical text processing models.",
+        "Design, test and document analysis libraries in Python.",
+        "Build and deploy machine-learning models, from prototype to production.",
+        "Deliver indicators and analyses to the product and business teams.",
+        "Prepare cohorts and datasets for hospital partners and clinical studies.",
+        "Mentor other data scientists and present the work internally and to partners."
+      ],
+      "profile": [
+        "A bac plus five to bac plus eight degree (master's, engineering degree or doctorate) in applied mathematics, computing, statistics or physics.",
+        "Three to five years of experience in data science, a thesis included in one ad; seven years or more of machine learning for the senior text-processing post.",
+        "Solid Python and SQL; visualisation tools.",
+        "Ability to speak to technical and non-technical stakeholders, physicians included.",
+        "Fluent English; experience in health or in a regulated environment appreciated."
+      ],
+      "conditions": [
+        "Permanent full-time contract in Paris.",
+        "Frequent remote work in two ads; hybrid organisation with three days in the office in the other.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

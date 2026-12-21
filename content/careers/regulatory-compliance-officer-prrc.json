@@ -1,0 +1,210 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "regulatory-compliance-officer-prrc",
+  "slug": "personne-chargee-conformite-reglementaire",
+  "updated": "2026-12-21",
+  "titles": [
+    "Personne chargée de veiller au respect de la réglementation",
+    "PRRC dispositifs médicaux",
+    "Responsable conformité réglementaire dispositifs médicaux",
+    "Directeur affaires réglementaires dispositifs médicaux",
+    "Person responsible for regulatory compliance"
+  ],
+  "search": "PRRC conformité réglementaire",
+  "research": false,
+  "related": [
+    "regulatory-affairs-specialist",
+    "qara-engineer",
+    "quality-systems-manager"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Regulatory Affairs Director EMEA LATAM, cabinet de recrutement spécialisé en sciences de la vie (client non nommé), Snitem (offre retirée, mise à jour en août 2024)",
+      "url": "https://snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/regulatory-affairs-director-emea-latam-f-h",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Manager Affaires Réglementaires et Assurance Qualité, start-up lyonnaise de logiciels médicaux d'imagerie par IA (via un cabinet de recrutement), Snitem (offre retirée)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/manager-affaires-reglementaires-et-assurance-qualite-f-h/",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche France Compétences RS7142, certification « Veiller au respect de la réglementation dans le dispositif médical (PCV2R / PRRC) », certificateur IFIS (pas une annonce)",
+      "url": "https://www.francecompetences.fr/recherche/rs/7142",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "La personne chargée de veiller au respect de la réglementation, appelée PRRC, est une fonction que le règlement européen sur les dispositifs médicaux impose aux fabricants (et le règlement sur les diagnostics in vitro pour ces produits). Elle s'assure que la conformité des produits est contrôlée avant leur mise sur le marché, que la documentation technique et la déclaration de conformité sont à jour, et que la surveillance après commercialisation et la vigilance sont assurées. C'est une responsabilité attachée à un poste de direction réglementaire ou qualité, jamais un premier emploi.",
+    "week": [
+      "Vérifier, avant la libération d'un lot ou d'un produit, que sa conformité a bien été contrôlée dans le cadre du système de management de la qualité.",
+      "Contrôler que la documentation technique et la déclaration UE de conformité sont établies et tenues à jour.",
+      "Suivre le plan de surveillance après commercialisation et les obligations de déclaration de vigilance aux autorités.",
+      "Pour un produit en investigation clinique, établir l'attestation que le règlement exige.",
+      "Échanger avec l'autorité compétente et l'organisme notifié lors d'un audit ou d'une enquête.",
+      "Alerter la direction par écrit sur un risque de non-conformité."
+    ],
+    "skills": [
+      {
+        "text": "Lecture rigoureuse du règlement européen et des normes qui s'y rattachent",
+        "phd": true
+      },
+      {
+        "text": "Esprit critique sur des données techniques et cliniques",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de documents de conformité précis",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des exigences de la documentation technique et de la déclaration de conformité",
+        "phd": false
+      },
+      {
+        "text": "Vigilance et surveillance après commercialisation",
+        "phd": false
+      },
+      {
+        "text": "Autorité et capacité à dire non à sa direction quand la conformité est en jeu",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La certification France Compétences consacrée à cette fonction demande un diplôme en droit, médecine, pharmacie, ingénierie ou autre discipline scientifique pertinente, et au moins un an d'expérience en affaires réglementaires ou en système qualité de dispositifs médicaux.",
+      "Une autre voie, selon la même source, est de justifier de quatre ans d'expérience en affaires réglementaires ou en système qualité de dispositifs médicaux.",
+      "L'offre de directeur des affaires réglementaires (cabinet de recrutement HTI, offre retirée) présente la fonction comme un rôle de PRRC principal pour deux zones, avec huit à dix ans d'expérience dont au moins cinq en management, ce qui rappelle que le poste arrive en milieu de carrière ; elle précise qu'un master ou un doctorat est apprécié."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'une personne chargée de veiller au respect de la réglementation (la fonction est souvent confiée à un cadre dont l'intitulé est autre). Les fourchettes des annonces lues figurent dans la fiche de poste type, mais une annonce n'est pas une statistique."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux de toute taille, y compris les start-up de logiciels médicaux, où la fonction est souvent cumulée avec la direction réglementaire ou qualité.",
+      "Groupes de dispositifs médicaux avec une direction réglementaire par zone géographique, comme dans l'offre EMEA et LATAM."
+    ],
+    "edge": [
+      "Une expérience d'au moins un an en affaires réglementaires ou en qualité de dispositifs médicaux, qui ouvre la certification.",
+      "Une formation spécifique au rôle, comme la certification France Compétences citée plus haut.",
+      "Une double compétence réglementaire et qualité : la certification France Compétences couvre le système qualité, le dossier technique, la surveillance après commercialisation et la matériovigilance."
+    ],
+    "pitfalls": [
+      "Chercher cette fonction comme un poste en soi : les offres la rattachent à un titre de responsable ou de directeur, et passent souvent par des cabinets de recrutement qui ne nomment pas l'entreprise.",
+      "Sous-estimer la responsabilité personnelle qu'implique la signature de la conformité."
+    ],
+    "notForYou": [
+      "Vous voulez rester loin des arbitrages entre qualité, délais et obligations légales.",
+      "Vous ne voulez pas endosser une responsabilité qui engage votre nom."
+    ],
+    "thisWeek": "Lisez la fiche France Compétences sur la certification PRRC et notez les prérequis un par un, puis dites en une phrase lequel vous manque.",
+    "jobAd": {
+      "title": "Directeur(trice) des affaires réglementaires, PRRC principal (dispositifs médicaux)",
+      "employer": "Entreprise de dispositifs médicaux (client non nommé d'un cabinet de recrutement), Île-de-France",
+      "context": "Le poste dirige l'équipe des enregistrements réglementaires pour l'ensemble des dispositifs médicaux de l'entreprise sur deux zones, et porte la fonction de PRRC principal.",
+      "missions": [
+        "Diriger l'équipe des enregistrements réglementaires pour tous les dispositifs médicaux.",
+        "Piloter la stratégie réglementaire de l'entreprise.",
+        "Préparer ou superviser les dossiers de mise sur le marché internationaux.",
+        "Endosser le rôle de PRRC principal pour les régions EMEA et LATAM.",
+        "Former les équipes aux réglementations et aux politiques internes."
+      ],
+      "profile": [
+        "Un diplôme en sciences de la vie ; un master ou un doctorat est apprécié.",
+        "Huit à dix ans d'expérience en affaires réglementaires de dispositifs médicaux, dont au moins cinq ans en management.",
+        "Bonne connaissance des exigences réglementaires des zones EMEA et LATAM.",
+        "Expérience avérée de conduite de projets."
+      ],
+      "conditions": [
+        "CDI en Île-de-France.",
+        "Salaire annoncé supérieur à 70 000 € brut annuels (offre Regulatory Affairs Director EMEA LATAM, Snitem, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The person responsible for regulatory compliance, known as the PRRC, is a function that the European medical device regulation imposes on manufacturers (and the in vitro diagnostic regulation for those products). They make sure that product conformity is checked before release, that the technical documentation and the declaration of conformity are up to date, and that post-market surveillance and vigilance are carried out. It is a responsibility attached to a regulatory or quality management post, never a first job.",
+    "week": [
+      "Check, before a batch or product is released, that its conformity has been verified within the quality management system.",
+      "Check that the technical documentation and the EU declaration of conformity are drawn up and kept up to date.",
+      "Follow the post-market surveillance plan and the vigilance reporting obligations to the authorities.",
+      "For a product under clinical investigation, draw up the statement the regulation requires.",
+      "Deal with the competent authority and the notified body during an audit or an inquiry.",
+      "Alert management in writing about a non-compliance risk."
+    ],
+    "skills": [
+      {
+        "text": "Rigorous reading of the European regulation and its standards",
+        "phd": true
+      },
+      {
+        "text": "Critical thinking about technical and clinical data",
+        "phd": true
+      },
+      {
+        "text": "Writing precise compliance documents",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of technical documentation and declaration of conformity requirements",
+        "phd": false
+      },
+      {
+        "text": "Vigilance and post-market surveillance",
+        "phd": false
+      },
+      {
+        "text": "Authority, and the ability to say no to management when compliance is at stake",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The France Compétences certification devoted to this function asks for a degree in law, medicine, pharmacy, engineering or another relevant science, and at least one year of experience in regulatory affairs or in the quality system of medical devices.",
+      "Another route, according to the same source, is four years of experience in regulatory affairs or the quality system of medical devices.",
+      "The regulatory affairs director ad (recruitment firm HTI, withdrawn ad) presents the function as a primary PRRC role for two regions, with eight to ten years of experience including at least five in management, a reminder that the post comes mid-career; it states that a master's or a doctorate is appreciated."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of a person responsible for regulatory compliance (the function is often held by a manager with another title). The ranges quoted in the ads read appear in the typical job ad, but an ad is not a statistic."
+    },
+    "employers": [
+      "Medical device manufacturers of any size, including medical software start-ups, where the function is often combined with regulatory or quality management.",
+      "Medical device groups with a regulatory department per geographic zone, as in the EMEA and LATAM ad."
+    ],
+    "edge": [
+      "At least one year of experience in regulatory affairs or quality for medical devices, which opens the certification.",
+      "Specific training for the role, such as the France Compétences certification cited above.",
+      "A dual regulatory and quality skill set: the France Compétences certification covers the quality system, the technical file, post-market surveillance and materiovigilance."
+    ],
+    "pitfalls": [
+      "Searching for this function as a post in itself: the ads attach it to a manager or director title, and often go through recruitment firms that do not name the company.",
+      "Underestimating the personal responsibility that signing off compliance involves."
+    ],
+    "notForYou": [
+      "You want to stay away from trade-offs between quality, deadlines and legal obligations.",
+      "You do not want to take on a responsibility that carries your name."
+    ],
+    "thisWeek": "Read the France Compétences sheet on the PRRC certification and note the prerequisites one by one, then say in one sentence which one you lack.",
+    "jobAd": {
+      "title": "Regulatory Affairs Director, primary PRRC (medical devices)",
+      "employer": "Medical device company (unnamed client of a recruitment firm), Île-de-France",
+      "context": "The post leads the regulatory registration team for all the company's medical devices across two regions, and holds the primary PRRC function.",
+      "missions": [
+        "Lead the regulatory registration team for all medical devices.",
+        "Drive the company's regulatory strategy.",
+        "Prepare or oversee international marketing dossiers.",
+        "Take on the role of primary PRRC for the EMEA and LATAM regions.",
+        "Train the teams on regulations and internal policies."
+      ],
+      "profile": [
+        "A life sciences degree; a master's or a doctorate is appreciated.",
+        "Eight to ten years of experience in regulatory affairs for medical devices, including at least five years in management.",
+        "Good knowledge of the regulatory requirements of the EMEA and LATAM regions.",
+        "Proven project leadership experience."
+      ],
+      "conditions": [
+        "Permanent contract in the Paris region.",
+        "Salary advertised above €70,000 gross per year (Regulatory Affairs Director EMEA LATAM ad, Snitem, consulted December 2026)."
+      ]
+    }
+  }
+}

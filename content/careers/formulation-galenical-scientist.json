@@ -1,0 +1,222 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "formulation-galenical-scientist",
+  "slug": "charge-d-etudes-galeniques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chargé d'études galéniques",
+    "Chargé de développement galénique",
+    "Formulation Scientist",
+    "Scientist formulation et développement pharmaceutique",
+    "Responsable formulation"
+  ],
+  "search": "développement galénique",
+  "research": false,
+  "related": [
+    "formulation-engineer",
+    "analytical-development-scientist",
+    "formulation-technician"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Senior Scientist in Early Formulation and Drug Profiling, groupe pharmaceutique, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83741473.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Scientist Formulation and Combination Products, développeur de systèmes d'administration de médicaments, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85367860.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Formulation, cabinet de recrutement pour un service de formulation, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86280695.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études galéniques conçoit la forme pharmaceutique d'un médicament, comprimé, solution ou système d'administration, en choisissant le procédé et les excipients qui assurent solubilité, dissolution et stabilité. Les offres consultées sont des postes confirmés, qui demandent huit à dix ans d'expérience en formulation : on n'y entre pas directement à la sortie de la thèse.",
+    "week": [
+      "Concevoir des formulations (systèmes lipidiques, dispersions solides, nanosuspensions) pour des molécules peu solubles ou peu perméables.",
+      "Évaluer l'aptitude au développement d'une nouvelle molécule à partir de sa solubilité, de sa dissolution et de son absorption.",
+      "Mesurer et interpréter la diffraction des rayons X, la calorimétrie différentielle, la granulométrie laser et la dissolution.",
+      "Rédiger les rapports techniques et les présenter aux équipes de chimie médicinale, de pharmacocinétique, de sécurité préclinique et de CMC (chimie, fabrication et contrôles).",
+      "Encadrer des techniciens et des juniors, et anticiper les difficultés de montée en échelle avec la production."
+    ],
+    "skills": [
+      {
+        "text": "Formulation de molécules peu solubles ou peu perméables, classes II, III et IV du système de classification biopharmaceutique",
+        "phd": true
+      },
+      {
+        "text": "Caractérisation physico-chimique : diffraction des rayons X, calorimétrie différentielle, granulométrie laser, microdissolution",
+        "phd": true
+      },
+      {
+        "text": "Plans d'expériences et analyse statistique des essais",
+        "phd": true
+      },
+      {
+        "text": "Modélisation pharmacocinétique à base physiologique (PBPK) et outils de prédiction par intelligence artificielle de la solubilité et de la dissolution",
+        "phd": false
+      },
+      {
+        "text": "Conception d'études précliniques et connaissance du processus de découverte de médicaments",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques de fabrication et traçabilité des essais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un doctorat en technologie pharmaceutique, en formulation ou en chimie : l'offre d'un groupe pharmaceutique le demande, avec huit à dix ans d'expérience en formulation et en administration ciblée de médicaments.",
+      "Avec un master, un diplôme d'ingénieur ou un doctorat en sciences pharmaceutiques, en chimie, en génie chimique ou biomédical, et dix ans de développement de produit médicamenteux : c'est le profil de l'offre d'un développeur de systèmes d'administration de médicaments.",
+      "Par un poste de technicien en formulation galénique, qui demande bac plus deux ou bac plus trois et deux ans d'expérience dans l'offre consultée, et qui fait préparer des essais sur formes sèches, liquides et pâteuses.",
+      "Après une thèse CIFRE dans un service de développement pharmaceutique, qui donne une première expérience industrielle sans remplacer les années demandées pour les postes confirmés."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire pour ce métier. Les annonces consultées de scientifique en formulation ne publient pas de salaire."
+    },
+    "employers": [
+      "Groupes pharmaceutiques dont l'équipe de formulation précoce est rattachée à la pharmacocinétique, comme Servier à Gif-sur-Yvette.",
+      "Développeurs de systèmes d'administration de médicaments et de produits combinés médicament-dispositif, comme Nemera à Lyon.",
+      "Façonniers pharmaceutiques et sociétés de développement.",
+      "Cabinets de recrutement spécialisés, qui publient les postes de technicien galéniste pour le compte de laboratoires."
+    ],
+    "edge": [
+      "Une pratique de la formulation de molécules des classes II, III et IV du système de classification biopharmaceutique.",
+      "Une expérience de modalités autres que les petites molécules, comme les oligonucléotides, citée dans l'offre d'un groupe pharmaceutique.",
+      "Le français et l'anglais courants, avec un CV en anglais : l'offre d'un développeur de systèmes d'administration le demande."
+    ],
+    "pitfalls": [
+      "Viser un poste confirmé sans pratique industrielle : les offres consultées demandent huit à dix ans de formulation.",
+      "Présenter votre thèse sans nommer les techniques de caractérisation que vous maîtrisez : diffraction des rayons X, calorimétrie, granulométrie laser, dissolution.",
+      "Oublier le cadre des bonnes pratiques de fabrication, que l'offre de technicien associe à tous les essais de formulation."
+    ],
+    "notForYou": [
+      "Vous voulez travailler sur la molécule seule : ce métier consiste à la rendre soluble, absorbable et stable dans une forme fabricable.",
+      "Rédiger des rapports techniques et présenter vos résultats à des équipes de chimie médicinale, de pharmacocinétique et de sécurité préclinique ne vous attire pas."
+    ],
+    "thisWeek": "Prenez l'offre « Senior Scientist in Early Formulation and Drug Profiling » de Servier sur Hellowork et notez, en face de chaque technique citée (diffraction des rayons X, calorimétrie différentielle, granulométrie laser, microdissolution), le travail de thèse où vous l'avez utilisée ou la technique qu'il vous reste à apprendre.",
+    "jobAd": {
+      "title": "Scientifique en formulation et développement galénique, formes orales et produits combinés",
+      "employer": "Groupe pharmaceutique, institut de recherche en Essonne, ou développeur de systèmes d'administration de médicaments à Lyon",
+      "context": "L'une des offres rattache le poste à l'équipe de formulation précoce et de profilage des médicaments, au sein de la pharmacocinétique d'un institut de recherche. L'autre porte sur les produits combinés médicament-dispositif, vus comme des systèmes intégrés avec leur conditionnement primaire.",
+      "missions": [
+        "Concevoir et superviser des formulations, comme des systèmes lipidiques, des dispersions solides ou des nanosuspensions, pour améliorer la biodisponibilité orale et la stabilité de molécules peu solubles ou peu perméables.",
+        "Évaluer l'aptitude au développement de nouvelles molécules en analysant l'effet de leurs propriétés physico-chimiques sur la solubilité, la dissolution et l'absorption.",
+        "Identifier et mettre en œuvre des technologies d'administration ciblée, y compris pour franchir la barrière hémato-encéphalique, et des outils in vitro de perméabilité et de dissolution.",
+        "Évaluer des produits combinés médicament-dispositif : formulation, dispositif, conditionnement primaire, fabrication et dose délivrée.",
+        "Servir de référent technique auprès des équipes projet (chimie médicinale, pharmacocinétique, sécurité préclinique, CMC) et rédiger les rapports techniques.",
+        "Encadrer des scientifiques juniors et des techniciens, et anticiper les difficultés d'industrialisation et de montée en échelle."
+      ],
+      "profile": [
+        "Un doctorat en technologie pharmaceutique, en formulation ou en chimie dans l'offre du groupe pharmaceutique ; un master, un diplôme d'ingénieur ou un doctorat en sciences pharmaceutiques, en chimie, en génie chimique ou biomédical dans l'autre.",
+        "Huit à dix ans d'expérience en formulation et en administration ciblée de médicaments dans la première offre, dix ans de développement de produit médicamenteux dans la seconde.",
+        "Une caractérisation physico-chimique approfondie : diffraction des rayons X, calorimétrie différentielle, granulométrie laser, microdissolution.",
+        "La connaissance des molécules des classes II, III et IV du système de classification biopharmaceutique, d'une modalité comme les oligonucléotides, de la modélisation PBPK et des outils de prédiction par intelligence artificielle.",
+        "Le français et l'anglais courants, avec un CV en anglais dans l'offre lyonnaise."
+      ],
+      "conditions": [
+        "CDI dans les deux offres, à Gif-sur-Yvette ou à Lyon.",
+        "Télétravail possible jusqu'à deux jours par semaine et déplacements ponctuels dans l'offre lyonnaise.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A formulation (galenical) scientist designs the pharmaceutical form of a medicine, whether a tablet, a solution or a delivery system, by choosing the process and excipients that ensure solubility, dissolution and stability. The ads consulted are for experienced posts that ask for eight to ten years of formulation experience: you do not enter them straight out of a PhD.",
+    "week": [
+      "Design formulations (lipid systems, solid dispersions, nanosuspensions) for poorly soluble or poorly permeable molecules.",
+      "Assess the developability of a new molecule from its solubility, dissolution and absorption.",
+      "Measure and interpret X-ray diffraction, differential scanning calorimetry, laser particle sizing and dissolution.",
+      "Write technical reports and present them to medicinal chemistry, pharmacokinetics, nonclinical safety and CMC (chemistry, manufacturing and controls) teams.",
+      "Supervise technicians and juniors, and anticipate scale-up difficulties with production."
+    ],
+    "skills": [
+      {
+        "text": "Formulation of poorly soluble or poorly permeable molecules, classes II, III and IV of the Biopharmaceutics Classification System",
+        "phd": true
+      },
+      {
+        "text": "Physicochemical characterisation: X-ray diffraction, differential scanning calorimetry, laser particle sizing, microdissolution",
+        "phd": true
+      },
+      {
+        "text": "Experimental design and statistical analysis of trials",
+        "phd": true
+      },
+      {
+        "text": "Physiologically based pharmacokinetic (PBPK) modelling and artificial intelligence tools to predict solubility and dissolution",
+        "phd": false
+      },
+      {
+        "text": "Design of preclinical studies and knowledge of the drug discovery process",
+        "phd": false
+      },
+      {
+        "text": "Good manufacturing practice and traceability of trials",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a PhD in pharmaceutical technology, formulation or chemistry: a pharmaceutical group's ad asks for it, with eight to ten years of experience in formulation and targeted drug delivery.",
+      "With a master's, an engineering degree or a PhD in pharmaceutical sciences, chemistry, chemical or biomedical engineering, and ten years of drug product development: this is the profile of a drug delivery system developer's ad.",
+      "Through a formulation technician post, which asks for a two-year or three-year degree and two years of experience in the ad consulted, and has you prepare trials on dry, liquid and paste forms.",
+      "After a CIFRE PhD in a pharmaceutical development department, which gives a first industry experience without replacing the years asked for in experienced posts."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a salary for this career. The formulation scientist ads consulted do not state a salary."
+    },
+    "employers": [
+      "Pharmaceutical groups whose early formulation team sits within pharmacokinetics, such as Servier in Gif-sur-Yvette.",
+      "Developers of drug delivery systems and drug-device combination products, such as Nemera in Lyon.",
+      "Pharmaceutical contract manufacturers and development companies.",
+      "Specialised recruitment firms, which post galenical technician roles on behalf of laboratories."
+    ],
+    "edge": [
+      "Practice in formulating molecules of classes II, III and IV of the Biopharmaceutics Classification System.",
+      "Experience with modalities other than small molecules, such as oligonucleotides, cited in a pharmaceutical group's ad.",
+      "Fluent French and English, with a CV in English: a drug delivery system developer's ad asks for it."
+    ],
+    "pitfalls": [
+      "Aiming at an experienced post with no industrial practice: the ads consulted ask for eight to ten years of formulation.",
+      "Presenting your thesis without naming the characterisation techniques you master: X-ray diffraction, calorimetry, laser particle sizing, dissolution.",
+      "Forgetting the good manufacturing practice framework, which the technician ad attaches to every formulation trial."
+    ],
+    "notForYou": [
+      "You want to work on the molecule alone: this job is about making it soluble, absorbable and stable in a manufacturable form.",
+      "Writing technical reports and presenting your results to medicinal chemistry, pharmacokinetics and nonclinical safety teams does not appeal to you."
+    ],
+    "thisWeek": "Take Servier's \"Senior Scientist in Early Formulation and Drug Profiling\" ad on Hellowork and, next to each technique it names (X-ray diffraction, differential scanning calorimetry, laser particle sizing, microdissolution), note the thesis work where you used it or the technique you still have to learn.",
+    "jobAd": {
+      "title": "Formulation Scientist, oral forms and combination products",
+      "employer": "Pharmaceutical group, research institute in Essonne, or drug delivery system developer in Lyon",
+      "context": "One of the ads places the post in the early formulation and drug profiling team, within the pharmacokinetics department of a research institute. The other covers drug-device combination products, seen as integrated systems with their primary packaging.",
+      "missions": [
+        "Design and oversee formulations, such as lipid systems, solid dispersions or nanosuspensions, to improve oral bioavailability and stability of poorly soluble or poorly permeable molecules.",
+        "Assess the developability of new molecules by analysing how their physicochemical properties affect solubility, dissolution and absorption.",
+        "Identify and implement targeted delivery technologies, including crossing the blood-brain barrier, and in vitro permeability and dissolution tools.",
+        "Assess drug-device combination products: formulation, device, primary packaging, manufacturing and delivered dose.",
+        "Act as technical reference for project teams (medicinal chemistry, pharmacokinetics, nonclinical safety, CMC) and write the technical reports.",
+        "Mentor junior scientists and technicians, and anticipate industrialisation and scale-up difficulties."
+      ],
+      "profile": [
+        "A PhD in pharmaceutical technology, formulation or chemistry in the pharmaceutical group's ad; a master's, an engineering degree or a PhD in pharmaceutical sciences, chemistry, chemical or biomedical engineering in the other.",
+        "Eight to ten years of experience in formulation and targeted drug delivery in the first ad, ten years of drug product development in the second.",
+        "In-depth physicochemical characterisation: X-ray diffraction, differential scanning calorimetry, laser particle sizing, microdissolution.",
+        "Knowledge of molecules of classes II, III and IV of the Biopharmaceutics Classification System, of a modality such as oligonucleotides, of PBPK modelling and of artificial intelligence prediction tools.",
+        "Fluent French and English, with a CV in English in the Lyon ad."
+      ],
+      "conditions": [
+        "Permanent contract in both ads, in Gif-sur-Yvette or Lyon.",
+        "Remote work possible up to two days a week and occasional travel in the Lyon ad.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

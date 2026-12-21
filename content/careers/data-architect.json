@@ -1,0 +1,231 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "data-architect",
+  "slug": "architecte-donnees",
+  "updated": "2026-12-21",
+  "titles": [
+    "Architecte data",
+    "Architecte de la donnée",
+    "Architecte solution data",
+    "Architecte big data",
+    "Data architect"
+  ],
+  "search": "architecte data",
+  "research": false,
+  "related": [
+    "data-engineer",
+    "head-of-data",
+    "mlops-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Architecte Solution Data, grand groupe d'assurance, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/architecte-solution-data-hf/ref/jn-092026-7110208",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Architecte Data, cabinet de conseil Ippon Technologies, page recrutement Lever",
+      "url": "https://jobs.lever.co/ippon/d03aaf30-1b6c-4bae-bf8f-47248e7f0d61",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. C'est un poste d'expérience.",
+    "week": [
+      "Recueillir les besoins des équipes métier et les confronter aux possibilités techniques.",
+      "Concevoir ou faire évoluer l'architecture d'une plateforme de données.",
+      "Réaliser des études de faisabilité, de cadrage et de coûts.",
+      "Accompagner les équipes de développement pendant le déploiement.",
+      "Contribuer aux discussions de gouvernance des données et du cloud."
+    ],
+    "skills": [
+      {
+        "text": "Modélisation des données et architecture d'aide à la décision (entrepôt, lac de données)",
+        "phd": true
+      },
+      {
+        "text": "Rédiger et défendre un dossier d'architecture : coûts, risques, alternatives écartées",
+        "phd": true
+      },
+      {
+        "text": "Présenter une solution à des responsables métier, à des développeurs et à des chefs de projet",
+        "phd": true
+      },
+      {
+        "text": "Plateformes de données dans le cloud (AWS, Snowflake, Databricks) et outils de traitement (Kafka, Spark, Scala)",
+        "phd": false
+      },
+      {
+        "text": "Gouvernance des données et gouvernance du cloud, cohérence avec l'architecture du système d'information",
+        "phd": false
+      },
+      {
+        "text": "Avant-vente : démonstrations, preuves de concept, chiffrage, partenariats avec des éditeurs de technologies",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'annonce du groupe d'assurance demande une expérience significative en architecture de données, d'aide à la décision ou de big data : aucune source consultée ne décrit une porte d'entrée directe depuis la thèse.",
+      "Partez d'un poste de data engineer ou de data scientist qui touche aux plateformes, puis montez en responsabilité d'architecture.",
+      "Les sociétés de conseil et de services numériques ont des équipes data qui recrutent des architectes ayant déjà mis en place une plateforme de données dans le cloud, comme l'annonce d'Ippon consultée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « big data » (qui inclut les architectes big data) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et sur toute une famille de métiers, pas sur des salaires d'embauche. Une annonce consultée indique un salaire, rapporté dans la fiche de poste type ; il concerne un poste confirmé."
+    },
+    "employers": [
+      "Assureurs et grandes entreprises en transformation numérique, comme le groupe d'assurance de l'annonce Michael Page consultée.",
+      "Cabinets de conseil et sociétés de services numériques, comme Ippon Technologies, dont l'annonce a été consultée.",
+      "Entreprises de tous secteurs qui construisent ou modernisent leur plateforme de données."
+    ],
+    "edge": [
+      "Une compréhension complète du cycle de vie de la donnée, de la source à la décision.",
+      "Savoir justifier un choix d'architecture par des coûts, des risques et des contraintes réelles.",
+      "Une expertise sectorielle, par exemple en santé : les données y obéissent à des règles précises, comme le RGPD pour les données de santé."
+    ],
+    "pitfalls": [
+      "Viser ce poste directement après la thèse : les annonces demandent une expérience significative.",
+      "Se concentrer sur les outils au détriment de la modélisation et de la gouvernance.",
+      "Sous-estimer la part de communication et de conviction dans le poste."
+    ],
+    "notForYou": [
+      "Vous voulez écrire du code tous les jours plutôt que concevoir, chiffrer et arbitrer.",
+      "Vous n'aimez pas expliquer et défendre des choix devant des équipes variées, ni préparer des démonstrations pour des clients."
+    ],
+    "thisWeek": "Dessinez l'architecture de données d'un projet de votre thèse avec draw.io ou Excalidraw : sources, stockage, transformations, accès. Ajoutez les compromis que vous avez faits (coût, volume, qualité), et gardez ce schéma pour un entretien.",
+    "jobAd": {
+      "title": "Architecte Solution Data",
+      "employer": "Grand groupe d'assurance en transformation numérique, recruté par un cabinet de recrutement",
+      "context": "Le poste se situe dans un département data en pleine transformation, qui couvre le cloud, la gouvernance des données et l'industrialisation de l'analyse. Dans l'annonce du cabinet de conseil, le rôle comprend aussi l'avant-vente (démonstrations, preuves de concept) et le recrutement.",
+      "missions": [
+        "Concevoir des architectures de données, d'aide à la décision et de big data capables de passer à l'échelle.",
+        "Recueillir et challenger les besoins des responsables métier.",
+        "Réaliser des études de faisabilité, de cadrage et d'estimation de coûts.",
+        "Définir l'évolution des solutions et de la plateforme de données.",
+        "Travailler avec les responsables de projet, les équipes de développement et d'architecture.",
+        "Veiller à la cohérence avec l'architecture du système d'information.",
+        "Accompagner le déploiement et contribuer à la gouvernance du cloud et des données."
+      ],
+      "profile": [
+        "Une expérience significative en architecture de données, d'aide à la décision ou de big data.",
+        "De solides compétences en modélisation des données et en architecture d'aide à la décision.",
+        "Une bonne connaissance de Kafka, Spark, Scala ou d'outils équivalents.",
+        "Une bonne compréhension de la transformation des plateformes de données et du cloud.",
+        "De la clarté dans la présentation de solutions à des publics variés."
+      ],
+      "conditions": [
+        "CDI à Nanterre.",
+        "Télétravail possible deux jours par semaine.",
+        "Salaire annoncé de 70 000 à 75 000 € brut annuel (offre Architecte Solution Data, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A data architect designs how an organisation's data is stored, organised and made available: platforms, data models, flows, governance rules. It is an experienced post.",
+    "week": [
+      "Gather business teams' needs and confront them with technical possibilities.",
+      "Design or evolve the architecture of a data platform.",
+      "Carry out feasibility, scoping and cost studies.",
+      "Support development teams during deployment.",
+      "Contribute to data and cloud governance discussions."
+    ],
+    "skills": [
+      {
+        "text": "Data modelling and decision-support architecture (warehouse, data lake)",
+        "phd": true
+      },
+      {
+        "text": "Writing and defending an architecture document: costs, risks, alternatives rejected",
+        "phd": true
+      },
+      {
+        "text": "Presenting a solution to business owners, developers and project managers",
+        "phd": true
+      },
+      {
+        "text": "Cloud data platforms (AWS, Snowflake, Databricks) and processing tools (Kafka, Spark, Scala)",
+        "phd": false
+      },
+      {
+        "text": "Data and cloud governance, consistency with the information system architecture",
+        "phd": false
+      },
+      {
+        "text": "Pre-sales: demos, proofs of concept, estimating, partnerships with technology vendors",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The insurance group's ad asks for significant experience in data, decision-support or big data architecture: no source consulted describes a direct way in from a PhD.",
+      "Start from a data engineer or data scientist post that touches platforms, then take on architecture responsibility.",
+      "Consulting and digital services companies have data practices that hire architects who have already implemented a cloud data platform, like the Ippon ad consulted."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"big data\" family (which includes big data architects) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, and a whole family of jobs, not starting salaries. One ad consulted states a salary, reported in the typical job ad; it is for an experienced post."
+    },
+    "employers": [
+      "Insurers and large companies going through digital transformation, like the insurance group in the Michael Page ad consulted.",
+      "Consulting firms and digital services companies, such as Ippon Technologies, whose ad was consulted.",
+      "Companies in all sectors building or modernising their data platform."
+    ],
+    "edge": [
+      "A full understanding of the data life cycle, from source to decision.",
+      "Being able to justify an architecture choice with real costs, risks and constraints.",
+      "Sector expertise, for example in health: the data there follows precise rules, such as the GDPR for health data."
+    ],
+    "pitfalls": [
+      "Aiming for this post straight after the PhD: ads ask for significant experience.",
+      "Focusing on tools at the expense of modelling and governance.",
+      "Underestimating the share of communication and persuasion in the post."
+    ],
+    "notForYou": [
+      "You want to write code every day rather than design, estimate and arbitrate.",
+      "You do not like explaining and defending choices in front of varied teams, or preparing demos for clients."
+    ],
+    "thisWeek": "Draw the data architecture of one of your PhD projects with draw.io or Excalidraw: sources, storage, transformations, access. Add the trade-offs you made (cost, volume, quality), and keep the diagram for an interview.",
+    "jobAd": {
+      "title": "Data Solution Architect",
+      "employer": "Large insurance group going through digital transformation, hired through a recruitment firm",
+      "context": "The post sits in a data department going through a major transformation covering cloud, data governance and analytics industrialisation. In the consulting firm's ad, the role also includes pre-sales (demos, proofs of concept) and recruitment.",
+      "missions": [
+        "Design scalable data, decision-support and big data architectures.",
+        "Gather and challenge the needs of business owners.",
+        "Carry out feasibility, scoping and cost estimation studies.",
+        "Define how the solutions and the data platform will evolve.",
+        "Work with project managers, development teams and architecture teams.",
+        "Ensure consistency with the information system architecture.",
+        "Support deployment and contribute to cloud and data governance."
+      ],
+      "profile": [
+        "Significant experience in data, decision-support or big data architecture.",
+        "Strong skills in data modelling and decision-support architecture.",
+        "Good knowledge of Kafka, Spark, Scala or equivalent tools.",
+        "A good understanding of data platform transformation and the cloud.",
+        "Clarity in presenting solutions to varied audiences."
+      ],
+      "conditions": [
+        "Permanent contract in Nanterre.",
+        "Remote work possible two days a week.",
+        "Salary advertised at €70,000 to €75,000 gross per year (Architecte Solution Data ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

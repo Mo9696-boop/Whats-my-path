@@ -1,0 +1,211 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "formulation-technician",
+  "slug": "technicien-formulation",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien formulation",
+    "Technicien de laboratoire de formulation",
+    "Formulation Technician",
+    "Technicien galéniste",
+    "Technicien R&D formulation"
+  ],
+  "search": "technicien formulation",
+  "research": false,
+  "related": [
+    "formulation-engineer",
+    "formulation-galenical-scientist",
+    "r-d-lab-technician"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien Formulation, cabinet de recrutement pour un service de formulation, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86280695.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien Galéniste, cabinet de recrutement pour une filiale de nutrition animale, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84971657.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien formulation réalise des essais de formulation et de procédé en laboratoire, selon les protocoles du responsable développement, tient la traçabilité des essais et propose des ajustements. C'est un poste d'exécution technique, plus accessible que celui d'ingénieur, mais qui demande déjà deux ans de pratique dans l'offre consultée.",
+    "week": [
+      "Réaliser des essais de formulation et de développement de procédé sur des formes sèches, liquides et pâteuses, selon les protocoles.",
+      "Rédiger ou mettre à jour des procédures et des instructions techniques, et participer à la qualification et à la validation des équipements de laboratoire.",
+      "Contribuer aux actions correctives et préventives (CAPA) avec la qualité et la sécurité.",
+      "Exploiter les résultats avec des outils statistiques comme Minitab et proposer des modifications de formule ou de procédé.",
+      "Participer aux essais de transposition industrielle et assurer la traçabilité selon les bonnes pratiques de fabrication."
+    ],
+    "skills": [
+      {
+        "text": "Techniques galéniques : essais de formulation et de procédé sur formes sèches, liquides et pâteuses",
+        "phd": false
+      },
+      {
+        "text": "Analyse et interprétation de résultats expérimentaux",
+        "phd": true
+      },
+      {
+        "text": "Statistiques avec Minitab",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques de fabrication et documentation associée",
+        "phd": false
+      },
+      {
+        "text": "Qualification et validation d'équipements de laboratoire, actions correctives et préventives",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un bac plus deux ou bac plus trois en formulation, en chimie, en mesures physiques ou en pharmacie industrielle (BTS, DUT, DEUST ou équivalent), comme le demande l'offre du cabinet de recrutement.",
+      "Avec au moins deux ans dans un poste similaire, idéalement en environnement pharmaceutique ou industriel réglementé : c'est le profil de la même offre.",
+      "Par la galénique industrielle : l'offre d'une filiale de nutrition animale demande cinq ans d'expérience en optimisation de procédés, de préférence en compression ou en granulation, et une formation en génie des procédés ou en génie industriel.",
+      "En présentant votre pratique de laboratoire de master ou de thèse comme une compétence technique et non comme un sujet de recherche."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Services de formulation de laboratoires et d'industriels, qui recrutent aussi par des cabinets, comme dans l'offre de Boé, en Lot-et-Garonne.",
+      "Filiales de groupes de nutrition animale, comme dans l'offre de Bergerac.",
+      "Façonniers pharmaceutiques."
+    ],
+    "edge": [
+      "Une pratique de Minitab pour exploiter les résultats d'essais, citée dans l'offre.",
+      "La connaissance des bonnes pratiques de fabrication et des actions correctives et préventives.",
+      "Un cahier de laboratoire propre et des résultats traçables, que l'offre associe aux bonnes pratiques de fabrication."
+    ],
+    "pitfalls": [
+      "Postuler en laissant penser que vous prenez le poste par défaut, alors que l'offre demande deux ans de pratique de la formulation.",
+      "Ne pas préciser les formes (sèches, liquides, pâteuses) ou les procédés (compression, granulation) que vous avez déjà pratiqués.",
+      "Ignorer les bonnes pratiques de fabrication, les actions correctives et préventives et la qualification d'équipements, qui font partie des missions."
+    ],
+    "notForYou": [
+      "Vous voulez décider vous-même de la formule : le technicien exécute les protocoles du responsable développement et propose des ajustements.",
+      "Rédiger des procédures, tracer chaque essai et suivre des actions correctives et préventives vous pèse."
+    ],
+    "thisWeek": "Ouvrez l'offre « Technicien Formulation » du cabinet Geco Recrutement sur Hellowork, puis écrivez, pour chaque mission citée (essais sur formes sèches, liquides et pâteuses, procédures, actions correctives et préventives, Minitab), une ligne de CV tirée de votre pratique de laboratoire.",
+    "jobAd": {
+      "title": "Technicien(ne) formulation, développement galénique",
+      "employer": "Service de formulation d'un laboratoire ou d'un industriel, recruté par un cabinet, en Lot-et-Garonne ou en Dordogne",
+      "context": "Le technicien rejoint le service de formulation et rend compte au responsable développement. Il réalise les essais de formulation et de développement de procédé, tient la traçabilité selon les bonnes pratiques de fabrication et participe aux essais de transposition industrielle.",
+      "missions": [
+        "Réaliser des essais de formulation et de développement de procédé sur des formes sèches, liquides et pâteuses.",
+        "Rédiger des protocoles et des rapports, analyser les résultats et proposer des modifications de formule ou de procédé.",
+        "Participer aux essais de transposition industrielle et les coordonner avec la production.",
+        "Rédiger et mettre à jour des procédures et des instructions techniques, et participer à la qualification et à la validation des équipements de laboratoire.",
+        "Contribuer aux actions correctives et préventives avec la qualité et la sécurité, et assurer la traçabilité selon les bonnes pratiques de fabrication."
+      ],
+      "profile": [
+        "Un bac plus deux ou bac plus trois en formulation, en chimie, en mesures physiques ou en pharmacie industrielle (BTS, DUT, DEUST ou équivalent).",
+        "Au moins deux ans dans un poste similaire, idéalement en environnement pharmaceutique ou industriel réglementé.",
+        "La connaissance des techniques galéniques, de la documentation des bonnes pratiques de fabrication et de Minitab.",
+        "Un anglais technique et la capacité d'analyser et d'interpréter des résultats expérimentaux."
+      ],
+      "conditions": [
+        "CDI à Boé, en Lot-et-Garonne.",
+        "Salaire annoncé de 35 à 37 k€ pour le poste de technicien en formulation (offre Technicien Formulation, Hellowork, consultée en décembre 2026).",
+        "Salaire annoncé de 35 à 45 k€ pour un poste de technicien galéniste à Bergerac (offre Technicien Galéniste, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A formulation technician runs formulation and process trials in the lab, following the development manager's protocols, keeps trials traceable and proposes adjustments. It is a post of technical execution, easier to enter than the engineer post, but it already asks for two years of practice in the ad consulted.",
+    "week": [
+      "Run formulation and process development trials on dry, liquid and paste forms, following protocols.",
+      "Write or update procedures and technical instructions, and take part in qualifying and validating laboratory equipment.",
+      "Contribute to corrective and preventive actions (CAPA) with quality and safety.",
+      "Process results with statistical tools such as Minitab and propose formula or process changes.",
+      "Take part in industrial transposition trials and ensure traceability under good manufacturing practice."
+    ],
+    "skills": [
+      {
+        "text": "Galenical techniques: formulation and process trials on dry, liquid and paste forms",
+        "phd": false
+      },
+      {
+        "text": "Analysis and interpretation of experimental results",
+        "phd": true
+      },
+      {
+        "text": "Statistics with Minitab",
+        "phd": false
+      },
+      {
+        "text": "Good manufacturing practice and its documentation",
+        "phd": false
+      },
+      {
+        "text": "Qualification and validation of laboratory equipment, corrective and preventive actions",
+        "phd": false
+      },
+      {
+        "text": "Technical English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a two-year or three-year degree in formulation, chemistry, physical measurements or industrial pharmacy (BTS, DUT, DEUST or equivalent), as the recruitment firm's ad asks.",
+      "With at least two years in a similar post, ideally in a regulated pharmaceutical or industrial setting: this is the profile of the same ad.",
+      "Through industrial galenics: an animal nutrition subsidiary's ad asks for five years of experience in process optimisation, preferably in compression or granulation, and a degree in process or industrial engineering.",
+      "By presenting your lab practice from the master's or PhD as a technical skill and not as a research topic."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this career. The salaries advertised in the ads consulted appear in the typical job ad."
+    },
+    "employers": [
+      "Formulation departments of laboratories and manufacturers, which also recruit through firms, as in the Boé ad, in Lot-et-Garonne.",
+      "Subsidiaries of animal nutrition groups, as in the Bergerac ad.",
+      "Pharmaceutical contract manufacturers."
+    ],
+    "edge": [
+      "Practice with Minitab to process trial results, cited in the ad.",
+      "Knowledge of good manufacturing practice and of corrective and preventive actions.",
+      "A clean lab notebook and traceable results, which the ad links to good manufacturing practice."
+    ],
+    "pitfalls": [
+      "Applying while letting it look as if you take the post by default, when the ad asks for two years of formulation practice.",
+      "Not stating the forms (dry, liquid, paste) or processes (compression, granulation) you have already practised.",
+      "Ignoring good manufacturing practice, corrective and preventive actions and equipment qualification, which are part of the missions."
+    ],
+    "notForYou": [
+      "You want to decide the formula yourself: the technician runs the development manager's protocols and proposes adjustments.",
+      "Writing procedures, tracing every trial and following corrective and preventive actions weighs on you."
+    ],
+    "thisWeek": "Open the \"Technicien Formulation\" ad from the Geco Recrutement firm on Hellowork, then write, for each mission it names (trials on dry, liquid and paste forms, procedures, corrective and preventive actions, Minitab), one CV line drawn from your lab practice.",
+    "jobAd": {
+      "title": "Formulation Technician, galenical development",
+      "employer": "Formulation department of a laboratory or manufacturer, recruited through a firm, in Lot-et-Garonne or Dordogne",
+      "context": "The technician joins the formulation department and reports to the development manager. They run formulation and process development trials, keep traceability under good manufacturing practice and take part in industrial transposition trials.",
+      "missions": [
+        "Run formulation and process development trials on dry, liquid and paste forms.",
+        "Write protocols and reports, analyse results and propose formula or process changes.",
+        "Take part in industrial transposition trials and coordinate them with production.",
+        "Write and update procedures and technical instructions, and take part in qualifying and validating laboratory equipment.",
+        "Contribute to corrective and preventive actions with quality and safety, and ensure traceability under good manufacturing practice."
+      ],
+      "profile": [
+        "A two-year or three-year degree in formulation, chemistry, physical measurements or industrial pharmacy (BTS, DUT, DEUST or equivalent).",
+        "At least two years in a similar post, ideally in a regulated pharmaceutical or industrial setting.",
+        "Knowledge of galenical techniques, of good manufacturing practice documentation and of Minitab.",
+        "Technical English and the ability to analyse and interpret experimental results."
+      ],
+      "conditions": [
+        "Permanent contract in Boé, in Lot-et-Garonne.",
+        "Salary advertised at €35k to €37k for the formulation technician post (Technicien Formulation ad, Hellowork, consulted December 2026).",
+        "Salary advertised at €35k to €45k for a galenical technician post in Bergerac (Technicien Galéniste ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

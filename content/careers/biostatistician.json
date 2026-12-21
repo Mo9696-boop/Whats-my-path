@@ -1,0 +1,249 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "biostatistician",
+  "slug": "biostatisticien",
+  "updated": "2026-12-21",
+  "titles": [
+    "Biostatisticien",
+    "Biostatisticien clinique",
+    "Biostatisticien senior",
+    "Biostatistician",
+    "RWE biostatistician"
+  ],
+  "search": "biostatisticien",
+  "research": false,
+  "related": [
+    "clinical-data-manager",
+    "data-scientist",
+    "bioinformatician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Biostatisticien / Biostatisticienne",
+      "year": 2025,
+      "url": "https://www.cidj.com/s-orienter/metiers/biostatisticien-biostatisticienne"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre RWE Biostatistician, société de suivi à distance des patients, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/rwe-biostatistician_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Statistician / Biostatistician, société d'enquêtes auprès de patients, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/carenity/jobs/senior-statistician-biostatistician_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Early Phase Statistician, laboratoire pharmaceutique, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85038978.html",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le biostatisticien conçoit et exécute les analyses statistiques d'une étude clinique ou d'une étude en vie réelle : plan d'analyse, programmation, résultats, rapport. C'est le garant de la rigueur des chiffres qui servent à décider si un traitement fonctionne.",
+    "week": [
+      "Rédiger ou relire le plan d'analyse statistique d'une étude : critères de jugement, calcul de la taille d'échantillon, méthodes.",
+      "Programmer les analyses en R, en Python ou en SAS selon l'employeur, avec un peu de SQL.",
+      "Contrôler la qualité des données avec l'équipe de gestion des données.",
+      "Produire les tableaux, les figures et la partie statistique du rapport d'étude.",
+      "Expliquer les résultats et leurs limites à des médecins ou à des chefs de projet non statisticiens."
+    ],
+    "skills": [
+      {
+        "text": "Modèles statistiques : régression, modèles linéaires généralisés et mixtes, analyse de survie",
+        "phd": true
+      },
+      {
+        "text": "Programmation statistique en R, en Python ou en SAS, propre et reproductible",
+        "phd": true
+      },
+      {
+        "text": "Plans d'analyse statistique et calcul de la taille d'échantillon",
+        "phd": false
+      },
+      {
+        "text": "Rédaction scientifique et présentation des résultats à des non-statisticiens",
+        "phd": true
+      },
+      {
+        "text": "Cadre des essais cliniques : bonnes pratiques cliniques, critères de jugement, lignes directrices internationales",
+        "phd": false
+      },
+      {
+        "text": "Méthodes en vie réelle : appariement, pondération",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Niveau minimum bac plus cinq en statistique, mathématiques appliquées, biostatistique ou épidémiologie ; un doctorat en biostatistique correspond à bac plus huit, selon le CIDJ.",
+      "Après un doctorat en santé, en épidémiologie ou en biologie avec une vraie part de statistique : l'annonce d'une société d'enquêtes auprès de patients accepte une école d'ingénieur, un master ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
+      "Le CIDJ précise qu'une première expérience en recherche clinique est souvent exigée : un premier poste dans une société de recherche sous contrat sert de marchepied."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Biostatisticien débutant : 2 500 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2025).",
+          "source": 0
+        },
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » (dont les biostatisticiens) chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et sur toute une famille de métiers, pas sur des salaires d'embauche de biostatisticiens. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Sociétés de recherche sous contrat, qui réalisent l'essentiel des programmes de recherche biomédicale, selon le CIDJ.",
+      "Laboratoires pharmaceutiques, comme Pierre Fabre, d'après son annonce de statisticien en développement clinique de phase précoce, et instituts de recherche non académiques, selon le CIDJ.",
+      "Entreprises de santé numérique qui font de l'étude en vie réelle, comme Resilience Care, et sociétés d'enquêtes auprès de patients comme Carenity, d'après leurs annonces."
+    ],
+    "edge": [
+      "Montrer un plan d'analyse statistique complet que vous avez rédigé, pas seulement des résultats.",
+      "Maîtriser R, plus SAS pour l'industrie pharmaceutique, et pouvoir le montrer sur du code partagé.",
+      "Savoir expliquer un résultat à un médecin, sans jargon, avec ses limites."
+    ],
+    "pitfalls": [
+      "Se limiter aux statistiques de laboratoire sans connaître le vocabulaire des essais cliniques.",
+      "Ignorer le cadre réglementaire : en industrie, le poste implique de répondre aux autorités (EMA, FDA, PMDA), selon l'annonce d'un laboratoire.",
+      "Sous-estimer l'exigence d'expérience : les annonces consultées demandent de deux à six ans en santé ; visez d'abord les postes juniors."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas la rigueur documentaire : plans d'analyse, validations, traçabilité.",
+      "Vous voulez choisir librement les questions de recherche plutôt que d'analyser un protocole défini."
+    ],
+    "thisWeek": "Rédigez un court plan d'analyse statistique fictif pour une étude publique, avec le code R reproductible qui l'exécute, et publiez-le sur GitHub.",
+    "jobAd": {
+      "title": "Biostatisticien, études en vie réelle",
+      "employer": "Entreprise de santé numérique ou société d'études en vie réelle qui mène des études pour l'industrie de santé",
+      "context": "Le poste appuie des études observationnelles sur des patients, en suivi à distance ou en réseau de patients, avec des données déclarées par les patients. Il travaille avec les équipes médicales, la qualité des données et les chefs de projet.",
+      "missions": [
+        "Rédiger ou contribuer aux plans d'analyse statistique des études.",
+        "Programmer les analyses en R et en Python, avec des bases de SQL.",
+        "Appuyer les études en vie réelle, de la conception de l'étude au rapport.",
+        "Mettre en place des contrôles de qualité des données.",
+        "Produire des rapports qui expliquent les résultats à des non-statisticiens.",
+        "Soutenir l'équipe sur les aspects techniques et méthodologiques, par exemple le développement en R et la formation des collègues."
+      ],
+      "profile": [
+        "Un master, une école d'ingénieur ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
+        "De deux à quatre ans d'expérience en biostatistique ou en études en vie réelle, trois ans de statistique de santé dans l'autre annonce.",
+        "Régression, modèles mixtes, analyse de survie, correction des tests multiples, appariement et pondération.",
+        "R, Python et SQL de base, avec un code propre et reproductible.",
+        "Anglais et français courants, à l'écrit comme à l'oral."
+      ],
+      "conditions": [
+        "CDI à temps plein, à Paris.",
+        "Télétravail complet dans l'une des annonces, fréquent dans l'autre.",
+        "Jusqu'à deux jours de télétravail par semaine dans l'annonce du laboratoire pharmaceutique.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A biostatistician designs and runs the statistical analyses of a clinical or real-world study: analysis plan, programming, results, report. You are the guarantor of the rigour of the numbers used to decide whether a treatment works.",
+    "week": [
+      "Write or review a study's statistical analysis plan: endpoints, sample size calculation, methods.",
+      "Program the analyses in R, Python or SAS depending on the employer, with a little SQL.",
+      "Check data quality with the data management team.",
+      "Produce the tables, the figures and the statistical part of the study report.",
+      "Explain the results and their limits to physicians or non-statistician project managers."
+    ],
+    "skills": [
+      {
+        "text": "Statistical models: regression, generalised linear and mixed models, survival analysis",
+        "phd": true
+      },
+      {
+        "text": "Statistical programming in R, Python or SAS, clean and reproducible",
+        "phd": true
+      },
+      {
+        "text": "Statistical analysis plans and sample size calculation",
+        "phd": false
+      },
+      {
+        "text": "Scientific writing and presenting results to non-statisticians",
+        "phd": true
+      },
+      {
+        "text": "Clinical trial framework: good clinical practice, endpoints, international guidelines",
+        "phd": false
+      },
+      {
+        "text": "Real-world methods: matching, weighting",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Minimum bac plus five in statistics, applied mathematics, biostatistics or epidemiology; a doctorate in biostatistics corresponds to bac plus eight, according to the CIDJ.",
+      "After a doctorate in health, epidemiology or biology with a real share of statistics: a patient survey company ad accepts an engineering school, a master's or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
+      "The CIDJ points out that a first experience in clinical research is often required: a first post in a contract research organisation is a stepping stone."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level biostatistician: €2,500 gross per month, according to the CIDJ career sheet (published 2025).",
+          "source": 0
+        },
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family (which includes biostatisticians) among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages combined, and a whole job family, not hiring salaries for biostatisticians. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Contract research organisations, which carry out most biomedical research programmes, according to the CIDJ.",
+      "Pharmaceutical laboratories, such as Pierre Fabre, according to its early-phase clinical development statistician ad, and non-academic research institutes, according to the CIDJ.",
+      "Digital health companies doing real-world studies, such as Resilience Care, and patient survey companies such as Carenity, according to their ads."
+    ],
+    "edge": [
+      "Show a complete statistical analysis plan that you wrote, not only results.",
+      "Master R, plus SAS for the pharmaceutical industry, and be able to show it in shared code.",
+      "Being able to explain a result to a physician, without jargon, with its limits."
+    ],
+    "pitfalls": [
+      "Limiting yourself to lab statistics without knowing the vocabulary of clinical trials.",
+      "Ignoring the regulatory framework: in industry, the post involves answering the authorities (EMA, FDA, PMDA), according to one laboratory ad.",
+      "Underestimating the experience requirement: the ads consulted ask for two to six years in health; target junior posts first."
+    ],
+    "notForYou": [
+      "You do not like documentary rigour: analysis plans, validations, traceability.",
+      "You want to choose research questions freely rather than analyse a defined protocol."
+    ],
+    "thisWeek": "Write a short fictional statistical analysis plan for a public study, with the reproducible R code that runs it, and publish it on GitHub.",
+    "jobAd": {
+      "title": "Biostatistician, real-world studies",
+      "employer": "Digital health company or real-world study company running studies for the health industry",
+      "context": "The post supports observational studies on patients, through remote monitoring or a patient network, using patient-reported data. It works with the medical teams, data quality and project managers.",
+      "missions": [
+        "Write or contribute to the statistical analysis plans of studies.",
+        "Program the analyses in R and Python, with basic SQL.",
+        "Support real-world studies, from study design to the report.",
+        "Set up data quality controls.",
+        "Produce reports that explain the results to non-statisticians.",
+        "Support the team on technical and methodological aspects, for example R development and training colleagues."
+      ],
+      "profile": [
+        "A master's, an engineering degree or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
+        "Two to four years of experience in biostatistics or real-world studies, three years of health statistics in the other ad.",
+        "Regression, mixed models, survival analysis, multiple testing correction, matching and weighting.",
+        "R, Python and basic SQL, with clean and reproducible code.",
+        "Fluent English and French, written and spoken."
+      ],
+      "conditions": [
+        "Permanent full-time contract in Paris.",
+        "Fully remote in one of the ads, frequent remote work in the other.",
+        "Up to two remote days a week in the pharmaceutical laboratory ad.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

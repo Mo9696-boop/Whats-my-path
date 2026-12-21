@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "quality-assurance-technician",
+  "slug": "technicien-assurance-qualite",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien assurance qualité",
+    "Technicien qualité",
+    "Technicien AQ opérationnel",
+    "Contrôleur qualité",
+    "Quality assurance technician"
+  ],
+  "search": "technicien assurance qualité",
+  "research": false,
+  "related": [
+    "quality-control-technician",
+    "quality-assurance-specialist-gmp",
+    "metrology-technician-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé Assurance Qualité, fabricant de dispositifs médicaux, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/charge-assurance-qualite-fh/ref/jn-122026-7168354",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page de résultats Michael Page « responsable qualité santé », qui affiche les offres Technicien Qualité et Contrôleur Qualité - Articles de Conditionnement (pas d’annonce individuelle)",
+      "url": "https://www.michaelpage.fr/jobs/responsable-qualit%C3%A9/sant%C3%A9",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Leem « Technicien assurance qualité » (référentiel des entreprises du médicament, pas une annonce)",
+      "url": "https://www.leem.org/sites/default/files/2024-07/Technicien%20assurance%20qualite.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien assurance qualité applique et vérifie les règles qualité dans la production, la logistique et la maintenance : documents, procédures, conformité des lots, indicateurs. C'est un métier d'entrée, accessible aux débutants selon le Leem, qui mène à l'audit ou à l'assurance qualité confirmée. Il convient surtout si vous cherchez un premier poste en industrie de santé, pas si vous visez un rôle d'expert.",
+    "week": [
+      "Vérifier sur le terrain que les procédures qualité et les règles de bonnes pratiques de fabrication (BPF) sont appliquées par la production, la logistique et la maintenance.",
+      "Contrôler des documents qualité (dossiers de lot, procédures, enregistrements) : complets, signés, conformes.",
+      "Contribuer à la vérification de la conformité de lots avant décision.",
+      "Suivre des indicateurs du tableau de bord qualité et signaler les anomalies.",
+      "Proposer et suivre une action corrective ou préventive.",
+      "Participer à la formation des équipes aux règles qualité."
+    ],
+    "skills": [
+      {
+        "text": "Rigueur dans la lecture et le contrôle de documents",
+        "phd": true
+      },
+      {
+        "text": "Esprit de synthèse pour présenter un constat à l'oral et à l'écrit",
+        "phd": true
+      },
+      {
+        "text": "Culture scientifique pour comprendre le procédé que l'on vérifie",
+        "phd": true
+      },
+      {
+        "text": "Logiciels de gestion de la qualité et outils bureautiques",
+        "phd": false
+      },
+      {
+        "text": "Notions de BPF, de normes ISO et d'hygiène dans les industries de santé",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique simple pour lire des documents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche Leem recommande un diplôme de niveau bac plus deux, par exemple en production industrielle avec spécialité qualité ou en management des organisations, et présente le métier comme accessible aux débutants.",
+      "L'offre de chargé assurance qualité consultée demande une licence ou un master avec une spécialisation en assurance qualité, et une bonne maîtrise de la gestion documentaire.",
+      "Le Leem cite comme passerelles l'auditeur qualité, le formateur qualité et le chargé d'assurance qualité."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'embauche d'un technicien assurance qualité (l'étude Apec ne porte que sur les cadres). Les fourchettes des annonces consultées figurent dans la fiche de poste type, mais une annonce n'est pas une statistique."
+    },
+    "employers": [
+      "Sites de production pharmaceutique, cosmétique ou de dispositifs médicaux.",
+      "Entreprises de dispositifs médicaux, où la fonction qualité est souvent réduite à une petite équipe.",
+      "Cabinets de recrutement et sociétés d'intérim qui placent des missions chez ces industriels."
+    ],
+    "edge": [
+      "Une expérience de stage ou d'alternance en milieu qualité ou production.",
+      "Un dossier soigné : la preuve que vous savez tenir une documentation sans erreur."
+    ],
+    "pitfalls": [
+      "Vous surqualifier sur le papier sans connaître le terrain : le poste est tourné vers l'application des règles, pas vers leur conception.",
+      "Accepter une mission d'intérim sans visibilité : les offres Michael Page consultées pour ce type de poste sont des missions d'intérim."
+    ],
+    "notForYou": [
+      "Vous cherchez un poste d'expert avec de l'autonomie scientifique dès la première année.",
+      "Vous ne supportez pas de relire ligne par ligne des dossiers de lot et des enregistrements, puis de rappeler à un collègue la règle qu'il n'a pas suivie."
+    ],
+    "thisWeek": "Lisez la fiche Leem « technicien assurance qualité » et listez trois situations de votre laboratoire où une procédure n'a pas été suivie : comment auriez-vous vérifié et corrigé ?",
+    "jobAd": {
+      "title": "Technicien(ne) ou chargé(e) d'assurance qualité (industrie de santé)",
+      "employer": "Fabricant de médicaments, de cosmétiques ou de dispositifs médicaux",
+      "context": "Le département qualité d'un fabricant de dispositifs médicaux cherche du renfort en intérim pour appliquer les procédures, contrôler les documents qualité et suivre les indicateurs.",
+      "missions": [
+        "Appliquer les procédures qualité pour garder des pratiques cohérentes entre les équipes.",
+        "Vérifier que les documents qualité sont complets et conformes.",
+        "Aider les équipes à déployer et à améliorer les processus qualité.",
+        "Contribuer au système de management de la qualité et à la gestion documentaire.",
+        "Préparer des supports pour les revues qualité et suivre les actions décidées.",
+        "Proposer et suivre des indicateurs qualité.",
+        "Contrôler la qualité d'articles de conditionnement à leur réception, dans certaines offres."
+      ],
+      "profile": [
+        "Un diplôme de niveau licence à master avec une spécialisation en assurance qualité.",
+        "Connaissance de la gestion et du contrôle de la documentation qualité.",
+        "Capacité à travailler en autonomie et à piloter des projets.",
+        "Usage rigoureux des outils bureautiques pour suivre les documents.",
+        "Communication claire avec les interlocuteurs concernés."
+      ],
+      "conditions": [
+        "Mission d'intérim de six mois, avec télétravail possible, chez un fabricant de dispositifs médicaux à Choisy-le-Roi.",
+        "Salaire annoncé de 37 000 à 48 000 € brut annuels pour un chargé assurance qualité (offre Chargé Assurance Qualité, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 32 000 à 35 000 € brut annuels pour un technicien qualité en intérim (offre Technicien Qualité, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The quality assurance technician applies and checks the quality rules in production, logistics and maintenance: documents, procedures, batch compliance, indicators. It is an entry job, open to beginners according to Leem, that leads to auditing or to experienced quality assurance. It mainly suits you if you want a first post in the health industry, not if you aim for an expert role.",
+    "week": [
+      "Check on the shop floor that quality procedures and good manufacturing practice (GMP) rules are applied by production, logistics and maintenance.",
+      "Check quality documents (batch records, procedures, records): complete, signed, compliant.",
+      "Help check the compliance of batches before a decision.",
+      "Follow indicators on the quality dashboard and flag anomalies.",
+      "Propose and follow a corrective or preventive action.",
+      "Take part in training the teams on quality rules."
+    ],
+    "skills": [
+      {
+        "text": "Rigour in reading and checking documents",
+        "phd": true
+      },
+      {
+        "text": "Synthesis skills to present a finding orally and in writing",
+        "phd": true
+      },
+      {
+        "text": "Scientific background to understand the process being checked",
+        "phd": true
+      },
+      {
+        "text": "Quality management software and office tools",
+        "phd": false
+      },
+      {
+        "text": "Basics of GMP, ISO standards and hygiene in health industries",
+        "phd": false
+      },
+      {
+        "text": "Simple technical English to read documents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Leem sheet recommends a two-year higher-education diploma, for example in industrial production with a quality specialisation or in organisation management, and presents the job as open to beginners.",
+      "The quality assurance officer ad consulted asks for a bachelor's or master's degree with a quality assurance specialisation, and solid document management.",
+      "Leem names the quality auditor, the quality trainer and the quality assurance officer as next steps."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the starting salary of a quality assurance technician (the Apec study covers managers only). The ranges quoted in the ads consulted appear in the typical job ad, but an ad is not a statistic."
+    },
+    "employers": [
+      "Pharmaceutical, cosmetics or medical device production sites.",
+      "Medical device companies, where the quality function is often a small team.",
+      "Recruitment firms and temp agencies that place assignments with these manufacturers."
+    ],
+    "edge": [
+      "An internship or work-study experience in a quality or production setting.",
+      "A careful file: proof that you can keep documentation error-free."
+    ],
+    "pitfalls": [
+      "Being overqualified on paper without knowing the shop floor: the job is about applying rules, not designing them.",
+      "Accepting a temp assignment with no visibility: the Michael Page ads consulted for this kind of job are temp assignments."
+    ],
+    "notForYou": [
+      "You want an expert post with scientific autonomy from the first year.",
+      "You cannot stand rereading batch records and logs line by line, then reminding a colleague of the rule they did not follow."
+    ],
+    "thisWeek": "Read the Leem sheet on the quality assurance technician and list three situations in your lab where a procedure was not followed: how would you have checked and corrected it?",
+    "jobAd": {
+      "title": "Quality Assurance Technician or Officer (health industry)",
+      "employer": "Manufacturer of medicines, cosmetics or medical devices",
+      "context": "The quality department of a medical device manufacturer is looking for temporary reinforcement to apply procedures, check quality documents and track indicators.",
+      "missions": [
+        "Apply quality procedures to keep practices consistent across teams.",
+        "Check that quality documents are complete and compliant.",
+        "Help teams deploy and improve quality processes.",
+        "Contribute to the quality management system and document management.",
+        "Prepare material for quality reviews and follow the agreed actions.",
+        "Propose and follow quality indicators.",
+        "Inspect the quality of packaging components on receipt, in some ads."
+      ],
+      "profile": [
+        "A bachelor's to master's level degree with a quality assurance specialisation.",
+        "Knowledge of quality documentation management and control.",
+        "Ability to work autonomously and to lead projects.",
+        "Rigorous use of office tools to track documents.",
+        "Clear communication with the people concerned."
+      ],
+      "conditions": [
+        "Six-month temp assignment, with remote work possible, at a medical device manufacturer in Choisy-le-Roi.",
+        "Salary advertised at €37,000 to €48,000 gross per year for a quality assurance officer (Chargé Assurance Qualité ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €32,000 to €35,000 gross per year for a temp quality technician (Technicien Qualité ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-specialist-medtech",
+  "slug": "specialiste-clinique-medtech",
+  "updated": "2026-12-21",
+  "titles": [
+    "Spécialiste clinique",
+    "Ingénieur d'application",
+    "Field clinical specialist",
+    "Clinical modality specialist",
+    "Clinical specialist"
+  ],
+  "search": "spécialiste clinique",
+  "research": false,
+  "related": [
+    "medical-science-liaison-msl",
+    "application-engineer",
+    "field-application-scientist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Spécialiste clinique",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Specialiste-clinique.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Regional Scientific Manager Sud, Mölnlycke Health Care, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/molnlycke-france/jobs/regional-scientific-manager-sud-h-f",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Modality Specialist Structural Heart, Philips, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/philipshealthtechnologyinnovationparis/jobs/clinical-modality-specialist-structural-heart-specialiste-clinique-cardiologie-structurelle-france_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Field Clinical Specialist Coronaire Sud-Est, Abbott, Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/abbott/job/field-clinical-specialist-coronaire-sud-est-f-h",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Sales Specialist, groupe international de technologies médicales, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/clinical-sales-specialist-fh/ref/jn-102026-7135121",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le spécialiste clinique accompagne les médecins et les équipes soignantes dans l'utilisation d'un dispositif médical, en salle d'intervention comme en formation, et fait remonter leurs retours à l'entreprise qui le fabrique. Les offres demandent d'abord une expérience clinique ou hospitalière : la thèse est un atout scientifique, pas la clé d'entrée.",
+    "week": [
+      "Assister des cardiologues interventionnels en salle de coronarographie : installer le matériel, réaliser et analyser des examens OCT ou FFR.",
+      "Former les équipes d'un hôpital au bon usage du dispositif.",
+      "Préparer et animer une réunion de service, une rencontre d'experts ou une session de formation.",
+      "Présenter des données cliniques et relire la littérature sur votre dispositif.",
+      "Signaler à l'entreprise un incident survenu avec un dispositif, au titre de la matériovigilance.",
+      "Passer une grande partie de la semaine sur la route, d'un établissement à l'autre."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension de l'environnement médical, de la biologie et des dispositifs médicaux",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique de données cliniques et de la littérature",
+        "phd": true
+      },
+      {
+        "text": "Pédagogie : expliquer un geste ou une donnée à un public non spécialiste",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise technique du dispositif et de son usage en intervention",
+        "phd": false
+      },
+      {
+        "text": "Relation de confiance avec les praticiens et présence en salle d'intervention",
+        "phd": false
+      },
+      {
+        "text": "Autonomie, disponibilité et déplacements fréquents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem cite plusieurs formations d'entrée : infirmier de bloc opératoire (IBODE), master à dominante scientifique, ingénieur biomédical ou pharmacien, avec deux ans d'expérience sur un poste similaire.",
+      "Les offres consultées demandent surtout de l'expérience clinique : un diplôme scientifique ou biomédical ou une pratique hospitalière en cardiologie interventionnelle (Abbott), deux à trois ans d'expérience clinique (Philips), ou encore un diplôme d'infirmier ou une carte de visiteur médical (Michael Page).",
+      "Si votre thèse s'est déroulée en milieu hospitalier (recherche clinique, imagerie, bloc, cardiologie), c'est l'argument à mettre en avant : c'est une lecture des offres, pas une règle écrite.",
+      "Un poste de «  clinical sales specialist », mêlant expertise clinique et visites avec les commerciaux, peut servir de première marche vers le terrain."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire de spécialiste clinique : la fiche du Snitem n'en donne pas. Le seul montant disponible vient d'une offre précise, dans la fiche de poste type plus bas ; c'est une annonce ponctuelle, pas une statistique."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux en cardiologie, dont Abbott (imagerie et physiologie coronaires) et Philips (cardiologie structurelle), qui ont publié des offres de spécialiste clinique.",
+      "Fabricants de produits de soins comme Mölnlycke Health Care (plaies), qui recrute des « regional scientific managers » à profil clinique.",
+      "Groupes internationaux de technologies médicales, parfois recrutés par un cabinet."
+    ],
+    "edge": [
+      "Une expérience en milieu hospitalier (salle d'intervention, imagerie, recherche clinique), le critère le plus cité dans les offres.",
+      "Des preuves que vous savez former des soignants : une session animée, un cours, un atelier.",
+      "Un anglais courant et le permis de conduire, demandés dans plusieurs offres.",
+      "La connaissance d'un domaine clinique précis, par exemple la cardiologie ou les plaies."
+    ],
+    "pitfalls": [
+      "Croire que la thèse suffit : les offres demandent de l'expérience clinique, souvent plusieurs années.",
+      "Sous-estimer les déplacements : jusqu'aux trois quarts du temps sur la route dans l'offre Abbott, avec permis exigé.",
+      "Confondre avec un poste commercial : certaines offres mêlent expertise clinique, visites avec les commerciaux et développement de portefeuille."
+    ],
+    "notForYou": [
+      "Vous voulez un travail sédentaire, à la paillasse ou au bureau : ce métier se fait sur le terrain.",
+      "Vous ne supportez pas l'environnement hospitalier et la salle d'intervention."
+    ],
+    "thisWeek": "Notez dans votre parcours tout ce qui vous a mis au contact de médecins, de patients ou d'un dispositif en milieu hospitalier, écrivez-en trois lignes, puis lisez la fiche du Snitem et deux offres de spécialiste clinique pour voir lesquelles de ces lignes comptent.",
+    "jobAd": {
+      "title": "Spécialiste clinique (clinical specialist), dispositifs médicaux",
+      "employer": "Fabricant de dispositifs médicaux, équipe clinique ou affaires médicales",
+      "context": "L'entreprise veut accompagner les médecins qui utilisent son dispositif, former les équipes hospitalières et remonter les retours du terrain. Le poste implique de nombreux déplacements dans les hôpitaux.",
+      "missions": [
+        "Assister les praticiens pendant les interventions et gérer le matériel en salle.",
+        "Accompagner les premières procédures sur chaque site lors du lancement d'un nouveau dispositif.",
+        "Former les équipes médicales et paramédicales à l'utilisation du dispositif.",
+        "Organiser ou animer des réunions de service, des rencontres d'experts et des événements pédagogiques.",
+        "Présenter des données cliniques et relire la littérature.",
+        "Signaler les incidents liés au dispositif et faire remonter les retours des praticiens.",
+        "Travailler avec les équipes commerciales, le marketing et les spécialistes d'autres pays."
+      ],
+      "profile": [
+        "Formation d'infirmier diplômé d'État ou carte de visiteur médical, ou diplôme scientifique ou biomédical, ou diplôme supérieur scientifique avec une spécialisation.",
+        "Expérience clinique ou hospitalière, souvent deux à trois ans ou plus, de préférence dans le domaine du dispositif.",
+        "Anglais courant, parfois français et anglais.",
+        "Autonomie, goût du terrain et permis de conduire.",
+        "Aucune des offres consultées ne demande un doctorat : un diplôme scientifique supérieur y est accepté."
+      ],
+      "conditions": [
+        "CDI dans les offres consultées ; déplacements très fréquents, jusqu'à la grande majorité du temps selon l'offre.",
+        "Salaire fixe annoncé de 45 000 à 55 000 € brut annuels, avec une part variable de 30 % (offre Clinical Sales Specialist, Michael Page, consultée en décembre 2026).",
+        "Poste basé à Reims avec télétravail possible dans l'offre Michael Page, pour un secteur couvrant l'Île-de-France, les Hauts-de-France et le Grand Est."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The clinical specialist supports physicians and care teams in using a medical device, in the operating room as well as in training, and relays their feedback to the company that makes it. The ads ask first for clinical or hospital experience: the PhD is a scientific asset, not the way in.",
+    "week": [
+      "Assist interventional cardiologists in the cath lab: set up the equipment, perform and analyse OCT or FFR examinations.",
+      "Train a hospital's teams in the correct use of the device.",
+      "Prepare and run a department meeting, an expert meeting or a training session.",
+      "Present clinical data and review the literature on your device.",
+      "Report to the company an incident that occurred with a device, under device vigilance.",
+      "Spend much of the week on the road, from one facility to the next."
+    ],
+    "skills": [
+      {
+        "text": "Understanding of the medical environment, biology and medical devices",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of clinical data and the literature",
+        "phd": true
+      },
+      {
+        "text": "Teaching: explaining a technique or a dataset to a non-specialist audience",
+        "phd": true
+      },
+      {
+        "text": "Fluent English",
+        "phd": true
+      },
+      {
+        "text": "Technical command of the device and its use in procedures",
+        "phd": false
+      },
+      {
+        "text": "Trusted relationship with practitioners and presence in the procedure room",
+        "phd": false
+      },
+      {
+        "text": "Autonomy, availability and frequent travel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem sheet lists several entry qualifications: operating-room nurse (IBODE), a science-focused master's, biomedical engineer or pharmacist, with two years of experience in a similar post.",
+      "The ads consulted mainly ask for clinical experience: a scientific or biomedical degree or hospital practice in interventional cardiology (Abbott), two to three years of clinical experience (Philips), or a nursing diploma or a medical sales representative card (Michael Page).",
+      "If your PhD took place in a hospital setting (clinical research, imaging, operating room, cardiology), that is the argument to put forward: this is a reading of the ads, not a written rule.",
+      "A \"clinical sales specialist\" post, mixing clinical expertise and visits with sales colleagues, can be a first step towards the field."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a clinical specialist salary: the Snitem sheet gives none. The only amount available comes from one specific ad, in the typical job ad below; it is a one-off listing, not a statistic."
+    },
+    "employers": [
+      "Cardiology device manufacturers, including Abbott (coronary imaging and physiology) and Philips (structural heart), which have posted clinical specialist ads.",
+      "Care-product manufacturers such as Mölnlycke Health Care (wounds), which hires \"regional scientific managers\" with a clinical profile.",
+      "International medical technology groups, sometimes recruiting through a search firm."
+    ],
+    "edge": [
+      "Hospital experience (procedure room, imaging, clinical research), the criterion most cited in the ads.",
+      "Evidence that you can train care staff: a session you ran, a course, a workshop.",
+      "Fluent English and a driving licence, asked for in several ads.",
+      "Knowledge of a precise clinical field, for example cardiology or wound care."
+    ],
+    "pitfalls": [
+      "Believing the PhD is enough: the ads ask for clinical experience, often several years.",
+      "Underestimating the travel: up to three quarters of the time on the road in the Abbott ad, with a licence required.",
+      "Mistaking it for a sales job: some ads mix clinical expertise, visits with sales colleagues and portfolio development."
+    ],
+    "notForYou": [
+      "You want a sedentary job, at the bench or in an office: this work happens in the field.",
+      "You cannot stand the hospital environment and the procedure room."
+    ],
+    "thisWeek": "List everything in your background that put you in contact with physicians, patients or a device in a hospital setting, write three lines on it, then read the Snitem sheet and two clinical specialist ads to see which of those lines count.",
+    "jobAd": {
+      "title": "Clinical specialist, medical devices",
+      "employer": "Medical device manufacturer, clinical or medical affairs team",
+      "context": "The company wants to support the physicians who use its device, train hospital teams and bring field feedback back. The post involves a lot of travel to hospitals.",
+      "missions": [
+        "Assist practitioners during procedures and manage the equipment in the room.",
+        "Support the first procedures at each site when a new device is launched.",
+        "Train medical and paramedical teams in using the device.",
+        "Organise or run department meetings, expert meetings and educational events.",
+        "Present clinical data and review the literature.",
+        "Report incidents linked to the device and relay practitioners' feedback.",
+        "Work with sales teams, marketing and specialists in other countries."
+      ],
+      "profile": [
+        "State-registered nurse training or a medical sales representative card, or a scientific or biomedical degree, or a higher science degree with a specialisation.",
+        "Clinical or hospital experience, often two to three years or more, ideally in the device's field.",
+        "Fluent English, sometimes French and English.",
+        "Autonomy, a taste for fieldwork and a driving licence.",
+        "None of the ads consulted asks for a doctorate: a higher scientific degree is accepted."
+      ],
+      "conditions": [
+        "Permanent contract in the ads consulted; very frequent travel, up to the large majority of the time depending on the ad.",
+        "Fixed salary advertised at €45,000 to €55,000 gross per year, with a variable part of 30% (Clinical Sales Specialist ad, Michael Page, consulted December 2026).",
+        "Post based in Reims with remote work possible in the Michael Page ad, covering the Paris region, Hauts-de-France and Grand Est."
+      ]
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "quality-control-scientist",
+  "slug": "responsable-controle-qualite",
+  "updated": "2026-12-21",
+  "titles": [
+    "Responsable laboratoire de contrôle qualité",
+    "Responsable contrôle qualité",
+    "Directeur contrôle qualité",
+    "Quality control manager",
+    "QC laboratory manager"
+  ],
+  "search": "responsable contrôle qualité",
+  "research": false,
+  "related": [
+    "quality-control-technician",
+    "industrial-analysis-lab-director",
+    "qualification-validation-officer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable Contrôle Qualité, industriel pharmaceutique, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-contr%C3%B4le-qualit%C3%A9-fh/ref/jn-102026-7130786",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Responsable de Laboratoire, Eurofins Chemtox (laboratoire de toxicologie analytique), SmartRecruiters (offre expirée)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000105603305",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Leem « Responsable de laboratoire de contrôle » (référentiel des entreprises du médicament, pas une annonce)",
+      "url": "https://leem.org/sites/default/files/2024-07/Responsable%20laboratoire%20de%20controle.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable du laboratoire de contrôle qualité dirige les analyses qui permettent de libérer les matières premières, les articles de conditionnement et les produits finis. Vous gérez une équipe, des délais, des équipements et les enquêtes sur les résultats hors norme. C'est un poste d'encadrement, qui suppose déjà de longues années d'expérience.",
+    "week": [
+      "Planifier les analyses de la semaine selon les délais de production.",
+      "Conduire l'enquête sur un résultat hors spécification (OOS) ou hors tendance (OOT) et décider des actions correctives.",
+      "Suivre la qualification, la maintenance et la performance des équipements.",
+      "Animer l'équipe du laboratoire : plannings, compétences, entretiens.",
+      "Répondre aux questions d'un auditeur ou d'un inspecteur sur la documentation du laboratoire."
+    ],
+    "skills": [
+      {
+        "text": "Maîtrise des méthodes analytiques physico-chimiques et microbiologiques",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de résultats et analyse de cause racine",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de procédures en français et en anglais",
+        "phd": true
+      },
+      {
+        "text": "Management d'une équipe de techniciens et d'analystes",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des bonnes pratiques de fabrication (BPF) et de la norme ISO d'accréditation des laboratoires d'essais",
+        "phd": false
+      },
+      {
+        "text": "Gestion d'un budget, d'investissements et de la qualification d'équipements",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem demande plus de cinq ans d'expérience en contrôle qualité ou en assurance qualité dans le domaine pharmaceutique, avec un diplôme d'État de docteur en pharmacie, un diplôme d'école d'ingénieurs ou un master qualité.",
+      "L'offre Michael Page chez un industriel pharmaceutique demande une expérience de direction d'un laboratoire de contrôle en environnement réglementé ; l'offre d'Eurofins Chemtox, en toxicologie analytique, demande cinq à sept ans de laboratoire, idéalement avec du management.",
+      "Le chemin le plus réaliste commence par un poste de cadre ou de référent dans un laboratoire d'analyse, puis une première équipe."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Je n'ai pas de chiffre propre à ce métier. Famille Apec «    les métiers de la qualité », qui inclut chargé de la qualité, ingénieur qualité, responsable qualité et pharmacien assurance qualité : médiane de 51 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 38 et 76 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que le contrôle qualité d'un laboratoire pharmaceutique ; ce ne sont pas des salaires d'embauche. L'annonce de Michael Page, citée dans la fiche de poste type, donne un chiffre propre au poste."
+    },
+    "employers": [
+      "Industriels pharmaceutiques avec laboratoire de contrôle sur site.",
+      "Laboratoires d'analyse indépendants, comme Eurofins Chemtox, laboratoire de toxicologie analytique d'un grand groupe d'analyses.",
+      "Groupes de biotechnologie, de cosmétique et de chimie qui disposent d'un laboratoire qualité."
+    ],
+    "edge": [
+      "Avoir déjà piloté des enquêtes sur des résultats hors norme et en savoir raconter la logique.",
+      "Avoir managé, même sans titre : encadrer des stagiaires, animer une plateforme.",
+      "Une bonne connaissance de la norme ISO d'accréditation des laboratoires d'essais et des inspections des autorités."
+    ],
+    "pitfalls": [
+      "Viser ce poste directement après la thèse : les offres demandent déjà plusieurs années d'expérience de laboratoire réglementé.",
+      "Sous-estimer le temps de gestion (planning, budget, relations avec la production) par rapport à l'analyse elle-même."
+    ],
+    "notForYou": [
+      "Vous préférez rester à la paillasse et ne voulez pas manager.",
+      "Vous n'aimez pas les arbitrages entre délais de production et exigences d'analyse."
+    ],
+    "thisWeek": "Rédigez une page sur la manière dont vous géreriez un résultat hors spécification dans un laboratoire de contrôle : ce que vous vérifiez d'abord, qui vous prévenez, quelles preuves vous gardez.",
+    "jobAd": {
+      "title": "Responsable de laboratoire de contrôle qualité",
+      "employer": "Industriel pharmaceutique ou laboratoire d'analyse",
+      "context": "Le laboratoire de contrôle qualité du site cherche un responsable, en remplacement, pour garantir la fiabilité des résultats et les délais de libération.",
+      "missions": [
+        "Encadrer et développer l'équipe du laboratoire de contrôle qualité, d'une vingtaine de personnes.",
+        "Planifier les activités de contrôle pour tenir les délais.",
+        "Superviser les analyses physico-chimiques et microbiologiques pour la libération des matières premières, des articles de conditionnement et des produits finis.",
+        "Mener les investigations sur les déviations, les non-conformités et les résultats hors spécification, et définir les actions correctives et préventives.",
+        "Gérer la qualification, la maintenance et la performance des équipements du laboratoire.",
+        "Participer aux audits et aux inspections réglementaires.",
+        "Suivre les indicateurs de performance et la documentation, et animer l'amélioration continue."
+      ],
+      "profile": [
+        "Une formation supérieure scientifique chez l'industriel pharmaceutique ; un niveau master, idéalement en toxicologie, chimie ou biologie, chez Eurofins Chemtox.",
+        "Une expérience de direction d'un laboratoire de contrôle en environnement réglementé (pharmacie, biotechnologie, cosmétique ou chimie) ; cinq à sept ans de laboratoire chez Eurofins Chemtox.",
+        "Connaissance des méthodes analytiques, de la microbiologie, des systèmes qualité et de la norme ISO d'accréditation des laboratoires d'essais.",
+        "Un atout : une expérience d'audits, d'inspections et d'investigations.",
+        "Leadership, organisation, rigueur, esprit d'analyse et sens de la décision.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI, en remplacement, à environ une demi-heure au sud-ouest de Saint-Lô pour l'industriel pharmaceutique ; poste à temps plein à Illkirch-Graffenstaden chez Eurofins Chemtox.",
+        "Salaire annoncé de 65 000 à 75 000 € brut annuels (offre Responsable Contrôle Qualité, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The quality control laboratory manager runs the analyses that allow raw materials, packaging components and finished products to be released. You manage a team, deadlines, equipment and the investigations of out-of-specification results. It is a management post, which already assumes many years of experience.",
+    "week": [
+      "Plan the week's analyses around production deadlines.",
+      "Lead the investigation into an out-of-specification (OOS) or out-of-trend (OOT) result and decide on corrective actions.",
+      "Follow the qualification, maintenance and performance of equipment.",
+      "Lead the lab team: schedules, skills, reviews.",
+      "Answer an auditor's or inspector's questions on the laboratory's documentation."
+    ],
+    "skills": [
+      {
+        "text": "Command of physico-chemical and microbiological analytical methods",
+        "phd": true
+      },
+      {
+        "text": "Interpreting results and root cause analysis",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and procedures in French and English",
+        "phd": true
+      },
+      {
+        "text": "Managing a team of technicians and analysts",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of good manufacturing practice (GMP) and of the ISO accreditation standard for testing laboratories",
+        "phd": false
+      },
+      {
+        "text": "Managing a budget, investments and equipment qualification",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem asks for more than five years of experience in quality control or quality assurance in the pharmaceutical field, with a state doctorate in pharmacy, an engineering school degree or a quality master's.",
+      "The Michael Page ad at a pharmaceutical manufacturer asks for experience running a quality control laboratory in a regulated environment; the Eurofins Chemtox ad, in analytical toxicology, asks for five to seven years of laboratory experience, ideally with management.",
+      "The most realistic path starts with a managerial or lead post in an analytical laboratory, then a first team."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "I have no figure specific to this career. The closest Apec family, \"quality jobs\", which includes quality officer, quality engineer, quality manager and quality assurance pharmacist: median €51k gross per year (fixed and variable) among private-sector managers; 80% earn between €38k and €76k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and a job family broader than quality control in a pharmaceutical laboratory; they are not starting salaries. The Michael Page ad, quoted in the typical job ad, gives a figure specific to the post."
+    },
+    "employers": [
+      "Pharmaceutical manufacturers with an on-site control laboratory.",
+      "Independent analytical laboratories, such as Eurofins Chemtox, the analytical toxicology laboratory of a large testing group.",
+      "Biotechnology, cosmetics and chemical groups that have a quality laboratory."
+    ],
+    "edge": [
+      "Having already led investigations into out-of-specification results and being able to explain the logic.",
+      "Having managed, even without a title: supervising interns, running a platform.",
+      "Good knowledge of the ISO accreditation standard for testing laboratories and of inspections by the authorities."
+    ],
+    "pitfalls": [
+      "Aiming for this post straight after the PhD: the ads already ask for several years of regulated laboratory experience.",
+      "Underestimating management time (schedule, budget, relations with production) compared with the analysis itself."
+    ],
+    "notForYou": [
+      "You prefer to stay at the bench and do not want to manage.",
+      "You dislike trade-offs between production deadlines and analytical requirements."
+    ],
+    "thisWeek": "Write one page on how you would handle an out-of-specification result in a control laboratory: what you check first, who you warn, which evidence you keep.",
+    "jobAd": {
+      "title": "Quality Control Laboratory Manager",
+      "employer": "Pharmaceutical manufacturer or analytical laboratory",
+      "context": "The site's quality control laboratory is looking for a manager, as a replacement, to guarantee the reliability of results and release deadlines.",
+      "missions": [
+        "Lead and develop the quality control laboratory team, of about twenty people.",
+        "Plan control activities to meet deadlines.",
+        "Oversee physico-chemical and microbiological testing for the release of raw materials, packaging components and finished products.",
+        "Lead investigations into deviations, non-conformities and out-of-specification results, and define corrective and preventive actions.",
+        "Manage the qualification, maintenance and performance of laboratory equipment.",
+        "Take part in audits and regulatory inspections.",
+        "Follow performance indicators and documentation, and drive continuous improvement."
+      ],
+      "profile": [
+        "Higher education in a scientific field at the pharmaceutical manufacturer; a master's level, ideally in toxicology, chemistry or biology, at Eurofins Chemtox.",
+        "Experience running a quality control laboratory in a regulated environment (pharma, biotech, cosmetics or chemicals); five to seven years of laboratory work at Eurofins Chemtox.",
+        "Knowledge of analytical methods, microbiology, quality systems and the ISO accreditation standard for testing laboratories.",
+        "A plus: experience of audits, inspections and investigations.",
+        "Leadership, organisation, rigour, analytical thinking and decision-making.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Permanent contract, as a replacement, about half an hour south-west of Saint-Lô for the pharmaceutical manufacturer; full-time post in Illkirch-Graffenstaden at Eurofins Chemtox.",
+        "Salary advertised at €65,000 to €75,000 gross per year (Responsable Contrôle Qualité ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

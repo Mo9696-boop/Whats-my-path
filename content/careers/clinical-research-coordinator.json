@@ -1,0 +1,246 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-research-coordinator",
+  "slug": "coordinateur-etudes-cliniques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Coordinateur d'études cliniques",
+    "ARC coordinateur",
+    "ARC Lead",
+    "Clinical Trial Coordinator",
+    "Chef de projet clinique"
+  ],
+  "search": "coordinateur d'études cliniques",
+  "research": false,
+  "related": [
+    "clinical-research-associate",
+    "clinical-project-manager",
+    "clinical-data-manager"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Coordinateur d'études cliniques",
+      "year": 2023,
+      "url": "https://www.snitem.fr/wp-content/uploads/2023/09/Coordinateur-etudes-cliniques-2023.pdf"
+    },
+    {
+      "name": "CIDJ, fiche métier Attaché / Attachée de recherche clinique",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/attache-attachee-de-recherche-clinique"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Clinical Trial Manager (CDD), société de santé numérique, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/resilience/jobs/clinical-operations-manager_paris_RC_yDPbbK6",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Alternant Chargé Coordination Études Cliniques Internationales, laboratoire pharmaceutique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/servier/jobs/alternant-charge-coordination-etudes-cliniques-internationales-h-f_gif-sur-yvette",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef·fe de Projet, Recherche Clinique, éditeur de logiciels pour la recherche clinique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/skezi/jobs/chef-fe-de-projets-e-sante-f-h_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Coordinateur d'études cliniques, Snitem (pas une offre, utilisée pour cadrer le profil)",
+      "url": "https://www.snitem.fr/wp-content/uploads/2023/09/Coordinateur-etudes-cliniques-2023.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le coordinateur d'études cliniques pilote le déroulement d'une ou plusieurs études, au-dessus des attachés de recherche clinique : planning, budget, prestataires, dossiers réglementaires, qualité. C'est un poste d'expérience : selon le Snitem, il faut avoir été attaché de recherche clinique avant. L'intitulé varie beaucoup, on le croise aussi sous « chef de projet clinique » ou « ARC coordinateur ».",
+    "week": [
+      "Planifier chaque étude et suivre l'avancement des inclusions et des visites de monitoring.",
+      "Valider avec l'équipe médicale la sélection des centres, le protocole et les cahiers d'observation.",
+      "Préparer les dossiers destinés à l'ANSM et aux comités de protection des personnes (CPP), et suivre leur dépôt.",
+      "Suivre le budget et les prestataires, et négocier délais et moyens.",
+      "Animer et former les attachés de recherche clinique et les investigateurs.",
+      "Rédiger ou relire les documents de l'étude, comme les procédures et les rapports d'avancement."
+    ],
+    "skills": [
+      {
+        "text": "Planification et suivi de plusieurs études en parallèle",
+        "phd": false
+      },
+      {
+        "text": "Connaissance fine des bonnes pratiques cliniques et de la réglementation des essais",
+        "phd": false
+      },
+      {
+        "text": "Négociation avec des prestataires et des fournisseurs",
+        "phd": false
+      },
+      {
+        "text": "Encadrement et animation d'une équipe d'ARC",
+        "phd": false
+      },
+      {
+        "text": "Lecture critique de l'information scientifique et synthèse",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise des outils d'essais cliniques et du monitoring à distance ou centralisé",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le plus souvent après plusieurs années comme attaché de recherche clinique : le Snitem demande une expérience d'ARC et au moins trois ans sur un poste similaire.",
+      "Le Snitem cite comme diplômes un diplôme d'ingénieur ou un master scientifique ou biomédical, ou un doctorat d'exercice de médecine ou de pharmacie. Il ne cite pas le doctorat de recherche : l'expérience d'ARC reste la condition.",
+      "Depuis la thèse, le chemin passe donc par un premier poste d'ARC, puis par la coordination, que le CIDJ cite parmi les évolutions du métier d'ARC."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire de ce poste précis, dont l'intitulé recouvre des niveaux très différents selon les entreprises. Selon le Snitem, « chef de projet clinique » désigne aussi ce poste."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et biotechs qui conduisent leurs propres études.",
+      "Sociétés de recherche sous contrat (CRO), où l'on trouve des intitulés voisins comme « ARC lead ».",
+      "Fabricants de dispositifs médicaux, dont le Snitem décrit ce poste dans son secteur.",
+      "Medtechs et sociétés de santé numérique qui sponsorisent des études."
+    ],
+    "edge": [
+      "Si votre thèse a associé des cliniciens, des plateformes et des financeurs, vous avez déjà coordonné un projet avec plusieurs partenaires : c'est le cœur du poste.",
+      "Une aire thérapeutique maîtrisée, comme l'oncologie, rassure les promoteurs et les investigateurs.",
+      "Votre habitude de synthétiser une information scientifique dense pour des non-spécialistes."
+    ],
+    "pitfalls": [
+      "Postuler sans expérience d'ARC : le Snitem la juge nécessaire, et c'est le vrai point d'entrée.",
+      "Se fier au seul intitulé : il se recoupe d'une entreprise à l'autre, lisez les missions de l'offre.",
+      "Sous-estimer la part de gestion (budgets, prestataires, planning) par rapport à la science."
+    ],
+    "notForYou": [
+      "Vous voulez rester au contact direct des patients ou de la donnée brute.",
+      "Passer vos journées à suivre des plannings d'inclusion, des budgets de centres et des prestataires ne vous attire pas."
+    ],
+    "thisWeek": "Relevez dans trois offres de coordinateur, de chef de projet clinique ou d'ARC lead les missions qui reviennent. Notez en face une situation de votre thèse où vous avez tenu un planning avec plusieurs partenaires.",
+    "jobAd": {
+      "title": "Coordinateur d'études cliniques",
+      "employer": "Promoteur industriel (laboratoire, biotech ou medtech) ou société de recherche sous contrat",
+      "context": "Le coordinateur est rattaché au responsable des études ou des opérations cliniques. Il pilote plusieurs études menées en France et encadre ou coordonne les attachés de recherche clinique.",
+      "missions": [
+        "Assurer le suivi quotidien des études : planning, jalons et avancement des inclusions.",
+        "Suivre la sélection, la mise en place et la clôture des centres, avec l'appui des ARC.",
+        "Suivre les conventions et les budgets des centres ainsi que les prestataires.",
+        "Tenir à jour le dossier maître de l'étude (eTMF), les tableaux de suivi et les procédures.",
+        "Veiller au respect des bonnes pratiques cliniques et de la réglementation française et européenne, y compris la protection des données.",
+        "Préparer les dossiers soumis à l'ANSM et aux CPP, et animer les réunions de l'équipe d'étude."
+      ],
+      "profile": [
+        "Un diplôme scientifique de niveau master (sciences de la vie, pharmacie, ingénierie biomédicale), ou un doctorat de médecine ou de pharmacie.",
+        "Plusieurs années en recherche clinique, comme ARC, gestionnaire de centre ou chef de projet junior : deux ans dans l'offre la plus accessible, trois ans pour le Snitem.",
+        "Connaissance des bonnes pratiques cliniques et de la réglementation européenne des essais.",
+        "Français et anglais professionnels.",
+        "Organisation, sens des priorités et capacité à tenir plusieurs études en parallèle."
+      ],
+      "conditions": [
+        "Contrat variable selon l'offre : CDI ou CDD de douze mois dans les offres consultées.",
+        "Télétravail total ou partiel selon les offres.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A clinical trial coordinator steers one or several studies, above the clinical research associates: planning, budget, providers, regulatory files, quality. It is an experienced post: according to Snitem, you need to have been a clinical research associate first. The title varies a lot; you will also meet it as \"clinical project manager\" or \"CRA coordinator\".",
+    "week": [
+      "Plan each study and follow the progress of enrolment and monitoring visits.",
+      "Validate with the medical team the choice of sites, the protocol and the case report forms.",
+      "Prepare the files for the ANSM and the ethics committees (CPP), and follow their submission.",
+      "Follow the budget and the providers, and negotiate deadlines and resources.",
+      "Lead and train the clinical research associates and the investigators.",
+      "Write or review the study documents, such as procedures and progress reports."
+    ],
+    "skills": [
+      {
+        "text": "Planning and following several studies in parallel",
+        "phd": false
+      },
+      {
+        "text": "Detailed knowledge of good clinical practice and trial regulations",
+        "phd": false
+      },
+      {
+        "text": "Negotiation with providers and suppliers",
+        "phd": false
+      },
+      {
+        "text": "Managing and leading a team of CRAs",
+        "phd": false
+      },
+      {
+        "text": "Critical reading and synthesis of scientific information",
+        "phd": true
+      },
+      {
+        "text": "Fluent English",
+        "phd": true
+      },
+      {
+        "text": "Command of clinical trial tools and of remote or centralised monitoring",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Most often after several years as a clinical research associate: Snitem asks for CRA experience and at least three years in a similar post.",
+      "Snitem lists an engineering degree or a scientific or biomedical master's, or a professional doctorate in medicine or pharmacy. It does not list the research doctorate: CRA experience remains the condition.",
+      "From a PhD, the path therefore goes through a first CRA post, then coordination, which CIDJ lists among the next steps for CRAs."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of this specific post, whose title covers very different levels depending on the company. According to Snitem, \"clinical project manager\" also names this post."
+    },
+    "employers": [
+      "Pharmaceutical companies and biotechs that run their own studies.",
+      "Contract research organisations (CROs), where you find nearby titles such as \"CRA lead\".",
+      "Medical device manufacturers, whose trade body Snitem describes this post in its sector.",
+      "Medtechs and digital health companies that sponsor studies."
+    ],
+    "edge": [
+      "If your PhD brought together clinicians, platforms and funders, you have already coordinated a project with several partners: that is the heart of the job.",
+      "A mastered therapeutic area, such as oncology, reassures sponsors and investigators.",
+      "Your habit of synthesising dense scientific information for non-specialists."
+    ],
+    "pitfalls": [
+      "Applying without CRA experience: Snitem deems it necessary, and it is the real way in.",
+      "Relying on the title alone: it overlaps from one company to another, so read the ad's missions.",
+      "Underestimating the share of management (budgets, providers, planning) compared with science."
+    ],
+    "notForYou": [
+      "You want to stay in direct contact with patients or raw data.",
+      "Spending your days following enrolment plans, site budgets and providers does not appeal to you."
+    ],
+    "thisWeek": "Pick out, in three ads for a coordinator, a clinical project manager or a CRA lead, the missions that keep coming back. Next to each, note a situation from your PhD where you kept to a schedule with several partners.",
+    "jobAd": {
+      "title": "Clinical Trial Coordinator",
+      "employer": "Industrial sponsor (pharma, biotech or medtech) or contract research organisation",
+      "context": "The coordinator reports to the head of clinical studies or clinical operations. They steer several studies run in France and lead or coordinate the clinical research associates.",
+      "missions": [
+        "Follow the studies day to day: schedule, milestones and enrolment progress.",
+        "Follow the selection, set-up and closure of sites, with the support of the CRAs.",
+        "Follow the agreements and budgets with the sites, as well as the providers.",
+        "Keep the trial master file (eTMF), the tracking sheets and the procedures up to date.",
+        "Ensure compliance with good clinical practice and with French and European regulations, including data protection.",
+        "Prepare the files submitted to the ANSM and the CPPs, and run the study team meetings."
+      ],
+      "profile": [
+        "A scientific degree at master's level (life sciences, pharmacy, biomedical engineering), or a doctorate in medicine or pharmacy.",
+        "Several years in clinical research, as a CRA, site manager or junior project manager: two years in the most accessible ad, three years for Snitem.",
+        "Knowledge of good clinical practice and of European trial regulations.",
+        "Professional French and English.",
+        "Organisation, a sense of priorities and the ability to run several studies in parallel."
+      ],
+      "conditions": [
+        "Contract varies with the ad: permanent or twelve-month fixed-term in the ads consulted.",
+        "Full or partial remote work depending on the ad.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

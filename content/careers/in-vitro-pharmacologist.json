@@ -1,0 +1,232 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "in-vitro-pharmacologist",
+  "slug": "pharmacologue-in-vitro",
+  "updated": "2026-12-21",
+  "titles": [
+    "Pharmacologue in vitro",
+    "Biologiste essais biologiques",
+    "In Vitro Pharmacology Scientist",
+    "Scientifique de criblage",
+    "Ingénieur biologie de découverte"
+  ],
+  "search": "pharmacologie in vitro",
+  "research": true,
+  "related": [
+    "immunology-oncology-scientist",
+    "molecular-cell-biologist",
+    "phd-research-scientist-industry"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Principal Biologist, biotech de découverte de médicaments par IA, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/principal-biologist_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biology Discovery Lead, biotech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Scientist In Vitro Pharmacology, groupe pharmaceutique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/servier/jobs/senior-scientist-in-vitro-pharmacology-h-f_gif-sur-yvette",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le pharmacologue in vitro teste l'effet de molécules sur des cellules ou des protéines, au moyen d'essais biologiques qu'il conçoit, valide et fait tourner à la chaîne. Ses résultats décident quelles molécules la chimie doit améliorer et lesquelles on abandonne. C'est un poste proche de la paillasse de thèse, mais avec des critères de décision explicites.",
+    "week": [
+      "Concevoir et valider des essais biochimiques et cellulaires pour classer des molécules candidates.",
+      "Faire tourner les essais primaires et secondaires, et analyser les courbes dose-réponse.",
+      "Interpréter les résultats avec les équipes de chimie et de modélisation pour guider le choix des molécules.",
+      "Piloter les prestataires qui réalisent une partie des essais.",
+      "Présenter l'avancement du programme et les critères de décision."
+    ],
+    "skills": [
+      {
+        "text": "Conception et validation d'essais cellulaires et biochimiques",
+        "phd": true
+      },
+      {
+        "text": "Analyse de courbes dose-réponse et de données de criblage",
+        "phd": true
+      },
+      {
+        "text": "Culture cellulaire en deux et trois dimensions, cytométrie en flux et imagerie",
+        "phd": true
+      },
+      {
+        "text": "Collaboration avec la chimie et la modélisation",
+        "phd": false
+      },
+      {
+        "text": "Pilotage de prestataires de recherche sous contrat",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports et présentation de résultats",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un doctorat en biologie, en pharmacologie ou en immunologie, comme le demandent les offres de biotechs de découverte consultées, avec une expérience en découverte de médicaments allant de plus de deux ans à huit ans selon le niveau du poste.",
+      "Avec un doctorat en biologie cellulaire ou moléculaire du cancer et une pratique des modèles cellulaires en deux et trois dimensions, des organoïdes et de l'édition génomique CRISPR : c'est le profil d'une offre de groupe pharmaceutique, qui demande plus de cinq ans d'expérience.",
+      "Par un premier poste de scientifique dans une biotech de découverte, avant de viser un poste de responsable de cascade de tests."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025). C'est la famille la plus proche du poste, elle ne l'isole pas.",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Biotechs de découverte de médicaments par intelligence artificielle, par exemple Aqemia à Paris.",
+      "Biotechs de découverte en oncologie et en immuno-oncologie, par exemple Generare Bioscience à Paris.",
+      "Groupes pharmaceutiques avec une plateforme de modèles cellulaires, par exemple Servier à Gif-sur-Yvette."
+    ],
+    "edge": [
+      "Une pratique d'essais sur des cellules immunitaires ou tumorales, très demandée en oncologie et en immuno-oncologie.",
+      "Avoir conçu un essai de bout en bout et en connaître les limites.",
+      "La pratique de modèles cellulaires complexes, comme les organoïdes, ou de l'édition génomique CRISPR, citées dans l'offre d'un groupe pharmaceutique."
+    ],
+    "pitfalls": [
+      "Ne pas préciser vos essais : modèles cellulaires, lectures, volumes.",
+      "Ne pas chiffrer l'impact d'une décision que vos résultats ont permis.",
+      "Viser un poste de responsable de cascade de tests ou de chef de laboratoire sans l'expérience d'industrie demandée : jusqu'à huit ans dans une offre, plus de cinq ans dans une autre."
+    ],
+    "notForYou": [
+      "Vous préférez un seul sujet creusé pendant des années à un portefeuille de projets qui change.",
+      "Un critère de décision strict, qui arrête un projet, vous heurte."
+    ],
+    "thisWeek": "Décrivez en cinq lignes l'essai principal de votre thèse comme une fiche d'essai : cible, système cellulaire, lecture, contrôles, reproductibilité, limites, puis joignez une courbe dose-réponse avec sa concentration inhibitrice médiane, tracée dans GraphPad ou R.",
+    "jobAd": {
+      "title": "Biologiste de découverte, essais cellulaires en oncologie et immuno-oncologie",
+      "employer": "Biotech de découverte de médicaments, de vingt à quatre-vingt-cinq salariés, à Paris",
+      "context": "L'équipe de biologie construit la cascade d'essais qui évalue des molécules innovantes, en lien avec les équipes de chimie et de modélisation. Elle travaille aussi avec des prestataires de recherche sous contrat.",
+      "missions": [
+        "Concevoir, développer et valider des essais biologiques pour classer les molécules.",
+        "Faire tourner les essais en immuno-oncologie sur des modèles cellulaires, de la cascade de criblage aux essais de mécanisme d'action.",
+        "Analyser et interpréter les données pour décider du devenir des molécules, et élucider le mécanisme d'action.",
+        "Collaborer avec la chimie médicinale et la modélisation pour guider la conception de nouvelles molécules.",
+        "Piloter les prestataires et suivre leurs résultats.",
+        "Présenter les résultats aux équipes et à la direction scientifique."
+      ],
+      "profile": [
+        "Un doctorat en biologie, en pharmacologie ou en immunologie.",
+        "Une expérience en découverte de médicaments, de plus de deux ans à huit ans selon le niveau du poste, avec idéalement un parcours de molécules de petite taille du criblage à la sélection du candidat.",
+        "Une pratique des essais cellulaires, de la cytométrie en flux et de l'analyse de données.",
+        "Esprit d'équipe, rigueur et goût de la décision fondée sur les données.",
+        "Un anglais courant."
+      ],
+      "conditions": [
+        "CDI à Paris, avec un télétravail de un à deux jours par semaine dans les offres de biotechs.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An in vitro pharmacologist tests the effect of molecules on cells or proteins, through bioassays that he or she designs, validates and runs in series. The results decide which molecules chemistry must improve and which are dropped. It is a post close to the PhD bench, but with explicit decision criteria.",
+    "week": [
+      "Design and validate biochemical and cell-based assays to rank candidate molecules.",
+      "Run primary and secondary assays, and analyse dose-response curves.",
+      "Interpret results with the chemistry and modelling teams to guide molecule selection.",
+      "Manage the providers that run part of the assays.",
+      "Present programme progress and the decision criteria."
+    ],
+    "skills": [
+      {
+        "text": "Design and validation of cell-based and biochemical assays",
+        "phd": true
+      },
+      {
+        "text": "Analysis of dose-response curves and screening data",
+        "phd": true
+      },
+      {
+        "text": "Cell culture in two and three dimensions, flow cytometry and imaging",
+        "phd": true
+      },
+      {
+        "text": "Collaboration with chemistry and modelling",
+        "phd": false
+      },
+      {
+        "text": "Management of contract research providers",
+        "phd": false
+      },
+      {
+        "text": "Report writing and presentation of results",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a PhD in biology, pharmacology or immunology, as the discovery biotech ads consulted ask, with drug discovery experience ranging from more than two years to eight years depending on the level of the post.",
+      "With a PhD in cancer cell or molecular biology and practice in two- and three-dimensional cell models, organoids and CRISPR genome editing: this is the profile of a pharmaceutical group ad, which asks for more than five years of experience.",
+      "Through a first scientist post in a discovery biotech, before aiming at an assay cascade lead post."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition). It is the closest family to the post, not an isolated figure.",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "AI-driven drug discovery biotechs, for example Aqemia in Paris.",
+      "Oncology and immuno-oncology discovery biotechs, for example Generare Bioscience in Paris.",
+      "Pharmaceutical groups with a cell model platform, for example Servier in Gif-sur-Yvette."
+    ],
+    "edge": [
+      "Practice with assays on immune or tumour cells, much in demand in oncology.",
+      "Having designed an assay end to end and knowing its limits.",
+      "Practice with complex cell models, such as organoids, or CRISPR genome editing, cited in a pharmaceutical group ad."
+    ],
+    "pitfalls": [
+      "Not specifying your assays: cell models, readouts, volumes.",
+      "Not quantifying the impact of a decision your results made possible.",
+      "Aiming at an assay cascade lead or lab lead post without the industry experience asked for: up to eight years in one ad, more than five in another."
+    ],
+    "notForYou": [
+      "You prefer one subject dug into for years to a changing portfolio of projects.",
+      "A strict decision criterion that stops a project hurts you."
+    ],
+    "thisWeek": "Describe in five lines the main assay of your PhD as an assay sheet: target, cell system, readout, controls, reproducibility, limits, then attach a dose-response curve with its median inhibitory concentration, plotted in GraphPad or R.",
+    "jobAd": {
+      "title": "Discovery Biologist, cell-based assays in oncology and immuno-oncology",
+      "employer": "Drug discovery biotech, between twenty and eighty-five employees, in Paris",
+      "context": "The biology team builds the assay cascade that evaluates innovative molecules, working with the chemistry and modelling teams. It also works with contract research providers.",
+      "missions": [
+        "Design, develop and validate biological assays to rank molecules.",
+        "Run immuno-oncology assays on cell models, from the screening cascade to mechanism of action assays.",
+        "Analyse and interpret data to decide the fate of molecules, and elucidate the mechanism of action.",
+        "Collaborate with medicinal chemistry and modelling to guide the design of new molecules.",
+        "Manage the providers and follow their results.",
+        "Present results to the teams and to scientific management."
+      ],
+      "profile": [
+        "A PhD in biology, pharmacology or immunology.",
+        "Drug discovery experience, from more than two years to eight years depending on the level of the post, ideally with a track record on small molecules from screening to candidate selection.",
+        "Practice in cell-based assays, flow cytometry and data analysis.",
+        "Team spirit, rigour and a taste for data-driven decisions.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris, with one to two days of remote work per week in the biotech ads.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

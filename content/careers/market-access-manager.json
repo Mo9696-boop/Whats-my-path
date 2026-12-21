@@ -1,0 +1,215 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "market-access-manager",
+  "slug": "responsable-acces-au-marche",
+  "updated": "2026-12-21",
+  "titles": [
+    "Responsable accès au marché",
+    "Chargé d'accès au marché",
+    "Directeur accès au marché",
+    "Market access manager"
+  ],
+  "search": "accès au marché",
+  "research": false,
+  "related": [
+    "pricing-reimbursement-manager",
+    "regulatory-affairs-specialist",
+    "health-life-sciences-legal-counsel"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable Accès au marché, Bayer, Connexion Emploi (archivée en juillet 2026)",
+      "url": "https://connexion-emploi.com/fr/o/responsable-acces-au-marche-f-h-d-lille",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Directeur Accès au marché, Bayer, Connexion Emploi (archivée en juillet 2026)",
+      "url": "https://connexion-emploi.com/fr/o/directeur-acces-au-marche-f-h-d-lille",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Guide Leem « Le pharmacien dans les entreprises du médicament », 2017, fiche « Chargé de market access » (guide de l'employeur, pas une annonce)",
+      "url": "https://www.leem.org/sites/default/files/LEEM_GUIDE-PHARMACIEN-20170410_0.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable accès au marché prépare et défend, en France, les dossiers qui permettent qu'un médicament soit remboursé à un prix négocié : dossier pour la Commission de la transparence de la HAS (niveau d'ASMR revendiqué), avis médico-économique de la CEESP, négociation du prix avec le CEPS. Le Leem décrit le métier comme ouvert aux médecins et aux pharmaciens, avec un master en économie de la santé très apprécié, et les offres consultées demandent trois ans d'expérience en market access.",
+    "week": [
+      "Rédiger le dossier de demande de prix et de remboursement à déposer auprès des instances françaises (Commission de la transparence, CEESP, CEPS).",
+      "Construire l'argumentaire médico-économique et la revendication d'ASMR à partir des essais cliniques et des données en vie réelle.",
+      "Préparer la négociation de prix avec le CEPS et en suivre les étapes avec la direction et l'équipe globale.",
+      "Piloter les études après commercialisation demandées pour maintenir le prix et le remboursement.",
+      "Faire une veille sur les avis, les prix et les remboursements des produits concurrents.",
+      "Présenter la position de la France aux équipes globales avant un lancement ou une nouvelle indication."
+    ],
+    "skills": [
+      {
+        "text": "Lecture critique d'essais cliniques et d'études de résultats, pour en tirer l'argument de valeur",
+        "phd": true
+      },
+      {
+        "text": "Synthèse d'arguments scientifiques pour des décideurs institutionnels",
+        "phd": true
+      },
+      {
+        "text": "Statistiques de base et lecture d'analyses médico-économiques",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la procédure française de prix et de remboursement (Commission de la transparence, CEPS, critères d'ASMR et de SMR)",
+        "phd": false
+      },
+      {
+        "text": "Économie de la santé et modélisation médico-économique",
+        "phd": false
+      },
+      {
+        "text": "Négociation avec les institutions et travail avec les équipes globales, en anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de responsable accès au marché consultée demande un diplôme de pharmacien ou de médecin, ou un bac plus cinq en sciences ou en économie de la santé, avec au moins trois ans d'expérience en market access dans l'industrie pharmaceutique ou une fonction similaire.",
+      "L'offre de directeur consultée demande une formation supérieure (pharmacie, économie de la santé, école de commerce, sciences), au moins quinze ans d'expérience dans l'industrie pharmaceutique et une expérience de management, idéalement en comité de direction.",
+      "Le guide Leem (une édition ancienne) indique que le métier de chargé de market access est accessible aux médecins et aux pharmaciens, les pharmaciens ayant complété leur cursus par un master en économie de la santé étant vivement appréciés."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un responsable accès au marché : aucune des offres consultées n'affiche de salaire."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et leurs filiales françaises, comme Bayer à Lille (offres consultées).",
+      "Cabinets de conseil et prestataires en market access : le guide Leem précise qu'une partie des entreprises fait appel à de la prestation externe pour ces activités."
+    ],
+    "edge": [
+      "Un master ou un diplôme universitaire en économie de la santé, que le Leem apprécie vivement.",
+      "Une expérience d'évaluation des données cliniques et de rédaction d'un dossier de prix ou de remboursement.",
+      "Une connaissance concrète de la Commission de la transparence, de ses critères et du rôle du CEPS, que l'offre Bayer demande."
+    ],
+    "pitfalls": [
+      "Viser ce poste sans connaître la procédure française : l'offre Bayer demande une bonne connaissance du système de soins et des critères de la Commission de la transparence.",
+      "Croire que la science suffit : le poste est aussi économique et institutionnel, avec une négociation de prix à la clé.",
+      "Viser le poste de directeur trop tôt : l'offre consultée demande quinze ans d'expérience dans l'industrie."
+    ],
+    "notForYou": [
+      "Vous préférez produire des données brutes plutôt que les défendre devant des évaluateurs et des négociateurs de prix.",
+      "Vous n'aimez pas que votre travail se joue sur une décision institutionnelle (avis de la Commission de la transparence, prix fixé avec le CEPS), sur laquelle vous n'avez pas la main."
+    ],
+    "thisWeek": "Choisissez un médicament récent et lisez son avis sur le site de la HAS : relevez le niveau d'ASMR, les études sur lesquelles il s'appuie et ce que la Commission de la transparence a jugé insuffisant.",
+    "jobAd": {
+      "title": "Responsable accès au marché",
+      "employer": "Laboratoire pharmaceutique, filiale française d'un groupe",
+      "context": "L'équipe accès au marché d'un laboratoire pharmaceutique à Lille cherche un responsable pour préparer les dossiers de prix et de remboursement de ses produits, avec les instances françaises et les équipes globales.",
+      "missions": [
+        "Préparer et rédiger les dossiers de demande de statut prix et remboursement auprès des instances françaises (CEESP, DGOS et DSS, CEPS).",
+        "Préparer le lancement de nouveaux produits et de nouvelles indications, avec des plans d'engagement des parties prenantes.",
+        "Produire l'argumentaire médico-économique, notamment les revendications d'ASMR et les données pour les négociations de prix.",
+        "Représenter la France auprès des équipes globales.",
+        "Gérer les études après commercialisation nécessaires au maintien du statut de prix et de remboursement.",
+        "Assurer une veille concurrentielle sur le prix et le remboursement."
+      ],
+      "profile": [
+        "Diplôme de pharmacien ou de médecin, ou bac plus cinq en sciences ou en économie de la santé.",
+        "Au moins trois ans d'expérience en market access dans l'industrie pharmaceutique ou une fonction similaire.",
+        "Bonne connaissance du système de soins français et des critères de la Commission de la transparence.",
+        "Forte capacité d'analyse et de rédaction, et aptitude au travail transversal et en mode projet.",
+        "Anglais courant."
+      ],
+      "conditions": [
+        "CDI à Lille, selon l'offre archivée en juillet.",
+        "Aucun salaire n'est affiché dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The market access manager prepares and defends, in France, the dossiers that get a medicine reimbursed at a negotiated price: the dossier for the HAS Transparency Committee (claimed ASMR level, i.e. improvement in medical benefit), the CEESP health-economic opinion, and price negotiation with the CEPS. Leem describes the job as open to physicians and pharmacists, with a master's in health economics highly valued, and the ads consulted ask for three years of market access experience.",
+    "week": [
+      "Write the price and reimbursement application to file with the French bodies (Transparency Committee, CEESP, CEPS).",
+      "Build the health-economic argument and the ASMR claim from clinical trials and real-world data.",
+      "Prepare the price negotiation with the CEPS and follow its steps with management and the global team.",
+      "Run the post-marketing studies requested to maintain price and reimbursement.",
+      "Monitor opinions, prices and reimbursement of competing products.",
+      "Present France's position to global teams before a launch or a new indication."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading of clinical trials and outcome studies, to draw the value argument",
+        "phd": true
+      },
+      {
+        "text": "Synthesis of scientific arguments for institutional decision-makers",
+        "phd": true
+      },
+      {
+        "text": "Basic statistics and reading of health-economic analyses",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of the French price and reimbursement procedure (Transparency Committee, CEPS, ASMR and SMR criteria)",
+        "phd": false
+      },
+      {
+        "text": "Health economics and health-economic modelling",
+        "phd": false
+      },
+      {
+        "text": "Negotiation with institutions and work with global teams, in fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The market access manager ad consulted asks for a pharmacy or medical degree, or a five-year degree in science or health economics, with at least three years of market access experience in the pharmaceutical industry or a similar function.",
+      "The director ad consulted asks for higher education (pharmacy, health economics, business school, science), at least fifteen years of experience in the pharmaceutical industry and management experience, ideally on an executive committee.",
+      "The Leem guide (an older edition) says the market access officer job is open to physicians and pharmacists, with pharmacists who completed their studies with a master's in health economics highly valued."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of a market access manager: none of the ads consulted shows a salary."
+    },
+    "employers": [
+      "Pharmaceutical companies and their French subsidiaries, such as Bayer in Lille (ads consulted).",
+      "Market access consultancies and service providers: the Leem guide notes that some companies use external services for these activities."
+    ],
+    "edge": [
+      "A master's or university diploma in health economics, which Leem values highly.",
+      "Experience of evaluating clinical data and writing a price or reimbursement dossier.",
+      "Concrete knowledge of the Transparency Committee, its criteria and the role of the CEPS, which the Bayer ad asks for."
+    ],
+    "pitfalls": [
+      "Aiming for this post without knowing the French procedure: the Bayer ad asks for good knowledge of the healthcare system and of the Transparency Committee criteria.",
+      "Believing that science is enough: the job is also economic and institutional, with a price negotiation at stake.",
+      "Aiming for the director post too early: the ad consulted asks for fifteen years of experience in industry."
+    ],
+    "notForYou": [
+      "You prefer producing raw data to defending it in front of evaluators and price negotiators.",
+      "You do not like your work being decided by an institutional decision (Transparency Committee opinion, price set with the CEPS) that you do not control."
+    ],
+    "thisWeek": "Pick a recent medicine and read its opinion on the HAS website: note the ASMR level, the studies it relies on and what the Transparency Committee judged insufficient.",
+    "jobAd": {
+      "title": "Market access manager",
+      "employer": "Pharmaceutical company, French subsidiary of a group",
+      "context": "The market access team of a pharmaceutical company in Lille is looking for a manager to prepare the price and reimbursement dossiers for its products, with the French bodies and global teams.",
+      "missions": [
+        "Prepare and write the price and reimbursement status applications to the French bodies (CEESP, DGOS and DSS, CEPS).",
+        "Prepare the launch of new products and new indications, with stakeholder engagement plans.",
+        "Produce the health-economic argument, notably ASMR claims and the data for price negotiations.",
+        "Represent France to the global teams.",
+        "Manage the post-marketing studies needed to maintain price and reimbursement status.",
+        "Run competitive monitoring on price and reimbursement."
+      ],
+      "profile": [
+        "Pharmacy or medical degree, or a five-year degree in science or health economics.",
+        "At least three years of market access experience in the pharmaceutical industry or a similar function.",
+        "Good knowledge of the French healthcare system and of the Transparency Committee criteria.",
+        "Strong analytical and writing skills, and ability to work across teams and on projects.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract in Lille, according to the ad archived in July.",
+        "No salary is shown in the ads consulted."
+      ]
+    }
+  }
+}

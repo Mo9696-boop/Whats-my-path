@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "pharmacoepidemiology-rwe-lead",
+  "slug": "responsable-epidemiologie-vie-reelle",
+  "updated": "2026-12-21",
+  "titles": [
+    "Pharmaco-Epidemiologist",
+    "RWE Epidemiologist",
+    "Epidemiologist, Real World Evidence",
+    "Chef de projet RWE",
+    "Real World Evidence Scientific Lead"
+  ],
+  "search": "épidémiologiste",
+  "research": false,
+  "related": [
+    "biostatistician",
+    "data-scientist",
+    "health-outcomes-researcher"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Ingénieur en recherche clinique (recherche clinique et épidémiologie)",
+      "year": 2026,
+      "url": "https://www.cidj.com/metiers/ingenieur-ingenieure-en-recherche-clinique"
+    },
+    {
+      "name": "Offre Medical Data & Insights Consultant, cabinet de conseil en données de santé, Welcome to the Jungle (offre clôturée)",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/en/companies/quinten/jobs/medical-data-insights-consultant_paris"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Medical Data & Insights Consultant, cabinet de conseil en données de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/quinten/jobs/medical-data-insights-consultant_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior MA and HEOR Biostatistician (poste voisin de biostatisticien), laboratoire pharmaceutique, Servier",
+      "url": "https://jobs.servier.com/job/Gif-sur-Yvette-Medical-Affairs-and-HEOR-Biostatistics-Project-Lead-91190/1354104455/",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable épidémiologie et données en vie réelle conçoit et pilote des études fondées sur des bases de données de santé, des registres ou des cohortes, pour mesurer comment un produit de santé est utilisé, ce qu'il apporte en pratique courante et quels risques il présente. Il travaille en laboratoire pharmaceutique, en société de conseil ou de services en santé, avec des biostatisticiens, des médecins et des data scientists.",
+    "week": [
+      "Transformer une question médicale en protocole d'étude : population, exposition, critères de jugement, facteurs de confusion.",
+      "Vérifier si une base de données (SNDS, dossiers médicaux, registres) permet vraiment de répondre à la question, avec ses listes de codes et ses limites.",
+      "Définir le plan d'analyse avec les biostatisticiens et les data scientists, puis interpréter les résultats avec l'équipe médicale.",
+      "Rédiger protocoles, rapports d'étude, résumés et articles scientifiques.",
+      "Présenter les résultats et leurs limites aux clients et aux équipes internes."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'études observationnelles : population, critères de jugement, biais",
+        "phd": true
+      },
+      {
+        "text": "Statistiques et raisonnement sur les facteurs de confusion",
+        "phd": true
+      },
+      {
+        "text": "Programmation en R, en Python ou en SAS",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique de la littérature et rédaction scientifique",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des bases de données de santé (remboursements, dossiers médicaux, registres)",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du médicament, de la réglementation de santé et de la pratique médicale",
+        "phd": false
+      },
+      {
+        "text": "Dialogue avec des clients ou des équipes non spécialistes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un doctorat ou un master en sciences du vivant, en épidémiologie ou en santé publique, et plus d'un an d'expérience en industrie, en rédaction médicale, en recherche ou en conseil : c'est le niveau demandé par l'offre Quinten consultée.",
+      "Avec un diplôme de médecin ou de pharmacien (cité par l'offre Quinten), ou un doctorat de sciences, en ajoutant une formation d'épidémiologie et une première pratique des bases de données de santé.",
+      "Par une première expérience en recherche clinique, en études observationnelles, en rédaction médicale ou en conseil en santé ; pour un poste plus senior, le poste voisin de biostatisticien RWE chez Servier demande cinq ans d'expérience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur en recherche clinique et épidémiologique débutant, ou jeune pharmacien chercheur : environ 3 000 € brut par mois, selon la fiche métier du CIDJ, avec des primes souvent versées en fin de projet.",
+          "source": 0
+        },
+        {
+          "text": "Offre d'un cabinet de conseil en données de santé à Paris, pour un poste demandant plus d'un an d'expérience : de 42 000 à 50 000 € par an (Welcome to the Jungle, consultée en décembre 2026).",
+          "source": 1
+        }
+      ],
+      "note": "Le chiffre du CIDJ décrit un métier voisin, qui couvre la recherche clinique et l'épidémiologie : c'est un ordre de grandeur de début de carrière, pas un salaire de responsable. Je n'ai pas trouvé de chiffre public pour un poste de responsable en pharmaco-épidémiologie."
+    },
+    "employers": [
+      "Sociétés de conseil en données de santé et en vie réelle, comme Quinten Health (offre consultée).",
+      "Laboratoires pharmaceutiques, dans les équipes d'affaires médicales, de génération de preuves et d'économie de la santé, par exemple chez Servier (offre de biostatisticien RWE et HEOR consultée)."
+    ],
+    "edge": [
+      "Une thèse ou un mémoire décrit comme une étude en vie réelle : question, population, critères de jugement, biais et limites.",
+      "Une expérience concrète d'une base de données de santé : l'offre Quinten cite les bases de remboursement et de dossiers médicaux comme le SNDS ou le CPRD.",
+      "Un exemple d'analyse reproductible en R ou en Python, partagé dans un dépôt public."
+    ],
+    "pitfalls": [
+      "Ne pas préciser avec quelles données vous avez travaillé : l'offre Quinten attend une expérience de bases de remboursement ou de dossiers médicaux (SNDS, CPRD).",
+      "Écrire comme pour une revue académique : une étude en vie réelle répond à une question de décision, avec des délais.",
+      "Réduire l'épidémiologie à un test statistique : l'employeur attend que vous défendiez le choix de la population et des critères de jugement."
+    ],
+    "notForYou": [
+      "Vous voulez mener des essais cliniques ou être au contact direct des patients.",
+      "Vous n'aimez pas expliquer vos méthodes à des clients ou à des médecins non spécialistes."
+    ],
+    "thisWeek": "Reprenez une analyse de votre thèse et décrivez-la en une page comme une étude en vie réelle : question, population, exposition, critère de jugement, facteurs de confusion et source de données, puis ajoutez la liste de ses limites.",
+    "jobAd": {
+      "title": "Consultant données médicales et vie réelle (Medical Data & Insights Consultant)",
+      "employer": "Cabinet de conseil en données de santé",
+      "context": "L'équipe médicale et analytique aide des laboratoires, des hôpitaux et des autorités à exploiter des données de vie réelle. Le poste associe un regard médical, des méthodes épidémiologiques et la relation avec les clients.",
+      "missions": [
+        "Évaluer si les bases de données de vie réelle (remboursements, dossiers médicaux, registres) conviennent à la question posée.",
+        "Apporter l'expertise clinique aux analyses : définir avec les data scientists les variables, les populations d'étude et les listes de codes.",
+        "Aider à interpréter les résultats et rédiger les rapports et les publications.",
+        "Réaliser des revues de la littérature sur une aire thérapeutique pour repérer les besoins non couverts et les pratiques de référence.",
+        "Appuyer les chefs de projet dans la veille concurrentielle et la relation avec les clients.",
+        "Évaluer des partenariats de données.",
+        "Dans le poste voisin de biostatisticien RWE d'un laboratoire pharmaceutique : superviser des analyses observationnelles après commercialisation et rédiger des plans d'analyse statistique."
+      ],
+      "profile": [
+        "Diplôme de médecin ou de pharmacien, doctorat ou master en sciences du vivant.",
+        "Expérience préalable en industrie pharmaceutique, en rédaction médicale, en recherche, en conseil ou en vie réelle, plus d'un an.",
+        "Expérience des bases de remboursement ou de dossiers médicaux (SNDS, CPRD), un atout ou une exigence selon l'offre.",
+        "Programmation en R, en Python ou en SAS ; épidémiologie, statistiques et apprentissage automatique appréciés.",
+        "Connaissance de la réglementation du médicament et du développement clinique ; anglais professionnel."
+      ],
+      "conditions": [
+        "CDI à Paris, dans un cabinet de conseil en données de santé.",
+        "Télétravail occasionnel.",
+        "Rémunération annoncée de 42 000 à 50 000 € par an pour un poste demandant plus d'un an d'expérience (offre Medical Data & Insights Consultant, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The pharmacoepidemiology and real-world evidence lead designs and runs studies based on health databases, registries or cohorts, to measure how a health product is used, what it delivers in routine practice and what risks it carries. The role sits in a pharmaceutical company or a health consultancy or services firm, alongside biostatisticians, physicians and data scientists.",
+    "week": [
+      "Turn a medical question into a study protocol: population, exposure, outcomes, confounders.",
+      "Check whether a database (SNDS, medical records, registries) can really answer the question, with its code lists and its limits.",
+      "Define the analysis plan with biostatisticians and data scientists, then interpret the results with the medical team.",
+      "Write protocols, study reports, abstracts and scientific articles.",
+      "Present results and their limits to clients and internal teams."
+    ],
+    "skills": [
+      {
+        "text": "Designing observational studies: population, outcomes, bias",
+        "phd": true
+      },
+      {
+        "text": "Statistics and reasoning about confounding",
+        "phd": true
+      },
+      {
+        "text": "Programming in R, Python or SAS",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of the literature and scientific writing",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of health databases (claims, medical records, registries)",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of medicines, health regulation and medical practice",
+        "phd": false
+      },
+      {
+        "text": "Dialogue with clients and non-specialist teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a PhD or a master's in life sciences, epidemiology or public health, and more than one year of experience in industry, medical writing, research or consulting: this is the level asked for by the Quinten ad consulted.",
+      "With a medical or pharmacy degree (named in the Quinten ad), or a science PhD, by adding epidemiology training and a first practice of health databases.",
+      "Through a first experience in clinical research, observational studies, medical writing or health consulting; for a more senior post, the neighbouring RWE biostatistician post at Servier asks for five years of experience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level clinical and epidemiological research engineer, or young research pharmacist: about €3,000 gross per month, according to the CIDJ career sheet, with bonuses often paid at the end of a project.",
+          "source": 0
+        },
+        {
+          "text": "Ad from a health data consultancy in Paris, for a post asking for more than one year of experience: €42,000 to €50,000 per year (Welcome to the Jungle, consulted December 2026).",
+          "source": 1
+        }
+      ],
+      "note": "The CIDJ figure describes a neighbouring job that covers clinical research and epidemiology: it is an order of magnitude for early career, not a lead's salary. I have not found a public figure for a pharmacoepidemiology lead."
+    },
+    "employers": [
+      "Health data and real-world data consultancies, such as Quinten Health (ad consulted).",
+      "Pharmaceutical companies, in medical affairs, evidence generation and health economics teams, for example at Servier (RWE and HEOR biostatistician ad consulted)."
+    ],
+    "edge": [
+      "A thesis or dissertation described as a real-world study: question, population, outcomes, bias and limits.",
+      "Concrete experience of a health database: the Quinten ad names claims and medical record databases such as SNDS or CPRD.",
+      "A reproducible analysis in R or Python, shared in a public repository."
+    ],
+    "pitfalls": [
+      "Not saying which data you worked with: the Quinten ad expects experience of claims or medical record databases (SNDS, CPRD).",
+      "Writing as for an academic journal: a real-world study answers a decision question, on a deadline.",
+      "Reducing epidemiology to a statistical test: the employer expects you to defend the choice of population and outcomes."
+    ],
+    "notForYou": [
+      "You want to run clinical trials or work in direct contact with patients.",
+      "You do not enjoy explaining your methods to clients or to non-specialist physicians."
+    ],
+    "thisWeek": "Take one analysis from your PhD and describe it on one page as a real-world study: question, population, exposure, outcome, confounders and data source, then add the list of its limits.",
+    "jobAd": {
+      "title": "Medical data and real-world insights consultant (Medical Data & Insights Consultant)",
+      "employer": "Health data consultancy",
+      "context": "The medical and analytics team helps pharmaceutical companies, hospitals and authorities make use of real-world data. The role combines a medical eye, epidemiological methods and client relations.",
+      "missions": [
+        "Assess whether real-world databases (claims, medical records, registries) suit the question asked.",
+        "Provide clinical input to the analyses: define variables, study populations and code lists with the data scientists.",
+        "Help interpret results and write reports and publications.",
+        "Run literature reviews on a therapeutic area to spot unmet needs and reference practices.",
+        "Support project managers with competitive intelligence and client relations.",
+        "Assess data partnerships.",
+        "In the neighbouring RWE biostatistician post at a pharmaceutical company: oversee post-marketing observational analyses and write statistical analysis plans."
+      ],
+      "profile": [
+        "Medical or pharmacy degree, PhD or master's in life sciences.",
+        "Prior experience in the pharmaceutical industry, medical writing, research, consulting or real-world evidence, more than one year.",
+        "Experience of claims or medical record databases (SNDS, CPRD), an asset or a requirement depending on the ad.",
+        "Programming in R, Python or SAS; epidemiology, statistics and machine learning appreciated.",
+        "Knowledge of drug regulation and clinical development; professional English."
+      ],
+      "conditions": [
+        "Permanent contract, in Paris, at a health data consultancy.",
+        "Occasional remote work.",
+        "Pay advertised at €42,000 to €50,000 per year for a post asking for more than one year of experience (Medical Data & Insights Consultant ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

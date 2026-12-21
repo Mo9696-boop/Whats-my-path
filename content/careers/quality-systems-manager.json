@@ -1,0 +1,231 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "quality-systems-manager",
+  "slug": "responsable-systeme-qualite",
+  "updated": "2026-12-21",
+  "titles": [
+    "Responsable qualité",
+    "Responsable système qualité",
+    "Responsable assurance qualité dispositifs médicaux",
+    "Responsable qualité opérationnelle",
+    "Quality manager",
+    "Quality systems manager"
+  ],
+  "search": "responsable qualité",
+  "research": false,
+  "related": [
+    "quality-assurance-specialist-gmp",
+    "qara-engineer",
+    "gmp-quality-auditor"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Manager Affaires Réglementaires et Assurance Qualité, start-up lyonnaise de logiciels médicaux d'imagerie, publiée par un cabinet de recrutement sur l'espace emplois du Snitem (offre retirée)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/manager-affaires-reglementaires-et-assurance-qualite-f-h/",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page de résultats Michael Page « medical devices » (plusieurs offres, dont une de responsable qualité opérationnelle à Villeneuve-d'Ascq, pas d’annonce individuelle)",
+      "url": "https://www.michaelpage.fr/jobs/medical-devices",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Snitem « Responsable qualité » (dispositifs médicaux, pas une annonce)",
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Responsable-qualite.pdf",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable qualité définit et coordonne la politique qualité d'une entreprise, et fait vivre son système de management de la qualité : procédures, indicateurs, audits, formation. Dans les dispositifs médicaux, il est souvent aussi le référent face aux organismes notifiés. C'est un poste d'expérience, qui ne se prend pas en sortie de thèse.",
+    "week": [
+      "Piloter le système de management de la qualité et ses indicateurs.",
+      "Planifier et suivre des audits internes, d'une certification ou d'un client.",
+      "Traiter des actions correctives et préventives, des changements et des réclamations.",
+      "Gérer la relation avec des fournisseurs, des organismes notifiés ou des certificateurs.",
+      "Former les équipes et mettre à jour les procédures."
+    ],
+    "skills": [
+      {
+        "text": "Analyse de données de qualité et lecture critique d'indicateurs",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de procédures claires et de rapports de revue",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel pour les dossiers et audits internationaux",
+        "phd": true
+      },
+      {
+        "text": "Norme ISO de management de la qualité des dispositifs médicaux, règlement européen sur les dispositifs médicaux (MDR) et exigences de la FDA",
+        "phd": false
+      },
+      {
+        "text": "Gestion des risques et des actions correctives et préventives",
+        "phd": false
+      },
+      {
+        "text": "Management d'équipe et conduite de projets qualité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Snitem décrit le responsable qualité des dispositifs médicaux avec un master qualité ou un diplôme d'ingénieur spécialisé en qualité ou en gestion des risques, ou un pharmacien avec spécialisation en qualité, et une expérience d'au moins huit ans en assurance qualité.",
+      "L'offre consultée en dispositifs médicaux (logiciel d'imagerie) demande environ cinq ans d'expérience dans le secteur, avec au moins un produit de classe moyenne ou élevée (classe IIa ou plus) mis sur le marché en Europe ou aux États-Unis.",
+      "On y arrive depuis un poste de chargé ou d'ingénieur qualité ou assurance qualité, souvent en petite entreprise où le rôle est élargi aux affaires réglementaires."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Pas de chiffre propre à ce métier. Famille Apec « les métiers de la qualité », qui inclut chargé de la qualité, ingénieur qualité, responsable qualité et pharmacien assurance qualité : médiane de 51 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 38 et 76 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que le poste de responsable qualité en industrie de santé ; ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux, y compris les start-up de logiciels médicaux.",
+      "Industriels du médicament : l'Apec classe le pharmacien assurance qualité dans la même famille de métiers, et la fiche du Snitem cite la libération des lots parmi les missions.",
+      "Cabinets de recrutement spécialisés qui publient ces postes pour des clients non nommés."
+    ],
+    "edge": [
+      "Avoir porté un produit jusqu'au marquage ou à une certification, et pouvoir en raconter les étapes.",
+      "Une double compétence qualité et réglementaire, très demandée dans les petites structures.",
+      "Une expérience de conduite d'un audit externe."
+    ],
+    "pitfalls": [
+      "Viser ce poste sans avoir porté un système qualité : le Snitem demande huit ans d'expérience.",
+      "Confondre le rôle de responsable avec celui d'expert technique : l'essentiel du temps passe à coordonner, former et convaincre."
+    ],
+    "notForYou": [
+      "Vous voulez signer des résultats scientifiques : ici, vous écrivez des procédures, faites appliquer les règles et défendez le système qualité face à un organisme notifié ou à un certificateur.",
+      "Vous n'aimez pas jouer le rôle de garant de la règle face à des équipes pressées."
+    ],
+    "thisWeek": "Lisez la fiche Snitem « responsable qualité » et notez les trois activités que vous avez déjà exercées dans un projet de recherche, même sous un autre nom (cahier de laboratoire, gestion d'un écart, préparation d'un audit de financeur), puis repérez dans l'espace emplois du Snitem les normes citées par une offre qualité.",
+    "jobAd": {
+      "title": "Responsable qualité et affaires réglementaires (dispositifs médicaux)",
+      "employer": "Fabricant de dispositifs médicaux, souvent une jeune entreprise ou une PME",
+      "context": "Un produit est sur le marché ou en cours de certification, et l'entreprise cherche une personne pour structurer la qualité et la réglementation.",
+      "missions": [
+        "Définir et conduire la stratégie qualité et réglementaire.",
+        "Construire et tenir à jour les dossiers de conception (exigences, gestion des risques, vérification et validation) avec la recherche et développement.",
+        "Préparer et maintenir la documentation du marquage CE et, selon l'offre, le dossier de demande de mise sur le marché auprès de la FDA.",
+        "Gérer les soumissions, les échanges avec les autorités et les audits.",
+        "Maintenir et améliorer le système de management de la qualité : actions correctives et préventives, gestion des changements, fournisseurs, réclamations.",
+        "Servir de référent du système qualité face aux organismes notifiés et aux certificateurs."
+      ],
+      "profile": [
+        "Un master qualité, un diplôme d'ingénieur spécialisé en qualité ou un pharmacien spécialisé en qualité.",
+        "Environ cinq ans dans les dispositifs médicaux, dont une expérience de logiciel médical si c'est le produit.",
+        "Maîtrise du règlement européen sur les dispositifs médicaux, des normes ISO de qualité, de gestion des risques et de logiciel médical.",
+        "Expérience de mise sur le marché, en Europe ou aux États-Unis, d'au moins un dispositif de classe IIa ou plus.",
+        "Anglais de travail."
+      ],
+      "conditions": [
+        "CDI en Auvergne-Rhône-Alpes pour une start-up de logiciels médicaux d'imagerie.",
+        "Salaire annoncé de 60 000 à 70 000 € brut annuels (offre Manager Affaires Réglementaires et Assurance Qualité, Snitem, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The quality manager defines and coordinates a company's quality policy and keeps its quality management system alive: procedures, indicators, audits, training. In medical devices, they are often also the main contact for notified bodies. It is a post for experienced people, not one you take straight after a PhD.",
+    "week": [
+      "Run the quality management system and its indicators.",
+      "Plan and follow internal, certification or customer audits.",
+      "Handle corrective and preventive actions, changes and complaints.",
+      "Manage relations with suppliers, notified bodies or certifiers.",
+      "Train teams and update procedures."
+    ],
+    "skills": [
+      {
+        "text": "Analysing quality data and reading indicators critically",
+        "phd": true
+      },
+      {
+        "text": "Writing clear procedures and review reports",
+        "phd": true
+      },
+      {
+        "text": "Professional English for international files and audits",
+        "phd": true
+      },
+      {
+        "text": "ISO quality management standard for medical devices, the European medical device regulation (MDR) and FDA requirements",
+        "phd": false
+      },
+      {
+        "text": "Risk management and corrective and preventive actions",
+        "phd": false
+      },
+      {
+        "text": "Team management and running quality projects",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Snitem describes the medical device quality manager with a quality master's or an engineering degree specialised in quality or risk management, or a pharmacist specialised in quality, and at least eight years of experience in quality assurance.",
+      "The medical device ad consulted (imaging software) asks for about five years in the sector, with at least one medium- or high-class product (class IIa or above) placed on the market in Europe or the United States.",
+      "You get there from a quality officer or quality engineer post, often in a small company where the role extends to regulatory affairs."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "No figure specific to this career. The closest Apec family, \"quality jobs\", which includes quality officer, quality engineer, quality manager and quality assurance pharmacist: median €51k gross per year (fixed and variable) among private-sector managers; 80% earn between €38k and €76k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and a job family broader than the quality manager post in the health industry; they are not starting salaries."
+    },
+    "employers": [
+      "Medical device manufacturers, including medical software start-ups.",
+      "Medicine manufacturers: Apec places the quality assurance pharmacist in the same job family, and the Snitem sheet lists batch release among the duties.",
+      "Specialist recruitment firms that publish these posts for unnamed clients."
+    ],
+    "edge": [
+      "Having taken a product through marking or certification, and being able to tell the steps.",
+      "A dual quality and regulatory skill set, in high demand in small companies.",
+      "Experience of running an external audit."
+    ],
+    "pitfalls": [
+      "Aiming for this post without having carried a quality system: Snitem asks for eight years of experience.",
+      "Confusing the manager role with that of a technical expert: most of the time goes into coordinating, training and convincing."
+    ],
+    "notForYou": [
+      "You want to sign scientific results: here you write procedures, enforce rules and defend the quality system before a notified body or a certifier.",
+      "You dislike being the guardian of the rule in front of teams in a hurry."
+    ],
+    "thisWeek": "Read the Snitem sheet on the quality manager and note the three activities you have already carried out in a research project, even under another name (lab notebook, handling a deviation, preparing a funder audit), then spot in the Snitem jobs board the standards cited by a quality ad.",
+    "jobAd": {
+      "title": "Quality and Regulatory Affairs Manager (medical devices)",
+      "employer": "Medical device manufacturer, often a young company or an SME",
+      "context": "A product is on the market or going through certification, and the company is looking for someone to structure quality and regulatory work.",
+      "missions": [
+        "Define and lead the quality and regulatory strategy.",
+        "Build and maintain the design files (requirements, risk management, verification and validation) with research and development.",
+        "Prepare and maintain the CE marking documentation and, depending on the ad, the FDA market submission file.",
+        "Handle submissions, exchanges with the authorities and audits.",
+        "Maintain and improve the quality management system: corrective and preventive actions, change control, suppliers, complaints.",
+        "Act as the quality system contact for notified bodies and certifiers."
+      ],
+      "profile": [
+        "A quality master's, an engineering degree specialised in quality, or a pharmacist specialised in quality.",
+        "About five years in medical devices, including medical software experience if that is the product.",
+        "Command of the European medical device regulation and of ISO quality, risk management and medical software standards.",
+        "Experience of placing at least one class IIa or above device on the market in Europe or the United States.",
+        "Working English."
+      ],
+      "conditions": [
+        "Permanent contract in Auvergne-Rhône-Alpes for a medical imaging software start-up.",
+        "Salary advertised at €60,000 to €70,000 gross per year (Manager Affaires Réglementaires et Assurance Qualité ad, Snitem, consulted December 2026)."
+      ]
+    }
+  }
+}

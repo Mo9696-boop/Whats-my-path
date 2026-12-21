@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "r-d-project-manager",
+  "slug": "chef-de-projet-rd",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chef de projet R&D",
+    "Chef de programme R&D",
+    "R&D Project Manager",
+    "Scientific Project Manager",
+    "Chef de projet pharmaceutique"
+  ],
+  "search": "chef de projet R&D",
+  "research": false,
+  "related": [
+    "r-d-engineer",
+    "r-d-department-director",
+    "phd-research-scientist-industry"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef de Projet R&D Oncologie, cabinet de recrutement pour une biotech d'immunothérapie, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/82463280.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Scientific Project Manager, start-up de thérapie génique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/whitelab-genomics/jobs/senior-scientific-project-manager",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de Projet expérimenté Spécialiste Produit/Process, cabinet de conseil en sciences de la vie, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/aktehom-/jobs/chef-de-projet-procedes-pharmaceutiques-h-f_lille",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chef de projet R&D coordonne un projet de recherche et développement de bout en bout : plan de développement, jalons, risques, budget et équipe. Vous faites le lien entre les scientifiques, la production, le réglementaire et la direction, et vous rendez compte de l'avancement.",
+    "week": [
+      "Préparer et mettre à jour le plan de développement intégré du projet ou du candidat médicament.",
+      "Tenir à jour le planning, les coûts, les risques et les ressources, et proposer des actions pour réduire les risques.",
+      "Animer l'équipe projet, avec des réunions régulières et un suivi des actions.",
+      "Préparer les supports de présentation pour la direction et les partenaires.",
+      "Échanger avec les parties prenantes internes et externes : médical, développement clinique, production, partenaires."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension scientifique du domaine thérapeutique ou technique",
+        "phd": true
+      },
+      {
+        "text": "Synthèse et communication scientifique devant des publics variés",
+        "phd": true
+      },
+      {
+        "text": "Planification de projet avec un diagramme de Gantt, MS Project ou un outil comme Monday.com",
+        "phd": false
+      },
+      {
+        "text": "Analyse des risques et suivi du budget",
+        "phd": false
+      },
+      {
+        "text": "Animation d'une équipe sans lien hiérarchique",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un premier poste de scientifique ou de chargé de projet junior : une offre consultée recrutait à la fois un poste junior, avec au moins un an de gestion de projet en développement clinique, et un poste senior, avec au moins cinq ans.",
+      "Par un cabinet de conseil en sciences de la vie : une offre consultée recrutait des ingénieurs ou des pharmaciens avec au moins trois ans d'expérience dans l'industrie de la santé.",
+      "Après une thèse CIFRE ou un poste de scientifique où vous avez déjà piloté des prestataires, des partenaires ou des clients : une offre de start-up demande de gérer des collaborateurs externes comme des clients, des partenaires de recherche et des sociétés de recherche sous contrat."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « gestion de projets R&D » chez les cadres du privé, qui inclut le chef de projet R&D : médiane de 53 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 41 et 79 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Biotechs d'immunothérapie en oncologie, qui passent par une agence de recrutement comme Actua Experts.",
+      "Start-up de thérapie génique et de science des données, par exemple Whitelab Genomics à Paris.",
+      "Cabinets de conseil en sciences de la vie, par exemple Aktehom à Lille, qui recrute des chefs de projet produit et procédés."
+    ],
+    "edge": [
+      "Avoir déjà coordonné des prestataires, un budget ou des délais, même pendant la thèse.",
+      "Savoir résumer un sujet technique en une page pour la direction.",
+      "Une pratique de Gantt, de MS Project ou de Monday.com, que deux offres citent."
+    ],
+    "pitfalls": [
+      "Se présenter comme un chercheur qui « aimerait organiser » sans exemple concret de coordination.",
+      "Ignorer le budget et les risques, qui font partie du cœur du poste.",
+      "Viser un poste senior alors que les offres exigent plusieurs années d'expérience en gestion de projet."
+    ],
+    "notForYou": [
+      "Vous voulez rester à la paillasse et produire vous-même les résultats : le poste consiste à suivre le planning, les coûts et les risques des autres.",
+      "Piloter par la persuasion, sans autorité hiérarchique sur des équipes de recherche, de clinique et de production, vous met mal à l'aise."
+    ],
+    "thisWeek": "Écrivez en dix lignes le planning de votre dernière année de thèse comme un chef de projet : jalons, risques identifiés, ce qui a dérapé et la décision que vous avez prise, puis dessinez-le en diagramme de Gantt dans un tableur ou dans Monday.com.",
+    "jobAd": {
+      "title": "Chef(fe) de projet R&D, programmes en oncologie",
+      "employer": "Biotech d'immunothérapies en oncologie, recrutée par un cabinet spécialisé",
+      "context": "Le poste rejoint l'équipe de pilotage des programmes, une équipe de trois personnes qui travaille avec la recherche, le développement clinique, les opérations pharmaceutiques, le juridique et la finance. Il est rattaché au directeur de la gestion de programmes et basé près de Strasbourg.",
+      "missions": [
+        "Préparer le plan de développement intégré des candidats médicaments.",
+        "Maintenir l'alignement du planning, des coûts, des risques et des ressources avec la stratégie approuvée du programme.",
+        "Identifier les risques et proposer des actions pour les réduire.",
+        "Contribuer aux documents de stratégie et aux comptes rendus d'avancement destinés à la direction.",
+        "Constituer et animer l'équipe projet selon les compétences nécessaires.",
+        "Coordonner les parties prenantes internes et externes, dont les équipes médicales et de développement commercial."
+      ],
+      "profile": [
+        "Une formation scientifique de niveau bac plus cinq.",
+        "Une expérience de gestion de projet et de développement clinique dans un contexte pharmaceutique international, idéalement en oncologie : au moins un an pour le poste junior, au moins cinq ans pour le poste senior.",
+        "Un anglais professionnel, indispensable.",
+        "Leadership, esprit d'analyse et de synthèse, bonnes qualités relationnelles.",
+        "Une maîtrise d'un outil de planification de type Gantt ou MS Project est un atout fort."
+      ],
+      "conditions": [
+        "CDI, statut cadre, avec un télétravail occasionnel.",
+        "Deux postes ouverts, un junior et un senior.",
+        "Salaire annoncé de 40 à 65 k€ pour l'ensemble des deux niveaux (offre Chef de Projet R&D Oncologie, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An R&D project manager coordinates a research and development project end to end: development plan, milestones, risks, budget and team. You link scientists, production, regulatory and management, and you report on progress.",
+    "week": [
+      "Prepare and update the integrated development plan of the project or drug candidate.",
+      "Keep the schedule, costs, risks and resources up to date, and propose actions to reduce risks.",
+      "Lead the project team, with regular meetings and follow-up of actions.",
+      "Prepare presentation material for management and partners.",
+      "Liaise with internal and external stakeholders: medical, clinical development, production, partners."
+    ],
+    "skills": [
+      {
+        "text": "Scientific understanding of the therapeutic or technical field",
+        "phd": true
+      },
+      {
+        "text": "Synthesis and scientific communication to varied audiences",
+        "phd": true
+      },
+      {
+        "text": "Project planning with a Gantt chart, MS Project or a tool such as Monday.com",
+        "phd": false
+      },
+      {
+        "text": "Risk analysis and budget tracking",
+        "phd": false
+      },
+      {
+        "text": "Leading a team without line authority",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a first scientist or junior project officer post: one ad consulted hired a junior post, with at least one year of project management in clinical development, and a senior post, with at least five years.",
+      "Through a life science consultancy: one ad consulted hired engineers or pharmacists with at least three years of experience in the health industry.",
+      "After a CIFRE PhD or a scientist post where you already managed providers, partners or clients: a start-up ad asks for experience managing external collaborators such as clients, research partners and contract research organisations."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"R&D project management\" family among private-sector managers, which includes the R&D project manager: median €53k gross per year (fixed and variable); 80% earn between €41k and €79k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Oncology immunotherapy biotechs, which go through a recruitment agency such as Actua Experts.",
+      "Gene therapy and data science start-ups, for example Whitelab Genomics in Paris.",
+      "Life science consultancies, for example Aktehom in Lille, which hires product and process project managers."
+    ],
+    "edge": [
+      "Having already coordinated providers, a budget or deadlines, even during your PhD.",
+      "Being able to summarise a technical subject on one page for management.",
+      "Practice with Gantt, MS Project or Monday.com, which two ads mention."
+    ],
+    "pitfalls": [
+      "Presenting yourself as a researcher who \"would like to organise\" with no concrete coordination example.",
+      "Ignoring budget and risks, which are at the heart of the job.",
+      "Aiming at a senior post when the ads require several years of project management experience."
+    ],
+    "notForYou": [
+      "You want to stay at the bench and produce the results yourself: the job is to track other people's schedule, costs and risks.",
+      "Steering through persuasion, without line authority over research, clinical and production teams, makes you uncomfortable."
+    ],
+    "thisWeek": "Write in ten lines the schedule of your last PhD year as a project manager would: milestones, identified risks, what slipped and the decision you took, then draw it as a Gantt chart in a spreadsheet or in Monday.com.",
+    "jobAd": {
+      "title": "R&D Project Manager, oncology programmes",
+      "employer": "Oncology immunotherapy biotech, recruited through a specialised firm",
+      "context": "The role joins the programme management team, a team of three that works with research, clinical development, pharmaceutical operations, legal and finance. It reports to the director of programme management and is based near Strasbourg.",
+      "missions": [
+        "Prepare the integrated development plan of the drug candidates.",
+        "Keep the schedule, costs, risks and resources aligned with the approved programme strategy.",
+        "Identify risks and propose actions to reduce them.",
+        "Contribute to strategy documents and progress reports for management.",
+        "Form and lead the project team according to the skills needed.",
+        "Coordinate internal and external stakeholders, including the medical and business development teams."
+      ],
+      "profile": [
+        "A scientific education at master's level.",
+        "Project management and clinical development experience in an international pharmaceutical setting, ideally in oncology: at least one year for the junior post, at least five years for the senior post.",
+        "Professional English, essential.",
+        "Leadership, analytical and synthesis skills, good interpersonal skills.",
+        "Command of a Gantt-type or MS Project planning tool is a strong plus."
+      ],
+      "conditions": [
+        "Permanent contract, manager status, with occasional remote work.",
+        "Two posts open, one junior and one senior.",
+        "Salary advertised at €40k to €65k across the two levels (Chef de Projet R&D Oncologie ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

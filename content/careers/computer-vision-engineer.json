@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "computer-vision-engineer",
+  "slug": "ingenieur-vision-ordinateur",
+  "updated": "2026-12-21",
+  "titles": [
+    "Computer vision engineer",
+    "Ingénieur traitement d'images",
+    "Ingénieur vision par ordinateur",
+    "Computer vision scientist",
+    "R&D computer vision engineer"
+  ],
+  "search": "computer vision",
+  "research": false,
+  "related": [
+    "deep-learning-engineer",
+    "machine-learning-engineer",
+    "ai-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Computer Vision Scientist, société de données sportives SkillCorner, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/skillcorner/jobs/computer-vision-scientist_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Computer Vision Scientist Basketball Tracking, société de données sportives SkillCorner, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/skillcorner/jobs/senior-computer-vision-scientist-basketball-tracking_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre R&D Computer Vision Engineer, logiciel de guidage de robots industriels Inbolt, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/inbolt/jobs/r-d-computer-vision-engineer_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Senior Data Scientist Computer Vision, société de gestion urbaine par la vision Vizzia, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/vizzia/jobs/senior-data-scientist-computer-vision_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en vision par ordinateur conçoit des algorithmes qui analysent des images ou des vidéos : détection, suivi, ré-identification, reconnaissance. Il travaille dans des secteurs très différents, de la robotique industrielle au sport et à la gestion urbaine.",
+    "week": [
+      "Concevoir, entraîner et optimiser des modèles de détection, de suivi, de ré-identification et de reconnaissance.",
+      "Prendre en charge des parties clés de la chaîne de suivi, de la donnée jusqu'au déploiement dans le cloud (AWS).",
+      "Définir des mesures de qualité et des standards d'ingénierie : revues de code, tests, expériences reproductibles.",
+      "Faire une revue de la littérature et comparer de nouvelles méthodes à celles du produit.",
+      "Travailler avec les équipes robotique, produit et opérations pour déployer chez les clients."
+    ],
+    "skills": [
+      {
+        "text": "Apprentissage profond appliqué à l'image : détection, suivi, ré-identification, estimation de pose",
+        "phd": true
+      },
+      {
+        "text": "Python, PyTorch ou TensorFlow, OpenCV",
+        "phd": true
+      },
+      {
+        "text": "Lecture de publications et revue de la littérature de vision par ordinateur",
+        "phd": true
+      },
+      {
+        "text": "Modifier une architecture, pas seulement réutiliser un modèle préentraîné",
+        "phd": true
+      },
+      {
+        "text": "Déploiement et optimisation : AWS, Docker, performances en temps réel",
+        "phd": false
+      },
+      {
+        "text": "Pratiques de développement : revues de code, tests, expériences reproductibles, MLOps de base",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un master ou un doctorat en ingénierie, informatique ou mathématiques est demandé dans les annonces de SkillCorner ; l'annonce de Vizzia demande bac plus cinq ou doctorat.",
+      "Les annonces consultées demandent d'un an à trois ans d'expérience (Inbolt), environ trois ans (SkillCorner), quatre ans ou plus pour les postes seniors, cinq ans ou plus chez Vizzia. Un jeune diplômé remarquable est parfois accepté, et une ancienne annonce junior acceptait un projet personnel comme première expérience.",
+      "Une thèse en imagerie (médicale, microscopie, télédétection) ou en traitement du signal donne la base ; complétez-la avec un projet de suivi ou de détection déployé."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Sociétés de données sportives et d'analyse vidéo, comme SkillCorner (annonces consultées).",
+      "Éditeurs de logiciels de robotique industrielle, comme Inbolt, qui guide des robots par vision en trois dimensions (annonce consultée).",
+      "Entreprises de gestion urbaine par la vision, comme Vizzia (annonce consultée)."
+    ],
+    "edge": [
+      "Un projet public de détection ou de suivi avec des mesures de qualité claires et un code reproductible.",
+      "Une expertise d'imagerie ou de calibration de caméras, que peu de candidats ont.",
+      "Montrer que vous avez modifié une architecture et mesuré l'effet, pas seulement lancé un modèle prêt à l'emploi."
+    ],
+    "pitfalls": [
+      "Se limiter à des modèles préentraînés sans les adapter ni les évaluer.",
+      "Négliger le déploiement et l'optimisation : les annonces citent AWS, Docker ou la cadence d'images en temps réel.",
+      "Ignorer l'écart entre une démonstration et un produit qui doit tenir sur des vidéos réelles."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas passer du temps à annoter et à nettoyer des données.",
+      "Vous préférez la théorie pure à l'optimisation de systèmes concrets."
+    ],
+    "thisWeek": "Entraînez un modèle de détection ou de suivi (par exemple YOLO sur le jeu de suivi MOTChallenge ou sur COCO) pour un cas précis, mesurez sa qualité par une métrique claire et publiez le code avec les limites constatées.",
+    "jobAd": {
+      "title": "Computer Vision Scientist",
+      "employer": "Entreprise de logiciels d'IA qui analyse des images et des vidéos pour des clients sportifs ou industriels",
+      "context": "L'équipe de vision par ordinateur construit des modèles d'apprentissage profond pour le suivi et la reconnaissance. Le poste se situe entre la recherche appliquée et la mise en production.",
+      "missions": [
+        "Concevoir, entraîner et optimiser des modèles de détection, de suivi, de ré-identification et de reconnaissance.",
+        "Prendre en charge des parties clés de la chaîne de suivi et amener les modèles de recherche jusqu'à la chaîne de production dans le cloud.",
+        "Définir les mesures et les standards d'ingénierie.",
+        "Suivre l'état de l'art et comparer de nouvelles méthodes.",
+        "Améliorer la précision, la fiabilité et la cadence d'images des algorithmes de suivi.",
+        "Travailler avec les équipes robotique et opérations pour déployer chez les clients."
+      ],
+      "profile": [
+        "Un master ou un doctorat en ingénierie, informatique, mathématiques ou domaine proche.",
+        "Environ trois ans d'expérience en vision par ordinateur et en apprentissage profond en production ; les jeunes diplômés remarquables sont bienvenus.",
+        "Expérience de chaînes de détection, de suivi ou de reconnaissance.",
+        "Python solide, avec PyTorch ou TensorFlow et OpenCV.",
+        "Anglais courant."
+      ],
+      "conditions": [
+        "CDI à Paris.",
+        "Télétravail occasionnel chez l'éditeur sportif, fréquent chez l'éditeur de robotique.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A computer vision engineer designs algorithms that analyse images or videos: detection, tracking, re-identification, recognition. The work spans very different sectors, from industrial robotics to sport and urban management.",
+    "week": [
+      "Design, train and optimise detection, tracking, re-identification and recognition models.",
+      "Own key parts of the tracking pipeline, from data to deployment in the cloud (AWS).",
+      "Define quality metrics and engineering standards: code reviews, tests, reproducible experiments.",
+      "Review the literature and compare new methods with the product's.",
+      "Work with robotics, product and operations teams to deploy at customers."
+    ],
+    "skills": [
+      {
+        "text": "Deep learning applied to images: detection, tracking, re-identification, pose estimation",
+        "phd": true
+      },
+      {
+        "text": "Python, PyTorch or TensorFlow, OpenCV",
+        "phd": true
+      },
+      {
+        "text": "Reading papers and reviewing computer vision literature",
+        "phd": true
+      },
+      {
+        "text": "Modifying an architecture, not just reusing a pretrained model",
+        "phd": true
+      },
+      {
+        "text": "Deployment and optimisation: AWS, Docker, real-time performance",
+        "phd": false
+      },
+      {
+        "text": "Development practices: code reviews, tests, reproducible experiments, basic MLOps",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A master's or a doctorate in engineering, computer science or mathematics is asked for in the SkillCorner ads; the Vizzia ad asks for a five-year degree or a doctorate.",
+      "The ads consulted ask for one to three years of experience (Inbolt), about three years (SkillCorner), four years or more for senior posts, five years or more at Vizzia. An outstanding recent graduate is sometimes accepted, and an older junior ad accepted a personal project as first experience.",
+      "A thesis in imaging (medical, microscopy, remote sensing) or signal processing gives the base; complete it with a deployed tracking or detection project."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this job. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Sports data and video analysis companies, such as SkillCorner (ads consulted).",
+      "Industrial robotics software publishers, such as Inbolt, which guides robots by three-dimensional vision (ad consulted).",
+      "Urban management companies using vision, such as Vizzia (ad consulted)."
+    ],
+    "edge": [
+      "A public detection or tracking project with clear quality metrics and reproducible code.",
+      "Imaging or camera calibration expertise, which few candidates have.",
+      "Showing that you modified an architecture and measured the effect, not just ran an off-the-shelf model."
+    ],
+    "pitfalls": [
+      "Staying with pretrained models without adapting or evaluating them.",
+      "Neglecting deployment and optimisation: the ads cite AWS, Docker or real-time frame rate.",
+      "Ignoring the gap between a demo and a product that must hold up on real videos."
+    ],
+    "notForYou": [
+      "You do not like spending time annotating and cleaning data.",
+      "You prefer pure theory to optimising concrete systems."
+    ],
+    "thisWeek": "Train a detection or tracking model (for example YOLO on the MOTChallenge tracking benchmark or on COCO) for a specific case, measure its quality with a clear metric and publish the code with the limits observed.",
+    "jobAd": {
+      "title": "Computer Vision Scientist",
+      "employer": "AI software company analysing images and videos for sports or industrial customers",
+      "context": "The computer vision team builds deep learning models for tracking and recognition. The role sits between applied research and production.",
+      "missions": [
+        "Design, train and optimise detection, tracking, re-identification and recognition models.",
+        "Own key parts of the tracking pipeline and bring research models to the cloud production pipeline.",
+        "Define metrics and engineering standards.",
+        "Follow the state of the art and compare new methods.",
+        "Improve the accuracy, reliability and frame rate of tracking algorithms.",
+        "Work with robotics and operations teams to deploy at customers."
+      ],
+      "profile": [
+        "A master's or a doctorate in engineering, computer science, mathematics or a related field.",
+        "About three years of experience in computer vision and deep learning in production; outstanding recent graduates are welcome.",
+        "Experience of detection, tracking or recognition pipelines.",
+        "Solid Python, with PyTorch or TensorFlow and OpenCV.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris.",
+        "Occasional remote work at the sports publisher, frequent at the robotics publisher.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

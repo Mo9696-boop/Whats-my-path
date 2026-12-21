@@ -1,0 +1,216 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "deep-learning-engineer",
+  "slug": "ingenieur-deep-learning",
+  "updated": "2026-12-21",
+  "titles": [
+    "Deep learning engineer",
+    "Senior deep learning engineer",
+    "Deep learning research engineer",
+    "Ingénieur deep learning",
+    "Computer vision scientist"
+  ],
+  "search": "deep learning",
+  "research": false,
+  "related": [
+    "computer-vision-engineer",
+    "machine-learning-engineer",
+    "ai-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Senior Deep Learning Engineer, société de télésurveillance cardiaque Implicity, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/implicity/jobs/senior-deep-learning-engineer_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Junior Computer Vision Scientist, société de données sportives SkillCorner, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/skillcorner/jobs/junior-computer-vision-scientist_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Computer Vision Scientist, société de données sportives SkillCorner, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/skillcorner/jobs/computer-vision-scientist_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur deep learning conçoit, entraîne et valide des réseaux de neurones sur des signaux, des images ou du texte. C'est le poste le plus proche de la recherche dans l'industrie : on lit des articles, on teste des architectures, puis on les rend fiables.",
+    "week": [
+      "Rechercher, développer et valider des architectures d'apprentissage profond sur un jeu de données précis (signaux de dispositifs cardiaques implantés, vidéos de matchs).",
+      "Construire des chaînes d'apprentissage auto-supervisé sur de grandes bases de patients.",
+      "Garantir la reproductibilité des expériences et la rigueur scientifique des résultats.",
+      "Travailler avec l'équipe clinique pour la pertinence médicale et avec le chef de produit pour la feuille de route.",
+      "Co-signer des publications scientifiques avec l'équipe."
+    ],
+    "skills": [
+      {
+        "text": "Apprentissage profond : architectures, apprentissage auto-supervisé, évaluation",
+        "phd": true
+      },
+      {
+        "text": "Reproductibilité des expériences et rigueur scientifique",
+        "phd": true
+      },
+      {
+        "text": "Traitement de signaux biologiques ou d'images : signaux de dispositifs cardiaques, détection de joueurs, calibration de caméras",
+        "phd": true
+      },
+      {
+        "text": "Python et SQL ; PyTorch ou TensorFlow",
+        "phd": false
+      },
+      {
+        "text": "Accès aux données de santé nationales via le Health Data Hub",
+        "phd": false
+      },
+      {
+        "text": "Logiciel dispositif médical : exigences de certification (marquage CE, FDA), appréciées pour le poste de santé",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un master, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent est demandé dans l'annonce de santé numérique ; un doctorat est explicitement accepté.",
+      "Pour le poste senior consulté, cinq ans d'expérience pratique en data science sont demandés. L'annonce junior consultée (clôturée) acceptait un master ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
+      "Beaucoup d'annonces s'intitulent « computer vision scientist » ou « research engineer » : cherchez aussi sous ces titres."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable (Apec, CIDJ, Onisep, étude de rémunération) pour le salaire d'entrée de ce métier. Une annonce consultée indique un salaire pour un poste senior, rapporté dans la fiche de poste type."
+    },
+    "employers": [
+      "Sociétés de santé numérique qui analysent des signaux médicaux, comme Implicity, télésurveillance cardiaque (annonce consultée).",
+      "Sociétés de données sportives et d'analyse vidéo, comme SkillCorner (annonces consultées).",
+      "Éditeurs de logiciels de robotique et de vision en trois dimensions, comme Inbolt (annonce de vision par ordinateur consultée)."
+    ],
+    "edge": [
+      "Un projet personnel d'entraînement de modèle avec évaluation soignée, comparaisons et ablations.",
+      "Une expertise de signal ou d'image, par exemple en imagerie médicale ou en électrophysiologie cardiaque.",
+      "Des dépôts de code lisibles et des publications qui montrent que vous avez adapté une architecture, pas seulement réutilisé un modèle préentraîné."
+    ],
+    "pitfalls": [
+      "Réutiliser un modèle préentraîné sans pouvoir expliquer ses limites.",
+      "Négliger la reproductibilité et la qualité du code.",
+      "Chercher seulement le titre « deep learning engineer » : beaucoup d'annonces disent « scientist » ou « research engineer »."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas attendre des entraînements longs et itérer sur des détails.",
+      "Vous préférez les décisions rapides aux protocoles de validation exigeants d'un logiciel médical."
+    ],
+    "thisWeek": "Entraînez un petit réseau sur un jeu de données public lié à votre domaine (par exemple l'électrocardiogramme PTB-XL ou un jeu d'images de PhysioNet), comparez-le avec une méthode simple et publiez les résultats avec le code et les limites.",
+    "jobAd": {
+      "title": "Senior Deep Learning Engineer, signaux de santé",
+      "employer": "Entreprise de santé numérique qui propose une surveillance cardiaque à distance pilotée par l'IA",
+      "context": "Le poste rejoint l'équipe qui développe des logiciels dispositifs médicaux à base d'IA. Il travaille avec des data scientists et des ingénieurs ML, avec l'équipe clinique pour la pertinence médicale et avec le chef de produit.",
+      "missions": [
+        "Rechercher et valider des architectures d'apprentissage profond sur des signaux de dispositifs cardiaques implantés.",
+        "Construire des chaînes d'apprentissage auto-supervisé sur une base de plus de cent mille patients.",
+        "Explorer des données de santé nationales via le Health Data Hub.",
+        "Garantir la reproductibilité des expériences et la rigueur scientifique.",
+        "Co-signer des publications scientifiques."
+      ],
+      "profile": [
+        "Un master, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent.",
+        "Cinq ans d'expérience pratique en data science.",
+        "Maîtrise de l'apprentissage automatique, d'un cadre d'apprentissage profond, de Python et de SQL.",
+        "Français et anglais courants.",
+        "Expérience de données à grande échelle dans le cloud, de logiciel en production ou de certification de dispositif médical (marquage CE, FDA) appréciée."
+      ],
+      "conditions": [
+        "CDI à temps plein, à Paris.",
+        "Télétravail fréquent, jusqu'à trois jours par semaine, mis en place progressivement.",
+        "Salaire annoncé de 55 000 à 60 000 € par an (offre Senior Deep Learning Engineer, Implicity, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A deep learning engineer designs, trains and validates neural networks on signals, images or text. It is the job closest to research in industry: you read papers, test architectures, then make them reliable.",
+    "week": [
+      "Research, develop and validate deep learning architectures on a specific dataset (implanted cardiac device signals, match videos).",
+      "Build self-supervised learning pipelines on large patient databases.",
+      "Ensure experiment reproducibility and the scientific rigour of results.",
+      "Work with the clinical team for medical relevance and with the product manager for the roadmap.",
+      "Co-author scientific publications with the team."
+    ],
+    "skills": [
+      {
+        "text": "Deep learning: architectures, self-supervised learning, evaluation",
+        "phd": true
+      },
+      {
+        "text": "Experiment reproducibility and scientific rigour",
+        "phd": true
+      },
+      {
+        "text": "Biological signal or image processing: cardiac device signals, player detection, camera calibration",
+        "phd": true
+      },
+      {
+        "text": "Python and SQL; PyTorch or TensorFlow",
+        "phd": false
+      },
+      {
+        "text": "Access to national health data through the Health Data Hub",
+        "phd": false
+      },
+      {
+        "text": "Medical device software: certification requirements (CE marking, FDA), appreciated for the health post",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A master's, an engineering degree or a doctorate in a relevant field is asked for in the digital health ad; a doctorate is explicitly accepted.",
+      "For the senior post consulted, five years of hands-on data science are asked for. The junior ad consulted (closed) accepted a master's or a doctorate with a first experience of deep learning applied to images, a personal project included.",
+      "Many ads are titled « computer vision scientist » or « research engineer »: search under those titles too."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source (Apec, CIDJ, Onisep, salary study) for the starting salary of this job. One ad consulted states a salary for a senior post, reported in the typical job ad."
+    },
+    "employers": [
+      "Digital health companies analysing medical signals, such as Implicity, remote cardiac monitoring (ad consulted).",
+      "Sports data and video analysis companies, such as SkillCorner (ads consulted).",
+      "Robotics and three-dimensional vision software publishers, such as Inbolt (computer vision ad consulted)."
+    ],
+    "edge": [
+      "A personal model-training project with careful evaluation, comparisons and ablations.",
+      "Signal or image expertise, for example in medical imaging or cardiac electrophysiology.",
+      "Readable code repositories and publications showing that you adapted an architecture, not just reused a pretrained model."
+    ],
+    "pitfalls": [
+      "Reusing a pretrained model without being able to explain its limits.",
+      "Neglecting reproducibility and code quality.",
+      "Searching only for the title « deep learning engineer »: many ads say « scientist » or « research engineer »."
+    ],
+    "notForYou": [
+      "You do not like waiting for long training runs and iterating on details.",
+      "You prefer quick decisions to the demanding validation protocols of medical software."
+    ],
+    "thisWeek": "Train a small network on a public dataset related to your field (for example the PTB-XL electrocardiogram dataset or an image dataset from PhysioNet), compare it with a simple method and publish the results with the code and the limits.",
+    "jobAd": {
+      "title": "Senior Deep Learning Engineer, health signals",
+      "employer": "Digital health company offering AI-driven remote cardiac monitoring",
+      "context": "The role joins the team developing AI-based software medical devices. It works with data scientists and ML engineers, with the clinical team for medical relevance and with the product manager.",
+      "missions": [
+        "Research and validate deep learning architectures on implanted cardiac device signals.",
+        "Build self-supervised learning pipelines on a database of over one hundred thousand patients.",
+        "Explore national health data through the Health Data Hub.",
+        "Ensure experiment reproducibility and scientific rigour.",
+        "Co-author scientific publications."
+      ],
+      "profile": [
+        "A master's, an engineering degree or a doctorate in a relevant field.",
+        "Five years of hands-on data science experience.",
+        "Command of machine learning, a deep learning framework, Python and SQL.",
+        "Fluent French and English.",
+        "Experience of large-scale cloud data, production software or medical device certification (CE marking, FDA) appreciated."
+      ],
+      "conditions": [
+        "Full-time permanent contract in Paris.",
+        "Frequent remote work, up to three days a week, introduced progressively.",
+        "Salary advertised at €55,000 to €60,000 per year (Senior Deep Learning Engineer ad, Implicity, consulted December 2026)."
+      ]
+    }
+  }
+}

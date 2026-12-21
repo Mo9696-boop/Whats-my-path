@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "competitive-intelligence-analyst",
   "slug": "analyste-veille-concurrentielle",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "titles": [
     "Chargé de veille",
     "Analyste veille concurrentielle",
@@ -26,136 +26,134 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Competitive Intelligence Analyst, groupe international luxe et beauté, Michael Page",
+      "name": "Offre Competitive Intelligence Analyst, groupe international de luxe et de beauté, Michael Page",
       "url": "https://www.michaelpage.fr/job-detail/competitive-intelligence-analyst-hf-92/ref/jn-122026-7158840",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     },
     {
-      "name": "Offre Business Intelligence Analyst (veille marché et concurrence), biotech industrielle, page carrière WeRecruit (poste pourvu)",
+      "name": "Offre Market Intelligence & Product Strategy Manager, Nemera, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/81931693.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Business Intelligence Analyst, HTL Biotechnology, page carrière WeRecruit (poste pourvu)",
       "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/business-intelligence-analyst6b47f3",
-      "consulted": "2026-12-20"
-    },
-    {
-      "name": "Offre Threat Intelligence Analyst OSINT, éditeur IA défense, Welcome to the Jungle (offre clôturée)",
-      "url": "https://www.welcometothejungle.com/fr/companies/sahar/jobs/threat-intelligence-analyst-osint-cti_paris",
-      "consulted": "2026-12-20"
-    },
-    {
-      "name": "Page de résultats France Travail « chargé de veille » (extraits de plusieurs offres, pas d'annonce individuelle)",
-      "url": "https://candidat.francetravail.fr/offres/recherche?motsCles=charg%C3%A9+de+veille",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     }
   ],
   "fr": {
-    "summary": "L'analyste en veille concurrentielle surveille ce que font les concurrents, la science et le marché, puis le résume pour aider une entreprise à décider : lancer un projet, l'arrêter, racheter une technologie. C'est un métier de synthèse, proche de la revue de littérature, mais au service d'une décision.",
+    "summary": "L'analyste en veille concurrentielle surveille ce que font les concurrents et le marché, puis le résume pour aider une entreprise à décider : lancer un produit, arbitrer un budget, soutenir une stratégie. Les offres consultées demandent un master et, selon le poste, une première expérience ou cinq à huit ans de veille, de marketing ou de conseil ; le doctorat n'est demandé dans aucune d'elles, votre atout est la lecture critique d'un domaine scientifique.",
     "week": [
-      "Suivre les publications, brevets, essais cliniques et annonces des concurrents.",
-      "Rédiger une note de synthèse sur un concurrent ou une technologie pour la direction.",
-      "Répondre à une question urgente : « que fait tel concurrent sur cette cible ? »",
-      "Tenir à jour des tableaux de bord et des alertes de veille.",
-      "Participer à des congrès pour recueillir des informations publiques."
+      "Suivre les concurrents, leurs lancements, leurs initiatives majeures et leur position sur le marché.",
+      "Analyser les tendances, les conversations et les signaux faibles, par exemple avec un outil d'écoute des réseaux sociaux.",
+      "Mesurer la taille d'un marché et évaluer les concurrents pour appuyer un plan de portefeuille ou un dossier d'investissement.",
+      "Construire et tenir à jour des tableaux de bord de veille dans Power BI ou Tableau.",
+      "Rédiger des notes de synthèse et des présentations pour la direction marketing, commerciale ou stratégique."
     ],
     "skills": [
       {
-        "text": "Recherche et lecture critique de la littérature scientifique",
+        "text": "Recherche et lecture critique de la littérature scientifique d'un domaine",
         "phd": true
       },
       {
-        "text": "Synthèse rapide d’informations nombreuses et contradictoires",
+        "text": "Synthèse rapide d'informations nombreuses et contradictoires",
         "phd": true
       },
       {
-        "text": "Expertise dans un domaine scientifique",
+        "text": "Expertise dans un domaine de sciences du vivant, d'ingénierie ou de santé",
         "phd": true
       },
       {
-        "text": "Bases de données de brevets, d’essais cliniques et de marché",
+        "text": "Outils de veille et d'écoute des réseaux sociaux, par exemple Talkwalker, Meltwater ou Radarly",
         "phd": false
       },
       {
-        "text": "Rédaction de notes courtes orientées décision",
+        "text": "Excel avancé, Power BI ou Tableau, et SQL selon les postes",
         "phd": false
       },
       {
-        "text": "Connaissance du fonctionnement commercial d’un secteur",
+        "text": "Étude de marché : taille de marché, parts de marché, analyse des concurrents, sources comme IQVIA ou GlobalData",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de notes courtes orientées décision, en français et en anglais",
         "phd": false
       }
     ],
     "routes": [
-      "Directement après la thèse, dans un service de veille d'un grand groupe ou un cabinet spécialisé, surtout si votre sujet de thèse correspond à leurs domaines thérapeutiques ou technologiques.",
-      "Par un cabinet de conseil en stratégie ou en intelligence économique, qui recrute des docteurs comme analystes.",
-      "Par une formation courte en intelligence économique, utile pour connaître les outils et le vocabulaire."
+      "Par une première expérience de veille, d'écoute des réseaux sociaux ou d'analyse de marché, acquise en alternance ou en premier poste, avec un bac plus cinq d'école de commerce ou de marketing : c'est le niveau d'une offre d'un groupe de luxe et de beauté consultée, en intérim d'un an.",
+      "Par un poste d'analyste ou de responsable en intelligence de marché dans l'industrie de la santé, avec un master en commerce, en sciences du vivant ou en ingénierie et cinq à huit ans d'expérience en stratégie, en marketing ou en conseil : c'est le niveau d'une offre d'un fabricant de dispositifs d'administration de médicaments consultée.",
+      "Par un poste d'analyste en intelligence économique dans une entreprise de biotechnologies industrielles, avec un master en commerce, en marketing, en analyse de données ou en économie et huit ans d'expérience : c'est le niveau d'une offre consultée, aujourd'hui pourvue."
     ],
     "salary": {
       "items": [
         {
-          "text": "Je n'ai pas de chiffre propre à ce métier. La famille Apec la plus proche, « études socio-économiques et marketing », qui inclut le chargé d'intelligence économique : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 36 et 76 k€ (édition 2025).",
+          "text": "Pas de chiffre propre à ce métier. La famille Apec la plus proche, « études socio-économiques et marketing », qui inclut le chargé d'intelligence économique : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 36 et 76 k€ (édition 2025).",
           "source": 0
         }
       ],
       "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que la veille ; ce ne sont pas des salaires d'embauche."
     },
     "employers": [
-      "Laboratoires pharmaceutiques et biotechs : Sanofi, Servier, Ipsen.",
-      "Grands groupes industriels avec un service de veille (chimie, énergie, cosmétique).",
-      "Cabinets d'intelligence économique et de conseil en stratégie.",
-      "Agences publiques et pôles de compétitivité."
+      "Groupes de luxe et de beauté, par exemple via un cabinet de recrutement comme Michael Page, pour de l'intelligence consommateur et marché.",
+      "Fabricants de dispositifs médicaux et d'administration de médicaments, par exemple Nemera à Lyon, pour de l'intelligence de marché et de stratégie produit.",
+      "Entreprises de biotechnologies industrielles, par exemple HTL Biotechnology à Paris."
     ],
     "edge": [
-      "Un exemple de note de synthèse orientée décision, pas un résumé descriptif.",
-      "Une connaissance du domaine thérapeutique ou technologique de l’entreprise.",
-      "Montrer que vous savez distinguer un signal faible d’un bruit."
+      "Un exemple de note de synthèse orientée décision, avec les conclusions en tête et les sources en bas, pas un résumé descriptif.",
+      "La maîtrise d'Excel avancé et de Power BI, demandée dans les offres consultées, avec un tableau de bord réalisé à montrer.",
+      "Une pratique d'outils d'écoute et de veille comme Talkwalker, Meltwater ou Radarly, ou de sources de marché comme IQVIA ou GlobalData.",
+      "Une connaissance du secteur de l'entreprise : cosmétique, dispositifs médicaux, biotechnologies industrielles."
     ],
     "pitfalls": [
       "Écrire comme dans un article : la direction veut une conclusion en tête, pas une revue exhaustive.",
+      "Postuler en pensant qu'un doctorat suffit : les offres consultées demandent surtout un master de commerce, de marketing ou d'analyse de données, et une première expérience de veille.",
       "Confondre veille et espionnage : le métier repose uniquement sur des sources légales et publiques."
     ],
     "notForYou": [
       "Vous voulez produire vos propres données plutôt que lire et analyser celles des autres.",
-      "Vous n'aimez pas les délais courts et les questions qui changent d'un jour à l'autre."
+      "Vous n'aimez pas les délais courts, les questions des équipes marketing et commerciales qui changent d'un jour à l'autre, ni les tableaux de bord à tenir à jour."
     ],
-    "thisWeek": "Choisissez une entreprise de votre domaine et rédigez une note d'une page sur un de ses concurrents, avec trois conclusions en tête et les sources en bas.",
+    "thisWeek": "Choisissez un concurrent d'une entreprise de votre domaine et rédigez une note d'une page : trois conclusions en tête, puis les faits tirés de ClinicalTrials.gov, d'Espacenet pour les brevets et de ses communiqués, avec les sources en bas.",
     "jobAd": {
-      "title": "Chargé de veille concurrentielle et stratégique (Competitive Intelligence Analyst)",
-      "employer": "Grand groupe industriel ou de santé, au sein de la direction marketing et stratégie",
-      "context": "La direction marketing veut mieux anticiper les mouvements de ses concurrents et l'évolution de ses marchés. Le poste structure la veille et en tire des recommandations pour les équipes commerciales et la direction.",
+      "title": "Analyste veille concurrentielle et intelligence de marché",
+      "employer": "Groupe industriel de santé, de beauté ou de biotechnologies, au sein de la direction marketing ou stratégie",
+      "context": "La direction marketing veut anticiper les mouvements de ses concurrents et l'évolution de ses marchés. Le poste structure la veille, construit des tableaux de bord et en tire des recommandations pour les équipes marketing, commerciales et de direction.",
       "missions": [
-        "Définir les besoins de veille avec les équipes marketing, commerciales et de direction.",
-        "Suivre les concurrents, leurs lancements, leurs partenariats et leur position sur le marché.",
-        "Collecter et recouper des informations issues de sources ouvertes, de bases de données et des réseaux sociaux.",
-        "Construire et tenir à jour des tableaux de bord sur les marchés et les tendances.",
-        "Rédiger des notes de synthèse, des études ponctuelles et des présentations pour les décideurs.",
-        "Croiser les données de veille, les ventes et les signaux faibles pour formuler des recommandations.",
-        "Gérer la relation avec les prestataires et les outils de veille."
+        "Recueillir les besoins de veille des équipes marketing et commerciales, et travailler avec des agences et des prestataires.",
+        "Surveiller les concurrents et identifier leurs initiatives majeures.",
+        "Analyser les tendances, les conversations et les signaux émergents, et produire des rapports de veille.",
+        "Mesurer la taille des marchés, suivre les parts de marché et réaliser des analyses de concurrents.",
+        "Construire et optimiser les tableaux de bord dans Power BI ou Tableau.",
+        "Réaliser des études de marché ponctuelles et croiser veille, ventes et données de réseaux sociaux pour formuler des recommandations.",
+        "Rendre compte à un responsable de l'intelligence concurrentielle ou à la direction commerciale."
       ],
       "profile": [
-        "Un master d'école de commerce, de marketing, d'économie ou d'intelligence économique est le plus souvent demandé.",
-        "Le doctorat n'est mentionné dans aucune des offres lues, mais une culture scientifique solide est un atout sur les marchés de la santé et des technologies.",
-        "Une première expérience en veille, en études de marché ou en analyse concurrentielle, voire plusieurs années pour les postes plus confirmés.",
-        "Bonne maîtrise d'Excel et d'un outil de visualisation comme Power BI.",
-        "Qualités rédactionnelles et capacité à traduire des données complexes en messages clairs.",
-        "Anglais courant."
+        "Un bac plus cinq d'école de commerce, de marketing ou d'analyse de données, ou un master en commerce, en sciences du vivant ou en ingénierie.",
+        "Une première expérience en écoute des réseaux sociaux, en veille stratégique ou en analyse de marché, ou de cinq à huit ans pour les postes plus confirmés.",
+        "Une maîtrise d'Excel et de Power BI, voire de Tableau ou de SQL.",
+        "Une connaissance du secteur : cosmétique, luxe, dispositifs médicaux ou biotechnologies, appréciée.",
+        "Un anglais courant."
       ],
       "conditions": [
-        "CDI ou mission de longue durée selon les offres, en Île-de-France.",
-        "Salaire annoncé de 41 000 à 44 000 € brut annuels pour un profil junior (offre Competitive Intelligence Analyst, Michael Page, consultée en décembre 2026).",
-        "Salaire annoncé de 47 000 à 52 000 € brut annuels pour un analyste en renseignement en sources ouvertes (offre Threat Intelligence Analyst, Welcome to the Jungle, consultée en décembre 2026).",
-        "Télétravail rarement précisé dans les offres consultées."
+        "Intérim d'environ douze mois à Neuilly-sur-Seine dans l'offre du groupe de luxe ; CDI à Lyon et à Paris dans les deux autres offres.",
+        "Salaire annoncé de 41 000 à 44 000 € brut annuels pour un poste débutant (offre Competitive Intelligence Analyst, Michael Page, consultée en décembre 2026).",
+        "Salaire non communiqué dans les deux autres offres consultées."
       ]
     }
   },
   "en": {
-    "summary": "A competitive intelligence analyst watches what competitors, science and the market are doing, then sums it up to help a company decide: start a project, stop it, buy a technology. It is a synthesis job, close to a literature review, but serving a decision.",
+    "summary": "A competitive intelligence analyst watches what competitors and the market are doing, then sums it up to help a company decide: launch a product, arbitrate a budget, support a strategy. The ads consulted ask for a master's and, depending on the post, a first experience or five to eight years of intelligence, marketing or consulting; none asks for a PhD, your asset is the critical reading of a scientific field.",
     "week": [
-      "Track the papers, patents, clinical trials and announcements of competitors.",
-      "Write a summary note on a competitor or a technology for management.",
-      "Answer an urgent question: \"what is this competitor doing on this target?\"",
-      "Keep dashboards and watch alerts up to date.",
-      "Attend conferences to gather public information."
+      "Track competitors, their launches, their major initiatives and their market position.",
+      "Analyse trends, conversations and weak signals, for example with a social listening tool.",
+      "Size a market and assess competitors to support a portfolio plan or an investment case.",
+      "Build and maintain watch dashboards in Power BI or Tableau.",
+      "Write summary notes and presentations for marketing, sales or strategy management."
     ],
     "skills": [
       {
-        "text": "Searching and critically reading the scientific literature",
+        "text": "Searching and critically reading the scientific literature of a field",
         "phd": true
       },
       {
@@ -163,82 +161,85 @@
         "phd": true
       },
       {
-        "text": "Expertise in a scientific field",
+        "text": "Expertise in a life science, engineering or health field",
         "phd": true
       },
       {
-        "text": "Patent, clinical trial and market databases",
+        "text": "Monitoring and social listening tools, for example Talkwalker, Meltwater or Radarly",
         "phd": false
       },
       {
-        "text": "Writing short, decision-oriented notes",
+        "text": "Advanced Excel, Power BI or Tableau, and SQL depending on the post",
         "phd": false
       },
       {
-        "text": "Knowing how a sector works commercially",
+        "text": "Market research: market sizing, market share, competitor analysis, sources such as IQVIA or GlobalData",
+        "phd": false
+      },
+      {
+        "text": "Writing short decision-oriented notes, in French and English",
         "phd": false
       }
     ],
     "routes": [
-      "Straight after the PhD, in the intelligence team of a large company or a specialist firm, especially if your PhD topic matches their therapeutic or technology areas.",
-      "Through a strategy or business intelligence consultancy that hires PhDs as analysts.",
-      "Through a short course in business intelligence, useful to learn the tools and vocabulary."
+      "Through a first experience of monitoring, social listening or market analysis, gained through a work-study programme or a first job, with a master's from a business or marketing school: this is the level of a luxury and beauty group ad consulted, a one-year temporary contract.",
+      "Through an analyst or manager post in market intelligence in the health industry, with a master's in business, life sciences or engineering and five to eight years of experience in strategy, marketing or consulting: this is the level of an ad from a drug delivery device maker consulted.",
+      "Through a business intelligence analyst post in an industrial biotech company, with a master's in business, marketing, data analytics or economics and eight years of experience: this is the level of an ad consulted, now filled."
     ],
     "salary": {
       "items": [
         {
-          "text": "I have no figure specific to this career. The closest Apec family, \"socio-economic studies and marketing\", which includes business intelligence officers: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €36k and €76k (2025 edition).",
+          "text": "No figure specific to this career. The closest Apec family, \"socio-economic studies and marketing\", which includes business intelligence officers: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €36k and €76k (2025 edition).",
           "source": 0
         }
       ],
       "note": "These figures cover managers already in post, all ages together, and a broader job family than competitive intelligence; they are not starting salaries."
     },
     "employers": [
-      "Pharmaceutical and biotech companies: Sanofi, Servier, Ipsen.",
-      "Large industrial groups with an intelligence team (chemicals, energy, cosmetics).",
-      "Business intelligence and strategy consultancies.",
-      "Public agencies and competitiveness clusters."
+      "Luxury and beauty groups, for example through a recruitment firm like Michael Page, for consumer and market intelligence.",
+      "Makers of medical devices and drug delivery devices, for example Nemera in Lyon, for market intelligence and product strategy.",
+      "Industrial biotech companies, for example HTL Biotechnology in Paris."
     ],
     "edge": [
-      "An example of a decision-oriented summary note, not a descriptive summary.",
-      "Knowledge of the company's therapeutic or technology area.",
-      "Showing you can tell a weak signal from noise."
+      "An example of a decision-oriented summary note, with conclusions first and sources at the bottom, not a descriptive summary.",
+      "Mastery of advanced Excel and Power BI, asked for in the ads consulted, with a dashboard you built to show.",
+      "Practice with monitoring and listening tools like Talkwalker, Meltwater or Radarly, or market sources like IQVIA or GlobalData.",
+      "Knowledge of the company's sector: cosmetics, medical devices, industrial biotech."
     ],
     "pitfalls": [
-      "Writing as in a paper: management wants the conclusion first, not an exhaustive review.",
-      "Confusing intelligence with espionage: the job relies only on legal, public sources."
+      "Writing like in a paper: management wants a conclusion first, not an exhaustive review.",
+      "Applying thinking a PhD is enough: the ads consulted mainly ask for a business, marketing or data analytics master's and a first monitoring experience.",
+      "Confusing competitive intelligence with espionage: the job relies only on legal, public sources."
     ],
     "notForYou": [
       "You want to produce your own data rather than read and analyse other people's.",
-      "You dislike short deadlines and questions that change from one day to the next."
+      "You do not like short deadlines, marketing and sales questions that change from one day to the next, or dashboards to keep up to date."
     ],
-    "thisWeek": "Pick a company in your field and write a one-page note on one of its competitors, with three conclusions at the top and the sources at the bottom.",
+    "thisWeek": "Pick a competitor of a company in your field and write a one-page note: three conclusions first, then the facts drawn from ClinicalTrials.gov, Espacenet for patents and its press releases, with the sources at the bottom.",
     "jobAd": {
-      "title": "Competitive and Strategic Intelligence Analyst",
-      "employer": "Large industrial or healthcare group, within the marketing and strategy department",
-      "context": "The marketing department wants to anticipate competitors' moves and market shifts more effectively. The role organises the intelligence work and turns it into recommendations for sales teams and senior management.",
+      "title": "Competitive intelligence and market intelligence analyst",
+      "employer": "Health, beauty or biotech industrial group, within the marketing or strategy department",
+      "context": "The marketing department wants to anticipate its competitors' moves and the evolution of its markets. The post structures the watch, builds dashboards and draws recommendations for marketing, sales and management teams.",
       "missions": [
-        "Define intelligence needs with the marketing, sales and leadership teams.",
-        "Track competitors, their launches, their partnerships and their market position.",
-        "Gather and cross-check information from open sources, databases and social media.",
-        "Build and maintain dashboards on markets and trends.",
-        "Write briefing notes, ad hoc studies and presentations for decision-makers.",
-        "Combine intelligence data, sales figures and weak signals to make recommendations.",
-        "Manage relationships with intelligence providers and tools."
+        "Gather the monitoring needs of marketing and sales teams, and work with agencies and providers.",
+        "Monitor competitors and identify their major initiatives.",
+        "Analyse trends, conversations and emerging signals, and produce watch reports.",
+        "Size markets, track market share and carry out competitor analyses.",
+        "Build and optimise dashboards in Power BI or Tableau.",
+        "Run ad hoc market studies and combine monitoring, sales and social media data into recommendations.",
+        "Report to a competitive intelligence manager or to sales management."
       ],
       "profile": [
-        "A master's degree in business, marketing, economics or competitive intelligence is usually required.",
-        "None of the ads read mentions a PhD, but a solid scientific background is an asset in health and technology markets.",
-        "Some first experience in intelligence, market research or competitive analysis, or several years for more senior roles.",
-        "Good command of Excel and a visualisation tool such as Power BI.",
-        "Strong writing skills and the ability to turn complex data into clear messages.",
+        "A master's from a business, marketing or data analytics school, or a master's in business, life sciences or engineering.",
+        "A first experience in social listening, strategic monitoring or market analysis, or five to eight years for more senior posts.",
+        "Mastery of Excel and Power BI, or even Tableau or SQL.",
+        "Knowledge of the sector: cosmetics, luxury, medical devices or biotech, is appreciated.",
         "Fluent English."
       ],
       "conditions": [
-        "Permanent contract or long fixed-term assignment depending on the ad, in the Paris region.",
-        "Salary advertised at €41,000 to €44,000 gross per year for a junior profile (Competitive Intelligence Analyst ad, Michael Page, consulted December 2026).",
-        "Salary advertised at €47,000 to €52,000 gross per year for an open-source intelligence analyst (Threat Intelligence Analyst ad, Welcome to the Jungle, consulted December 2026).",
-        "Remote work is rarely specified in the ads consulted."
+        "Temporary contract of about twelve months in Neuilly-sur-Seine in the luxury group ad; permanent contracts in Lyon and Paris in the two other ads.",
+        "Salary advertised at €41,000 to €44,000 gross per year for an entry-level post (Competitive Intelligence Analyst ad, Michael Page, consulted December 2026).",
+        "Salary not stated in the two other ads consulted."
       ]
     }
   }

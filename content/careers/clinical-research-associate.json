@@ -1,0 +1,269 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-research-associate",
+  "slug": "attache-recherche-clinique",
+  "updated": "2026-12-21",
+  "titles": [
+    "Attaché de recherche clinique",
+    "ARC oncologie",
+    "Clinical Research Associate",
+    "Clinical Research Associate Oncology"
+  ],
+  "search": "attaché de recherche clinique",
+  "research": false,
+  "related": [
+    "clinical-research-coordinator",
+    "clinical-data-manager",
+    "clinical-project-manager"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Attaché / Attachée de recherche clinique",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/attache-attachee-de-recherche-clinique"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Michael Page, grille de salaires 2027, Attaché de ressources cliniques (ARC)",
+      "year": 2027,
+      "url": "https://www.michaelpage.fr/grilles-de-salaires/life-sciences/recherche-d%C3%A9veloppement-clinique-attach%C3%A9-de-ressources-cliniques-arc"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Attaché de recherche clinique Oncologie, société de recherche sous contrat, Bourse de l'emploi du Leem",
+      "url": "https://www.emploi.leem.org/offres/71584",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Research Associate, société de santé numérique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/resilience/jobs/clinical-research-associate-6-months_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Research Associate, biotech d'analyse de données du cancer, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/cure51/jobs/clinical-research-associate_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "L'attaché de recherche clinique (ARC) suit les essais cliniques sur le terrain, dans les centres où sont inclus les patients. Il vérifie que le protocole est respecté, que les données sont fiables et que les participants sont protégés. C'est un métier de vérification et de déplacements, très encadré par la réglementation, loin de la paillasse.",
+    "week": [
+      "Préparer l'ouverture d'un centre : collecter les documents essentiels (CV et formation aux bonnes pratiques cliniques de l'investigateur, contrats, avis du CPP), former l'équipe au protocole puis lancer les inclusions.",
+      "Faire la vérification des données sources : comparer le cahier d'observation électronique (eCRF) avec le dossier médical du patient, contrôler le consentement signé et les critères d'inclusion.",
+      "Rédiger le rapport de visite dans le délai fixé par le promoteur, puis suivre avec le centre chaque écart au protocole et chaque action corrective.",
+      "Relancer les médecins investigateurs pour obtenir une saisie dans les temps et répondre aux questions (queries) ouvertes par la data management.",
+      "Organiser les envois de matériel et d'échantillons liés à l'étude, puis fermer les centres en fin d'essai."
+    ],
+    "skills": [
+      {
+        "text": "Lecture minutieuse d'un protocole et repérage des écarts",
+        "phd": true
+      },
+      {
+        "text": "Esprit critique face à une donnée incohérente",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de comptes rendus clairs et factuels",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel, à l'écrit comme à l'oral",
+        "phd": true
+      },
+      {
+        "text": "Bonnes pratiques cliniques (ICH-GCP) et cadre réglementaire des essais",
+        "phd": false
+      },
+      {
+        "text": "Relation avec des médecins et des équipes soignantes très occupés",
+        "phd": false
+      },
+      {
+        "text": "Autonomie pour gérer plusieurs centres et des déplacements",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres demandent surtout un niveau master en sciences de la vie ou en santé, ou un doctorat d'exercice de pharmacie ou de médecine. Un doctorat de recherche est accepté, mais il ne remplace pas une première expérience en essais cliniques.",
+      "Une formation spécifique à la recherche clinique, comme le DIU FARC-TEC ou un master en essais cliniques, aide à entrer sans expérience (CIDJ).",
+      "Un stage ou un premier poste en recherche clinique : certaines offres acceptent un profil débutant avec un stage solide, d'autres, surtout en oncologie, exigent plusieurs années d'expérience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "ARC débutant : de 2 500 à 2 750 € brut mensuel, selon la fiche métier du CIDJ.",
+          "source": 0
+        },
+        {
+          "text": "Attaché de ressources cliniques en Île-de-France : de 40 000 à 70 000 € brut annuel fixe, moyenne de 55 000 € (Michael Page, grille de salaires 2027).",
+          "source": 2
+        },
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique », qui inclut les ARC : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "La grille de Michael Page porte sur la région parisienne et sur le salaire fixe, hors variable ; les salaires sont plus bas dans plusieurs régions. Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche."
+    },
+    "employers": [
+      "Sociétés de recherche sous contrat (CRO), qui emploient surtout des ARC car la recherche clinique est de plus en plus externalisée (CIDJ).",
+      "Laboratoires pharmaceutiques et biotechs qui sponsorisent des essais.",
+      "Entreprises de dispositifs médicaux et de santé numérique, qui recrutent des ARC pour leurs propres études.",
+      "Sociétés spécialisées dans une aire thérapeutique, par exemple l'oncologie."
+    ],
+    "edge": [
+      "Votre habitude de lire un protocole ligne à ligne et de repérer l'écart dans un jeu de données est exactement le travail de vérification de l'ARC.",
+      "Une thèse dans une aire thérapeutique recherchée, comme l'oncologie, vous donne du vocabulaire médical et de la crédibilité face aux investigateurs.",
+      "Savoir signaler un écart par écrit, avec des faits et sans polémique, est la compétence centrale du monitoring."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat suffit : beaucoup d'offres demandent de l'expérience en essais cliniques, ou au moins un stage ou une formation spécifique.",
+      "Ne pas connaître les bonnes pratiques cliniques (ICH, BPC) : citez-les et montrez que vous les avez travaillées, par une formation ou un stage.",
+      "Sous-estimer les déplacements : une partie du poste se passe dans les centres, pas à votre bureau."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir vous-même les expériences et analyser les données : l'ARC vérifie le travail des autres.",
+      "Relancer un investigateur pour une signature ou une saisie en retard, puis rédiger le rapport de visite, vous paraît fastidieux : c'est le quotidien du poste."
+    ],
+    "thisWeek": "Ouvrez la fiche d'un essai en oncologie sur ClinicalTrials.gov et listez cinq points qu'un ARC irait vérifier dans un centre (consentement, critères d'inclusion, délais de saisie des données, par exemple). Vous tenez là une première phrase pour votre lettre de motivation.",
+    "jobAd": {
+      "title": "Attaché de recherche clinique, oncologie",
+      "employer": "Société de recherche sous contrat (CRO), en Île-de-France",
+      "context": "Une société de recherche sous contrat renforce son équipe de monitoring pour des études en oncologie menées au nom de laboratoires pharmaceutiques. L'ARC suit plusieurs centres investigateurs, de leur ouverture à leur fermeture.",
+      "missions": [
+        "Préparer et lancer le recrutement des participants dans les centres de l'étude.",
+        "Ouvrir les centres et vérifier qu'ils sont prêts à inclure des patients.",
+        "Réaliser les visites de monitoring et rédiger les rapports de visite.",
+        "Rester en contact avec les médecins investigateurs et les équipes des centres.",
+        "Surveiller les délais et la qualité des données, et proposer des actions correctives.",
+        "Organiser les envois de cahiers d'observation et d'échantillons."
+      ],
+      "profile": [
+        "Un diplôme scientifique de niveau master, de pharmacien ou de docteur, ou une formation équivalente.",
+        "Plusieurs années d'expérience en études cliniques, cinq ans en oncologie dans l'offre la plus précise ; les offres plus ouvertes acceptent un premier poste avec un stage solide.",
+        "Connaissance des bonnes pratiques cliniques et de la réglementation des essais.",
+        "Français et anglais professionnels.",
+        "Rigueur, organisation et goût du déplacement."
+      ],
+      "conditions": [
+        "CDI, avec des visites fréquentes dans les centres, souvent complétées par du travail à distance.",
+        "Salaire annoncé de 43 000 à 48 000 € brut annuels (offre Attaché de recherche clinique Oncologie, Bourse de l'emploi du Leem, consultée en décembre 2026).",
+        "Salaire non communiqué dans les autres offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A clinical research associate (CRA) follows clinical trials in the field, at the sites where patients are enrolled. They check that the protocol is followed, that the data are reliable and that participants are protected. It is a job of checking and travelling, tightly regulated, far from the lab bench.",
+    "week": [
+      "Prepare a site for opening: collect the essential documents (the investigator's CV and good clinical practice training, contracts, ethics committee (CPP) opinion), train the team on the protocol, then start enrolment.",
+      "Carry out source data verification: compare the electronic case report form (eCRF) with the patient's medical record, check the signed consent and the inclusion criteria.",
+      "Write the visit report within the deadline set by the sponsor, then follow up with the site on each protocol deviation and corrective action.",
+      "Chase investigator physicians for timely data entry and answers to the queries opened by data management.",
+      "Organise shipments of materials and samples for the study, then close the sites at the end of the trial."
+    ],
+    "skills": [
+      {
+        "text": "Careful reading of a protocol and spotting deviations",
+        "phd": true
+      },
+      {
+        "text": "Critical thinking when a data point looks inconsistent",
+        "phd": true
+      },
+      {
+        "text": "Writing clear, factual reports",
+        "phd": true
+      },
+      {
+        "text": "Professional English, written and spoken",
+        "phd": true
+      },
+      {
+        "text": "Good clinical practice (ICH-GCP) and the regulatory framework for trials",
+        "phd": false
+      },
+      {
+        "text": "Working with busy physicians and care teams",
+        "phd": false
+      },
+      {
+        "text": "Autonomy to manage several sites and travel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Ads mostly ask for a master's degree in life sciences or health, or a professional doctorate in pharmacy or medicine. A research doctorate is accepted, but it does not replace a first experience in clinical trials.",
+      "Specific clinical research training, such as the DIU FARC-TEC or a master's in clinical trials, helps you get in without experience (CIDJ).",
+      "An internship or a first job in clinical research: some ads accept a junior profile with a solid internship, while others, especially in oncology, require several years of experience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level CRA: €2,500 to €2,750 gross per month, according to the CIDJ career sheet.",
+          "source": 0
+        },
+        {
+          "text": "Clinical research associate in the Paris region: €40,000 to €70,000 gross per year, fixed, average €55,000 (Michael Page, 2027 salary grid).",
+          "source": 2
+        },
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family, which includes CRAs: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Michael Page grid covers the Paris region and fixed pay, excluding variable pay; salaries are lower in several regions. The Apec figures cover managers already in post, all ages together, not starting salaries."
+    },
+    "employers": [
+      "Contract research organisations (CROs), which employ mostly CRAs because clinical research is increasingly outsourced (CIDJ).",
+      "Pharmaceutical companies and biotechs that sponsor trials.",
+      "Medical device and digital health companies, which hire CRAs for their own studies.",
+      "Companies specialised in a therapeutic area, for example oncology."
+    ],
+    "edge": [
+      "Your habit of reading a protocol line by line and spotting the gap in a dataset is exactly the CRA's checking work.",
+      "A PhD in a sought-after therapeutic area, such as oncology, gives you medical vocabulary and credibility with investigators.",
+      "Flagging a deviation in writing, with facts and without drama, is the core skill of monitoring."
+    ],
+    "pitfalls": [
+      "Believing the doctorate is enough: many ads ask for clinical trial experience, or at least an internship or specific training.",
+      "Not knowing good clinical practice (ICH, GCP): cite it and show you have worked on it, through training or an internship.",
+      "Underestimating travel: part of the job happens at the sites, not at your desk."
+    ],
+    "notForYou": [
+      "You want to design the experiments and analyse the data yourself: the CRA checks other people's work.",
+      "Chasing an investigator for a missing signature or a late data entry, then writing the visit report, sounds tedious: that is the daily routine of the job."
+    ],
+    "thisWeek": "Open the record of an oncology trial on ClinicalTrials.gov and list five points a CRA would check at a site (consent, inclusion criteria, data entry deadlines, for example). That gives you a first sentence for your cover letter.",
+    "jobAd": {
+      "title": "Clinical Research Associate, oncology",
+      "employer": "Contract research organisation (CRO), in the Paris region",
+      "context": "A contract research organisation is strengthening its monitoring team for oncology studies run on behalf of pharmaceutical companies. The CRA follows several investigator sites, from opening to closing.",
+      "missions": [
+        "Prepare and launch participant enrolment at the study sites.",
+        "Open the sites and check they are ready to include patients.",
+        "Carry out monitoring visits and write the visit reports.",
+        "Stay in contact with the investigator physicians and the site teams.",
+        "Watch timelines and data quality, and propose corrective actions.",
+        "Organise shipments of case report forms and samples."
+      ],
+      "profile": [
+        "A scientific degree at master's level, a pharmacist or doctoral degree, or an equivalent training.",
+        "Several years of experience in clinical studies, five years in oncology in the most specific ad; more open ads accept a first job with a solid internship.",
+        "Knowledge of good clinical practice and of trial regulations.",
+        "Professional French and English.",
+        "Rigour, organisation and a taste for travel."
+      ],
+      "conditions": [
+        "Permanent contract, with frequent site visits, often combined with remote work.",
+        "Salary stated as €43,000 to €48,000 gross per year (Attaché de recherche clinique Oncologie ad, Bourse de l'emploi du Leem, consulted December 2026).",
+        "Salary not stated in the other ads consulted."
+      ]
+    }
+  }
+}

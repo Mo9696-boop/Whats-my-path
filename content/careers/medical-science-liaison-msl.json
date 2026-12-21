@@ -1,0 +1,262 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "medical-science-liaison-msl",
+  "slug": "responsable-medical-regional-msl",
+  "updated": "2026-12-21",
+  "titles": [
+    "Medical science liaison",
+    "MSL",
+    "Responsable médical régional",
+    "Responsable médical en région",
+    "Regional scientific manager"
+  ],
+  "search": "medical science liaison",
+  "research": false,
+  "related": [
+    "medical-affairs-director",
+    "medical-information-manager",
+    "patient-engagement-manager"
+  ],
+  "sources": [
+    {
+      "name": "Michael Page France, Grilles de salaires 2027, Life Sciences, Medical science liaison (MSL)",
+      "year": 2027,
+      "url": "https://www.michaelpage.fr/grilles-de-salaires/life-sciences/affaires-m%C3%A9dicales-medical-science-liaison-msl"
+    },
+    {
+      "name": "Michael Page France, Fiche métier MSL ou Responsable scientifique régional",
+      "year": 2026,
+      "url": "https://www.michaelpage.fr/advice/fiches-m%C3%A9tiers/les-m%C3%A9tiers-de-la-sant%C3%A9-et-science-de-la-vie/fiche-m%C3%A9tier-msl-ou-responsable-scientifique-r%C3%A9gional"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Medical Scientific Liaison (MSL), Lyon, laboratoire pharmaceutique Bayer, Connexion Emploi (offre archivée le 19/01/2026)",
+      "url": "https://connexion-emploi.com/fr/o/medical-scientific-liaison-msl-h-f-d-lyon",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Regional Scientific Manager Sud, fabricant de dispositifs médicaux (soins des plaies), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/molnlycke-france/jobs/regional-scientific-manager-sud-h-f",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier Responsable médical(e) en région (RMR-MSL), Leem, mise à jour de juillet 2024 (fiche métier, pas une annonce)",
+      "url": "https://www.leem.org/sites/default/files/2024-07/Responsable%20medical%20en%20region.pdf",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Fiche métier MSL ou Responsable scientifique régional, Michael Page (fiche métier, pas une annonce)",
+      "url": "https://www.michaelpage.fr/advice/fiches-m%C3%A9tiers/les-m%C3%A9tiers-de-la-sant%C3%A9-et-science-de-la-vie/fiche-m%C3%A9tier-msl-ou-responsable-scientifique-r%C3%A9gional",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le MSL est le référent médical d'une région pour un domaine thérapeutique : il échange avec les médecins experts sur les données scientifiques, sans objectif de vente, et fait remonter leurs retours à l'entreprise. Le Leem le décrit comme un profil très recherché et difficile à recruter, et il cite explicitement les docteurs en sciences, en santé, en physique, en chimie ou en matériaux.",
+    "week": [
+      "Rencontrer des médecins experts de votre région pour échanger sur les données cliniques d'un domaine thérapeutique, sans argument commercial.",
+      "Répondre aux questions scientifiques d'un médecin ou d'une commission hospitalière sur un médicament.",
+      "Repérer les centres et les cliniciens de la région qui pourraient mener une étude, et suivre leurs projets.",
+      "Préparer ou animer une réunion d'experts, une table ronde ou un atelier régional.",
+      "Saisir vos échanges dans le CRM médical et transmettre à la pharmacovigilance les événements indésirables entendus.",
+      "Passer une grande partie du temps en déplacement dans votre région."
+    ],
+    "skills": [
+      {
+        "text": "Expertise d'un domaine thérapeutique et de sa pathologie",
+        "phd": true
+      },
+      {
+        "text": "Méthodologie des essais cliniques et lecture des statistiques d'une étude",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique d'articles et analyse bibliographique complète",
+        "phd": true
+      },
+      {
+        "text": "Présentation de données scientifiques à des experts, prise de parole en public",
+        "phd": true
+      },
+      {
+        "text": "Construction de relations durables avec des médecins et des centres",
+        "phd": false
+      },
+      {
+        "text": "Respect du cadre éthique : information scientifique non promotionnelle, transparence des données positives et négatives",
+        "phd": false
+      },
+      {
+        "text": "Anglais scientifique courant",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Le Leem ouvre ce poste aux médecins, aux pharmaciens, aux titulaires d'un master scientifique ou d'un diplôme d'ingénieur en sciences, et aux docteurs en sciences, santé, physique, chimie ou matériaux. Il parle de profils débutants ou expérimentés, avec une expérience dans le domaine thérapeutique.",
+      "Michael Page cite les mêmes voies, dont le doctorat, en général suivies de plusieurs années d'expérience.",
+      "Chez Bayer, l'offre de Lyon demande un niveau master en sciences de la vie, avec un doctorat jugé idéal, et deux ans minimum dans l'industrie pharmaceutique. Dans les dispositifs médicaux, l'offre Mölnlycke demande un infirmier diplômé d'État ou un diplôme scientifique supérieur, avec un diplôme universitaire spécialisé, et cinq à sept ans d'expérience clinique ou médicale."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Grille Michael Page pour le poste de MSL, en Île-de-France : salaire fixe brut annuel moyen de 94 000 €, avec une fourchette de 70 000 à 130 000 €, hors variable (grille datée «  2027 »). La grille indique des écarts selon la région, de 0 à -15 % par rapport à l'Île-de-France.",
+          "source": 0
+        },
+        {
+          "text": "Fiche métier Michael Page : de 55 000 à 70 000 € brut annuels pour un début de carrière, environ 90 000 € après une quinzaine d'années.",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres viennent d'un cabinet de recrutement et portent sur le fixe, hors variable, en région parisienne. Ce ne sont pas des garanties d'embauche : demandez la fourchette de l'offre."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques, au sein de la direction médicale, avec une spécialisation par domaine thérapeutique (Bayer recrute des MSL en région, par exemple à Lyon).",
+      "Fabricants de dispositifs médicaux, dans leurs affaires médicales ou cliniques (soins des plaies chez Mölnlycke)."
+    ],
+    "edge": [
+      "Une expertise réelle dans l'aire thérapeutique, par exemple un sujet de thèse proche, et des experts que vous connaissez déjà.",
+      "Des communications orales et des posters qui montrent que vous savez expliquer des données à des médecins.",
+      "Une bonne compréhension de la méthodologie des essais cliniques, que le Leem cite comme compétence clé."
+    ],
+    "pitfalls": [
+      "Confondre MSL et délégué médical : l'échange avec les professionnels de santé est uniquement scientifique et non promotionnel.",
+      "Sous-estimer les déplacements : l'offre Mölnlycke indique une part importante du temps sur la route.",
+      "Viser le poste sans expérience en industrie pharmaceutique : l'offre Bayer de Lyon exige deux ans minimum, même avec un doctorat jugé idéal."
+    ],
+    "notForYou": [
+      "Vous voulez rester à la paillasse ou travailler depuis un bureau fixe : le poste se passe en voiture, d'un hôpital à l'autre.",
+      "Vous n'aimez pas présenter à des médecins experts ni construire des relations dans la durée."
+    ],
+    "thisWeek": "Choisissez un domaine thérapeutique et résumez sur une page un essai clinique récent, comme pour un médecin expert : question posée, méthode, résultat principal, limites. Entraînez-vous ensuite à le présenter à l'oral en cinq minutes.",
+    "jobAd": {
+      "title": "Responsable médical en région (Medical Science Liaison)",
+      "employer": "Laboratoire pharmaceutique ou fabricant de dispositifs médicaux, au sein de la direction médicale",
+      "context": "Cette fiche s'appuie sur trois sources : une offre de laboratoire pharmaceutique (Bayer, Lyon), une offre de dispositifs médicaux (Mölnlycke, région Sud) et la fiche métier du Leem. Le poste soutient le département médical en région, auprès des experts et des services hospitaliers.",
+      "missions": [
+        "Répondre aux questions médicales des professionnels de santé de la région et documenter l'activité dans le CRM médical.",
+        "Identifier les experts et les réseaux d'expertise, développer des partenariats régionaux et représenter le département médical.",
+        "Participer à des congrès scientifiques et organiser des réunions d'experts.",
+        "Soutenir des études académiques et répondre aux questions sur les protocoles d'essais cliniques.",
+        "Appuyer le Market Access (référencement hospitalier, dossiers de remboursement) et former les équipes internes.",
+        "En dispositifs médicaux : mettre en place des événements éducatifs (symposiums, ateliers) et des projets cliniques avec des soignants, et apporter un support clinique lors de staffs hospitaliers.",
+        "Respecter la déontologie décrite par le Leem : information uniquement scientifique et non promotionnelle, événements indésirables transmis à la pharmacovigilance."
+      ],
+      "profile": [
+        "Niveau master en sciences de la vie, doctorat jugé idéal (Bayer) ; en dispositifs médicaux, infirmier diplômé d'État ou diplôme scientifique supérieur avec diplôme universitaire spécialisé (Mölnlycke).",
+        "Deux ans minimum dans l'industrie pharmaceutique (Bayer) ; cinq à sept ans d'expérience clinique ou médicale (Mölnlycke).",
+        "Expertise du domaine thérapeutique et méthodologie des essais cliniques, lecture critique d'articles (Leem).",
+        "Aisance pour parler en public et former, avec crédibilité auprès des professionnels de santé.",
+        "Anglais courant, à l'oral comme à l'écrit (Bayer)."
+      ],
+      "conditions": [
+        "CDI dans les deux offres, poste basé en région (Lyon chez Bayer).",
+        "Rattachement au responsable des affaires médicales plaies, véhicule de société et déplacements environ 40 % du temps (offre Regional Scientific Manager Sud, Welcome to the Jungle, consultée en décembre 2026).",
+        "Aucun salaire n'est affiché dans les offres consultées, toutes deux archivées ; voyez plus haut les chiffres de Michael Page."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The MSL is a region's medical referent for a therapeutic area: they discuss the scientific data with expert physicians, with no sales target, and bring their feedback back to the company. Leem describes it as a much sought-after profile that is hard to recruit, and it names doctorate holders in sciences, health, physics, chemistry or materials explicitly.",
+    "week": [
+      "Meet expert physicians in your region to discuss the clinical data of a therapeutic area, with no sales pitch.",
+      "Answer a physician's or a hospital committee's scientific questions about a medicine.",
+      "Spot the centres and clinicians in the region who could run a study, and follow their projects.",
+      "Prepare or run an expert meeting, a round table or a regional workshop.",
+      "Log your exchanges in the medical CRM and pass the adverse events you hear about to pharmacovigilance.",
+      "Spend a large part of your time travelling around your region."
+    ],
+    "skills": [
+      {
+        "text": "Expertise in a therapeutic area and its disease",
+        "phd": true
+      },
+      {
+        "text": "Clinical trial methodology and reading a study's statistics",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of articles and thorough literature analysis",
+        "phd": true
+      },
+      {
+        "text": "Presenting scientific data to experts, public speaking",
+        "phd": true
+      },
+      {
+        "text": "Building lasting relationships with physicians and centres",
+        "phd": false
+      },
+      {
+        "text": "Respecting the ethical framework: non-promotional scientific information, transparency about positive and negative data",
+        "phd": false
+      },
+      {
+        "text": "Fluent scientific English",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Leem opens this post to physicians, pharmacists, holders of a scientific master's or a science engineering degree, and doctorate holders in sciences, health, physics, chemistry or materials. It speaks of beginner or experienced profiles, with experience in the therapeutic area.",
+      "Michael Page names the same routes, including the doctorate, generally followed by several years of experience.",
+      "At Bayer, the Lyon ad asks for a master's level in life sciences, with a doctorate seen as ideal, and at least two years in the pharmaceutical industry. In medical devices, the Mölnlycke ad asks for a state-registered nurse or a higher science degree, with a specialised university diploma, and five to seven years of clinical or medical experience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Michael Page grid for the MSL post, in Île-de-France: average fixed gross annual salary of €94,000, with a range from €70,000 to €130,000, excluding variable pay (grid dated \"2027\"). The grid shows regional gaps of 0 to -15% compared with Île-de-France.",
+          "source": 0
+        },
+        {
+          "text": "Michael Page job profile: €55,000 to €70,000 gross per year at the start of a career, around €90,000 after about fifteen years.",
+          "source": 1
+        }
+      ],
+      "note": "These figures come from a recruitment firm and cover the fixed salary, excluding variable pay, in the Paris region. They are not hiring guarantees: ask for the range in the ad."
+    },
+    "employers": [
+      "Pharmaceutical companies, within the medical department, with a specialisation by therapeutic area (Bayer hires MSLs in the regions, for instance in Lyon).",
+      "Medical device manufacturers, in their medical or clinical affairs (wound care at Mölnlycke)."
+    ],
+    "edge": [
+      "Real expertise in the therapeutic area, for instance a close thesis topic, and experts you already know.",
+      "Oral presentations and posters that show you can explain data to physicians.",
+      "A good grasp of clinical trial methodology, which Leem lists as a key skill."
+    ],
+    "pitfalls": [
+      "Confusing an MSL with a medical sales representative: the exchange with healthcare professionals is purely scientific and non-promotional.",
+      "Underestimating the travel: the Mölnlycke ad mentions a large share of time on the road.",
+      "Aiming for the post without pharmaceutical industry experience: the Bayer ad in Lyon requires at least two years, even with a doctorate seen as ideal."
+    ],
+    "notForYou": [
+      "You want to stay at the bench or work from a fixed desk: the job is done on the road, from one hospital to the next.",
+      "You dislike presenting to expert physicians or building relationships over time."
+    ],
+    "thisWeek": "Pick a therapeutic area and summarise a recent clinical trial on one page, as for an expert physician: question asked, method, main result, limits. Then practise presenting it out loud in five minutes.",
+    "jobAd": {
+      "title": "Medical Science Liaison",
+      "employer": "Pharmaceutical company or medical device manufacturer, within the medical department",
+      "context": "This job ad draws on three sources: a pharmaceutical company ad (Bayer, Lyon), a medical device ad (Mölnlycke, southern region) and the Leem job profile. The role supports the medical department in the region, with experts and hospital departments.",
+      "missions": [
+        "Answer the medical questions of healthcare professionals in the region and log the activity in the medical CRM.",
+        "Identify experts and expertise networks, build regional partnerships and represent the medical department.",
+        "Attend scientific congresses and organise expert meetings.",
+        "Support academic studies and answer questions on clinical trial protocols.",
+        "Support Market Access (hospital listing, reimbursement files) and train internal teams.",
+        "In medical devices: set up educational events (symposiums, workshops) and clinical projects with caregivers, and provide clinical support at hospital staff meetings.",
+        "Follow the code of conduct described by Leem: purely scientific, non-promotional information, adverse events passed to pharmacovigilance."
+      ],
+      "profile": [
+        "Master's level in life sciences, doctorate seen as ideal (Bayer); in medical devices, a state-registered nurse or a higher science degree with a specialised university diploma (Mölnlycke).",
+        "At least two years in the pharmaceutical industry (Bayer); five to seven years of clinical or medical experience (Mölnlycke).",
+        "Expertise in the therapeutic area and clinical trial methodology, critical reading of articles (Leem).",
+        "Comfort with public speaking and training, with credibility among healthcare professionals.",
+        "Fluent English, spoken and written (Bayer)."
+      ],
+      "conditions": [
+        "Permanent contract in both ads, based in the regions (Lyon at Bayer).",
+        "Reports to the wound care medical affairs manager, company car and travel about 40% of the time (Regional Scientific Manager Sud ad, Welcome to the Jungle, consulted December 2026).",
+        "No salary is shown in the ads consulted, both archived; see the Michael Page figures above."
+      ]
+    }
+  }
+}

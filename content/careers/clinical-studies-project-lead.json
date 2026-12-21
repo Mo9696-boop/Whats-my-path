@@ -1,0 +1,266 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-studies-project-lead",
+  "slug": "charge-etudes-cliniques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chargé d'études cliniques",
+    "Responsable études cliniques",
+    "Chef de projet clinique",
+    "Ingénieur affaires cliniques",
+    "Chargé d'affaires cliniques"
+  ],
+  "search": "chargé d'études cliniques",
+  "research": false,
+  "related": [
+    "clinical-project-manager",
+    "regulatory-affairs-specialist",
+    "clinical-specialist-medtech"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Responsable études cliniques",
+      "year": 2019,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/responsable_etudes_cliniques_0.pdf"
+    },
+    {
+      "name": "Michael Page, grille de salaires 2027, Chef de projet R&D-études cliniques (dispositifs médicaux)",
+      "year": 2027,
+      "url": "https://www.michaelpage.fr/grilles-de-salaires/medical-devices/rd-chef-de-projet-rd-%C3%A9tudes-cliniques"
+    },
+    {
+      "name": "Welcome to the Jungle, offre Ingénieur Affaires Cliniques et Aptitude à l'utilisation, fabricant d'imagerie médicale",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/en/companies/apelem/jobs/ingenieur-affaires-cliniques-et-aptitude-a-l-utilisation-f-h-montpellier-cdi"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Affaires Cliniques et Aptitude à l'utilisation, fabricant d'imagerie médicale, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/apelem/jobs/ingenieur-affaires-cliniques-et-aptitude-a-l-utilisation-f-h-montpellier-cdi",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de projet clinique, medtech de biomarqueurs numériques, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/adscientiam/jobs/chef-de-projet-clinique-h-f_paris_AS_GG11YMz",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de projets e-santé, recherche clinique, éditeur de plateformes de recueil de données de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/skezi/jobs/chef-fe-de-projets-e-sante-f-h_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études cliniques prépare et suit les études qui démontrent qu'un produit de santé, souvent un dispositif médical, est sûr et efficace : protocole, démarches réglementaires, centres, données, rapport. Dans l'offre d'un fabricant d'imagerie médicale, le poste touche aussi à la réglementation, à la qualité et à l'aptitude à l'utilisation du produit.",
+    "week": [
+      "Rédiger ou relire le protocole d'une étude clinique avec les médecins investigateurs.",
+      "Préparer les dossiers destinés à l'ANSM et aux comités de protection des personnes (CPP).",
+      "Sélectionner les centres, former les investigateurs et organiser le suivi de l'étude.",
+      "Suivre les événements indésirables avec la vigilance de l'entreprise.",
+      "Analyser les résultats et rédiger le rapport d'étude, voire des publications.",
+      "Tenir à jour le plan et le rapport d'évaluation clinique du produit, avec la littérature et le suivi clinique après commercialisation."
+    ],
+    "skills": [
+      {
+        "text": "Rédaction scientifique : protocoles, rapports, publications",
+        "phd": true
+      },
+      {
+        "text": "Lecture et synthèse de la littérature scientifique",
+        "phd": true
+      },
+      {
+        "text": "Anglais scientifique professionnel",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la réglementation des dispositifs médicaux et des études cliniques",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet : planning, budget et prestataires",
+        "phd": false
+      },
+      {
+        "text": "Dialogue avec des médecins et des équipes hospitalières",
+        "phd": false
+      },
+      {
+        "text": "Rigueur documentaire et sens de la qualité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Niveau demandé : le Snitem cite un master en ingénierie de la santé, en sciences de la vie ou en recherche clinique, ou un doctorat d'exercice de médecine ou de pharmacie. L'offre du fabricant d'imagerie médicale accepte un diplôme scientifique de niveau master ou de pharmacie, et apprécie un doctorat dans un domaine proche.",
+      "Les offres consultées demandent de deux à cinq ans en affaires cliniques ou en gestion de projet clinique : ce n'est pas un poste de sortie de thèse.",
+      "Passerelles possibles : un poste d'ARC ou de chef de projet junior en société de recherche sous contrat, puis le passage chez un fabricant de dispositifs médicaux."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chef de projet R&D-études cliniques, dispositifs médicaux, en Île-de-France : de 40 000 à 75 000 € brut annuel fixe, moyenne de 53 000 € (Michael Page, grille de salaires 2027).",
+          "source": 1
+        },
+        {
+          "text": "Une offre de CDI d'ingénieur affaires cliniques chez un fabricant d'imagerie médicale annonçait de 42 000 à 52 000 € brut annuels (Welcome to the Jungle, consultée en 2026).",
+          "source": 2
+        }
+      ],
+      "note": "La grille de Michael Page porte sur la région parisienne et sur le salaire fixe, hors variable ; les salaires sont plus bas dans plusieurs régions. L'offre est un cas unique, à Montpellier, pour un poste qui exigeait déjà trois à cinq ans d'expérience."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux, de toutes tailles, dont des spécialistes de l'imagerie médicale.",
+      "Medtechs et sociétés de santé numérique qui font valider leur produit par des études cliniques.",
+      "Sociétés de recherche sous contrat qui conduisent des études pour des promoteurs.",
+      "Laboratoires pharmaceutiques et biotechs qui sponsorisent des études."
+    ],
+    "edge": [
+      "Votre habitude de la rédaction scientifique : un protocole ou un rapport d'étude se construit comme un article.",
+      "Une thèse proche d'une application clinique, qui vous a déjà mis en contact avec des médecins et des patients.",
+      "Votre aisance avec la littérature : l'évaluation clinique d'un dispositif repose sur elle."
+    ],
+    "pitfalls": [
+      "Postuler sans citer le règlement européen sur les dispositifs médicaux (MDR), la norme ISO sur les investigations cliniques et le guide MEDDEV sur l'évaluation clinique : ce sont les mots des offres.",
+      "Se fier à l'intitulé : «   chargé d'études cliniques », «   chef de projet clinique » et «   ingénieur affaires cliniques » recouvrent des postes voisins mais différents.",
+      "Sous-estimer la part de documentation : plans et rapports d'évaluation clinique, dossier technique, audits de l'organisme notifié."
+    ],
+    "notForYou": [
+      "Vous voulez programmer et analyser vous-même les données plutôt que superviser un biostatisticien ou une société de recherche sous contrat.",
+      "Rédiger pendant des mois des plans et rapports d'évaluation clinique, des dossiers de soumission et des procédures qualité, relus et validés à chaque étape, vous lasserait."
+    ],
+    "thisWeek": "Choisissez une investigation clinique d'un dispositif médical de votre domaine sur ClinicalTrials.gov et relevez l'objectif, le critère principal et la population. Écrivez ensuite en cinq lignes le protocole minimal que vous auriez proposé.",
+    "jobAd": {
+      "title": "Chargé d'études cliniques, dispositifs médicaux",
+      "employer": "Fabricant de dispositifs médicaux ou medtech en croissance",
+      "context": "La medtech doit appuyer sur des données cliniques le marquage CE de ses produits. Le poste couvre les études cliniques, l'évaluation clinique et l'aptitude à l'utilisation, au contact de la qualité et de la réglementation.",
+      "missions": [
+        "Piloter des études cliniques nationales ou internationales, de la conception à la clôture.",
+        "Co-rédiger les protocoles et les documents des études avec les médecins.",
+        "Choisir les prestataires et suivre les budgets.",
+        "Préparer les dossiers soumis aux autorités compétentes et aux comités.",
+        "Conduire l'évaluation clinique du produit pour le marquage CE, avec la littérature et les données de suivi après commercialisation.",
+        "Contribuer à l'analyse des résultats et aux publications.",
+        "Participer à l'étude d'aptitude à l'utilisation du produit quand il le faut."
+      ],
+      "profile": [
+        "Un diplôme scientifique de niveau master (ingénierie biomédicale, sciences de la vie, santé) ou de pharmacie ; un doctorat dans un domaine proche est apprécié.",
+        "De deux à cinq ans d'expérience en affaires cliniques ou en gestion de projet clinique, en medtech, en société de recherche sous contrat ou en biotech.",
+        "Connaissance du règlement européen sur les dispositifs médicaux (MDR), des bonnes pratiques cliniques, de la norme ISO sur les investigations cliniques et de la norme sur l'ingénierie de l'aptitude à l'utilisation.",
+        "Rédaction scientifique et sens de la rigueur documentaire.",
+        "Anglais professionnel courant."
+      ],
+      "conditions": [
+        "Salaire annoncé de 42 000 à 52 000 € brut annuels (offre Ingénieur Affaires Cliniques et Aptitude à l'utilisation, Welcome to the Jungle, consultée en décembre 2026).",
+        "CDI, avec du télétravail partiel (un à deux jours par semaine) et des horaires flexibles.",
+        "Contact régulier avec des professionnels de santé et des services hospitaliers."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A clinical studies project lead prepares and follows the studies that show that a health product, often a medical device, is safe and effective: protocol, regulatory steps, sites, data, report. In a medical imaging manufacturer's ad, the post also covers regulation, quality and the product's usability.",
+    "week": [
+      "Write or review the protocol of a clinical study with the investigator physicians.",
+      "Prepare the files for the ANSM and the ethics committees (CPP).",
+      "Select sites, train investigators and organise the follow-up of the study.",
+      "Follow adverse events with the company's vigilance team.",
+      "Analyse the results and write the study report, even publications.",
+      "Keep the product's clinical evaluation plan and report up to date, with the literature and post-market clinical follow-up."
+    ],
+    "skills": [
+      {
+        "text": "Scientific writing: protocols, reports, publications",
+        "phd": true
+      },
+      {
+        "text": "Reading and synthesising the scientific literature",
+        "phd": true
+      },
+      {
+        "text": "Professional scientific English",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of medical device regulation and of clinical study rules",
+        "phd": false
+      },
+      {
+        "text": "Project management: schedule, budget and providers",
+        "phd": false
+      },
+      {
+        "text": "Dialogue with physicians and hospital teams",
+        "phd": false
+      },
+      {
+        "text": "Documentation rigour and a sense of quality",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Level asked: Snitem cites a master's in health engineering, life sciences or clinical research, or a professional doctorate in medicine or pharmacy. The medical imaging manufacturer's ad accepts a master's-level scientific degree or pharmacy, and values a relevant doctorate.",
+      "The ads consulted ask for two to five years in clinical affairs or clinical project management: it is not a post for straight out of the PhD.",
+      "Possible bridges: a CRA or junior project manager post at a contract research organisation, then a move to a medical device manufacturer."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Clinical R&D studies project manager, medical devices, in the Paris region: €40,000 to €75,000 gross per year, fixed, average €53,000 (Michael Page, 2027 salary grid).",
+          "source": 1
+        },
+        {
+          "text": "A permanent clinical affairs engineer ad at a medical imaging manufacturer stated €42,000 to €52,000 gross per year (Welcome to the Jungle, consulted in 2026).",
+          "source": 2
+        }
+      ],
+      "note": "The Michael Page grid covers the Paris region and fixed pay, excluding variable pay; salaries are lower in several regions. The ad is a single case, in Montpellier, for a post that already required three to five years of experience."
+    },
+    "employers": [
+      "Medical device manufacturers of all sizes, including medical imaging specialists.",
+      "Medtechs and digital health companies that have their product validated through clinical studies.",
+      "Contract research organisations that run studies for sponsors.",
+      "Pharmaceutical companies and biotechs that sponsor studies."
+    ],
+    "edge": [
+      "Your habit of scientific writing: a protocol or a study report is built like a paper.",
+      "A PhD close to a clinical application, which has already put you in contact with physicians and patients.",
+      "Your ease with the literature: a device's clinical evaluation rests on it."
+    ],
+    "pitfalls": [
+      "Applying without citing the European medical device regulation (MDR), the ISO standard on clinical investigations and the MEDDEV guidance on clinical evaluation: these are the words of the ads.",
+      "Relying on the title: \"clinical studies project lead\", \"clinical project manager\" and \"clinical affairs engineer\" cover neighbouring but different posts.",
+      "Underestimating the documentation load: clinical evaluation plans and reports, technical file, notified body audits."
+    ],
+    "notForYou": [
+      "You want to program and analyse the data yourself rather than oversee a biostatistician or a contract research organisation.",
+      "Writing clinical evaluation plans and reports, submission files and quality procedures for months, reviewed and approved at every step, would wear you out."
+    ],
+    "thisWeek": "Pick a clinical investigation of a medical device in your field on ClinicalTrials.gov and note the objective, the primary endpoint and the population. Then write in five lines the minimal protocol you would have proposed.",
+    "jobAd": {
+      "title": "Clinical Studies Project Lead, medical devices",
+      "employer": "Medical device manufacturer or growing medtech",
+      "context": "The medtech must base the CE marking of its products on clinical data. The post covers clinical studies, clinical evaluation and usability, working with quality and regulatory teams.",
+      "missions": [
+        "Lead national or international clinical studies, from design to closure.",
+        "Co-write the protocols and the study documents with the physicians.",
+        "Choose providers and follow budgets.",
+        "Prepare the files submitted to the competent authorities and committees.",
+        "Carry out the product's clinical evaluation for CE marking, with the literature and post-market follow-up data.",
+        "Contribute to the analysis of results and to publications.",
+        "Take part in the product's usability study when needed."
+      ],
+      "profile": [
+        "A scientific degree at master's level (biomedical engineering, life sciences, health) or in pharmacy; a relevant doctorate is appreciated.",
+        "Two to five years of experience in clinical affairs or clinical project management, in a medtech, a contract research organisation or a biotech.",
+        "Knowledge of the European medical device regulation (MDR), of good clinical practice, of the ISO standard on clinical investigations and of the usability engineering standard.",
+        "Scientific writing and a sense of documentation rigour.",
+        "Fluent professional English."
+      ],
+      "conditions": [
+        "Salary stated as €42,000 to €52,000 gross per year (Ingénieur Affaires Cliniques et Aptitude à l'utilisation ad, Welcome to the Jungle, consulted December 2026).",
+        "Permanent contract, with partial remote work (one to two days a week) and flexible hours.",
+        "Regular contact with healthcare professionals and hospital departments."
+      ]
+    }
+  }
+}

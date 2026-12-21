@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "r-d-scientist",
   "slug": "chercheur-rd",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "titles": [
     "Scientist I / Scientist II",
     "Associate Scientist",
@@ -32,24 +32,19 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Bioanalytical Scientist, biotech IA et génomique, Welcome to the Jungle (offre clôturée)",
+      "name": "Offre Bioanalytical Scientist, biotech d'IA et de génomique, Welcome to the Jungle (offre clôturée)",
       "url": "https://www.welcometothejungle.com/en/companies/whitelab-genomics/jobs/scientist",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     },
     {
       "name": "Offre Scientist, Analytical Chemistry (Natural Products), biotech de découverte, Welcome to the Jungle (offre clôturée)",
       "url": "https://www.welcometothejungle.com/en/companies/generare-bioscience/jobs/scientist-analytical-chemistry-natural-products_paris",
-      "consulted": "2026-12-20"
+      "consulted": "2026-12-21"
     },
     {
-      "name": "Offre Biology Discovery Lead (oncologie), biotech de découverte, Welcome to the Jungle (offre clôturée)",
-      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
-      "consulted": "2026-12-20"
-    },
-    {
-      "name": "Offre Team Manager R&D Beauty, ingrédients cosmétiques, Welcome to the Jungle",
-      "url": "https://www.welcometothejungle.com/fr/companies/calyxia/jobs/team-manager-r-d-beauty-developpement-produits-h-f_limeil-brevannes",
-      "consulted": "2026-12-20"
+      "name": "Offre Research Engineer – Polymer Science (Permanent Contract), jeune entreprise de teinture textile, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/eye-dye/jobs/research-engineer-polymer-science-permanent-contract_romainville",
+      "consulted": "2026-12-21"
     }
   ],
   "fr": {
@@ -63,34 +58,34 @@
     ],
     "skills": [
       {
-        "text": "Conception expérimentale et analyse critique des résultats",
+        "text": "Conception d'une expérience de caractérisation (affinité, cinétique, pureté) et lecture critique de ses résultats",
         "phd": true
       },
       {
-        "text": "Maîtrise de techniques de laboratoire de votre domaine",
+        "text": "Maîtrise d'une famille d'instruments de votre domaine, par exemple spectrométrie de masse, résonance magnétique nucléaire, résonance plasmonique de surface ou chromatographie",
         "phd": true
       },
       {
-        "text": "Résolution de problèmes et autonomie",
+        "text": "Mise au point et dépannage de méthodes analytiques sur instrument",
         "phd": true
       },
       {
-        "text": "Travail en mode projet, avec jalons et délais",
+        "text": "Cahiers de laboratoire, modes opératoires et traçabilité des données",
         "phd": false
       },
       {
-        "text": "Bonnes pratiques et assurance qualité",
+        "text": "Notions de propriété intellectuelle : contribuer à un dépôt de brevet, respecter la confidentialité",
         "phd": false
       },
       {
-        "text": "Propriété intellectuelle et confidentialité",
+        "text": "Pilotage de prestataires externes et travail avec les équipes de chimie, de biologie et de modélisation",
         "phd": false
       }
     ],
     "routes": [
-      "Directement après la thèse, si vos techniques correspondent aux besoins de l'entreprise.",
-      "Après une thèse CIFRE, ou avec une première expérience en entreprise (CDD de R&D, mission d'intérim, stage de fin d'études), qui donne une expérience industrielle reconnue.",
-      "Par un CDD ou une mission d'intérim en R&D, souvent transformé en CDI."
+      "Directement après la thèse, quand vos techniques correspondent : l'une des offres consultées demandait un an d'expérience, les deux autres plus de trois ans.",
+      "Après une thèse CIFRE, ou avec une première expérience en entreprise (CDD de R&D, mission d'intérim, stage de fin d'études), qui donne l'expérience industrielle que les offres demandent.",
+      "Par un CDD ou une mission d'intérim en R&D, qui donne une première expérience en entreprise."
     ],
     "salary": {
       "items": [
@@ -111,50 +106,49 @@
     },
     "employers": [
       "Pharmacie et biotech : Sanofi, Servier, Pierre Fabre.",
-      "Cosmétique et chimie : L’Oréal, Air Liquide, Arkema.",
+      "Chimie, cosmétique et gaz industriels : L'Oréal, Air Liquide, Arkema.",
       "Matériaux, énergie et industrie : Saint-Gobain, Michelin, TotalEnergies.",
-      "Biotechs, medtechs et start-up issues de laboratoires publics.",
+      "Jeunes biotechs et deeptechs parisiennes, par exemple Whitelab Genomics, Generare Bioscience ou EverDye.",
       "Sociétés de recherche sous contrat (CRO) et de conseil en innovation."
     ],
     "edge": [
-      "Traduire votre thèse en résultats utiles : ce que vous avez mis au point, accéléré ou rendu fiable.",
-      "Montrer que vous savez arrêter une piste qui ne marche pas.",
-      "Une expérience d'équipe pluridisciplinaire ou de collaboration avec une entreprise."
+      "Traduire votre thèse en résultats utiles : la méthode que vous avez mise au point, accélérée ou rendue fiable, avec le mode opératoire à l'appui.",
+      "Montrer que vous savez arrêter une piste qui ne marche pas, et sur quelles données.",
+      "Une expérience de collaboration avec une équipe de chimie, de modélisation ou avec une entreprise."
     ],
     "pitfalls": [
       "Parler de votre sujet de thèse sans dire en quoi il sert l'entreprise.",
       "Se présenter comme « trop qualifié » pour la paillasse : les premiers postes en comportent souvent.",
-      "Ignorer les offres d'intérim et de CDD, qui sont une porte d'entrée courante."
+      "Viser uniquement des postes sans exigence d'expérience : deux des trois offres consultées demandent plus de trois ans d'expérience."
     ],
     "notForYou": [
-      "Vous voulez choisir librement vos sujets de recherche et publier tout ce que vous trouvez.",
-      "Voir un projet arrêté pour des raisons commerciales vous serait insupportable."
+      "Vous voulez choisir librement vos sujets de recherche et publier tout ce que vous trouvez, alors que les résultats sont ici protégés par brevet ou par le secret.",
+      "Voir un programme arrêté pour des raisons commerciales ou de financement, après des mois de mise au point, vous serait insupportable."
     ],
-    "thisWeek": "Réécrivez les trois lignes de résumé de votre CV en partant des résultats concrets de votre thèse (ce que vous avez mis au point ou rendu possible), sans le titre de votre sujet.",
+    "thisWeek": "Ouvrez deux offres de « Scientist » sur Welcome to the Jungle ou Hellowork, notez les instruments et méthodes cités (Orbitrap, résonance magnétique nucléaire, résonance plasmonique de surface, chromatographie) et réécrivez trois lignes de votre CV avec ceux que vous avez réellement utilisés : méthode, échantillon, résultat.",
     "jobAd": {
-      "title": "Scientifique R&D (Scientist II), découverte et caractérisation de candidats-médicaments",
-      "employer": "Biotech de découverte de médicaments, de taille moyenne, en région parisienne",
-      "context": "L'équipe de recherche translationnelle renforce son laboratoire pour faire avancer plusieurs programmes, du criblage jusqu'à la validation des meilleurs candidats. Le poste est rattaché au responsable scientifique des programmes.",
+      "title": "Scientifique R&D (Scientist), caractérisation de molécules et de matériaux",
+      "employer": "Biotech ou deeptech de moins de cent salariés, à Paris ou en proche banlieue",
+      "context": "La jeune entreprise construit son laboratoire pour caractériser des molécules ou des matériaux innovants et alimenter ses programmes de découverte. Le poste est rattaché à la direction scientifique ou à la direction de la recherche.",
       "missions": [
-        "Concevoir et conduire des tests biologiques et biophysiques pour mesurer l'activité des molécules sur leurs cibles.",
-        "Mettre au point, optimiser et documenter les méthodes analytiques du laboratoire.",
-        "Interpréter les résultats et les croiser avec les données des équipes de chimie et de modélisation pour classer les candidats par priorité.",
-        "Piloter les travaux confiés à des prestataires externes et contrôler leur qualité.",
-        "Rédiger des rapports et des modes opératoires, et contribuer aux dépôts de brevets.",
-        "Présenter régulièrement l'avancement des travaux en réunion de projet, en français comme en anglais."
+        "Concevoir et conduire des expériences de caractérisation : interactions entre molécules et cibles, affinités et cinétiques de liaison, extraction et caractérisation de composés bioactifs, ou interactions entre colorants et fibres.",
+        "Mettre en service, entretenir et optimiser des instruments et leurs méthodes, par exemple un spectromètre de masse Orbitrap ou la résonance magnétique nucléaire.",
+        "Relier les résultats analytiques aux données biologiques pour trier les touches et nourrir les relations structure-activité.",
+        "Faire passer les candidats prometteurs en études in vivo avec des prestataires de recherche sous contrat, et suivre ces partenaires externes.",
+        "Rédiger rapports et modes opératoires, améliorer les procédures du laboratoire et contribuer aux dépôts de brevets.",
+        "Présenter les résultats à l'équipe et travailler avec les équipes de biologie computationnelle, de biologie structurale et de chimie."
       ],
       "profile": [
-        "Un doctorat en biologie, biochimie, chimie ou pharmacologie est apprécié, un diplôme d'ingénieur assorti d'une solide expérience étant aussi accepté.",
-        "Une première expérience en découverte de médicaments, souvent acquise en thèse, en CDD ou en entreprise.",
-        "Une maîtrise pratique des techniques de criblage, de caractérisation ou d'analyse structurale est attendue.",
-        "Rigueur expérimentale et goût pour les décisions fondées sur les données.",
-        "Aisance dans le travail avec des équipes pluridisciplinaires et des partenaires externes.",
-        "Anglais courant à l'écrit comme à l'oral."
+        "Un doctorat en biochimie, biophysique, chimie analytique, chimie des produits naturels ou chimie macromoléculaire, ou un diplôme d'ingénieur ou un master assorti de plusieurs années d'expérience en entreprise.",
+        "Plus de trois ans d'expérience en découverte thérapeutique ou en recherche translationnelle dans deux offres ; un an en chimie des polymères et caractérisation dans la troisième.",
+        "Une pratique concrète des techniques d'interaction ou d'analyse du poste : résonance plasmonique de surface, spectrométrie de masse, résonance magnétique nucléaire, chromatographie.",
+        "Autonomie et rigueur scientifique.",
+        "Capacité à communiquer avec des disciplines voisines et anglais professionnel."
       ],
       "conditions": [
-        "CDI à temps plein, avec une présence au laboratoire indispensable.",
-        "Télétravail ponctuel possible selon les tâches.",
-        "Salaire non communiqué dans les offres consultées."
+        "CDI à Paris ou en proche banlieue, avec une présence au laboratoire.",
+        "Télétravail occasionnel, jusqu'à deux ou trois jours par semaine selon les offres consultées.",
+        "Salaire annoncé à partir de 44 k€ dans l'une des offres (offre Research Engineer – Polymer Science (Permanent Contract), Welcome to the Jungle, consultée en décembre 2026)."
       ]
     }
   },
@@ -169,34 +163,34 @@
     ],
     "skills": [
       {
-        "text": "Experimental design and critical analysis of results",
+        "text": "Designing a characterisation experiment (affinity, kinetics, purity) and critically reading its results",
         "phd": true
       },
       {
-        "text": "Command of lab techniques in your field",
+        "text": "Command of a family of instruments in your field, for example mass spectrometry, nuclear magnetic resonance, surface plasmon resonance or chromatography",
         "phd": true
       },
       {
-        "text": "Problem solving and autonomy",
+        "text": "Developing and troubleshooting analytical methods on an instrument",
         "phd": true
       },
       {
-        "text": "Project work, with milestones and deadlines",
+        "text": "Lab notebooks, standard operating procedures and data traceability",
         "phd": false
       },
       {
-        "text": "Good practice and quality assurance",
+        "text": "Basics of intellectual property: contributing to a patent filing, respecting confidentiality",
         "phd": false
       },
       {
-        "text": "Intellectual property and confidentiality",
+        "text": "Managing external providers and working with chemistry, biology and modelling teams",
         "phd": false
       }
     ],
     "routes": [
-      "Straight after the PhD, if your techniques match the company's needs.",
-      "After a CIFRE PhD, or with a first experience in industry (fixed-term R&D contract, temp assignment, final-year internship), which gives recognised industry experience.",
-      "Through a fixed-term or temp R&D contract, often turned into a permanent post."
+      "Straight after the PhD, when your techniques match: one of the ads consulted asked for one year of experience, the other two for more than three.",
+      "After a CIFRE PhD, or with a first experience in industry (fixed-term R&D contract, temp assignment, final-year internship), which gives the industry experience the ads ask for.",
+      "Through a fixed-term or temp R&D contract, which gives a first experience in a company."
     ],
     "salary": {
       "items": [
@@ -217,50 +211,49 @@
     },
     "employers": [
       "Pharma and biotech: Sanofi, Servier, Pierre Fabre.",
-      "Cosmetics and chemicals: L'Oréal, Air Liquide, Arkema.",
+      "Chemicals, cosmetics and industrial gases: L'Oréal, Air Liquide, Arkema.",
       "Materials, energy and industry: Saint-Gobain, Michelin, TotalEnergies.",
-      "Biotechs, medtechs and start-ups spun out of public labs.",
+      "Young Paris biotechs and deeptechs, for example Whitelab Genomics, Generare Bioscience or EverDye.",
       "Contract research organisations and innovation consultancies."
     ],
     "edge": [
-      "Translating your PhD into useful results: what you developed, sped up or made reliable.",
-      "Showing you know when to stop a lead that does not work.",
-      "Experience in a multidisciplinary team or a collaboration with a company."
+      "Translating your PhD into useful results: the method you developed, sped up or made reliable, backed by the standard operating procedure.",
+      "Showing you know when to stop a lead that does not work, and on what data.",
+      "Experience of collaborating with a chemistry or modelling team, or with a company."
     ],
     "pitfalls": [
       "Talking about your PhD topic without saying how it helps the company.",
       "Presenting yourself as \"overqualified\" for bench work: first posts often include some.",
-      "Ignoring temp and fixed-term offers, a common way in."
+      "Aiming only at posts with no experience requirement: two of the three ads consulted ask for more than three years of experience."
     ],
     "notForYou": [
-      "You want to choose your research topics freely and publish everything you find.",
-      "Seeing a project stopped for commercial reasons would be unbearable to you."
+      "You want to choose your research topics freely and publish everything you find, whereas results here are protected by patent or secrecy.",
+      "Seeing a programme stopped for commercial or funding reasons, after months of method development, would be unbearable to you."
     ],
-    "thisWeek": "Rewrite the three-line summary at the top of your CV starting from the concrete results of your PhD (what you developed or made possible), without the title of your topic.",
+    "thisWeek": "Open two \"Scientist\" ads on Welcome to the Jungle or Hellowork, note the instruments and methods they name (Orbitrap, nuclear magnetic resonance, surface plasmon resonance, chromatography) and rewrite three lines of your CV with the ones you have really used: method, sample, result.",
     "jobAd": {
-      "title": "R&D Scientist (Scientist II), drug candidate discovery and characterisation",
-      "employer": "Mid-sized drug discovery biotech in the Paris region",
-      "context": "The translational research team is expanding its lab to move several programmes forward, from screening to validation of the best candidates. The role reports to the scientific lead for the programmes.",
+      "title": "R&D Scientist, characterisation of molecules and materials",
+      "employer": "Biotech or deeptech with fewer than one hundred employees, in Paris or the inner suburbs",
+      "context": "The young company is building its lab to characterise innovative molecules or materials and feed its discovery programmes. The role reports to the scientific or research management.",
       "missions": [
-        "Design and run biological and biophysical assays to measure how compounds act on their targets.",
-        "Develop, optimise and document the lab's analytical methods.",
-        "Interpret results and cross-check them with chemistry and modelling data to prioritise candidates.",
-        "Manage work outsourced to external providers and check its quality.",
-        "Write reports and standard operating procedures, and contribute to patent filings.",
-        "Present progress regularly at project meetings, in French and English."
+        "Design and run characterisation experiments: interactions between molecules and targets, binding affinities and kinetics, extraction and characterisation of bioactive compounds, or dye-fibre interactions.",
+        "Commission, maintain and optimise instruments and their methods, for example an Orbitrap mass spectrometer or nuclear magnetic resonance.",
+        "Link analytical results with biological data to triage hits and feed structure-activity relationships.",
+        "Move promising candidates into in vivo studies with contract research providers, and follow these external partners.",
+        "Write reports and standard operating procedures, improve lab procedures and contribute to patent filings.",
+        "Present results to the team and work with the computational biology, structural biology and chemistry teams."
       ],
       "profile": [
-        "A PhD in biology, biochemistry, chemistry or pharmacology is valued, and an engineering degree with solid experience is also accepted.",
-        "Some first experience in drug discovery, often gained during a PhD, a fixed-term contract or in industry.",
-        "Hands-on command of screening, characterisation or structural analysis techniques is expected.",
-        "Experimental rigour and a taste for data-driven decisions.",
-        "Comfortable working with multidisciplinary teams and external partners.",
-        "Fluent written and spoken English."
+        "A PhD in biochemistry, biophysics, analytical chemistry, natural product chemistry or macromolecular chemistry, or an engineering degree or master's with several years of industry experience.",
+        "More than three years of experience in therapeutic discovery or translational research in two ads; one year in polymer chemistry and characterisation in the third.",
+        "Hands-on command of the interaction or analysis techniques of the post: surface plasmon resonance, mass spectrometry, nuclear magnetic resonance, chromatography.",
+        "Autonomy and scientific rigour.",
+        "Ability to communicate with neighbouring disciplines, and professional English."
       ],
       "conditions": [
-        "Permanent full-time contract, with on-site lab presence essential.",
-        "Occasional remote work possible depending on tasks.",
-        "Salary not stated in the ads consulted."
+        "Permanent contract in Paris or the inner suburbs, with presence in the lab.",
+        "Occasional remote work, up to two or three days a week depending on the ads consulted.",
+        "Salary advertised from €44k in one of the ads (Research Engineer – Polymer Science (Permanent Contract) ad, Welcome to the Jungle, consulted December 2026)."
       ]
     }
   }

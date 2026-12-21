@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Architecte de la donnée : fiche métier pour docteurs · L'Après-Thèse</title>
+<meta name="description" content="L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:title" content="Architecte de la donnée : fiche métier pour docteurs · L'Après-Thèse">
+<meta property="og:description" content="L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/architecte-donnees">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/architecte-donnees">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Occupation","name":"Architecte de la donnée","alternateName":["Data Architect","Architecte data","Architecte solution data","Architecte big data","Data architect"],"description":"Concevez l'organisation des données d'une entreprise, de leur modélisation à leur circulation entre les systèmes. Vous choisissez les technologies, définissez les règles de gouvernance et de sécurité et guidez les équipes techniques, souvent après une première expérience en ingénierie des données, dans un grand groupe ou un cabinet de conseil.","occupationLocation":{"@type":"Country","name":"France"},"qualifications":"Doctorat","skills":"Modélisation des données et architecture d'aide à la décision (entrepôt, lac de données) ; Rédiger et défendre un dossier d'architecture : coûts, risques, alternatives écartées ; Présenter une solution à des responsables métier, à des développeurs et à des chefs de projet ; Plateformes de données dans le cloud (AWS, Snowflake, Databricks) et outils de traitement (Kafka, Spark, Scala) ; Gouvernance des données et gouvernance du cloud, cohérence avec l'architecture du système d'information ; Avant-vente : démonstrations, preuves de concept, chiffrage, partenariats avec des éditeurs de technologies","url":"https://apres-these.pages.dev/metiers/architecte-donnees"}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a><span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="Tous les métiers" data-en="All careers">Tous les métiers</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<p class="kicker">Bio-informatique, biostatistique, techbio et science des données</p>
+<h1>Architecte de la donnée</h1>
+<p class="meta"><strong>Ouvert à :</strong> Informatique et données</p>
+<p class="lead">Concevez l'organisation des données d'une entreprise, de leur modélisation à leur circulation entre les systèmes. Vous choisissez les technologies, définissez les règles de gouvernance et de sécurité et guidez les équipes techniques, souvent après une première expérience en ingénierie des données, dans un grand groupe ou un cabinet de conseil.</p>
+
+<h2>En bref</h2>
+<p>L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. C'est un poste d'expérience.</p>
+
+<h2>Une semaine type</h2>
+<ul>
+<li>Recueillir les besoins des équipes métier et les confronter aux possibilités techniques.</li>
+<li>Concevoir ou faire évoluer l'architecture d'une plateforme de données.</li>
+<li>Réaliser des études de faisabilité, de cadrage et de coûts.</li>
+<li>Accompagner les équipes de développement pendant le déploiement.</li>
+<li>Contribuer aux discussions de gouvernance des données et du cloud.</li>
+</ul>
+
+<h2>Compétences et outils</h2>
+<ul>
+<li>Modélisation des données et architecture d'aide à la décision (entrepôt, lac de données) <span class="badge">acquis en thèse</span></li>
+<li>Rédiger et défendre un dossier d'architecture : coûts, risques, alternatives écartées <span class="badge">acquis en thèse</span></li>
+<li>Présenter une solution à des responsables métier, à des développeurs et à des chefs de projet <span class="badge">acquis en thèse</span></li>
+<li>Plateformes de données dans le cloud (AWS, Snowflake, Databricks) et outils de traitement (Kafka, Spark, Scala)</li>
+<li>Gouvernance des données et gouvernance du cloud, cohérence avec l'architecture du système d'information</li>
+<li>Avant-vente : démonstrations, preuves de concept, chiffrage, partenariats avec des éditeurs de technologies</li>
+</ul>
+
+<h2>Intitulés à chercher</h2>
+<ul class="chips">
+<li>Architecte data</li>
+<li>Architecte de la donnée</li>
+<li>Architecte solution data</li>
+<li>Architecte big data</li>
+<li>Data architect</li>
+</ul>
+
+<h2>Comment un docteur y entre</h2>
+<ul>
+<li>L'annonce du groupe d'assurance demande une expérience significative en architecture de données, d'aide à la décision ou de big data : aucune source consultée ne décrit une porte d'entrée directe depuis la thèse.</li>
+<li>Partez d'un poste de data engineer ou de data scientist qui touche aux plateformes, puis montez en responsabilité d'architecture.</li>
+<li>Les sociétés de conseil et de services numériques ont des équipes data qui recrutent des architectes ayant déjà mis en place une plateforme de données dans le cloud, comme l'annonce d'Ippon consultée.</li>
+</ul>
+
+<h2>Salaire d'embauche</h2>
+<ul class="salary">
+<li>Famille « big data » (qui inclut les architectes big data) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025). <a class="ref" href="#src-fr-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et sur toute une famille de métiers, pas sur des salaires d'embauche. Une annonce consultée indique un salaire, rapporté dans la fiche de poste type ; il concerne un poste confirmé.</p>
+
+<h2>Employeurs types en France</h2>
+<ul>
+<li>Assureurs et grandes entreprises en transformation numérique, comme le groupe d'assurance de l'annonce Michael Page consultée.</li>
+<li>Cabinets de conseil et sociétés de services numériques, comme Ippon Technologies, dont l'annonce a été consultée.</li>
+<li>Entreprises de tous secteurs qui construisent ou modernisent leur plateforme de données.</li>
+</ul>
+
+<h2>Ce qui fait la différence au recrutement</h2>
+<ul>
+<li>Une compréhension complète du cycle de vie de la donnée, de la source à la décision.</li>
+<li>Savoir justifier un choix d'architecture par des coûts, des risques et des contraintes réelles.</li>
+<li>Une expertise sectorielle, par exemple en santé : les données y obéissent à des règles précises, comme le RGPD pour les données de santé.</li>
+</ul>
+
+<h2>Les pièges</h2>
+<ul>
+<li>Viser ce poste directement après la thèse : les annonces demandent une expérience significative.</li>
+<li>Se concentrer sur les outils au détriment de la modélisation et de la gouvernance.</li>
+<li>Sous-estimer la part de communication et de conviction dans le poste.</li>
+</ul>
+
+<h2>Ce n'est pas pour vous si…</h2>
+<ul>
+<li>Vous voulez écrire du code tous les jours plutôt que concevoir, chiffrer et arbitrer.</li>
+<li>Vous n'aimez pas expliquer et défendre des choix devant des équipes variées, ni préparer des démonstrations pour des clients.</li>
+</ul>
+
+<h2>Cette semaine</h2>
+<div class="week"><p>Dessinez l'architecture de données d'un projet de votre thèse avec draw.io ou Excalidraw : sources, stockage, transformations, accès. Ajoutez les compromis que vous avez faits (coût, volume, qualité), et gardez ce schéma pour un entretien.</p></div>
+
+<details class="ad">
+<summary>Voir une fiche de poste type</summary>
+<div class="ad-body">
+<p class="ad-note">Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.</p>
+<h3 class="ad-title">Architecte Solution Data</h3>
+<p><strong>Type d'employeur :</strong> Grand groupe d'assurance en transformation numérique, recruté par un cabinet de recrutement</p>
+<h3>Contexte</h3>
+<p>Le poste se situe dans un département data en pleine transformation, qui couvre le cloud, la gouvernance des données et l'industrialisation de l'analyse. Dans l'annonce du cabinet de conseil, le rôle comprend aussi l'avant-vente (démonstrations, preuves de concept) et le recrutement.</p>
+<h3>Missions</h3>
+<ul>
+<li>Concevoir des architectures de données, d'aide à la décision et de big data capables de passer à l'échelle.</li>
+<li>Recueillir et challenger les besoins des responsables métier.</li>
+<li>Réaliser des études de faisabilité, de cadrage et d'estimation de coûts.</li>
+<li>Définir l'évolution des solutions et de la plateforme de données.</li>
+<li>Travailler avec les responsables de projet, les équipes de développement et d'architecture.</li>
+<li>Veiller à la cohérence avec l'architecture du système d'information.</li>
+<li>Accompagner le déploiement et contribuer à la gouvernance du cloud et des données.</li>
+</ul>
+<h3>Profil recherché</h3>
+<ul>
+<li>Une expérience significative en architecture de données, d'aide à la décision ou de big data.</li>
+<li>De solides compétences en modélisation des données et en architecture d'aide à la décision.</li>
+<li>Une bonne connaissance de Kafka, Spark, Scala ou d'outils équivalents.</li>
+<li>Une bonne compréhension de la transformation des plateformes de données et du cloud.</li>
+<li>De la clarté dans la présentation de solutions à des publics variés.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>CDI à Nanterre.</li>
+<li>Télétravail possible deux jours par semaine.</li>
+<li>Salaire annoncé de 70 000 à 75 000 € brut annuel (offre Architecte Solution Data, Michael Page, consultée en décembre 2026).</li>
+</ul>
+<h3>Offres consultées</h3>
+<ul class="ad-src">
+<li>Offre Architecte Solution Data, grand groupe d'assurance, Michael Page, consultée le 21 décembre 2026. <a href="https://www.michaelpage.fr/job-detail/architecte-solution-data-hf/ref/jn-092026-7110208" target="_blank" rel="noopener">www.michaelpage.fr</a></li>
+<li>Offre Architecte Data, cabinet de conseil Ippon Technologies, page recrutement Lever, consultée le 21 décembre 2026. <a href="https://jobs.lever.co/ippon/d03aaf30-1b6c-4bae-bf8f-47248e7f0d61" target="_blank" rel="noopener">jobs.lever.co</a></li>
+</ul>
+</div>
+</details>
+
+<h2>Voir des offres</h2>
+<p class="hint">Recherches préremplies avec « architecte data ». Elles s'ouvrent dans un nouvel onglet.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=architecte%20data" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=architecte%20data" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=architecte%20data" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=architecte%20data&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (tapez l'intitulé dans la recherche)</a></li>
+</ul>
+
+<h2>Métiers proches</h2>
+<ul>
+<li><a href="/metiers/ingenieur-donnees">Ingénieur(e) des données</a></li>
+<li><a href="/metiers/directeur-donnees">Head of Data / Directeur(trice) données</a></li>
+<li><a href="/metiers/ingenieur-mlops">MLOps Engineer</a></li>
+</ul>
+<p>Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.</p>
+<a class="cta" href="/">Faire le diagnostic</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-fr-1">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<p class="kicker">Bioinformatics, Biostatistics, TechBio &amp; Data Science</p>
+<h1>Data Architect</h1>
+<p class="meta"><strong>Open to:</strong> Computer Science &amp; Data</p>
+<p class="lead">Design how a company's data is organised, from modelling to how it flows between systems. You choose technologies, set governance and security rules and guide technical teams, usually after some experience in data engineering, at a large company or a consultancy.</p>
+
+<h2>In short</h2>
+<p>A data architect designs how an organisation's data is stored, organised and made available: platforms, data models, flows, governance rules. It is an experienced post.</p>
+
+<h2>A typical week</h2>
+<ul>
+<li>Gather business teams' needs and confront them with technical possibilities.</li>
+<li>Design or evolve the architecture of a data platform.</li>
+<li>Carry out feasibility, scoping and cost studies.</li>
+<li>Support development teams during deployment.</li>
+<li>Contribute to data and cloud governance discussions.</li>
+</ul>
+
+<h2>Skills and tools</h2>
+<ul>
+<li>Data modelling and decision-support architecture (warehouse, data lake) <span class="badge">from your PhD</span></li>
+<li>Writing and defending an architecture document: costs, risks, alternatives rejected <span class="badge">from your PhD</span></li>
+<li>Presenting a solution to business owners, developers and project managers <span class="badge">from your PhD</span></li>
+<li>Cloud data platforms (AWS, Snowflake, Databricks) and processing tools (Kafka, Spark, Scala)</li>
+<li>Data and cloud governance, consistency with the information system architecture</li>
+<li>Pre-sales: demos, proofs of concept, estimating, partnerships with technology vendors</li>
+</ul>
+
+<h2>Job titles to search for</h2>
+<ul class="chips">
+<li>Architecte data</li>
+<li>Architecte de la donnée</li>
+<li>Architecte solution data</li>
+<li>Architecte big data</li>
+<li>Data architect</li>
+</ul>
+
+<h2>How a PhD gets in</h2>
+<ul>
+<li>The insurance group's ad asks for significant experience in data, decision-support or big data architecture: no source consulted describes a direct way in from a PhD.</li>
+<li>Start from a data engineer or data scientist post that touches platforms, then take on architecture responsibility.</li>
+<li>Consulting and digital services companies have data practices that hire architects who have already implemented a cloud data platform, like the Ippon ad consulted.</li>
+</ul>
+
+<h2>Starting salary</h2>
+<ul class="salary">
+<li>The &quot;big data&quot; family (which includes big data architects) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition). <a class="ref" href="#src-en-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">The Apec figures cover managers already in post, all ages together, and a whole family of jobs, not starting salaries. One ad consulted states a salary, reported in the typical job ad; it is for an experienced post.</p>
+
+<h2>Typical employers in France</h2>
+<ul>
+<li>Insurers and large companies going through digital transformation, like the insurance group in the Michael Page ad consulted.</li>
+<li>Consulting firms and digital services companies, such as Ippon Technologies, whose ad was consulted.</li>
+<li>Companies in all sectors building or modernising their data platform.</li>
+</ul>
+
+<h2>What makes the difference when hiring</h2>
+<ul>
+<li>A full understanding of the data life cycle, from source to decision.</li>
+<li>Being able to justify an architecture choice with real costs, risks and constraints.</li>
+<li>Sector expertise, for example in health: the data there follows precise rules, such as the GDPR for health data.</li>
+</ul>
+
+<h2>Pitfalls</h2>
+<ul>
+<li>Aiming for this post straight after the PhD: ads ask for significant experience.</li>
+<li>Focusing on tools at the expense of modelling and governance.</li>
+<li>Underestimating the share of communication and persuasion in the post.</li>
+</ul>
+
+<h2>Not for you if…</h2>
+<ul>
+<li>You want to write code every day rather than design, estimate and arbitrate.</li>
+<li>You do not like explaining and defending choices in front of varied teams, or preparing demos for clients.</li>
+</ul>
+
+<h2>This week</h2>
+<div class="week"><p>Draw the data architecture of one of your PhD projects with draw.io or Excalidraw: sources, storage, transformations, access. Add the trade-offs you made (cost, volume, quality), and keep the diagram for an interview.</p></div>
+
+<details class="ad">
+<summary>See a typical job ad</summary>
+<div class="ad-body">
+<p class="ad-note">A typical job ad, written from several real ads consulted in December 2026.</p>
+<h3 class="ad-title">Data Solution Architect</h3>
+<p><strong>Type of employer:</strong> Large insurance group going through digital transformation, hired through a recruitment firm</p>
+<h3>Context</h3>
+<p>The post sits in a data department going through a major transformation covering cloud, data governance and analytics industrialisation. In the consulting firm's ad, the role also includes pre-sales (demos, proofs of concept) and recruitment.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Design scalable data, decision-support and big data architectures.</li>
+<li>Gather and challenge the needs of business owners.</li>
+<li>Carry out feasibility, scoping and cost estimation studies.</li>
+<li>Define how the solutions and the data platform will evolve.</li>
+<li>Work with project managers, development teams and architecture teams.</li>
+<li>Ensure consistency with the information system architecture.</li>
+<li>Support deployment and contribute to cloud and data governance.</li>
+</ul>
+<h3>What they look for</h3>
+<ul>
+<li>Significant experience in data, decision-support or big data architecture.</li>
+<li>Strong skills in data modelling and decision-support architecture.</li>
+<li>Good knowledge of Kafka, Spark, Scala or equivalent tools.</li>
+<li>A good understanding of data platform transformation and the cloud.</li>
+<li>Clarity in presenting solutions to varied audiences.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Permanent contract in Nanterre.</li>
+<li>Remote work possible two days a week.</li>
+<li>Salary advertised at €70,000 to €75,000 gross per year (Architecte Solution Data ad, Michael Page, consulted December 2026).</li>
+</ul>
+<h3>Ads consulted</h3>
+<ul class="ad-src">
+<li>Offre Architecte Solution Data, grand groupe d'assurance, Michael Page, consulted on 21 December 2026. <a href="https://www.michaelpage.fr/job-detail/architecte-solution-data-hf/ref/jn-092026-7110208" target="_blank" rel="noopener">www.michaelpage.fr</a></li>
+<li>Offre Architecte Data, cabinet de conseil Ippon Technologies, page recrutement Lever, consulted on 21 December 2026. <a href="https://jobs.lever.co/ippon/d03aaf30-1b6c-4bae-bf8f-47248e7f0d61" target="_blank" rel="noopener">jobs.lever.co</a></li>
+</ul>
+</div>
+</details>
+
+<h2>See job offers</h2>
+<p class="hint">Searches prefilled with &quot;architecte data&quot;. They open in a new tab.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=architecte%20data" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=architecte%20data" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=architecte%20data" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=architecte%20data&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (type the job title in the search)</a></li>
+</ul>
+
+<h2>Related careers</h2>
+<ul>
+<li><a href="/metiers/ingenieur-donnees">Data Engineer</a></li>
+<li><a href="/metiers/directeur-donnees">Head of Data</a></li>
+<li><a href="/metiers/ingenieur-mlops">MLOps Engineer</a></li>
+</ul>
+<p>Torn between several paths? The free assessment ranks the careers for your profile.</p>
+<a class="cta" href="/">Take the assessment</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-en-1">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Architecte de la donnée : fiche métier pour docteurs · L'Après-Thèse","en":"Data Architect: career guide for PhDs · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

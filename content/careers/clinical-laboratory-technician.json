@@ -1,0 +1,242 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-laboratory-technician",
+  "slug": "technicien-laboratoire-biologie-medicale",
+  "updated": "2026-12-21",
+  "titles": [
+    "Technicien de laboratoire médical",
+    "Technicien de laboratoire d'analyses médicales",
+    "Technicien de laboratoire de biologie médicale",
+    "Technicien de laboratoire plateau technique",
+    "Medical laboratory technician"
+  ],
+  "search": "technicien laboratoire analyses médicales",
+  "research": false,
+  "related": [
+    "medical-biologist",
+    "quality-control-technician",
+    "r-d-lab-technician"
+  ],
+  "sources": [
+    {
+      "name": "Ministère de la Santé, fiche métier Technicien(ne) de laboratoire médical",
+      "year": 2026,
+      "url": "https://sante.gouv.fr/technicienne-de-laboratoire-medical"
+    },
+    {
+      "name": "ARS Île-de-France, Conditions d'exercice des biologistes médicaux et du personnel technique",
+      "year": 2026,
+      "url": "https://www.iledefrance.ars.sante.fr/conditions-dexercice-des-biologistes-medicaux-et-du-personnel-technique-0"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien de Laboratoire, Eurofins Biologie Médicale (Gironde, CDI), HelloWork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/71222459.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien de Laboratoire Plateau Technique, Unilabs France, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/unilabs-france-fr/jobs/technicien-de-laboratoire-plateau-technique-h-f_le-creusot_UF_MGqjekg",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien de Laboratoire Polyvalent Nuit, Unilabs France, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/unilabs-france-fr/jobs/technicien-de-laboratoire-polyvalent-nuit-h-f_bry-sur-marne_UF_NdDRV6V",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Technicien laboratoire d'analyses médicales, Cerba Healthcare (Orne), Wizbii",
+      "url": "https://www.wizbii.com/company/cerba-healthcare/job/technicien-laboratoire-d-analyses-medicales-h-f-31",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de laboratoire médical réalise les analyses des prélèvements sur des automates, vérifie leur conformité, applique les procédures qualité et entretient les appareils, sous la responsabilité du biologiste. C'est un métier de technicien qui exige un diplôme précis, pas un doctorat : il peut vous donner un emploi stable en laboratoire, mais à un niveau de poste et de salaire de technicien.",
+    "week": [
+      "Réceptionner, enregistrer et contrôler la conformité des prélèvements.",
+      "Réaliser les analyses d'hématologie ou de biochimie sur les automates.",
+      "Assurer la maintenance préventive et corrective des automates.",
+      "Gérer les stocks et les commandes de réactifs et de consommables.",
+      "Appliquer la démarche qualité du laboratoire (accréditation, contrôles internes) et tenir sa documentation.",
+      "Effectuer des prélèvements, selon le laboratoire, si vous avez le certificat requis."
+    ],
+    "skills": [
+      {
+        "text": "Rigueur et respect strict des procédures qualité",
+        "phd": true
+      },
+      {
+        "text": "Manipulation et traçabilité d'échantillons biologiques",
+        "phd": true
+      },
+      {
+        "text": "Bases en hématologie, biochimie et microbiologie",
+        "phd": true
+      },
+      {
+        "text": "Utilisation et maintenance d'automates d'analyse",
+        "phd": false
+      },
+      {
+        "text": "Prélèvement sanguin (certificat de capacité)",
+        "phd": false
+      },
+      {
+        "text": "Travail en équipe en horaires variables, parfois de nuit",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le chemin direct passe par un diplôme de technicien : BTS analyses de biologie médicale, DUT génie biologique option analyses biologiques et biochimiques, ou diplôme d'État de technicien en analyses biomédicales (DETAB). La fiche du ministère de la Santé cite ces diplômes ; dans les offres consultées, un doctorat ne remplace pas ce diplôme.",
+      "D'après l'ARS Île-de-France, seul le technicien de laboratoire médical participe à la réalisation technique de l'examen de biologie médicale. La page ne décrit aucune équivalence : si vous avez un master ou un doctorat de biologie sans ce diplôme, demandez à l'ARS de votre région ou à l'employeur si vous pouvez exercer.",
+      "Le certificat de capacité à effectuer des prélèvements sanguins est exigé dans certaines offres et apprécié dans d'autres. Trois des quatre offres consultées acceptent des débutants et les forment sur place."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire de technicien de laboratoire médical en dehors des offres. Les seuls montants cités viennent de deux offres précises, dans la fiche de poste type plus bas ; ce sont des annonces ponctuelles, pas des statistiques."
+    },
+    "employers": [
+      "Eurofins Biologie Médicale (offre sur le site de Lormont, en Gironde).",
+      "Unilabs France (offres à Le Creusot, sur plateau technique, et à Bry-sur-Marne, en équipe de nuit).",
+      "Cerba Healthcare, par son réseau Cerballiance (offre à L'Aigle, dans l'Orne).",
+      "Plus largement, les laboratoires privés de biologie médicale et leurs plateaux techniques."
+    ],
+    "edge": [
+      "Le diplôme de technicien en règle et le certificat de prélèvement : ce sont les conditions que les offres citent en premier.",
+      "Une culture de paillasse (pipetage, traçabilité, contrôle) qui raccourcit l'apprentissage des automates, d'autant que trois des quatre offres consultées acceptent des débutants.",
+      "Une disponibilité pour les horaires variables, le samedi, le dimanche en rotation ou la nuit."
+    ],
+    "pitfalls": [
+      "Vous présenter avec le doctorat seul : le diplôme de technicien est une condition posée par les offres et rappelée par l'ARS pour la réalisation technique de l'examen.",
+      "Sous-estimer les horaires : les offres consultées prévoient un samedi matin en rotation, des gardes le dimanche ou une équipe de nuit de douze heures.",
+      "Attendre un salaire de docteur : les montants annoncés sont ceux d'un poste de technicien."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir des expériences ou interpréter des données : ici, on applique des protocoles, on entretient des automates et on valide la conformité des échantillons.",
+      "Vous refusez les gardes du dimanche, l'équipe de nuit de douze heures ou le samedi en rotation."
+    ],
+    "thisWeek": "Ouvrez la fiche du ministère de la Santé et deux offres de technicien de laboratoire, notez les diplômes demandés (BTS, DUT ou DETAB), puis posez la question de l'équivalence à un recruteur ou à l'ARS de votre région avant de renoncer ou de vous lancer.",
+    "jobAd": {
+      "title": "Technicien de laboratoire de biologie médicale (plateau technique)",
+      "employer": "Laboratoire privé de biologie médicale appartenant à un groupe national",
+      "context": "Le laboratoire réalise chaque jour les analyses prescrites par les médecins. Le technicien fait tourner le plateau technique, de la réception des prélèvements au rendu technique des résultats, sous la responsabilité du biologiste.",
+      "missions": [
+        "Réceptionner les prélèvements, les enregistrer et vérifier leur conformité.",
+        "Préparer les échantillons et réaliser les analyses d'hématologie et de biochimie sur automates.",
+        "Assurer la maintenance et les vérifications métrologiques des automates.",
+        "Gérer les stocks de réactifs et de consommables, et traiter les déchets.",
+        "Appliquer la démarche qualité et l'accréditation du laboratoire.",
+        "Selon le poste, réaliser des prélèvements sur place ou en établissement de santé.",
+        "Veiller à l'acheminement des résultats vers les médecins."
+      ],
+      "profile": [
+        "BTS analyses de biologie médicale ou DUT génie biologique option analyses biologiques et biochimiques, ou tout diplôme permettant d'exercer comme technicien de laboratoire médical.",
+        "Débutant accepté dans trois des quatre offres, avec une formation assurée sur place.",
+        "Certificat de capacité à effectuer des prélèvements sanguins, exigé ou apprécié selon l'offre.",
+        "Rigueur, sens de la qualité et esprit d'équipe.",
+        "Disponibilité pour des horaires variables, parfois de nuit."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres.",
+        "Salaire annoncé de 25 000 à 35 000 € brut annuels sur un plateau technique, profil junior accepté (offre Technicien de Laboratoire Plateau Technique, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire annoncé de 1 950 à 2 200 € brut mensuels en CDI à temps plein (offre Technicien laboratoire d'analyses médicales, Wizbii, consultée en décembre 2026).",
+        "Horaires variables : un samedi matin en rotation et gardes le dimanche chez Eurofins, équipe de nuit de douze heures, avec un week-end sur trois travaillé, chez Unilabs."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The clinical laboratory technician runs the analyses of samples on automated analysers, checks they are compliant, applies quality procedures and maintains the equipment, under the biologist's responsibility. It is a technician job that requires a specific qualification, not a doctorate: it can give you a stable laboratory job, but at technician level and pay.",
+    "week": [
+      "Receive, log and check the compliance of samples.",
+      "Run haematology or biochemistry tests on the analysers.",
+      "Carry out preventive and corrective maintenance of the analysers.",
+      "Manage stocks and orders of reagents and consumables.",
+      "Apply the laboratory's quality procedure (accreditation, internal controls) and keep its documentation.",
+      "Collect samples, depending on the laboratory, if you hold the required certificate."
+    ],
+    "skills": [
+      {
+        "text": "Rigour and strict compliance with quality procedures",
+        "phd": true
+      },
+      {
+        "text": "Handling and traceability of biological samples",
+        "phd": true
+      },
+      {
+        "text": "Basics of haematology, biochemistry and microbiology",
+        "phd": true
+      },
+      {
+        "text": "Using and maintaining analytical analysers",
+        "phd": false
+      },
+      {
+        "text": "Blood collection (certificate of competence)",
+        "phd": false
+      },
+      {
+        "text": "Teamwork on variable hours, sometimes at night",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The direct route is a technician qualification: BTS in medical biology analysis, DUT in biological engineering with the biological and biochemical analysis option, or the state diploma of biomedical analysis technician (DETAB). The health ministry page lists these qualifications; in the ads consulted, a doctorate does not replace one.",
+      "According to the ARS Île-de-France, only the medical laboratory technician takes part in the technical performance of the medical biology test. The page describes no equivalence: if you hold a master's or a biology doctorate without this qualification, ask the ARS of your region or the employer whether you may practise.",
+      "The certificate of competence for blood collection is required in some ads and valued in others. Three of the four ads consulted accept beginners and train them on site."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a clinical laboratory technician salary outside job ads. The only amounts quoted come from two specific ads, in the typical job ad below; they are one-off listings, not statistics."
+    },
+    "employers": [
+      "Eurofins Biologie Médicale (ad at the Lormont site, in Gironde).",
+      "Unilabs France (ads in Le Creusot, on a technical platform, and in Bry-sur-Marne, on a night team).",
+      "Cerba Healthcare, through its Cerballiance network (ad in L'Aigle, in Orne).",
+      "More broadly, private medical biology laboratories and their technical platforms."
+    ],
+    "edge": [
+      "The technician qualification in order and the blood-collection certificate: these are the conditions the ads cite first.",
+      "Bench culture (pipetting, traceability, control) that shortens your learning of the analysers, especially as three of the four ads consulted accept beginners.",
+      "Availability for variable hours, Saturdays, Sundays on rotation or nights."
+    ],
+    "pitfalls": [
+      "Applying with the doctorate alone: the technician qualification is a condition set by the ads and recalled by the ARS for the technical performance of the test.",
+      "Underestimating the hours: the ads consulted include a Saturday morning on rotation, Sunday on-call duty or a twelve-hour night team.",
+      "Expecting a doctor's salary: the amounts advertised are those of a technician post."
+    ],
+    "notForYou": [
+      "You want to design experiments or interpret data: here you apply protocols, maintain analysers and check sample compliance.",
+      "You refuse Sunday on-call duty, the twelve-hour night team or Saturdays on rotation."
+    ],
+    "thisWeek": "Open the health ministry page and two laboratory technician ads, note the qualifications asked (BTS, DUT or DETAB), then put the equivalence question to a recruiter or to the ARS of your region before ruling this out or committing.",
+    "jobAd": {
+      "title": "Medical biology laboratory technician (technical platform)",
+      "employer": "Private medical biology laboratory belonging to a national group",
+      "context": "The laboratory runs the tests prescribed by physicians every day. The technician keeps the technical platform running, from receiving samples to the technical release of results, under the biologist's responsibility.",
+      "missions": [
+        "Receive samples, log them and check their compliance.",
+        "Prepare samples and run haematology and biochemistry tests on analysers.",
+        "Carry out maintenance and metrology checks of the analysers.",
+        "Manage stocks of reagents and consumables, and handle waste.",
+        "Apply the laboratory's quality procedure and accreditation.",
+        "Depending on the post, collect samples on site or in healthcare facilities.",
+        "Make sure results are sent on to the physicians."
+      ],
+      "profile": [
+        "BTS in medical biology analysis or DUT in biological engineering with the biological and biochemical analysis option, or any qualification allowing practice as a medical laboratory technician.",
+        "Beginners accepted in three of the four ads, with training provided on site.",
+        "Certificate of competence for blood collection, required or valued depending on the ad.",
+        "Rigour, quality mindset and team spirit.",
+        "Availability for variable hours, sometimes at night."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads.",
+        "Salary advertised at €25,000 to €35,000 gross per year on a technical platform, junior profile accepted (Technicien de Laboratoire Plateau Technique ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary advertised at €1,950 to €2,200 gross per month on a full-time permanent contract (Technicien laboratoire d'analyses médicales ad, Wizbii, consulted December 2026).",
+        "Variable hours: one Saturday morning on rotation and Sunday on-call duty at Eurofins, a twelve-hour night team, with one weekend in three worked, at Unilabs."
+      ]
+    }
+  }
+}

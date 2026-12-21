@@ -1,0 +1,230 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "pharmaceutical-studies-manager",
+  "slug": "charge-etudes-pharmaceutiques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chargé d'études cliniques",
+    "Chef de projet recherche clinique",
+    "Chargé d'études pharmaceutiques",
+    "Clinical study lead",
+    "Study manager"
+  ],
+  "search": "chargé d'études cliniques",
+  "research": false,
+  "related": [
+    "clinical-studies-project-lead",
+    "pharmacoepidemiology-rwe-lead",
+    "medical-writer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé d'études cliniques, bioMérieux, Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/biomerieux/job/cdi-charge-d-etudes-cliniques-f-h",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chargé d'Etudes Cliniques, Roche Diabetes Care France (Isère), Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/roche/job/charg-d-etudes-cliniques-h-f-1",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de Projet Recherche Clinique, Alcon (annonce publiée sous le nom Sandoz), Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/sandoz/job/chef-de-projet-recherche-clinique-h-f",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études conçoit, organise et suit des études sur un produit de santé, de la méthode jusqu'au rapport final, pour une entreprise du médicament, du diagnostic ou du dispositif médical. L'intitulé « chargé d'études pharmaceutiques » est rare dans les offres : les plus proches sont celles de chargé d'études cliniques et de chef de projet de recherche clinique.",
+    "week": [
+      "Concevoir la méthodologie et le protocole d'une étude avec la R&D, la biostatistique et les affaires médicales.",
+      "Préparer les dossiers destinés au comité d'éthique et à la CNIL.",
+      "Choisir et qualifier les sites hospitaliers et les investigateurs, puis les former.",
+      "Évaluer une demande d'étude à initiative d'investigateur : résumé critique en anglais, budget, contrat et suivi des paiements.",
+      "Analyser les résultats et rédiger le rapport d'étude, le dossier d'évaluation des performances ou un projet de publication."
+    ],
+    "skills": [
+      {
+        "text": "Conception de la méthodologie d'une étude",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique des données et de la littérature",
+        "phd": true
+      },
+      {
+        "text": "Rédaction scientifique : rapports, publications, évaluations en anglais",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la réglementation et des bonnes pratiques cliniques",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet : calendrier, budget, contrats avec les sites",
+        "phd": false
+      },
+      {
+        "text": "Relation avec les investigateurs et les équipes hospitalières",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Une offre demande un doctorat, un diplôme de médecin ou de pharmacien : c'est le seul cas où le doctorat est cité, et il y figure comme l'un des diplômes acceptés (poste de formation médicale chez Roche).",
+      "Les autres offres demandent un master de recherche clinique ou un diplôme de pharmacien, ou un niveau master scientifique, avec plusieurs années d'expérience en recherche clinique dans un cabinet de recherche sous contrat, un laboratoire ou une entreprise de dispositifs médicaux.",
+      "Une première expérience en cabinet de recherche sous contrat sert de marchepied : une offre le cite comme expérience attendue."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire de chargé d'études cliniques ou pharmaceutiques, et les trois offres consultées n'annoncent aucun montant."
+    },
+    "employers": [
+      "Entreprises de diagnostic in vitro, comme bioMérieux (offre consultée).",
+      "Grands groupes pharmaceutiques, comme Roche (offre consultée).",
+      "Entreprises spécialisées par domaine, comme Alcon en ophtalmologie (offre consultée).",
+      "Cabinets de recherche sous contrat, cités comme expérience attendue dans une offre."
+    ],
+    "edge": [
+      "Le doctorat est accepté par une offre sur trois, au même titre que médecine ou pharmacie : un point d'entrée possible, sur un poste de formation médicale.",
+      "Une aisance à rédiger en anglais des évaluations critiques d'études, qu'une offre demande.",
+      "Des publications ou une expérience de lecture de protocoles, utiles pour le suivi scientifique et la communication médicale."
+    ],
+    "pitfalls": [
+      "Chercher uniquement « chargé d'études pharmaceutiques » : l'intitulé est rare, cherchez aussi « chargé d'études cliniques » et « chef de projet recherche clinique ».",
+      "Sous-estimer l'expérience demandée : les offres lues réclament plusieurs années en recherche clinique.",
+      "Ignorer la dimension administrative : éthique, contrats, budgets et calendriers font partie du poste."
+    ],
+    "notForYou": [
+      "Vous voulez produire vous-même les données au laboratoire plutôt que suivre des études menées par d'autres.",
+      "Les procédures réglementaires, les contrats et le suivi de budget vous rebutent."
+    ],
+    "thisWeek": "Lisez trois offres de chargé d'études cliniques, surlignez les compétences de gestion de projet, d'éthique et de réglementation que vous n'avez pas encore, puis cherchez une formation courte ou une mission qui vous les ferait acquérir.",
+    "jobAd": {
+      "title": "Chargé d'études cliniques (études sur un produit de santé)",
+      "employer": "Entreprise de santé : diagnostic, médicament ou dispositif médical",
+      "context": "Les trois offres consultées viennent d'entreprises de santé qui doivent mener des études pour démontrer la performance de leurs produits ou soutenir leur usage.",
+      "missions": [
+        "Concevoir la méthodologie et les protocoles avec l'équipe projet.",
+        "Gérer les démarches réglementaires : comité d'éthique, protection des données (CNIL).",
+        "Sélectionner, qualifier et former les sites et les investigateurs.",
+        "Suivre la mise en place de l'étude, le budget, les contrats et les délais.",
+        "Interpréter les résultats et rédiger les rapports et les dossiers de performance.",
+        "Assurer la communication médicale : publications, veille scientifique, réunions d'experts.",
+        "Coordonner les interlocuteurs internes et externes de l'étude."
+      ],
+      "profile": [
+        "Master de recherche clinique, diplôme de pharmacien, de médecin ou doctorat, selon l'offre.",
+        "Quelques années d'expérience en recherche clinique, souvent entre deux et cinq, en cabinet de recherche sous contrat ou en entreprise.",
+        "Anglais courant, à l'oral comme à l'écrit.",
+        "Rigueur, esprit d'équipe et aisance en mode projet.",
+        "Capacité à évaluer le plan et la méthode d'une étude et à écrire une évaluation critique."
+      ],
+      "conditions": [
+        "CDI à temps plein dans les trois offres lues.",
+        "Aucun salaire annoncé dans les offres lues.",
+        "Postes en Auvergne-Rhône-Alpes et en Île-de-France."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The studies manager designs, organises and follows studies on a health product, from method to final report, for a drug, diagnostics or medical device company. The title \"pharmaceutical studies manager\" is rare in ads: the closest are the clinical studies officer and clinical research project manager ads.",
+    "week": [
+      "Design the method and protocol of a study with R&D, biostatistics and medical affairs.",
+      "Prepare the files for the ethics committee and the CNIL.",
+      "Choose and qualify hospital sites and investigators, then train them.",
+      "Assess an investigator-initiated study request: critical summary in English, budget, contract and payment follow-up.",
+      "Analyse the results and write the study report, the performance evaluation file or a draft publication."
+    ],
+    "skills": [
+      {
+        "text": "Designing a study's methodology",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of data and the literature",
+        "phd": true
+      },
+      {
+        "text": "Scientific writing: reports, publications, critical evaluations in English",
+        "phd": true
+      },
+      {
+        "text": "Fluent English",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of regulations and good clinical practice",
+        "phd": false
+      },
+      {
+        "text": "Project management: schedule, budget, contracts with sites",
+        "phd": false
+      },
+      {
+        "text": "Working with investigators and hospital teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "One ad asks for a doctorate, a medical degree or a pharmacy degree: it is the only case where the doctorate is named, and it appears as one of the accepted degrees (a medical education post at Roche).",
+      "The other ads ask for a master's in clinical research or a pharmacy degree, or a science master's level, with several years of clinical research experience in a contract research organisation, a drug company or a medical device company.",
+      "A first stint in a contract research organisation is a stepping stone: one ad lists it as expected experience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a clinical or pharmaceutical studies manager salary, and the three ads consulted state no amount."
+    },
+    "employers": [
+      "In vitro diagnostics companies, such as bioMérieux (ad consulted).",
+      "Large pharmaceutical groups, such as Roche (ad consulted).",
+      "Companies specialised by field, such as Alcon in ophthalmology (ad consulted).",
+      "Contract research organisations, cited as expected experience in one ad."
+    ],
+    "edge": [
+      "The doctorate is accepted by one ad in three, alongside medicine or pharmacy: a possible way in, on a medical education post.",
+      "Comfort writing critical evaluations of studies in English, which one ad requires.",
+      "Publications or experience reading protocols, useful for scientific monitoring and medical communication."
+    ],
+    "pitfalls": [
+      "Searching only \"pharmaceutical studies manager\": the title is rare, also search \"clinical studies officer\" and \"clinical research project manager\".",
+      "Underestimating the experience asked: the ads read demand several years in clinical research.",
+      "Ignoring the administrative side: ethics, contracts, budgets and schedules are part of the job."
+    ],
+    "notForYou": [
+      "You want to produce the data yourself in the lab rather than follow studies run by others.",
+      "Regulatory procedures, contracts and budget tracking put you off."
+    ],
+    "thisWeek": "Read three clinical studies officer ads, highlight the project management, ethics and regulatory skills you do not yet have, then look for a short course or an assignment that would give them to you.",
+    "jobAd": {
+      "title": "Clinical studies officer (studies on a health product)",
+      "employer": "Health company: diagnostics, drugs or medical devices",
+      "context": "The three ads consulted come from health companies that must run studies to demonstrate the performance of their products or support their use.",
+      "missions": [
+        "Design the methodology and protocols with the project team.",
+        "Handle the regulatory steps: ethics committee, data protection (CNIL).",
+        "Select, qualify and train sites and investigators.",
+        "Follow study set-up, budget, contracts and deadlines.",
+        "Interpret results and write reports and performance files.",
+        "Handle medical communication: publications, scientific monitoring, expert meetings.",
+        "Coordinate the study's internal and external contacts."
+      ],
+      "profile": [
+        "Master's in clinical research, pharmacy degree, medical degree or doctorate, depending on the ad.",
+        "A few years of clinical research experience, often between two and five, in a contract research organisation or a company.",
+        "Fluent English, spoken and written.",
+        "Rigour, team spirit and comfort working in project mode.",
+        "Ability to assess a study's design and method and to write a critical evaluation."
+      ],
+      "conditions": [
+        "Full-time permanent contract in the three ads read.",
+        "No salary advertised in the ads read.",
+        "Posts in Auvergne-Rhône-Alpes and in the Paris region."
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cosmetovigilance-specialist",
+  "slug": "charge-cosmetovigilance",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chargé de cosmétovigilance",
+    "Chargé d'affaires réglementaires cosmétiques",
+    "Responsable affaires réglementaires",
+    "Responsable vigilance",
+    "Chargé d'affaires réglementaires parfum"
+  ],
+  "search": "cosmétovigilance",
+  "research": false,
+  "related": [
+    "pharmacovigilance-specialist",
+    "regulatory-toxicologist",
+    "regulatory-affairs-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Vidal, Cosmétovigilance et tatouvigilance : définitions et modalités de déclaration",
+      "year": 2024,
+      "url": "https://www.vidal.fr/infos-pratiques/cosmetovigilance-et-tatouvigilance-definitions-et-modalites-de-declaration-id15205.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre CDD Chargé(e) Affaires Réglementaires Parfum, maison de luxe, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdd-charge-affaires-reglementaires-parfum-h-f_le-vaudreuil_HERMS_ZLd9O8w",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Responsable Affaires Réglementaires, maison de parfumerie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/diptyque-paris/jobs/responsable-affaires-reglementaires-h-f_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Responsable Vigilance (matériovigilance et cosmétovigilance), fabricant de dispositifs de médecine esthétique, page carrière WeRecruit (poste pourvu, offre mise à jour en 2021)",
+      "url": "https://careers.werecruit.io/fr/vivacy/offres/responsable-vigilance-fb3727",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé de cosmétovigilance recueille et évalue les effets indésirables signalés après l'usage de produits cosmétiques, et assure les déclarations exigées. Ce n'est presque jamais un poste isolé : dans les offres consultées, la cosmétovigilance fait partie d'un poste d'affaires réglementaires ou de vigilance, au sein d'une marque ou d'un fabricant.",
+    "week": [
+      "Recueillir les signalements d'effets indésirables venant de consommateurs, de professionnels de santé et du service client.",
+      "Évaluer la gravité de chaque cas et décider s'il doit être déclaré sans délai aux autorités.",
+      "Déclarer sans délai à l'Anses les effets indésirables graves (hospitalisation, incapacité, handicap) et suivre les suites.",
+      "Suivre avec l'évaluateur de sécurité et les équipes produit les tests de tolérance et les dossiers d'information sur les produits.",
+      "Tenir une veille réglementaire et se tenir prêt pour les inspections des autorités."
+    ],
+    "skills": [
+      {
+        "text": "Lecture critique de données toxicologiques et cliniques",
+        "phd": true
+      },
+      {
+        "text": "Analyse du lien de cause à effet entre un produit et une réaction",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de synthèses précises",
+        "phd": true
+      },
+      {
+        "text": "Connaissance du règlement européen sur les produits cosmétiques, de REACH, de CLP et des normes IFRA pour les parfums",
+        "phd": false
+      },
+      {
+        "text": "Compréhension de l'évaluation de sécurité et des tests de tolérance",
+        "phd": false
+      },
+      {
+        "text": "Gestion d'une base de cas, d'Excel et des outils réglementaires de l'entreprise (ERP produits), dans les délais de déclaration",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un poste d'affaires réglementaires en cosmétique : les offres consultées demandent un niveau master scientifique (pharmacie, chimie, biologie), deux ans d'expérience pour un poste de chargé et dix ans pour un poste de responsable.",
+      "Par un poste de vigilance en produits de santé chez un fabricant qui couvre aussi les cosmétiques : l'offre des laboratoires Vivacy (médecine esthétique, ancienne offre, pourvue) demandait un médecin ou un pharmacien qualifié en vigilance, avec environ cinq ans d'expérience.",
+      "Par un contrat à durée déterminée en affaires réglementaires dans une maison de luxe : l'offre Hermès consultée (clôturée) était un CDD qui incluait la gestion des cas de cosmétovigilance."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'un chargé de cosmétovigilance, et aucune des offres consultées n'en indique un. Comme le poste est le plus souvent une mission parmi d'autres dans un poste d'affaires réglementaires, je préfère ne pas vous donner un chiffre emprunté à un autre métier."
+    },
+    "employers": [
+      "Maisons de parfumerie et de luxe, comme Hermès Parfums et Diptyque (offres consultées).",
+      "Marques et fabricants de cosmétiques, dans leur service réglementaire ou de sécurité des produits.",
+      "Fabricants de produits de médecine esthétique, qui regroupent la vigilance des dispositifs et celle des cosmétiques (offre Vivacy consultée)."
+    ],
+    "edge": [
+      "Un master scientifique en chimie, en biologie ou en pharmacie, avec une spécialisation en réglementation : c'est ce que demandent les offres de réglementaire consultées.",
+      "Une connaissance du règlement européen sur les produits cosmétiques : sachez expliquer ce qu'est un effet indésirable grave et qui doit le déclarer (professionnels de santé, responsable de la mise sur le marché, distributeurs).",
+      "Un cas fictif évalué de bout en bout, avec sa gravité, sa décision de déclaration et sa justification."
+    ],
+    "pitfalls": [
+      "Se tromper d'autorité : depuis janvier deux mille vingt-quatre, les déclarations de cosmétovigilance vont à l'Anses, alors que d'anciennes pages officielles citent encore l'ANSM.",
+      "Chercher uniquement un poste intitulé cosmétovigilance : les offres consultées sont des postes d'affaires réglementaires ou de vigilance où elle n'est qu'une mission.",
+      "Sous-estimer l'expérience demandée : l'offre de responsable consultée exige dix ans, celle de chargé deux ans."
+    ],
+    "notForYou": [
+      "Vous préférez un métier de laboratoire à un métier de dossiers, de textes et d'échanges avec les autorités.",
+      "Vous ne voulez pas d'un poste polyvalent : la cosmétovigilance est ici le plus souvent une mission parmi d'autres."
+    ],
+    "thisWeek": "Ouvrez la page de Vidal sur la cosmétovigilance, puis rédigez en cinq lignes comment vous décideriez si une réaction cutanée grave signalée par une cliente doit être déclarée, et à qui.",
+    "jobAd": {
+      "title": "Chargé d'affaires réglementaires cosmétiques et cosmétovigilance",
+      "employer": "Maison de parfumerie ou de cosmétique, au sein du service affaires réglementaires",
+      "context": "Le service réglementaire garantit la conformité des produits avant et après leur mise sur le marché. Le poste combine le suivi des dossiers de sécurité des produits et la gestion des effets indésirables signalés par les consommateurs.",
+      "missions": [
+        "Gérer les cas de cosmétovigilance : recueil, évaluation de la gravité et déclaration aux autorités.",
+        "Suivre les tests de tolérance et les tests cliniques des nouveaux produits.",
+        "Préparer ou mettre à jour les dossiers d'information sur les produits et les éléments de l'évaluation de sécurité.",
+        "Rédiger ou valider les fiches de données de sécurité.",
+        "Assurer la veille réglementaire et en diffuser les changements aux équipes.",
+        "Être l'interlocuteur des autorités lors des inspections (DGCCRF, ANSM) et coordonner les prestataires externes."
+      ],
+      "profile": [
+        "Une formation scientifique de niveau master, en pharmacie, en chimie ou en biologie, avec une spécialisation en réglementation.",
+        "Le doctorat n'est mentionné dans aucune des offres consultées, mais une culture scientifique solide est demandée.",
+        "Deux ans d'expérience pour un poste de chargé, dix ans pour un poste de responsable qui encadre une équipe.",
+        "Bonne maîtrise du règlement européen sur les produits cosmétiques, de REACH, de CLP et des normes IFRA ; Excel et ERP produits.",
+        "Rigueur et sens du travail avec plusieurs équipes."
+      ],
+      "conditions": [
+        "Un CDD pour l'offre de chargé, au Vaudreuil, un CDI pour l'offre de responsable, à Paris.",
+        "Aucun salaire n'est affiché dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A cosmetovigilance officer collects and assesses the adverse effects reported after the use of cosmetic products, and handles the required notifications. It is almost never a stand-alone post: in the ads consulted, cosmetovigilance is part of a regulatory affairs or vigilance post at a brand or a manufacturer.",
+    "week": [
+      "Collect reports of adverse effects coming from consumers, healthcare professionals and the customer service.",
+      "Assess the severity of each case and decide whether it must be reported to the authorities without delay.",
+      "Report serious adverse effects (hospitalisation, incapacity, disability) to Anses without delay and follow up.",
+      "Follow tolerance tests and product information files with the safety assessor and the product teams.",
+      "Keep up a regulatory watch and stay ready for inspections by the authorities."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading of toxicological and clinical data",
+        "phd": true
+      },
+      {
+        "text": "Analysing the cause-and-effect link between a product and a reaction",
+        "phd": true
+      },
+      {
+        "text": "Writing precise summaries",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of the European cosmetics regulation, REACH, CLP and the IFRA standards for fragrances",
+        "phd": false
+      },
+      {
+        "text": "Understanding of safety assessment and tolerance tests",
+        "phd": false
+      },
+      {
+        "text": "Handling a case database, Excel and the company's regulatory tools (product ERP), within the reporting deadlines",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a regulatory affairs post in cosmetics: the ads consulted ask for a scientific master's level (pharmacy, chemistry, biology), two years of experience for an officer post and ten years for a manager post.",
+      "Through a health product vigilance post at a manufacturer that also covers cosmetics: the Vivacy laboratories ad (medical aesthetics, older ad, filled) asked for a physician or pharmacist qualified in vigilance, with about five years of experience.",
+      "Through a fixed-term contract in regulatory affairs at a luxury house: the Hermès ad consulted (closed) was a fixed-term contract that included managing cosmetovigilance cases."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the salary of a cosmetovigilance officer, and none of the ads consulted states one. Since the job is most often one task among others within a regulatory affairs post, I prefer not to give you a figure borrowed from another career."
+    },
+    "employers": [
+      "Perfume and luxury houses, such as Hermès Parfums and Diptyque (ads consulted).",
+      "Cosmetics brands and manufacturers, in their regulatory or product safety department.",
+      "Medical aesthetics product manufacturers, which combine device vigilance and cosmetic vigilance (Vivacy ad consulted)."
+    ],
+    "edge": [
+      "A scientific master's in chemistry, biology or pharmacy, with a regulatory specialisation: this is what the regulatory ads consulted ask for.",
+      "Knowledge of the European cosmetics regulation: be able to explain what a serious adverse effect is and who must report it (health professionals, the person placing the product on the market, distributors).",
+      "A fictional case assessed from start to finish, with its severity, its reporting decision and its justification."
+    ],
+    "pitfalls": [
+      "Mistaking the authority: since January two thousand and twenty-four, cosmetovigilance reports go to Anses, although older official pages still cite the ANSM.",
+      "Looking only for a post titled cosmetovigilance: the ads consulted are regulatory affairs or vigilance posts where it is just one task.",
+      "Underestimating the experience required: the manager ad consulted asks for ten years, the officer ad for two."
+    ],
+    "notForYou": [
+      "You prefer a lab job to a job of files, texts and exchanges with the authorities.",
+      "You do not want a multi-skilled post: cosmetovigilance is here most often one task among others."
+    ],
+    "thisWeek": "Open the Vidal page on cosmetovigilance, then write in five lines how you would decide whether a serious skin reaction reported by a customer must be reported, and to whom.",
+    "jobAd": {
+      "title": "Cosmetics Regulatory Affairs and Cosmetovigilance Officer",
+      "employer": "Perfume or cosmetics house, within the regulatory affairs department",
+      "context": "The regulatory department ensures that products comply before and after they reach the market. The role combines the follow-up of product safety files and the handling of adverse effects reported by consumers.",
+      "missions": [
+        "Handle cosmetovigilance cases: collection, severity assessment and reporting to the authorities.",
+        "Follow the tolerance tests and clinical tests of new products.",
+        "Prepare or update the product information files and the elements of the safety assessment.",
+        "Write or validate safety data sheets.",
+        "Run the regulatory watch and pass the changes on to the teams.",
+        "Be the contact for the authorities during inspections (DGCCRF, ANSM) and coordinate external providers."
+      ],
+      "profile": [
+        "A scientific training at master's level, in pharmacy, chemistry or biology, with a specialisation in regulation.",
+        "None of the ads consulted mentions a PhD, but a solid scientific background is asked for.",
+        "Two years of experience for an officer post, ten years for a manager post that leads a team.",
+        "Good command of the European cosmetics regulation, REACH, CLP and the IFRA standards; Excel and product ERP.",
+        "Rigour and a sense of working with several teams."
+      ],
+      "conditions": [
+        "A fixed-term contract for the officer ad, in Le Vaudreuil, a permanent contract for the manager ad, in Paris.",
+        "No salary is shown in the ads consulted."
+      ]
+    }
+  }
+}

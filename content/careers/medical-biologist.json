@@ -1,0 +1,244 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "medical-biologist",
+  "slug": "biologiste-medical",
+  "updated": "2026-12-21",
+  "titles": [
+    "Biologiste médical",
+    "Médecin biologiste",
+    "Pharmacien biologiste",
+    "Biologiste médical en onco-hématologie",
+    "Medical biologist"
+  ],
+  "search": "biologiste médical",
+  "research": false,
+  "related": [
+    "clinical-laboratory-technician",
+    "ivd-assay-development-scientist",
+    "field-application-scientist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "ARS Île-de-France, Conditions d'exercice des biologistes médicaux et du personnel technique",
+      "year": 2026,
+      "url": "https://www.iledefrance.ars.sante.fr/conditions-dexercice-des-biologistes-medicaux-et-du-personnel-technique-0"
+    },
+    {
+      "name": "Ministère de la Santé, Biologie médicale : questions-réponses pour les professionnels (mise à jour en 2025)",
+      "year": 2025,
+      "url": "https://sante.gouv.fr/biologie-medicale-questions-reponses-pour-les-professionnels"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Biologiste Médical, Eurofins Biologie Médicale (site d'Île-de-France), HelloWork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/71490769.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biologiste Médical, Eurofins Biologie Médicale (site du Var), HelloWork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/71490765.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biologiste Médical, Laboratoire Cerba (Val-d'Oise), Wizbii (date de publication non indiquée)",
+      "url": "https://www.wizbii.com/company/laboratoire-cerba/job/biologiste-medical-h-f-cdi",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le biologiste médical dirige un laboratoire de biologie médicale : il valide les résultats des analyses et conseille les médecins qui les prescrivent. C'est un métier réglementé, réservé en France aux médecins et aux pharmaciens spécialisés en biologie médicale. Un docteur en sciences qui n'a pas ce diplôme ne peut pas y accéder directement : cette fiche vous dit ce qui est ouvert et ce qui ne l'est pas.",
+    "week": [
+      "Encadrer l'activité d'un site du laboratoire : plateau technique, qualité, accueil.",
+      "Interpréter et valider les résultats d'analyses avant leur envoi au prescripteur.",
+      "Conseiller des patients et des médecins avant et après un examen.",
+      "Manager l'équipe et gérer le fonctionnement quotidien du laboratoire.",
+      "Mener un projet transversal sur la qualité, la logistique ou l'amélioration continue."
+    ],
+    "skills": [
+      {
+        "text": "Expertise scientifique dans une discipline biologique (biochimie, immunologie, génétique, hématologie)",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise d'une technique de pointe (spectrométrie de masse LC-MS/MS, séquençage NGS, dosages hormonaux)",
+        "phd": true
+      },
+      {
+        "text": "Interprétation clinique des résultats biologiques et validation biologique",
+        "phd": false
+      },
+      {
+        "text": "Dialogue avec les médecins prescripteurs et conseil",
+        "phd": false
+      },
+      {
+        "text": "Encadrement d'équipe et gestion d'un laboratoire",
+        "phd": false
+      },
+      {
+        "text": "Démarche qualité et accréditation du laboratoire par le Cofrac",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La voie reconnue passe par le diplôme de médecin ou de pharmacien, puis par le diplôme d'études spécialisées de biologie médicale, avec inscription à l'Ordre. Le ministère de la Santé définit le biologiste médical ainsi, et les offres consultées demandent un doctorat en médecine ou en pharmacie avec ce diplôme ou son ancien équivalent (le certificat d'études spécialisées).",
+      "Si vous êtes déjà médecin ou pharmacien et que vous avez aussi un doctorat de sciences, votre thèse devient un atout, surtout dans les laboratoires spécialisés qui valorisent les publications et les interventions en congrès.",
+      "Si vous n'avez ni l'un ni l'autre de ces diplômes, ce métier ne vous est pas ouvert directement. L'ARS d'Île-de-France renvoie à d'autres cas prévus par le Code de la santé publique sans les détailler : ils ne sont pas présentés ici comme une voie d'accès. Demandez à l'ARS de votre région avant tout projet."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Pas de chiffre propre au biologiste médical. La famille Apec « métiers de la pharmacie et de la biologie médicale », qui inclut le médecin pharmacien biologiste : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 34 et 70 k€ ; 33 % ont une part variable (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, dans une famille qui regroupe aussi des pharmaciens d'autres spécialités ; ce ne sont pas des salaires d'embauche. Dans les offres Eurofins consultées, le statut de travailleur non salarié est privilégié, avec des honoraires fixes mensualisés, sans montant annoncé."
+    },
+    "employers": [
+      "Groupes de laboratoires privés de biologie médicale : Eurofins Biologie Médicale et Cerba Healthcare (offres consultées).",
+      "Laboratoires spécialisés de ces groupes (hormonologie, immunologie, biochimie spécialisée, séquençage), qui recrutent des biologistes avec une expertise pointue."
+    ],
+    "edge": [
+      "Si vous êtes médecin ou pharmacien, une spécialité pointue acquise pendant la thèse correspond à ce que cherchent les laboratoires spécialisés.",
+      "Une aisance à publier et à présenter en congrès, que l'offre Cerba cite comme une mission.",
+      "Être inscrit à l'Ordre, ou pouvoir l'être, ce que l'offre Cerba demande."
+    ],
+    "pitfalls": [
+      "Croire qu'un doctorat de sciences suffit : le titre de biologiste médical est lié au diplôme de médecin ou de pharmacien et à la spécialisation.",
+      "Prendre ce poste pour un poste de recherche : les offres décrivent un rôle de direction de site, avec management, accueil et conseil.",
+      "Ignorer le statut : les offres Eurofins privilégient le travailleur non salarié, avec ce que cela implique en protection sociale et en gestion."
+    ],
+    "notForYou": [
+      "Vous voulez rester à la paillasse ou produire des données de recherche : le biologiste valide et encadre.",
+      "Vous n'avez ni le diplôme de médecin ni celui de pharmacien et vous ne souhaitez pas le passer."
+    ],
+    "thisWeek": "Lisez la page du ministère de la Santé et celle de l'ARS sur les conditions d'exercice, puis ouvrez deux offres de biologiste médical et notez les diplômes exigés. Si vous n'êtes ni médecin ni pharmacien, passez directement aux fiches voisines : technicien de laboratoire, scientifique de développement de tests de diagnostic, spécialiste d'application sur le terrain.",
+    "jobAd": {
+      "title": "Biologiste médical en laboratoire privé de biologie médicale",
+      "employer": "Groupe de laboratoires privés de biologie médicale",
+      "context": "Le groupe cherche un biologiste pour prendre la responsabilité d'un site ou renforcer une équipe de biologistes spécialisés. Le poste combine validation des résultats, relation avec les prescripteurs et animation d'une équipe.",
+      "missions": [
+        "Encadrer l'ensemble des activités du site, de l'accueil au plateau technique.",
+        "Interpréter et valider les résultats et les dossiers d'analyses.",
+        "Conseiller les patients et les médecins avant et après les analyses.",
+        "Manager l'équipe et assurer la gestion du laboratoire.",
+        "Piloter des projets transversaux de qualité, de logistique et d'amélioration continue.",
+        "Travailler avec le plateau technique, l'assurance qualité et le service client.",
+        "Dans un laboratoire spécialisé, faire rayonner le laboratoire par des publications, des interventions et des congrès."
+      ],
+      "profile": [
+        "Doctorat en médecine ou en pharmacie, avec le diplôme d'études spécialisées de biologie médicale ou le certificat d'études spécialisées.",
+        "Inscription à l'Ordre des médecins ou des pharmaciens, ou possibilité de s'y inscrire.",
+        "Pour un laboratoire spécialisé : expérience en hormonologie, immunologie, biochimie spécialisée, spectrométrie de masse LC-MS/MS ou séquençage NGS, ou jeune biologiste prêt à se former sur ces sujets.",
+        "Sens du management et du contact avec les médecins prescripteurs.",
+        "Aucune offre consultée ne demande un doctorat de sciences : le diplôme de médecin ou de pharmacien est la condition."
+      ],
+      "conditions": [
+        "CDI affiché, mais les deux offres Eurofins privilégient le statut de travailleur non salarié, avec des honoraires fixes mensualisés et aucun montant annoncé.",
+        "Offre Cerba : CDI à temps plein, télétravail possible un jour par semaine.",
+        "Postes en Île-de-France et dans le Var selon les offres."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The medical biologist runs a medical biology laboratory: they validate test results and advise the doctors who prescribe them. It is a regulated profession, reserved in France for physicians and pharmacists specialised in medical biology. A PhD in science without that qualification cannot go straight into it: this page tells you what is open and what is not.",
+    "week": [
+      "Oversee the activity of a laboratory site: technical platform, quality, patient reception.",
+      "Interpret and validate test results before they go back to the prescriber.",
+      "Advise patients and physicians before and after a test.",
+      "Manage the team and the day-to-day running of the laboratory.",
+      "Lead a cross-cutting project on quality, logistics or continuous improvement."
+    ],
+    "skills": [
+      {
+        "text": "Scientific expertise in a biological discipline (biochemistry, immunology, genetics, haematology)",
+        "phd": true
+      },
+      {
+        "text": "Command of an advanced technique (LC-MS/MS mass spectrometry, NGS sequencing, hormone assays)",
+        "phd": true
+      },
+      {
+        "text": "Clinical interpretation of biological results and biological validation",
+        "phd": false
+      },
+      {
+        "text": "Dialogue with prescribing physicians and advice",
+        "phd": false
+      },
+      {
+        "text": "Team management and running a laboratory",
+        "phd": false
+      },
+      {
+        "text": "Quality approach and laboratory accreditation by Cofrac",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The recognised route is a medical or pharmacy degree, then the specialised degree in medical biology, with registration at the Ordre. The health ministry defines the medical biologist this way, and the ads consulted ask for a doctorate in medicine or pharmacy with that degree or its former equivalent (the specialised studies certificate).",
+      "If you are already a physician or pharmacist and also hold a science PhD, your thesis becomes an asset, especially in specialised laboratories that value publications and conference talks.",
+      "If you hold neither degree, this career is not directly open to you. The Île-de-France ARS refers to other cases provided by the Public Health Code without detailing them: they are not presented here as an entry route. Ask the ARS of your region before any plan."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "No figure specific to the medical biologist. The Apec family \"pharmacy and medical biology professions\", which includes the physician-pharmacist biologist: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €34k and €70k; 33% have a variable part (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, in a family that also groups pharmacists from other specialities; they are not starting salaries. In the Eurofins ads consulted, self-employed status is preferred, with fixed monthly fees and no amount stated."
+    },
+    "employers": [
+      "Private medical biology laboratory groups: Eurofins Biologie Médicale and Cerba Healthcare (ads consulted).",
+      "Specialised laboratories within these groups (hormonology, immunology, specialised biochemistry, sequencing), which hire biologists with deep expertise."
+    ],
+    "edge": [
+      "If you are a physician or pharmacist, a sharp speciality built during the PhD matches what specialised laboratories look for.",
+      "Comfort publishing and presenting at conferences, which the Cerba ad lists as a duty.",
+      "Being registered with the Ordre, or able to be, which the Cerba ad requires."
+    ],
+    "pitfalls": [
+      "Believing a science PhD is enough: the title of medical biologist is tied to the medical or pharmacy degree and the specialisation.",
+      "Taking this job for a research post: the ads describe a site-leadership role, with management, reception and advice.",
+      "Overlooking the status: the Eurofins ads prefer self-employed status, with what that means for social cover and administration."
+    ],
+    "notForYou": [
+      "You want to stay at the bench or produce research data: the biologist validates and supervises.",
+      "You hold neither the medical nor the pharmacy degree and do not want to earn it."
+    ],
+    "thisWeek": "Read the health ministry page and the ARS page on conditions of practice, then open two medical biologist ads and note the degrees required. If you are neither a physician nor a pharmacist, go straight to the neighbouring pages: laboratory technician, diagnostic assay development scientist, field application specialist.",
+    "jobAd": {
+      "title": "Medical biologist in a private medical biology laboratory",
+      "employer": "Group of private medical biology laboratories",
+      "context": "The group is looking for a biologist to take responsibility for a site or strengthen a team of specialised biologists. The role combines validating results, dealing with prescribers and leading a team.",
+      "missions": [
+        "Oversee all activities of the site, from reception to the technical platform.",
+        "Interpret and validate test results and case files.",
+        "Advise patients and physicians before and after tests.",
+        "Manage the team and run the laboratory.",
+        "Lead cross-cutting quality, logistics and continuous improvement projects.",
+        "Work with the technical platform, quality assurance and client relations.",
+        "In a specialised laboratory, raise its profile through publications, talks and conferences."
+      ],
+      "profile": [
+        "Doctorate in medicine or pharmacy, with the specialised degree in medical biology or the specialised certificate.",
+        "Registration with the Ordre des médecins or pharmaciens, or eligibility to register.",
+        "For a specialised laboratory: experience in hormonology, immunology, specialised biochemistry, LC-MS/MS mass spectrometry or NGS sequencing, or a junior biologist ready to train in them.",
+        "Management skills and comfort dealing with prescribing physicians.",
+        "None of the ads consulted asks for a science PhD: the medical or pharmacy degree is the condition."
+      ],
+      "conditions": [
+        "Permanent contract advertised, but both Eurofins ads prefer self-employed status, with fixed monthly fees and no amount stated.",
+        "Cerba ad: full-time permanent contract, remote work possible one day a week.",
+        "Posts in the Paris region and in the Var, depending on the ad."
+      ]
+    }
+  }
+}

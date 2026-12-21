@@ -1,0 +1,251 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "data-analyst",
+  "slug": "data-analyst",
+  "updated": "2026-12-21",
+  "titles": [
+    "Data analyst",
+    "Analyste de données",
+    "Junior data analyst",
+    "Senior data analyst",
+    "Business intelligence analyst"
+  ],
+  "search": "data analyst",
+  "research": false,
+  "related": [
+    "data-scientist",
+    "data-engineer",
+    "clinical-data-manager"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Data analyst / Data scientist",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/data-analyst-data-scientist"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Data Analyst, éditeur de logiciels Semji, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/semji/jobs/data-analyst_lyon",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Data Analyst Junior, ORIS, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/oris/jobs/data-analyst-junior-m-f-rqth_lyon",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Data Analyst, éditeur de logiciel de suivi à distance en oncologie Cureety, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/data-scientist-h-f_paris_CUREE_5wZY14O",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le data analyst collecte, nettoie et analyse des données pour répondre à des questions concrètes de l'entreprise : que se passe-t-il, pourquoi, et que faire. Il construit des tableaux de bord et des analyses que les équipes utilisent tous les jours pour décider.",
+    "week": [
+      "Interroger des bases de données avec SQL pour répondre aux demandes des équipes.",
+      "Construire et maintenir des tableaux de bord et des rapports d'indicateurs.",
+      "Vérifier la qualité et la cohérence des données entre plusieurs outils.",
+      "Analyser un phénomène précis, comme la perte de clients ou la conversion, et en présenter les causes.",
+      "Expliquer les résultats aux équipes commerciales, produit ou finance."
+    ],
+    "skills": [
+      {
+        "text": "SQL sur un entrepôt de données (BigQuery, PostgreSQL) et analyse avec Python ou R",
+        "phd": true
+      },
+      {
+        "text": "Statistiques appliquées (analyse de cohortes, tests, intervalles de confiance) et esprit critique sur les données",
+        "phd": true
+      },
+      {
+        "text": "Restituer une analyse de rétention ou de conversion à des équipes commerciales ou financières, sans jargon",
+        "phd": true
+      },
+      {
+        "text": "Contrôler la cohérence des données entre le CRM, l'outil de gestion et le produit",
+        "phd": true
+      },
+      {
+        "text": "Outils de tableaux de bord : Tableau, Power BI, Looker Studio, Metabase",
+        "phd": false
+      },
+      {
+        "text": "Chaînes de transformation des données (dbt, Airbyte) et modélisation de l'entrepôt",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le CIDJ indique en principe un bac plus quatre ou plus cinq en informatique, management, statistiques ou marketing ; des formations bac plus trois, comme le BUT informatique, mènent à des postes d'assistant.",
+      "Un doctorat avec une forte part d'analyse de données est un atout : les annonces consultées visent le niveau bac plus cinq, avec souvent deux ans d'expérience.",
+      "Un poste de data analyst junior est une bonne porte d'entrée, puis vers data scientist ou data engineer."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Data analyst ou data scientist débutant : à partir de 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille « big data » (qui inclut les data analysts) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Deux des annonces consultées indiquent un salaire, rapporté dans la fiche de poste type ; la troisième n'en publie pas."
+    },
+    "employers": [
+      "Éditeurs de logiciels en mode service, comme Semji (outil de visibilité digitale), dont l'annonce visait une analyse des ventes et de l'usage du produit.",
+      "Jeunes entreprises de technologie, comme ORIS (plateforme pour les matériaux de construction), et entreprises de santé numérique, comme Cureety (suivi à distance en oncologie).",
+      "Industrie, grandes entreprises, commerce et distribution, finance et organisations médicales, selon le CIDJ."
+    ],
+    "edge": [
+      "Un petit tableau de bord public ou un rapport d'analyse reproductible sur un jeu de données ouvert.",
+      "Une expertise de domaine : en santé, en biologie ou en chimie, peu d'analystes comprennent les données de laboratoire ou de suivi de patients, comme dans l'annonce de la société de santé.",
+      "Savoir raconter un résultat : question, méthode, constat, décision proposée."
+    ],
+    "pitfalls": [
+      "Se limiter à Excel alors que les annonces demandent SQL et un outil de tableaux de bord.",
+      "Livrer un graphique sans avoir vérifié l'origine et la qualité des données.",
+      "Sous-estimer l'écart avec la recherche : les questions viennent des équipes, pas de vos hypothèses."
+    ],
+    "notForYou": [
+      "Vous voulez choisir vos propres questions de recherche sur plusieurs années, alors que les demandes viennent des équipes commerciales, produit ou finance et changent chaque semaine.",
+      "Vous n'aimez pas vérifier des chiffres entre le CRM, la facturation et le produit avant de pouvoir analyser quoi que ce soit."
+    ],
+    "thisWeek": "Téléchargez les demandes de valeurs foncières sur data.gouv.fr, chargez-les dans DuckDB ou PostgreSQL, répondez en SQL à une question précise (par exemple l'évolution du prix au mètre carré dans votre ville), affichez le résultat dans Metabase ou Looker Studio et publiez la démarche sur GitHub.",
+    "jobAd": {
+      "title": "Data Analyst",
+      "employer": "Jeune entreprise de logiciels ou de santé numérique qui analyse ses ventes, ses clients, l'usage de son produit ou des données de patients",
+      "context": "Le poste soutient la fiabilité des données et les décisions internes, en lien avec les équipes commerciales, produit, finance et technique, et en centralisant l'information dans un entrepôt de données unique.",
+      "missions": [
+        "Garantir la qualité des données entre l'outil de gestion de la relation client, l'outil de gestion interne et le produit.",
+        "Optimiser les chaînes de transformation et les requêtes SQL pour obtenir une source unique de vérité.",
+        "Construire des tableaux de bord et analyser la perte de clients, la rétention et la conversion.",
+        "Alimenter et maintenir des rapports d'indicateurs, y compris des tableaux de bord intégrés au produit.",
+        "Soutenir les équipes commerciales, de succès client, de marketing et de finance.",
+        "Dans l'annonce en santé : définir des indicateurs et cadrer des analyses de cohortes pour des hôpitaux partenaires et des équipes de recherche.",
+        "Explorer des analyses assistées par des outils d'intelligence artificielle."
+      ],
+      "profile": [
+        "Un diplôme de niveau bac plus cinq ou une école d'ingénieur ; une annonce mentionne aussi un niveau bac plus trois avec de l'expérience.",
+        "Plus de deux ans d'expérience pour les annonces de Lyon, même celle intitulée junior ; plus de cinq ans pour l'annonce de santé.",
+        "SQL solide, avec un entrepôt de données comme BigQuery ou PostgreSQL ; Python, Git et Jira dans l'annonce de santé.",
+        "Outil de tableaux de bord comme Looker Studio, Tableau, Power BI ou Qlik Sense.",
+        "Capacité à expliquer un sujet technique à des non-experts, en français et en anglais ; une expérience en environnement de santé est un plus."
+      ],
+      "conditions": [
+        "CDI à Lyon (deux annonces) ou à Paris (annonce de santé).",
+        "Télétravail occasionnel à fréquent, de un à trois jours par semaine selon l'employeur.",
+        "Salaire fixe annoncé de 40 000 à 45 000 € brut annuel selon l'expérience (offre Data Analyst, Semji, consultée en décembre 2026).",
+        "Salaire annoncé de 35 000 à 45 000 € brut annuel pour un poste junior (offre Data Analyst Junior, ORIS, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A data analyst collects, cleans and analyses data to answer concrete company questions: what is happening, why, and what to do. You build dashboards and analyses that teams use every day to decide.",
+    "week": [
+      "Query databases with SQL to answer teams' requests.",
+      "Build and maintain dashboards and indicator reports.",
+      "Check data quality and consistency across several tools.",
+      "Analyse a precise phenomenon, such as customer churn or conversion, and present its causes.",
+      "Explain results to sales, product or finance teams."
+    ],
+    "skills": [
+      {
+        "text": "SQL on a data warehouse (BigQuery, PostgreSQL) and analysis with Python or R",
+        "phd": true
+      },
+      {
+        "text": "Applied statistics (cohort analysis, tests, confidence intervals) and a critical eye on data",
+        "phd": true
+      },
+      {
+        "text": "Presenting a retention or conversion analysis to sales or finance teams, without jargon",
+        "phd": true
+      },
+      {
+        "text": "Checking data consistency between the CRM, the management tool and the product",
+        "phd": true
+      },
+      {
+        "text": "Dashboard tools: Tableau, Power BI, Looker Studio, Metabase",
+        "phd": false
+      },
+      {
+        "text": "Data transformation pipelines (dbt, Airbyte) and warehouse modelling",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The CIDJ states in principle a four or five-year degree in computing, management, statistics or marketing; three-year programmes, such as the BUT informatique, lead to assistant posts.",
+      "A doctorate with a strong data analysis component is an asset: the ads consulted target a five-year degree level, often with two years of experience.",
+      "A junior data analyst post is a good way in, then towards data scientist or data engineer."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level data analyst or data scientist: from €3,000 gross per month, according to the CIDJ career sheet (published 2026).",
+          "source": 0
+        },
+        {
+          "text": "The \"big data\" family (which includes data analysts) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. Two of the ads consulted state a salary, reported in the typical job ad; the third does not publish one."
+    },
+    "employers": [
+      "Software-as-a-service publishers, such as Semji (digital visibility tool), whose ad covered the analysis of sales and product usage.",
+      "Young technology companies, such as ORIS (platform for construction materials), and digital health companies, such as Cureety (remote monitoring in oncology).",
+      "Industry, large companies, retail and distribution, finance and medical organisations, according to the CIDJ."
+    ],
+    "edge": [
+      "A small public dashboard or a reproducible analysis report on an open dataset.",
+      "Domain expertise: in health, biology or chemistry, few analysts understand laboratory or patient-monitoring data, as in the health company's ad.",
+      "Being able to tell a result: question, method, finding, proposed decision."
+    ],
+    "pitfalls": [
+      "Staying with Excel when ads ask for SQL and a dashboard tool.",
+      "Delivering a chart without checking where the data comes from and its quality.",
+      "Underestimating the gap with research: questions come from the teams, not from your hypotheses."
+    ],
+    "notForYou": [
+      "You want to choose your own research questions over several years, whereas requests come from sales, product or finance teams and change every week.",
+      "You do not like checking figures across the CRM, invoicing and the product before you can analyse anything."
+    ],
+    "thisWeek": "Download the property transaction data (demandes de valeurs foncières) from data.gouv.fr, load it into DuckDB or PostgreSQL, answer one precise question in SQL (for example how the price per square metre changed in your city), display it in Metabase or Looker Studio and publish the approach on GitHub.",
+    "jobAd": {
+      "title": "Data Analyst",
+      "employer": "Young software or digital health company analysing its sales, customers, product usage or patient data",
+      "context": "The post supports data reliability and internal decisions, working with sales, product, finance and technical teams, and centralising information in a single data warehouse.",
+      "missions": [
+        "Ensure data quality across the customer relationship tool, the internal management tool and the product.",
+        "Optimise transformation pipelines and SQL queries to reach a single source of truth.",
+        "Build dashboards and analyse churn, retention and conversion.",
+        "Feed and maintain indicator reports, including dashboards embedded in the product.",
+        "Support sales, customer success, marketing and finance teams.",
+        "In the health ad: define indicators and frame cohort analyses for partner hospitals and research teams.",
+        "Explore analyses assisted by artificial intelligence tools."
+      ],
+      "profile": [
+        "A five-year degree or an engineering school; one ad also mentions a three-year level with experience.",
+        "More than two years of experience for the Lyon ads, even the one titled junior; more than five years for the health ad.",
+        "Solid SQL, with a data warehouse such as BigQuery or PostgreSQL; Python, Git and Jira in the health ad.",
+        "A dashboard tool such as Looker Studio, Tableau, Power BI or Qlik Sense.",
+        "Ability to explain a technical topic to non-experts, in French and English; experience in a health setting is a plus."
+      ],
+      "conditions": [
+        "Permanent contract in Lyon (two ads) or Paris (health ad).",
+        "Occasional to frequent remote work, one to three days a week depending on the employer.",
+        "Fixed salary advertised at €40,000 to €45,000 gross per year depending on experience (Data Analyst ad, Semji, consulted December 2026).",
+        "Salary advertised at €35,000 to €45,000 gross per year for a junior post (Data Analyst Junior ad, ORIS, consulted December 2026)."
+      ]
+    }
+  }
+}

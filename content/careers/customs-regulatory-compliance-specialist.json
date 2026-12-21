@@ -1,0 +1,217 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "customs-regulatory-compliance-specialist",
+  "slug": "specialiste-douane-conformite",
+  "updated": "2026-12-21",
+  "titles": [
+    "Déclarant en douane",
+    "Spécialiste douane et conformité",
+    "Responsable conformité commerce international",
+    "Trade compliance manager",
+    "Customs compliance specialist"
+  ],
+  "search": "douane conformité",
+  "research": false,
+  "related": [
+    "regulatory-affairs-specialist",
+    "quality-systems-manager",
+    "health-life-sciences-legal-counsel"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Déclarant en douanes équipe VIP, DHL Group, Connexion Emploi (archivée en juillet 2026)",
+      "url": "https://connexion-emploi.com/fr/o/declarant-e-en-douanes-f-h-equipe-vip-h-f-d",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Page de résultats Michael Page « douane », qui affiche les offres Trade Compliance Manager France et Déclarant en douanes (pas d’annonce individuelle)",
+      "url": "https://www.michaelpage.fr/jobs/douane",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le spécialiste douane et conformité s'assure que les marchandises passent les frontières dans le respect des règles : déclarations en douane, classement tarifaire, Incoterms, autorisations et contrôles à l'export. Pour un scientifique, il se rapproche du métier réglementaire, mais dans la logistique et le commerce international. Les offres consultées demandent une formation en douane et plusieurs années d'expérience : ce n'est pas un métier qui s'ouvre directement avec un doctorat.",
+    "week": [
+      "Préparer et valider des déclarations d'import et d'export, avec la signature douanière qui engage la responsabilité du déclarant.",
+      "Classer des marchandises dans la nomenclature tarifaire pour fixer droits et mesures applicables.",
+      "Suivre les sorties du territoire dans le système ECS et activer la procédure de secours en cas de panne.",
+      "Répondre à une demande du service des douanes ou signer un procès-verbal.",
+      "Conseiller les clients et les équipes internes sur le choix d'un Incoterm, d'un régime douanier ou d'un schéma fiscal."
+    ],
+    "skills": [
+      {
+        "text": "Lecture rigoureuse de règles et de nomenclatures",
+        "phd": true
+      },
+      {
+        "text": "Précision dans le traitement de dossiers répétitifs",
+        "phd": true
+      },
+      {
+        "text": "Anglais de travail pour les flux internationaux",
+        "phd": true
+      },
+      {
+        "text": "Connaissance de la réglementation douanière et des Incoterms",
+        "phd": false
+      },
+      {
+        "text": "Outils de déclaration en douane (Delta, ECS, RITA, ProDou@ne)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de déclarant en douanes de DHL Group consultée demande une formation de niveau bac plus trois en douane ou dans une spécialité proche, et au moins cinq ans d'expérience.",
+      "Les offres de la page Michael Page consultée vont de déclarant en intérim ou en CDD à responsable conformité du commerce international en CDI, chez des industriels (aéronautique, équipements pour l'oil and gas et la défense).",
+      "Aucune des offres consultées ne demande un doctorat ni un profil scientifique : ce métier s'apprend par une formation en douane, et la science n'y est qu'un atout pour des marchandises techniques."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Je n'ai pas de chiffre propre à ce métier. Famille Apec « les métiers de l'ingénierie des transports », qui inclut le déclarant en douane : médiane de 55 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 40 et 80 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur une famille de métiers plus large que la douane ; beaucoup de postes de déclarant ne sont pas des postes de cadre."
+    },
+    "employers": [
+      "Groupes de logistique et de transport, comme DHL Group (offre consultée).",
+      "Industriels qui exportent des produits réglementés, comme la société d'équipements pour l'oil and gas et la défense de l'offre Trade Compliance Manager.",
+      "Entreprises d'aéronautique, qui recrutent des déclarants en douane en intérim selon la page Michael Page consultée."
+    ],
+    "edge": [
+      "Une formation en douane ou en commerce international : toutes les offres consultées la demandent.",
+      "Une connaissance des produits chimiques ou de santé, qui ont leurs propres contrôles à l'export (biens à double usage, substances réglementées).",
+      "La pratique d'un outil de déclaration (Delta, ECS, ProDou@ne), que l'offre DHL cite."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat remplace la formation douanière : l'offre DHL exige un bac plus trois en douane et cinq ans d'expérience.",
+      "Sous-estimer le volume de dossiers répétitifs et la responsabilité personnelle attachée à la signature d'une déclaration."
+    ],
+    "notForYou": [
+      "Vous voulez rester dans une discipline scientifique précise : ici vous classez des marchandises et vous appliquez des textes, vous ne faites plus de recherche.",
+      "Vous n'aimez pas les procédures administratives répétitives ni de signer des déclarations qui engagent votre responsabilité."
+    ],
+    "thisWeek": "Cherchez dans la base TARIC de l'Union européenne le code douanier d'un réactif ou d'un équipement de votre laboratoire, puis notez les droits de douane et les mesures (licence, contrôle) qui s'y appliquent.",
+    "jobAd": {
+      "title": "Déclarant(e) en douane",
+      "employer": "Groupe de logistique",
+      "context": "Une équipe douane d'un groupe de logistique cherche un expert pour traiter les opérations d'import et d'export de ses clients, avec la responsabilité de la signature douanière.",
+      "missions": [
+        "Préparer et valider les déclarations d'import et d'export sous tous les régimes douaniers.",
+        "Garantir la conformité réglementaire, avec la responsabilité personnelle de la signature douanière.",
+        "Suivre et mettre à jour les sorties dans ECS, et gérer la procédure de secours.",
+        "Répondre aux demandes des douanes françaises et signer les procès-verbaux.",
+        "Conseiller les clients et les équipes internes sur les régimes douaniers et fiscaux, les Incoterms et les coûts.",
+        "Gérer la relation avec l'administration douanière, suivre les litiges et les évolutions réglementaires."
+      ],
+      "profile": [
+        "Formation de niveau bac plus trois en douane ou dans une spécialité proche.",
+        "Expert en réglementation douanière, avec au moins cinq ans d'expérience.",
+        "Outils bureautiques et systèmes douaniers (Delta, ECS, RITA, ProDou@ne).",
+        "Bonne connaissance des Incoterms et des mécanismes d'optimisation.",
+        "Anglais de travail et français courant."
+      ],
+      "conditions": [
+        "CDI à Saint-Denis, selon l'offre archivée de déclarant en douanes.",
+        "Salaire annoncé de 70 000 à 80 000 € brut annuels pour un responsable conformité du commerce international à Puteaux (offre Trade Compliance Manager, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The customs and compliance specialist makes sure goods cross borders within the rules: customs declarations, tariff classification, Incoterms, export authorisations and controls. For a scientist it is close to regulatory work, but in logistics and international trade. The ads consulted ask for customs training and several years of experience: it is not a job that opens directly with a PhD.",
+    "week": [
+      "Prepare and validate import and export declarations, with the customs signature that makes the declarant liable.",
+      "Classify goods in the tariff nomenclature to set the applicable duties and measures.",
+      "Track exits from the territory in the ECS system and activate the fallback procedure when it fails.",
+      "Answer a request from the customs service or sign an official report.",
+      "Advise clients and internal teams on the choice of an Incoterm, a customs procedure or a tax scheme."
+    ],
+    "skills": [
+      {
+        "text": "Rigorous reading of rules and nomenclatures",
+        "phd": true
+      },
+      {
+        "text": "Accuracy in handling repetitive files",
+        "phd": true
+      },
+      {
+        "text": "Working English for international flows",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of customs regulations and Incoterms",
+        "phd": false
+      },
+      {
+        "text": "Customs declaration tools (Delta, ECS, RITA, ProDou@ne)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The DHL Group customs declarant ad consulted asks for three years of higher education in customs or a related field, and at least five years of experience.",
+      "The Michael Page page consulted lists offers from declarant on a temp or fixed-term contract to international trade compliance manager on a permanent contract, at manufacturers (aeronautics, oil and gas and defence equipment).",
+      "None of the ads consulted asks for a PhD or a scientific profile: this job is learned through customs training, and science is only an asset for technical goods."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "I have no figure specific to this career. The closest Apec family, \"transport engineering jobs\", which includes the customs declarant: median €55k gross per year (fixed and variable) among private-sector managers; 80% earn between €40k and €80k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and a job family broader than customs; many declarant posts are not manager posts."
+    },
+    "employers": [
+      "Logistics and transport groups, such as DHL Group (ad consulted).",
+      "Manufacturers that export regulated products, such as the oil and gas and defence equipment company in the Trade Compliance Manager ad.",
+      "Aeronautics companies, which recruit customs declarants on temp contracts according to the Michael Page page consulted."
+    ],
+    "edge": [
+      "Customs or international trade training: all the ads consulted ask for it.",
+      "Knowledge of chemical or health products, which have their own export controls (dual-use goods, regulated substances).",
+      "Practice of a declaration tool (Delta, ECS, ProDou@ne), which the DHL ad names."
+    ],
+    "pitfalls": [
+      "Believing the PhD replaces customs training: the DHL ad requires a three-year degree in customs and five years of experience.",
+      "Underestimating the volume of repetitive files and the personal liability attached to signing a declaration."
+    ],
+    "notForYou": [
+      "You want to stay in a specific scientific discipline: here you classify goods and apply texts, you no longer do research.",
+      "You do not like repetitive administrative procedures or signing declarations that make you liable."
+    ],
+    "thisWeek": "Look up in the EU TARIC database the customs code of a reagent or an item of equipment from your lab, then note the duties and measures (licence, control) that apply to it.",
+    "jobAd": {
+      "title": "Customs declarant",
+      "employer": "Logistics group",
+      "context": "A customs team at a logistics group is looking for an expert to handle its clients' import and export operations, with liability for the customs signature.",
+      "missions": [
+        "Prepare and validate import and export declarations under all customs procedures.",
+        "Ensure regulatory compliance, with personal liability for the customs signature.",
+        "Track and update exits in ECS, and manage the fallback procedure.",
+        "Answer requests from French customs and sign official reports.",
+        "Advise clients and internal teams on customs and tax schemes, Incoterms and costs.",
+        "Manage the relationship with the customs administration, follow disputes and regulatory changes."
+      ],
+      "profile": [
+        "Three-year higher-education degree in customs or a related field.",
+        "Customs regulation expert with at least five years of experience.",
+        "Office software and customs systems (Delta, ECS, RITA, ProDou@ne).",
+        "Good knowledge of Incoterms and optimisation mechanisms.",
+        "Working English and fluent French."
+      ],
+      "conditions": [
+        "Permanent contract in Saint-Denis, according to the archived customs declarant ad.",
+        "Salary advertised at €70,000 to €80,000 gross per year for an international trade compliance manager in Puteaux (Trade Compliance Manager ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

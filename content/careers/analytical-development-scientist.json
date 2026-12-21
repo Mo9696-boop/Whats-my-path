@@ -1,0 +1,227 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "analytical-development-scientist",
+  "slug": "charge-d-etudes-analytiques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Chargé d'études analytiques",
+    "Scientifique développement analytique",
+    "Analytical Development Scientist",
+    "Expert technologies analytiques",
+    "Ingénieur développement analytique"
+  ],
+  "search": "développement analytique",
+  "research": false,
+  "related": [
+    "formulation-galenical-scientist",
+    "medicinal-chemist",
+    "formulation-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre MSAT Analytical Technologies Expert Neuro Onco, groupe pharmaceutique, Hellowork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85061252.html",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Scientist Analytical Chemistry Natural Products, biotech de découverte, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/generare-bioscience/jobs/scientist-analytical-chemistry-natural-products_paris",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études analytiques développe, valide et transfère les méthodes qui mesurent ce que contient un médicament et sa pureté, du principe actif au produit fini. Le poste réutilise la chimie analytique de la thèse (chromatographie, spectrométrie de masse, résonance magnétique nucléaire), mais l'offre consultée d'un groupe pharmaceutique demande cinq à sept ans d'expérience.",
+    "week": [
+      "Développer, valider et transférer des méthodes analytiques pour les principes actifs et les produits finis, vers des laboratoires de contrôle ou des façonniers.",
+      "Définir la stratégie de contrôle analytique, suivre la libération et la stabilité des lots, et traiter avec la qualité les écarts et les résultats hors spécifications.",
+      "Étudier les impuretés, dont les nitrosamines, et caractériser l'état solide et la dissolution du produit fini.",
+      "Chez une biotech de découverte, caractériser des composés bioactifs par spectrométrie de masse Orbitrap et résonance magnétique nucléaire, et relier les données aux tests biologiques.",
+      "Rédiger les sections analytiques des dossiers de chimie, fabrication et contrôles (CMC) et répondre aux questions des autorités."
+    ],
+    "skills": [
+      {
+        "text": "Chromatographie et spectrométrie de masse, dont les instruments Orbitrap : développement de méthode, exploitation quotidienne, maintenance",
+        "phd": true
+      },
+      {
+        "text": "Résonance magnétique nucléaire et élucidation de structure",
+        "phd": true
+      },
+      {
+        "text": "Développement, validation et transfert de méthodes selon les guides ICH et USP",
+        "phd": false
+      },
+      {
+        "text": "Analyse de l'état solide, caractérisation physique et dissolution du produit fini",
+        "phd": false
+      },
+      {
+        "text": "Dosage d'impuretés, dont les nitrosamines, et statistiques de base avec Minitab ou JMP",
+        "phd": false
+      },
+      {
+        "text": "Rédaction des sections analytiques des dossiers CMC et réponses aux autorités",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un doctorat en chimie analytique, pharmaceutique ou organique et au moins cinq ans d'expérience, ou avec un master et au moins sept ans en formes orales : c'est le profil de l'offre d'un groupe pharmaceutique.",
+      "Après une thèse CIFRE dans un laboratoire d'analyse industriel, qui apporte une partie de l'expérience demandée.",
+      "Par une biotech de découverte : l'offre d'une jeune entreprise parisienne demandait un doctorat, ou un master ou un diplôme d'ingénieur avec plusieurs années d'expérience, plus de trois ans, et la maîtrise de l'Orbitrap et de la résonance magnétique nucléaire."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « ingénierie chimique, biologique et clinique » chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 37 et 68 k€ (Apec, édition 2025). Cette famille cite notamment l'ingénieur chimiste et l'ingénieur formulation, mais ne désigne pas explicitement le chargé d'études analytiques.",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Groupes pharmaceutiques, comme Servier, dont l'équipe de technologies analytiques suit des médicaments chez des façonniers et sur plusieurs sites.",
+      "Biotechs de découverte de médicaments, comme Generare Bioscience à Paris.",
+      "Façonniers pharmaceutiques, interlocuteurs des équipes analytiques des groupes.",
+      "Laboratoires de contrôle et sociétés de recherche sous contrat."
+    ],
+    "edge": [
+      "La maîtrise approfondie d'un instrument, comme un spectromètre de masse Orbitrap, avec la méthode, la maintenance et le dépannage, demandée par la biotech.",
+      "Avoir validé ou transféré une méthode et pouvoir décrire la stratégie de contrôle qui l'entoure.",
+      "Savoir parler des guides ICH et USP et des nitrosamines, sujets cités dans l'offre du groupe pharmaceutique.",
+      "Un bon anglais oral et écrit, demandé dans l'offre du groupe pharmaceutique."
+    ],
+    "pitfalls": [
+      "Viser un poste d'expert sans les cinq à sept ans d'expérience demandés par l'offre du groupe pharmaceutique.",
+      "Présenter vos instruments sans décrire les méthodes développées, leur matrice et leur sensibilité.",
+      "Oublier l'aspect réglementaire : validation, transfert, résultats hors spécifications, sections CMC des dossiers."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la synthèse ou de la biologie plutôt que mesurer et documenter.",
+      "Traiter des écarts et des transferts entre sites, avec des déplacements allant jusqu'à vingt pour cent du temps dans l'offre du groupe pharmaceutique, ne vous convient pas."
+    ],
+    "thisWeek": "Listez les instruments d'analyse que vous maîtrisez et, pour chacun, une méthode que vous avez mise au point, avec la matrice et la sensibilité atteinte, puis comparez cette liste aux techniques de l'offre « MSAT Analytical Technologies Expert » de Servier sur Hellowork (dissolution, état solide, nitrosamines, guides ICH).",
+    "jobAd": {
+      "title": "Expert(e) technologies analytiques, médicaments oraux d'oncologie et de neurologie",
+      "employer": "Groupe pharmaceutique, poste à Suresnes ou sur d'autres sites du groupe en France",
+      "context": "Le poste soutient des médicaments oraux d'oncologie et de neurologie déjà commercialisés, au sein de l'équipe de science et technologie de fabrication (MSAT) qui fait le lien entre développement et production. Il couvre le cycle de vie analytique, de la méthode au transfert, chez des façonniers et sur des sites internes.",
+      "missions": [
+        "Servir de référent analytique pour des médicaments oraux et leurs principes actifs chez des façonniers et lors des transferts de méthodes vers des sites internes et externes.",
+        "Piloter le cycle de vie analytique : développement et validation de méthodes, stratégie de contrôle, transferts, libération et stabilité.",
+        "Traiter les écarts et les investigations de résultats hors spécifications et hors tendance avec l'assurance et le contrôle qualité.",
+        "Rédiger ou relire les sections CMC des dossiers réglementaires pour de nouveaux marchés (demandes d'autorisation de mise sur le marché, variations) et répondre aux questions des autorités.",
+        "Représenter la fonction analytique dans les réunions de projet et dans les réunions de site."
+      ],
+      "profile": [
+        "Un doctorat en chimie analytique, pharmaceutique ou organique avec au moins cinq ans d'expérience, ou un master avec au moins sept ans d'expérience en formes orales.",
+        "Une pratique des techniques analytiques : état solide, caractérisation physique, dissolution du produit fini, dosage des nitrosamines.",
+        "La connaissance des guides USP et ICH, de la stratégie de contrôle analytique et de statistiques de base avec Minitab ou JMP.",
+        "Un bon anglais oral et écrit, et l'habitude de travailler avec des équipes de plusieurs sites."
+      ],
+      "conditions": [
+        "CDI, avec des déplacements nationaux et internationaux allant jusqu'à vingt pour cent du temps.",
+        "Télétravail cité parmi les avantages, sans quotité ; salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An analytical development scientist develops, validates and transfers the methods that measure what a medicine contains and how pure it is, from the active ingredient to the finished product. The post reuses the analytical chemistry of the PhD (chromatography, mass spectrometry, nuclear magnetic resonance), but the pharmaceutical group's ad consulted asks for five to seven years of experience.",
+    "week": [
+      "Develop, validate and transfer analytical methods for active ingredients and finished products, to control laboratories or contract manufacturers.",
+      "Define the analytical control strategy, follow batch release and stability, and handle deviations and out-of-specification results with quality.",
+      "Study impurities, including nitrosamines, and characterise the solid state and the dissolution of the finished product.",
+      "At a discovery biotech, characterise bioactive compounds by Orbitrap mass spectrometry and nuclear magnetic resonance, and link the data to biological assays.",
+      "Write the analytical sections of chemistry, manufacturing and controls (CMC) files and answer authority questions."
+    ],
+    "skills": [
+      {
+        "text": "Chromatography and mass spectrometry, including Orbitrap instruments: method development, daily operation, maintenance",
+        "phd": true
+      },
+      {
+        "text": "Nuclear magnetic resonance and structure elucidation",
+        "phd": true
+      },
+      {
+        "text": "Method development, validation and transfer under ICH and USP guidelines",
+        "phd": false
+      },
+      {
+        "text": "Solid-state analysis, physical characterisation and dissolution of the finished product",
+        "phd": false
+      },
+      {
+        "text": "Impurity assays, including nitrosamines, and basic statistics with Minitab or JMP",
+        "phd": false
+      },
+      {
+        "text": "Writing the analytical sections of CMC files and answering authorities",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a PhD in analytical, pharmaceutical or organic chemistry and at least five years of experience, or with a master's and at least seven years in oral dosage forms: this is the profile of a pharmaceutical group's ad.",
+      "After a CIFRE PhD in an industrial analysis laboratory, which brings part of the experience asked for.",
+      "Through a discovery biotech: a young Paris company's ad asked for a PhD, or a master's or an engineering degree with several years of experience, more than three years, and command of Orbitrap and nuclear magnetic resonance."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"chemical, biological and clinical engineering\" family among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €37k and €68k (Apec, 2025 edition). This family notably lists the chemist engineer and the formulation engineer, but does not explicitly name the analytical development scientist.",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Pharmaceutical groups, such as Servier, whose analytical technologies team follows medicines at contract manufacturers and across several sites.",
+      "Drug discovery biotechs, such as Generare Bioscience in Paris.",
+      "Pharmaceutical contract manufacturers, counterparts of the groups' analytical teams.",
+      "Control laboratories and contract research organisations."
+    ],
+    "edge": [
+      "In-depth command of an instrument, such as an Orbitrap mass spectrometer, with method, maintenance and troubleshooting, asked for by the biotech.",
+      "Having validated or transferred a method and being able to describe the control strategy around it.",
+      "Being able to discuss ICH and USP guidelines and nitrosamines, topics cited in the pharmaceutical group's ad.",
+      "Good spoken and written English, asked for in the pharmaceutical group's ad."
+    ],
+    "pitfalls": [
+      "Aiming at an expert post without the five to seven years of experience asked for by the pharmaceutical group's ad.",
+      "Presenting your instruments without describing the methods you developed, their matrix and sensitivity.",
+      "Forgetting the regulatory side: validation, transfer, out-of-specification results, CMC sections of files."
+    ],
+    "notForYou": [
+      "You want to do synthesis or biology rather than measure and document.",
+      "Handling deviations and transfers between sites, with travel of up to twenty percent of the time in the pharmaceutical group's ad, does not suit you."
+    ],
+    "thisWeek": "List the analytical instruments you master and, for each, one method you developed, with the matrix and the sensitivity reached, then compare this list with the techniques in Servier's \"MSAT Analytical Technologies Expert\" ad on Hellowork (dissolution, solid state, nitrosamines, ICH guidelines).",
+    "jobAd": {
+      "title": "Analytical Technologies Expert, oral oncology and neurology medicines",
+      "employer": "Pharmaceutical group, post in Suresnes or at other group sites in France",
+      "context": "The post supports oral oncology and neurology medicines already on the market, within the manufacturing science and technology (MSAT) team that links development and production. It covers the analytical lifecycle, from method to transfer, at contract manufacturers and internal sites.",
+      "missions": [
+        "Act as the analytical reference for oral medicines and their active ingredients at contract manufacturers and during method transfers to internal and external sites.",
+        "Run the analytical lifecycle: method development and validation, control strategy, transfers, release and stability.",
+        "Handle deviations and out-of-specification and out-of-trend investigations with quality assurance and quality control.",
+        "Write or review the CMC sections of regulatory filings for new markets (marketing authorisation applications, variations) and answer authority questions.",
+        "Represent the analytical function in project meetings and site meetings."
+      ],
+      "profile": [
+        "A PhD in analytical, pharmaceutical or organic chemistry with at least five years of experience, or a master's with at least seven years of experience in oral dosage forms.",
+        "Practice of analytical techniques: solid state, physical characterisation, finished product dissolution, nitrosamine assays.",
+        "Knowledge of USP and ICH guidelines, of analytical control strategy and of basic statistics with Minitab or JMP.",
+        "Good spoken and written English, and the habit of working with multi-site teams."
+      ],
+      "conditions": [
+        "Permanent contract, with national and international travel of up to twenty percent of the time.",
+        "Remote work cited among the benefits, with no stated share; salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

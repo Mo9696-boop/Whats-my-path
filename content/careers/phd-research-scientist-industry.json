@@ -1,0 +1,220 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "phd-research-scientist-industry",
+  "slug": "docteur-chercheur-rd-industrie",
+  "updated": "2026-12-21",
+  "titles": [
+    "Research Scientist",
+    "Senior Scientist",
+    "Principal Scientist",
+    "Ingénieur de recherche (docteur)",
+    "Docteur R&D"
+  ],
+  "search": "research scientist",
+  "research": true,
+  "related": [
+    "in-vitro-pharmacologist",
+    "immunology-oncology-scientist",
+    "r-d-department-director"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Principal Biologist, biotech de découverte de médicaments par IA, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/principal-biologist_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Biology Discovery Lead, biotech de découverte de médicaments, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/generare-bioscience/jobs/biology-discovery-lead-oncology-immuno-oncology_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre R&D Project Leader Cancer Cell Vulnerabilities, groupe pharmaceutique indépendant, Servier Carrières",
+      "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-R&D-Project-Leader-Cancer-Cell-Vulnerabilities-91190/1355296055/",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le docteur chercheur en entreprise pilote scientifiquement un axe de recherche : il choisit les tests, décide ce qui avance et ce qui s'arrête, et en rend compte au responsable scientifique. Le doctorat est le diplôme que demandent la plupart des offres de découverte de médicaments, mais elles demandent aussi des années de pratique en entreprise.",
+    "week": [
+      "Concevoir et faire évoluer la cascade de tests qui classe les molécules candidates.",
+      "Interpréter des jeux de données complexes pour décider de passer à l'étape suivante ou d'arrêter.",
+      "Conseiller les équipes de chimie, de modélisation et de plateformes sur le risque biologique d'un programme.",
+      "Piloter des prestataires externes et définir avec eux les expériences à mener.",
+      "Présenter l'avancement au responsable scientifique et aux équipes projet."
+    ],
+    "skills": [
+      {
+        "text": "Pensée expérimentale et conception d'une cascade de tests",
+        "phd": true
+      },
+      {
+        "text": "Interprétation critique de données biologiques complexes",
+        "phd": true
+      },
+      {
+        "text": "Pratique concrète du laboratoire dans votre domaine, par exemple l'oncologie ou l'immuno-oncologie",
+        "phd": true
+      },
+      {
+        "text": "Pilotage de prestataires externes",
+        "phd": false
+      },
+      {
+        "text": "Décision fondée sur les données, avec des critères de poursuite ou d'arrêt (go/no go) explicites",
+        "phd": false
+      },
+      {
+        "text": "Collaboration avec des équipes de chimie et de modélisation",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par une thèse CIFRE ou une première expérience en entreprise, car les offres consultées demandent de deux ans à plus de dix ans de découverte de médicaments selon les postes.",
+      "Par un poste de scientifique ou de scientifique associé dans une biotech, avant de viser un poste « Principal » ou « Lead ».",
+      "En montrant, dans votre dossier, un programme que vous avez fait avancer d'un premier résultat jusqu'à une molécule validée."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour un docteur chercheur en entreprise. Les offres consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Biotechs de découverte de médicaments, par exemple Aqemia ou Generare Bioscience.",
+      "Groupes pharmaceutiques ayant des centres de recherche en France, par exemple Servier à Gif-sur-Yvette.",
+      "Start-up issues de laboratoires publics.",
+      "Sociétés de recherche sous contrat."
+    ],
+    "edge": [
+      "Un programme précis que vous avez porté de l'idée à un résultat, avec votre rôle exact.",
+      "Une pratique de la cascade de tests et du choix entre une approche par cible et une approche phénotypique.",
+      "L'habitude de décider avec des données incomplètes, et de dire ce qui arrêterait le projet."
+    ],
+    "pitfalls": [
+      "Viser d'emblée un poste de « Principal Biologist » qui demande des années d'industrie.",
+      "Écrire un CV de publications au lieu d'un CV de résultats et de décisions.",
+      "Négliger l'anglais : il est exigé à l'oral et à l'écrit dans ces offres."
+    ],
+    "notForYou": [
+      "Vous voulez garder la liberté de choisir vos sujets sans critère d'arrêt.",
+      "Travailler dans une petite équipe qui change de priorités vous déstabilise."
+    ],
+    "thisWeek": "Écrivez en cinq lignes le programme de votre thèse comme un projet industriel : cible, test principal, critère de réussite, décision que vos résultats ont permis de prendre.",
+    "jobAd": {
+      "title": "Scientifique senior en biologie de la découverte, oncologie et immuno-oncologie",
+      "employer": "Biotech de découverte de médicaments à Paris, de vingt à quatre-vingts salariés ; une offre émane d'un groupe pharmaceutique en Essonne",
+      "context": "L'équipe de sciences de la découverte, d'une vingtaine de personnes dans l'une des biotechs, construit sa capacité d'évaluation biologique pour des molécules innovantes, d'abord en oncologie et en immuno-oncologie. Le poste travaille en lien étroit avec la direction scientifique et avec les responsables de la chimie.",
+      "missions": [
+        "Concevoir, mettre en place et maintenir la cascade de tests, des essais primaires aux essais mécanistiques.",
+        "Identifier, valider et sélectionner de nouvelles cibles biologiques répondant à un besoin médical clair.",
+        "Conduire l'élucidation du mécanisme d'action et la recherche de la cible, et interpréter des données complexes.",
+        "Porter des programmes de la confirmation d'une touche jusqu'à la validation d'une molécule chef de file.",
+        "Piloter des prestataires de recherche sous contrat et définir les stratégies expérimentales.",
+        "Présider l'équipe projet transversale, proposer les décisions de poursuite ou d'arrêt (go/no go) et recruter ou encadrer des biologistes."
+      ],
+      "profile": [
+        "Un doctorat en biologie, pharmacologie, immunologie ou domaine proche.",
+        "Une expérience en découverte précoce de médicaments, de plus de deux ans à plus de dix ans selon les offres.",
+        "Une pratique du laboratoire en oncologie ou en immuno-oncologie, avec au moins un programme de petites molécules mené de la touche au candidat.",
+        "Esprit d'équipe et décisions fondées sur les données, en milieu pluridisciplinaire.",
+        "Un anglais courant ; le français est un plus."
+      ],
+      "conditions": [
+        "CDI à Paris ou à Gif-sur-Yvette, avec un télétravail jusqu'à deux jours par semaine dans l'une des offres et occasionnel dans une autre.",
+        "Actions de la société (BSPCE) mentionnées dans une des offres consultées.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A PhD scientist in industry scientifically leads a line of research: choosing the assays, deciding what moves on and what stops, and reporting to the scientific lead. The doctorate is the degree most drug discovery ads ask for, but they also ask for years of practice in a company.",
+    "week": [
+      "Design and evolve the assay cascade that ranks candidate molecules.",
+      "Interpret complex datasets to decide whether to move to the next step or stop.",
+      "Advise the chemistry, modelling and platform teams on the biological risk of a programme.",
+      "Manage external providers and define with them the experiments to run.",
+      "Present progress to the scientific lead and the project teams."
+    ],
+    "skills": [
+      {
+        "text": "Experimental thinking and design of an assay cascade",
+        "phd": true
+      },
+      {
+        "text": "Critical interpretation of complex biological data",
+        "phd": true
+      },
+      {
+        "text": "Hands-on lab practice in your field, for example oncology or immuno-oncology",
+        "phd": true
+      },
+      {
+        "text": "Management of external providers",
+        "phd": false
+      },
+      {
+        "text": "Data-driven decisions, with explicit go/no go criteria for continuing or stopping",
+        "phd": false
+      },
+      {
+        "text": "Collaboration with chemistry and modelling teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a CIFRE PhD or a first experience in industry, because the ads consulted ask for from two years to more than ten years of drug discovery depending on the post.",
+      "Through a scientist or associate scientist post in a biotech, before aiming at a \"Principal\" or \"Lead\" post.",
+      "By showing, in your application, a programme you moved from a first result to a validated molecule."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for a PhD research scientist in industry. The ads consulted do not state a salary."
+    },
+    "employers": [
+      "Drug discovery biotechs, for example Aqemia or Generare Bioscience.",
+      "Pharmaceutical groups with research centres in France, for example Servier at Gif-sur-Yvette.",
+      "Start-ups spun out of public labs.",
+      "Contract research organisations."
+    ],
+    "edge": [
+      "A specific programme you carried from idea to result, with your exact role.",
+      "Practice with the assay cascade and with the choice between a target-based and a phenotypic approach.",
+      "The habit of deciding with incomplete data, and of saying what would stop the project."
+    ],
+    "pitfalls": [
+      "Aiming straight away at a \"Principal Biologist\" post that asks for years of industry.",
+      "Writing a CV of publications instead of a CV of results and decisions.",
+      "Neglecting English: it is required, spoken and written, in these ads."
+    ],
+    "notForYou": [
+      "You want to keep the freedom to choose your topics without a stop criterion.",
+      "Working in a small team that changes priorities unsettles you."
+    ],
+    "thisWeek": "Write in five lines the programme of your PhD as an industrial project: target, main assay, success criterion, decision your results made possible.",
+    "jobAd": {
+      "title": "Senior Scientist in discovery biology, oncology and immuno-oncology",
+      "employer": "Drug discovery biotech in Paris with twenty to eighty employees; one ad comes from a pharmaceutical group in Essonne",
+      "context": "The discovery sciences team, about twenty people in one of the biotechs, is building its biological evaluation capacity for innovative molecules, first in oncology and immuno-oncology. The role works closely with scientific management and the chemistry leads.",
+      "missions": [
+        "Design, set up and maintain the assay cascade, from primary to mechanistic assays.",
+        "Identify, validate and select new biological targets that address a clear medical need.",
+        "Lead the elucidation of the mechanism of action and the search for the target, and interpret complex data.",
+        "Carry programmes from hit confirmation to the validation of a lead molecule.",
+        "Manage contract research providers and define experimental strategies.",
+        "Chair the cross-functional project team, propose go/no go decisions and recruit or mentor biologists."
+      ],
+      "profile": [
+        "A PhD in biology, pharmacology, immunology or a related field.",
+        "Experience in early drug discovery, from more than two years to more than ten years depending on the ads.",
+        "Lab practice in oncology or immuno-oncology, with at least one small-molecule programme taken from hit to candidate.",
+        "Team spirit and data-driven decisions, in a multidisciplinary setting.",
+        "Fluent English; French is a plus."
+      ],
+      "conditions": [
+        "Permanent contract in Paris or Gif-sur-Yvette, with remote work up to two days a week in one ad and occasional in another.",
+        "Company equity (BSPCE) mentioned in one of the ads consulted.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

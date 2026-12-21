@@ -1,0 +1,260 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "clinical-project-manager",
+  "slug": "responsable-operationnel-etudes-cliniques",
+  "updated": "2026-12-21",
+  "titles": [
+    "Clinical Operations Manager",
+    "Clinical Trial Manager",
+    "Chef de projet clinique",
+    "Chef de projet recherche clinique",
+    "Clinical Project Manager"
+  ],
+  "search": "chef de projet clinique",
+  "research": false,
+  "related": [
+    "clinical-research-coordinator",
+    "clinical-development-manager",
+    "r-d-project-manager"
+  ],
+  "sources": [
+    {
+      "name": "Michael Page, grille de salaires 2027, Chef de projet études cliniques",
+      "year": 2027,
+      "url": "https://www.michaelpage.fr/grilles-de-salaires/life-sciences/recherche-d%C3%A9veloppement-clinique-chef-de-projet-%C3%A9tudes-cliniques"
+    },
+    {
+      "name": "Michael Page, fiche métier Chef de projet clinique",
+      "year": 2026,
+      "url": "https://www.michaelpage.fr/advice/fiches-m%C3%A9tiers/les-m%C3%A9tiers-de-la-sant%C3%A9-et-science-de-la-vie/fiche-m%C3%A9tier-chef-de-projet-clinique"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Clinical Trial Manager (CDD de douze mois), société de suivi médical à distance, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/resilience/jobs/clinical-operations-manager_paris_RC_yDPbbK6",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Head of Clinical Operations, société de suivi médical à distance, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/resilience/jobs/head-of-clinical-operations_paris",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Chef de projet clinique international, medtech de biomarqueurs numériques, Welcome to the Jungle (offre clôturée, publiée il y a plus de trois ans)",
+      "url": "https://www.welcometothejungle.com/fr/companies/adscientiam/jobs/chef-de-projet-clinique-h-f_paris_AS_GG11YMz",
+      "consulted": "2026-12-21"
+    },
+    {
+      "name": "Offre Clinical Trial Manager, biotech anti-infectieuse, Pharma Recrutement (offre clôturée)",
+      "url": "https://www.pharma-recrutement.fr/annonce/pr-0279/",
+      "consulted": "2026-12-21"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable opérationnel des études cliniques fait aboutir les essais : il tient les plannings, les budgets, les prestataires et les équipes de terrain, pour que chaque étude soit menée dans les délais et selon les règles. C'est un poste de gestion et de coordination, qui demande plusieurs années de recherche clinique, et non un premier poste.",
+    "week": [
+      "Suivre dans un tableau de bord les inclusions, les délais, le budget et les risques de plusieurs études, et alerter la direction en cas de dérive.",
+      "Sélectionner les centres et les prestataires (CRO, laboratoire central, logistique des produits), puis négocier les conventions et les budgets.",
+      "Encadrer les attachés de recherche clinique (ARC) et les chefs de projet juniors, ou coordonner leur travail.",
+      "Tenir à jour le dossier maître de l'étude (eTMF) et préparer les audits et les inspections au regard des bonnes pratiques cliniques.",
+      "Faire le point avec le promoteur, le responsable médical et les équipes de gestion des données et d'affaires réglementaires."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension scientifique d'un protocole et de ses risques",
+        "phd": true
+      },
+      {
+        "text": "Lecture critique de données et de rapports",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel, au quotidien",
+        "phd": true
+      },
+      {
+        "text": "Planification, gestion de budget et suivi de jalons",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques cliniques et réglementation des essais en France et en Europe",
+        "phd": false
+      },
+      {
+        "text": "Négociation de contrats avec des centres et des prestataires",
+        "phd": false
+      },
+      {
+        "text": "Encadrement et coordination d'équipes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Ce n'est pas un poste d'entrée : les offres demandent au moins deux ans de recherche clinique pour gérer des études, et jusqu'à huit ans, dont trois en encadrement, pour diriger une équipe.",
+      "Le chemin habituel passe par un poste d'ARC, de gestionnaire de centre ou de chef de projet junior, puis par la gestion d'un portefeuille d'études.",
+      "Diplôme : master en sciences de la vie, en pharmacie, en recherche clinique ou en ingénierie biomédicale, selon les offres consultées."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chef de projet études cliniques en Île-de-France : de 45 000 à 80 000 € brut annuel fixe, moyenne de 60 500 € (Michael Page, grille de salaires 2027).",
+          "source": 0
+        },
+        {
+          "text": "Chef de projet clinique : moyenne de 41 800 € brut annuel (Michael Page, fiche métier non datée).",
+          "source": 1
+        }
+      ],
+      "note": "La grille concerne la région parisienne et le salaire fixe, hors variable ; les salaires sont plus bas dans plusieurs régions selon la même page. Les deux sources d'un même cabinet donnent des niveaux très différents : prenez ces chiffres comme un ordre de grandeur."
+    },
+    "employers": [
+      "Laboratoires pharmaceutiques et biotechs qui sponsorisent des études.",
+      "Sociétés de recherche sous contrat (CRO), qui conduisent des études pour le compte de promoteurs.",
+      "Medtechs et sociétés de santé numérique qui mènent leurs propres études, parfois avec une petite équipe."
+    ],
+    "edge": [
+      "Votre expertise scientifique vous donne du poids face aux médecins investigateurs et aux promoteurs.",
+      "Avoir mené un projet de thèse sur plusieurs années, avec des partenaires et un budget, est un point d'appui crédible.",
+      "Savoir lire un protocole et ses critères d'inclusion pour repérer ce qui fera échouer le recrutement avant le démarrage."
+    ],
+    "pitfalls": [
+      "Viser ce poste en sortie de thèse : les offres demandent plusieurs années de recherche clinique.",
+      "Sous-estimer les budgets, les contrats et les prestataires, qui occupent une grande part du poste.",
+      "Se fier à l'intitulé : « chef de projet clinique » recouvre des niveaux très différents, lisez les missions et les années demandées."
+    ],
+    "notForYou": [
+      "Relancer des centres, valider des avenants de budget et arbitrer des retards vous décourage plus qu'il ne vous motive.",
+      "Vous voulez garder la main sur l'analyse des données de l'étude plutôt que la confier aux équipes de biostatistique."
+    ],
+    "thisWeek": "Choisissez une offre de Clinical Trial Manager sur Welcome to the Jungle et dressez deux colonnes : ce que vous avez déjà fait (planning, budget, encadrement d'étudiants) et ce qui vous manque. Cette liste vous dit si votre prochaine étape est un poste d'ARC ou de coordination.",
+    "jobAd": {
+      "title": "Responsable opérationnel des études cliniques (Clinical Operations Manager)",
+      "employer": "Medtech ou biotech de taille moyenne, avec une équipe de recherche clinique en croissance",
+      "context": "L'entreprise mène à la fois des études qu'elle sponsorise et des études initiées par des médecins. Le poste est rattaché à la direction des opérations cliniques.",
+      "missions": [
+        "Piloter au quotidien les études sponsorisées et les études à initiative d'investigateur : planning, jalons et risques.",
+        "Sélectionner, mettre en place, suivre et clôturer les centres.",
+        "Négocier les conventions et les budgets avec les centres et les prestataires.",
+        "Superviser les sociétés de recherche sous contrat : monitoring, suivi des prestataires et qualité.",
+        "Tenir le dossier maître de l'étude (eTMF), les tableaux de suivi et les procédures, et préparer les audits et les actions correctives.",
+        "Garantir le respect des bonnes pratiques cliniques et de la réglementation applicable aux essais."
+      ],
+      "profile": [
+        "Un master en sciences de la vie, en pharmacie, en recherche clinique ou en ingénierie biomédicale.",
+        "De deux à quatre ans en recherche clinique (ARC, gestionnaire de centre ou chef de projet junior), selon l'offre.",
+        "Maîtrise des bonnes pratiques cliniques et connaissance de la réglementation européenne et française.",
+        "Français et anglais courants : l'anglais est exigé dans les offres consultées.",
+        "Pour un poste d'encadrement, huit ans d'expérience dont trois en management d'équipe."
+      ],
+      "conditions": [
+        "CDI dans la plupart des offres consultées, avec un CDD de douze mois dans l'une d'elles.",
+        "Télétravail total ou partiel selon les offres.",
+        "Salaire non communiqué dans les offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A clinical operations manager makes trials happen: they keep the schedules, budgets, providers and field teams on track, so that each study is run on time and by the rules. It is a management and coordination post that takes several years of clinical research, not a first job.",
+    "week": [
+      "Track enrolment, deadlines, budget and risks of several studies in a dashboard, and alert management when things slip.",
+      "Select sites and providers (CRO, central laboratory, product logistics), then negotiate agreements and budgets.",
+      "Manage the clinical research associates (CRAs) and junior project managers, or coordinate their work.",
+      "Keep the trial master file (eTMF) up to date and prepare audits and inspections against good clinical practice.",
+      "Review progress with the sponsor, the medical lead and the data management and regulatory affairs teams."
+    ],
+    "skills": [
+      {
+        "text": "Scientific understanding of a protocol and its risks",
+        "phd": true
+      },
+      {
+        "text": "Critical reading of data and reports",
+        "phd": true
+      },
+      {
+        "text": "Professional English, every day",
+        "phd": true
+      },
+      {
+        "text": "Planning, budget management and milestone tracking",
+        "phd": false
+      },
+      {
+        "text": "Good clinical practice and trial regulations in France and Europe",
+        "phd": false
+      },
+      {
+        "text": "Negotiating contracts with sites and providers",
+        "phd": false
+      },
+      {
+        "text": "Managing and coordinating teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "It is not an entry-level post: ads ask for at least two years of clinical research to manage studies, and up to eight years, three of them in management, to lead a team.",
+      "The usual path goes through a CRA, site manager or junior project manager post, then managing a portfolio of studies.",
+      "Degree: a master's in life sciences, pharmacy, clinical research or biomedical engineering, depending on the ads consulted."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Clinical studies project manager in the Paris region: €45,000 to €80,000 gross per year, fixed, average €60,500 (Michael Page, 2027 salary grid).",
+          "source": 0
+        },
+        {
+          "text": "Clinical project manager: average of €41,800 gross per year (Michael Page, undated career sheet).",
+          "source": 1
+        }
+      ],
+      "note": "The grid covers the Paris region and fixed pay, excluding variable pay; salaries are lower in several regions according to the same page. The two sources from the same firm give very different levels: take these figures as an order of magnitude."
+    },
+    "employers": [
+      "Pharmaceutical companies and biotechs that sponsor studies.",
+      "Contract research organisations (CROs), which run studies on behalf of sponsors.",
+      "Medtechs and digital health companies that run their own studies, sometimes with a small team."
+    ],
+    "edge": [
+      "Your scientific expertise gives you weight with investigator physicians and sponsors.",
+      "Having run a multi-year PhD project, with partners and a budget, is a credible foothold.",
+      "Knowing how to read a protocol and its inclusion criteria, to spot what will make recruitment fail before the start."
+    ],
+    "pitfalls": [
+      "Aiming for this post straight out of the PhD: ads ask for several years of clinical research.",
+      "Underestimating budgets, contracts and providers, which take up a large part of the job.",
+      "Relying on the title: \"clinical project manager\" covers very different levels, so read the missions and the years asked."
+    ],
+    "notForYou": [
+      "Chasing sites, approving budget amendments and arbitrating delays discourages you more than it motivates you.",
+      "You want to keep your hands on the analysis of the study data rather than leave it to the biostatistics team."
+    ],
+    "thisWeek": "Pick a Clinical Trial Manager ad and draw two columns: what you have already done (schedule, budget, supervising students) and what you lack. This list tells you whether your next step is a CRA or a coordination post.",
+    "jobAd": {
+      "title": "Clinical Operations Manager",
+      "employer": "Mid-sized medtech or biotech, with a growing clinical research team",
+      "context": "The company runs both studies it sponsors and studies started by physicians. The post reports to the head of clinical operations.",
+      "missions": [
+        "Steer sponsored and investigator-initiated studies day to day: schedule, milestones and risks.",
+        "Select, set up, follow and close sites.",
+        "Negotiate agreements and budgets with sites and providers.",
+        "Oversee contract research organisations: monitoring, provider follow-up and quality.",
+        "Keep the trial master file (eTMF), the trackers and the procedures, and prepare audits and corrective actions.",
+        "Ensure compliance with good clinical practice and the regulations governing trials."
+      ],
+      "profile": [
+        "A master's in life sciences, pharmacy, clinical research or biomedical engineering.",
+        "Two to four years in clinical research (CRA, site manager or junior project manager), depending on the ad.",
+        "Command of good clinical practice and knowledge of European and French regulations.",
+        "Fluent French and English: English is required in the ads consulted.",
+        "For a management post, eight years of experience, three of them managing a team."
+      ],
+      "conditions": [
+        "Permanent contract in most ads consulted, with a twelve-month fixed-term contract in one of them.",
+        "Full or partial remote work depending on the ad.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}
