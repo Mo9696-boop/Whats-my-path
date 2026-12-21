@@ -6,9 +6,10 @@ export interface Env {
   AI_PROVIDER: string;
   AI_MODEL: string;
   AI_ENABLED: string;
-  AI_FALLBACK_PROVIDER: string; // optional backup AI: 'workers-ai' (no key) or 'mistral'
+  AI_FALLBACK_PROVIDER: string; // optional backup AI: 'groq', 'workers-ai' (no key) or 'mistral'
   AI_FALLBACK_API_KEY: string;
   AI_FALLBACK_MODEL: string;
+  AI_LAST_RESORT_MODEL?: string; // optional Workers AI model tried after the backup
   RATE_LIMIT_SALT: string;
   DEV: string; // 'true' only in local development (.dev.vars); enables the fake AI provider
 }
@@ -22,6 +23,7 @@ const OPTIONAL = [
   'AI_FALLBACK_PROVIDER',
   'AI_FALLBACK_API_KEY',
   'AI_FALLBACK_MODEL',
+  'AI_LAST_RESORT_MODEL',
   'DEV',
 ] as const;
 

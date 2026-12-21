@@ -40,14 +40,33 @@ const envelopeSchema = z.object({
 
 const FINISH_REASONS = new Set(['length', 'model_length', 'error', 'tool_calls']);
 
-// Error messages are fixed strings: never the API key, never the response body.
-const fail = (what: string): never => {
-  throw new Error(`mistral: ${what}`);
-};
+export const GROQ_TIMEOUT_MS = 15_000;
+const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 
 export function makeMistralProvider(apiKey: string, model: string, timeoutMs = MISTRAL_TIMEOUT_MS): AiProvider {
+  return makeChatCompletionsProvider('mistral', URL, apiKey, model, timeoutMs, {});
+}
+
+/** Groq (OpenAI-compatible). gpt-oss models reason; 'low' keeps the answer fast. */
+export function makeGroqProvider(apiKey: string, model: string, timeoutMs = GROQ_TIMEOUT_MS): AiProvider {
+  return makeChatCompletionsProvider('groq', GROQ_URL, apiKey, model, timeoutMs, model.includes('gpt-oss') ? { reasoning_effort: 'low' } : {});
+}
+
+/** Any OpenAI-style /chat/completions API with json_schema structured output. */
+function makeChatCompletionsProvider(
+  name: string,
+  url: string,
+  apiKey: string,
+  model: string,
+  timeoutMs: number,
+  extra: Record<string, unknown>,
+): AiProvider {
+  // Error messages are fixed strings: never the API key, never the response body.
+  const fail = (what: string): never => {
+    throw new Error(`${name}: ${what}`);
+  };
   return {
-    name: 'mistral',
+    name,
     model,
     async generate(input: AiInput) {
       const { system, user } = buildPrompt(input);
@@ -60,6 +79,7 @@ export function makeMistralProvider(apiKey: string, model: string, timeoutMs = M
         response_format: { type: 'json_schema', json_schema: { name: 'analysis', schema: MISTRAL_SCHEMA, strict: true } },
         temperature: 0.7,
         max_tokens: 4096,
+        ...extra,
       });
 
       const controller = new AbortController();
@@ -67,7 +87,7 @@ export function makeMistralProvider(apiKey: string, model: string, timeoutMs = M
       let status: number;
       let raw: string;
       try {
-        const res = await fetch(URL, {
+        const res = await fetch(url, {
           method: 'POST',
           headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
           body,

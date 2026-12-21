@@ -71,7 +71,8 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;b
 <li><strong>Supabase</strong> (base de données, serveurs dans l'Union européenne) : stocke les données ci-dessus.</li>
 <li><strong>Cloudflare</strong> : héberge le site et le service qui le fait fonctionner. Les polices de caractères sont servies depuis ce site, sans appel à Google.</li>
 <li><strong>Google (Gemini)</strong> : seulement si l'analyse par IA est activée. Dans ce cas, votre profil, vos réponses, vos métiers les mieux classés et votre texte libre sont envoyés à Google pour rédiger l'analyse. Votre e-mail n'est jamais envoyé. <strong>Google peut utiliser ce texte pour améliorer ses produits.</strong> Évitez d'y mettre des noms ou des informations confidentielles. Sans IA, l'analyse est générée à partir de modèles de texte, sans rien envoyer à Google.</li>
-<li><strong>Cloudflare (Workers AI)</strong> : seulement en secours, si Google ne répond pas. Les mêmes informations sont alors traitées par un modèle ouvert hébergé par Cloudflare, qui héberge déjà le site, et jamais votre e-mail. Cloudflare n'utilise pas ces textes pour entraîner des modèles.</li>
+<li><strong>Groq (États-Unis)</strong> : seulement en secours, si Google ne répond pas. Les mêmes informations, jamais votre e-mail, sont alors traitées par un modèle ouvert hébergé par Groq. Groq indique ne pas utiliser ces textes pour entraîner des modèles, et j'ai activé l'option qui lui interdit de les conserver.</li>
+<li><strong>Cloudflare (Workers AI)</strong> : en dernier recours, si Google et Groq ne répondent pas. Les mêmes informations sont alors traitées par un modèle ouvert hébergé par Cloudflare, qui héberge déjà le site, et jamais votre e-mail. Cloudflare n'utilise pas ces textes pour entraîner des modèles.</li>
 </ul>
 
 <h2>Responsable et contact</h2>
@@ -117,7 +118,8 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;b
 <li><strong>Supabase</strong> (database, servers in the European Union): stores the data above.</li>
 <li><strong>Cloudflare</strong>: hosts the website and the service that runs it. Fonts are served from this site, with no request to Google.</li>
 <li><strong>Google (Gemini)</strong>: only if AI analysis is switched on. In that case your profile, answers, top-matched careers and free text are sent to Google to write the analysis. Your email is never sent. <strong>Google may use this text to improve its products.</strong> Leave out names and confidential details. Without AI, the analysis is built from text templates and nothing is sent to Google.</li>
-<li><strong>Cloudflare (Workers AI)</strong>: only as a backup, if Google does not answer. The same information is then processed by an open model hosted by Cloudflare, which already hosts the site, never your email. Cloudflare does not use this text to train models.</li>
+<li><strong>Groq (United States)</strong>: only as a backup, if Google does not answer. The same information, never your email, is then processed by an open model hosted by Groq. Groq states that it does not use this text to train models, and I have turned on the setting that forbids it from keeping it.</li>
+<li><strong>Cloudflare (Workers AI)</strong>: as a last resort, if neither Google nor Groq answers. The same information is then processed by an open model hosted by Cloudflare, which already hosts the site, never your email. Cloudflare does not use this text to train models.</li>
 </ul>
 
 <h2>Who is responsible, and contact</h2>

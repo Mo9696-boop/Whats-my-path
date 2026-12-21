@@ -337,3 +337,30 @@ describe('safeReason', () => {
     expect(safeReason(new Error('some body {"secret":1}'))).toBe('error');
   });
 });
+
+describe('Groq backup and Workers AI last resort', () => {
+  const okChat = (opening: string) =>
+    new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ ...sections, opening }) }, finish_reason: 'stop' }], usage: { prompt_tokens: 3, completion_tokens: 4 } }));
+  const base = { AI_ENABLED: 'true', AI_PROVIDER: 'gemini', AI_API_KEY: 'k', AI_MODEL: 'gemini-a', AI_FALLBACK_PROVIDER: 'groq', AI_FALLBACK_API_KEY: 'gk', AI_FALLBACK_MODEL: 'openai/gpt-oss-120b' };
+  it('uses Groq with json_schema and low reasoning when Gemini fails', async () => {
+    const f = vi.fn(async (url: string, _init?: RequestInit) => (url.includes('groq') ? okChat('from groq') : new Response('busy', { status: 503 })));
+    vi.stubGlobal('fetch', f);
+    const r = await makeAiProvider(base as Env)!.generate(input);
+    expect(r.sections.opening).toBe('from groq');
+    expect(r.model).toBe('openai/gpt-oss-120b');
+    const call = f.mock.calls.find(([u]) => String(u).includes('groq'))!;
+    const body = JSON.parse(call[1]!.body as string);
+    expect(body.response_format.type).toBe('json_schema');
+    expect(body.reasoning_effort).toBe('low');
+    expect(call[1]!.headers).toMatchObject({ authorization: 'Bearer gk' });
+    vi.unstubAllGlobals();
+  });
+  it('falls to Workers AI when Gemini and Groq both fail', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('down', { status: 503 })));
+    const binding = { run: vi.fn(async () => ({ response: { ...sections, opening: 'from cf' } })) };
+    const r = await makeAiProvider({ ...base, AI_LAST_RESORT_MODEL: '@cf/x' } as Env, binding)!.generate(input);
+    expect(r.sections.opening).toBe('from cf');
+    expect(binding.run).toHaveBeenCalledOnce();
+    vi.unstubAllGlobals();
+  });
+});

@@ -2,7 +2,7 @@ import type { AnalysisSections, Lang, ResultSnapshot } from '../../engine/types'
 import type { Env } from '../env';
 import { makeGeminiProvider } from './gemini';
 import { makeFakeProvider } from './fake';
-import { makeMistralProvider } from './mistral';
+import { makeGroqProvider, makeMistralProvider } from './mistral';
 import { makeWorkersAiProvider, type AiBinding } from './workers-ai';
 
 export interface AiInput {
@@ -32,12 +32,14 @@ function makeOne(provider: string, key: string, model: string, binding?: AiBindi
     return makeChainProvider(makeGeminiProvider(key, first, GEMINI_FIRST_TIMEOUT_MS), makeGeminiProvider(key, second, GEMINI_SECOND_TIMEOUT_MS), '[ai.gemini] first model failed, trying the second:');
   }
   if (provider === 'mistral') return makeMistralProvider(key, model);
+  if (provider === 'groq') return makeGroqProvider(key, model);
   return null;
 }
 
-// With two Gemini models: 35 s + 25 s, then Workers AI 25 s, stays under the 90 s client wait.
-const GEMINI_FIRST_TIMEOUT_MS = 35_000;
-const GEMINI_SECOND_TIMEOUT_MS = 25_000;
+// Gemini 30 s + Gemini Lite 20 s + Groq 15 s + Workers AI 20 s stays under the 90 s client wait.
+const GEMINI_FIRST_TIMEOUT_MS = 30_000;
+const GEMINI_SECOND_TIMEOUT_MS = 20_000;
+const LAST_RESORT_TIMEOUT_MS = 20_000;
 
 /** Fixed-string provider errors ("workers-ai: timeout") are safe to log; anything else is logged as 'error'. */
 export function safeReason(e: unknown): string {
@@ -73,7 +75,12 @@ export function makeAiProvider(env: Env, binding?: AiBinding): AiProvider | null
   if (env.AI_ENABLED === 'true' && env.AI_PROVIDER === 'fake' && env.DEV === 'true') return makeFakeProvider();
   if (env.AI_ENABLED !== 'true') return null;
   const primary = makeOne(env.AI_PROVIDER, env.AI_API_KEY, env.AI_MODEL, binding);
-  const backup = makeOne(env.AI_FALLBACK_PROVIDER, env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL, binding);
+  let backup = makeOne(env.AI_FALLBACK_PROVIDER, env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL, binding);
+  // Optional third step: Cloudflare Workers AI (no key, no external account) after the backup.
+  if (env.AI_LAST_RESORT_MODEL && binding && env.AI_FALLBACK_PROVIDER !== 'workers-ai') {
+    const last = makeWorkersAiProvider(binding, env.AI_LAST_RESORT_MODEL, LAST_RESORT_TIMEOUT_MS);
+    backup = backup ? makeChainProvider(backup, last, '[ai.backup] failed, using last resort:') : last;
+  }
   if (primary && backup) return makeChainProvider(primary, backup);
   return primary ?? backup;
 }
