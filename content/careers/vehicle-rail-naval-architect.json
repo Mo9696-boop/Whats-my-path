@@ -1,0 +1,233 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "vehicle-rail-naval-architect",
+  "slug": "architecte-naval-materiel-roulant",
+  "updated": "2026-12-22",
+  "titles": [
+    "Architecte naval",
+    "Architecte naval hydrodynamique",
+    "Architecte naval chef de projet",
+    "Ingénieur matériel roulant",
+    "Naval architect"
+  ],
+  "search": "architecte naval",
+  "research": false,
+  "related": [
+    "fluid-dynamics-engineer",
+    "structural-analysis-engineer",
+    "aerospace-propulsion-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Architecte Naval, cabinet Human Talent, Apec (publiée le 18/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180017159W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre ARCHITECTE NAVAL, Ouest-France Emploi pour un industriel, Apec (publiée le 16/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180000736W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Architecte Naval Hydrodynamique, Innova Solutions, Apec (publiée le 18/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022908W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Matériel Roulant, Ikos Consulting, Apec (publiée le 23/11/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179860199W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'architecte naval, ou l'ingénieur matériel roulant dans le ferroviaire, définit l'architecture d'ensemble d'un navire ou d'un train en équilibrant performances, coût, sécurité et réglementation. Les quatre offres lues sont inégales : trois portent sur le naval (un cabinet d'architecture navale, un fabricant de bateaux militaires, une société de conseil maritime) et une seule sur le matériel roulant ferroviaire, en assistance à maîtrise d'ouvrage. Aucune ne vient d'un grand chantier naval ni d'un constructeur ferroviaire, et aucune ne concerne le véhicule automobile. Dans le naval, deux postes affichent cinq ans d'expérience, avec un poste d'hydrodynamique affiché à partir d'un an.",
+    "week": [
+      "Concevoir et faire évoluer des solutions techniques pour la construction, la transformation ou la réparation d'un navire.",
+      "Piloter des études de faisabilité et coordonner bureaux d'études, chantier et clients.",
+      "Suivre l'optimisation d'une carène : simulations CFD, essais sur modèles réduits, méthode d'extrapolation, calcul de consommation.",
+      "Établir les plans d'exécution pour les ateliers et la sous-traitance et préparer les devis.",
+      "Pour le ferroviaire : spécifier le matériel roulant, suivre l'industriel jusqu'à la mise en service commerciale et l'intégrer au système de transport."
+    ],
+    "skills": [
+      {
+        "text": "Mécanique des fluides appliquée à la carène : résistance, propulsion, tenue à la mer",
+        "phd": true
+      },
+      {
+        "text": "Simulation numérique CFD et lecture d'essais sur modèles",
+        "phd": true
+      },
+      {
+        "text": "Modélisation en deux et trois dimensions, visuels pour les équipes commerciales",
+        "phd": false
+      },
+      {
+        "text": "Structure, propulsion, stabilité et systèmes embarqués du navire",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet : planification, budget, reporting, délais",
+        "phd": false
+      },
+      {
+        "text": "Conformité aux normes techniques et réglementaires du secteur, démarche qualité, sécurité et environnement",
+        "phd": false
+      },
+      {
+        "text": "Pour le ferroviaire : cycle de vie d'un projet de matériel roulant, de l'avant-projet à la mise en service",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Cabinet d'architecture et d'ingénierie navale : l'offre de Human Talent, pour un client de Vélizy-Villacoublay, demande un diplôme d'ingénieur en construction navale, génie maritime ou architecture navale (ou équivalent) et cinq ans minimum en ingénierie navale, conception ou gestion de projets maritimes, alors que l'en-tête affiche « tous niveaux ».",
+      "Industriel du naval militaire : l'offre pour un fabricant français de bateaux pneumatiques, pliables et semi-rigides à usage militaire demande une formation technique supérieure (architecte naval ou ingénieur de projets mécanique) et une première expérience réussie dans le naval, avec cinq ans minimum affichés à l'en-tête.",
+      "Hydrodynamique : l'offre marseillaise d'Innova Solutions, ESN spécialisée dans le maritime, pour le département de recherche et développement d'un client, demande un master of science en ingénierie maritime (ENSTA, Centrale, Mines, ENSAM cités) avec une expérience en architecture navale ; l'en-tête affiche un an.",
+      "Ferroviaire : l'offre d'IKOS Consulting, société d'ingénierie ferroviaire, demande une formation d'ingénieur et au moins trois ans en développement ou en maintenance de matériel roulant, alors que l'en-tête affiche deux ans."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable de salaire propre à l'architecte naval ou à l'ingénieur matériel roulant en France. Les fourchettes de deux offres lues figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Cabinets d'architecture et d'ingénierie navale (navires de commerce, de passagers, yachts, navires complexes, plaisance), qui passent par des cabinets de recrutement comme Human Talent.",
+      "Industriels du naval militaire, par exemple un fabricant français de bateaux pneumatiques et semi-rigides à usage militaire, dont le poste est aux Sables-d'Olonne.",
+      "Sociétés de conseil spécialisées dans le maritime, comme Innova Solutions, qui placent des architectes navals en recherche et développement chez leurs clients.",
+      "Sociétés d'ingénierie ferroviaire comme IKOS Consulting, en assistance à maîtrise d'ouvrage ou en maîtrise d'œuvre pour le remplacement de matériel roulant."
+    ],
+    "edge": [
+      "Une thèse en hydrodynamique ou en mécanique des fluides numérique : le poste d'hydrodynamique demande de suivre des simulations CFD et des essais sur modèles et de choisir la méthode d'extrapolation.",
+      "Une expérience de conduite de projet : l'offre du cabinet en fait le cœur du poste et celle d'Innova Solutions l'apprécie.",
+      "Une double compétence mécanique et naval : l'offre vendéenne accepte un ingénieur de projets mécanique ayant une première expérience dans le naval."
+    ],
+    "pitfalls": [
+      "Viser un premier poste d'architecte naval : les offres lues affichent cinq ans pour deux d'entre elles, et les postes plus ouverts sont l'hydrodynamique (un an à l'en-tête) et le matériel roulant (deux ans à l'en-tête, trois dans le texte).",
+      "Croire que le métier est de la recherche en hydrodynamique : il s'agit de projets, de devis, de plans d'exécution et de conformité réglementaire."
+    ],
+    "notForYou": [
+      "Vous voulez rester à l'optimisation théorique de carène sans suivre un projet jusqu'au chantier.",
+      "Vous ne voulez pas gérer clients, devis et planning en plus de la technique."
+    ],
+    "thisWeek": "Lisez l'offre d'hydrodynamique de la fiche de poste type, puis cherchez la méthode d'extrapolation d'essais sur modèles vers le navire réel et expliquez-la en cinq lignes.",
+    "jobAd": {
+      "title": "Architecte naval (chef de projet, hydrodynamique) ou ingénieur matériel roulant",
+      "employer": "Cabinet d'ingénierie navale, industriel du naval, société de conseil maritime ou ferroviaire",
+      "context": "Un cabinet ou un industriel cherche une personne pour concevoir et piloter des projets de navires, ou pour suivre l'hydrodynamique d'une série de navires neufs. Une offre ferroviaire décrit un poste comparable pour le matériel roulant. Les offres lues ont été publiées entre la fin novembre et la deuxième quinzaine de décembre.",
+      "missions": [
+        "Concevoir et développer des solutions pour la construction, la transformation ou la réparation de navires, et superviser les études de faisabilité.",
+        "Réaliser les prototypes, les essais et les validations techniques, garantir la conformité aux normes et établir les plans d'exécution pour les ateliers et la sous-traitance.",
+        "Suivre l'optimisation de carène : simulations CFD, essais sur modèles, méthode d'extrapolation, calcul de consommation.",
+        "Gérer le projet : planification, budget, reporting, devis, clients et chantier.",
+        "Pour le ferroviaire : spécifier, concevoir et piloter le développement du matériel roulant jusqu'à la mise en service commerciale, en le reliant aux autres systèmes.",
+        "Faire une veille technologique et normative."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en construction navale, génie maritime, architecture navale ou équivalent ; master of science en ingénierie maritime pour l'hydrodynamique ; formation d'ingénieur pour le matériel roulant.",
+        "Expérience : cinq ans minimum pour le cabinet et pour l'industriel (en-tête), un an affiché pour l'hydrodynamique, trois ans dans le texte pour le matériel roulant.",
+        "Compétences en structure, propulsion, stabilité ou systèmes embarqués.",
+        "Capacité à piloter plusieurs projets en parallèle et à dialoguer avec chantier, clients et bureaux d'études.",
+        "Anglais professionnel apprécié ou exigé selon l'offre."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres : Vélizy-Villacoublay, Les Sables-d'Olonne, Marseille pour l'hydrodynamique et pour le ferroviaire, avec télétravail partiel pour la première.",
+        "Salaire annoncé de 40 000 à 50 000 € brut annuels pour l'offre du cabinet d'ingénierie navale (offre Architecte Naval, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 50 000 à 55 000 € brut annuels pour l'offre de l'industriel du naval militaire (offre ARCHITECTE NAVAL, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The naval architect, or the rolling stock engineer in rail, defines the overall architecture of a ship or a train, balancing performance, cost, safety and regulation. The four ads read are uneven: three are about naval work (a naval architecture firm, a military boat maker, a maritime consultancy) and only one about rail rolling stock, in project-owner assistance. None comes from a major shipyard or a rail manufacturer, and none concerns the road vehicle. In naval work, two posts show five years of experience, with a hydrodynamics post shown from one year.",
+    "week": [
+      "Design and evolve technical solutions for building, converting or repairing a ship.",
+      "Lead feasibility studies and coordinate design offices, shipyard and clients.",
+      "Follow hull optimisation: CFD simulations, model tests, extrapolation method, fuel consumption calculation.",
+      "Produce execution drawings for workshops and subcontracting and prepare quotes.",
+      "For rail: specify rolling stock, follow the manufacturer up to commercial service and integrate it into the transport system."
+    ],
+    "skills": [
+      {
+        "text": "Fluid mechanics applied to the hull: resistance, propulsion, seakeeping",
+        "phd": true
+      },
+      {
+        "text": "CFD numerical simulation and reading model test results",
+        "phd": true
+      },
+      {
+        "text": "Two- and three-dimensional modelling, visuals for sales teams",
+        "phd": false
+      },
+      {
+        "text": "Structure, propulsion, stability and onboard systems of the ship",
+        "phd": false
+      },
+      {
+        "text": "Project management: planning, budget, reporting, deadlines",
+        "phd": false
+      },
+      {
+        "text": "Compliance with the sector's technical and regulatory standards, quality, safety and environment approach",
+        "phd": false
+      },
+      {
+        "text": "For rail: lifecycle of a rolling stock project, from preliminary design to commissioning",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Naval architecture and engineering firm: the Human Talent ad, for a client in Vélizy-Villacoublay, asks for an engineering degree in naval construction, maritime engineering or naval architecture (or equivalent) and a minimum of five years in naval engineering, design or maritime project management, while the header shows \"all levels\".",
+      "Military naval manufacturer: the ad for a French maker of inflatable, foldable and semi-rigid boats for military use asks for higher technical education (naval architect or mechanical project engineer) and a first successful experience in naval work, with five years minimum shown in the header.",
+      "Hydrodynamics: the Marseille ad from Innova Solutions, an IT services firm specialised in maritime work, for a client's research and development department, asks for a master of science in maritime engineering (ENSTA, Centrale, Mines, ENSAM cited) with naval architecture experience; the header shows one year.",
+      "Rail: the IKOS Consulting ad, a rail engineering firm, asks for an engineering degree and at least three years in rolling stock development or maintenance, while the header shows two years."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for a salary specific to the naval architect or rolling stock engineer in France. The ranges of two of the ads read are in the typical job ad."
+    },
+    "employers": [
+      "Naval architecture and engineering firms (merchant ships, passenger ships, yachts, complex vessels, pleasure craft), which go through recruitment firms such as Human Talent.",
+      "Military naval manufacturers, for example a French maker of inflatable and semi-rigid boats for military use, whose post is in Les Sables-d'Olonne.",
+      "Consulting firms specialised in maritime work, such as Innova Solutions, which place naval architects in research and development at their clients.",
+      "Rail engineering firms such as IKOS Consulting, in project-owner assistance or project management for replacing rolling stock."
+    ],
+    "edge": [
+      "A thesis in hydrodynamics or computational fluid mechanics: the hydrodynamics post asks to follow CFD simulations and model tests and to choose the extrapolation method.",
+      "Project management experience: the firm's ad makes it the core of the job and the Innova Solutions ad appreciates it.",
+      "A mechanical and naval dual skill: the Vendée ad accepts a mechanical project engineer with a first experience in naval work."
+    ],
+    "pitfalls": [
+      "Aiming at a first naval architect post: two of the ads read show five years, and the more open posts are hydrodynamics (one year in the header) and rolling stock (two years in the header, three in the text).",
+      "Believing the job is hydrodynamics research: it is about projects, quotes, execution drawings and regulatory compliance."
+    ],
+    "notForYou": [
+      "You want to stay with theoretical hull optimisation without following a project to the shipyard.",
+      "You do not want to handle clients, quotes and schedules on top of the technical work."
+    ],
+    "thisWeek": "Read the hydrodynamics ad in the typical job ad, then look up the method of extrapolating model tests to the real ship and explain it in five lines.",
+    "jobAd": {
+      "title": "Naval Architect (project lead, hydrodynamics) or Rolling Stock Engineer",
+      "employer": "Naval engineering firm, naval manufacturer, maritime or rail consulting company",
+      "context": "A firm or manufacturer looks for someone to design and lead ship projects, or to follow the hydrodynamics of a series of new ships. A rail ad describes a comparable post for rolling stock. The ads read were published between late November and the second half of December.",
+      "missions": [
+        "Design and develop solutions for building, converting or repairing ships, and supervise feasibility studies.",
+        "Carry out prototypes, tests and technical validations, ensure compliance with standards and produce execution drawings for workshops and subcontracting.",
+        "Follow hull optimisation: CFD simulations, model tests, extrapolation method, fuel consumption calculation.",
+        "Manage the project: planning, budget, reporting, quotes, clients and shipyard.",
+        "For rail: specify, design and lead the development of rolling stock up to commercial service, linking it with other systems.",
+        "Monitor technology and standards."
+      ],
+      "profile": [
+        "Engineering degree in naval construction, maritime engineering, naval architecture or equivalent; master of science in maritime engineering for hydrodynamics; engineering degree for rolling stock.",
+        "Experience: five years minimum for the firm and the manufacturer (header), one year shown for hydrodynamics, three years in the text for rolling stock.",
+        "Skills in structure, propulsion, stability or onboard systems.",
+        "Ability to run several projects in parallel and to deal with shipyard, clients and design offices.",
+        "Professional English appreciated or required depending on the ad."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads: Vélizy-Villacoublay, Les Sables-d'Olonne, Marseille for hydrodynamics and for rail, with partial remote work for the first.",
+        "Salary advertised at €40,000 to €50,000 gross per year for the naval engineering firm's ad (Architecte Naval ad, Apec, consulted December 2026).",
+        "Salary advertised at €50,000 to €55,000 gross per year for the military naval manufacturer's ad (ARCHITECTE NAVAL ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

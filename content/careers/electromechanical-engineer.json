@@ -1,0 +1,254 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "electromechanical-engineer",
+  "slug": "ingenieur-electromecanique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur électromécanique",
+    "Ingénieur mécatronique",
+    "Ingénieur conception électromécanique",
+    "Ingénieur équipements électromécaniques",
+    "Concepteur machine électrique",
+    "Electromechanical engineer"
+  ],
+  "search": "ingénieur électromécanique",
+  "research": false,
+  "related": [
+    "automation-controls-engineer",
+    "mechanical-design-engineer",
+    "robotics-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre INGÉNIEUR ÉLECTROMÉCANIQUE & CHAUFFAGE PAR INDUCTION F/H, Apec (cabinet de recrutement pour un fabricant d'équipements de chauffage par induction, publiée le 08/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179954394W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur-e Equipement actionnement électromécanique F/H, Apec (Safran Electronics & Defense, Massy, actualisée le 17/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179852338W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Équipements Électromécaniques Postes avions F/H, Apec (gestionnaire d'aéroports, Orly ou Paris-Charles de Gaulle, publiée le 15/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179993664W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Concepteur machine électrique - CATIA V6. PLM 3Dx- Viry-Châtillon F/H, Apec (société d'ingénierie et de conseil, publiée le 01/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179910516W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur électromécanique conçoit et met au point des équipements où la mécanique, l'électrotechnique et la thermique se mêlent : actionneurs d'hélicoptère, équipements d'induction de plusieurs mégawatts, équipements au sol des aéroports, moteurs électriques. Le titre recouvre des postes très différents, et les quatre annonces lues sur l'Apec en décembre demandent de trois à cinq ans d'expérience dans leur texte ; l'une d'elles cite le doctorat à égalité avec le diplôme d'ingénieur.",
+    "week": [
+      "Étudier le besoin d'un client ou d'un cahier des charges et dimensionner l'équipement en tenant compte des contraintes électriques, thermiques et mécaniques.",
+      "Modéliser les pièces et produire les plans, les nomenclatures et le dossier de définition.",
+      "Justifier les choix de conception par des calculs de dimensionnement et par éléments finis.",
+      "Préparer et suivre les essais, puis analyser les performances obtenues.",
+      "Suivre les fournisseurs et accompagner la fabrication, puis la mise en service chez le client."
+    ],
+    "skills": [
+      {
+        "text": "Dimensionnement d'un système aux contraintes électriques, thermiques et mécaniques couplées",
+        "phd": true
+      },
+      {
+        "text": "Conception assistée par ordinateur (CATIA) et cotation fonctionnelle",
+        "phd": false
+      },
+      {
+        "text": "Calcul par éléments finis et dimensionnement de transmissions (Kisssoft)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction du dossier de justification de la conception",
+        "phd": true
+      },
+      {
+        "text": "Spécification, essais et validation d'un produit mécatronique",
+        "phd": false
+      },
+      {
+        "text": "Suivi de fournisseurs, de planning et de coûts",
+        "phd": false
+      },
+      {
+        "text": "Simulation électromagnétique (ANSYS Maxwell, Altair Flux), citée par l'annonce d'induction",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "L'annonce de Safran Electronics & Defense à Massy, diffusée par Engagement Jeunes, pour des actionneurs électriques principalement d'hélicoptère, demande un bac plus cinq généraliste à dominante mécanique ou électrotechnique et au moins trois ans en actionnement électromécanique aéronautique ; l'en-tête de l'Apec affiche deux ans.",
+      "L'annonce du Groupe ADP, gestionnaire d'aéroports, porte sur les équipements de poste avions en maîtrise d'œuvre : elle demande un bac plus cinq ou un ingénieur avec trois ans d'expérience minimum dans les systèmes industriels, alors que l'en-tête affiche « tous niveaux ».",
+      "L'annonce du fabricant d'équipements d'induction, diffusée par l'agence d'emploi Supplay, demande un diplôme d'ingénieur ou un doctorat en génie électrique, en électrotechnique ou en électromagnétisme, avec cinq ans d'expérience minimum et un anglais impératif.",
+      "L'annonce d'ECM, société d'ingénierie, pour des moteurs électriques haute performance, accepte du bac plus deux au bac plus cinq et demande trois ans minimum en conception mécanique dans le texte, alors que l'en-tête affiche quatre ans."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie électrique et électronique » (elle regroupe notamment les ingénieurs mécatronique) : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Il n'existe pas de famille Apec propre à l'ingénieur électromécanique : celle-ci est la plus proche. Elle regroupe des cadres déjà en poste, tous âges confondus, et ce ne sont pas des salaires d'embauche. Les fourchettes des annonces lues figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Équipementiers aéronautiques, par exemple le centre d'ingénierie systèmes avioniques et actionnement de Safran Electronics & Defense à Massy.",
+      "Fabricants d'équipements industriels sur mesure, comme les équipements d'induction pour les sites sidérurgiques, recrutés par des agences d'emploi comme Supplay.",
+      "Gestionnaires d'aéroports, comme le Groupe ADP, pour les équipements de poste avions : passerelles, préconditionnement d'air, alimentation électrique des avions.",
+      "Sociétés d'ingénierie comme ECM, qui conçoivent des moteurs électriques et des systèmes électromécaniques pour leurs clients."
+    ],
+    "edge": [
+      "Une thèse en génie électrique, en électrotechnique ou en électromagnétisme : l'annonce d'induction cite le doctorat à égalité avec le diplôme d'ingénieur.",
+      "Maîtriser un couplage physique, par exemple électrique, thermique et mécanique, que beaucoup d'ingénieurs généralistes ne manipulent pas au même niveau.",
+      "Savoir rédiger un dossier de justification clair, demandé dans l'annonce d'actionnement aéronautique.",
+      "Connaître un logiciel de CAO industriel et un outil de dimensionnement (Kisssoft chez ECM), pour ne pas partir de zéro à l'embauche."
+    ],
+    "pitfalls": [
+      "Postuler à « ingénieur électromécanique » sans lire le contenu : une annonce porte sur des équipements d'induction, une sur des actionneurs d'hélicoptère, une sur la maîtrise d'œuvre d'équipements d'aéroport, une sur la conception CATIA de moteurs électriques.",
+      "Négliger l'anglais : impératif, à l'écrit comme à l'oral, dans l'annonce d'induction, et solide dans celle du gestionnaire d'aéroports."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur la physique du phénomène sans passer par les plans, les nomenclatures et le suivi de fabrication.",
+      "Vous préférez la programmation ou l'électronique pure à l'intégration d'un ensemble mécanique et électrique."
+    ],
+    "thisWeek": "Lisez trois annonces d'ingénieur électromécanique de l'Apec et notez pour chacune le domaine réel (aéronautique, énergie, industrie), le logiciel de CAO demandé et le nombre d'années d'expérience du texte, puis gardez celle qui colle à votre sujet de thèse.",
+    "jobAd": {
+      "title": "Ingénieur(e) électromécanique",
+      "employer": "Équipementier aéronautique, fabricant d'équipements industriels, gestionnaire d'aéroports ou société d'ingénierie",
+      "context": "L'entreprise développe ou fait évoluer un équipement qui associe mécanique, électrotechnique et parfois thermique, et cherche une personne qui le conçoit, le justifie et le suit jusqu'à la mise en service.",
+      "missions": [
+        "Étudier les besoins et concevoir des équipements tenant compte des contraintes électriques, thermiques et mécaniques.",
+        "Dimensionner les composants, de l'inducteur à son alimentation électrique ou d'un actionneur à sa mécanique, et produire les dossiers techniques.",
+        "Réaliser les études amont et de faisabilité et répondre aux appels d'offres, avec devis et planning.",
+        "Rédiger le dossier de justification des choix de conception, appuyé sur des calculs de dimensionnement et par éléments finis.",
+        "Participer aux essais, vérifier le produit par rapport aux spécifications et ajuster la conception.",
+        "Suivre les fournisseurs, accompagner la fabrication et la mise en service chez le client.",
+        "Produire les modèles, plans de définition et nomenclatures pour des moteurs électriques et groupes motopropulseurs."
+      ],
+      "profile": [
+        "Bac plus cinq, ingénieur généraliste à dominante mécanique ou électrotechnique ; l'une des annonces accepte un doctorat en génie électrique ou en électromagnétisme, une autre un diplôme du bac plus deux au bac plus cinq.",
+        "Expérience demandée dans le texte : trois ans (Safran, ADP, ECM) à cinq ans (chauffage par induction), alors que les en-têtes affichent deux à quatre ans ou « tous niveaux ».",
+        "CATIA, cotation fonctionnelle, Kisssoft et gestion de configuration pour la conception de moteurs électriques ; ANSYS Maxwell ou Altair Flux pour l'induction ; AutoCAD et Aviplan pour les équipements d'aéroport.",
+        "Qualité de rédaction, d'analyse et de synthèse.",
+        "Anglais technique solide ; impératif pour l'induction ; permis B obligatoire dans l'annonce du gestionnaire d'aéroports."
+      ],
+      "conditions": [
+        "CDI dans les quatre annonces, à Massy, à Saint-Quentin-Fallavier, à Orly ou Paris-Charles de Gaulle et à Guyancourt.",
+        "Salaire annoncé de 40 à 45 k€ brut annuel sur treize mois (offre INGÉNIEUR ÉLECTROMÉCANIQUE & CHAUFFAGE PAR INDUCTION F/H, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 32 à 45 k€ brut annuel (offre Concepteur machine électrique - CATIA V6. PLM 3Dx- Viry-Châtillon F/H, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The electromechanical engineer designs and develops equipment in which mechanics, electrical engineering and thermal science mix: helicopter actuators, multi-megawatt induction equipment, airport ground equipment, electric motors. The title covers very different jobs, and the four ads read on Apec in December ask for three to five years of experience in their text; one of them names the doctorate on a par with the engineering degree.",
+    "week": [
+      "Study a customer's need or a specification and size the equipment while accounting for electrical, thermal and mechanical constraints.",
+      "Model the parts and produce the drawings, bills of materials and definition file.",
+      "Justify design choices with sizing calculations and finite-element analysis.",
+      "Prepare and follow the tests, then analyse the performance obtained.",
+      "Follow suppliers and support manufacturing, then commissioning at the customer's."
+    ],
+    "skills": [
+      {
+        "text": "Sizing a system under coupled electrical, thermal and mechanical constraints",
+        "phd": true
+      },
+      {
+        "text": "Computer-aided design (CATIA) and functional tolerancing",
+        "phd": false
+      },
+      {
+        "text": "Finite-element analysis and transmission sizing (Kisssoft)",
+        "phd": true
+      },
+      {
+        "text": "Writing the design justification file",
+        "phd": true
+      },
+      {
+        "text": "Specifying, testing and validating a mechatronic product",
+        "phd": false
+      },
+      {
+        "text": "Following suppliers, schedule and costs",
+        "phd": false
+      },
+      {
+        "text": "Electromagnetic simulation (ANSYS Maxwell, Altair Flux), cited by the induction ad",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The Safran Electronics & Defense ad in Massy, carried by Engagement Jeunes, for electric actuators mainly for helicopters, asks for a generalist master's level leaning towards mechanics or electrical engineering and at least three years in aerospace electromechanical actuation; the Apec header shows two years.",
+      "The Groupe ADP ad, an airport operator, covers aircraft stand equipment in project management: it asks for a master's level or an engineer with three years of experience minimum in industrial systems, while the header shows \"all levels\".",
+      "The induction equipment maker's ad, carried by the employment agency Supplay, asks for an engineering degree or a doctorate in electrical engineering, electrical technology or electromagnetism, with five years of experience minimum and mandatory English.",
+      "The ECM ad, an engineering company, for high-performance electric motors, accepts two to five years of higher education and asks for three years minimum in mechanical design in the text, while the header shows four years."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"electrical and electronic engineering jobs\" (it includes mechatronics engineers): median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "There is no Apec family specific to the electromechanical engineer: this one is the closest. It groups managers already in post, all ages together, and these are not starting salaries. The ranges of the ads read are in the typical job ad."
+    },
+    "employers": [
+      "Aerospace equipment makers, for example the avionics systems and actuation engineering centre of Safran Electronics & Defense in Massy.",
+      "Makers of made-to-measure industrial equipment, such as induction equipment for steel plants, recruited by employment agencies such as Supplay.",
+      "Airport operators, such as Groupe ADP, for aircraft stand equipment: boarding bridges, air pre-conditioning, electrical supply for aircraft.",
+      "Engineering firms such as ECM, which design electric motors and electromechanical systems for their clients."
+    ],
+    "edge": [
+      "A thesis in electrical engineering, electrical technology or electromagnetism: the induction ad names the doctorate on a par with the engineering degree.",
+      "Mastering a physical coupling, for example electrical, thermal and mechanical, that many generalist engineers do not handle at the same level.",
+      "Knowing how to write a clear justification file, asked for in the aerospace actuation ad.",
+      "Knowing an industrial CAD package and a sizing tool (Kisssoft at ECM), so as not to start from zero on hiring."
+    ],
+    "pitfalls": [
+      "Applying to \"electromechanical engineer\" without reading the content: one ad is about induction equipment, one about helicopter actuators, one about airport equipment project management, one about CATIA design of electric motors.",
+      "Neglecting English: mandatory, written and spoken, in the induction ad, and solid in the airport operator's."
+    ],
+    "notForYou": [
+      "You want to stay on the physics of the phenomenon without going through drawings, bills of materials and manufacturing follow-up.",
+      "You prefer programming or pure electronics to integrating a mechanical and electrical assembly."
+    ],
+    "thisWeek": "Read three electromechanical engineer ads on Apec and note for each the real field (aerospace, energy, industry), the CAD software asked for and the number of years of experience in the text, then keep the one that fits your thesis subject.",
+    "jobAd": {
+      "title": "Electromechanical engineer",
+      "employer": "Aerospace equipment maker, industrial equipment manufacturer, airport operator or engineering company",
+      "context": "The company develops or upgrades equipment that combines mechanics, electrical engineering and sometimes heat, and looks for someone who designs it, justifies it and follows it through to commissioning.",
+      "missions": [
+        "Study needs and design equipment that accounts for electrical, thermal and mechanical constraints.",
+        "Size the components, from the inductor to its electrical supply or from an actuator to its mechanics, and produce the technical files.",
+        "Carry out upstream and feasibility studies and answer calls for tender, with quotes and schedules.",
+        "Write the file justifying design choices, backed by sizing and finite-element calculations.",
+        "Take part in tests, check the product against specifications and adjust the design.",
+        "Follow suppliers, support manufacturing and commissioning at the customer's.",
+        "Produce the models, definition drawings and bills of materials for electric motors and powertrains."
+      ],
+      "profile": [
+        "Master's level, generalist engineer leaning towards mechanics or electrical engineering; one of the ads accepts a doctorate in electrical engineering or electromagnetism, another two to five years of higher education.",
+        "Experience asked for in the text: three years (Safran, ADP, ECM) to five years (induction heating), while the headers show two to four years or \"all levels\".",
+        "CATIA, functional tolerancing, Kisssoft and configuration management for electric motor design; ANSYS Maxwell or Altair Flux for induction; AutoCAD and Aviplan for airport equipment.",
+        "Writing, analysis and synthesis skills.",
+        "Solid technical English; mandatory for induction; a driving licence is required in the airport operator's ad."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads, in Massy, Saint-Quentin-Fallavier, Orly or Paris-Charles de Gaulle, and Guyancourt.",
+        "Salary advertised at €40k to €45k gross per year over thirteen months (INGÉNIEUR ÉLECTROMÉCANIQUE & CHAUFFAGE PAR INDUCTION F/H ad, Apec, consulted December 2026).",
+        "Salary advertised at €32k to €45k gross per year (Concepteur machine électrique - CATIA V6. PLM 3Dx- Viry-Châtillon F/H ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

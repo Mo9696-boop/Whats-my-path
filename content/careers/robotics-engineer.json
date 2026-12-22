@@ -1,0 +1,252 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "robotics-engineer",
+  "slug": "ingenieur-robotique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur robotique",
+    "Ingénieur robotique industrielle",
+    "Ingénieur robotique et automatisme",
+    "Ingénieur système robotique",
+    "Ingénieur logiciel robotique",
+    "Robotics engineer"
+  ],
+  "search": "ingénieur robotique",
+  "research": false,
+  "related": [
+    "automation-controls-engineer",
+    "electromechanical-engineer",
+    "mechanical-design-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur robotique industrielle, Hays France, Apec (agence d’emploi, Chinon, publiée le 21/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180033950W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Robotique Automatisme, FED INGENIERIE, Apec (agence d’emploi, Mauves-sur-Loire, publiée le 18/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022791W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur IA embarquée / Robotique, ENGIT, Apec (société de conseil informatique, Valbonne, publiée le 17/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180008668W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur-e Système Robotique, Safran Electronics & Defense, site Safran (Massy, publiée le 22.12.2026)",
+      "url": "https://www.safran-group.com/fr/offres/france/eragny-oise/ingenieur-e-systeme-robotique-fh-185379",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur robotique conçoit, programme et met en service des robots, industriels ou militaires, en associant mécanique, automatisme, capteurs et logiciel. Les quatre offres lues couvrent trois postes différents : robotique industrielle (Hays, FED Ingénierie), logiciel robotique avec intelligence artificielle (ENGIT) et ingénierie système pour des robots terrestres militaires (Safran). Aucune n'est ouverte sans expérience : de un à quatre ans au minimum à l'en-tête.",
+    "week": [
+      "Programmer un robot (trajectoires, points, logique de cycle) dans l'environnement du constructeur, avec une simulation hors ligne avant de passer sur la machine.",
+      "Étudier l'architecture d'une cellule robotisée : choix du robot, de l'outil, des capteurs et du lien avec l'automate.",
+      "Mettre en service chez le client ou sur le site de production, puis fiabiliser l'installation.",
+      "Développer un composant logiciel (perception, navigation, interface avec un modèle d'apprentissage) et le tester en simulation puis sur un robot réel.",
+      "Rédiger la documentation technique, les exigences, la traçabilité et l'analyse de sûreté de fonctionnement."
+    ],
+    "skills": [
+      {
+        "text": "Études de trajectoires, simulation et programmation hors ligne d'un robot",
+        "phd": true
+      },
+      {
+        "text": "Intégration de plusieurs sous-systèmes (mécanique, électronique, logiciel) et résolution de problèmes de mise au point",
+        "phd": true
+      },
+      {
+        "text": "Programmation en Python et en C++, environnement Linux",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de spécifications, d'exigences et de documentation technique",
+        "phd": true
+      },
+      {
+        "text": "Environnements constructeurs : KUKA, FANUC, ABB, Stäubli, Yaskawa, programmation hors ligne",
+        "phd": false
+      },
+      {
+        "text": "Programmation d'automates industriels et automatismes",
+        "phd": false
+      },
+      {
+        "text": "ROS, apprentissage automatique avec PyTorch, plateformes embarquées pour les postes logiciels",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Robotique industrielle : l'offre de Hays, pour une société industrielle de Chinon, demande un diplôme d'ingénieur ou un bac plus cinq en robotique, automatisme ou mécatronique, et une expérience en robotique industrielle ; l'Apec affiche trois ans.",
+      "Robotique et automatismes : l'offre de FED Ingénierie, un cabinet de recrutement qui cherche pour un client industriel près de Nantes, accepte du bac plus deux au bac plus cinq, mais réclame quatre ans sur un poste similaire en robotique, avec de bonnes connaissances impératives en automatismes.",
+      "Logiciel robotique et intelligence artificielle : l'offre d'ENGIT, société de services informatiques, vise un bac plus cinq en informatique, robotique, intelligence artificielle ou systèmes embarqués, avec Python, C++, ROS et PyTorch ; l'Apec affiche un an.",
+      "Ingénierie système pour la robotique militaire : l'offre de Safran demande un ingénieur avec trois à cinq ans en ingénierie système de systèmes complexes, idéalement en robotique ou en défense."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'informatique industrielle et technique » (les offres de Hays et de FED y sont classées dans la fonction d'ingénieur informatique industrielle) : médiane de 51 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 71 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres en poste, tous âges confondus, dans des métiers très variés ; ce ne sont pas des salaires d'embauche. L'offre de Safran n'affiche pas de salaire ; les fourchettes des offres de l'Apec figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Sociétés industrielles qui recrutent leurs ingénieurs robotique par des agences comme Hays (Chinon) ou des cabinets comme FED Ingénierie (près de Nantes).",
+      "Industriels de la défense : Safran Electronics & Defense recrute pour des robots terrestres autonomes en environnements hostiles.",
+      "Sociétés de services informatiques comme ENGIT (Valbonne), qui développent un kit de développement logiciel combinant robotique et intelligence artificielle."
+    ],
+    "edge": [
+      "Une thèse en robotique, en commande ou en perception, avec un robot réel : les offres citent la validation en environnement réel après la simulation.",
+      "ROS et un code Python ou C++ que vous pouvez montrer : l'offre d'ENGIT les demande explicitement.",
+      "Un stage ou un projet avec un robot industriel (KUKA, FANUC, ABB) et une cellule avec automate : c'est ce que les offres de robotique industrielle réclament en premier."
+    ],
+    "pitfalls": [
+      "Croire qu'un robot se programme sans automatisme : les offres industrielles réclament des connaissances impératives en automatismes et en programmation d'automates.",
+      "Viser la robotique de recherche : les offres lues parlent de mise en service sur site, de fiabilisation d'installations et de validation sur robots réels.",
+      "Confondre robotique industrielle, logiciel robotique et ingénierie système : les trois postes ne demandent pas les mêmes compétences."
+    ],
+    "notForYou": [
+      "Vous voulez publier des algorithmes plutôt que mettre un système en service chez un client.",
+      "Vous n'aimez pas les déplacements ponctuels sur des sites de production et les phases de mise en service."
+    ],
+    "thisWeek": "Choisissez l'offre de la fiche de poste type la plus proche de votre profil, relevez les environnements et les langages qu'elle cite, puis installez ROS ou un simulateur de robot du constructeur et faites exécuter une trajectoire simple.",
+    "jobAd": {
+      "title": "Ingénieur(e) robotique",
+      "employer": "Fabricant de machines, industriel de la défense ou société d'ingénierie",
+      "context": "L'équipe développe, intègre et met en service des solutions robotiques, industrielles, mobiles ou militaires, avec des collègues en automatisme, en mécanique, en électronique et en logiciel. Les offres lues ont été publiées dans la seconde moitié de décembre.",
+      "missions": [
+        "Concevoir et développer des solutions robotiques et définir leur architecture : capteurs, perception, navigation, énergie.",
+        "Programmer et paramétrer les robots, et réaliser les études de trajectoires et les simulations associées.",
+        "Intégrer les cellules ou les systèmes robotisés et valider la chaîne complète sur banc puis en environnement réel.",
+        "Réaliser les essais, la mise au point et la mise en service sur site, puis fiabiliser les installations.",
+        "Spécifier les interfaces entre sous-systèmes et assurer la traçabilité des exigences et la sûreté de fonctionnement.",
+        "Rédiger la documentation technique et travailler avec les équipes d'automatisme, de mécanique, de logiciel et les fournisseurs."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou un bac plus cinq en robotique, automatisme, mécatronique, informatique ou systèmes embarqués ; une offre accepte du bac plus deux au bac plus cinq.",
+        "De un à quatre ans d'expérience selon l'offre ; l'offre de défense demande de trois à cinq ans en ingénierie système.",
+        "Maîtrise d'un ou plusieurs environnements constructeurs (KUKA, FANUC, ABB, Stäubli, Yaskawa) et des automates industriels pour la robotique industrielle.",
+        "Python, C++ et ROS pour les postes de logiciel robotique ; machine learning avec PyTorch pour l'un d'eux.",
+        "Anglais courant pour le poste de défense ; disponibilité pour des déplacements ponctuels sur site pour la mise en service."
+      ],
+      "conditions": [
+        "CDI à Chinon, à Mauves-sur-Loire, à Valbonne ou à Massy selon l'offre.",
+        "Salaire annoncé de 45 à 55 k€ brut annuel (offre Ingénieur robotique industrielle, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 40 à 50 k€ brut annuel (offre Ingénieur Robotique Automatisme, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 40 à 48 k€ brut annuel (offre Ingénieur IA embarquée / Robotique, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The robotics engineer designs, programs and commissions robots, industrial or military, combining mechanics, automation, sensors and software. The four ads read cover three different jobs: industrial robotics (Hays, FED Ingénierie), robotics software with artificial intelligence (ENGIT) and systems engineering for military ground robots (Safran). None is open without experience: one to four years minimum in the header.",
+    "week": [
+      "Program a robot (trajectories, points, cycle logic) in the manufacturer's environment, with an offline simulation before moving to the machine.",
+      "Study the architecture of a robotic cell: choice of robot, tool, sensors and link with the PLC.",
+      "Commission at the customer's or the production site, then make the installation reliable.",
+      "Develop a software component (perception, navigation, interface with a learning model) and test it in simulation then on a real robot.",
+      "Write the technical documentation, requirements, traceability and dependability analysis."
+    ],
+    "skills": [
+      {
+        "text": "Trajectory studies, simulation and offline programming of a robot",
+        "phd": true
+      },
+      {
+        "text": "Integrating several subsystems (mechanics, electronics, software) and solving tuning problems",
+        "phd": true
+      },
+      {
+        "text": "Programming in Python and C++, Linux environment",
+        "phd": true
+      },
+      {
+        "text": "Writing specifications, requirements and technical documentation",
+        "phd": true
+      },
+      {
+        "text": "Manufacturer environments: KUKA, FANUC, ABB, Stäubli, Yaskawa, offline programming",
+        "phd": false
+      },
+      {
+        "text": "Programming industrial controllers and automation",
+        "phd": false
+      },
+      {
+        "text": "ROS, machine learning with PyTorch, embedded platforms for the software posts",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Industrial robotics: the Hays ad, for an industrial company in Chinon, asks for an engineering degree or a master's in robotics, automation or mechatronics, and industrial robotics experience; the Apec header shows three years.",
+      "Robotics and automation: the FED Ingénierie ad, a recruitment firm hiring for an industrial client near Nantes, accepts two to five years of higher education, but requires four years in a similar robotics post, with good knowledge of automation as a must.",
+      "Robotics software and artificial intelligence: the ENGIT ad, an IT services company, targets a master's in computing, robotics, artificial intelligence or embedded systems, with Python, C++, ROS and PyTorch; the Apec header shows one year.",
+      "Systems engineering for military robotics: the Safran ad asks for an engineer with three to five years in systems engineering of complex systems, ideally in robotics or defence."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"industrial and technical computing jobs\" (the Hays and FED ads are classed there under industrial computing engineer): median €51k gross per year among private-sector managers; 80% earn between €39k and €71k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together, in very varied jobs; these are not starting salaries. The Safran ad shows no salary; the ranges of the Apec ads appear in the typical job ad."
+    },
+    "employers": [
+      "Industrial companies recruiting robotics engineers through agencies such as Hays (Chinon) or firms such as FED Ingénierie (near Nantes).",
+      "Defence manufacturers: Safran Electronics & Defense recruits for autonomous ground robots in hostile environments.",
+      "IT services companies such as ENGIT (Valbonne), which develop a software development kit combining robotics and artificial intelligence."
+    ],
+    "edge": [
+      "A thesis in robotics, control or perception, with a real robot: the ads cite validation in a real environment after simulation.",
+      "ROS and Python or C++ code you can show: the ENGIT ad asks for them explicitly.",
+      "An internship or project with an industrial robot (KUKA, FANUC, ABB) and a cell with a controller: this is what industrial robotics ads ask for first."
+    ],
+    "pitfalls": [
+      "Believing a robot can be programmed without automation: the industrial ads require compulsory knowledge of automation and controller programming.",
+      "Aiming at research robotics: the ads read talk about commissioning on site, making installations reliable and validating on real robots.",
+      "Mixing up industrial robotics, robotics software and systems engineering: the three posts do not ask for the same skills."
+    ],
+    "notForYou": [
+      "You want to publish algorithms rather than put a system into service at a customer's.",
+      "You dislike occasional trips to production sites and commissioning phases."
+    ],
+    "thisWeek": "Pick the ad in the typical job ad closest to your profile, note the environments and languages it cites, then install ROS or a manufacturer's robot simulator and run a simple trajectory.",
+    "jobAd": {
+      "title": "Robotics engineer",
+      "employer": "Machine manufacturer, defence manufacturer or engineering firm",
+      "context": "The team develops, integrates and commissions robotic solutions, industrial, mobile or military, with colleagues in automation, mechanics, electronics and software. The ads read were published in the second half of December.",
+      "missions": [
+        "Design and develop robotic solutions and define their architecture: sensors, perception, navigation, energy.",
+        "Program and configure the robots, and carry out the trajectory studies and associated simulations.",
+        "Integrate robotic cells or systems and validate the complete chain on a bench then in a real environment.",
+        "Carry out tests, tuning and on-site commissioning, then make installations reliable.",
+        "Specify interfaces between subsystems and ensure requirement traceability and dependability.",
+        "Write the technical documentation and work with the automation, mechanical and software teams and suppliers."
+      ],
+      "profile": [
+        "An engineering degree or a master's in robotics, automation, mechatronics, computing or embedded systems; one ad accepts from a two-year degree to a master's level.",
+        "One to four years of experience depending on the ad; the defence ad asks for three to five years in systems engineering.",
+        "Mastery of one or more manufacturer environments (KUKA, FANUC, ABB, Stäubli, Yaskawa) and of industrial controllers for industrial robotics.",
+        "Python, C++ and ROS for the robotics software posts; machine learning with PyTorch for one of them.",
+        "Fluent English for the defence post; availability for occasional on-site trips for commissioning."
+      ],
+      "conditions": [
+        "Permanent contract in Chinon, Mauves-sur-Loire, Valbonne or Massy depending on the ad.",
+        "Salary advertised at €45k to €55k gross per year (Ingénieur robotique industrielle ad, Apec, consulted December 2026).",
+        "Salary advertised at €40k to €50k gross per year (Ingénieur Robotique Automatisme ad, Apec, consulted December 2026).",
+        "Salary advertised at €40k to €48k gross per year (Ingénieur IA embarquée / Robotique ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

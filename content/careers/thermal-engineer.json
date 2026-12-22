@@ -1,0 +1,238 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "thermal-engineer",
+  "slug": "ingenieur-thermique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur thermicien",
+    "Ingénieur calcul thermique",
+    "Ingénieur analyses thermiques",
+    "Ingénieur thermique propulsion",
+    "Thermal engineer"
+  ],
+  "search": "ingénieur thermicien",
+  "research": false,
+  "related": [
+    "computational-scientist",
+    "fluid-dynamics-engineer",
+    "structural-analysis-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur-e Analyses Thermiques F/H, Safran Engineering Services, site Safran (Châteaufort, publiée le 01.12.2026)",
+      "url": "https://www.safran-group.com/fr/offres/france/chateaufort/ingenieur-e-analyses-thermiques-fh-193428",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur-e thermicien de moteurs fusée, ArianeGroup, Welcome to the Jungle (affichée « il y a environ un mois », date de publication exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/en/companies/arianegroup/jobs/cdi-ingenieur-e-thermicien-de-moteurs-fusee-h-f_vernon",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Thermique Propulsion F/H, CTS Consulting & Technical Support, Apec (diffusée sous le nom de Hellowork, Bordeaux, publiée le 14/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179982260W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur thermique prévoit et maîtrise les échanges de chaleur d'un produit : moteur d'avion, moteur de fusée, propulseur spatial. Il construit des modèles thermiques de pièces et de systèmes, puis les recale sur des essais. Les trois offres lues fixent un plancher d'expérience (plus de trois ans, cinq ans) ou, pour l'offre spatiale, demandent une expérience de justification thermique de propulsion spatiale alors que l'en-tête de l'Apec affiche « tous niveaux » ; cette dernière cite le doctorat parmi les diplômes acceptés.",
+    "week": [
+      "Construire ou mettre à jour le modèle thermique d'une pièce ou d'un système (rotor, carter, propulseur) à partir d'une coupe, de données aérodynamiques et des interfaces.",
+      "Lancer les calculs en régime permanent et transitoire, puis en tirer températures, coefficients d'échange et flux pour les autres bureaux d'études.",
+      "Comparer les résultats aux mesures d'essais et recaler le modèle.",
+      "Travailler en ingénierie simultanée avec l'équipe de calcul de structures, à qui l'on transmet les champs de température.",
+      "Rédiger la note de justification thermique et la présenter en revue de conception."
+    ],
+    "skills": [
+      {
+        "text": "Transferts de chaleur : conduction, convection, rayonnement, régimes transitoires",
+        "phd": true
+      },
+      {
+        "text": "Corrélation d'un modèle numérique aux mesures d'essais, lecture de champs de température",
+        "phd": true
+      },
+      {
+        "text": "Programmation et automatisation en Python, Matlab, parfois Fortran",
+        "phd": true
+      },
+      {
+        "text": "Anglais technique courant, rédaction de rapports de justification",
+        "phd": true
+      },
+      {
+        "text": "Outils de calcul thermique cités par les offres : Ansys Workbench, Samcef, Simcenter, ESATAN, Thermica, Thermal Desktop, SINDA/FLUINT",
+        "phd": false
+      },
+      {
+        "text": "Thermomécanique : transmettre un champ de température au calcul de structures",
+        "phd": false
+      },
+      {
+        "text": "Standards thermiques spatiaux : l'offre spatiale demande une familiarité avec les standards ECSS et/ou NASA",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Aéronautique et défense : l'offre de Safran Engineering Services, société d'ingénierie du groupe Safran, demande un bac plus cinq et plus de trois ans d'expérience pour des programmes militaires, avec la maîtrise d'Ansys Workbench obligatoire ; Ansys Mechanical, Abaqus et la thermomécanique sont des atouts.",
+      "Lanceurs : l'offre d'ArianeGroup à Vernon demande un diplôme d'ingénieur ou un master deuxième année orienté analyse thermique, avec cinq ans minimum en analyse thermique (études et exploitation de données d'essais).",
+      "Spatial : l'offre bordelaise de CTS Consulting & Technical Support, pour la propulsion de Nyx Earth, cite l'ingénieur, le master et le doctorat parmi les diplômes acceptés, avec une expérience de justification thermique de propulsion spatiale et la maîtrise de Thermal Desktop et SINDA/FLUINT."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers du calcul et de la simulation numérique » (ingénieur calcul et structure, ingénieur en simulation numérique) : médiane de 47 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 62 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "L'Apec n'a pas de famille propre à l'ingénieur thermique de l'aéronautique ou du spatial : celle-ci est la plus proche. Elle regroupe des cadres en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. L'offre spatiale affiche sa propre fourchette, citée dans la fiche de poste type."
+    },
+    "employers": [
+      "Safran Engineering Services, société d'ingénierie du groupe Safran, qui recrute des ingénieurs calcul thermique sur des programmes militaires (Villaroche, Châteaufort).",
+      "ArianeGroup, qui cherche des thermiciens de moteurs fusée à Vernon, dans l'équipe de mécanique des structures, pour le lanceur Ariane, Prometheus et Themis.",
+      "CTS Consulting & Technical Support, société de conseil en ingénierie, qui recrute à Bordeaux un thermicien pour le système de propulsion de Nyx Earth."
+    ],
+    "edge": [
+      "Avoir déjà corrélé un modèle numérique à des mesures : l'offre spatiale demande de corréler les modèles aux données expérimentales, l'offre lanceurs d'exploiter des mesures d'essais à feu ou de vol.",
+      "Citer l'outil nommé dans l'annonce (Ansys Workbench, Thermal Desktop, SINDA/FLUINT) plutôt qu'un code de laboratoire.",
+      "L'offre spatiale accepte le doctorat parmi les diplômes et parle de matériaux haute température et de phénomènes transitoires : une thèse en transferts thermiques y a sa place."
+    ],
+    "pitfalls": [
+      "Viser un premier poste de thermicien en aéronautique ou en lanceurs : les offres lues y fixent un plancher de plus de trois ans et de cinq ans. Demandez à chaque fois si la thèse compte comme expérience.",
+      "Croire que le poste se limite au calcul : les trois offres demandent aussi d'exploiter des essais, de corréler les modèles aux mesures et de rédiger des rapports pour les revues de conception."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur de la modélisation théorique sans jamais confronter vos modèles à des essais.",
+      "Les livrables documentaires (notes de justification, revues de conception) vous rebutent."
+    ],
+    "thisWeek": "Prenez l'une des trois offres de la fiche de poste type, relevez les logiciels qu'elle nomme, puis posez à la main le bilan thermique d'une ailette ou d'un tuyau et notez les hypothèses que vous feriez valider par un essai.",
+    "jobAd": {
+      "title": "Ingénieur(e) thermicien(ne) (aéronautique, spatial)",
+      "employer": "Société d'ingénierie, constructeur de moteurs ou de lanceurs",
+      "context": "Une équipe de calcul justifie par la simulation le comportement thermique de pièces et de systèmes propulsifs, en lien étroit avec le calcul de structures et les essais. Les offres lues : une publiée en décembre par une société d'ingénierie du groupe Safran, une affichée « il y a environ un mois » chez un constructeur de lanceurs, une publiée en décembre pour un client du spatial.",
+      "missions": [
+        "Construire des modèles thermiques de rotors, de carters ou de propulseurs, en deux ou trois dimensions, à partir d'une coupe, de données thermiques et aérodynamiques et des interfaces.",
+        "Mailler, lancer les calculs en régime permanent et transitoire, puis extraire pressions, débits, coefficients d'échange et températures.",
+        "Évaluer l'échauffement des équipements voisins après l'arrêt d'un propulseur (heat soak back).",
+        "Définir, suivre et exploiter des essais thermiques ; analyser des mesures d'essais à feu ou de vol et recaler les modèles.",
+        "Travailler en ingénierie simultanée avec l'équipe de calcul de structures.",
+        "Rédiger les rapports techniques et contribuer aux revues de conception."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master orienté thermique ; le doctorat est cité parmi les diplômes acceptés pour l'offre spatiale.",
+        "Expérience : plus de trois ans pour l'offre aéronautique, cinq ans minimum pour l'offre lanceurs, expérience de justification thermique de propulsion spatiale pour l'offre spatiale.",
+        "Ansys Workbench pour l'offre aéronautique ; Samcef, Simcenter, ESATAN ou Thermica pour les lanceurs ; Thermal Desktop et SINDA/FLUINT pour le spatial.",
+        "Python, Matlab, parfois Fortran ; anglais courant.",
+        "Notions de thermomécanique appréciées (Abaqus cité comme atout)."
+      ],
+      "conditions": [
+        "CDI dans les trois offres : Île-de-France (Villaroche de préférence, Saclay possible après six mois à Villaroche) pour l'aéronautique, Vernon pour les lanceurs, Bordeaux pour le spatial.",
+        "Salaire annoncé de 45 000 à 60 000 € brut annuels pour l'offre spatiale (offre Ingénieur Thermique Propulsion, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The thermal engineer predicts and controls the heat exchanges of a product: aircraft engine, rocket engine, space thruster. They build thermal models of parts and systems, then correlate them with tests. The three ads read set an experience floor (more than three years, five years) or, for the space ad, ask for experience in thermal justification of space propulsion while the Apec header shows \"all levels\"; the latter names the doctorate among accepted degrees.",
+    "week": [
+      "Build or update the thermal model of a part or system (rotor, casing, thruster) from a cross-section, aerodynamic data and the interfaces.",
+      "Run steady-state and transient calculations, then derive temperatures, heat transfer coefficients and fluxes for the other design offices.",
+      "Compare results with test measurements and recalibrate the model.",
+      "Work in concurrent engineering with the structural analysis team, to whom you pass the temperature fields.",
+      "Write the thermal justification note and present it at design review."
+    ],
+    "skills": [
+      {
+        "text": "Heat transfer: conduction, convection, radiation, transient regimes",
+        "phd": true
+      },
+      {
+        "text": "Correlating a numerical model with test measurements, reading temperature fields",
+        "phd": true
+      },
+      {
+        "text": "Programming and automation in Python, Matlab, sometimes Fortran",
+        "phd": true
+      },
+      {
+        "text": "Good technical English, writing justification reports",
+        "phd": true
+      },
+      {
+        "text": "Thermal analysis tools named by the ads: Ansys Workbench, Samcef, Simcenter, ESATAN, Thermica, Thermal Desktop, SINDA/FLUINT",
+        "phd": false
+      },
+      {
+        "text": "Thermomechanics: passing a temperature field to structural analysis",
+        "phd": false
+      },
+      {
+        "text": "Space thermal standards: the space ad asks for familiarity with ECSS and/or NASA standards",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Aerospace and defence: the Safran Engineering Services ad, an engineering company of the Safran group, asks for a master's level and more than three years of experience for military programmes, with Ansys Workbench mastery mandatory; Ansys Mechanical, Abaqus and thermomechanics are assets.",
+      "Launchers: the ArianeGroup ad in Vernon asks for an engineering degree or a second-year master's focused on thermal analysis, with at least five years in thermal analysis (studies and test data exploitation).",
+      "Space: the Bordeaux ad from CTS Consulting & Technical Support, for the propulsion of Nyx Earth, names engineer, master's and doctorate among accepted degrees, with experience in thermal justification of space propulsion and mastery of Thermal Desktop and SINDA/FLUINT."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"computational and numerical simulation jobs\" (structural analysis engineer, simulation engineer): median €47k gross per year among private-sector managers; 80% earn between €38k and €62k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "Apec has no family specific to the aerospace or space thermal engineer: this one is the closest. It groups managers already in post, all ages together; these are not starting salaries. The space ad shows its own range, cited in the typical job ad."
+    },
+    "employers": [
+      "Safran Engineering Services, an engineering company of the Safran group, which recruits thermal analysis engineers on military programmes (Villaroche, Châteaufort).",
+      "ArianeGroup, which looks for rocket engine thermal engineers in Vernon, in the structural mechanics team, for the Ariane launcher, Prometheus and Themis.",
+      "CTS Consulting & Technical Support, an engineering consultancy, which recruits in Bordeaux a thermal engineer for the propulsion system of Nyx Earth."
+    ],
+    "edge": [
+      "Having already correlated a numerical model with measurements: the space ad asks to correlate models with experimental data, the launcher ad to exploit hot-fire or flight test measurements.",
+      "Naming the tool cited in the ad (Ansys Workbench, Thermal Desktop, SINDA/FLUINT) rather than a lab code.",
+      "The space ad accepts a doctorate among diplomas and mentions high-temperature materials and transient phenomena: a thesis in heat transfer has its place there."
+    ],
+    "pitfalls": [
+      "Aiming for a first thermal engineer post in aerospace or launchers: the ads read set a floor of more than three and of five years. Ask each time whether the thesis counts as experience.",
+      "Believing the job is limited to calculation: all three ads also ask for test data to be used, models to be correlated with measurements and reports to be written for design reviews."
+    ],
+    "notForYou": [
+      "You want to stay on theoretical modelling without ever confronting your models with tests.",
+      "Documentary deliverables (justification notes, design reviews) put you off."
+    ],
+    "thisWeek": "Pick one of the three ads in the typical job ad, note the software it names, then set up by hand the heat balance of a fin or a pipe and note the assumptions you would have validated by a test.",
+    "jobAd": {
+      "title": "Thermal Engineer (aerospace, space)",
+      "employer": "Engineering company, engine or launcher manufacturer",
+      "context": "An analysis team justifies by simulation the thermal behaviour of parts and propulsion systems, in close contact with structural analysis and testing. The ads read: one published in December by an engineering company of the Safran group, one shown as \"about a month ago\" at a launcher maker, one published in December for a space client.",
+      "missions": [
+        "Build thermal models of rotors, casings or thrusters, in two or three dimensions, from a cross-section, thermal and aerodynamic data and interfaces.",
+        "Mesh, run steady-state and transient calculations, then extract pressures, flow rates, heat transfer coefficients and temperatures.",
+        "Assess the heating of neighbouring equipment after a thruster shuts down (heat soak back).",
+        "Define, follow and exploit thermal tests; analyse hot-fire or flight measurements and recalibrate models.",
+        "Work in concurrent engineering with the structural analysis team.",
+        "Write technical reports and contribute to design reviews."
+      ],
+      "profile": [
+        "Engineering degree or master's focused on thermal science; the doctorate is cited among accepted diplomas for the space ad.",
+        "Experience: more than three years for the aerospace ad, at least five years for the launcher ad, experience in thermal justification of space propulsion for the space ad.",
+        "Ansys Workbench for the aerospace ad; Samcef, Simcenter, ESATAN or Thermica for launchers; Thermal Desktop and SINDA/FLUINT for space.",
+        "Python, Matlab, sometimes Fortran; fluent English.",
+        "Notions of thermomechanics appreciated (Abaqus cited as an asset)."
+      ],
+      "conditions": [
+        "Permanent contract in all three ads: Paris region (Villaroche preferred, Saclay possible after six months at Villaroche) for aerospace, Vernon for launchers, Bordeaux for space.",
+        "Salary advertised at €45,000 to €60,000 gross per year for the space ad (Ingénieur Thermique Propulsion ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

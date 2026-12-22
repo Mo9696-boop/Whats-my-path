@@ -1,0 +1,252 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "fluid-dynamics-engineer",
+  "slug": "ingenieur-mecanique-des-fluides",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur CFD",
+    "Ingénieur mécanique des fluides",
+    "Ingénieur simulation CFD en combustion",
+    "Ingénieur aéroacoustique",
+    "Docteur en CFD",
+    "CFD engineer"
+  ],
+  "search": "ingénieur CFD",
+  "research": false,
+  "related": [
+    "computational-scientist",
+    "thermal-engineer",
+    "aerospace-propulsion-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Simulation CFD en Combustion, MBDA, Apec (publiée le 02/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179920433W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur/Docteur CFD Combustion, GDTech France, Apec (publiée le 08/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179951495W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre INGENIEUR AEROACOUSTIQUE, Arial Industries, Apec (publiée le 18/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022746W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Docteur en CFD - Mécanique des Fluides & Thermique, Douze Dix Recrutement, Apec (publiée le 30/11/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179905343W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en mécanique des fluides prédit par simulation numérique (CFD) comment un écoulement se comporte dans un moteur, autour d'un engin ou dans une installation, puis confronte ces calculs aux essais. Les offres lues se partagent entre l'aéronautique et la défense (combustion, aérodynamique, aéroacoustique) et les bureaux d'études de fluides industriels. C'est l'un des rares métiers de l'ingénierie où une thèse en mécanique des fluides numérique est citée noir sur blanc comme profil recherché.",
+    "week": [
+      "Préparer la géométrie, le maillage et les conditions aux limites d'un calcul d'écoulement.",
+      "Lancer des calculs RANS ou LES et analyser les champs de vitesse, de pression, de température et de turbulence.",
+      "Comparer les résultats aux données d'essais (essais au sol et en vol, mesures acoustiques) et corriger le modèle.",
+      "Écrire des scripts Python pour automatiser le maillage ou le post-traitement.",
+      "Présenter les résultats aux équipes de conception ou au client, avec la comparaison aux essais et les pistes d'amélioration."
+    ],
+    "skills": [
+      {
+        "text": "Mécanique des fluides numérique : modèles de turbulence, schémas, convergence",
+        "phd": true
+      },
+      {
+        "text": "Analyse critique de résultats de calcul et comparaison avec des mesures",
+        "phd": true
+      },
+      {
+        "text": "Programmation Python, C ou Fortran, environnement Linux",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports techniques en français et en anglais",
+        "phd": true
+      },
+      {
+        "text": "Solveurs et mailleurs du marché : Fluent, StarCCM+, OpenFOAM, ANSA, Autogrid",
+        "phd": false
+      },
+      {
+        "text": "Codes spécialisés de l'aéronautique : elsA pour l'aérodynamique, AVBP pour la combustion",
+        "phd": false
+      },
+      {
+        "text": "Connaître l'application (combustion, turbomachines, aéroacoustique, HVAC) et ses normes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Combustion et propulsion : l'offre de MBDA (missilier, Le Plessis-Robinson) demande une école d'ingénieurs avec une spécialisation en mécanique des fluides, en combustion ou en aérodynamique et une première expérience, stage compris ; l'offre de GDTech France, société d'ingénierie, vise un ingénieur ou un docteur en combustion, avec « tous niveaux » à l'en-tête et, dans le texte, éventuellement trois ans dans l'industrie ou un laboratoire de recherche.",
+      "Aéroacoustique : l'offre d'Arial Industries pour les programmes moteurs civils et militaires, depuis Villaroche, demande une formation d'ingénieur et trois ans minimum sur un poste similaire, avec le code elsA et Python ; l'en-tête affiche « tous niveaux ».",
+      "Bureau d'études fluides : l'offre du cabinet de recrutement Douze Dix vise un docteur en mécanique des fluides pour un bureau d'études du Bas-Rhin, spécialisé en fluides industriels, en HVAC, en salles propres et en traitement de l'air et de l'eau ; l'en-tête affiche deux ans.",
+      "Chez un motoriste par l'intermédiaire d'une société d'ingénierie : le poste de GDTech France est situé en Seine-et-Marne, au contact d'un client spécialiste de la motorisation aéronautique, et porte aussi sur les carburants alternatifs et l'hydrogène."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers du calcul et de la simulation numérique » : médiane de 47 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 62 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres en poste, tous âges confondus, et couvre aussi le calcul de structures ; ce ne sont pas des salaires d'embauche. Les fourchettes des offres lues figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Missiliers et industriels de la défense qui conçoivent des chambres de combustion et des moyens d'essais (offre de combustion CFD pour des engins à statoréacteur).",
+      "Sociétés d'ingénierie spécialisées en aéronautique, défense et énergie, qui placent des ingénieurs CFD chez un client motoriste.",
+      "Sociétés d'ingénierie comme Arial Industries, sur les programmes de moteurs civils et militaires, pour l'aéroacoustique et les points de certification acoustique.",
+      "Bureaux d'études en fluides et énergies : utilités industrielles, HVAC, salles propres, traitement de l'air et de l'eau."
+    ],
+    "edge": [
+      "Une thèse en mécanique des fluides numérique, notamment en combustion turbulente ou en LES : une offre de société d'ingénierie la cite comme complément idéal du diplôme, une autre vise explicitement un docteur.",
+      "Avoir pratiqué un solveur de l'industrie nommé dans l'annonce (Fluent, OpenFOAM, StarCCM+) ou un code de LES (AVBP, CONVERGE).",
+      "Savoir écrire des outils Python autour du calcul : plusieurs offres le demandent ou l'apprécient."
+    ],
+    "pitfalls": [
+      "Croire que le poste est du développement de code : les offres demandent surtout de simuler, d'analyser les résultats et de les comparer aux essais ; le développement de méthodes et d'outils en Python reste ponctuel.",
+      "Négliger l'application : une offre de combustion, une offre d'aéroacoustique et une offre de salles propres demandent des connaissances de domaine très différentes."
+    ],
+    "notForYou": [
+      "Vous voulez écrire des solveurs ou publier plutôt que répondre à une question de conception.",
+      "Vous n'aimez pas confronter vos calculs à des mesures qui les contredisent."
+    ],
+    "thisWeek": "Choisissez l'une des quatre offres de la fiche de poste type, listez les solveurs et les codes qu'elle nomme, puis reprenez un de vos calculs et refaites-le sur un solveur libre comme OpenFOAM pour mesurer l'écart.",
+    "jobAd": {
+      "title": "Ingénieur(e) CFD (combustion, aérodynamique, fluides industriels)",
+      "employer": "Industriel de la défense ou de l'aéronautique, société d'ingénierie, bureau d'études fluides",
+      "context": "Une équipe de simulation numérique appuie la conception de chambres de combustion, de moteurs ou d'installations et analyse les essais. Les offres lues ont été publiées entre la fin novembre et la deuxième quinzaine de décembre.",
+      "missions": [
+        "Réaliser des simulations CFD en RANS ou LES : combustion, écoulements diphasiques, aérothermique, aéroacoustique ou fluides d'installation.",
+        "Soutenir la conception de chambres de combustion ou d'injecteurs et dimensionner des moyens d'essais par la simulation.",
+        "Analyser les calculs et les comparer aux données d'essais au sol et en vol.",
+        "Prévoir le bruit d'un moteur et l'analyser selon les points de certification acoustique de l'aviation civile internationale.",
+        "Développer des méthodes numériques et des outils en Python, ou participer aux projets de recherche et développement appliqués du bureau d'études.",
+        "Restituer les résultats aux clients et aux équipes de conception."
+      ],
+      "profile": [
+        "Formation d'ingénieur ou master en mécanique des fluides, combustion, aérodynamique ou aéronautique ; un doctorat est cité comme idéal ou exigé selon les offres.",
+        "Expérience : première expérience stage compris (missilier) ; trois ans minimum pour l'aéroacoustique, éventuellement trois ans pour la combustion en société d'ingénierie ; deux ans affichés pour le poste de docteur.",
+        "Maîtrise de la chaîne CFD : maillage, solveur, post-traitement ; Fluent, OpenFOAM, StarCCM+, elsA, AVBP selon l'offre.",
+        "Python, C ou Fortran, environnement Linux.",
+        "Autonomie, rigueur et sens du reporting."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres : Le Plessis-Robinson (télétravail partiel), Melun (télétravail partiel), Réau, Strasbourg. Salaire à négocier pour l'offre du missilier.",
+        "Salaire annoncé de 40 000 à 51 000 € brut annuels pour l'offre de combustion en Seine-et-Marne (offre Ingénieur/Docteur CFD Combustion, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 37 000 à 45 000 € brut annuels pour l'offre d'aéroacoustique (offre INGENIEUR AEROACOUSTIQUE, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 40 000 à 42 000 € brut annuels pour le poste de docteur en bureau d'études (offre Docteur en CFD - Mécanique des Fluides & Thermique, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The fluid mechanics engineer predicts by numerical simulation (CFD) how a flow behaves inside an engine, around a vehicle or in an installation, then confronts the calculations with tests. The ads read split between aerospace and defence (combustion, aerodynamics, aeroacoustics) and industrial fluid design offices. It is one of the few engineering jobs where a thesis in computational fluid mechanics is cited in black and white as a sought profile.",
+    "week": [
+      "Prepare the geometry, mesh and boundary conditions of a flow calculation.",
+      "Run RANS or LES calculations and analyse velocity, pressure, temperature and turbulence fields.",
+      "Compare the results with test data (ground and flight tests, acoustic measurements) and correct the model.",
+      "Write Python scripts to automate meshing or post-processing.",
+      "Present the results to the design teams or the customer, with the comparison to tests and improvement leads."
+    ],
+    "skills": [
+      {
+        "text": "Computational fluid mechanics: turbulence models, schemes, convergence",
+        "phd": true
+      },
+      {
+        "text": "Critical analysis of calculation results and comparison with measurements",
+        "phd": true
+      },
+      {
+        "text": "Programming in Python, C or Fortran, Linux environment",
+        "phd": true
+      },
+      {
+        "text": "Writing technical reports in French and English",
+        "phd": true
+      },
+      {
+        "text": "Market solvers and meshers: Fluent, StarCCM+, OpenFOAM, ANSA, Autogrid",
+        "phd": false
+      },
+      {
+        "text": "Specialised aerospace codes: elsA for aerodynamics, AVBP for combustion",
+        "phd": false
+      },
+      {
+        "text": "Knowing the application (combustion, turbomachinery, aeroacoustics, HVAC) and its standards",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Combustion and propulsion: the MBDA ad (missile maker, Le Plessis-Robinson) asks for an engineering school graduate specialised in fluid mechanics, combustion or aerodynamics and a first experience, internships included; the GDTech France ad, an engineering company, targets an engineer or a doctor in combustion, with \"all levels\" in the header and, in the text, possibly three years in industry or a research laboratory.",
+      "Aeroacoustics: the Arial Industries ad for civil and military engine programmes, from Villaroche, asks for an engineering degree and a minimum of three years in a similar post, with the elsA code and Python; the header shows \"all levels\".",
+      "Fluids design office: the recruitment firm Douze Dix's ad targets a doctor in fluid mechanics for a design office in the Bas-Rhin, specialised in industrial fluids, HVAC, clean rooms and air and water treatment; the header shows two years.",
+      "At an engine maker through an engineering company: the GDTech France post is in Seine-et-Marne, in contact with a client specialised in aircraft engines, and also covers alternative fuels and hydrogen."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"numerical calculation and simulation jobs\": median €47k gross per year among private-sector managers; 80% earn between €38k and €62k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together, and also covers structural analysis; these are not starting salaries. The ranges of the ads read are in the typical job ad."
+    },
+    "employers": [
+      "Missile makers and defence manufacturers that design combustion chambers and test means (combustion CFD ad for ramjet vehicles).",
+      "Engineering companies specialised in aerospace, defence and energy, which place CFD engineers with an engine-maker client.",
+      "Engineering companies such as Arial Industries, on civil and military engine programmes, for aeroacoustics and acoustic certification points.",
+      "Fluid and energy design offices: industrial utilities, HVAC, clean rooms, air and water treatment."
+    ],
+    "edge": [
+      "A thesis in computational fluid mechanics, especially turbulent combustion or LES: one engineering company ad cites it as the ideal complement to the degree, another explicitly targets a doctor.",
+      "Having used an industry solver named in the ad (Fluent, OpenFOAM, StarCCM+) or an LES code (AVBP, CONVERGE).",
+      "Being able to write Python tools around the calculation: several ads ask for it or appreciate it."
+    ],
+    "pitfalls": [
+      "Believing the job is code development: the ads mostly ask to simulate, analyse results and compare them with tests; developing methods and Python tools remains occasional.",
+      "Neglecting the application: a combustion ad, an aeroacoustics ad and a clean-room ad call for very different domain knowledge."
+    ],
+    "notForYou": [
+      "You want to write solvers or publish rather than answer a design question.",
+      "You dislike confronting your calculations with measurements that contradict them."
+    ],
+    "thisWeek": "Pick one of the four ads in the typical job ad, list the solvers and codes it names, then take one of your calculations and redo it on an open-source solver such as OpenFOAM to measure the gap.",
+    "jobAd": {
+      "title": "CFD Engineer (combustion, aerodynamics, industrial fluids)",
+      "employer": "Defence or aerospace manufacturer, engineering company, fluids design office",
+      "context": "A numerical simulation team supports the design of combustion chambers, engines or installations and analyses tests. The ads read were published between late November and the second half of December.",
+      "missions": [
+        "Run CFD simulations in RANS or LES: combustion, two-phase flows, aerothermal, aeroacoustic or installation fluids.",
+        "Support the design of combustion chambers or injectors and size test means by simulation.",
+        "Analyse calculations and compare them with ground and flight test data.",
+        "Predict engine noise and analyse it against the civil aviation acoustic certification points.",
+        "Develop numerical methods and Python tools, or take part in the design office's applied research and development projects.",
+        "Report results to clients and design teams."
+      ],
+      "profile": [
+        "Engineering degree or master's in fluid mechanics, combustion, aerodynamics or aeronautics; a doctorate is cited as ideal or required depending on the ad.",
+        "Experience: a first experience, internships included (missile maker); three years minimum for aeroacoustics, possibly three years for combustion at an engineering company; two years shown for the doctor post.",
+        "Command of the CFD chain: meshing, solver, post-processing; Fluent, OpenFOAM, StarCCM+, elsA, AVBP depending on the ad.",
+        "Python, C or Fortran, Linux environment.",
+        "Autonomy, rigour and reporting skills."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads: Le Plessis-Robinson (partial remote work), Melun (partial remote work), Réau, Strasbourg. Salary negotiable for the missile maker's ad.",
+        "Salary advertised at €40,000 to €51,000 gross per year for the combustion ad in Seine-et-Marne (Ingénieur/Docteur CFD Combustion ad, Apec, consulted December 2026).",
+        "Salary advertised at €37,000 to €45,000 gross per year for the aeroacoustics ad (INGENIEUR AEROACOUSTIQUE ad, Apec, consulted December 2026).",
+        "Salary advertised at €40,000 to €42,000 gross per year for the doctor post in a design office (Docteur en CFD - Mécanique des Fluides & Thermique ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

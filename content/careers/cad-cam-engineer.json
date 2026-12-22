@@ -1,0 +1,229 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cad-cam-engineer",
+  "slug": "ingenieur-cao-fao",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur CFAO",
+    "Ingénieur programmeur CFAO",
+    "Ingénieur d'application CFAO",
+    "Ingénieur conception CAO",
+    "Dessinateur projeteur mécanique",
+    "CAD/CAM engineer"
+  ],
+  "search": "ingénieur CFAO",
+  "research": false,
+  "related": [
+    "mechanical-design-engineer",
+    "industrialization-methods-engineer",
+    "electromechanical-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur programmeur CFAO, PRODIGYUS, Apec (Lille, publiée le 03/12/2026, actualisée le 16/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179925458W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d’Application CFAO – SOLIDWORKS / SWOOD, COMPUTER ASSISTED DRAWING, Apec (La Grande-Motte, publiée le 04/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179933975W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Dessinateur-Projeteur Mécanique / Ingénieur Conception CAO - CATIA V5, Innova Solutions, Apec (Le Touquet-Paris-Plage, publiée le 18/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180023831W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur CAO / CFAO modélise des pièces et prépare les programmes d'usinage des machines à commande numérique, ou accompagne les entreprises qui déploient ces outils. Les trois offres lues se partagent entre un poste de programmation d'usinage dans le secteur du transport, un poste d'ingénieur d'application chez un éditeur de logiciels de CAO/FAO pour le bois et un poste de conception en CATIA chez un équipementier automobile. C'est le métier le plus proche de l'atelier de cette famille : aucune des trois offres ne cite la thèse.",
+    "week": [
+      "Programmer un parcours d'usinage (fraisage, tournage, rectification) à partir d'un plan, avec ses tolérances, et le simuler avant le lancement.",
+      "Définir la gamme opératoire, les outils, les moyens de serrage et les dispositifs spécifiques d'une pièce.",
+      "Ajuster un programme avec les équipes méthodes et production pour tenir les contraintes de la machine.",
+      "Modéliser et mettre en plan une pièce ou un ensemble dans l'outil de CAO, avec cotation et nomenclature.",
+      "Former un opérateur ou un client à un logiciel, configurer un post-processeur ou documenter une méthode."
+    ],
+    "skills": [
+      {
+        "text": "Lecture de plans et de tolérances, rigueur sur les cotes",
+        "phd": false
+      },
+      {
+        "text": "Logiciels de CAO et de FAO : SolidWorks, CATIA, Creo, Mastercam, Alphacam",
+        "phd": false
+      },
+      {
+        "text": "Usinage et commande numérique : fraisage, tournage, post-processeurs, langages machine",
+        "phd": false
+      },
+      {
+        "text": "Définition de gammes opératoires, d'outillages et de moyens de serrage",
+        "phd": false
+      },
+      {
+        "text": "Pédagogie : former des opérateurs ou des clients à un logiciel",
+        "phd": false
+      },
+      {
+        "text": "Documentation de méthodes et de bonnes pratiques",
+        "phd": true
+      },
+      {
+        "text": "Analyse de problème et esprit d'optimisation, par exemple sur les temps de cycle et les rebuts",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Programmation CFAO : l'offre de Prodigyus, société de conseil en performance industrielle à Lille, vise un diplômé d'une école d'ingénieurs ou d'un bac plus cinq en productique, avec une expérience pratique de la CFAO et de l'usinage, pour des projets du secteur du transport ; l'en-tête de l'Apec affiche deux ans.",
+      "Ingénieur d'application chez un éditeur : l'offre de Computer Assisted Drawing demande un bac plus cinq en productique, conception, mécanique ou filière bois, et une première expérience hors stage dans un environnement CAO/FAO ; l'en-tête de l'Apec affiche deux ans.",
+      "Conception en CATIA : l'offre d'Innova Solutions, une ESN, s'adresse à un dessinateur-projeteur ou à un ingénieur conception CAO (bac plus deux à bac plus cinq) pour un équipementier industriel du secteur automobile, en prestation de services ; le texte demande au moins trois ans d'expérience, alors que l'en-tête affiche un an."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour un salaire propre à ce métier : les familles Apec les plus proches regroupent des profils très différents. Les fourchettes des offres lues figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Sociétés de conseil en performance industrielle comme Prodigyus (Lille), qui cherchent des programmeurs CFAO pour des projets du secteur du transport.",
+      "Éditeurs de logiciels de CAO et de FAO : Eficad (SWOOD, dédié au bois et à l'agencement) recrute des ingénieurs d'application pour le déploiement chez ses clients.",
+      "Sociétés de services numériques comme Innova Solutions, qui placent des concepteurs CATIA chez un équipementier automobile."
+    ],
+    "edge": [
+      "Avoir pratiqué un logiciel de FAO sur une vraie pièce usinée : l'offre de Prodigyus demande une expérience pratique de la CFAO et de l'usinage.",
+      "Savoir former et expliquer : l'offre d'ingénieur d'application met la formation des utilisateurs au même niveau que la technique.",
+      "Des notions de post-processeurs et de langages machine : l'offre d'Eficad les cite comme un plus."
+    ],
+    "pitfalls": [
+      "Croire que le poste est de la recherche en fabrication : il s'agit de produire des programmes et des dossiers fiables et rapidement.",
+      "Négliger l'usinage : une programmation qui ne tient pas compte de la machine, des outils et des serrages est refusée à l'atelier.",
+      "Surestimer le niveau de diplôme attendu : une offre accepte aussi un dessinateur-projeteur de niveau bac plus deux, et une autre affiche un an d'expérience à l'en-tête alors que son texte en demande trois."
+    ],
+    "notForYou": [
+      "Vous voulez dimensionner et justifier des pièces plutôt que préparer leur fabrication.",
+      "Vous n'aimez pas le contact avec l'atelier, les opérateurs ou les clients à former."
+    ],
+    "thisWeek": "Prenez un logiciel de CAO ou de FAO cité dans les offres auquel vous avez accès, modélisez une pièce simple, générez son parcours d'usinage et notez les réglages que vous ne comprenez pas encore.",
+    "jobAd": {
+      "title": "Ingénieur(e) CAO / CFAO",
+      "employer": "Industriel de la mécanique, éditeur de logiciels de CAO/FAO ou société de services",
+      "context": "Le service méthodes ou le bureau d'études a besoin de quelqu'un qui maîtrise les outils de CAO et de FAO pour livrer des programmes et des dossiers de définition fiables, ou pour aider des clients à déployer ces outils. Les offres lues ont été publiées en décembre.",
+      "missions": [
+        "Programmer et optimiser les parcours d'usinage (fraisage, tournage, rectification) conformément aux plans et aux tolérances.",
+        "Préparer les dossiers de production : gammes opératoires, outillages, moyens de serrage, dispositifs spécifiques.",
+        "Simuler et tester les programmes avant le lancement pour garantir la faisabilité et la conformité des pièces.",
+        "Concevoir et modéliser en CAO des pièces et des ensembles, mettre en plan et gérer les nomenclatures.",
+        "Configurer les solutions logicielles et les post-processeurs, et accompagner le démarrage en production des clients.",
+        "Former les opérateurs ou les utilisateurs et documenter les méthodes et les bonnes pratiques."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou un bac plus cinq en productique, en mécanique ou en conception ; une offre accepte un niveau bac plus deux.",
+        "Un à deux ans d'expérience selon l'en-tête des offres lues ; le texte demande une première expérience hors stage chez l'éditeur et au moins trois ans pour l'offre de conception CATIA.",
+        "Maîtrise d'un ou plusieurs logiciels de CAO et de FAO (SolidWorks, CATIA, Mastercam, Alphacam, TopSolid).",
+        "Notions d'usinage, de commande numérique et de post-processeurs.",
+        "Français et anglais professionnels pour le poste chez un éditeur international."
+      ],
+      "conditions": [
+        "CDI à Lille, à La Grande-Motte ou au Touquet-Paris-Plage selon l'offre ; l'offre du Touquet est une prestation de services avec démarrage au début de janvier.",
+        "Salaire annoncé de 37 à 48 k€ brut annuel (offre Ingénieur programmeur CFAO, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 35 à 45 k€ brut annuel (offre Dessinateur-Projeteur Mécanique / Ingénieur Conception CAO - CATIA V5, Apec, consultée en décembre 2026).",
+        "Salaire annoncé à partir de 36 k€ brut annuel (offre Ingénieur d’Application CFAO – SOLIDWORKS / SWOOD, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The CAD/CAM engineer models parts and prepares the machining programs for numerically controlled machines, or helps companies deploy these tools. The three ads read split between a machining programming job in the transport sector, an application engineer job at a CAD/CAM software publisher for woodworking and a CATIA design job at an automotive equipment maker. This is the job closest to the workshop in this family: none of the three ads mentions a thesis.",
+    "week": [
+      "Program a machining path (milling, turning, grinding) from a drawing, with its tolerances, and simulate it before launch.",
+      "Define the operating sequence, tools, clamping means and special fixtures for a part.",
+      "Adjust a program with the methods and production teams to meet the machine's constraints.",
+      "Model and draw a part or assembly in the CAD tool, with tolerancing and bill of materials.",
+      "Train an operator or a customer on a software package, configure a post-processor or document a method."
+    ],
+    "skills": [
+      {
+        "text": "Reading drawings and tolerances, rigour on dimensions",
+        "phd": false
+      },
+      {
+        "text": "CAD and CAM software: SolidWorks, CATIA, Creo, Mastercam, Alphacam",
+        "phd": false
+      },
+      {
+        "text": "Machining and numerical control: milling, turning, post-processors, machine languages",
+        "phd": false
+      },
+      {
+        "text": "Defining operation sequences, tooling and clamping",
+        "phd": false
+      },
+      {
+        "text": "Teaching: training operators or customers on a software package",
+        "phd": false
+      },
+      {
+        "text": "Documenting methods and good practice",
+        "phd": true
+      },
+      {
+        "text": "Problem analysis and an optimising mindset, for example on cycle times and scrap",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "CAM programming: the Prodigyus ad, an industrial performance consulting firm in Lille, targets a graduate of an engineering school or a master's in production engineering, with practical CAD/CAM and machining experience, for transport-sector projects; the Apec header shows two years.",
+      "Application engineer at a vendor: the Computer Assisted Drawing ad asks for a master's in production engineering, design, mechanics or wood technology, and a first experience outside internships in a CAD/CAM environment; the Apec header shows two years.",
+      "CATIA design: the Innova Solutions ad, an IT services firm, is addressed to a draughtsman-designer or a CAD design engineer (two to five years of higher education) for an industrial equipment maker in the automotive sector, as a service contract; the text asks for at least three years of experience, while the header shows one year."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for a salary specific to this job: the closest Apec families group very different profiles. The ranges of the ads read appear in the typical job ad."
+    },
+    "employers": [
+      "Industrial performance consulting firms such as Prodigyus (Lille), looking for CAM programmers for transport-sector projects.",
+      "CAD and CAM software publishers: Eficad (SWOOD, dedicated to woodworking and fitting) recruits application engineers to deploy it at its customers.",
+      "IT services companies such as Innova Solutions, which place CATIA designers with an automotive equipment maker."
+    ],
+    "edge": [
+      "Having used CAM software on a real machined part: the Prodigyus ad asks for practical CAM and machining experience.",
+      "Knowing how to train and explain: the application engineer ad puts user training on a par with the technical side.",
+      "Some knowledge of post-processors and machine languages: the Eficad ad cites them as a plus."
+    ],
+    "pitfalls": [
+      "Believing the job is manufacturing research: the aim is to produce reliable programs and files quickly.",
+      "Neglecting machining: a program that ignores the machine, tools and clamping is rejected in the workshop.",
+      "Overestimating the level of degree expected: one ad also accepts a draughtsman-designer at two years of higher education, and another shows one year of experience in its header while its text asks for three."
+    ],
+    "notForYou": [
+      "You want to size and justify parts rather than prepare their manufacture.",
+      "You dislike contact with the workshop, operators or customers to train."
+    ],
+    "thisWeek": "Take a CAD or CAM package named in the ads that you have access to, model a simple part, generate its machining toolpath and note the settings you do not yet understand.",
+    "jobAd": {
+      "title": "CAD / CAM engineer",
+      "employer": "Mechanical manufacturer, CAD/CAM software vendor or service company",
+      "context": "The methods department or design office needs someone who masters CAD and CAM tools to deliver reliable programs and definition files, or to help customers deploy these tools. The ads read were published in December.",
+      "missions": [
+        "Program and optimise machining paths (milling, turning, grinding) in line with drawings and tolerances.",
+        "Prepare production files: operating sequences, tooling, clamping means, special fixtures.",
+        "Simulate and test programs before launch to guarantee feasibility and conformity of the parts.",
+        "Design and model parts and assemblies in CAD, draw them and manage bills of materials.",
+        "Configure software solutions and post-processors, and support customers' start of production.",
+        "Train operators or users and document methods and good practice."
+      ],
+      "profile": [
+        "An engineering degree or a master's in production engineering, mechanics or design; one ad accepts two years of higher education.",
+        "One to two years of experience according to the headers of the ads read; the text asks for a first experience outside internships at the publisher and at least three years for the CATIA design ad.",
+        "Mastery of one or more CAD and CAM packages (SolidWorks, CATIA, Mastercam, Alphacam, TopSolid).",
+        "Notions of machining, numerical control and post-processors.",
+        "Professional French and English for the post at an international vendor."
+      ],
+      "conditions": [
+        "Permanent contract in Lille, La Grande-Motte or Le Touquet-Paris-Plage depending on the ad; the Le Touquet ad is a service contract starting in early January.",
+        "Salary advertised at €37k to €48k gross per year (Ingénieur programmeur CFAO ad, Apec, consulted December 2026).",
+        "Salary advertised at €35k to €45k gross per year (Dessinateur-Projeteur Mécanique / Ingénieur Conception CAO - CATIA V5 ad, Apec, consulted December 2026).",
+        "Salary advertised from €36k gross per year (Ingénieur d’Application CFAO – SOLIDWORKS / SWOOD ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

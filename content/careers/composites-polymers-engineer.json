@@ -1,0 +1,249 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "composites-polymers-engineer",
+  "slug": "ingenieur-composites-polymeres",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur matériaux composites",
+    "Ingénieur matériaux et procédés composite",
+    "Ingénieur conception composite",
+    "Ingénieur matériaux non-métalliques",
+    "Composites engineer"
+  ],
+  "search": "ingénieur composites",
+  "research": false,
+  "related": [
+    "materials-metallurgy-engineer",
+    "structural-analysis-engineer",
+    "industrialization-methods-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur(e) Matériaux Composites, Hélicoptères Guimbal (constructeur d'hélicoptères légers), Apec, publiée le 16/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179998422W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur-e matériaux et procédés composite, Safran Seats (sièges d'avion), Apec, publiée le 17/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180008851W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Conception Composite, Groupe Ingeliance (ingénierie, mission dans le naval), Apec, publiée le 09/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179961463W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur.e Matériaux non-métalliques, Flexi France (technologies pour l'énergie), Apec, publiée le 09/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179960468W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur composites ou polymères développe des pièces et des matériaux en fibres et résines ou en polymères : choix du matériau, dimensionnement, plan de drapage, procédé de mise en œuvre, essais. Selon l'employeur, le poste penche vers la conception d'une structure (hélicoptère, navire), vers le support matériaux et procédés d'une usine (sièges d'avion) ou vers la caractérisation des polymères (extrusion, coating, injection).",
+    "week": [
+      "Établir ou corriger un plan de drapage et dimensionner une pièce de structure composite avec le bureau d'études.",
+      "Rédiger ou mettre à jour une spécification matière ou procédé et vérifier les données des fournisseurs pour un nouvel ingrédient.",
+      "Traiter une péremption, une obsolescence ou une dérogation matière signalée par la production.",
+      "Préparer un essai de caractérisation de polymère ou une campagne d'essais de certification au sol.",
+      "Aider l'atelier au moulage ou à l'assemblage d'une pièce prototype et ajuster l'outillage avec les spécialistes méthodes."
+    ],
+    "skills": [
+      {
+        "text": "Comportement mécanique des matériaux et résistance des matériaux",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'étude et d'argumentaires techniques",
+        "phd": true
+      },
+      {
+        "text": "Chimie des polymères : lien entre formulation, structure et propriétés",
+        "phd": true
+      },
+      {
+        "text": "Procédés de mise en œuvre : préimprégnés, infusion, RTM, moulage, extrusion, coating, injection",
+        "phd": false
+      },
+      {
+        "text": "Conception assistée par ordinateur, idéalement CATIA",
+        "phd": false
+      },
+      {
+        "text": "Calcul par éléments finis avec ANSYS ou Abaqus",
+        "phd": false
+      },
+      {
+        "text": "Qualité des procédés spéciaux et environnement certifié aéronautique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'Hélicoptères Guimbal, constructeur d'hélicoptères légers à Aix-en-Provence, accepte tous les niveaux d'expérience (en-tête de l'Apec) avec un bac plus cinq ingénieur ou équivalent, une formation si possible aux préimprégnés et du goût pour la pratique.",
+      "L'offre de Flexi France (groupe TechnipFMC, technologies pour l'énergie), au Trait, demande un bac plus cinq ingénieur spécialisé en matériaux polymères ; l'en-tête affiche deux ans d'expérience, le texte indique « poste ouvert aux diplômés ».",
+      "Les offres de Safran Seats et d'Ingeliance demandent une expérience démontrée dans les composites : l'en-tête de l'Apec indique au moins deux ans pour Safran Seats et au moins trois ans pour Ingeliance, dont le texte exige cinq ans sur des pièces composites de grandes dimensions."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie en matériaux », qui inclut l'ingénieur plasturgie : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 63 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus : ce ne sont pas des salaires d'embauche. Les fourchettes des offres sont citées dans la fiche de poste type."
+    },
+    "employers": [
+      "Constructeurs aéronautiques : un constructeur d'hélicoptères légers et un équipementier de sièges d'avion dont un centre d'excellence composite fabrique des coques (offres Guimbal et Safran Seats).",
+      "Sociétés d'ingénierie qui placent des ingénieurs composites chez un client du naval (offre Ingeliance).",
+      "Industriels de l'énergie qui développent des polymères pour leurs produits, comme Flexi France (groupe TechnipFMC)."
+    ],
+    "edge": [
+      "Avoir manipulé des préimprégnés, de l'infusion ou du RTM, même en laboratoire, et pouvoir le dire en termes de procédé.",
+      "Savoir relier un essai de caractérisation à une règle de dimensionnement, comme le demande l'offre de Flexi France.",
+      "Une formation en conception (CATIA) et en calcul éléments finis, citées dans plusieurs offres, vous place en conception plutôt qu'en support."
+    ],
+    "pitfalls": [
+      "L'étiquette « composites » couvre des postes très différents : conception de structure, support de production, caractérisation de polymères. Lisez les missions avant de postuler.",
+      "Les offres de conception de grandes pièces demandent souvent plusieurs années de réalisation de pièces composites.",
+      "En aéronautique, le poste s'exerce dans un environnement certifié : la traçabilité et les dérogations prennent beaucoup de temps."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur la modélisation sans voir les pièces ni l'atelier.",
+      "Vous refusez un poste d'appui à la production fait de spécifications, de péremptions et de dérogations."
+    ],
+    "thisWeek": "Dans la liste Apec « ingénieur composites », sélectionnez trois offres : une de conception, une de matériaux et procédés, une de polymères, puis écrivez pour chacune les trois procédés cités et ceux que vous avez déjà pratiqués.",
+    "jobAd": {
+      "title": "Ingénieur(e) matériaux et procédés composites",
+      "employer": "Constructeur ou équipementier aéronautique, société d'ingénierie du naval ou industriel de l'énergie",
+      "context": "Le poste concerne le développement ou le support de pièces en composites ou en polymères, au contact du bureau d'études, de la production et des essais.",
+      "missions": [
+        "Comprendre l'architecture de la structure composite et dimensionner en détail les pièces principales, avec leur plan de drapage.",
+        "Participer avec les méthodes à la conception des outillages de fabrication et d'assemblage et assister l'atelier sur les pièces prototypes.",
+        "Rédiger et gérer les spécifications de matières et de procédés, valider les données d'entrée des fournisseurs et intégrer les nouvelles données réglementaires.",
+        "Qualifier les procédés spéciaux en appui des auditeurs qualité, traiter péremptions, obsolescences et dérogations.",
+        "Piloter des études et des essais de caractérisation de polymères et contribuer à la sélection et à la qualification des matériaux.",
+        "Préparer les essais au sol de certification, puis les essais en vol, ou les essais de validation du prototype."
+      ],
+      "profile": [
+        "Bac plus cinq ingénieur, spécialisé en matériaux composites, en polymères ou en mécanique.",
+        "Expérience selon l'offre : tous niveaux acceptés (Guimbal), au moins deux ans à l'en-tête (Safran Seats, Flexi France), cinq ans dans le texte pour des pièces de grandes dimensions (Ingeliance, trois ans à l'en-tête).",
+        "Pratique des préimprégnés, de l'infusion, du RTM ou, pour les polymères, de l'extrusion, du coating et de l'injection.",
+        "CAO, idéalement CATIA, culture de résistance des matériaux et simulation ANSYS ou Abaqus selon le poste.",
+        "Anglais professionnel pour l'offre de polymères."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres, à Aix-en-Provence, à Saint-Crépin-Ibouvillers, à Angoulême ou au Trait.",
+        "Salaire annoncé de 35 à 50 k€ brut annuel (offre Ingénieur(e) Matériaux Composites, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 33 à 40 k€ brut annuel (offre Ingénieur Conception Composite, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 48 à 86 k€ brut annuel, fourchette très large (offre Ingénieur.e Matériaux non-métalliques, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The composites or polymers engineer develops parts and materials made of fibres and resins or polymers: material choice, sizing, ply layup, processing route, tests. Depending on the employer, the post leans toward structure design (helicopter, ship), toward materials and process support for a plant (aircraft seats) or toward polymer characterisation (extrusion, coating, injection).",
+    "week": [
+      "Build or correct a ply layup plan and size a composite structural part with the design office.",
+      "Write or update a material or process specification and check supplier data for a new ingredient.",
+      "Handle an expiry, an obsolescence or a material deviation reported by production.",
+      "Prepare a polymer characterisation test or a ground certification test campaign.",
+      "Help the workshop with moulding or assembling a prototype part and adjust tooling with the methods specialists."
+    ],
+    "skills": [
+      {
+        "text": "Mechanical behaviour of materials and strength of materials",
+        "phd": true
+      },
+      {
+        "text": "Writing study reports and technical arguments",
+        "phd": true
+      },
+      {
+        "text": "Polymer chemistry: link between formulation, structure and properties",
+        "phd": true
+      },
+      {
+        "text": "Processing routes: prepregs, infusion, RTM, moulding, extrusion, coating, injection",
+        "phd": false
+      },
+      {
+        "text": "Computer-aided design, ideally CATIA",
+        "phd": false
+      },
+      {
+        "text": "Finite element analysis with ANSYS or Abaqus",
+        "phd": false
+      },
+      {
+        "text": "Special process quality and certified aerospace environment",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Hélicoptères Guimbal ad, a light helicopter maker in Aix-en-Provence, accepts all experience levels (Apec header) with a master's-level engineering degree or equivalent, training and if possible experience with prepregs, and a taste for hands-on work.",
+      "The Flexi France ad (TechnipFMC group, energy technologies), in Le Trait, asks for a master's-level engineer specialised in polymer materials; the header shows two years of experience, the text says \"post open to graduates\".",
+      "The Safran Seats and Ingeliance ads ask for demonstrated composites experience: the Apec header shows at least two years for Safran Seats and at least three for Ingeliance, whose text requires five years on large composite parts."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"materials engineering jobs\", which includes the plastics engineer: median €46k gross per year among private-sector managers; 80% earn between €39k and €63k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together: these are not starting salaries. The ad ranges are quoted in the typical job ad."
+    },
+    "employers": [
+      "Aircraft manufacturers: a light helicopter maker and an aircraft seat supplier whose composite centre of excellence makes shells (Guimbal and Safran Seats ads).",
+      "Engineering firms placing composites engineers with a naval client (Ingeliance ad).",
+      "Energy industrial firms that develop polymers for their products, such as Flexi France (TechnipFMC group)."
+    ],
+    "edge": [
+      "Having handled prepregs, infusion or RTM, even in a laboratory, and being able to describe it as a process.",
+      "Being able to link a characterisation test to a design rule, as the Flexi France ad asks.",
+      "Training in design (CATIA) and finite element analysis, cited in several ads, puts you in design rather than support."
+    ],
+    "pitfalls": [
+      "The \"composites\" label covers very different posts: structure design, production support, polymer characterisation. Read the missions before applying.",
+      "Ads for large-part design often ask for several years of making composite parts.",
+      "In aerospace, the post is exercised in a certified environment: traceability and deviations take a lot of time."
+    ],
+    "notForYou": [
+      "You want to stay on modelling without seeing the parts or the workshop.",
+      "You refuse a production support post made of specifications, expiries and deviations."
+    ],
+    "thisWeek": "In the Apec list \"ingénieur composites\", select three ads: one design, one materials and processes, one polymers, then write for each the three processes cited and those you have already practised.",
+    "jobAd": {
+      "title": "Composites Materials and Processes Engineer",
+      "employer": "Aircraft manufacturer or supplier, naval engineering firm or energy manufacturer",
+      "context": "The post covers the development or support of composite or polymer parts, working with the design office, production and testing.",
+      "missions": [
+        "Understand the architecture of the composite structure and size the main parts in detail, with their ply layup plan.",
+        "Take part with the methods team in designing manufacturing and assembly tooling and assist the workshop on prototype parts.",
+        "Write and manage material and process specifications, validate supplier input data and integrate new regulatory data.",
+        "Qualify special processes in support of quality auditors, handle expiries, obsolescences and deviations.",
+        "Lead polymer characterisation studies and tests and contribute to material selection and qualification.",
+        "Prepare ground certification tests, then flight tests, or the validation tests of the prototype."
+      ],
+      "profile": [
+        "Master's-level engineering degree, specialised in composite materials, polymers or mechanics.",
+        "Experience depends on the ad: all levels accepted (Guimbal), at least two years in the header (Safran Seats, Flexi France), five years in the text for large parts (Ingeliance, three years in the header).",
+        "Practice of prepregs, infusion, RTM or, for polymers, extrusion, coating and injection.",
+        "CAD, ideally CATIA, strength of materials background and ANSYS or Abaqus simulation depending on the post.",
+        "Professional English for the polymer ad."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads, in Aix-en-Provence, Saint-Crépin-Ibouvillers, Angoulême or Le Trait.",
+        "Salary advertised at €35k to €50k gross per year (Ingénieur(e) Matériaux Composites ad, Apec, consulted December 2026).",
+        "Salary advertised at €33k to €40k gross per year (Ingénieur Conception Composite ad, Apec, consulted December 2026).",
+        "Salary advertised at €48k to €86k gross per year, a very wide range (Ingénieur.e Matériaux non-métalliques ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

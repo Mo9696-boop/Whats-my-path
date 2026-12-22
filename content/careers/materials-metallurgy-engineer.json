@@ -1,0 +1,242 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "materials-metallurgy-engineer",
+  "slug": "ingenieur-materiaux",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur matériaux",
+    "Ingénieur matériaux et procédés",
+    "Ingénieur matériaux métalliques",
+    "Ingénieur caractérisation des matériaux",
+    "Materials engineer"
+  ],
+  "search": "ingénieur matériaux",
+  "research": false,
+  "related": [
+    "composites-polymers-engineer",
+    "test-trials-engineer",
+    "structural-analysis-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Matériaux, Roxel (propulsion solide pour missiles et roquettes), Apec, publiée le 04/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179932283W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur matériaux X/F/H, House of Aby (groupe de conseil en ingénierie), Apec, publiée le 18/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022916W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Matériaux & Procédés F/H, TerX (conseil en ingénierie), Apec, publiée le 21/12/2026, en ligne à la consultation",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180025188W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur matériaux choisit, qualifie et fait évoluer les matériaux et les procédés d'un produit industriel : alliages, céramiques, assemblages brasés ou soudés, matériaux énergétiques. Il passe du laboratoire à la production avec des plans d'essais, des rapports et un appui aux ateliers. Les offres lues en décembre sont surtout dans l'aéronautique, la défense et chez des sociétés de conseil en ingénierie.",
+    "week": [
+      "Rédiger un programme de travail avec coûts, délais et risques, puis le faire valider par le responsable du domaine.",
+      "Définir un plan d'essais de caractérisation ou de qualification et suivre sa réalisation au laboratoire ou chez un prestataire.",
+      "Exploiter les résultats, les synthétiser dans une note et conclure sur l'emploi d'un matériau ou d'un procédé.",
+      "Appuyer la production sur un problème de procédé : traitement thermique, brasage, polissage, conditions de stockage des pièces.",
+      "Traiter une obsolescence dans une nomenclature ou une dérogation matière avec les normes en vigueur."
+    ],
+    "skills": [
+      {
+        "text": "Caractérisation des matériaux et exploitation critique des essais",
+        "phd": true
+      },
+      {
+        "text": "Recherche bibliographique et rédaction de rapports techniques",
+        "phd": true
+      },
+      {
+        "text": "Conduite d'un projet technique du laboratoire à l'industrialisation",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des matériaux métalliques et céramiques et de leurs procédés d'assemblage : brasure, soudure, dépôt sous vide",
+        "phd": false
+      },
+      {
+        "text": "Analyse de risques de type AMDEC et fiabilisation de procédés",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet : planification, suivi, diagramme de Gantt",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de House of Aby (marque de conseil en ingénierie Abylsen), à Toulouse, demande un diplôme d'ingénieur minimum en matériaux, chimie, polymères, textile ou mécanique, ou un doctorat en science des matériaux, et accepte tous les niveaux d'expérience (en-tête de l'Apec).",
+      "L'offre de TerX, une société de conseil en ingénierie à Athis-Mons, vise un ingénieur d'origine mécanique et matériaux avec quatre ans d'expérience minimum dans le texte (trois ans à l'en-tête), en bureau d'études sur les matériaux métalliques, avec des connaissances en céramique et en procédés d'assemblage.",
+      "L'offre de Roxel, qui fabrique des systèmes de propulsion solide pour roquettes et missiles, demande un diplôme d'ingénieur en matériaux ou en chimie et cinq ans d'expérience minimum : c'est un poste de responsable des matériaux inertes, pas une entrée de carrière."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie en matériaux » : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 63 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe les ingénieurs matériaux, métallurgistes, plasturgistes et soudeurs déjà en poste, tous âges confondus : ce ne sont pas des salaires d'embauche. Les fourchettes des offres sont citées dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de propulsion solide pour roquettes et missiles, qui gèrent des matériaux inertes et leurs procédés de fabrication (offre Roxel).",
+      "Sociétés de conseil en ingénierie qui placent des ingénieurs matériaux chez leurs clients industriels (offres House of Aby et TerX) ; le groupe House of Aby cite l'aéronautique, le nucléaire, le pharmaceutique et le ferroviaire."
+    ],
+    "edge": [
+      "Une thèse en science des matériaux est citée comme alternative au diplôme d'ingénieur dans l'offre de House of Aby : mettez en avant vos techniques de caractérisation et vos plans d'essais.",
+      "Montrer que vous savez passer du résultat de laboratoire à une décision d'industrialisation, avec coûts, délais et risques.",
+      "Citer des procédés précis (brasage, traitement thermique, dépôt sous vide, collage, formulation) plutôt que « matériaux » en général."
+    ],
+    "pitfalls": [
+      "Les offres lues vont d'un poste ouvert à tous les niveaux (House of Aby) à cinq ans minimum (Roxel) : lisez le texte, pas seulement l'en-tête, et visez d'abord les postes de conseil ou d'appui.",
+      "Une partie des offres passe par des sociétés de conseil : la mission réelle et le client ne sont connus qu'à l'entretien.",
+      "Le poste est souvent un poste d'appui à la production, avec peu de recherche : attendez-vous à des sujets de stockage, d'obsolescence ou de non-conformité."
+    ],
+    "notForYou": [
+      "Vous voulez publier et explorer des matériaux nouveaux sans contrainte de coût ni de délai.",
+      "Vous ne supportez pas la rédaction de notes, de spécifications et de dossiers de qualification."
+    ],
+    "thisWeek": "Ouvrez la liste Apec « ingénieur matériaux », choisissez trois offres et notez dans un tableau les procédés et matériaux cités (brasure, céramique, traitement thermique) : ce sont vos mots-clés de CV.",
+    "jobAd": {
+      "title": "Ingénieur(e) matériaux et procédés",
+      "employer": "Société de conseil en ingénierie ou industriel de l'aéronautique et de la défense",
+      "context": "Le poste suit un matériau ou un procédé depuis le besoin jusqu'à la production, au sein d'un département matériaux et laboratoire ou chez un client industriel du conseil.",
+      "missions": [
+        "Rédiger les programmes de travail (coûts, délais, risques) et piloter leur réalisation, en interne ou chez des sociétés extérieures.",
+        "Définir et dérouler des plans d'essais de qualification, de caractérisation et de validation technique.",
+        "Développer de nouvelles méthodes de production, par exemple brasure, polissage ou traitement thermique, et qualifier les moyens d'essais et de production.",
+        "Exploiter les résultats, rédiger les notes et les rapports d'essais et les présenter aux clients ou au responsable de pôle.",
+        "Analyser les risques (AMDEC), traiter les obsolescences des nomenclatures selon les normes et appuyer la production.",
+        "Assurer la veille technologique sur les matériaux, les procédés et les équipements."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en matériaux, chimie, polymères ou mécanique, ou doctorat en science des matériaux (offre House of Aby).",
+        "Expérience demandée très variable : tous niveaux acceptés dans une offre (House of Aby), quatre ans dans le texte de TerX (trois ans à l'en-tête de l'Apec), cinq ans minimum dans l'offre Roxel.",
+        "Connaissances des matériaux métalliques et céramiques et des procédés d'assemblage (brasure, soudure, dépôt sous vide) chez TerX ; chimie des matériaux, formulation, caractérisation, mélange et collage chez Roxel.",
+        "Maîtrise de la gestion de projet et rigueur dans la rédaction.",
+        "Anglais professionnel (niveau intermédiaire supérieur minimum dans l'offre House of Aby)."
+      ],
+      "conditions": [
+        "CDI dans les trois offres, à Toulouse, à Athis-Mons ou à Saint-Médard-en-Jalles ; télétravail ponctuel mentionné.",
+        "Salaire annoncé de 45 à 50 k€ brut annuel (offre Ingénieur Matériaux & Procédés, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 35 à 45 k€ brut annuel (offre Ingénieur matériaux X/F/H, Apec, consultée en décembre 2026).",
+        "Salaire annoncé à partir de 45 k€ brut annuel (offre Ingénieur Matériaux, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The materials engineer chooses, qualifies and develops the materials and processes of an industrial product: alloys, ceramics, brazed or welded assemblies, energetic materials. The work runs from the laboratory to production, with test plans, reports and support to the workshops. The ads read in December are mostly in aerospace, defence and engineering consultancies.",
+    "week": [
+      "Write a work programme with costs, deadlines and risks, then have it validated by the domain lead.",
+      "Define a characterisation or qualification test plan and follow its execution in the laboratory or at a contractor.",
+      "Analyse the results, summarise them in a note and conclude on the use of a material or process.",
+      "Support production on a process issue: heat treatment, brazing, polishing, storage conditions of parts.",
+      "Handle an obsolescence in a bill of materials or a material deviation with the applicable standards."
+    ],
+    "skills": [
+      {
+        "text": "Materials characterisation and critical analysis of test results",
+        "phd": true
+      },
+      {
+        "text": "Literature search and technical report writing",
+        "phd": true
+      },
+      {
+        "text": "Running a technical project from the laboratory to industrialisation",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of metallic and ceramic materials and of their joining processes: brazing, welding, vacuum deposition",
+        "phd": false
+      },
+      {
+        "text": "Risk analysis such as FMEA (AMDEC) and process reliability",
+        "phd": false
+      },
+      {
+        "text": "Project management: planning, follow-up, Gantt chart",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The House of Aby ad (a brand of the engineering consultancy Abylsen), in Toulouse, asks for a minimum engineering degree in materials, chemistry, polymers, textiles or mechanics, or a doctorate in materials science, and accepts all experience levels (Apec header).",
+      "The TerX ad, an engineering consultancy in Athis-Mons, targets an engineer with a mechanics and materials background and four years of experience minimum in the text (three years in the header), in a design office on metallic materials, with knowledge of ceramics and assembly processes.",
+      "The Roxel ad, a maker of solid propulsion systems for rockets and missiles, asks for an engineering degree in materials or chemistry and five years of experience minimum: it is a post as head of inert materials, not an entry-level role."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"materials engineering jobs\": median €46k gross per year among private-sector managers; 80% earn between €39k and €63k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups materials engineers, metallurgists, plastics engineers and welding engineers already in post, all ages together: these are not starting salaries. The ad ranges are quoted in the typical job ad."
+    },
+    "employers": [
+      "Makers of solid propulsion for rockets and missiles, which manage inert materials and their manufacturing processes (Roxel ad).",
+      "Engineering consultancies that place materials engineers at their industrial clients (House of Aby and TerX ads); the House of Aby group cites aerospace, nuclear, pharmaceuticals and rail."
+    ],
+    "edge": [
+      "A doctorate in materials science is cited as an alternative to an engineering degree in the House of Aby ad: highlight your characterisation techniques and test plans.",
+      "Show that you can move from a laboratory result to an industrialisation decision, with costs, deadlines and risks.",
+      "Name precise processes (brazing, heat treatment, vacuum deposition, bonding, formulation) rather than \"materials\" in general."
+    ],
+    "pitfalls": [
+      "The ads read range from a post open to all levels (House of Aby) to five years minimum (Roxel): read the text, not only the header, and aim first at consulting or support posts.",
+      "Part of the ads go through consultancies: the real assignment and the client are only known at interview.",
+      "The post is often production support with little research: expect storage, obsolescence or non-conformity topics."
+    ],
+    "notForYou": [
+      "You want to publish and explore new materials with no cost or deadline constraint.",
+      "You cannot stand writing notes, specifications and qualification files."
+    ],
+    "thisWeek": "Open the Apec list \"ingénieur matériaux\", pick three ads and note in a table the processes and materials they cite (brazing, ceramics, heat treatment): these are your CV keywords.",
+    "jobAd": {
+      "title": "Materials and Processes Engineer",
+      "employer": "Engineering consultancy or aerospace and defence manufacturer",
+      "context": "The post follows a material or process from the need to production, within a materials and laboratory department or at an industrial client of the consultancy.",
+      "missions": [
+        "Write the work programmes (costs, deadlines, risks) and lead their execution, in-house or with outside companies.",
+        "Define and run qualification, characterisation and technical validation test plans.",
+        "Develop new production methods, for example brazing, polishing or heat treatment, and qualify test and production means.",
+        "Analyse the results, write the notes and test reports and present them to customers or the domain lead.",
+        "Analyse risks (FMEA), handle bill-of-materials obsolescences against the standards and support production.",
+        "Keep up technology watch on materials, processes and equipment."
+      ],
+      "profile": [
+        "Engineering degree in materials, chemistry, polymers or mechanics, or doctorate in materials science (House of Aby ad).",
+        "Experience asked for varies widely: all levels accepted in one ad (House of Aby), four years in the TerX text (three years in the Apec header), five years minimum in the Roxel ad.",
+        "Knowledge of metallic and ceramic materials and assembly processes (brazing, welding, vacuum deposition) at TerX; materials chemistry, formulation, characterisation, mixing and bonding at Roxel.",
+        "Command of project management and rigour in writing.",
+        "Professional English (upper-intermediate level minimum in the House of Aby ad)."
+      ],
+      "conditions": [
+        "Permanent contract in all three ads, in Toulouse, Athis-Mons or Saint-Médard-en-Jalles; occasional remote work mentioned.",
+        "Salary advertised at €45k to €50k gross per year (Ingénieur Matériaux & Procédés ad, Apec, consulted December 2026).",
+        "Salary advertised at €35k to €45k gross per year (Ingénieur matériaux X/F/H ad, Apec, consulted December 2026).",
+        "Salary advertised from €45k gross per year (Ingénieur Matériaux ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

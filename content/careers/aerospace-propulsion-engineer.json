@@ -1,0 +1,240 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "aerospace-propulsion-engineer",
+  "slug": "ingenieur-aeronautique-propulsion",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur systèmes propulsifs",
+    "Ingénieur aéronautique propulsion",
+    "Ingénieur intégration ensemble propulsif",
+    "Ingénieur essais propulsion",
+    "Propulsion engineer"
+  ],
+  "search": "ingénieur propulsion",
+  "research": false,
+  "related": [
+    "thermal-engineer",
+    "space-systems-engineer",
+    "test-trials-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Systèmes Propulsifs, Michael Page, Apec (publiée le 08/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179950590W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur BE Intégration des Systèmes Externes et de l'Ensemble Propulsif, motoriste, Apec (relayée par Hellowork, publiée le 11/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179972273W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Essais Propulsion, société d'ingénierie pour le spatial, Apec (publiée le 11/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179975883W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur propulsion aide à concevoir, intégrer et tester la motorisation d'un avion ou d'un lanceur, en pilotant un sous-ensemble technique de l'étude à l'essai. Sous ce titre, les offres lues décrivent trois postes différents : ingénieur système propulsif, ingénieur d'intégration du moteur et de ses équipements, ingénieur d'essais de moteurs-fusées. L'offre de système propulsif affiche « aucune expérience exigée » à l'en-tête mais demande huit ans dans son texte ; celle d'intégration chez un motoriste est ouverte à tous niveaux ; celle d'essais demande trois ans dans son texte.",
+    "week": [
+      "Contribuer aux études d'architecture du système propulsif et aux arbitrages techniques avec les autres systèmes de l'avion.",
+      "Piloter les revues d'intégration : interfaces, plans d'installation, coupes moteur, masse du moteur et de ses équipements.",
+      "Préparer des plans d'essais et des procédures de validation ; analyser les mesures pour orienter les essais suivants.",
+      "Suivre les fournisseurs et les partenaires industriels et rédiger les spécifications.",
+      "Alimenter les dossiers de sécurité, de fiabilité et de certification."
+    ],
+    "skills": [
+      {
+        "text": "Thermodynamique, mécanique des fluides et turbomachines",
+        "phd": true
+      },
+      {
+        "text": "Analyse de données d'essais et lecture de performances",
+        "phd": true
+      },
+      {
+        "text": "Python et outils de calcul de propulsion (par exemple CEA, cité dans l'offre d'essais)",
+        "phd": false
+      },
+      {
+        "text": "Ingénierie système : exigences, cycle en V, vérification et validation",
+        "phd": false
+      },
+      {
+        "text": "Conception mécanique et maquette numérique (CATIA, Siemens NX) pour l'intégration",
+        "phd": false
+      },
+      {
+        "text": "Analyses de sécurité, de fiabilité et dossiers de certification",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique et coordination d'équipes pluridisciplinaires",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Moteurs d'avion : l'offre de Safran Aircraft Engines, au bureau d'études Intégration des systèmes externes et de l'ensemble propulsif (Direction des systèmes propulsifs), est affichée ouverte à tous niveaux d'expérience, avec une spécialisation en conception mécanique et CATIA.",
+      "Essais de moteurs-fusées : l'offre bordelaise de CTS demande un diplôme d'ingénieur, un master ou un doctorat en aéronautique, spatial ou mécanique, avec au moins trois ans d'essais propulsion ou domaine connexe, de solides connaissances en propulsion, en chimie de la propulsion, en thermodynamique et en mécanique des fluides.",
+      "Système propulsif d'avion : l'offre toulousaine de Michael Page, pour une entreprise aéronautique innovante, demande au moins huit ans d'expérience dans l'ingénierie des systèmes propulsifs alors que l'en-tête de l'Apec affiche « aucune expérience exigée » ; c'est un poste de pilotage, pas d'entrée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie mécanique » (qui regroupe l'ingénieur motoriste) : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 36 et 59 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres en poste, tous âges confondus, dans des métiers mécaniques variés ; ce ne sont pas des salaires d'embauche ni un chiffre propre à la propulsion. Les fourchettes affichées par deux offres figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Motoristes aéronautiques, dont les directions de systèmes propulsifs qui travaillent sur des moteurs civils et militaires avec les avionneurs.",
+      "Entreprises aéronautiques innovantes qui recrutent des ingénieurs systèmes propulsifs à Toulouse, via des cabinets de recrutement comme Michael Page.",
+      "Sociétés d'ingénierie comme CTS, qui placent des ingénieurs d'essais sur des moteurs-fusées et des composants, pour des clients du spatial."
+    ],
+    "edge": [
+      "L'offre d'essais spatiaux cite le doctorat parmi les diplômes acceptés : une thèse en propulsion, combustion ou turbomachines s'y valorise.",
+      "Savoir lire un schéma de tuyauterie et d'instrumentation (P et ID) et en tirer une séquence d'essai : l'offre d'essais le demande.",
+      "Connaître la logique de certification et de sécurité : une offre la place au cœur du poste."
+    ],
+    "pitfalls": [
+      "Chercher « propulsion » sans préciser : le mot recouvre l'architecture, l'intégration et l'essai, trois métiers aux compétences différentes.",
+      "Postuler à l'offre de système propulsif sans avoir piloté de l'équipement : l'exigence de huit ans figure dans le texte, malgré l'en-tête « aucune expérience exigée »."
+    ],
+    "notForYou": [
+      "Vous voulez rester au calcul pur sans jamais traiter d'interfaces, de fournisseurs ou de planning.",
+      "Les campagnes sur banc d'essais, avec leurs analyses de risques et leurs journées de pilotage, ne vous attirent pas, si vous visez l'essai."
+    ],
+    "thisWeek": "Lisez l'offre d'intégration du motoriste dans la fiche de poste type, puis dessinez l'arborescence des interfaces d'un moteur d'avion (module, nacelle, suspensions, équipements) et repérez les trois dont vous ne connaissez pas le rôle.",
+    "jobAd": {
+      "title": "Ingénieur(e) propulsion (système, intégration ou essais)",
+      "employer": "Motoriste aéronautique, entreprise aéronautique innovante, société d'ingénierie pour le spatial",
+      "context": "Une direction de systèmes propulsifs ou un service d'essais cherche un ingénieur pour intégrer, spécifier ou tester le système propulsif d'un avion ou d'un lanceur. Les trois offres lues ont été publiées en décembre.",
+      "missions": [
+        "Piloter ou réaliser les études d'intégration physique des modules du moteur (turbomachine, nacelle, suspensions) et de l'installation des équipements.",
+        "Contribuer à l'architecture du système propulsif, évaluer ses performances et définir ses interfaces avec les autres systèmes de l'avion.",
+        "Piloter les revues d'intégration : interfaces, plans d'installation, coupes moteur, suivi de la masse et de la nomenclature.",
+        "Préparer et conduire des essais de moteurs-fusées et de composants : plans d'essais, analyses de risques, séquences d'essai à partir des schémas P et ID.",
+        "Analyser les données d'essais pour orienter les essais suivants et rédiger procédures et rapports.",
+        "Rédiger les spécifications, suivre les fournisseurs et préparer les dossiers de certification."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en aéronautique, en mécanique des fluides ou équivalent ; master ou doctorat cités dans l'offre d'essais spatiaux.",
+        "Expérience : huit ans minimum pour le système propulsif d'avion ; deux ans à l'en-tête et trois ans dans le texte de l'offre d'essais ; tous niveaux à l'en-tête pour l'intégration chez le motoriste.",
+        "Connaissances en propulsion, chimie de la propulsion, thermodynamique, mécanique des fluides et turbomachines.",
+        "CAO (CATIA, Siemens NX), maquette numérique, outils de calcul de propulsion, Python apprécié.",
+        "Rigueur, autonomie et capacité à coordonner des équipes pluridisciplinaires."
+      ],
+      "conditions": [
+        "CDI dans les trois offres : Toulouse, Moissy-Cramayel, Bordeaux ; sans télétravail pour l'offre d'essais.",
+        "Salaire annoncé de 50 000 à 65 000 € brut annuels pour le système propulsif d'avion (offre Ingénieur Systèmes Propulsifs, Apec, consultée en décembre 2026).",
+        "Salaire annoncé à partir de 40 000 € brut annuels pour les essais de propulsion spatiale (offre Ingénieur Essais Propulsion, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The propulsion engineer helps design, integrate and test the propulsion of an aircraft or a launcher, leading a technical subassembly from study to test. Under this title, the ads read describe three different jobs: propulsion system engineer, engine and equipment integration engineer, rocket engine test engineer. The propulsion system ad shows \"no experience required\" in its header but asks for eight years in its text; the integration ad at an engine maker is open to all levels; the test ad asks for three years in its text.",
+    "week": [
+      "Contribute to propulsion system architecture studies and technical trade-offs with the aircraft's other systems.",
+      "Lead integration reviews: interfaces, installation drawings, engine cross-sections, weight of the engine and its equipment.",
+      "Prepare test plans and validation procedures; analyse measurements to steer the next tests.",
+      "Follow suppliers and industrial partners and write specifications.",
+      "Feed safety, reliability and certification files."
+    ],
+    "skills": [
+      {
+        "text": "Thermodynamics, fluid mechanics and turbomachinery",
+        "phd": true
+      },
+      {
+        "text": "Test data analysis and performance reading",
+        "phd": true
+      },
+      {
+        "text": "Python and propulsion calculation tools (for example CEA, cited in the test ad)",
+        "phd": false
+      },
+      {
+        "text": "Systems engineering: requirements, V-cycle, verification and validation",
+        "phd": false
+      },
+      {
+        "text": "Mechanical design and digital mock-up (CATIA, Siemens NX) for integration",
+        "phd": false
+      },
+      {
+        "text": "Safety and reliability analyses and certification files",
+        "phd": false
+      },
+      {
+        "text": "Technical English and coordination of multidisciplinary teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Aircraft engines: the Safran Aircraft Engines ad, in the design office Integration of external systems and the propulsion assembly (Propulsion Systems Division), is shown open to all experience levels, with a specialisation in mechanical design and CATIA.",
+      "Rocket engine testing: the Bordeaux ad from CTS asks for an engineering degree, a master's or a doctorate in aeronautics, space or mechanics, with at least three years of propulsion testing or a related field, solid knowledge of propulsion, propulsion chemistry, thermodynamics and fluid mechanics.",
+      "Aircraft propulsion system: the Toulouse ad from Michael Page, for an innovative aerospace company, asks for at least eight years of experience in propulsion systems engineering while the Apec header shows \"no experience required\"; it is a leadership post, not an entry one."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"mechanical engineering jobs\" (which includes the engine engineer): median €46k gross per year among private-sector managers; 80% earn between €36k and €59k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together, in varied mechanical jobs; these are not starting salaries nor a figure specific to propulsion. The ranges displayed by two ads are in the typical job ad."
+    },
+    "employers": [
+      "Aircraft engine makers, including the propulsion systems divisions that work on civil and military engines with airframers.",
+      "Innovative aerospace companies recruiting propulsion system engineers in Toulouse, through recruitment firms such as Michael Page.",
+      "Engineering companies such as CTS, which place test engineers on rocket engines and components, for space clients."
+    ],
+    "edge": [
+      "The space test ad cites the doctorate among accepted diplomas: a thesis in propulsion, combustion or turbomachinery is an asset there.",
+      "Being able to read a piping and instrumentation diagram (P and ID) and derive a test sequence from it: the test ad asks for it.",
+      "Knowing certification and safety logic: one ad puts it at the heart of the post."
+    ],
+    "pitfalls": [
+      "Searching \"propulsion\" without specifying: the word covers architecture, integration and testing, three jobs with different skills.",
+      "Applying to the propulsion system ad without having led any equipment: the eight-year requirement is in the text, despite the \"no experience required\" header."
+    ],
+    "notForYou": [
+      "You want to stay with pure calculation without ever dealing with interfaces, suppliers or schedules.",
+      "Test-bench campaigns, with their risk analyses and days of test control, do not appeal to you, if you aim at testing."
+    ],
+    "thisWeek": "Read the engine maker's integration ad in the typical job ad, then draw the interface tree of an aircraft engine (module, nacelle, mounts, equipment) and mark the three whose role you do not know.",
+    "jobAd": {
+      "title": "Propulsion Engineer (system, integration or testing)",
+      "employer": "Aircraft engine maker, innovative aerospace company, engineering company for space",
+      "context": "A propulsion systems division or a test department seeks an engineer to integrate, specify or test the propulsion system of an aircraft or launcher. The three ads read were published in December.",
+      "missions": [
+        "Lead or carry out physical integration studies of the engine modules (turbomachine, nacelle, mounts) and of equipment installation.",
+        "Contribute to propulsion system architecture, assess its performance and define its interfaces with the aircraft's other systems.",
+        "Lead integration reviews: interfaces, installation drawings, engine cross-sections, tracking of weight and bill of materials.",
+        "Prepare and run rocket engine and component tests: test plans, risk analyses, test sequences from P and ID diagrams.",
+        "Analyse test data to steer the next tests and write procedures and reports.",
+        "Write specifications, follow suppliers and prepare certification files."
+      ],
+      "profile": [
+        "Engineering degree in aeronautics, fluid mechanics or equivalent; master's or doctorate cited in the space test ad.",
+        "Experience: eight years minimum for the aircraft propulsion system; two years in the header and three years in the text of the test ad; all levels in the header for integration at the engine maker.",
+        "Knowledge of propulsion, propulsion chemistry, thermodynamics, fluid mechanics and turbomachinery.",
+        "CAD (CATIA, Siemens NX), digital mock-up, propulsion calculation tools, Python appreciated.",
+        "Rigour, autonomy and the ability to coordinate multidisciplinary teams."
+      ],
+      "conditions": [
+        "Permanent contract in all three ads: Toulouse, Moissy-Cramayel, Bordeaux; no remote work for the test ad.",
+        "Salary advertised at €50,000 to €65,000 gross per year for the aircraft propulsion system (Ingénieur Systèmes Propulsifs ad, Apec, consulted December 2026).",
+        "Salary advertised from €40,000 gross per year for space propulsion testing (Ingénieur Essais Propulsion ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}
