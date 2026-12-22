@@ -1,0 +1,241 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ic-design-engineer",
+  "slug": "ingenieur-conception-microelectronique-asic",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur conception microélectronique",
+    "Ingénieur conception ASIC",
+    "Concepteur ASIC et FPGA",
+    "Ingénieur conception de circuits intégrés numériques",
+    "IC design engineer"
+  ],
+  "search": "ingénieur conception ASIC",
+  "research": false,
+  "related": [
+    "analog-electronics-engineer",
+    "semiconductor-integration-engineer",
+    "embedded-firmware-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur de conception ASIC FPGA, ACTIVUS Group pour un client toulousain, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/activus-group/jobs/ingenieur-de-conception-asic-fpga-h-f_toulouse",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Concepteur FPGA/ASIC, MBDA, relayée par l'agrégateur freehire.me (source d'origine Cadremploi)",
+      "url": "https://freehire.me/jobs/concepteur-fpga-asic-f-h-mbda-dpoy4cjf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur conception de circuits intégrés numériques, SERMA ID MOS à Pessac, relayée par l'agrégateur freehire.me (source d'origine LinkedIn)",
+      "url": "https://freehire.me/jobs/ingenieur-conception-de-circuits-integres-numeriques-f-h-kqn-serma-id-mos-5sqjdnzc",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieure Ingénieur R&D ASIC, Capgemini à Rennes, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieure-ingenieur-r-d-asic_rennes_CAPGE_7MpWdb0",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique et de deux à trois ans de conception pour les postes accessibles, plus de sept ans pour un poste de recherche et développement confirmé. Aucune ne cite le doctorat.",
+    "week": [
+      "Écrire en VHDL, Verilog ou SystemVerilog un bloc numérique ou un composant programmable.",
+      "Simuler et vérifier le bloc avec un banc de test, parfois sous UVM.",
+      "Lancer la synthèse, analyser les rapports de timing et corriger les violations.",
+      "Préparer le placement-routage, les structures de test (DFT) et les spécifications de test pour la production.",
+      "Participer aux revues de conception, rédiger la documentation et signaler les risques au chef de projet."
+    ],
+    "skills": [
+      {
+        "text": "Langages de description matériel : VHDL, Verilog, SystemVerilog",
+        "phd": false
+      },
+      {
+        "text": "Simulation et vérification fonctionnelle, dont UVM",
+        "phd": false
+      },
+      {
+        "text": "Synthèse logique et analyse de timing statique",
+        "phd": false
+      },
+      {
+        "text": "Outils de conception de fournisseurs comme Synopsys, Cadence ou Siemens",
+        "phd": false
+      },
+      {
+        "text": "Structures de test (DFT) et placement-routage",
+        "phd": false
+      },
+      {
+        "text": "Scripts Python, Tcl, Perl ou Bash pour automatiser les flots, sous Linux",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'ACTIVUS Group, société de conseil, pour un client toulousain qui développe des systèmes électroniques pour le spatial, la défense ou l'industrie, demande de deux à trois ans de conception ASIC ou FPGA : un point d'entrée accessible.",
+      "L'offre de MBDA, dans les Hauts-de-Seine, demande au moins trois ans de conception FPGA ou ASIC et un diplôme d'ingénieur en électronique ou en systèmes embarqués, ou un profil équivalent.",
+      "L'offre de SERMA ID MOS à Pessac demande au moins deux ans, avec de la synthèse logique, du placement-routage et des vérifications de sign-off sur des blocs en environnement mixte analogique-numérique.",
+      "L'offre de Capgemini à Rennes, aujourd'hui clôturée, portait sur la conception de circuits ASIC jusqu'au GDSII et affichait plus de sept ans, tout en précisant que tout niveau d'expérience serait considéré."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie électrique et électronique » (qui inclut le développement de composants) : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Le salaire annoncé dans l'offre de l'industriel de défense est donné plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Industriels de défense, comme MBDA dans les Hauts-de-Seine.",
+      "Sociétés de conseil et d'ingénierie qui placent des concepteurs chez leurs clients, comme ACTIVUS Group pour un client toulousain.",
+      "SERMA ID MOS à Pessac, filiale du groupe SERMA, pour la conception de circuits intégrés.",
+      "Capgemini à Rennes, pour la recherche et développement ASIC."
+    ],
+    "edge": [
+      "Une thèse en conception de circuits, en traitement du signal embarqué ou en calcul sur FPGA vous met sur le même terrain.",
+      "Une pratique de la vérification et de la lecture de rapports de timing."
+    ],
+    "pitfalls": [
+      "Croire qu'une thèse de physique des composants suffit : les offres demandent des langages matériel et des flots maîtrisés.",
+      "Ne pas avoir de projet FPGA personnel à montrer."
+    ],
+    "notForYou": [
+      "Vous voulez fabriquer le composant plutôt que le décrire.",
+      "Vous ne supportez pas le travail de vérification long et répétitif."
+    ],
+    "thisWeek": "Écrivez un petit compteur en VHDL ou Verilog, simulez-le avec un simulateur gratuit et conservez le banc de test pour le montrer.",
+    "jobAd": {
+      "title": "Concepteur(trice) ASIC et FPGA",
+      "employer": "Industriel de défense ou société d'ingénierie",
+      "context": "Une entreprise recrute un concepteur de circuits numériques pour développer des composants programmables ou des circuits intégrés destinés à des équipements embarqués.",
+      "missions": [
+        "Analyser le besoin et définir les solutions techniques.",
+        "Concevoir et développer en langage matériel, avec simulation et synthèse.",
+        "Mettre en place la stratégie de validation et les tests.",
+        "Intégrer le matériel, le logiciel et le micrologiciel et résoudre les problèmes techniques.",
+        "Participer aux revues, à la documentation et au compte rendu."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en électronique ou en systèmes embarqués, ou équivalent.",
+        "De deux à trois ans de conception ASIC ou FPGA selon l'offre ; plus de sept ans pour l'ancien poste de recherche et développement de Rennes.",
+        "VHDL, Verilog, scripts (Tcl, Python), outils de simulation et de synthèse.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "Temps plein, dans les Hauts-de-Seine pour l'une des offres.",
+        "Salaire annoncé de 42 à 60 k€, avec une part fixe et une part variable ou collective (offre Concepteur FPGA/ASIC, freehire, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The microelectronics design engineer describes an integrated circuit or a programmable component in a hardware language (VHDL, Verilog), simulates it, synthesises it and prepares it for manufacturing. The ads consulted ask for an engineering degree or a master's level in electronics and two to three years of design for the accessible posts, more than seven years for an experienced research and development post. None mentions a PhD.",
+    "week": [
+      "Write a digital block or a programmable component in VHDL, Verilog or SystemVerilog.",
+      "Simulate and verify the block with a testbench, sometimes under UVM.",
+      "Run synthesis, analyse the timing reports and fix violations.",
+      "Prepare place and route, the test structures (DFT) and the test specifications for production.",
+      "Take part in design reviews, write the documentation and flag risks to the project lead."
+    ],
+    "skills": [
+      {
+        "text": "Hardware description languages: VHDL, Verilog, SystemVerilog",
+        "phd": false
+      },
+      {
+        "text": "Simulation and functional verification, including UVM",
+        "phd": false
+      },
+      {
+        "text": "Logic synthesis and static timing analysis",
+        "phd": false
+      },
+      {
+        "text": "Vendor design tools such as Synopsys, Cadence or Siemens",
+        "phd": false
+      },
+      {
+        "text": "Test structures (DFT) and place and route",
+        "phd": false
+      },
+      {
+        "text": "Python, Tcl, Perl or Bash scripts to automate flows, under Linux",
+        "phd": true
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ACTIVUS Group ad, a consulting firm, for a Toulouse client developing electronic systems for space, defence or industry, asks for two to three years of ASIC or FPGA design: an accessible entry point.",
+      "The MBDA ad, in the Hauts-de-Seine, asks for at least three years of FPGA or ASIC design and an engineering degree in electronics or embedded systems, or an equivalent profile.",
+      "The SERMA ID MOS ad in Pessac asks for at least two years, with logic synthesis, place and route and sign-off checks on blocks in a mixed analogue-digital environment.",
+      "The Capgemini ad in Rennes, now closed, covered ASIC design through to GDSII and showed more than seven years, while stating that any level of experience would be considered."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"electrical and electronic engineering\" (which includes component development): median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. The salary advertised in the defence manufacturer's ad is given below, in the model job ad."
+    },
+    "employers": [
+      "Defence manufacturers, such as MBDA in the Hauts-de-Seine.",
+      "Consulting and engineering firms that place designers with their clients, such as ACTIVUS Group for a Toulouse client.",
+      "SERMA ID MOS in Pessac, a subsidiary of the SERMA group, for integrated circuit design.",
+      "Capgemini in Rennes, for ASIC research and development."
+    ],
+    "edge": [
+      "A thesis in circuit design, embedded signal processing or FPGA computing puts you on the same ground.",
+      "A practice of verification and of reading timing reports."
+    ],
+    "pitfalls": [
+      "Believing a device physics thesis is enough: the ads ask for hardware languages and mastered flows.",
+      "Having no personal FPGA project to show."
+    ],
+    "notForYou": [
+      "You want to fabricate the component rather than describe it.",
+      "You cannot stand long, repetitive verification work."
+    ],
+    "thisWeek": "Write a small counter in VHDL or Verilog, simulate it with a free simulator and keep the test bench to show.",
+    "jobAd": {
+      "title": "ASIC and FPGA design engineer",
+      "employer": "Defence manufacturer or engineering firm",
+      "context": "A company recruits a digital circuit designer to develop programmable components or integrated circuits for embedded equipment.",
+      "missions": [
+        "Analyse the need and define technical solutions.",
+        "Design and develop in a hardware language, with simulation and synthesis.",
+        "Set up the validation strategy and the tests.",
+        "Integrate hardware, software and firmware and solve technical problems.",
+        "Take part in reviews, documentation and reporting."
+      ],
+      "profile": [
+        "Engineering degree in electronics or embedded systems, or equivalent.",
+        "Two to three years of ASIC or FPGA design depending on the ad; more than seven years for the former research and development post in Rennes.",
+        "VHDL, Verilog, scripts (Tcl, Python), simulation and synthesis tools.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Full-time, in the Hauts-de-Seine for one of the ads.",
+        "Salary advertised at €42k to €60k, with a fixed part and a variable or collective part (Concepteur FPGA/ASIC ad, freehire, consulted December 2026)."
+      ]
+    }
+  }
+}

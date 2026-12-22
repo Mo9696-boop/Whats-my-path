@@ -1,0 +1,225 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ecotoxicologist",
+  "slug": "ecotoxicologue",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ecotoxicologue",
+    "Ecotoxicologue réglementaire",
+    "Ingénieur écotoxicologue",
+    "Toxicologue environnement",
+    "Ecotoxicologist"
+  ],
+  "search": "écotoxicologue",
+  "research": false,
+  "related": [
+    "regulatory-toxicologist",
+    "non-clinical-toxicologist",
+    "study-director-glp"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Ecotoxicologue Réglementaire (Ecotoxicologist Officer), EcoMundo (société de conseil réglementaire et de logiciels, Issy-les-Moulineaux, CDI, offre de novembre 2026)",
+      "url": "https://cdn.prod.website-files.com/644025ff6497dd0386cb0a6f/6aec898a0602862b3a3c28e4_Ecotoxicologist%20Officer_Offre%20novembre%202026.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Page carrières EcoMundo, offres Ecotoxicologist Officer et Expert Consultant REACH & CLP (Passel, CDI, démarrage début 2027)",
+      "url": "https://ecomundo.eu/en/career",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'écotoxicologue réglementaire évalue les dangers des substances pour l'environnement, classe les substances et les mélanges selon le CLP et pilote les dossiers d'enregistrement REACH jusqu'au dépôt auprès de l'ECHA. L'offre lue, en société de conseil réglementaire, demande un bac plus cinq spécialisé en écotoxicologie et trois à cinq ans d'expérience sur un poste similaire, dossiers REACH compris : le doctorat seul n'ouvre pas ce poste.",
+    "week": [
+      "Piloter un dossier d'enregistrement REACH, de la stratégie au dépôt auprès de l'ECHA.",
+      "Analyser les données manquantes d'une substance et justifier des adaptations des exigences d'information par QSAR, read-across ou poids de la preuve.",
+      "Définir et superviser un programme d'essais, puis rédiger les volets devenir environnemental et écotoxicologie du rapport de sécurité chimique, avec scénarios d'exposition.",
+      "Déterminer et justifier la classification d'une substance ou d'un mélange selon le CLP : dangers aquatiques, PBT et vPvB, perturbateurs endocriniens.",
+      "Accompagner un client dans ses échanges avec les autorités et défendre son dossier."
+    ],
+    "skills": [
+      {
+        "text": "Écotoxicologie, devenir environnemental et évaluation des risques",
+        "phd": true
+      },
+      {
+        "text": "Analyse critique de données scientifiques : QSAR, read-across, poids de la preuve",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de synthèses scientifiques et réglementaires",
+        "phd": true
+      },
+      {
+        "text": "Réglementations REACH, CLP et règlement sur les produits biocides",
+        "phd": false
+      },
+      {
+        "text": "Classification des dangers pour l'environnement : dangers aquatiques, PBT, vPvB, perturbateurs endocriniens",
+        "phd": false
+      },
+      {
+        "text": "Outils IUCLID, CHESAR, EUSES et QSAR Toolbox",
+        "phd": false
+      },
+      {
+        "text": "Défense d'un dossier face à une autorité ou à un client",
+        "phd": false
+      },
+      {
+        "text": "Anglais écrit et oral de niveau professionnel, au moins intermédiaire supérieur",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'écotoxicologue réglementaire d'EcoMundo demande une formation de niveau bac plus cinq spécialisée en écotoxicologie et trois à cinq ans d'expérience sur un poste similaire, avec une préparation de dossiers REACH ; une expérience en biocides, en pharmacie ou en produits phytopharmaceutiques est un plus.",
+      "La page carrières d'EcoMundo propose aussi un poste d'expert consultant REACH et CLP, à Passel, qui demande trois ans d'expérience minimum : le métier voisin, côté conformité des substances.",
+      "L'offre inclut une étude de cas sur place où l'on classe des substances et propose une stratégie réglementaire : s'y entraîner sur des substances publiques de la base de l'ECHA est la préparation la plus directe."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste : les études de l'Apec ne portent que sur les cadres et ne distinguent pas l'écotoxicologie. Les deux offres lues affichent un salaire, cité dans la fiche de poste type ; ce sont des postes qui demandent de l'expérience."
+    },
+    "employers": [
+      "Sociétés de conseil réglementaire et de logiciels sur les substances chimiques, qui accompagnent des clients de secteurs variés pour la mise sur le marché de leurs produits ; EcoMundo se présente ainsi.",
+      "Les clients de ces sociétés, dont les projets de classification à grande échelle du secteur pharmaceutique que mentionne l'offre."
+    ],
+    "edge": [
+      "Maîtriser les outils cités : IUCLID, CHESAR, EUSES et QSAR Toolbox ; leurs versions publiques permettent de s'y exercer.",
+      "Savoir justifier une classification CLP des dangers pour l'environnement (aquatiques, PBT, vPvB, perturbateurs endocriniens), car le recrutement comprend une étude de cas de classification.",
+      "Avoir déjà préparé un dossier ou un volet de dossier REACH, par un stage ou une mission, car l'offre l'exige."
+    ],
+    "pitfalls": [
+      "Postuler avec un doctorat seul : l'offre demande trois à cinq ans sur un poste similaire, dossiers REACH inclus.",
+      "Attendre un poste de paillasse : l'offre décrit un travail de dossier, de classification et de conseil, avec la supervision de programmes d'essais."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur le terrain ou à la paillasse pour mener vous-même les essais biologiques.",
+      "Vous n'aimez pas défendre un dossier face à des clients et à des autorités."
+    ],
+    "thisWeek": "Prenez une substance enregistrée dans la base publique de l'ECHA, relevez sa classification pour les dangers aquatiques et ses données d'écotoxicité, puis comparez avec les missions de l'offre d'EcoMundo.",
+    "jobAd": {
+      "title": "Écotoxicologue réglementaire (REACH et CLP)",
+      "employer": "Société de conseil réglementaire sur les substances chimiques",
+      "context": "Une société de conseil réglementaire renforce son équipe chimie avec un écotoxicologue pour des projets à forte valeur scientifique chez des clients de secteurs variés.",
+      "missions": [
+        "Piloter les dossiers d'enregistrement REACH, de la stratégie à la soumission auprès de l'ECHA.",
+        "Réaliser les analyses de données manquantes et justifier les adaptations des exigences d'information : QSAR, read-across, poids de la preuve.",
+        "Définir et superviser les programmes d'essais et prendre en charge les volets devenir environnemental et écotoxicologie du rapport de sécurité chimique, avec scénarios d'exposition.",
+        "Déterminer et justifier la classification des substances et des mélanges selon le CLP.",
+        "Contribuer à des projets de classification à grande échelle, notamment dans le secteur pharmaceutique.",
+        "Accompagner les clients dans leurs échanges avec les autorités, assurer la veille et participer aux formations internes."
+      ],
+      "profile": [
+        "Formation de niveau bac plus cinq avec une spécialisation en écotoxicologie.",
+        "Trois à cinq ans d'expérience minimum sur un poste similaire, avec une préparation de dossiers REACH ; biocides, pharmacie ou produits phytopharmaceutiques en plus.",
+        "Bonne connaissance de REACH et du CLP et des méthodes d'évaluation des risques ; maîtrise d'IUCLID, CHESAR, EUSES et QSAR Toolbox.",
+        "Anglais professionnel écrit et oral, niveau intermédiaire supérieur au moins.",
+        "Autonomie, proactivité, rigueur et aisance relationnelle."
+      ],
+      "conditions": [
+        "CDI, statut cadre au forfait jour, télétravail partiel possible, prise de poste dès que possible.",
+        "Rémunération de 43 000 à 48 000 € brut par an selon l'expérience (offre Ecotoxicologue Réglementaire (Ecotoxicologist Officer), EcoMundo, consultée en décembre 2026).",
+        "Poste d'expert consultant REACH et CLP à Passel, trois ans d'expérience minimum, de 40 000 à 45 000 € brut par an (offre Expert Consultant REACH & CLP, EcoMundo, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The regulatory ecotoxicologist assesses the hazards of substances to the environment, classifies substances and mixtures under CLP and runs REACH registration dossiers through to submission to ECHA. The ad read, at a regulatory consultancy, asks for a master's-level degree specialised in ecotoxicology and three to five years of experience in a similar post, REACH dossiers included: a doctorate alone does not open this post.",
+    "week": [
+      "Run a REACH registration dossier, from strategy to submission to ECHA.",
+      "Analyse a substance's data gaps and justify adaptations of information requirements through QSAR, read-across or weight of evidence.",
+      "Define and oversee a test programme, then write the environmental fate and ecotoxicology sections of the chemical safety report, with exposure scenarios.",
+      "Determine and justify the classification of a substance or mixture under CLP: aquatic hazards, PBT and vPvB, endocrine disruptors.",
+      "Support a client in its exchanges with the authorities and defend its dossier."
+    ],
+    "skills": [
+      {
+        "text": "Ecotoxicology, environmental fate and risk assessment",
+        "phd": true
+      },
+      {
+        "text": "Critical analysis of scientific data: QSAR, read-across, weight of evidence",
+        "phd": true
+      },
+      {
+        "text": "Writing scientific and regulatory summaries",
+        "phd": true
+      },
+      {
+        "text": "REACH, CLP and the Biocidal Products Regulation",
+        "phd": false
+      },
+      {
+        "text": "Classification of environmental hazards: aquatic hazards, PBT, vPvB, endocrine disruptors",
+        "phd": false
+      },
+      {
+        "text": "IUCLID, CHESAR, EUSES and QSAR Toolbox tools",
+        "phd": false
+      },
+      {
+        "text": "Defending a dossier before an authority or a client",
+        "phd": false
+      },
+      {
+        "text": "Professional written and spoken English, upper-intermediate at least",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The EcoMundo regulatory ecotoxicologist ad asks for master's-level training specialised in ecotoxicology and three to five years of experience in a similar post, with REACH dossier preparation; experience in biocides, pharmaceuticals or plant protection products is a plus.",
+      "The EcoMundo careers page also lists a REACH and CLP expert consultant post, at Passel, asking for at least three years of experience: the neighbouring job, on the substance compliance side.",
+      "The ad includes an on-site case study where candidates classify substances and propose a regulatory strategy: practising on public substances from the ECHA database is the most direct preparation."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post: Apec studies cover managers only and do not single out ecotoxicology. The two ads read show a salary, quoted in the typical job ad; these are posts that ask for experience."
+    },
+    "employers": [
+      "Regulatory consultancies and software providers on chemical substances, which support clients from varied sectors in placing their products on the market; EcoMundo describes itself this way.",
+      "The clients of these firms, including the large-scale classification projects in the pharmaceutical sector that the ad mentions."
+    ],
+    "edge": [
+      "Master the tools cited: IUCLID, CHESAR, EUSES and QSAR Toolbox; their public versions allow practice.",
+      "Know how to justify a CLP classification of environmental hazards (aquatic, PBT, vPvB, endocrine disruptors), because the hiring process includes a classification case study.",
+      "Have already prepared a REACH dossier or part of one, through an internship or assignment, because the ad requires it."
+    ],
+    "pitfalls": [
+      "Applying with a doctorate alone: the ad asks for three to five years in a similar post, REACH dossiers included.",
+      "Expecting a bench job: the ad describes dossier work, classification and advice, with supervision of test programmes."
+    ],
+    "notForYou": [
+      "You want to stay in the field or at the bench to run the biological tests yourself.",
+      "You dislike defending a dossier before clients and authorities."
+    ],
+    "thisWeek": "Take a substance registered in the public ECHA database, note its classification for aquatic hazards and its ecotoxicity data, then compare with the missions of the EcoMundo ad.",
+    "jobAd": {
+      "title": "Regulatory ecotoxicologist (REACH and CLP)",
+      "employer": "Regulatory consultancy on chemical substances",
+      "context": "A regulatory consultancy reinforces its chemicals team with an ecotoxicologist for projects of high scientific value with clients from varied sectors.",
+      "missions": [
+        "Run REACH registration dossiers, from strategy to submission to ECHA.",
+        "Carry out data gap analyses and justify adaptations of information requirements: QSAR, read-across, weight of evidence.",
+        "Define and oversee test programmes and handle the environmental fate and ecotoxicology sections of the chemical safety report, with exposure scenarios.",
+        "Determine and justify the classification of substances and mixtures under CLP.",
+        "Contribute to large-scale classification projects, notably in the pharmaceutical sector.",
+        "Support clients in their exchanges with the authorities, run regulatory watch and take part in internal training."
+      ],
+      "profile": [
+        "Master's-level training with a specialisation in ecotoxicology.",
+        "At least three to five years of experience in a similar post, with REACH dossier preparation; biocides, pharmaceuticals or plant protection products as a plus.",
+        "Good knowledge of REACH and CLP and of risk assessment methods; command of IUCLID, CHESAR, EUSES and QSAR Toolbox.",
+        "Professional written and spoken English, upper-intermediate at least.",
+        "Autonomy, proactivity, rigour and ease with people."
+      ],
+      "conditions": [
+        "Permanent contract, managerial status on a day-rate basis, partial remote work possible, start as soon as possible.",
+        "Pay of €43,000 to €48,000 gross per year depending on experience (Ecotoxicologue Réglementaire (Ecotoxicologist Officer) ad, EcoMundo, consulted December 2026).",
+        "REACH and CLP expert consultant post at Passel, at least three years of experience, €40,000 to €45,000 gross per year (Expert Consultant REACH & CLP ad, EcoMundo, consulted December 2026)."
+      ]
+    }
+  }
+}

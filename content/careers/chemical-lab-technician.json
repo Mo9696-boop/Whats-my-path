@@ -1,0 +1,245 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "chemical-lab-technician",
+  "slug": "technicien-chimiste",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien chimiste",
+    "Technicienne chimiste",
+    "Technicien de laboratoire physique-chimie",
+    "Analyste de laboratoire",
+    "Chemistry lab technician"
+  ],
+  "search": "technicien chimiste",
+  "research": false,
+  "related": [
+    "quality-control-technician",
+    "r-d-lab-technician",
+    "chemical-process-technician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Technicien / technicienne chimiste (publiée en avril 2026)",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/technicien-technicienne-chimiste"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien(ne) chimiste, Michael Page (client de la chimie industrielle, Oudalle, intérim de six mois, ajoutée le 30 novembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/technicienne-chimiste-hf/ref/jn-112026-7155605",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyste de laboratoire, Michael Page (client des lubrifiants, Rouen, intérim, ajoutée le 18 novembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/analyste-de-laboratoire-hf/ref/jn-112026-7147194",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien de laboratoire physique-chimie (F/H) - Laboratoire Pharmaceutique, Michael Page (client pharmaceutique, Maincy, CDI, ajoutée le 30 juin 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-de-laboratoire-physique-chimie-fh/ref/jn-042026-6998805",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Contrôle Qualité H/F, Seqens (site de fabrication de principes actifs, Limay, CDI, publiée le 16 décembre 2026)",
+      "url": "https://jobs.seqens.com/job/job-technicien-controle-qualite-h-f_1923.aspx",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien chimiste réalise au laboratoire les analyses et les contrôles qui disent si une matière ou un produit est conforme, en suivant des modes opératoires écrits. C'est un poste d'exécution, sans conception de méthode. Les quatre offres lues visent un niveau technicien (bac plus deux, ou niveau de diplôme ouvert) et aucune ne demande de master ni de doctorat.",
+    "week": [
+      "Préparer les échantillons et réaliser les analyses physico-chimiques prévues (titrage, chromatographie, spectrophotométrie).",
+      "Interpréter les résultats, les consigner selon les procédures qualité et signaler tout écart ou non-conformité.",
+      "Entretenir les équipements du laboratoire et assurer la maintenance préventive.",
+      "Gérer les consommables et tenir la documentation technique et la traçabilité des échantillons.",
+      "Appliquer les règles de sécurité et les bonnes pratiques de laboratoire et, selon le site, travailler en trois huit ou de nuit et le week-end selon le roulement."
+    ],
+    "skills": [
+      {
+        "text": "Techniques d'analyse : titrimétrie, potentiométrie, chromatographie liquide et gazeuse, spectrophotométrie UV et infrarouge, absorption atomique",
+        "phd": true
+      },
+      {
+        "text": "Rigueur et respect strict des modes opératoires et des règles de sécurité",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de résultats et détection des écarts",
+        "phd": true
+      },
+      {
+        "text": "Bonnes pratiques de laboratoire et de fabrication, traçabilité des échantillons et des résultats",
+        "phd": false
+      },
+      {
+        "text": "Logiciels de gestion de laboratoire et saisie fiable des données",
+        "phd": false
+      },
+      {
+        "text": "Maintenance préventive des appareils",
+        "phd": false
+      },
+      {
+        "text": "Travail en équipes alternées selon le site",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Quatre offres lues, quatre niveaux d'exigence : bac plus deux en chimie analytique avec deux ans d'expérience minimum à Limay, diplôme de chimie ou de biologie à Maincy, niveau de diplôme ouvert à Oudalle, connaissances en chimie à Rouen. Aucune ne demande un master ou un doctorat : si vous candidatez avec l'un des deux, citez les techniques d'analyse que vous maîtrisez et dites pourquoi un poste d'exécution vous convient.",
+      "Deux offres sont des missions d'intérim (six mois à Oudalle, trois à six mois à Rouen) et deux sont des CDI (Maincy et Limay) : c'est une voie d'accès au secteur, à vérifier offre par offre.",
+      "Le CIDJ cite pour ce métier des formations de niveau technicien (BTS métiers de la chimie, BUT chimie, licences professionnelles en chimie analytique, contrôle, qualité, environnement) ; avec le temps, le poste mène à chef d'équipe, responsable qualité ou responsable de projet en analyse chimique."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ : salaire brut mensuel débutant « à partir de 2 000 € environ » (fiche publiée en avril 2026).",
+          "source": 0
+        }
+      ],
+      "note": "La fiche du CIDJ ne dit pas d'où vient ce chiffre. Les offres lues affichent des fourchettes plus larges, qui varient avec le contrat, le secteur et les horaires postés."
+    },
+    "employers": [
+      "Sites industriels de chimie, dont un client des lubrifiants à Rouen, qui recrutent pour le contrôle des produits et des procédés, parfois en trois huit.",
+      "Sites de fabrication de principes actifs pharmaceutiques, dont le laboratoire de contrôle qualité applique les bonnes pratiques de fabrication avec du travail de nuit et de week-end selon le roulement.",
+      "Laboratoires pharmaceutiques, qui demandent des analyses physico-chimiques et la participation à la validation de méthodes."
+    ],
+    "edge": [
+      "Citer précisément les techniques que vous maîtrisez (chromatographie liquide ou gazeuse, spectrométrie), car les offres les énumèrent.",
+      "Montrer que vous respectez un mode opératoire écrit, sans le réinterpréter, et que vous tracez chaque résultat.",
+      "Accepter les horaires postés : trois huit à Oudalle, nuit et week-end selon le roulement à Limay."
+    ],
+    "pitfalls": [
+      "Croire que le poste laisse de la place à la conception de méthodes : les missions décrivent l'exécution de procédures établies.",
+      "Candidater sans lire le type de contrat : les offres lues sont en intérim de trois à six mois ou en CDI, et la durée change tout."
+    ],
+    "notForYou": [
+      "Vous voulez choisir le sujet et la méthode de vos expériences.",
+      "Vous ne supportez pas les horaires décalés ou la répétition de contrôles identiques."
+    ],
+    "thisWeek": "Ouvrez la page Michael Page des offres de technicien chimiste, notez les techniques d'analyse citées dans chaque annonce et cochez celles que vous avez déjà pratiquées.",
+    "jobAd": {
+      "title": "Technicien(ne) de laboratoire physico-chimie",
+      "employer": "Site industriel de chimie, site de principes actifs ou laboratoire pharmaceutique",
+      "context": "Le laboratoire d'un site de chimie ou de pharmacie contrôle les matières, les produits et les suivis de procédé. Il cherche une personne pour réaliser les analyses courantes et garantir la conformité des résultats, en CDI ou en mission d'intérim.",
+      "missions": [
+        "Réaliser les analyses physico-chimiques des échantillons : titrimétrie, potentiométrie, chromatographie liquide, gazeuse et sur couche mince, spectrophotométrie UV et infrarouge, absorption atomique.",
+        "Interpréter et consigner les résultats selon les procédures qualité, puis vérifier la conformité des produits.",
+        "Participer à la validation des méthodes analytiques et aux investigations en cas de résultats non conformes.",
+        "Rédiger et mettre à jour les documents techniques et les rapports d'analyse.",
+        "Entretenir les équipements, assurer la maintenance préventive et gérer les consommables.",
+        "Appliquer les règles de sécurité, de qualité et d'environnement ainsi que les bonnes pratiques de laboratoire."
+      ],
+      "profile": [
+        "Bac plus deux en chimie analytique, ou diplôme en chimie ou en biologie ; l'offre de l'industrie chimique précise que le niveau de diplôme est ouvert.",
+        "Deux ans d'expérience minimum à Limay ; une expérience en laboratoire d'analyses ou de contrôle qualité, pharmaceutique de préférence, à Maincy ; une expérience en laboratoire, en contrôle qualité ou en environnement industriel est appréciée à Oudalle.",
+        "Maîtrise des techniques d'analyse physico-chimique et aisance avec les logiciels de gestion de laboratoire.",
+        "Rigueur, autonomie, esprit d'équipe et respect strict des consignes de sécurité."
+      ],
+      "conditions": [
+        "CDI à Maincy et à Limay (travail de nuit et de week-end selon le roulement à Limay) ; missions d'intérim de six mois à Oudalle, en trois huit, et de trois à six mois à Rouen.",
+        "Salaire annoncé de 27 000 à 33 000 € brut par an selon le profil (offre Technicien de laboratoire physique-chimie (F/H) - Laboratoire Pharmaceutique, Michael Page, consultée en décembre 2026).",
+        "À Oudalle, salaire annoncé de 29 000 à 32 000 € brut par an (offre Technicien(ne) chimiste, Michael Page, consultée en décembre 2026).",
+        "À Rouen, salaire annoncé de 31 000 à 34 000 € par an (offre Analyste de laboratoire, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The chemistry lab technician runs the analyses and checks at the laboratory that say whether a material or product is compliant, following written operating procedures. It is an execution post, with no method design. The four ads read target a technician level (two-year degree, or open level) and none asks for a master's or a doctorate.",
+    "week": [
+      "Prepare samples and carry out the planned physico-chemical analyses (titration, chromatography, spectrophotometry).",
+      "Interpret the results, record them according to the quality procedures and report any deviation or non-conformity.",
+      "Maintain the laboratory equipment and carry out preventive maintenance.",
+      "Manage consumables and keep the technical documentation and sample traceability.",
+      "Apply the safety rules and good laboratory practice and, depending on the site, work three-shift or nights and weekends on a rota."
+    ],
+    "skills": [
+      {
+        "text": "Analytical techniques: titrimetry, potentiometry, liquid and gas chromatography, UV and infrared spectrophotometry, atomic absorption",
+        "phd": true
+      },
+      {
+        "text": "Rigour and strict compliance with procedures and safety rules",
+        "phd": true
+      },
+      {
+        "text": "Interpreting results and spotting deviations",
+        "phd": true
+      },
+      {
+        "text": "Good laboratory and manufacturing practice, traceability of samples and results",
+        "phd": false
+      },
+      {
+        "text": "Laboratory management software and reliable data entry",
+        "phd": false
+      },
+      {
+        "text": "Preventive maintenance of instruments",
+        "phd": false
+      },
+      {
+        "text": "Working alternating shifts depending on the site",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Four ads read, four levels of requirement: a two-year degree in analytical chemistry with at least two years of experience at Limay, a degree in chemistry or biology at Maincy, an open level of degree at Oudalle, knowledge of chemistry at Rouen. None asks for a master's or a doctorate: if you apply with one of them, name the analytical techniques you master and say why an execution post suits you.",
+      "Two ads are temporary assignments (six months at Oudalle, three to six months at Rouen) and two are permanent contracts (Maincy and Limay): it is a way into the sector, to be checked ad by ad.",
+      "The CIDJ lists technician-level training for this job (BTS in chemistry trades, BUT in chemistry, vocational bachelor's degrees in analytical chemistry, control, quality, environment); with time, the post leads to team leader, quality manager or analytical chemistry project manager."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ: starting gross monthly salary \"from about €2,000\" (sheet published in April 2026).",
+          "source": 0
+        }
+      ],
+      "note": "The CIDJ sheet does not say where this figure comes from. The ads read show wider ranges, which vary with the contract, the sector and shift work."
+    },
+    "employers": [
+      "Industrial chemicals sites, including a lubricants client at Rouen, which recruit for product and process control, sometimes in three shifts.",
+      "Active pharmaceutical ingredient manufacturing sites, whose quality control laboratory applies good manufacturing practice with night and weekend work on a rota.",
+      "Pharmaceutical laboratories, which ask for physico-chemical analyses and a part in method validation."
+    ],
+    "edge": [
+      "Name precisely the techniques you master (liquid or gas chromatography, spectrometry), because the ads list them.",
+      "Show that you follow a written procedure without reinterpreting it, and that you trace every result.",
+      "Accept shift work: three shifts at Oudalle, nights and weekends on a rota at Limay."
+    ],
+    "pitfalls": [
+      "Believing the post leaves room for method design: the missions describe carrying out established procedures.",
+      "Applying without reading the contract type: the ads read are three-to-six-month temporary assignments or permanent contracts, and the length changes everything."
+    ],
+    "notForYou": [
+      "You want to choose the subject and the method of your experiments.",
+      "You cannot stand irregular hours or the repetition of identical checks."
+    ],
+    "thisWeek": "Open the Michael Page page of chemical technician ads, note the analytical techniques cited in each one and tick those you have already practised.",
+    "jobAd": {
+      "title": "Physico-chemistry laboratory technician",
+      "employer": "Industrial chemicals site, active ingredient site or pharmaceutical laboratory",
+      "context": "The laboratory of a chemicals or pharmaceutical site checks materials, products and process monitoring. It looks for someone to run routine analyses and guarantee compliant results, on a permanent contract or a temporary assignment.",
+      "missions": [
+        "Carry out the physico-chemical analyses of samples: titrimetry, potentiometry, liquid, gas and thin-layer chromatography, UV and infrared spectrophotometry, atomic absorption.",
+        "Interpret and record the results according to the quality procedures, then check product compliance.",
+        "Take part in analytical method validation and in investigations when results are non-compliant.",
+        "Write and update the technical documents and the analysis reports.",
+        "Maintain the equipment, carry out preventive maintenance and manage consumables.",
+        "Apply safety, quality and environment rules as well as good laboratory practice."
+      ],
+      "profile": [
+        "A two-year degree in analytical chemistry, or a degree in chemistry or biology; the industrial chemicals ad says the level of degree is open.",
+        "At least two years of experience at Limay; experience in an analysis or quality control laboratory, preferably pharmaceutical, at Maincy; experience in a laboratory, quality control or an industrial environment is appreciated at Oudalle.",
+        "Command of physico-chemical analysis techniques and ease with laboratory management software.",
+        "Rigour, autonomy, team spirit and strict compliance with safety instructions."
+      ],
+      "conditions": [
+        "Permanent contract at Maincy and Limay (night and weekend work on a rota at Limay); temporary assignments of six months at Oudalle, in three shifts, and three to six months at Rouen.",
+        "Salary advertised at €27,000 to €33,000 gross per year depending on profile (Technicien de laboratoire physique-chimie (F/H) - Laboratoire Pharmaceutique ad, Michael Page, consulted December 2026).",
+        "At Oudalle, salary advertised at €29,000 to €32,000 gross per year (Technicien(ne) chimiste ad, Michael Page, consulted December 2026).",
+        "At Rouen, salary advertised at €31,000 to €34,000 per year (Analyste de laboratoire ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

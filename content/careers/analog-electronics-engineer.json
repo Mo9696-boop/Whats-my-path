@@ -1,0 +1,251 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "analog-electronics-engineer",
+  "slug": "ingenieur-analogicien",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur analogicien",
+    "Ingénieur électronique analogique",
+    "Ingénieur électronique analogique et numérique",
+    "Ingénieur conception de cartes analogiques",
+    "Analog electronics engineer"
+  ],
+  "search": "ingénieur électronique analogique",
+  "research": false,
+  "related": [
+    "medical-electronics-engineer",
+    "rf-microwave-engineer",
+    "ic-design-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur-e développement électronique analogique et de puissance, Safran Electronics & Defense à Éragny, site carrières Safran",
+      "url": "https://www.safran-group.com/fr/offres/france/eragny-oise/ingenieur-e-developpement-electronique-analogique-puissance-fh-183812",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Électronique Analogique Vie Série Cartes Électroniques, société d'ingénierie Step Up, relayée par l'agrégateur freehire.me (source d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/ingenieur-electronique-analogique-vie-serie-cartes-electroniques-h-f-step-up-yjghenqa",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Électronique Lead, UroMems, relayée par l'agrégateur freehire.me (la page carrières d'UroMems ne liste pas l'offre)",
+      "url": "https://freehire.me/jobs/ingenieur-electronique-lead-uromems-5ovrqcrs",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur expérimenté électronique analogique MEMS capteurs avioniques, Thales à Valence, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-experimente-electronique-analogique-mems-capteurs-avioniques-f-h_valence",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur analogicien conçoit, valide et dépanne les parties analogiques et d'alimentation d'une carte électronique : alimentations à découpage, interfaces de capteurs, filtrage, conversion. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique et de quatre à cinq ans d'expérience, plus de cinq ans chez Safran et dix ans pour un poste d'expert. Aucune ne cite le doctorat.",
+    "week": [
+      "Lire un schéma et analyser le fonctionnement d'une carte pour remonter à l'origine d'une panne.",
+      "Dimensionner une alimentation à découpage ou une chaîne de lecture de capteur, la simuler sous PSpice ou LTspice et choisir les composants.",
+      "Mener une analyse au pire cas : tolérances, températures, tensions d'alimentation.",
+      "Diagnostiquer un défaut de production ou de série avec les équipes de maintenance et repérer un composant obsolète à remplacer.",
+      "Rédiger la justification de conception ou le rapport d'analyse et suivre les actions correctives."
+    ],
+    "skills": [
+      {
+        "text": "Conception analogique : amplification, filtrage, conversion analogique-numérique",
+        "phd": false
+      },
+      {
+        "text": "Alimentations à découpage et convertisseurs DC-DC",
+        "phd": false
+      },
+      {
+        "text": "Simulation analogique (PSpice, LTspice) et analyse au pire cas",
+        "phd": true
+      },
+      {
+        "text": "Mesure à l'oscilloscope, caractérisation en laboratoire et analyse de défaillance",
+        "phd": true
+      },
+      {
+        "text": "Interfaces de capteurs et signaux bas bruit",
+        "phd": true
+      },
+      {
+        "text": "Compatibilité électromagnétique",
+        "phd": false
+      },
+      {
+        "text": "Lecture de schémas et de spécifications, rédaction de justifications de conception",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Step Up, société d'ingénierie, demande un diplôme d'ingénieur ou un niveau master en électronique et de quatre à cinq ans, idéalement en vie série ou en soutien à la production de cartes.",
+      "L'offre de Safran Electronics & Defense à Éragny demande un niveau master et plus de cinq ans en conception analogique, alimentations et circuits de puissance, avec la préparation de la mise en production.",
+      "L'offre d'UroMems, dans l'agglomération grenobloise, vise un ingénieur électronique lead pour des dispositifs médicaux implantables : expérience confirmée, sans nombre d'années affiché.",
+      "L'offre de Thales à Valence vise un ingénieur expérimenté en électronique analogique pour capteurs MEMS avioniques, avec au moins dix ans : c'est un poste d'expert, pas d'entrée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie électrique et électronique » : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Le salaire annoncé dans l'offre de Step Up est donné plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Safran Electronics & Defense à Éragny, pour l'électronique embarquée d'aéronautique, de spatial et de défense.",
+      "Thales à Valence, pour l'électronique de capteurs avioniques.",
+      "Sociétés d'ingénierie électronique comme Step Up, qui appuient la vie série de cartes électroniques.",
+      "Fabricants de dispositifs médicaux implantables, comme UroMems dans l'agglomération grenobloise."
+    ],
+    "edge": [
+      "Une thèse d'instrumentation, de capteurs ou de physique expérimentale où vous avez conçu vos chaînes de mesure : Safran et Thales citent les interfaces de capteurs bas bruit.",
+      "Une pratique de la simulation (LTspice, Monte-Carlo) et de la caractérisation en laboratoire, que cite l'offre d'UroMems."
+    ],
+    "pitfalls": [
+      "Viser un poste d'expert qui demande dix ans quand vous démarrez.",
+      "Négliger l'industrialisation : les offres de Step Up et de Safran demandent la vie série ou la mise en production de cartes.",
+      "Ignorer les normes du médical : l'offre d'UroMems cite parmi ses souhaits les normes de sécurité électrique des dispositifs médicaux et des implants actifs."
+    ],
+    "notForYou": [
+      "Vous préférez le logiciel embarqué à la conception de circuits.",
+      "Vous voulez éviter le travail de série et d'obsolescence."
+    ],
+    "thisWeek": "Prenez un schéma d'une de vos cartes de thèse et refaites une analyse au pire cas sur un étage : tolérances, températures, tensions d'alimentation.",
+    "jobAd": {
+      "title": "Ingénieur(e) électronique analogique",
+      "employer": "Société d'ingénierie électronique",
+      "context": "Une société d'ingénierie recrute un ingénieur analogicien pour appuyer la vie série de cartes électroniques : diagnostic, obsolescence, actions correctives (offre relayée par un agrégateur, source d'origine Hellowork).",
+      "missions": [
+        "Lire et analyser les schémas pour comprendre la fonction des cartes.",
+        "Rechercher la cause d'un dysfonctionnement à partir des spécifications.",
+        "Diagnostiquer les problèmes de production avec les équipes de maintenance.",
+        "Repérer l'obsolescence de composants et évaluer les remplacements.",
+        "Proposer et appuyer la mise en œuvre d'actions correctives, puis documenter."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou niveau master en électronique.",
+        "De quatre à cinq ans, idéalement en vie série ou en soutien à la production de cartes.",
+        "Solides bases d'électronique analogique et lecture de schémas.",
+        "Rigueur, autonomie, esprit d'analyse."
+      ],
+      "conditions": [
+        "Poste à temps plein à Éragny, en Île-de-France.",
+        "Salaire annoncé de 42 à 47 k€ (offre Ingénieur Électronique Analogique Vie Série Cartes Électroniques, freehire, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The analogue engineer designs, validates and troubleshoots the analogue and power-supply parts of an electronic board: switching power supplies, sensor interfaces, filtering, conversion. The ads consulted ask for an engineering degree or a master's level in electronics and four to five years of experience, more than five years at Safran and ten for an expert post. None mentions a PhD.",
+    "week": [
+      "Read a schematic and analyse how a board works to trace the origin of a fault.",
+      "Size a switching power supply or a sensor read-out chain, simulate it in PSpice or LTspice and choose the components.",
+      "Run a worst-case analysis: tolerances, temperatures, supply voltages.",
+      "Diagnose a production or series defect with the maintenance teams and spot an obsolete component to replace.",
+      "Write the design justification or the analysis report and follow the corrective actions."
+    ],
+    "skills": [
+      {
+        "text": "Analogue design: amplification, filtering, analogue-to-digital conversion",
+        "phd": false
+      },
+      {
+        "text": "Switching power supplies and DC-DC converters",
+        "phd": false
+      },
+      {
+        "text": "Analogue simulation (PSpice, LTspice) and worst-case analysis",
+        "phd": true
+      },
+      {
+        "text": "Oscilloscope measurement, laboratory characterisation and failure analysis",
+        "phd": true
+      },
+      {
+        "text": "Sensor interfaces and low-noise signals",
+        "phd": true
+      },
+      {
+        "text": "Electromagnetic compatibility",
+        "phd": false
+      },
+      {
+        "text": "Reading schematics and specifications, writing design justifications",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Step Up ad, an engineering firm, asks for an engineering degree or master's level in electronics and four to five years, ideally in series life or board production support.",
+      "The Safran Electronics & Defense ad in Éragny asks for a master's level and more than five years in analogue design, power supplies and power circuits, including preparing production start.",
+      "The UroMems ad, in the Grenoble area, targets a lead electronics engineer for implantable medical devices: confirmed experience, no number of years shown.",
+      "The Thales ad in Valence targets an experienced analogue engineer for avionic MEMS sensors, with at least ten years: it is an expert post, not an entry one."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"electrical and electronic engineering\": median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. The salary advertised in the Step Up ad is given below, in the model job ad."
+    },
+    "employers": [
+      "Safran Electronics & Defense in Éragny, for embedded electronics in aeronautics, space and defence.",
+      "Thales in Valence, for avionic sensor electronics.",
+      "Electronics engineering firms such as Step Up, which support the series life of electronic boards.",
+      "Makers of implantable medical devices, such as UroMems in the Grenoble area."
+    ],
+    "edge": [
+      "A thesis in instrumentation, sensors or experimental physics where you designed your own measurement chains: Safran and Thales mention low-noise sensor interfaces.",
+      "Practice in simulation (LTspice, Monte Carlo) and laboratory characterisation, which the UroMems ad mentions."
+    ],
+    "pitfalls": [
+      "Aiming at an expert post that asks for ten years when you are starting.",
+      "Neglecting industrialisation: the Step Up and Safran ads ask for series life or taking boards into production.",
+      "Ignoring medical standards: the UroMems ad lists the electrical safety standards for medical devices and active implants among its wishes."
+    ],
+    "notForYou": [
+      "You prefer embedded software to circuit design.",
+      "You want to avoid series and obsolescence work."
+    ],
+    "thisWeek": "Take a schematic of one of your thesis boards and redo a worst-case analysis on one stage: tolerances, temperatures, supply voltages.",
+    "jobAd": {
+      "title": "Analogue electronics engineer",
+      "employer": "Electronics engineering firm",
+      "context": "An engineering firm hires an analogue engineer to support the series life of electronic boards: diagnosis, obsolescence, corrective actions (ad relayed by an aggregator, original source Hellowork).",
+      "missions": [
+        "Read and analyse schematics to understand board functions.",
+        "Search for the cause of a malfunction from the specifications.",
+        "Diagnose production problems with the maintenance teams.",
+        "Spot component obsolescence and evaluate replacements.",
+        "Propose and support corrective actions, then document."
+      ],
+      "profile": [
+        "Engineering degree or master's level in electronics.",
+        "Four to five years, ideally in series life or board production support.",
+        "Solid bases in analogue electronics and schematic reading.",
+        "Rigour, autonomy, analytical mind."
+      ],
+      "conditions": [
+        "Full-time post in Éragny, in the Paris region.",
+        "Salary advertised at €42k to €47k (Ingénieur Électronique Analogique Vie Série Cartes Électroniques ad, freehire, consulted December 2026)."
+      ]
+    }
+  }
+}

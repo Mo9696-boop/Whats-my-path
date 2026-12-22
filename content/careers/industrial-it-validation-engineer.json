@@ -1,0 +1,262 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "industrial-it-validation-engineer",
+  "slug": "ingenieur-validation-informatique-industrielle",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur validation des systèmes informatisés",
+    "Ingénieur VSI",
+    "Ingénieur CSV",
+    "Computer System Validation Engineer",
+    "Responsable qualification validation des systèmes informatisés"
+  ],
+  "search": "validation systèmes informatisés",
+  "research": false,
+  "related": [
+    "qualification-validation-officer",
+    "industrial-it-engineer",
+    "quality-assurance-specialist-gmp"
+  ],
+  "sources": [
+    {
+      "name": "Offre Ingénieur Validation des Systèmes Informatisés pharmaceutique, Capgemini, Welcome to the Jungle",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieur-ingenieure-validation-des-systemes-informatises-pharmaceutique_lyon_CAPGE_XMkQA62"
+    },
+    {
+      "name": "Offre Responsable Qualification/Validation des Systèmes Informatisés, Stago, Welcome to the Jungle (offre clôturée)",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/en/companies/stago/jobs/responsable-qualification-validation-des-systemes-informatises-f-h_franconville"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Validation des Systèmes Informatisés pharmaceutique, Capgemini, Welcome to the Jungle (annonce apparemment ouverte, publiée il y a dix-huit jours)",
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieur-ingenieure-validation-des-systemes-informatises-pharmaceutique_lyon_CAPGE_XMkQA62",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur VSI - Industrie pharmaceutique, Capgemini Engineering, Welcome to the Jungle (offre clôturée, publiée il y a sept mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieur-vsi-industrie-pharmaceutique_val-de-reuil_CAPGE_VAr9NAk",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable Qualification/Validation des Systèmes Informatisés, Stago (diagnostic in vitro), Welcome to the Jungle (offre clôturée, publiée il y a presque cinq ans)",
+      "url": "https://www.welcometothejungle.com/en/companies/stago/jobs/responsable-qualification-validation-des-systemes-informatises-f-h_franconville",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur(e) CSV, B-HIVE engineering, Welcome to the Jungle (offre clôturée, publiée il y a plus d'un an)",
+      "url": "https://www.welcometothejungle.com/fr/companies/b-hive-engineering/jobs/ingenieur-csv-f-h_mulhouse_BHIVE_dZw9yXZ",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur validation des systèmes informatisés démontre que les systèmes utilisés en production et en laboratoire (ERP, MES, LIMS, SCADA) font bien ce pour quoi ils sont prévus, dans un cadre réglementaire strict. Il rédige les plans, spécifications et protocoles, exécute ou supervise les tests et traite les écarts. Les annonces consultées demandent presque toujours de l'expérience en validation.",
+    "week": [
+      "Faire l'analyse de risques d'un système informatisé et de ses flux de données, et classer le système selon le guide GAMP.",
+      "Rédiger le plan de validation, les spécifications utilisateur et fonctionnelles, les protocoles d'essais IQ, OQ et PQ et le rapport de validation.",
+      "Écrire, exécuter ou superviser les essais, y compris les tests de migration de données, et suivre les incidents jusqu'à leur clôture.",
+      "Suivre les changements, les écarts et les non-conformités, et mettre à jour le plan directeur de validation.",
+      "Travailler avec l'informatique, la qualité, la production et les fournisseurs, et participer aux audits internes et externes.",
+      "Rédiger les procédures d'exploitation et de maintenance des systèmes, et assurer la conformité réglementaire dans la durée."
+    ],
+    "skills": [
+      {
+        "text": "Documents de validation : plan, spécifications, protocoles IQ, OQ et PQ, rapports",
+        "phd": false
+      },
+      {
+        "text": "Analyse de risques et classification des systèmes selon le guide GAMP",
+        "phd": false
+      },
+      {
+        "text": "Intégrité des données et bonnes pratiques de fabrication (BPF)",
+        "phd": false
+      },
+      {
+        "text": "Systèmes de production et de laboratoire : ERP, MES, LIMS, SCADA",
+        "phd": false
+      },
+      {
+        "text": "Bases informatiques pour comprendre des systèmes sur mesure : bases de données SQL, conteneurs et évaluation des enregistrements et signatures électroniques, cités dans une annonce",
+        "phd": false
+      },
+      {
+        "text": "Rédaction rigoureuse et traçable, dans un cadre où tout doit être prouvé par écrit",
+        "phd": true
+      },
+      {
+        "text": "Anglais écrit et oral courant, exigé dans plusieurs annonces consultées",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Les annonces demandent un diplôme d'ingénieur ou bac plus cinq en informatique, en qualité ou en procédés, avec de l'expérience en validation de systèmes informatisés : de deux à cinq ans pour l'annonce de Lyon, au moins trois ans à Val-de-Reuil, au moins cinq ans chez l'ingénierie de Colmar et chez le fabricant de diagnostic.",
+      "Les sociétés de conseil et d'ingénierie qui recrutent pour des projets de validation en milieu pharmaceutique réglementé, comme Capgemini ou B-HIVE, sont le point d'entrée visible dans les annonces consultées.",
+      "Une thèse en sciences de la vie ou en procédés, passée dans un environnement documenté (laboratoire sous qualité, plateforme), est un atout, mais aucune annonce consultée ne la cite comme équivalent : visez d'abord un poste de qualité, de qualification ou d'assistant validation pour acquérir l'expérience demandée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur validation des systèmes informatisés pharmaceutique, Lyon : de 37 000 € à 60 000 € brut par an, fourchette affichée dans une annonce de Capgemini.",
+          "source": 0
+        },
+        {
+          "text": "Responsable qualification et validation des systèmes informatisés, avec une équipe et un parc de systèmes à gérer : de 50 000 € à 70 000 € brut par an, fourchette affichée dans une annonce clôturée d'un fabricant de diagnostic in vitro.",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres sont des fourchettes d'annonces, pas des moyennes du métier. Les deux autres annonces consultées ne publient pas de salaire, et aucune famille de métiers de l'Apec ne correspond exactement à ce poste."
+    },
+    "employers": [
+      "Sociétés de conseil et d'ingénierie qui font des projets de validation en environnement pharmaceutique réglementé, comme Capgemini (Lyon, Val-de-Reuil) ou B-HIVE engineering (pharmacie et biotechnologie, énergie, aéronautique), d'après leurs annonces.",
+      "Fabricants de produits de santé, comme Stago, fabricant de diagnostic in vitro en hémostase, qui recrute un responsable de la validation de ses systèmes informatisés, d'après son annonce."
+    ],
+    "edge": [
+      "Une expérience dans un environnement BPF ou sous qualité : laboratoire accrédité, plateforme certifiée ou production.",
+      "Une aisance technique avec les bases de données et les systèmes de laboratoire et de production.",
+      "Des documents de validation ou des protocoles que vous avez déjà rédigés et fait relire."
+    ],
+    "pitfalls": [
+      "Ignorer que les annonces demandent presque toujours de l'expérience en validation : un profil sans expérience doit passer par un poste de qualité, de qualification ou de conseil junior.",
+      "Chercher seulement le titre «  ingénieur validation informatique industrielle » : les annonces s'appellent ingénieur VSI, ingénieur CSV ou responsable qualification-validation des systèmes informatisés.",
+      "Confondre validation et développement : le poste prouve qu'un système est conforme, il ne le construit pas."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas rédiger de longs documents formels, relus et approuvés, dans lesquels chaque test doit être tracé.",
+      "Vous voulez travailler sur de nouvelles méthodes plutôt que démontrer qu'un système existant respecte une exigence réglementaire."
+    ],
+    "thisWeek": "Prenez un instrument ou un logiciel que vous utilisez et écrivez un mini plan de validation : ce que le système doit faire (spécification), trois essais avec résultat attendu, et l'écart que vous traiteriez si un essai échouait.",
+    "jobAd": {
+      "title": "Ingénieur validation des systèmes informatisés, industrie pharmaceutique",
+      "employer": "Société de conseil ou d'ingénierie, ou fabricant de produits de santé",
+      "context": "Un projet de validation de systèmes informatisés (ERP, MES, LIMS, SCADA) en environnement pharmaceutique réglementé, mené pour un client ou en interne chez un fabricant de produits de santé.",
+      "missions": [
+        "Définir et mettre en œuvre la stratégie de validation des systèmes informatisés en environnement BPF.",
+        "Rédiger les documents de validation : plan de validation, spécifications utilisateur et fonctionnelles, protocoles IQ, OQ et PQ, rapports.",
+        "Réaliser les analyses de risques des systèmes et des flux de données, et classer les systèmes selon le guide GAMP.",
+        "Suivre les changements, les écarts et les non-conformités, et traiter les incidents de validation jusqu'à leur clôture.",
+        "Travailler avec l'informatique, la qualité, la production et les fournisseurs, et participer aux audits internes et externes.",
+        "Pour le poste de responsable : encadrer une petite équipe, gérer un parc d'une centaine de systèmes et tenir le plan directeur de validation."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou de niveau bac plus cinq en informatique industrielle, procédés, qualité ou équivalent.",
+        "De deux à cinq ans d'expérience en validation de systèmes informatisés pour le poste de Lyon, au moins trois ans à Val-de-Reuil, au moins cinq ans pour les deux autres annonces.",
+        "Connaissance des BPF, du guide GAMP et de l'intégrité des données, selon l'annonce.",
+        "Anglais courant, à l'écrit comme à l'oral.",
+        "Rigueur, esprit d'analyse, autonomie et qualités relationnelles."
+      ],
+      "conditions": [
+        "CDI à Lyon, à Val-de-Reuil, à Colmar ou à Franconville, avec télétravail occasionnel à Val-de-Reuil et fréquent à Colmar, selon l'annonce.",
+        "Salaire de 37 000 € à 60 000 € brut par an dans l'annonce de Lyon (offre Ingénieur Validation des Systèmes Informatisés pharmaceutique, Welcome to the Jungle, consultée en décembre 2026).",
+        "Référentiels cités dans l'annonce de Val-de-Reuil : GAMP 5, 21 CFR Part 11 et annexe 11 (offre Ingénieur VSI - Industrie pharmaceutique, Welcome to the Jungle, consultée en décembre 2026).",
+        "Référentiels cités dans l'annonce du fabricant de diagnostic : ISO 13485 et 21 CFR Part 11 (offre Responsable Qualification/Validation des Systèmes Informatisés, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The industrial IT validation engineer demonstrates that the systems used in production and laboratories (ERP, MES, LIMS, SCADA) do what they are meant to do, within a strict regulatory framework. You write the plans, specifications and protocols, run or supervise the tests and handle deviations. The ads consulted almost always ask for validation experience.",
+    "week": [
+      "Carry out the risk analysis of a computerised system and its data flows, and classify the system under the GAMP guide.",
+      "Write the validation plan, the user and functional specifications, the IQ, OQ and PQ test protocols and the validation report.",
+      "Write, run or supervise the tests, including data migration tests, and follow incidents through to closure.",
+      "Track changes, deviations and non-conformities, and update the validation master plan.",
+      "Work with IT, quality, production and suppliers, and take part in internal and external audits.",
+      "Write the operating and maintenance procedures for the systems, and keep them compliant over time."
+    ],
+    "skills": [
+      {
+        "text": "Validation documents: plan, specifications, IQ, OQ and PQ protocols, reports",
+        "phd": false
+      },
+      {
+        "text": "Risk analysis and classification of systems under the GAMP guide",
+        "phd": false
+      },
+      {
+        "text": "Data integrity and good manufacturing practice (GMP)",
+        "phd": false
+      },
+      {
+        "text": "Production and laboratory systems: ERP, MES, LIMS, SCADA",
+        "phd": false
+      },
+      {
+        "text": "IT basics to understand custom systems: SQL databases, containers and assessment of electronic records and signatures, cited in one ad",
+        "phd": false
+      },
+      {
+        "text": "Rigorous, traceable writing, in a setting where everything must be proven in writing",
+        "phd": true
+      },
+      {
+        "text": "Fluent written and spoken English, required in several of the ads consulted",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ads ask for an engineering degree or a five-year degree in computing, quality or process engineering, with experience in computerised system validation: two to five years for the Lyon ad, at least three years at Val-de-Reuil, at least five years at the Colmar engineering firm and at the diagnostics maker.",
+      "Consulting and engineering firms that recruit for validation projects in regulated pharmaceutical settings, such as Capgemini or B-HIVE, are the visible entry point in the ads consulted.",
+      "A PhD in life sciences or process engineering, done in a documented environment (quality-controlled laboratory, platform), is an asset, but no ad consulted cites it as an equivalent: aim first at a quality, qualification or validation assistant post to gain the experience asked for."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Pharmaceutical computerised system validation engineer, Lyon: €37,000 to €60,000 gross per year, a range displayed in a Capgemini ad.",
+          "source": 0
+        },
+        {
+          "text": "Computerised system qualification and validation manager, with a team and a portfolio of systems to run: €50,000 to €70,000 gross per year, a range displayed in a closed ad from an in vitro diagnostics maker.",
+          "source": 1
+        }
+      ],
+      "note": "These figures are ad ranges, not averages for the profession. The other two ads consulted do not publish a salary, and none of the Apec job families matches this post exactly."
+    },
+    "employers": [
+      "Consulting and engineering firms that run validation projects in regulated pharmaceutical settings, such as Capgemini (Lyon, Val-de-Reuil) or B-HIVE engineering (pharma and biotech, energy, aerospace), according to their ads.",
+      "Health product makers, such as Stago, an in vitro diagnostics maker in haemostasis, which recruited a manager for the validation of its computerised systems, according to its ad."
+    ],
+    "edge": [
+      "Experience in a GMP or quality-controlled environment: an accredited laboratory, a certified platform or production.",
+      "Technical ease with databases and laboratory and production systems.",
+      "Validation documents or protocols you have already written and had reviewed."
+    ],
+    "pitfalls": [
+      "Overlooking that the ads almost always ask for validation experience: a profile without it must go through a quality, qualification or junior consulting post.",
+      "Searching only for the title \"industrial IT validation engineer\": ads are called VSI engineer, CSV engineer or computerised systems qualification and validation manager.",
+      "Confusing validation with development: the post proves a system is compliant, it does not build it."
+    ],
+    "notForYou": [
+      "You do not like writing long formal documents, reviewed and approved, in which every test must be traced.",
+      "You want to work on new methods rather than demonstrate that an existing system meets a regulatory requirement."
+    ],
+    "thisWeek": "Take an instrument or software you use and write a mini validation plan: what the system must do (specification), three tests with expected results, and the deviation you would handle if a test failed.",
+    "jobAd": {
+      "title": "Computerised system validation engineer, pharmaceutical industry",
+      "employer": "Consulting or engineering firm, or health product maker",
+      "context": "A project to validate computerised systems (ERP, MES, LIMS, SCADA) in a regulated pharmaceutical setting, run for a client or in house at a health product maker.",
+      "missions": [
+        "Define and implement the validation strategy for computerised systems in a GMP environment.",
+        "Write the validation documents: validation plan, user and functional specifications, IQ, OQ and PQ protocols, reports.",
+        "Carry out risk analyses of the systems and data flows, and classify the systems under the GAMP guide.",
+        "Track changes, deviations and non-conformities, and handle validation incidents through to closure.",
+        "Work with IT, quality, production and suppliers, and take part in internal and external audits.",
+        "For the manager post: lead a small team, run a portfolio of about a hundred systems and maintain the validation master plan."
+      ],
+      "profile": [
+        "An engineering degree or a five-year degree in industrial computing, process engineering, quality or equivalent.",
+        "Two to five years of computerised system validation experience for the Lyon post, at least three years at Val-de-Reuil, at least five years for the other two ads.",
+        "Knowledge of GMP, the GAMP guide and data integrity, depending on the ad.",
+        "Fluent English, written and spoken.",
+        "Rigour, analytical mind, autonomy and interpersonal skills."
+      ],
+      "conditions": [
+        "Permanent contract in Lyon, Val-de-Reuil, Colmar or Franconville, with occasional remote work at Val-de-Reuil and frequent remote work at Colmar, depending on the ad.",
+        "Salary of €37,000 to €60,000 gross per year in the Lyon ad (Ingénieur Validation des Systèmes Informatisés pharmaceutique ad, Welcome to the Jungle, consulted December 2026).",
+        "Standards cited in the Val-de-Reuil ad: GAMP 5, 21 CFR Part 11 and annex 11 (Ingénieur VSI - Industrie pharmaceutique ad, Welcome to the Jungle, consulted December 2026).",
+        "Standards cited in the diagnostics maker's ad: ISO 13485 and 21 CFR Part 11 (Responsable Qualification/Validation des Systèmes Informatisés ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

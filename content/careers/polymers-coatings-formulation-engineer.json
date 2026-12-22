@@ -1,0 +1,256 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "polymers-coatings-formulation-engineer",
+  "slug": "ingenieur-formulation-peintures-polymeres",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur formulation",
+    "Ingénieur R&D formulation",
+    "Ingénieur R&D matériaux",
+    "Ingénieur formulation peintures",
+    "Polymer formulation engineer"
+  ],
+  "search": "ingénieur formulation polymères",
+  "research": false,
+  "related": [
+    "formulation-engineer",
+    "r-d-engineer",
+    "formulation-technician"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur R&D Matériaux – Formulation et Pilotage d'études, Talent.com (ArianeGroup, Vert-le-Petit, CDI, publiée le 16 décembre 2026)",
+      "url": "https://fr.talent.com/view?id=650615524488062678",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur R&D Lubrifiants – Additifs travail des métaux H/F, Seqens (Porcheville, CDI, référence 2026-1910)",
+      "url": "https://jobs.seqens.com/job/job-ingenieur-r-d-lubrifiants-additifs-travail-des-metaux-h-f_1910.aspx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Coloriste Chimiste 2x8 (F/H), Michael Page (peintures automobiles, intérim six mois, mise à jour le 23 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/coloriste-chimiste-2x8-fh/ref/jn-092026-7098061",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur formulation ajuste la composition d'un matériau ou d'un produit chimique (résines, polymères, additifs) pour atteindre des performances visées, puis suit son passage du laboratoire à l'échelle pilote. Les deux offres d'ingénieur lues acceptent un bac plus cinq en chimie ou en science des matériaux ; l'une accepte explicitement un doctorat en chimie, l'autre demande une expérience en formulation ou en développement de matériaux. Le coloriste chimiste, lui, règle les teintes en production.",
+    "week": [
+      "Piloter des études de R&D sur les matériaux : cadrer l'étude, suivre le planning, les engagements techniques et le budget de chaque lot d'activités.",
+      "Concevoir une voie de synthèse ou une formulation, définir le protocole expérimental et les méthodes d'analyse qui caractérisent le produit.",
+      "Transposer un procédé à l'échelle pilote et exploiter les résultats expérimentaux pour orienter le développement.",
+      "Coordonner les laboratoires et accompagner les techniciens engagés sur les projets.",
+      "Rédiger des notes techniques, présenter les conclusions d'une étude et garantir la traçabilité des résultats."
+    ],
+    "skills": [
+      {
+        "text": "Chimie et science des matériaux : polymères, produits formulés, caractérisation",
+        "phd": true
+      },
+      {
+        "text": "Analyse et consolidation de résultats expérimentaux",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de notes techniques et présentation de conclusions",
+        "phd": true
+      },
+      {
+        "text": "Formulation et développement de produits formulés",
+        "phd": false
+      },
+      {
+        "text": "Pilotage d'études scientifiques et techniques : planning, jalons, budget",
+        "phd": false
+      },
+      {
+        "text": "Passage du laboratoire à l'échelle pilote",
+        "phd": false
+      },
+      {
+        "text": "Méthodes analytiques de caractérisation des produits",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'ArianeGroup à Vert-le-Petit demande une école d'ingénieurs ou un bac plus cinq en chimie ou en science des matériaux, avec une expérience en formulation ou en développement de matériaux : le poste est responsable d'études, rattaché au responsable du service.",
+      "L'offre de Seqens à Porcheville demande une formation d'ingénieur ou un doctorat en chimie, idéalement en chimie organique ; une première expérience en R&D lubrifiants est un plus, comme des connaissances en synthèse de polymères ou en chimie du soufre.",
+      "Au niveau technicien, une offre d'intérim de coloriste chimiste dans la peinture automobile existe aussi : ce n'est pas un poste d'ingénieur, mais elle montre le quotidien de l'atelier de formulation."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie chimique, biologique et clinique » (qui regroupe notamment ingénieur formulation) : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Famille Apec « ingénierie en matériaux » (qui regroupe notamment ingénieur plasturgie) : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 63 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces familles regroupent des cadres déjà en poste, tous âges confondus : ce ne sont pas des salaires d'embauche. Aucune des deux offres d'ingénieur lues n'affiche de salaire ; seule l'offre de coloriste chimiste en affiche un."
+    },
+    "employers": [
+      "Groupes aérospatiaux, avec un centre de recherche sur les matériaux énergétiques et les produits formulés ; ArianeGroup recrute ainsi à Vert-le-Petit.",
+      "Groupes de chimie de spécialités, avec un centre de R&D sur des additifs de performance ; Seqens recrute à Porcheville.",
+      "Fabricants de peintures automobiles, où le coloriste chimiste règle les formules et les teintes à l'atelier."
+    ],
+    "edge": [
+      "Avoir déjà piloté un lot d'études avec planning et budget : l'offre d'ArianeGroup demande de suivre les engagements techniques, budgétaires et calendaires.",
+      "Savoir passer de la synthèse ou de la formulation à l'échelle pilote, que l'offre de Seqens place au cœur du poste.",
+      "Connaître la chimie des polymères et du soufre ou les lubrifiants : l'offre de Seqens les cite comme atouts."
+    ],
+    "pitfalls": [
+      "Croire que l'on formule seul au laboratoire : les deux offres décrivent du pilotage d'études et la coordination de laboratoires ou de techniciens.",
+      "Négliger le côté industriel : le passage à l'échelle pilote et la traçabilité des résultats sont cités dans l'offre de Seqens."
+    ],
+    "notForYou": [
+      "Vous voulez publier sur le mécanisme plutôt que livrer un matériau ou un produit qui tient un cahier des charges.",
+      "Vous ne voulez ni suivre des budgets de projet ni coordonner des techniciens."
+    ],
+    "thisWeek": "Lisez l'offre de Seqens à Porcheville, listez les analyses et les étapes de développement qu'elle cite (synthèse, méthodes analytiques, échelle pilote) et repérez lesquelles vous avez déjà pratiquées en thèse.",
+    "jobAd": {
+      "title": "Ingénieur R&D formulation et développement de matériaux",
+      "employer": "Groupe aérospatial ou groupe de chimie de spécialités, centre de R&D",
+      "context": "Un centre de recherche industriel recrute un ingénieur pour formuler et développer des matériaux ou des additifs, piloter des études et coordonner des techniciens de laboratoire.",
+      "missions": [
+        "Piloter des études de R&D dans le domaine des matériaux, avec l'appui des laboratoires et des services concernés.",
+        "Apporter une expertise scientifique en formulation et en science des matériaux.",
+        "Concevoir les voies de synthèse et les protocoles expérimentaux, définir les méthodes analytiques de caractérisation des produits.",
+        "Transposer les procédés à l'échelle pilote et exploiter les résultats pour orienter les développements.",
+        "Analyser et consolider les résultats, rédiger les notes techniques et présenter les conclusions des études.",
+        "Suivre les engagements techniques, budgétaires et calendaires des lots d'activités, et accompagner les techniciens engagés sur les projets."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou bac plus cinq en chimie ou en science des matériaux ; un doctorat en chimie est accepté dans l'offre de Seqens.",
+        "Expérience en formulation ou en développement de matériaux dans l'offre d'ArianeGroup ; une première expérience en R&D lubrifiants est un plus dans l'offre de Seqens.",
+        "Compétences en science des matériaux, chimie et formulation, matériaux polymériques, caractérisation et pilotage d'études.",
+        "Anglais professionnel.",
+        "Autonomie, rigueur scientifique, esprit d'équipe et capacités d'analyse et de synthèse."
+      ],
+      "conditions": [
+        "CDI dans les deux offres d'ingénieur, à horaires standards, sans déplacements dans l'offre d'ArianeGroup.",
+        "Aucune des deux offres d'ingénieur n'affiche de salaire.",
+        "Pour comparer avec le niveau technicien, l'offre d'intérim de coloriste chimiste affiche 24 114 à 29 472 € par an (offre Coloriste Chimiste 2x8 (F/H), Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The formulation engineer adjusts the composition of a material or chemical product (resins, polymers, additives) to reach target performance, then follows it from the laboratory to pilot scale. Both engineer ads read accept a master's-level degree in chemistry or materials science; one explicitly accepts a doctorate in chemistry, the other asks for experience in formulation or materials development. The colour chemist, in turn, adjusts shades in production.",
+    "week": [
+      "Lead materials R&D studies: scope the study and follow the schedule, technical commitments and budget of each work package.",
+      "Design a synthesis route or a formulation, define the experimental protocol and the analytical methods that characterise the product.",
+      "Transfer a process to pilot scale and use the experimental results to steer development.",
+      "Coordinate laboratories and support the technicians engaged on projects.",
+      "Write technical notes, present the conclusions of a study and guarantee the traceability of results."
+    ],
+    "skills": [
+      {
+        "text": "Chemistry and materials science: polymers, formulated products, characterisation",
+        "phd": true
+      },
+      {
+        "text": "Analysis and consolidation of experimental results",
+        "phd": true
+      },
+      {
+        "text": "Writing technical notes and presenting conclusions",
+        "phd": true
+      },
+      {
+        "text": "Formulation and development of formulated products",
+        "phd": false
+      },
+      {
+        "text": "Leading scientific and technical studies: schedule, milestones, budget",
+        "phd": false
+      },
+      {
+        "text": "Moving from laboratory to pilot scale",
+        "phd": false
+      },
+      {
+        "text": "Analytical methods for characterising products",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ArianeGroup ad at Vert-le-Petit asks for an engineering school degree or a master's-level degree in chemistry or materials science, with experience in formulation or materials development: the post is study manager, reporting to the head of the department.",
+      "The Seqens ad at Porcheville asks for an engineering degree or a doctorate in chemistry, ideally organic chemistry; first experience in lubricant R&D is a plus, as is knowledge of polymer synthesis or sulphur chemistry.",
+      "At technician level, an interim colour chemist ad in automotive paint also exists: it is not an engineer post, but it shows daily life in the formulation workshop."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering\" (which includes formulation engineer): median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec family \"materials engineering\" (which includes plastics engineer): median €46k gross per year among private-sector managers; 80% earn between €39k and €63k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These families group managers already in post, all ages combined: they are not starting salaries. Neither of the two engineer ads read shows a salary; only the colour chemist ad does."
+    },
+    "employers": [
+      "Aerospace groups, with a research centre on energetic materials and formulated products; ArianeGroup recruits this way at Vert-le-Petit.",
+      "Specialty chemicals groups, with an R&D centre on performance additives; Seqens recruits at Porcheville.",
+      "Automotive paint manufacturers, where the colour chemist adjusts formulas and shades in the workshop."
+    ],
+    "edge": [
+      "Having already led a package of studies with schedule and budget: the ArianeGroup ad asks to follow technical, budget and schedule commitments.",
+      "Knowing how to go from synthesis or formulation to pilot scale, which the Seqens ad places at the heart of the post.",
+      "Knowing polymer and sulphur chemistry or lubricants: the Seqens ad cites them as assets."
+    ],
+    "pitfalls": [
+      "Thinking you formulate alone in the lab: both ads describe leading studies and coordinating laboratories or technicians.",
+      "Neglecting the industrial side: moving to pilot scale and traceability of results are cited in the Seqens ad."
+    ],
+    "notForYou": [
+      "You want to publish on the mechanism rather than deliver a material or product that meets a specification.",
+      "You do not want to follow project budgets or coordinate technicians."
+    ],
+    "thisWeek": "Read the Seqens ad at Porcheville, list the analyses and development steps it cites (synthesis, analytical methods, pilot scale) and note which ones you already practised during your thesis.",
+    "jobAd": {
+      "title": "R&D engineer, formulation and materials development",
+      "employer": "Aerospace group or specialty chemicals group, R&D centre",
+      "context": "An industrial research centre recruits an engineer to formulate and develop materials or additives, lead studies and coordinate laboratory technicians.",
+      "missions": [
+        "Lead R&D studies in the materials field, with the support of the laboratories and departments concerned.",
+        "Provide scientific expertise in formulation and materials science.",
+        "Design synthesis routes and experimental protocols, define the analytical methods that characterise the products.",
+        "Transfer processes to pilot scale and use the results to steer developments.",
+        "Analyse and consolidate results, write technical notes and present the conclusions of studies.",
+        "Follow the technical, budget and schedule commitments of work packages, and support the technicians engaged on projects."
+      ],
+      "profile": [
+        "Engineering degree or master's-level degree in chemistry or materials science; a doctorate in chemistry is accepted in the Seqens ad.",
+        "Experience in formulation or materials development in the ArianeGroup ad; first experience in lubricant R&D is a plus in the Seqens ad.",
+        "Skills in materials science, chemistry and formulation, polymeric materials, characterisation and study management.",
+        "Professional English.",
+        "Autonomy, scientific rigour, team spirit and analysis and synthesis skills."
+      ],
+      "conditions": [
+        "Permanent contract in both engineer ads, standard hours, no travel in the ArianeGroup ad.",
+        "Neither of the two engineer ads shows a salary.",
+        "For comparison at technician level, the interim colour chemist ad shows €24,114 to €29,472 per year (Coloriste Chimiste 2x8 (F/H) ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

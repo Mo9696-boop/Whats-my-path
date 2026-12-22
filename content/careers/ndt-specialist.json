@@ -1,0 +1,225 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ndt-specialist",
+  "slug": "controleur-controle-non-destructif",
+  "updated": "2026-12-22",
+  "titles": [
+    "Contrôleur en contrôle non destructif",
+    "Agent de contrôle non destructif",
+    "Contrôleur CND",
+    "Contrôleur ressuage et ultrasons",
+    "Non-destructive testing inspector"
+  ],
+  "search": "contrôleur CND",
+  "research": false,
+  "related": [
+    "quality-control-technician",
+    "corrosion-failure-analysis-engineer",
+    "metrology-technician-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Offre Contrôleur non destructif atelier inox, Framatome au Creusot, Welcome to the Jungle",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/fr/companies/framatome-1/jobs/controleur-non-destructif-atelier-inox-f-h_le-creusot"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Contrôleur non destructif atelier inox, Framatome au Creusot, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/framatome-1/jobs/controleur-non-destructif-atelier-inox-f-h_le-creusot",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Contrôleur ressuage, Framatome à Beaumont, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/framatome-1/jobs/controleur-ressuage-f-h_beaumont",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Contrôleur CND, Systea Energie pour un client nucléaire à Gravelines, relayée par l'agrégateur freehire.me (offre d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/controleur-cnd-h-f-systea-energie-ouwh4wvb",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Contrôleur CND niveau deux magnétoscopie, Segula Technologies à Poisy, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/controleur-cnd-niv-ii-mt-magnetoscopie-h-f-segula-technologies-3k5ioto2",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le contrôleur en contrôle non destructif (CND) vérifie sans les abîmer des pièces ou des soudures, par ressuage, ultrasons, magnétoscopie ou contrôle visuel, dans le nucléaire et l'aéronautique. C'est un métier de technicien, fermé sans certification : les quatre offres consultées exigent une certification de niveau deux (COFREND, ou norme internationale de certification pour l'offre aéronautique), parfois des habilitations nucléaires, et un diplôme de niveau bac à bac plus trois. Le doctorat n'est valorisé dans aucune.",
+    "week": [
+      "Contrôler des pièces ou des soudures par ressuage, ultrasons ou magnétoscopie, selon la certification détenue.",
+      "Préparer les contrôles : documentation, matériel et surfaces.",
+      "Rédiger les rapports de fin d'intervention et remonter tous les écarts ou non-conformités.",
+      "Respecter les règles de sécurité, de sûreté et de qualité du site.",
+      "Faire évoluer sa certification vers une nouvelle méthode ou un niveau supérieur."
+    ],
+    "skills": [
+      {
+        "text": "Certification de niveau deux dans au moins une méthode (ressuage, ultrasons, magnétoscopie), COFREND ou norme ISO de certification",
+        "phd": false
+      },
+      {
+        "text": "Lecture de procédures et de documentation de poste",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports de contrôle",
+        "phd": false
+      },
+      {
+        "text": "Habilitations nucléaires selon le site",
+        "phd": false
+      },
+      {
+        "text": "Rigueur et dextérité",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique (demandé dans l'offre aéronautique)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Framatome au Creusot (atelier inox, CDI) demande un bac plus deux technique (DUT ou BTS), la certification COFREND CIFM de niveau deux en ressuage et en ultrasons et plus de deux ans d'expérience (au moins trois ans dans le descriptif).",
+      "L'offre de Framatome à Beaumont pour un contrôleur ressuage (CDI) demande un niveau bac à bac plus deux, une certification COFREND CIFM de niveau deux et plus de deux ans d'expérience.",
+      "L'offre de Systea Energie pour un client nucléaire à Gravelines exige une certification COFREND valide dans au moins une méthode, des habilitations nucléaires en cours et une expérience avérée de contrôleur en milieu industriel ou nucléaire.",
+      "L'offre de Segula Technologies à Poisy (magnétoscopie, aéronautique) exige un niveau deux de certification selon la norme NF EN ISO (numéro cité dans l'offre) en magnétoscopie, au moins deux ans d'expérience et un bac plus deux ou trois en contrôle non destructif ou en maintenance aéronautique."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Industriels du nucléaire, comme Framatome au Creusot et à Beaumont.",
+      "Sociétés de services, comme Systea Energie (placement chez un client nucléaire à Gravelines).",
+      "Sociétés d'ingénierie, comme Segula Technologies à Poisy pour des contrôles de pièces aéronautiques."
+    ],
+    "edge": [
+      "Rien dans les offres consultées ne valorise le doctorat : la certification et l'expérience de contrôle comptent.",
+      "Une thèse en matériaux peut aider à comprendre les défauts détectés, mais elle ne remplace ni la certification ni les années de contrôle demandées."
+    ],
+    "pitfalls": [
+      "Croire qu'un doctorat de matériaux suffit : sans certification de niveau deux, les offres consultées vous écartent.",
+      "Sous-estimer le délai pour obtenir la certification et l'expérience de contrôle exigées (de deux à trois ans selon les offres)."
+    ],
+    "notForYou": [
+      "Vous cherchez un poste de cadre ou de recherche : ces offres sont des postes de technicien.",
+      "Vous refusez de travailler en atelier, en déplacement ou sur site nucléaire."
+    ],
+    "thisWeek": "Consultez sur le site de la COFREND la liste des centres de formation et d'examen agréés pour le ressuage et les ultrasons, et demandez leurs prérequis d'expérience et de délai avant de décider si ce métier vaut l'investissement.",
+    "jobAd": {
+      "title": "Contrôleur(se) non destructif (CND)",
+      "employer": "Framatome (industriel du nucléaire) ou société de services",
+      "context": "Un industriel du nucléaire recrute un contrôleur non destructif certifié pour contrôler des pièces en fabrication, en atelier.",
+      "missions": [
+        "Préparer les contrôles : documentation et matériel.",
+        "Réaliser les contrôles par ressuage, ultrasons, contrôle visuel ou dimensionnel selon les procédures du client et de l'entreprise.",
+        "Rédiger les rapports de fin d'intervention.",
+        "Remonter tous les écarts et ouvrir les fiches de non-conformité.",
+        "Appliquer les règles de sécurité et les exigences qualité."
+      ],
+      "profile": [
+        "Bac à bac plus deux, technique de préférence.",
+        "Certification COFREND CIFM de niveau deux valide, dans la méthode demandée (obligatoire).",
+        "Plus de deux ans d'expérience de contrôle, ou au moins trois ans selon le descriptif de l'offre du Creusot.",
+        "Habilitations nucléaires pour les postes chez un client nucléaire."
+      ],
+      "conditions": [
+        "CDI chez Framatome ; mission chez un client nucléaire à Gravelines pour l'offre de Systea.",
+        "Salaire annoncé de 30 à 35 k€ pour le poste du Creusot (offre Contrôleur non destructif atelier inox, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire annoncé de 28 à 34 k€ pour le poste de Beaumont (offre Contrôleur ressuage, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire annoncé de 33 à 40 k€ pour le poste de Gravelines (offre Contrôleur CND, freehire.me, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The non-destructive testing (NDT) inspector checks parts or welds without damaging them, by penetrant testing, ultrasonics, magnetic particle or visual inspection, in nuclear and aerospace. It is a technician job and closed without certification: the four ads consulted require a level two certification (COFREND, or the international certification standard for the aerospace ad), sometimes nuclear clearances, and a diploma from baccalaureate to three years post-baccalaureate. The PhD is valued in none of them.",
+    "week": [
+      "Inspect parts or welds by penetrant testing, ultrasonics or magnetic particle, depending on the certification held.",
+      "Prepare the inspections: documentation, equipment and surfaces.",
+      "Write the end-of-job reports and report every deviation or nonconformity.",
+      "Follow the site's safety, nuclear safety and quality rules.",
+      "Move one's certification on to a new method or a higher level."
+    ],
+    "skills": [
+      {
+        "text": "Level two certification in at least one method (penetrant, ultrasonics, magnetic particle), COFREND or ISO certification standard",
+        "phd": false
+      },
+      {
+        "text": "Reading procedures and workstation documentation",
+        "phd": false
+      },
+      {
+        "text": "Writing inspection reports",
+        "phd": false
+      },
+      {
+        "text": "Nuclear clearances depending on the site",
+        "phd": false
+      },
+      {
+        "text": "Rigour and dexterity",
+        "phd": false
+      },
+      {
+        "text": "Technical English (asked in the aerospace ad)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Framatome ad in Le Creusot (stainless steel workshop, permanent) asks for a technical two-year post-baccalaureate degree (DUT or BTS), COFREND CIFM level two certification in penetrant testing and ultrasonics and more than two years of experience (at least three years in the description).",
+      "The Framatome ad in Beaumont for a penetrant testing inspector (permanent) asks for baccalaureate to two-year post-baccalaureate level, COFREND CIFM level two certification and more than two years of experience.",
+      "The Systea Energie ad for a nuclear client in Gravelines requires a valid COFREND certification in at least one method, current nuclear clearances and proven experience as an inspector in an industrial or nuclear setting.",
+      "The Segula Technologies ad in Poisy (magnetic particle, aerospace) requires level two certification under the NF EN ISO standard (number cited in the ad) in magnetic particle testing, at least two years of experience and a two- or three-year post-baccalaureate degree in non-destructive testing or aircraft maintenance."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salaries advertised in the ads consulted are given below, in the model job ad."
+    },
+    "employers": [
+      "Nuclear manufacturers, such as Framatome in Le Creusot and Beaumont.",
+      "Service companies, such as Systea Energie (placement with a nuclear client in Gravelines).",
+      "Engineering companies, such as Segula Technologies in Poisy for aerospace part inspection."
+    ],
+    "edge": [
+      "Nothing in the ads consulted values the PhD: certification and inspection experience count.",
+      "A materials thesis may help in understanding the defects detected, but it replaces neither the certification nor the years of inspection asked for."
+    ],
+    "pitfalls": [
+      "Believing a materials PhD is enough: without a level two certification, the ads consulted rule you out.",
+      "Underestimating the time needed to get the certification and the inspection experience required (two to three years depending on the ads)."
+    ],
+    "notForYou": [
+      "You are looking for a manager or research post: these ads are technician posts.",
+      "You refuse to work in a workshop, on the road or on a nuclear site."
+    ],
+    "thisWeek": "Look up on the COFREND website the list of approved training and examination centres for penetrant testing and ultrasonics, and ask for their experience prerequisites and lead times before deciding whether this job is worth the investment.",
+    "jobAd": {
+      "title": "Non-destructive testing (NDT) inspector",
+      "employer": "Framatome (nuclear manufacturer) or service company",
+      "context": "A nuclear manufacturer recruits a certified NDT inspector to inspect parts during manufacturing, in the workshop.",
+      "missions": [
+        "Prepare the inspections: documentation and equipment.",
+        "Carry out inspections by penetrant testing, ultrasonics, visual or dimensional checks according to customer and company procedures.",
+        "Write the end-of-job reports.",
+        "Report every deviation and open nonconformity records.",
+        "Apply the safety rules and quality requirements."
+      ],
+      "profile": [
+        "Baccalaureate to two-year post-baccalaureate level, technical preferred.",
+        "Valid COFREND CIFM level two certification, in the method required (mandatory).",
+        "More than two years of inspection experience, or at least three years according to the Le Creusot ad's description.",
+        "Nuclear clearances for posts with a nuclear client."
+      ],
+      "conditions": [
+        "Permanent contract at Framatome; assignment with a nuclear client in Gravelines for the Systea ad.",
+        "Salary advertised at €30k to €35k for the Le Creusot post (Contrôleur non destructif atelier inox ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary advertised at €28k to €34k for the Beaumont post (Contrôleur ressuage ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary advertised at €33k to €40k for the Gravelines post (Contrôleur CND ad, freehire.me, consulted December 2026)."
+      ]
+    }
+  }
+}

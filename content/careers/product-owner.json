@@ -1,0 +1,242 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "product-owner",
+  "slug": "product-owner",
+  "updated": "2026-12-22",
+  "titles": [
+    "Product Owner",
+    "Product Owner data",
+    "Technical Product Owner",
+    "Product Manager",
+    "Junior Product Owner"
+  ],
+  "search": "product owner",
+  "research": false,
+  "related": [
+    "no-code-product-builder",
+    "product-manager-biotech-medtech",
+    "application-integrator"
+  ],
+  "sources": [
+    {
+      "name": "Michael Page, grille de salaires Technology, Applicatifs et Produits, Product owner (édition 2027)",
+      "year": 2027,
+      "url": "https://www.michaelpage.fr/grilles-de-salaires/technology/applicatifs-et-produits-product-owner"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Product Owner OpenCTI, éditeur de logiciels de cybersécurité, Welcome to the Jungle (statut non confirmé, publiée il y a environ deux ans)",
+      "url": "https://welcometothejungle.com/fr/companies/filigran/jobs/senior-product-owner-woman-man-non-binary_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Platforms & Data Product Owner, éditeur de logiciels pour les espaces de travail, Welcome to the Jungle (offre clôturée, publiée il y a plus d'un an)",
+      "url": "https://www.welcometothejungle.com/fr/companies/monbuilding/jobs/platforms-data-product-owner_paris_WE_4d1r2dJ",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Product Owner, éditeur de logiciels de centre de contact, Welcome to the Jungle (offre clôturée, publiée il y a près de trois ans)",
+      "url": "https://www.welcometothejungle.com/fr/companies/diabolocom/jobs/product-owner_paris_DIABO_ZGdMYaw",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le product owner décide ce que l'équipe de développement construit et dans quel ordre : il recueille les besoins des utilisateurs et des clients, les traduit en user stories et en priorités, et reste le lien entre les équipes techniques, le métier et la direction. Les annonces consultées viennent d'éditeurs de logiciels et demandent déjà plusieurs années d'expérience produit.",
+    "week": [
+      "Recueillir les demandes des clients, du métier et des équipes commerciales, puis les transformer en priorités de produit.",
+      "Rédiger des spécifications centrées sur l'utilisateur, des user stories et leurs critères d'acceptation.",
+      "Définir le contenu des sprints et des versions avec l'équipe de développement, puis répondre à ses questions pendant le sprint.",
+      "Organiser les tests avec les ingénieurs qualité et valider ce qui est livré.",
+      "Maintenir la feuille de route et le backlog, et présenter les arbitrages aux parties prenantes.",
+      "Suivre l'usage du produit avec des indicateurs et des tableaux de bord, et rédiger la documentation utilisateur."
+    ],
+    "skills": [
+      {
+        "text": "Transformer une demande floue en user stories, avec des critères d'acceptation vérifiables",
+        "phd": false
+      },
+      {
+        "text": "Prioriser un backlog et défendre ses arbitrages devant des parties prenantes aux intérêts différents",
+        "phd": false
+      },
+      {
+        "text": "Méthodes agiles (Scrum, Lean) et outils de suivi comme Jira, cités dans les annonces",
+        "phd": false
+      },
+      {
+        "text": "Analyser des données d'usage et construire des tableaux de bord (Power BI cité dans une annonce)",
+        "phd": true
+      },
+      {
+        "text": "Structurer un problème complexe et en expliquer simplement les compromis à des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Comprendre assez de technique pour échanger avec les développeurs, tester soi-même et investiguer un problème",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, exigé dans les trois annonces consultées",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Les annonces consultées demandent plus de deux ans d'expérience produit pour deux d'entre elles et plus de trois ans comme product owner ou au contact d'équipes techniques pour la troisième ; aucune ne cite la thèse comme équivalent.",
+      "Aucune des trois annonces ne vise un premier poste : même celle de l'éditeur de centre de contact, la moins exigeante, demande plus de deux ans d'expérience produit et un diplôme d'école d'ingénieur. Aucune ne cite le doctorat.",
+      "Un domaine d'expertise ouvre des portes : une annonce demandait de l'expérience en renseignement sur les menaces et en cybersécurité opérationnelle, une autre des projets de données. Un doctorat dans ce domaine est un atout à mettre en avant, mais aucune annonce ne le demande."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Product owner en région parisienne : salaire brut annuel fixe, hors variable, de 40 000 € (bas) à 60 000 € (moyenne) et 90 000 € (haut), selon la grille Michael Page «   Applicatifs et Produits » (édition 2027, affichée sur la page).",
+          "source": 0
+        }
+      ],
+      "note": "Michael Page ne publie en accès libre que ces trois valeurs, sans détail par années d'expérience : elles ne décrivent pas un salaire d'embauche après thèse. Les trois annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Éditeurs de logiciels en mode SaaS, comme Diabolocom (centre de contact dans le cloud) ou Witco (gestion des espaces de travail), d'après leurs annonces.",
+      "Éditeurs de cybersécurité, comme Filigran (OpenCTI), d'après son annonce."
+    ],
+    "edge": [
+      "Un produit ou un outil que vous avez cadré de bout en bout : besoin, priorités, livraison, usage mesuré.",
+      "Une expertise de domaine rare (cybersécurité, données) qui rend vos priorités crédibles auprès des clients et des développeurs.",
+      "Un regard sur les données : savoir tester une hypothèse sur l'usage avant de demander du développement."
+    ],
+    "pitfalls": [
+      "Se présenter comme un chercheur qui découvre le produit : les annonces demandent des user stories, un backlog et des sprints menés dans la durée.",
+      "Ignorer la dimension technique : les annonces attendent un échange direct avec les développeurs et parfois des tests faits soi-même.",
+      "Négliger le lien avec les clients et les équipes commerciales, au cœur de plusieurs annonces."
+    ],
+    "notForYou": [
+      "Vous voulez approfondir seul un sujet technique pendant des mois plutôt que d'arbitrer entre des demandes contradictoires.",
+      "Vous n'aimez pas expliquer vos choix de priorité à des équipes commerciales, clientes ou techniques qui ne seront pas d'accord."
+    ],
+    "thisWeek": "Prenez un outil ou un jeu de données que vous avez construit pendant votre thèse et écrivez trois user stories avec leurs critères d'acceptation, puis classez-les par priorité en justifiant chaque choix en deux phrases.",
+    "jobAd": {
+      "title": "Product Owner",
+      "employer": "Éditeur de logiciels (SaaS, cloud ou cybersécurité)",
+      "context": "L'équipe produit d'un éditeur de logiciels fait évoluer une application utilisée par des clients professionnels. Le product owner travaille avec des développeurs, parfois avec des ingénieurs qualité, des data engineers ou un responsable produit, et avec les équipes qui parlent aux clients.",
+      "missions": [
+        "Transformer les demandes de fonctionnalités, la stratégie et les opportunités de marché en priorités produit.",
+        "Participer à la feuille de route avec la direction produit et livrer la valeur par itérations.",
+        "Écrire des spécifications, des maquettes et des user stories, et s'assurer que les développeurs les comprennent.",
+        "Définir le contenu des sprints et des versions, soutenir les développeurs pendant le sprint et piloter les tests avec la qualité.",
+        "Aider les équipes en contact avec les clients à utiliser et à comprendre les fonctionnalités, et maintenir la documentation utilisateur.",
+        "Selon l'annonce : animer une équipe de développeurs, suivre planning et risques, ou développer l'usage des données avec des tableaux de bord."
+      ],
+      "profile": [
+        "Plus de deux ans d'expérience en gestion de produit pour deux annonces, plus de trois ans comme product owner ou proche d'équipes techniques pour la troisième.",
+        "Un diplôme d'école d'ingénieur dans une annonce ; aucun diplôme précisé dans les deux autres.",
+        "Pratique des méthodes agiles (Scrum, Lean) et d'outils comme Jira ; intérêt pour l'ergonomie et l'expérience utilisateur.",
+        "Selon l'annonce : expérience en cybersécurité ou en renseignement sur les menaces, ou en projets de données ; connaissance de l'authentification et de l'architecture appréciée.",
+        "Français et anglais courants."
+      ],
+      "conditions": [
+        "CDI à Paris dans les trois annonces.",
+        "Télétravail total en France dans une annonce, télétravail fréquent dans les deux autres.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The product owner decides what the development team builds and in what order: gathering the needs of users and customers, turning them into user stories and priorities, and acting as the link between engineers, the business and management. The ads consulted come from software publishers and already ask for several years of product experience.",
+    "week": [
+      "Gather requests from customers, the business and sales teams, then turn them into product priorities.",
+      "Write user-focused specifications, user stories and their acceptance criteria.",
+      "Define the content of sprints and releases with the development team, then answer its questions during the sprint.",
+      "Organise testing with quality engineers and validate what is delivered.",
+      "Maintain the roadmap and the backlog, and present trade-offs to stakeholders.",
+      "Track product usage with indicators and dashboards, and write user documentation."
+    ],
+    "skills": [
+      {
+        "text": "Turning a vague request into user stories with verifiable acceptance criteria",
+        "phd": false
+      },
+      {
+        "text": "Prioritising a backlog and defending trade-offs before stakeholders with different interests",
+        "phd": false
+      },
+      {
+        "text": "Agile methods (Scrum, Lean) and tracking tools such as Jira, cited in the ads",
+        "phd": false
+      },
+      {
+        "text": "Analysing usage data and building dashboards (Power BI cited in one ad)",
+        "phd": true
+      },
+      {
+        "text": "Structuring a complex problem and explaining its trade-offs simply to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Understanding enough technology to talk to developers, test yourself and investigate a problem",
+        "phd": false
+      },
+      {
+        "text": "Fluent English, required in all three ads consulted",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ads consulted ask for more than two years of product experience in two cases and more than three years as a product owner or working close to technical teams in the third; none mentions a thesis as an equivalent.",
+      "None of the three ads targets a first post: even the contact-centre publisher's ad, the least demanding, asks for more than two years of product experience and an engineering school degree. None mentions the doctorate.",
+      "Domain expertise opens doors: one ad asked for experience in threat intelligence and operational cybersecurity, another for data projects. A doctorate in that field is an asset to put forward, but no ad asks for it."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Product owner in the Paris region: fixed gross annual salary, excluding variable pay, from €40,000 (low) to €60,000 (average) and €90,000 (high), according to the Michael Page \"Applicatifs et Produits\" grid (2027 edition, as shown on the page).",
+          "source": 0
+        }
+      ],
+      "note": "Michael Page publishes only these three values in open access, without a breakdown by years of experience: they do not describe a starting salary after a PhD. The three ads consulted do not publish a salary."
+    },
+    "employers": [
+      "SaaS software publishers, such as Diabolocom (cloud contact centre) or Witco (workplace management), according to their ads.",
+      "Cybersecurity software publishers, such as Filigran (OpenCTI), according to its ad."
+    ],
+    "edge": [
+      "A product or tool you scoped end to end: need, priorities, delivery, measured use.",
+      "Rare domain expertise (cybersecurity, data) that makes your priorities credible to customers and developers.",
+      "An eye for data: knowing how to test a hypothesis about usage before asking for development."
+    ],
+    "pitfalls": [
+      "Presenting yourself as a researcher discovering the product: the ads ask for user stories, a backlog and sprints run over time.",
+      "Ignoring the technical side: the ads expect direct exchanges with developers and sometimes testing yourself.",
+      "Neglecting the link with customers and sales teams, central to several ads."
+    ],
+    "notForYou": [
+      "You want to dig alone into a technical subject for months rather than arbitrate between conflicting requests.",
+      "You do not like explaining your priority choices to sales, customer or technical teams who will disagree."
+    ],
+    "thisWeek": "Take a tool or dataset you built during your PhD and write three user stories with their acceptance criteria, then rank them by priority, justifying each choice in two sentences.",
+    "jobAd": {
+      "title": "Product Owner",
+      "employer": "Software publisher (SaaS, cloud or cybersecurity)",
+      "context": "The product team of a software publisher develops an application used by business customers. The product owner works with developers, sometimes with quality engineers, data engineers or a head of product, and with the teams that talk to customers.",
+      "missions": [
+        "Turn feature requests, strategy and market opportunities into product priorities.",
+        "Contribute to the roadmap with product management and deliver value iteratively.",
+        "Write specifications, mock-ups and user stories, and make sure developers understand them.",
+        "Define the content of sprints and releases, support developers during the sprint and run testing with quality.",
+        "Help customer-facing teams use and understand the features, and maintain user documentation.",
+        "Depending on the ad: lead a team of developers, track planning and risks, or grow the use of data with dashboards."
+      ],
+      "profile": [
+        "More than two years of product management experience in two ads, more than three years as a product owner or close to technical teams in the third.",
+        "An engineering school degree in one ad; no degree specified in the other two.",
+        "Practice of agile methods (Scrum, Lean) and tools such as Jira; interest in ergonomics and user experience.",
+        "Depending on the ad: experience in cybersecurity or threat intelligence, or in data projects; knowledge of authentication and architecture appreciated.",
+        "Fluent French and English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris in all three ads.",
+        "Full remote work in France in one ad, frequent remote work in the other two.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

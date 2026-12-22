@@ -1,0 +1,259 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "process-control-regulation-technician",
+  "slug": "technicien-regulation-automatisme-industriel",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien automatisme",
+    "Automaticien",
+    "Technicien de maintenance automatisme",
+    "Technicien électricité instrumentation automatisme",
+    "Process control technician"
+  ],
+  "search": "technicien automatisme",
+  "research": false,
+  "related": [
+    "industrial-methods-engineer",
+    "metrology-technician-engineer",
+    "chemical-process-technician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Automaticien / automaticienne (publiée en janvier 2026)",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/automaticien-automaticienne"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien Automatisme H/F, Seqens (site de fabrication de principes actifs, Limay, CDI, mise en ligne en 2026)",
+      "url": "https://jobs.seqens.com/job/job-technicien-automatisme-h-f_1879.aspx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Référent Instrumentiste Industriel (F/H), Michael Page (client de la chimie, Le Grand-Quevilly, CDI, ajoutée le 11 décembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/referent-instrumentiste-industriel-fh/ref/jn-122026-7162890",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre technicien de maintenance analyseur H/F, Michael Page (société de maintenance de sites chimiques et pétrochimiques, Martigues, CDI, mise à jour le 11 décembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-de-maintenance-analyseur-hf/ref/jn-092026-7097681",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Automatisme & Informatique Industrielle F/H, Michael Page (société d'ingénierie industrielle, Port-Jérôme-sur-Seine, CDI, ajoutée le 7 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/ing%C3%A9nieur-automatisme-informatique-industrielle-fh/ref/jn-102026-7116606",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien en automatisme, instrumentation et régulation maintient, règle et fait évoluer les automates, les capteurs et les systèmes de supervision d'une installation industrielle. Les offres de technicien lues, sur des sites de chimie et de principes actifs, visent un niveau BTS, BUT ou licence en instrumentation ; seule l'offre d'ingénieur, en société d'ingénierie, est ouverte à une formation de niveau master sans durée d'expérience chiffrée.",
+    "week": [
+      "Analyser les risques d'une intervention, diagnostiquer la panne puis la résoudre sur une installation en fonctionnement.",
+      "Faire la maintenance préventive, corrective et d'amélioration de l'instrumentation, de l'électricité et de l'automatisme du site.",
+      "Régler, étalonner et vérifier des appareils de mesure, de régulation et de contrôle, puis noter les actions dans les documents d'intervention.",
+      "Réaliser les tests, les mesures et les réglages avant une mise en service, et renseigner les protocoles de performance.",
+      "Entretenir des analyseurs industriels et des systèmes de mesure en continu des émissions chez les clients d'une société de maintenance.",
+      "Mettre à jour les schémas électriques et la documentation technique, et proposer des améliorations."
+    ],
+    "skills": [
+      {
+        "text": "Logique de régulation et lecture critique de mesures",
+        "phd": true
+      },
+      {
+        "text": "Recherche de cause racine d'une panne",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'intervention et de documentation technique",
+        "phd": true
+      },
+      {
+        "text": "Principes de fonctionnement des instruments de mesure, de régulation et de contrôle",
+        "phd": false
+      },
+      {
+        "text": "Automates et supervision : Siemens TIA Portal, Schneider Control Expert, Rockwell, AVEVA, WinCC",
+        "phd": false
+      },
+      {
+        "text": "Réseaux industriels : Profinet, Modbus TCP/IP, OPC UA",
+        "phd": false
+      },
+      {
+        "text": "Analyses de risques et règles HSE et BPF en environnement pharmaceutique",
+        "phd": false
+      },
+      {
+        "text": "Étalonnage et maintenance d'analyseurs industriels",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de technicien automatisme de Limay (site de principes actifs) vise un bac plus trois de type BUT GEII, avec goût du terrain et connaissance du secteur industriel.",
+      "L'offre de maintenance d'analyseurs de Martigues demande un BTS contrôle industriel et régulation automatique ou une licence instrumentation, une expérience en analyseurs ou en instrumentation étant fortement appréciée ; celle du référent instrumentiste de Grand-Quevilly ne chiffre ni diplôme ni années.",
+      "L'offre d'ingénieur automatisme et informatique industrielle de Port-Jérôme-sur-Seine ne chiffre pas d'expérience et demande une formation en automatisme, informatique industrielle, réseaux, systèmes industriels ou cybersécurité des réseaux : c'est le palier le plus accessible depuis un master.",
+      "Le CIDJ cite pour ce métier des BTS (contrôle industriel et régulation automatique, systèmes automatiques, maintenance des systèmes), des BUT en génie électrique et informatique industrielle, ainsi que des masters et des écoles d'ingénieurs ; il note que tous les niveaux de diplôme mènent aux automatismes."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ : salaire brut mensuel débutant de 2 000 € pour un automaticien (fiche publiée en janvier 2026).",
+          "source": 0
+        }
+      ],
+      "note": "La fiche du CIDJ ne dit pas d'où vient ce chiffre. Deux des quatre offres lues affichent un salaire plus élevé, cité dans la fiche de poste type."
+    },
+    "employers": [
+      "Sites de fabrication de principes actifs pharmaceutiques, où le service maintenance gère l'électricité et l'automatisme dans le respect des règles HSE et BPF.",
+      "Sites de chimie, comme celui de la région de Rouen qui recrute un référent instrumentiste pour fiabiliser ses installations de production.",
+      "Sociétés de maintenance spécialisées dans l'analyse industrielle, l'instrumentation et l'électrotechnique, qui interviennent chez des clients chimiques et pétrochimiques.",
+      "Sociétés d'ingénierie industrielle qui modernisent, optimisent et sécurisent les installations de leurs clients."
+    ],
+    "edge": [
+      "Nommer les gammes d'automates et de supervision que vous maîtrisez : l'offre d'ingénieur de Port-Jérôme les énumère (TIA Portal, Control Expert, Rockwell, AVEVA, WinCC).",
+      "Savoir mener un diagnostic jusqu'à la cause d'une panne et le documenter : l'offre de Limay demande une analyse de risques avant chaque intervention et des protocoles renseignés après les essais.",
+      "Connaître l'étalonnage et le réglage d'instruments de mesure et de régulation, au cœur de l'offre de Grand-Quevilly."
+    ],
+    "pitfalls": [
+      "Croire qu'une thèse en physique ou en chimie remplace une pratique de terrain : les offres de technicien demandent un BTS, un BUT ou une licence en instrumentation, et un goût marqué pour le terrain.",
+      "Sous-estimer les déplacements : l'offre de Martigues prévoit des interventions fréquentes chez les clients, à la journée ou sur plusieurs jours."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir de nouveaux procédés plutôt que maintenir et faire évoluer des installations existantes.",
+      "Vous ne voulez pas intervenir en urgence sur un site industriel, avec des analyses de risques et des règles de sécurité à respecter à chaque intervention."
+    ],
+    "thisWeek": "Lisez l'offre de technicien automatisme de Limay, listez les tâches que vous n'avez jamais faites (analyse de risques, mise en service, protocoles) et repérez la plus accessible depuis un cours en ligne ou un simulateur.",
+    "jobAd": {
+      "title": "Technicien(ne) automatisme et instrumentation",
+      "employer": "Site de chimie ou de principes actifs, ou société de maintenance industrielle",
+      "context": "Un site chimique ou pharmaceutique, ou une société de maintenance qui intervient chez ses clients, recrute un technicien pour maintenir l'instrumentation et l'automatisme et contribuer à la fiabilité des installations.",
+      "missions": [
+        "Réaliser l'analyse de risques de chaque intervention, diagnostiquer les pannes et les résoudre.",
+        "Réaliser la maintenance préventive, corrective et d'amélioration des équipements d'électricité, d'instrumentation et d'automatisme.",
+        "Régler, étalonner et vérifier les appareils de mesure, de régulation et de contrôle, et contrôler l'état des équipements après chaque intervention.",
+        "Effectuer les tests, les mesures et les réglages préalables à la mise en service, puis renseigner les protocoles et les documents d'intervention.",
+        "Maintenir et mettre à jour la documentation technique et les schémas électriques, et proposer des améliorations.",
+        "Chez un prestataire de maintenance : assurer la maintenance d'analyseurs industriels et de systèmes de mesure en continu des émissions chez les clients, avec des déplacements fréquents."
+      ],
+      "profile": [
+        "Un bac plus deux à bac plus trois : BTS contrôle industriel et régulation automatique, licence instrumentation ou BUT génie électrique et informatique industrielle, selon l'offre.",
+        "Une expérience en maintenance d'analyseurs ou d'instrumentation fortement appréciée à Martigues ; aucune durée chiffrée à Limay ni à Grand-Quevilly.",
+        "Connaissance des principes des instruments de mesure et de régulation, et de l'environnement industriel, chimique ou pétrochimique.",
+        "Goût du terrain, rigueur, autonomie et bon relationnel avec les équipes et les clients."
+      ],
+      "conditions": [
+        "CDI dans les trois offres de technicien ; poste en journée à Grand-Quevilly.",
+        "À Grand-Quevilly, salaire annoncé de 34 000 à 42 000 € par an (offre Référent Instrumentiste Industriel (F/H), Michael Page, consultée en décembre 2026).",
+        "À Martigues, salaire annoncé de 27 000 à 33 000 € par an, avec treizième mois, intéressement et participation (offre technicien de maintenance analyseur H/F, Michael Page, consultée en décembre 2026).",
+        "L'offre de Limay n'affiche pas de salaire ; celle d'ingénieur de Port-Jérôme-sur-Seine indique une rémunération selon profil."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The automation, instrumentation and control technician maintains, tunes and upgrades the PLCs, sensors and supervision systems of an industrial installation. The technician ads read, at chemical and active-ingredient sites, target a BTS, BUT or instrumentation vocational bachelor's level; only the engineer ad, at an industrial engineering firm, is open to a master's-level background with no stated years of experience.",
+    "week": [
+      "Analyse the risks of an intervention, diagnose the fault, then fix it on a running installation.",
+      "Carry out preventive, corrective and improvement maintenance on the site's instrumentation, electrical and automation equipment.",
+      "Tune, calibrate and check measuring, control and regulation devices, then log the actions in the intervention documents.",
+      "Run the tests, measurements and settings before a start-up, and fill in the performance protocols.",
+      "Maintain industrial analysers and continuous emission measurement systems at clients' sites for a maintenance company.",
+      "Update the wiring diagrams and technical documentation, and suggest improvements."
+    ],
+    "skills": [
+      {
+        "text": "Control logic and critical reading of measurements",
+        "phd": true
+      },
+      {
+        "text": "Root-cause analysis of a fault",
+        "phd": true
+      },
+      {
+        "text": "Writing intervention reports and technical documentation",
+        "phd": true
+      },
+      {
+        "text": "Operating principles of measuring, control and regulation instruments",
+        "phd": false
+      },
+      {
+        "text": "PLCs and supervision: Siemens TIA Portal, Schneider Control Expert, Rockwell, AVEVA, WinCC",
+        "phd": false
+      },
+      {
+        "text": "Industrial networks: Profinet, Modbus TCP/IP, OPC UA",
+        "phd": false
+      },
+      {
+        "text": "Risk analyses and HSE and GMP rules in a pharmaceutical environment",
+        "phd": false
+      },
+      {
+        "text": "Calibration and maintenance of industrial analysers",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The automation technician ad at Limay (active-ingredient site) targets a three-year degree of the BUT GEII type, with a taste for fieldwork and knowledge of the industrial sector.",
+      "The analyser maintenance ad at Martigues asks for a BTS in industrial control and automatic regulation or an instrumentation vocational bachelor's degree, with analyser or instrumentation experience strongly appreciated; the instrument lead ad at Grand-Quevilly states neither a degree nor years.",
+      "The automation and industrial IT engineer ad at Port-Jérôme-sur-Seine states no experience and asks for training in automation, industrial IT, networks, industrial systems or network cybersecurity: it is the most accessible step from a master's.",
+      "The CIDJ lists for this job BTS degrees (industrial control and automatic regulation, automated systems, systems maintenance), BUT degrees in electrical engineering and industrial IT, as well as master's degrees and engineering schools; it notes that every level of diploma leads into automation."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ: starting gross monthly salary of €2,000 for an automation technician (page published January 2026).",
+          "source": 0
+        }
+      ],
+      "note": "The CIDJ page does not say where this figure comes from. Two of the four ads read show a higher salary, quoted in the typical job ad."
+    },
+    "employers": [
+      "Active pharmaceutical ingredient manufacturing sites, where the maintenance department handles electrical and automation work within HSE and GMP rules.",
+      "Chemicals sites, such as the one near Rouen recruiting an instrument lead to make its production installations more reliable.",
+      "Maintenance companies specialising in industrial analysis, instrumentation and electrical engineering, working for chemical and petrochemical clients.",
+      "Industrial engineering firms that modernise, optimise and secure their clients' installations."
+    ],
+    "edge": [
+      "Name the PLC and supervision ranges you master: the Port-Jérôme engineer ad lists them (TIA Portal, Control Expert, Rockwell, AVEVA, WinCC).",
+      "Know how to take a diagnosis down to the cause of a fault and document it: the Limay ad asks for a risk analysis before each intervention and protocols filled in after the tests.",
+      "Know calibration and tuning of measuring and control instruments, the core of the Grand-Quevilly ad."
+    ],
+    "pitfalls": [
+      "Believing a thesis in physics or chemistry replaces fieldwork: the technician ads ask for a BTS, a BUT or an instrumentation vocational bachelor's degree, and a marked taste for fieldwork.",
+      "Underestimating travel: the Martigues ad plans frequent interventions at clients' sites, for a day or several days."
+    ],
+    "notForYou": [
+      "You want to design new processes rather than maintain and upgrade existing installations.",
+      "You do not want to step in urgently on an industrial site, with risk analyses and safety rules to follow at every intervention."
+    ],
+    "thisWeek": "Read the Limay automation technician ad, list the tasks you have never done (risk analysis, commissioning, protocols) and pick the most reachable one for an online course or a simulator.",
+    "jobAd": {
+      "title": "Automation and instrumentation technician",
+      "employer": "Chemicals or active-ingredient site, or industrial maintenance company",
+      "context": "A chemical or pharmaceutical site, or a maintenance company working at its clients' sites, recruits a technician to maintain instrumentation and automation and contribute to the reliability of installations.",
+      "missions": [
+        "Carry out the risk analysis of each intervention, diagnose faults and fix them.",
+        "Carry out preventive, corrective and improvement maintenance on electrical, instrumentation and automation equipment.",
+        "Tune, calibrate and check measuring, control and regulation devices, and check the state of equipment after each intervention.",
+        "Run the tests, measurements and settings before commissioning, then fill in the protocols and intervention documents.",
+        "Maintain and update the technical documentation and wiring diagrams, and suggest improvements.",
+        "At a maintenance contractor: maintain industrial analysers and continuous emission measurement systems at clients' sites, with frequent travel."
+      ],
+      "profile": [
+        "A two- to three-year degree: BTS in industrial control and automatic regulation, instrumentation vocational bachelor's degree or BUT in electrical engineering and industrial IT, depending on the ad.",
+        "Analyser or instrumentation maintenance experience strongly appreciated at Martigues; no stated number of years at Limay or Grand-Quevilly.",
+        "Knowledge of the principles of measuring and control instruments, and of the industrial, chemical or petrochemical environment.",
+        "Taste for fieldwork, rigour, autonomy and good relations with teams and clients."
+      ],
+      "conditions": [
+        "Permanent contract in the three technician ads; daytime post at Grand-Quevilly.",
+        "At Grand-Quevilly, salary advertised at €34,000 to €42,000 per year (Référent Instrumentiste Industriel (F/H) ad, Michael Page, consulted December 2026).",
+        "At Martigues, salary advertised at €27,000 to €33,000 per year, with a thirteenth month, incentive and profit-sharing (technicien de maintenance analyseur H/F ad, Michael Page, consulted December 2026).",
+        "The Limay ad shows no salary; the Port-Jérôme-sur-Seine engineer ad states pay depending on profile."
+      ]
+    }
+  }
+}

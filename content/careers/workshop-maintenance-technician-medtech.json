@@ -1,0 +1,228 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "workshop-maintenance-technician-medtech",
+  "slug": "technicien-maintenance-atelier-medtech",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien de maintenance atelier",
+    "Technicien d'atelier biomédical",
+    "Technicien SAV biomédical en atelier",
+    "Technicien après-vente sédentaire dispositifs médicaux",
+    "Workshop maintenance technician"
+  ],
+  "search": "technicien atelier biomédical",
+  "research": false,
+  "related": [
+    "field-service-technician-medtech",
+    "quality-control-technician",
+    "industrial-maintenance-technician"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Technicien de maintenance atelier",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Technicien-de-maintenance-atelier.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Responsable service après-vente (SAV)",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Responsable-SAV.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien d'atelier biomédical, client anonyme du secteur biomédical (Guyancourt), Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/technicien%3Ane-datelier-biomedical-fh/ref/jn-122026-7159736",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien SAV Biomédical en Atelier, cabinet Genius Talent pour un fabricant de dispositifs médicaux (Villepinte), relayée par l'agrégateur freehire.me (source d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/technicien-sav-biomedical-en-atelier-h-f-genius-talent-vztiyk6n",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Après-vente sédentaire Dispositifs médicaux, Zimmer Biomet (Villeneuve-lès-Bouloc), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/technicien-apres-vente-sedentaire-dispositifs-medicaux-f-h-zimmer-biomet-5izfi5zs",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Atelier Service, Physidia (dialyse à domicile), relayée par l'agrégateur freehire.me (source d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/technicien-atelier-service-h-f-physidia-izdpatl7",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien d'atelier diagnostique, répare, étalonne et remet à neuf des dispositifs médicaux retournés par les clients, dans l'atelier du fabricant. La fiche Snitem le décrit comme un métier accessible aux débutants, de niveau bac plus deux ou trois ; les offres consultées demandent une formation technique (électronique, électrotechnique, maintenance ou biomédical) et, au mieux, une première expérience de maintenance. Aucune ne demande un doctorat : c'est un emploi technique et sédentaire.",
+    "week": [
+      "Réaliser des contrôles visuels et fonctionnels sur les appareils retournés.",
+      "Diagnostiquer la panne, démonter et remplacer les pièces défectueuses selon les procédures du fabricant.",
+      "Valider la réparation et remplir les documents d'après-vente.",
+      "Répondre à la hotline de service après-vente pour un premier diagnostic à distance.",
+      "Gérer le stock de pièces détachées et suivre les réparations dans l'outil de gestion."
+    ],
+    "skills": [
+      {
+        "text": "Diagnostic de pannes électroniques sur un appareil médical",
+        "phd": false
+      },
+      {
+        "text": "Utilisation d'instruments de mesure et de bancs de test",
+        "phd": false
+      },
+      {
+        "text": "Respect de procédures qualité du fabricant et de la réglementation des dispositifs médicaux",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports d'intervention et d'ordres de service",
+        "phd": false
+      },
+      {
+        "text": "Utilisation d'un progiciel de gestion (ERP)",
+        "phd": false
+      },
+      {
+        "text": "Rigueur et autonomie",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'un technicien d'atelier biomédical à Guyancourt, diffusée par Michael Page pour un client anonyme, demande une formation de niveau bac plus deux ou trois en lien avec les dispositifs biomédicaux, sans durée d'expérience précisée.",
+      "L'offre d'un cabinet pour un fabricant d'injecteurs médicaux à Villepinte demande une formation en maintenance, électrotechnique, électronique ou biomédical, et une expérience de maintenance d'équipements, idéalement médicaux.",
+      "L'offre de Zimmer Biomet à Villeneuve-lès-Bouloc demande une première expérience de maintenance préventive ou similaire, idéalement en milieu médical ou industriel, et le suivi des réparations dans un progiciel de gestion.",
+      "L'offre de Physidia, qui fabrique un moniteur de dialyse à domicile, est un poste de technicien d'atelier avec qualification des machines avant leur sortie de production."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux avec un atelier de service après-vente, comme Zimmer Biomet à Villeneuve-lès-Bouloc.",
+      "Fabricants de dispositifs de soins à domicile, comme Physidia à Saint-Barthélemy-d'Anjou.",
+      "Cabinets de recrutement comme Michael Page et Genius Talent, qui diffusent ces postes pour des fabricants sans toujours les nommer."
+    ],
+    "edge": [
+      "Une pratique de l'électronique et de la mesure acquise en laboratoire.",
+      "La rigueur de documentation d'un laboratoire de recherche."
+    ],
+    "pitfalls": [
+      "Postuler avec un profil de docteur sans expliquer votre choix : pour un poste de niveau bac plus deux ou trois, la candidature paraît décalée.",
+      "Ne pas connaître la norme de qualité des dispositifs médicaux, que l'offre de Physidia cite dans les missions."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir ou rechercher plutôt que réparer.",
+      "Vous voulez un poste de cadre ou d'ingénieur."
+    ],
+    "thisWeek": "Lisez les fiches Snitem du technicien de maintenance atelier et du responsable SAV : la première est accessible aux débutants, la seconde demande cinq ans minimum en SAV. Dites si ce chemin vous convient.",
+    "jobAd": {
+      "title": "Technicien(ne) de maintenance en atelier, dispositifs médicaux",
+      "employer": "Fabricant de dispositifs médicaux",
+      "context": "Un fabricant de dispositifs médicaux recrute un technicien pour son atelier de service après-vente : maintenance, réparation et remise à neuf des appareils retournés par les clients.",
+      "missions": [
+        "Effectuer les contrôles visuels et fonctionnels des appareils retournés.",
+        "Diagnostiquer, démonter et remplacer les pièces défectueuses, puis valider la réparation.",
+        "Réparer, étalonner et remettre à neuf les appareils usagés ou défectueux.",
+        "Assurer un appui téléphonique occasionnel : diagnostic ou escalade vers les techniciens régionaux.",
+        "Créer les ordres de service, commander les pièces et rédiger les rapports d'intervention."
+      ],
+      "profile": [
+        "Formation technique en maintenance, électrotechnique, électronique ou biomédical, de niveau bac plus deux ou trois pour l'offre de Guyancourt.",
+        "Une expérience de maintenance d'équipements, idéalement médicaux ; durée non précisée dans la plupart des offres.",
+        "Diagnostic de pannes, outils informatiques et suivi administratif.",
+        "Autonomie, rigueur, sens du service."
+      ],
+      "conditions": [
+        "CDI à Guyancourt dans l'offre de Michael Page ; type de contrat non précisé dans les offres de Villepinte et de Villeneuve-lès-Bouloc.",
+        "Salaire annoncé de 30 à 35 k€ plus primes pour l'offre de Guyancourt (offre Technicien d'atelier biomédical, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 25 à 30 k€, période non précisée, pour l'offre de Villepinte (offre Technicien SAV Biomédical en Atelier, freehire.me, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The workshop technician diagnoses, repairs, calibrates and refurbishes medical devices returned by customers, in the manufacturer's workshop. The Snitem sheet describes it as a job open to beginners, at a two- or three-year degree level; the ads consulted ask for technical training (electronics, electrotechnics, maintenance or biomedical) and, at best, a first maintenance experience. None asks for a doctorate: it is a technical, office-based job.",
+    "week": [
+      "Carry out visual and functional checks on returned devices.",
+      "Diagnose the fault, dismantle and replace defective parts following the manufacturer's procedures.",
+      "Validate the repair and complete the after-sales documents.",
+      "Answer the after-sales hotline for a first remote diagnosis.",
+      "Manage the spare parts stock and follow repairs in the management tool."
+    ],
+    "skills": [
+      {
+        "text": "Diagnosing electronic faults on a medical device",
+        "phd": false
+      },
+      {
+        "text": "Use of measuring instruments and test benches",
+        "phd": false
+      },
+      {
+        "text": "Following the manufacturer's quality procedures and medical device regulation",
+        "phd": false
+      },
+      {
+        "text": "Writing intervention reports and service orders",
+        "phd": false
+      },
+      {
+        "text": "Using an enterprise software package (ERP)",
+        "phd": false
+      },
+      {
+        "text": "Rigour and autonomy",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ad for a biomedical workshop technician in Guyancourt, posted by Michael Page for an anonymous client, asks for a two- or three-year degree level related to biomedical devices, with no experience duration stated.",
+      "The ad from a recruitment firm for a medical injector manufacturer in Villepinte asks for training in maintenance, electrotechnics, electronics or biomedical work, and equipment maintenance experience, ideally medical.",
+      "The Zimmer Biomet ad in Villeneuve-lès-Bouloc asks for a first experience in preventive or similar maintenance, ideally in a medical or industrial setting, and for tracking repairs in an ERP.",
+      "The Physidia ad, a maker of a home dialysis monitor, is a workshop technician post with qualification of machines before they leave production."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salaries advertised in the ads consulted are given below, in the model job ad."
+    },
+    "employers": [
+      "Medical device makers with an after-sales workshop, such as Zimmer Biomet in Villeneuve-lès-Bouloc.",
+      "Makers of home care devices, such as Physidia in Saint-Barthélemy-d'Anjou.",
+      "Recruitment firms such as Michael Page and Genius Talent, which post these jobs for manufacturers without always naming them."
+    ],
+    "edge": [
+      "A practice of electronics and measurement acquired in the laboratory.",
+      "The documentation rigour of a research laboratory."
+    ],
+    "pitfalls": [
+      "Applying with a doctoral profile without explaining your choice: for a two- or three-year degree level post, the application looks out of place.",
+      "Not knowing the medical device quality standard, which the Physidia ad cites in its missions."
+    ],
+    "notForYou": [
+      "You want to design or research rather than repair.",
+      "You want a manager or engineer post."
+    ],
+    "thisWeek": "Read the Snitem sheets for the workshop maintenance technician and the after-sales manager: the first is open to beginners, the second asks for five years minimum in after-sales service. Decide whether that path suits you.",
+    "jobAd": {
+      "title": "Workshop maintenance technician, medical devices",
+      "employer": "Medical device manufacturer",
+      "context": "A medical device maker recruits a technician for its after-sales workshop: maintenance, repair and refurbishment of devices returned by customers.",
+      "missions": [
+        "Carry out visual and functional checks on returned devices.",
+        "Diagnose, dismantle and replace defective parts, then validate the repair.",
+        "Repair, calibrate and refurbish used or faulty devices.",
+        "Provide occasional phone support: diagnosis or escalation to regional technicians.",
+        "Create service orders, order parts and write intervention reports."
+      ],
+      "profile": [
+        "Technical training in maintenance, electrical engineering, electronics or biomedical, at two- or three-year post-baccalaureate level for the Guyancourt ad.",
+        "Equipment maintenance experience, ideally medical; duration not stated in most ads.",
+        "Fault diagnosis, IT tools and administrative follow-up.",
+        "Autonomy, rigour, service sense."
+      ],
+      "conditions": [
+        "Permanent contract in Guyancourt in the Michael Page ad; contract type not stated in the Villepinte and Villeneuve-lès-Bouloc ads.",
+        "Salary advertised at €30k to €35k plus bonuses for the Guyancourt ad (Technicien d'atelier biomédical ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €25k to €30k, period not stated, for the Villepinte ad (Technicien SAV Biomédical en Atelier ad, freehire.me, consulted December 2026)."
+      ]
+    }
+  }
+}

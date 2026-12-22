@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "semiconductor-process-engineer",
+  "slug": "ingenieur-process-microelectronique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur process microélectronique",
+    "Ingénieur procédés semi-conducteurs",
+    "Ingénieur process gravure",
+    "Ingénieur process développement R&D",
+    "Semiconductor process engineer"
+  ],
+  "search": "ingénieur process microélectronique",
+  "research": true,
+  "related": [
+    "semiconductor-integration-engineer",
+    "device-characterization-engineer",
+    "cleanroom-engineer-technician"
+  ],
+  "sources": [
+    {
+      "name": "Offre Ingénieur procédés gravure humide, Co-Efficience (Lisses), relayée par l'agrégateur freehire.me",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/ingenieur-procedes-gravure-humide-h-f-co-efficience-cy6cvwev"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur process développement R&D gravure conducteur, STMicroelectronics à Crolles, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/cdi-ingenieur-e-process-developpement-r-d-gravure-conducteur-stmicroelectronics-o6ctauje",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur process microélectronique, STMicroelectronics à Tours, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/cdi-ingenieur-process-microelectronique-f-h-stmicroelectronics-yjl3huwv",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur process microélectronique, TMC (conseil en haute technologie) pour un client de la région de Grenoble, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-process-microelectronique-h-f-tmc-42lnmqrm",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur procédés gravure humide, Co-Efficience (Lisses), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-procedes-gravure-humide-h-f-co-efficience-cy6cvwev",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur process de microélectronique règle et améliore une étape de fabrication de puces en salle blanche : gravure sèche ou humide, dépôt, traitements thermiques, collage. Les offres consultées vont d'un poste de développement en R&D à Crolles, qui demande une première expérience de gravure plasma dans l'industrie, à un poste de production à Tours avec indicateurs et cause racine, un poste de gravure humide en Essonne et un poste de confirmé qui demande huit ans minimum. Aucune ne cite le doctorat.",
+    "week": [
+      "Suivre les indicateurs d'un module de fabrication et repérer une dérive.",
+      "Chercher la cause racine d'une anomalie avec les équipes de maintenance et de qualité.",
+      "Planifier un plan d'expériences pour trouver un point de fonctionnement robuste d'une recette de gravure.",
+      "Mesurer les résultats (ellipsométrie, microscopie électronique, microscopie à force atomique, scattérométrie).",
+      "Rédiger les procédures et former les techniciens et les nouveaux ingénieurs."
+    ],
+    "skills": [
+      {
+        "text": "Procédés de gravure plasma, gravure humide ou dépôt",
+        "phd": true
+      },
+      {
+        "text": "Plans d'expériences et analyse statistique",
+        "phd": true
+      },
+      {
+        "text": "Métrologie : ellipsométrie, microscopie électronique, microscopie à force atomique, scattérométrie",
+        "phd": true
+      },
+      {
+        "text": "Suivi statistique (SPC) et correction automatique (APC) des procédés",
+        "phd": false
+      },
+      {
+        "text": "Recherche de cause racine",
+        "phd": true
+      },
+      {
+        "text": "Anglais de travail",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de développement R&D en gravure d'un site de STMicroelectronics à Crolles demande une première expérience réussie de gravure plasma dans l'industrie des semi-conducteurs et une connaissance solide de la microélectronique ; aucun diplôme ni durée ne sont précisés.",
+      "L'offre de production de STMicroelectronics à Tours porte sur un ou plusieurs modules de procédé, avec suivi d'indicateurs, recherche de cause racine, appui aux équipes en poste et formation de nouveaux ingénieurs ; ni diplôme ni durée ne sont précisés.",
+      "L'offre de TMC pour un client de la région de Grenoble demande huit ans minimum de procédés de fabrication en microélectronique en milieu industriel, avec gravure sèche et humide, traitements thermiques (RTA, RTP), dépôt, collage hybride et polissage mécano-chimique : c'est un poste de confirmé.",
+      "L'offre de gravure humide de Co-Efficience, à Lisses (Essonne), vise un technicien ou un ingénieur confirmé en gravure humide et photolithographie, avec une formation en chimie, matériaux ou génie des procédés."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Le salaire annoncé dans l'offre consultée qui en affiche un est donné plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "STMicroelectronics, à Crolles (R&D et fabrication) et à Tours.",
+      "TMC, société de conseil en haute technologie, qui diffuse des postes de process chez un client de la région de Grenoble.",
+      "Co-Efficience, qui diffuse un poste de gravure humide à Lisses (Essonne)."
+    ],
+    "edge": [
+      "Une thèse sur la gravure, les plasmas, les couches minces ou la caractérisation de surfaces correspond aux sujets des offres de R&D, mais l'offre de Crolles demande une première expérience de gravure plasma dans l'industrie : un stage ou un contrat en milieu industriel compte.",
+      "Une pratique de la métrologie (ellipsométrie, microscopie électronique, microscopie à force atomique) et des plans d'expériences, citée par l'offre de Crolles."
+    ],
+    "pitfalls": [
+      "Postuler à un poste de production sans accepter l'appui aux équipes en poste que décrit l'offre de Tours.",
+      "Se limiter à la salle blanche universitaire : les offres parlent d'indicateurs, de modules en production, de dérives et de recherche de cause racine."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas travailler à Crolles, à Tours ou en Essonne : les offres consultées se situent surtout dans ces trois zones, avec Grenoble pour le client de TMC.",
+      "Vous préférez comprendre un phénomène plutôt que tenir un indicateur de production."
+    ],
+    "thisWeek": "Reprenez le plan d'expériences ou les mesures d'un procédé de votre thèse et écrivez une page qui l'explique avec les mots d'une offre : recette, dérive, indicateur, cause racine.",
+    "jobAd": {
+      "title": "Ingénieur(e) process microélectronique",
+      "employer": "Fabricant de semi-conducteurs ou société de conseil en haute technologie",
+      "context": "Un fabricant de puces recrute un ingénieur process pour suivre, améliorer et qualifier les procédés d'un module de fabrication en salle blanche.",
+      "missions": [
+        "Piloter un module de procédé et suivre ses indicateurs.",
+        "Chercher la cause racine des dérives avec la maintenance et la qualité.",
+        "Développer ou ajuster des recettes par plans d'expériences.",
+        "Mesurer les résultats avec les outils de métrologie du site.",
+        "Documenter les procédés et appuyer les équipes de fabrication."
+      ],
+      "profile": [
+        "Formation supérieure en microélectronique, matériaux, physique, chimie ou génie des procédés (TMC, Co-Efficience) ; connaissance solide de la microélectronique (STMicroelectronics).",
+        "Une première expérience réussie de gravure plasma dans l'industrie pour le poste de R&D de Crolles ; huit ans minimum pour le poste de confirmé de TMC.",
+        "Métrologie : ellipsométrie, microscopie électronique, microscopie à force atomique, scattérométrie (offre de Crolles).",
+        "Gravure sèche et humide, traitements thermiques, dépôt, SPC et APC selon l'offre."
+      ],
+      "conditions": [
+        "CDI chez STMicroelectronics (Crolles et Tours) ; CDI à temps plein chez TMC pour un client de la région de Grenoble.",
+        "Appui possible aux équipes en poste sur le site de Tours.",
+        "Salaire annoncé de 40 à 45 k€ pour l'offre de gravure humide en Essonne, sans période précisée dans l'annonce (offre Ingénieur procédés gravure humide, Co-Efficience, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The semiconductor process engineer tunes and improves a chip manufacturing step in a cleanroom: dry or wet etching, deposition, thermal treatments, bonding. The ads consulted range from an R&D development post in Crolles, which asks for a first experience of plasma etching in industry, to a production post in Tours with indicators and root cause search, a wet etching post in Essonne and a confirmed post asking for at least eight years. None cites the PhD.",
+    "week": [
+      "Follow the indicators of a manufacturing module and spot a drift.",
+      "Search for the root cause of an anomaly with the maintenance and quality teams.",
+      "Plan an experimental design to find a robust operating point for an etching recipe.",
+      "Measure the results (ellipsometry, electron microscopy, atomic force microscopy, scatterometry).",
+      "Write procedures and train technicians and new engineers."
+    ],
+    "skills": [
+      {
+        "text": "Plasma etching, wet etching or deposition processes",
+        "phd": true
+      },
+      {
+        "text": "Experimental design and statistical analysis",
+        "phd": true
+      },
+      {
+        "text": "Metrology: ellipsometry, electron microscopy, atomic force microscopy, scatterometry",
+        "phd": true
+      },
+      {
+        "text": "Statistical process control (SPC) and automatic process control (APC)",
+        "phd": false
+      },
+      {
+        "text": "Root cause search",
+        "phd": true
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The R&D etching development ad at a STMicroelectronics site in Crolles asks for a first successful experience of plasma etching in the semiconductor industry and a solid knowledge of microelectronics; no degree or duration is stated.",
+      "The STMicroelectronics production ad in Tours concerns one or more process modules, with indicator tracking, root cause search, backup for shift teams and training of new engineers; no degree or duration is stated.",
+      "The TMC ad for a client in the Grenoble area asks for at least eight years of manufacturing processes in microelectronics in an industrial setting, with dry and wet etching, thermal treatments (RTA, RTP), deposition, hybrid bonding and chemical-mechanical polishing: it is a confirmed post.",
+      "The Co-Efficience wet etching ad in Lisses (Essonne) targets a confirmed technician or engineer in wet etching and photolithography, with a background in chemistry, materials or process engineering."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salary advertised in the one ad consulted that shows one is given below, in the model job ad."
+    },
+    "employers": [
+      "STMicroelectronics, in Crolles (R&D and manufacturing) and in Tours.",
+      "TMC, a high-technology consulting firm, which publishes process posts at a client in the Grenoble area.",
+      "Co-Efficience, which publishes a wet etching post in Lisses (Essonne)."
+    ],
+    "edge": [
+      "A thesis on etching, plasmas, thin films or surface characterisation matches the subjects of the R&D ads, but the Crolles ad asks for a first experience of plasma etching in industry: an internship or contract in an industrial setting counts.",
+      "A practice of metrology (ellipsometry, electron microscopy, atomic force microscopy) and experimental design, cited by the Crolles ad."
+    ],
+    "pitfalls": [
+      "Applying to a production post without accepting the backup for shift teams that the Tours ad describes.",
+      "Limiting yourself to the university cleanroom: the ads speak of indicators, production modules, drifts and root cause search."
+    ],
+    "notForYou": [
+      "You do not want to work in Crolles, Tours or Essonne: the ads consulted are mostly in these three areas, with Grenoble for the TMC client.",
+      "You prefer understanding a phenomenon to holding a production indicator."
+    ],
+    "thisWeek": "Take the experimental design or the measurements of a process from your thesis and write a page that explains it with the words of an ad: recipe, drift, indicator, root cause.",
+    "jobAd": {
+      "title": "Semiconductor process engineer",
+      "employer": "Semiconductor maker or high-technology consulting firm",
+      "context": "A chip maker recruits a process engineer to follow, improve and qualify the processes of a cleanroom manufacturing module.",
+      "missions": [
+        "Run a process module and follow its indicators.",
+        "Search for the root cause of drifts with maintenance and quality.",
+        "Develop or adjust recipes through experimental design.",
+        "Measure the results with the site's metrology tools.",
+        "Document the processes and support the manufacturing teams."
+      ],
+      "profile": [
+        "Higher education in microelectronics, materials, physics, chemistry or process engineering (TMC, Co-Efficience); solid knowledge of microelectronics (STMicroelectronics).",
+        "A first successful experience of plasma etching in industry for the Crolles R&D post; at least eight years for the confirmed TMC post.",
+        "Metrology: ellipsometry, electron microscopy, atomic force microscopy, scatterometry (Crolles ad).",
+        "Dry and wet etching, thermal treatments, deposition, SPC and APC depending on the ad."
+      ],
+      "conditions": [
+        "Permanent contract at STMicroelectronics (Crolles and Tours); full-time permanent contract at TMC for a client in the Grenoble area.",
+        "Possible backup for the shift teams at the Tours site.",
+        "Salary advertised at €40k to €45k for the wet etching ad in Essonne, with no period stated in the ad (Ingénieur procédés gravure humide ad, Co-Efficience, consulted December 2026)."
+      ]
+    }
+  }
+}

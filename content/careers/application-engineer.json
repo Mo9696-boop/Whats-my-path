@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "application-engineer",
+  "slug": "ingenieur-application-dispositifs-medicaux",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur d'application",
+    "Responsable installation applications",
+    "Ingénieur d'application clinique",
+    "Spécialiste application clinique",
+    "Application engineer"
+  ],
+  "search": "ingénieur d'application dispositifs médicaux",
+  "research": false,
+  "related": [
+    "clinical-specialist-medtech",
+    "field-application-scientist",
+    "technical-sales-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Ingénieur(e) d'application",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Ingenieur.e-dapplication.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Spécialiste application clinique, cabinet Hays Life Sciences pour un fabricant d'imagerie, Snitem (offre clôturée, mise à jour en juin 2024)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/specialiste-application-clinique-f-h/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d'application TAVI, Medtronic, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-d-application-tavi-f-h-medtronic-xhwejijk",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieure d'application clinique, Cofabrik RH pour Koelis (Grenoble), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-e-application-clinique-h-f-cofabrik-rh-56ztgdup",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur installation maintenance, start-up nantaise d'autotransfusion, Snitem (offre clôturée, mise à jour en juin 2026)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/ingenieur-installation-maintenance-f-h/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur d'application forme et accompagne les médecins et les équipes de soins qui utilisent un dispositif médical, souvent au bloc opératoire, et relaie leurs retours à l'entreprise. Les offres consultées demandent un diplôme biomédical, scientifique ou d'ingénieur, une expérience clinique avec des dispositifs médicaux (trois ans minimum dans l'une, non chiffrée dans les autres), un anglais courant et beaucoup de déplacements. Un doctorat n'est pas demandé.",
+    "week": [
+      "Former des médecins ou des équipes de soins à l'utilisation du dispositif.",
+      "Les accompagner au bloc opératoire lors d'une première intervention.",
+      "Assurer l'installation et la mise en service sur un nouveau site.",
+      "Relayer aux équipes technique, clinique et commerciale les retours des utilisateurs.",
+      "Participer au lancement d'un produit et à la veille concurrentielle."
+    ],
+    "skills": [
+      {
+        "text": "Pédagogie et prise de parole devant des médecins",
+        "phd": true
+      },
+      {
+        "text": "Compréhension physiologique ou clinique du geste médical",
+        "phd": false
+      },
+      {
+        "text": "Maîtrise technique du dispositif et dépannage de premier niveau",
+        "phd": false
+      },
+      {
+        "text": "Matériovigilance et respect des indications approuvées",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      },
+      {
+        "text": "Disponibilité pour des déplacements fréquents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Medtronic pour un ingénieur d'application TAVI dans le sud-est (Marseille) cite un profil d'ingénieur biomédical ou biomécanique, ou une infirmière ou un manipulateur radio expérimentés, avec de la cardiologie interventionnelle ou générale de préférence ; aucune durée n'est chiffrée.",
+      "L'offre de Cofabrik RH pour Koelis (Grenoble) demande une expérience significative en application clinique de dispositifs interventionnels, urologie de préférence, sans durée précisée, et une formation scientifique, biomédicale ou clinique.",
+      "L'offre du cabinet Hays Life Sciences pour un fabricant d'imagerie, aujourd'hui clôturée, demandait un master en génie biomédical ou un diplôme d'ingénieur et au moins trois ans dans le médical, idéalement en imagerie.",
+      "La fiche métier du Snitem décrit un poste accessible aux débutants de niveau master, idéalement avec une première expérience dans les dispositifs médicaux."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux interventionnels ou implantables, comme Medtronic (valve aortique TAVI).",
+      "Entreprises d'imagerie et de guidage interventionnel, comme Koelis à Grenoble.",
+      "Start-up de dispositifs médicaux, comme la start-up nantaise d'autotransfusion qui recrutait un ingénieur d'installation et de maintenance."
+    ],
+    "edge": [
+      "Les offres citent un master ou un diplôme d'ingénieur biomédical : une thèse en imagerie ou en ingénierie biomédicale se situe dans ce domaine, à condition de montrer une pratique du contexte clinique (collaboration hospitalière, stage).",
+      "L'habitude de présenter et d'expliquer des données à un public d'experts, utile pour les formations et les présentations scientifiques que décrivent les offres."
+    ],
+    "pitfalls": [
+      "Croire que la formation technique suffit : les offres demandent surtout une expérience clinique avec le type de dispositif.",
+      "Sous-estimer la part du terrain : les offres de Medtronic et de Koelis annoncent environ quatre cinquièmes du temps en déplacement."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas voyager, ni assister des médecins en salle d'intervention.",
+      "Vous préférez concevoir le produit plutôt que former ses utilisateurs."
+    ],
+    "thisWeek": "Lisez la fiche Snitem de l'ingénieur d'application, puis préparez en cinq minutes la présentation d'un appareil que vous connaissez, destinée à un médecin qui ne l'a jamais utilisé.",
+    "jobAd": {
+      "title": "Ingénieur(e) d'application",
+      "employer": "Fabricant de dispositifs médicaux interventionnels",
+      "context": "Un fabricant de dispositifs médicaux recrute un ingénieur d'application pour former et soutenir les équipes de soins sur son territoire, avant et pendant les interventions.",
+      "missions": [
+        "Assurer les bonnes pratiques d'utilisation du dispositif auprès des soignants.",
+        "Apporter une expertise technique et clinique avant et pendant les interventions.",
+        "Délivrer des formations techniques et cliniques et des présentations scientifiques.",
+        "Participer au lancement des nouveaux produits et à la matériovigilance.",
+        "Planifier le soutien terrain avec les équipes commerciales."
+      ],
+      "profile": [
+        "Ingénieur biomédical ou biomécanique, ou profil soignant expérimenté (Medtronic) ; formation scientifique, biomédicale ou clinique (Koelis) ; master en génie biomédical ou ingénieur (Hays).",
+        "Expérience de dispositifs interventionnels ou de cardiologie ; trois ans minimum dans l'offre de Hays, durée non précisée dans les deux autres.",
+        "Anglais courant (Koelis, Hays) ou opérationnel à l'écrit et à l'oral (Medtronic).",
+        "Permis de conduire, déplacements fréquents."
+      ],
+      "conditions": [
+        "Environ 80 % du temps sur le terrain dans le territoire sud-est, et environ 20 % sur l'ensemble de la France, pour l'offre de Medtronic (offre Ingénieur d'application TAVI, Medtronic, consultée en décembre 2026).",
+        "Salaire annoncé de 44 à 66 k€ par an (offre Ingénieur d'application TAVI, Medtronic, consultée en décembre 2026).",
+        "Salaire annoncé de 40 à 50 k€ pour le poste de spécialiste application clinique, aujourd'hui clôturé (offre Spécialiste application clinique, Snitem, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The application engineer trains and supports the doctors and care teams who use a medical device, often in the operating room, and relays their feedback to the company. The ads consulted ask for a biomedical, scientific or engineering degree, clinical experience with medical devices (at least three years in one, not quantified in the others), fluent English and a lot of travel. A PhD is not asked for.",
+    "week": [
+      "Train doctors or care teams in using the device.",
+      "Support them in the operating room during a first procedure.",
+      "Handle installation and commissioning at a new site.",
+      "Relay user feedback to the technical, clinical and sales teams.",
+      "Take part in a product launch and in competitive watch."
+    ],
+    "skills": [
+      {
+        "text": "Teaching and speaking in front of doctors",
+        "phd": true
+      },
+      {
+        "text": "Physiological or clinical understanding of the medical procedure",
+        "phd": false
+      },
+      {
+        "text": "Technical mastery of the device and first-level troubleshooting",
+        "phd": false
+      },
+      {
+        "text": "Materiovigilance and respect of approved indications",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      },
+      {
+        "text": "Availability for frequent travel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Medtronic ad for a TAVI application engineer in the south-east (Marseille) cites a biomedical or biomechanical engineer, or an experienced nurse or radiographer, with interventional or general cardiology preferred; no duration is stated.",
+      "The Cofabrik RH ad for Koelis (Grenoble) asks for significant experience in the clinical application of interventional devices, urology preferred, with no duration stated, and a scientific, biomedical or clinical background.",
+      "The ad from the firm Hays Life Sciences for an imaging maker, now closed, asked for a five-year degree in biomedical engineering or an engineering degree and at least three years in the medical field, ideally imaging.",
+      "The Snitem job sheet describes a post accessible to beginners with a five-year degree, ideally with a first experience in medical devices."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salaries advertised in the ads consulted are given below, in the model job ad."
+    },
+    "employers": [
+      "Makers of interventional or implantable medical devices, such as Medtronic (TAVI aortic valve).",
+      "Imaging and interventional guidance companies, such as Koelis in Grenoble.",
+      "Medical device start-ups, such as the Nantes autotransfusion start-up that recruited an installation and maintenance engineer."
+    ],
+    "edge": [
+      "The ads cite a master's or an engineering degree in biomedical engineering: a thesis in imaging or biomedical engineering falls within this field, provided you show some practice of the clinical setting (hospital collaboration, internship).",
+      "The habit of presenting and explaining data to an expert audience, useful for the training and scientific presentations the ads describe."
+    ],
+    "pitfalls": [
+      "Believing technical training is enough: the ads mainly ask for clinical experience with the type of device.",
+      "Underestimating the time in the field: the Medtronic and Koelis ads announce about four fifths of the time travelling."
+    ],
+    "notForYou": [
+      "You do not want to travel, or to assist doctors in the procedure room.",
+      "You prefer designing the product to training its users."
+    ],
+    "thisWeek": "Read the Snitem sheet on the application engineer, then prepare a five-minute presentation of a device you know, aimed at a doctor who has never used it.",
+    "jobAd": {
+      "title": "Application engineer",
+      "employer": "Interventional medical device manufacturer",
+      "context": "A medical device manufacturer recruits an application engineer to train and support care teams in their territory, before and during procedures.",
+      "missions": [
+        "Ensure good practices in using the device with healthcare staff.",
+        "Provide technical and clinical expertise before and during procedures.",
+        "Deliver technical and clinical training and scientific presentations.",
+        "Take part in new product launches and materiovigilance.",
+        "Plan field support with the sales teams."
+      ],
+      "profile": [
+        "Biomedical or biomechanical engineer, or experienced healthcare profile (Medtronic); scientific, biomedical or clinical background (Koelis); five-year degree in biomedical engineering or engineer (Hays).",
+        "Experience of interventional devices or cardiology; three years minimum in the Hays ad, duration not stated in the other two.",
+        "Fluent English (Koelis, Hays) or operational written and spoken English (Medtronic).",
+        "Driving licence, frequent travel."
+      ],
+      "conditions": [
+        "About 80% of the time in the field in the south-east territory, and about 20% across France, for the Medtronic ad (Ingénieur d'application TAVI ad, Medtronic, consulted December 2026).",
+        "Salary advertised at €44k to €66k per year (Ingénieur d'application TAVI ad, Medtronic, consulted December 2026).",
+        "Salary advertised at €40k to €50k for the clinical application specialist post, now closed (Spécialiste application clinique ad, Snitem, consulted December 2026)."
+      ]
+    }
+  }
+}

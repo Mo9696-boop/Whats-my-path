@@ -1,0 +1,229 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "photonics-optics-engineer",
+  "slug": "ingenieur-photonique-optique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur photonique",
+    "Ingénieur optique",
+    "Ingénieur optoélectronique",
+    "Ingénieur de recherche en conception de lasers",
+    "Photonics engineer"
+  ],
+  "search": "ingénieur photonique optique",
+  "research": true,
+  "related": [
+    "optronics-engineer",
+    "device-characterization-engineer",
+    "sensors-mems-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur de recherche en conception de lasers à semi-conducteurs, Thales à Palaiseau, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-de-recherche-en-conception-de-lasers-a-semi-conducteurs-h-f_palaiseau_THALE_e9AQz70",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur sur les sources laser avancées pour l'imagerie classique et quantique, Thales à Palaiseau, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-sur-les-sources-laser-avancees-pour-l-imagerie-classique-et-quanitque-h-f_palaiseau",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur R&D photonique, EXAIL, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-r-d-photonique-h-f-exail-7x7xcmai",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur conception et caractérisation de composants optoélectroniques, 3SP Technologies (Nozay), site de l'entreprise",
+      "url": "https://3sptechnologies.com/nos-offres-demploi/ingenieur-conception-composants-optoelectroniques-h-f-en-cdi/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur photonique ou optique conçoit et caractérise des sources laser, des composants optiques et des systèmes de mesure par la lumière. C'est l'un des rares métiers de ce secteur où les offres demandent un doctorat : celles de Thales à Palaiseau le citent pour la conception de lasers à semi-conducteurs (avec au moins deux ans de R&D en laboratoire) et pour les sources laser avancées.",
+    "week": [
+      "Concevoir un laser ou un composant avec des outils de simulation physique, puis choisir une architecture.",
+      "Monter et aligner un banc optique, mesurer les performances d'une source ou d'un composant.",
+      "Comparer mesures et simulations aux spécifications et proposer une modification.",
+      "Rédiger des rapports techniques, présenter les résultats à l'équipe et au client, déposer des brevets.",
+      "Appuyer la production : procédures d'assemblage et de test, outillages, industrialisation."
+    ],
+    "skills": [
+      {
+        "text": "Physique des lasers, de l'optique non linéaire ou des semi-conducteurs",
+        "phd": true
+      },
+      {
+        "text": "Simulation optique et modélisation de composants",
+        "phd": true
+      },
+      {
+        "text": "Montage, alignement et caractérisation de bancs optiques",
+        "phd": true
+      },
+      {
+        "text": "Matlab et programmation scientifique",
+        "phd": true
+      },
+      {
+        "text": "Conception mécanique de montages avec SolidWorks ou FreeCAD",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les deux offres de Thales à Palaiseau demandent un doctorat : en physique des composants à semi-conducteurs pour la conception de lasers (avec au moins deux ans de R&D en laboratoire), en lasers et optique non linéaire pour les sources laser avancées (lidar, imagerie, capteurs quantiques).",
+      "L'offre d'EXAIL (équipe R&D de l'activité Systèmes intégrés, Paris) cite un master en optique, photonique ou optoélectronique, ou un doctorat en photonique ou en physique, idéalement avec quelques années d'expérience.",
+      "L'offre d'un fabricant de diodes laser à Nozay vise un ingénieur ou un docteur en optoélectronique, avec idéalement une première expérience des composants optoélectroniques, pour concevoir et caractériser des diodes laser GaAs de forte puissance."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie électrique et électronique » (qui inclut l'optique) : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Aucune des offres consultées n'affiche de salaire."
+    },
+    "employers": [
+      "Thales à Palaiseau, pour des lasers à semi-conducteurs et des sources laser infrarouges (contre-mesures optroniques, lidar).",
+      "EXAIL, dans son équipe R&D de systèmes intégrés à Paris.",
+      "Un fabricant de puces optoélectroniques et de diodes laser à Nozay, pour les réseaux de communication optique, les centres de données et l'industrie."
+    ],
+    "edge": [
+      "Le doctorat est exigé par les deux offres de Thales : c'est ici qu'il compte vraiment.",
+      "Une thèse en laser, en optique non linéaire ou en physique des composants correspond directement aux sujets annoncés."
+    ],
+    "pitfalls": [
+      "Cibler ces postes comme une suite de la recherche académique : les offres parlent de spécifications, de veille concurrentielle, de brevets et de production.",
+      "Négliger la mécanique et la production : EXAIL demande des procédures d'assemblage, de l'outillage et de la formation de la production."
+    ],
+    "notForYou": [
+      "Vous préférez la théorie pure à la mesure, au montage et à la production.",
+      "Vous refusez de travailler sur des applications de défense : les sources laser de Thales visent des contre-mesures optroniques."
+    ],
+    "thisWeek": "Ouvrez l'offre de Thales sur les lasers à semi-conducteurs et listez ce que votre thèse couvre déjà (simulation, caractérisation, anglais), puis ce qu'il vous manque en conception de composants.",
+    "jobAd": {
+      "title": "Ingénieur(e) de recherche en photonique",
+      "employer": "Groupe industriel ou entreprise de photonique",
+      "context": "Une entreprise de photonique recrute un ingénieur de recherche pour concevoir, simuler et caractériser des sources laser et des composants optiques destinés à un produit.",
+      "missions": [
+        "Concevoir des lasers ou des composants optoélectroniques avec des outils de simulation physique.",
+        "Monter et caractériser des bancs de mesure optiques, comparer les résultats aux spécifications.",
+        "Surveiller la concurrence, déposer des brevets et publier.",
+        "Rédiger des rapports techniques et animer des projets, parfois européens.",
+        "Appuyer la production : procédures d'assemblage et de test, outillage."
+      ],
+      "profile": [
+        "Doctorat en physique des composants à semi-conducteurs ou en lasers et optique non linéaire (Thales) ; master ou doctorat en optique, photonique ou optoélectronique (EXAIL) ; ingénieur ou docteur en optoélectronique (fabricant de Nozay).",
+        "Au moins deux ans de R&D en laboratoire dans l'offre de Thales sur les lasers à semi-conducteurs ; quelques années souhaitées chez EXAIL ; première expérience des composants optoélectroniques chez le fabricant de Nozay.",
+        "Simulation physique, Matlab, SolidWorks ou FreeCAD selon l'offre.",
+        "Anglais de niveau avancé chez Thales, courant chez EXAIL, professionnel chez le fabricant de Nozay."
+      ],
+      "conditions": [
+        "CDI à Palaiseau et à Nozay (Essonne) ; poste à Paris chez EXAIL.",
+        "Salaire non précisé dans les offres consultées ; EXAIL annonce une rémunération selon le profil et l'expérience."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The photonics or optics engineer designs and characterises laser sources, optical components and light-based measurement systems. It is one of the few jobs in this sector where the ads ask for a PhD: the Thales ads in Palaiseau cite it for semiconductor laser design (with at least two years of laboratory R&D) and for advanced laser sources.",
+    "week": [
+      "Design a laser or a component with physics simulation tools, then choose an architecture.",
+      "Build and align an optical bench, measure the performance of a source or component.",
+      "Compare measurements and simulations with specifications and propose a change.",
+      "Write technical reports, present results to the team and the customer, file patents.",
+      "Support production: assembly and test procedures, tooling, industrialisation."
+    ],
+    "skills": [
+      {
+        "text": "Physics of lasers, nonlinear optics or semiconductors",
+        "phd": true
+      },
+      {
+        "text": "Optical simulation and component modelling",
+        "phd": true
+      },
+      {
+        "text": "Building, aligning and characterising optical benches",
+        "phd": true
+      },
+      {
+        "text": "Matlab and scientific programming",
+        "phd": true
+      },
+      {
+        "text": "Mechanical design of set-ups with SolidWorks or FreeCAD",
+        "phd": false
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Both Thales ads in Palaiseau ask for a PhD: in semiconductor device physics for laser design (with at least two years of laboratory R&D), in lasers and nonlinear optics for advanced laser sources (lidar, imaging, quantum sensors).",
+      "The EXAIL ad (R&D team of the Integrated Systems activity, Paris) cites a master's in optics, photonics or optoelectronics, or a PhD in photonics or physics, ideally with a few years of experience.",
+      "The ad from a laser diode maker in Nozay seeks an engineer or a doctor in optoelectronics, ideally with a first experience of optoelectronic components, to design and characterise high-power GaAs laser diodes."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"electrical and electronic engineering\" (which includes optics): median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. None of the ads consulted shows a salary."
+    },
+    "employers": [
+      "Thales in Palaiseau, for semiconductor lasers and infrared laser sources (optronic countermeasures, lidar).",
+      "EXAIL, in its integrated systems R&D team in Paris.",
+      "A maker of optoelectronic chips and laser diodes in Nozay, for optical communication networks, data centres and industry."
+    ],
+    "edge": [
+      "The PhD is required by both Thales ads: this is where it really counts.",
+      "A thesis in lasers, nonlinear optics or device physics matches directly the subjects advertised."
+    ],
+    "pitfalls": [
+      "Targeting these posts as a continuation of academic research: the ads speak of specifications, competitive watch, patents and production.",
+      "Neglecting mechanics and production: EXAIL asks for assembly procedures, tooling and training of the production teams."
+    ],
+    "notForYou": [
+      "You prefer pure theory to measurement, building set-ups and production.",
+      "You refuse to work on defence applications: the Thales laser sources target optronic countermeasures."
+    ],
+    "thisWeek": "Open the Thales ad on semiconductor lasers and list what your thesis already covers (simulation, characterisation, English), then what you lack in component design.",
+    "jobAd": {
+      "title": "Research engineer in photonics",
+      "employer": "Industrial group or photonics company",
+      "context": "A photonics company recruits a research engineer to design, simulate and characterise laser sources and optical components intended for a product.",
+      "missions": [
+        "Design lasers or optoelectronic components with physics simulation tools.",
+        "Build and characterise optical measurement benches, compare results with specifications.",
+        "Monitor competitors, file patents and publish.",
+        "Write technical reports and run projects, sometimes European ones.",
+        "Support production: assembly and test procedures, tooling."
+      ],
+      "profile": [
+        "PhD in semiconductor device physics or in lasers and nonlinear optics (Thales); master's or PhD in optics, photonics or optoelectronics (EXAIL); engineer or doctor in optoelectronics (fabricant de Nozay).",
+        "At least two years of laboratory R&D in the Thales semiconductor laser ad; a few years desired at EXAIL; first experience of optoelectronic components at the Nozay maker.",
+        "Physics simulation, Matlab, SolidWorks or FreeCAD depending on the ad.",
+        "Advanced English at Thales, fluent at EXAIL, professional at the Nozay maker."
+      ],
+      "conditions": [
+        "Permanent contract in Palaiseau and Nozay (Essonne); post in Paris at EXAIL.",
+        "Salary not stated in the ads consulted; EXAIL advertises pay according to profile and experience."
+      ]
+    }
+  }
+}

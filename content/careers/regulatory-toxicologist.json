@@ -1,0 +1,232 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "regulatory-toxicologist",
+  "slug": "toxicologue-reglementaire",
+  "updated": "2026-12-22",
+  "titles": [
+    "Toxicologue",
+    "Toxicologue réglementaire",
+    "Toxicologue évaluateur de la sécurité des produits",
+    "Chargé d'affaires réglementaires chimie",
+    "Regulatory toxicologist"
+  ],
+  "search": "toxicologue réglementaire",
+  "research": false,
+  "related": [
+    "non-clinical-toxicologist",
+    "regulatory-affairs-specialist",
+    "ecotoxicologist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Toxicologue F/H (Rhône), Leem emploi (Aixial Group, CDI, publiée le 21 décembre 2026)",
+      "url": "https://www.emploi.leem.org/offres/78895",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Toxicologue F/H (Hauts-de-Seine), Leem emploi (Aixial Group, CDI, publiée le 14 décembre 2026)",
+      "url": "https://www.emploi.leem.org/offres/78891",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé Affaires Réglementaires (H/F), Michael Page (parfumerie, Grasse, CDI, offre pourvue le 5 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/charg%C3%A9-affaires-r%C3%A9glementaires-hf/ref/jn-092026-7095140",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le toxicologue évalue les dangers et les risques des ingrédients, des formulations et des produits finis, puis rédige les dossiers de sécurité que la réglementation exige (rapport de sécurité cosmétique, fiches de données de sécurité, dossiers pour les autorités). Les deux offres de toxicologue lues acceptent un doctorat ou un master deuxième année en toxicologie, mais demandent déjà de l'expérience : deux ans minimum en évaluation de la sécurité de produits cosmétiques pour l'une, un dossier toxicologique ou un CPSR déjà rédigé pour l'autre.",
+    "week": [
+      "Rassembler et interpréter les données toxicologiques d'un ingrédient : études in vivo et in vitro, QSAR, fiches de données de sécurité, données fournisseurs.",
+      "Calculer une marge de sécurité et évaluer l'exposition pour juger si une formule est acceptable.",
+      "Rédiger un rapport d'évaluation de la sécurité ou un dossier d'information produit, parties A et B.",
+      "Suivre les mises à jour réglementaires (restrictions sur les perturbateurs endocriniens, substances controversées) et les intégrer aux formules.",
+      "Valider ou refuser une substitution d'ingrédient avec la R&D, et fournir les données toxicologiques aux affaires réglementaires."
+    ],
+    "skills": [
+      {
+        "text": "Lecture critique d'études de toxicité et interprétation de données in vivo, in vitro et QSAR",
+        "phd": true
+      },
+      {
+        "text": "Évaluation du danger et du risque, calcul de marges de sécurité",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de synthèses toxicologiques précis",
+        "phd": true
+      },
+      {
+        "text": "Règlements REACH, CLP et règlement cosmétique européen ; ICH pour le médicament",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports de sécurité cosmétique (CPSR) ou de dossiers toxicologiques",
+        "phd": false
+      },
+      {
+        "text": "Utilisation de bases de données toxicologiques",
+        "phd": false
+      },
+      {
+        "text": "Veille scientifique et réglementaire",
+        "phd": false
+      },
+      {
+        "text": "Français bilingue et anglais scientifique courant (niveau avancé)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Offre de Hauts-de-Seine (Aixial Group, société de recherche sous contrat) : pharmacien, master deuxième année ou doctorat en toxicologie, avec au moins deux ans d'expérience en évaluation de la sécurité de produits cosmétiques, en industrie ou en cabinet de conseil.",
+      "Offre du Rhône (Aixial Group) : doctorat ou master en toxicologie, pharmacologie ou biologie, avec une formation complémentaire en réglementation pharmaceutique ; l'expérience de rédaction de CPSR ou de dossiers toxicologiques est obligatoire.",
+      "Offre de chargé d'affaires réglementaires à Grasse (parfumerie, pourvue) : formation supérieure en chimie, cosmétique ou affaires réglementaires et cinq ans d'expérience en affaires réglementaires, avec REACH, CLP, IFRA et les plateformes PCN et Synapse : c'est le métier voisin, côté dossiers de conformité."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste : les études de l'Apec ne portent que sur les cadres et ne distinguent pas la toxicologie. Les trois offres lues affichent un salaire, cité dans la fiche de poste type ; ce sont des postes qui demandent de l'expérience."
+    },
+    "employers": [
+      "Sociétés de recherche sous contrat qui placent des toxicologues pour des clients de la cosmétique, du médicament ou de la chimie ; Aixial Group se présente ainsi dans ses offres.",
+      "Industriels de la parfumerie, de la cosmétique et de la chimie, dont les équipes d'affaires réglementaires suivent REACH, CLP et les recommandations IFRA.",
+      "Équipes R&D, affaires réglementaires et qualité avec lesquelles le toxicologue travaille au quotidien, selon les deux offres de toxicologue."
+    ],
+    "edge": [
+      "Avoir déjà rédigé un rapport de sécurité cosmétique ou un dossier toxicologique, même en stage : l'offre du Rhône en fait une condition obligatoire.",
+      "Connaître REACH, CLP et le règlement cosmétique européen, cités par les deux offres de toxicologue, et savoir calculer une marge de sécurité.",
+      "Écrire clairement en anglais : les deux offres demandent un niveau scientifique courant (advanced level) en plus du français."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat suffit : les deux offres demandent aussi une expérience en évaluation de la sécurité, de deux ans ou plus selon l'annonce ; un stage ou une mission en cabinet est la marche à viser.",
+      "Se tromper de réglementation : le règlement cosmétique, ICH et REACH ne s'appliquent pas aux mêmes produits ; les offres citent l'un ou l'autre selon le secteur."
+    ],
+    "notForYou": [
+      "Vous voulez produire vous-même les données expérimentales plutôt que les analyser et les défendre.",
+      "Vous n'aimez pas rédiger de longs documents structurés selon un format réglementaire imposé."
+    ],
+    "thisWeek": "Lisez l'offre de toxicologue de Hauts-de-Seine, notez les réglementations et les documents qu'elle cite (dossier d'information produit, marge de sécurité), puis cherchez sur le site de la Commission européenne ce que contient un rapport de sécurité cosmétique.",
+    "jobAd": {
+      "title": "Toxicologue (évaluation de la sécurité des produits)",
+      "employer": "Société de recherche sous contrat au service de clients de la cosmétique, du médicament ou de la chimie",
+      "context": "Une société recrute un toxicologue pour évaluer les risques toxicologiques des ingrédients, des formulations et des produits finis et garantir la sécurité des consommateurs et la conformité réglementaire.",
+      "missions": [
+        "Collecter, analyser et interpréter les données toxicologiques des matières premières et des ingrédients : études, fiches de données de sécurité, données fournisseurs, bases réglementaires.",
+        "Superviser les analyses d'impuretés, de traces et de contaminants et évaluer leur effet sur la sécurité du produit fini.",
+        "Rédiger les rapports d'évaluation de la sécurité et les évaluations toxicologiques complètes du dossier d'information produit.",
+        "Participer à la conformité des formules avec les équipes internes et valider les substitutions d'ingrédients.",
+        "Assurer la veille scientifique et réglementaire, notamment sur les substances controversées.",
+        "Informer régulièrement de l'avancement des évaluations et prioriser les actions de sécurité produit."
+      ],
+      "profile": [
+        "Pharmacien, master deuxième année ou doctorat en toxicologie ou équivalent.",
+        "Deux ans minimum d'expérience en évaluation de la sécurité de produits cosmétiques dans l'offre de Hauts-de-Seine ; rédaction de CPSR ou de dossiers toxicologiques obligatoire dans l'offre du Rhône.",
+        "Méthodes d'évaluation des risques, REACH, CLP, règlement cosmétique européen, ICH, bases de données toxicologiques.",
+        "Français bilingue et anglais scientifique courant (niveau avancé).",
+        "Rigueur scientifique, esprit de synthèse et capacité à gérer plusieurs projets."
+      ],
+      "conditions": [
+        "CDI dans les deux offres ; télétravail possible selon les missions.",
+        "Rémunération annoncée de 41 000 à 45 000 € brut annuel à Hauts-de-Seine (offre Toxicologue F/H (Hauts-de-Seine), Leem emploi, consultée en décembre 2026).",
+        "Rémunération annoncée de 53 000 à 60 000 € brut annuel dans le Rhône (offre Toxicologue F/H (Rhône), Leem emploi, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The toxicologist assesses the hazards and risks of ingredients, formulations and finished products, then writes the safety files that regulation requires (cosmetic safety report, safety data sheets, files for authorities). The two toxicologist ads read accept a doctorate or a second-year master's in toxicology, but already ask for experience: at least two years in cosmetic product safety assessment for one, a toxicological file or CPSR already written for the other.",
+    "week": [
+      "Gather and interpret the toxicological data of an ingredient: in vivo and in vitro studies, QSAR, safety data sheets, supplier data.",
+      "Calculate a margin of safety and assess exposure to judge whether a formula is acceptable.",
+      "Write a safety assessment report or a product information file, parts A and B.",
+      "Follow regulatory updates (restrictions on endocrine disruptors, controversial substances) and build them into formulas.",
+      "Validate or reject an ingredient substitution with R&D, and supply toxicological data to regulatory affairs."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading of toxicity studies and interpretation of in vivo, in vitro and QSAR data",
+        "phd": true
+      },
+      {
+        "text": "Hazard and risk assessment, margin of safety calculation",
+        "phd": true
+      },
+      {
+        "text": "Writing precise toxicological reports and summaries",
+        "phd": true
+      },
+      {
+        "text": "REACH, CLP and the EU cosmetics regulation; ICH for medicines",
+        "phd": false
+      },
+      {
+        "text": "Writing cosmetic safety reports (CPSR) or toxicological files",
+        "phd": false
+      },
+      {
+        "text": "Using toxicological databases",
+        "phd": false
+      },
+      {
+        "text": "Scientific and regulatory watch",
+        "phd": false
+      },
+      {
+        "text": "Bilingual French and fluent scientific English (advanced level)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Hauts-de-Seine ad (Aixial Group, a contract research organisation): pharmacist, second-year master's or doctorate in toxicology, with at least two years of experience in cosmetic product safety assessment, in industry or consulting.",
+      "Rhône ad (Aixial Group): doctorate or master's in toxicology, pharmacology or biology, with additional training in pharmaceutical regulation; experience writing CPSRs or toxicological files is mandatory.",
+      "Regulatory affairs officer ad at Grasse (perfumery, filled): higher-education training in chemistry, cosmetics or regulatory affairs and five years in regulatory affairs, with REACH, CLP, IFRA and the PCN and Synapse platforms: the neighbouring job, on the compliance file side."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post: Apec studies cover managers only and do not single out toxicology. The three ads read show a salary, quoted in the typical job ad; these are posts that ask for experience."
+    },
+    "employers": [
+      "Contract research organisations that place toxicologists with cosmetics, pharmaceutical or chemicals clients; Aixial Group describes itself this way in its ads.",
+      "Perfumery, cosmetics and chemicals manufacturers, whose regulatory affairs teams follow REACH, CLP and IFRA recommendations.",
+      "R&D, regulatory affairs and quality teams the toxicologist works with day to day, according to the two toxicologist ads."
+    ],
+    "edge": [
+      "Having already written a cosmetic safety report or a toxicological file, even as an intern: the Rhône ad makes it a mandatory condition.",
+      "Know REACH, CLP and the EU cosmetics regulation, cited by both toxicologist ads, and know how to calculate a margin of safety.",
+      "Write clearly in English: both ads ask for fluent scientific English (advanced level) on top of French."
+    ],
+    "pitfalls": [
+      "Believing the doctorate is enough: both ads also ask for safety assessment experience, two years or more depending on the ad; an internship or a consulting assignment is the step to aim for.",
+      "Mixing up regulations: the cosmetics regulation, ICH and REACH do not apply to the same products; the ads cite one or the other depending on the sector."
+    ],
+    "notForYou": [
+      "You want to produce the experimental data yourself rather than analyse and defend it.",
+      "You dislike writing long documents structured to an imposed regulatory format."
+    ],
+    "thisWeek": "Read the Hauts-de-Seine toxicologist ad, note the regulations and documents it cites (product information file, margin of safety), then look on the European Commission website for what a cosmetic safety report contains.",
+    "jobAd": {
+      "title": "Toxicologist (product safety assessment)",
+      "employer": "Contract research organisation serving cosmetics, pharmaceutical or chemicals clients",
+      "context": "A company recruits a toxicologist to assess the toxicological risks of ingredients, formulations and finished products and to guarantee consumer safety and regulatory compliance.",
+      "missions": [
+        "Collect, analyse and interpret toxicological data on raw materials and ingredients: studies, safety data sheets, supplier data, regulatory databases.",
+        "Oversee analyses of impurities, traces and contaminants and assess their effect on the safety of the finished product.",
+        "Write safety assessment reports and the full toxicological assessments of the product information file.",
+        "Take part in formula compliance with internal teams and validate ingredient substitutions.",
+        "Run scientific and regulatory watch, notably on controversial substances.",
+        "Report regularly on the progress of assessments and prioritise product safety actions."
+      ],
+      "profile": [
+        "Pharmacist, second-year master's or doctorate in toxicology or equivalent.",
+        "At least two years of experience in cosmetic product safety assessment in the Hauts-de-Seine ad; writing CPSRs or toxicological files mandatory in the Rhône ad.",
+        "Risk assessment methods, REACH, CLP, EU cosmetics regulation, ICH, toxicological databases.",
+        "Bilingual French and fluent scientific English (advanced level).",
+        "Scientific rigour, synthesis skills and ability to manage several projects."
+      ],
+      "conditions": [
+        "Permanent contract in both ads; remote work possible depending on missions.",
+        "Pay advertised at €41,000 to €45,000 gross per year in Hauts-de-Seine (Toxicologue F/H (Hauts-de-Seine) ad, Leem emploi, consulted December 2026).",
+        "Pay advertised at €53,000 to €60,000 gross per year in the Rhône (Toxicologue F/H (Rhône) ad, Leem emploi, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "erp-mes-cmms-engineer",
+  "slug": "ingenieur-gpao-gmao",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur GMAO",
+    "Ingénieur GPAO",
+    "Consultant GMAO",
+    "Chef de projet ERP MES",
+    "Ingénieur logiciel GMAO",
+    "Tech Lead GMAO Maximo"
+  ],
+  "search": "ingénieur GMAO",
+  "research": false,
+  "related": [
+    "industrial-it-engineer",
+    "industrial-methods-engineer",
+    "application-integrator"
+  ],
+  "sources": [
+    {
+      "name": "Offre Ingénieur GMAO - MCO Bancs de Tests, Groupe SII, Welcome to the Jungle (annonce clôturée)",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/ingenieur-gmao-mco-bancs-de-tests-f-h_brive-la-gaillarde"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur GMAO - MCO Bancs de Tests, Groupe SII, Welcome to the Jungle (offre clôturée, publiée il y a neuf mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/ingenieur-gmao-mco-bancs-de-tests-f-h_brive-la-gaillarde",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Logiciel Confirmé GMAO, Capgemini, Welcome to the Jungle (offre clôturée, publiée il y a environ un an)",
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieure-ingenieur-logiciel-confirme-gmao-paris_issy-les-moulineaux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Tech Lead GMAO Maximo, CGI, Welcome to the Jungle (offre clôturée, publiée il y a cinq mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/cgi/jobs/tech-lead-gmao-maximo-senior-f-h-transport-secteur-public-et-hr_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant(e) / Chef(fe) de Projet ERP - MES, CGI, Welcome to the Jungle (annonce ouverte, publiée il y a environ un mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/cgi/jobs/consultant-chef-fe-de-projet-erp-mes-f-h_rennes",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur GPAO ou GMAO paramètre et fait évoluer les logiciels qui planifient les fabrications et organisent la maintenance des équipements. Les annonces consultées viennent surtout de sociétés de conseil et d'intégration, qui déploient ces outils chez des industriels : un poste d'entrée centré sur la fiabilité des données, et des postes plus expérimentés sur des outils comme Maximo, Carl ou Infor.",
+    "week": [
+      "Nettoyer et normaliser les données d'équipements exportées d'un ancien outil, et préparer les fichiers d'import de la GMAO (équipements, maintenance préventive, contrôles réglementaires, pièces de rechange).",
+      "Réaliser des inventaires physiques d'équipements et vérifier la qualité des données après les imports.",
+      "Participer à des ateliers multi-sites pour déployer un modèle de GMAO commun, jusqu'à la recette finale.",
+      "Analyser les besoins du client, modéliser les processus, puis développer, paramétrer et tester les nouvelles fonctions.",
+      "Gérer les interfaces entre la GMAO et d'autres systèmes comme l'ERP, et rédiger les spécifications techniques.",
+      "Cadrer un projet MES ou ERP : définir les besoins fonctionnels, aider au choix de la solution, suivre périmètre, planning et budget."
+    ],
+    "skills": [
+      {
+        "text": "Qualité des données techniques : nettoyer, normaliser et contrôler des référentiels d'équipements avec Excel et des bases de données",
+        "phd": true
+      },
+      {
+        "text": "Une solution de GMAO du marché, comme Maximo, Carl ou Infor, citées dans les annonces",
+        "phd": false
+      },
+      {
+        "text": "Paramétrage, scripts et interfaces : Java, Python, Shell et SQL ; pour Maximo, workflows, interfaces avec l'ERP, serveurs d'applications WebSphere ou Tomcat selon l'annonce",
+        "phd": false
+      },
+      {
+        "text": "Processus de maintenance industrielle et de production : préventif, contrôles réglementaires, pièces de rechange",
+        "phd": false
+      },
+      {
+        "text": "Conduite de projet de déploiement et animation d'ateliers avec les utilisateurs de plusieurs sites",
+        "phd": false
+      },
+      {
+        "text": "Outils de suivi des demandes, comme GLPI, et rédaction de documentation technique",
+        "phd": false
+      },
+      {
+        "text": "Rigueur, méthode et attention au détail, avec de nombreux interlocuteurs",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Le poste de fiabilisation de données de GMAO demande un bac plus cinq en maintenance industrielle, méthodes, informatique industrielle ou équivalent, sans durée d'expérience chiffrée : c'est le point d'entrée visible dans les annonces consultées.",
+      "Les postes de développement et de pilotage demandent plus d'expérience : au moins quatre ans de projets de mise en place de GMAO pour l'ingénieur logiciel confirmé, au moins sept ans pour le tech lead Maximo.",
+      "Côté MES et ERP, une annonce demande une expérience de consultant MES ou d'intégration de solutions MES en tant qu'intégrateur ou assistant à maîtrise d'ouvrage, avec un diplôme d'ingénieur, d'école de commerce ou un master à dominante industrielle."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur GMAO sur un poste de fiabilisation de données et de déploiement d'un modèle GMAO multi-sites : de 35 000 € à 45 000 € brut par an, fourchette affichée dans une annonce clôturée de Groupe SII.",
+          "source": 0
+        }
+      ],
+      "note": "C'est la fourchette d'une seule annonce, pas une moyenne du métier. Les trois autres annonces consultées ne publient pas de salaire, et aucune des familles de métiers de l'Apec ne correspond exactement à ce poste."
+    },
+    "employers": [
+      "Groupe SII, Capgemini et CGI, qui recrutent pour des projets de GMAO chez des industriels, d'après leurs annonces.",
+      "Industriels et exploitants d'équipements, clients de ces projets : un poste vise des bancs de test sur plusieurs sites industriels, un autre des clients des transports et du secteur public.",
+      "CGI à Rennes, pour un poste de consultant et chef de projet MES et ERP sur les sujets d'usine connectée, d'après son annonce."
+    ],
+    "edge": [
+      "Un travail de thèse sur des données de mesure ou d'équipements propres, documentées et reproductibles : c'est la matière du poste d'entrée.",
+      "Un outil de maintenance ou de gestion que vous avez déjà paramétré, même à petite échelle.",
+      "Une compréhension des processus industriels de production et de maintenance, que les annonces de MES demandent explicitement."
+    ],
+    "pitfalls": [
+      "Chercher le titre «    GPAO » seul : les annonces consultées parlent surtout de GMAO, de MES, d'ERP et de Maximo.",
+      "Viser directement un poste de tech lead : l'annonce de tech lead Maximo demande au moins sept ans de pratique.",
+      "Sous-estimer la présence sur site : l'annonce de fiabilisation de données affichait «  pas de télétravail » (tout en se contredisant dans ses avantages) et évoque des inventaires physiques d'équipements."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas passer du temps à nettoyer et à contrôler des données ligne par ligne.",
+      "Vous voulez faire de la recherche ou du développement de produit plutôt que paramétrer des outils pour des utilisateurs d'atelier."
+    ],
+    "thisWeek": "Prenez un jeu de données de votre thèse, listez ses équipements ou ses échantillons comme un référentiel avec identifiants, familles et dates de contrôle, puis écrivez le script ou la feuille de calcul qui détecte les doublons et les champs manquants.",
+    "jobAd": {
+      "title": "Ingénieur GMAO",
+      "employer": "Groupe de conseil et de services informatiques (Groupe SII, Capgemini, CGI), pour un client industriel",
+      "context": "Un projet de déploiement ou d'évolution d'une GMAO chez un industriel, parfois sur plusieurs sites, mené par un groupe de conseil. Le poste intervient sur les données, le paramétrage et la recette, selon son niveau d'expérience.",
+      "missions": [
+        "Nettoyer et standardiser les données exportées de l'ancien outil, préparer les fichiers d'import (équipements, maintenance préventive, contrôles réglementaires, pièces de rechange) et corriger les données après import.",
+        "Réaliser les inventaires physiques d'équipements et contribuer aux ateliers de déploiement d'un modèle GMAO commun jusqu'à la recette finale.",
+        "Analyser les besoins du client et modéliser les processus avant la mise en œuvre.",
+        "Développer, paramétrer et tester les nouvelles fonctions, rédiger les spécifications et les études des exigences.",
+        "Gérer les interfaces de la GMAO avec l'ERP et d'autres systèmes, selon le niveau du poste.",
+        "Encadrer une équipe de développeurs ou de consultants et servir de contact technique principal du client, pour les postes expérimentés."
+      ],
+      "profile": [
+        "Un diplôme de niveau bac plus cinq en maintenance industrielle, méthodes, informatique industrielle ou équivalent.",
+        "Pour le poste d'entrée, une expérience de la GMAO, de la maintenance industrielle ou de la gestion de données techniques, sans durée chiffrée ; pour les postes expérimentés, au moins quatre ans de projets GMAO, ou au moins sept ans pour un tech lead.",
+        "Excel et bases de données, un outil de demandes comme GLPI et une GMAO ; Maximo, Carl ou Infor, Java, Python, Shell et SQL pour les postes de développement.",
+        "Rigueur, méthode et attention au détail, à l'aise avec de nombreux interlocuteurs et des processus structurés.",
+        "Anglais courant pour l'annonce de développement."
+      ],
+      "conditions": [
+        "CDI à Brive-la-Gaillarde, à Issy-les-Moulineaux, à Paris ou à Rennes selon l'annonce ; l'annonce de fiabilisation des données affiche «  pas de télétravail » (tout en se contredisant dans ses avantages) et les trois autres un télétravail fréquent.",
+        "Salaire de 35 000 € à 45 000 € brut par an dans l'annonce de fiabilisation de données (offre Ingénieur GMAO - MCO Bancs de Tests, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire non précisé dans les autres annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The GPAO or GMAO engineer configures and evolves the software that schedules manufacturing and organises equipment maintenance. The ads consulted come mostly from consulting and integration firms that deploy these tools at industrial clients: an entry post centred on data reliability, and more experienced posts on tools such as Maximo, Carl or Infor.",
+    "week": [
+      "Clean and standardise equipment data exported from an old tool, and prepare the CMMS import files (equipment, preventive maintenance, regulatory checks, spare parts).",
+      "Carry out physical equipment inventories and check data quality after the imports.",
+      "Take part in multi-site workshops to deploy a common CMMS model, through to final acceptance.",
+      "Analyse the customer's needs, model the processes, then develop, configure and test the new functions.",
+      "Manage the interfaces between the CMMS and other systems such as the ERP, and write the technical specifications.",
+      "Scope an MES or ERP project: define functional requirements, help select the solution, track scope, schedule and budget."
+    ],
+    "skills": [
+      {
+        "text": "Quality of technical data: cleaning, standardising and checking equipment reference data with Excel and databases",
+        "phd": true
+      },
+      {
+        "text": "A CMMS product from the market, such as Maximo, Carl or Infor, cited in the ads",
+        "phd": false
+      },
+      {
+        "text": "Configuration, scripts and interfaces: Java, Python, Shell and SQL; for Maximo, workflows, ERP interfaces, WebSphere or Tomcat application servers depending on the ad",
+        "phd": false
+      },
+      {
+        "text": "Industrial maintenance and production processes: preventive maintenance, regulatory checks, spare parts",
+        "phd": false
+      },
+      {
+        "text": "Deployment project management and running workshops with users on several sites",
+        "phd": false
+      },
+      {
+        "text": "Request tracking tools such as GLPI, and technical documentation",
+        "phd": false
+      },
+      {
+        "text": "Rigour, method and attention to detail, with many stakeholders",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The CMMS data reliability post asks for a five-year degree in industrial maintenance, methods, industrial IT or equivalent, with no stated years of experience: it is the visible entry point in the ads consulted.",
+      "Development and lead posts ask for more experience: at least four years of CMMS implementation projects for the confirmed software engineer, at least seven years for the Maximo tech lead.",
+      "On the MES and ERP side, one ad asks for experience as an MES consultant or in integrating MES solutions as an integrator or project owner's assistant, with an engineering degree, business school degree or a master's with an industrial focus."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CMMS engineer on a data reliability and multi-site CMMS model deployment post: €35,000 to €45,000 gross per year, a range displayed in a closed Groupe SII ad.",
+          "source": 0
+        }
+      ],
+      "note": "This is the range of a single ad, not an average for the profession. The three other ads consulted do not publish a salary, and none of the Apec job families matches this post exactly."
+    },
+    "employers": [
+      "Groupe SII, Capgemini and CGI, which recruit for CMMS projects at industrial clients, according to their ads.",
+      "Industrial companies and equipment operators, clients of these projects: one post targets test benches on several industrial sites, another clients in transport and the public sector.",
+      "CGI in Rennes, for an MES and ERP consultant and project manager post on smart-factory topics, according to its ad."
+    ],
+    "edge": [
+      "Thesis work on clean, documented, reproducible measurement or equipment data: that is the material of the entry post.",
+      "A maintenance or management tool you have already configured, even on a small scale.",
+      "An understanding of industrial production and maintenance processes, which the MES ads explicitly ask for."
+    ],
+    "pitfalls": [
+      "Searching for the title \"GPAO\" alone: the ads consulted mostly talk about GMAO, MES, ERP and Maximo.",
+      "Aiming directly at a tech lead post: the Maximo tech lead ad asks for at least seven years of practice.",
+      "Underestimating on-site presence: the data reliability ad displayed \"no remote work\" (while contradicting itself in its benefits) and mentions physical equipment inventories."
+    ],
+    "notForYou": [
+      "You do not like spending time cleaning and checking data line by line.",
+      "You want to do research or product development rather than configure tools for shop-floor users."
+    ],
+    "thisWeek": "Take a dataset from your PhD, list its equipment or samples as a reference table with identifiers, families and check dates, then write the script or spreadsheet that detects duplicates and missing fields.",
+    "jobAd": {
+      "title": "CMMS engineer",
+      "employer": "IT consulting and services group (Groupe SII, Capgemini, CGI), for an industrial client",
+      "context": "A project to deploy or evolve a CMMS at an industrial client, sometimes on several sites, run by a consulting group. The post works on data, configuration and acceptance, depending on its level of experience.",
+      "missions": [
+        "Clean and standardise the data exported from the old tool, prepare the import files (equipment, preventive maintenance, regulatory checks, spare parts) and correct the data after import.",
+        "Carry out the physical equipment inventories and contribute to the workshops deploying a common CMMS model through to final acceptance.",
+        "Analyse the customer's needs and model the processes before implementation.",
+        "Develop, configure and test the new functions, write the specifications and requirements studies.",
+        "Manage the CMMS interfaces with the ERP and other systems, depending on the level of the post.",
+        "Lead a team of developers or consultants and act as the customer's main technical contact, for the experienced posts."
+      ],
+      "profile": [
+        "A five-year degree in industrial maintenance, methods, industrial IT or equivalent.",
+        "For the entry post, experience of CMMS, industrial maintenance or technical data management, with no stated years; for experienced posts, at least four years of CMMS projects, or at least seven years for a tech lead.",
+        "Excel and databases, a request tool such as GLPI and a CMMS; Maximo, Carl or Infor, Java, Python, Shell and SQL for the development posts.",
+        "Rigour, method and attention to detail, comfortable with many stakeholders and structured processes.",
+        "Fluent English for the development ad."
+      ],
+      "conditions": [
+        "Permanent contract in Brive-la-Gaillarde, Issy-les-Moulineaux, Paris or Rennes depending on the ad; the data reliability ad displays \"no remote work\" (while contradicting itself in its benefits) and the other three frequent remote work.",
+        "Salary of €35,000 to €45,000 gross per year in the data reliability ad (Ingénieur GMAO - MCO Bancs de Tests ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary not stated in the other ads consulted."
+      ]
+    }
+  }
+}

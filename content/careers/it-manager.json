@@ -1,0 +1,227 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "it-manager",
+  "slug": "responsable-informatique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable informatique",
+    "Responsable des systèmes d'information",
+    "Responsable SI",
+    "RSI",
+    "IT manager"
+  ],
+  "search": "responsable informatique",
+  "research": false,
+  "related": [
+    "cto-vp-engineering",
+    "it-support-technician",
+    "cloud-it-systems-architect"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable des Systèmes d'Information RSI IOT, ETI industrielle, Michael Page (annonce apparemment ouverte, mise à jour le 4 décembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-des-syst%C3%A8mes-dinformation-rsi-hf/ref/jn-072026-7069781",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable des Systèmes d'Informations, groupe industriel de biens de consommation, Michael Page (annonce apparemment ouverte, publiée le 18 novembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-des-systemes-dinformations-hf/ref/jn-112026-7148877",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable informatique dirige le service informatique d'une entreprise ou d'un site : infrastructure, applications, cybersécurité, prestataires et équipe. Les deux annonces consultées sont des postes de responsable des systèmes d'information dans l'industrie, avec des salaires annoncés élevés et plusieurs années de responsabilités informatiques demandées.",
+    "week": [
+      "Garantir la disponibilité, la performance et la sécurité de l'infrastructure, des réseaux et des services informatiques.",
+      "Animer l'équipe interne et coordonner les prestataires externes.",
+      "Piloter un projet de migration ou de modernisation, comme le passage de l'ERP SAP à sa nouvelle génération.",
+      "Définir et déployer la stratégie de cybersécurité et de gestion des risques, avec continuité d'activité.",
+      "Construire la feuille de route informatique avec les directions métiers.",
+      "Suivre le budget, les contrats et la qualité de service."
+    ],
+    "skills": [
+      {
+        "text": "Infrastructure, réseaux, systèmes, cloud et virtualisation",
+        "phd": false
+      },
+      {
+        "text": "Cybersécurité, protection des données et conformité au RGPD",
+        "phd": false
+      },
+      {
+        "text": "Pilotage de projets de migration et d'intégration (progiciel de gestion, objets connectés)",
+        "phd": false
+      },
+      {
+        "text": "Management d'une équipe technique et supervision de prestataires",
+        "phd": false
+      },
+      {
+        "text": "Traduire les besoins des métiers en feuille de route et en arbitrages",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Une annonce demande une formation supérieure en informatique et une expérience avérée de management d'équipe informatique et de pilotage de prestataires ; l'autre demande au moins sept ans dans des postes informatiques à responsabilités.",
+      "Ces annonces ne s'ouvrent pas directement après un doctorat : elles supposent plusieurs années de responsabilités informatiques, par exemple en administration, en projet ou en responsabilité technique d'un service.",
+      "Les deux annonces ont été publiées par un cabinet de recrutement : c'est le canal à surveiller pour ces postes."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille «   direction informatique » (directeur des systèmes d'information, responsable informatique) chez les cadres du privé : médiane de 77 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 49 et 130 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, directeurs des systèmes d'information compris, et non sur des salaires d'embauche. Les deux annonces consultées publient une fourchette (voir la fiche de poste type)."
+    },
+    "employers": [
+      "ETI industrielle près de Grenoble qui modernise son système d'information (migration de SAP) et développe des objets connectés avec sa recherche et développement, d'après une annonce passée par un cabinet de recrutement.",
+      "Groupe industriel en forte croissance à Templeuve (agroalimentaire, restauration, événementiel), d'après une autre annonce du même cabinet."
+    ],
+    "edge": [
+      "Un projet de bout en bout que vous avez piloté : budget, calendrier, prestataires et résultat.",
+      "Un vocabulaire de la sécurité et de la protection des données maîtrisé : les deux annonces citent la cybersécurité, l'une d'elles le RGPD.",
+      "Une capacité à expliquer un choix technique à des directions non techniques, que votre doctorat a entraînée."
+    ],
+    "pitfalls": [
+      "Postuler comme jeune diplômé : l'une des annonces demande au moins sept ans dans des postes informatiques à responsabilités.",
+      "Se présenter uniquement comme technicien : les deux postes sont des postes de direction, avec équipe, budget et prestataires.",
+      "Ignorer les systèmes de gestion et les objets connectés : une annonce industrielle met la migration d'un progiciel de gestion et l'informatique des produits connectés au centre du poste."
+    ],
+    "notForYou": [
+      "Vous préférez coder ou administrer vous-même plutôt que de coordonner une équipe et des prestataires.",
+      "Vous n'aimez pas arbitrer entre budget, risques et demandes des métiers au quotidien."
+    ],
+    "thisWeek": "Choisissez un projet informatique que vous avez mené ou observé, écrivez une page sur son objectif, son budget, ses risques et la décision que vous prendriez aujourd'hui, et demandez à un responsable informatique de la commenter.",
+    "jobAd": {
+      "title": "Responsable des systèmes d'information, industrie",
+      "employer": "Entreprise industrielle, recrutement par un cabinet",
+      "context": "Le responsable dirige le service informatique d'un site industriel ou d'un groupe de biens de consommation, avec une équipe interne de développeurs, d'analystes, d'administrateurs et des prestataires, et rend compte à la direction.",
+      "missions": [
+        "Garantir la disponibilité, la performance et la sécurité de l'infrastructure, des réseaux, des systèmes et des services.",
+        "Diriger l'équipe interne et coordonner les prestataires externes.",
+        "Piloter la migration du progiciel de gestion vers sa nouvelle génération (annonce industrielle) ou des projets d'intégration et de modernisation des outils.",
+        "Mettre en place des environnements d'objets connectés et de supervision avec la recherche et développement (annonce industrielle).",
+        "Définir et déployer la stratégie de cybersécurité et de gestion des risques, avec conformité et continuité d'activité.",
+        "Formaliser les processus informatiques et construire la feuille de route avec les directions métiers."
+      ],
+      "profile": [
+        "Formation supérieure en informatique dans l'une des annonces.",
+        "Expérience avérée de management d'équipe informatique et de pilotage de prestataires ; au moins sept ans dans des postes informatiques à responsabilités dans l'autre annonce.",
+        "Infrastructure, réseaux, cloud, virtualisation, cybersécurité, protection des données.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI dans les deux annonces, près de Grenoble et à Templeuve ; télétravail partiel possible dans la seconde.",
+        "Salaire annoncé de 70 000 à 80 000 € brut par an, avec une prime annuelle (offre RSI IOT, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 75 000 à 90 000 € brut par an, hors primes et participation (offre Responsable des Systèmes d'Informations, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An IT manager runs the IT department of a company or site: infrastructure, applications, cybersecurity, vendors and team. The two ads consulted are information systems manager posts in industry, with high advertised salaries and several years of IT responsibilities required.",
+    "week": [
+      "Ensure the availability, performance and security of the infrastructure, networks and IT services.",
+      "Lead the in-house team and coordinate external providers.",
+      "Run a migration or modernisation project, such as moving the SAP ERP to its new generation.",
+      "Define and roll out the cybersecurity and risk management strategy, with business continuity.",
+      "Build the IT roadmap with the business departments.",
+      "Track the budget, contracts and service quality."
+    ],
+    "skills": [
+      {
+        "text": "Infrastructure, networks, systems, cloud and virtualisation",
+        "phd": false
+      },
+      {
+        "text": "Cybersecurity, data protection and GDPR compliance",
+        "phd": false
+      },
+      {
+        "text": "Running migration and integration projects (enterprise resource planning package, connected devices)",
+        "phd": false
+      },
+      {
+        "text": "Managing a technical team and supervising providers",
+        "phd": false
+      },
+      {
+        "text": "Turning business needs into a roadmap and trade-offs",
+        "phd": true
+      },
+      {
+        "text": "Professional English",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "One ad asks for a higher education degree in computing and proven experience managing an IT team and steering providers; the other asks for at least seven years in IT posts with responsibility.",
+      "These ads are not open directly after a doctorate: they assume several years of IT responsibilities, for example in administration, projects or technical lead of a department.",
+      "Both ads were published by a recruitment firm: that is the channel to watch for these posts."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"IT management\" family (IT director, IT manager) among private-sector managers: median €77k gross per year (fixed and variable); 80% earn between €49k and €130k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, IT directors included, not starting salaries. Both ads consulted publish a range (see the typical job ad)."
+    },
+    "employers": [
+      "A mid-sized industrial company near Grenoble modernising its information system (SAP migration) and developing connected devices with its R&D, according to an ad placed by a recruitment firm.",
+      "A fast-growing industrial group in Templeuve (agri-food, food service, events), according to another ad from the same firm."
+    ],
+    "edge": [
+      "A project you led end to end: budget, schedule, providers and result.",
+      "Command of the vocabulary of security and data protection: both ads cite cybersecurity, one of them GDPR.",
+      "An ability to explain a technical choice to non-technical directors, which your doctorate trained."
+    ],
+    "pitfalls": [
+      "Applying as a new graduate: one of the ads asks for at least seven years in IT posts with responsibility.",
+      "Presenting yourself only as a technician: both posts are management posts, with a team, a budget and providers.",
+      "Ignoring management systems and connected devices: an industrial ad puts the migration of an enterprise resource planning package and the IT of connected products at the centre of the post."
+    ],
+    "notForYou": [
+      "You prefer to code or administer systems yourself rather than coordinate a team and providers.",
+      "You do not like trading off budget, risks and business requests every day."
+    ],
+    "thisWeek": "Choose an IT project you led or observed, write a page on its goal, budget, risks and the decision you would take today, and ask an IT manager to comment on it.",
+    "jobAd": {
+      "title": "Information Systems Manager, industry",
+      "employer": "Industrial company, recruited through a firm",
+      "context": "The manager runs the IT department of an industrial site or a consumer goods group, with an in-house team of developers, analysts, administrators and external providers, and reports to management.",
+      "missions": [
+        "Ensure the availability, performance and security of the infrastructure, networks, systems and services.",
+        "Lead the in-house team and coordinate external providers.",
+        "Run the migration of the enterprise resource planning package to its new generation (industrial ad) or integration and tool modernisation projects.",
+        "Build connected device and monitoring environments with research and development (industrial ad).",
+        "Define and roll out the cybersecurity and risk management strategy, with compliance and business continuity.",
+        "Formalise IT processes and build the roadmap with the business departments."
+      ],
+      "profile": [
+        "A higher education degree in computing in one of the ads.",
+        "Proven experience managing an IT team and steering providers; at least seven years in IT posts with responsibility in the other ad.",
+        "Infrastructure, networks, cloud, virtualisation, cybersecurity, data protection.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Permanent contract in both ads, near Grenoble and in Templeuve; partial remote work possible in the second.",
+        "Salary of €70,000 to €80,000 gross per year, with an annual bonus (RSI IOT ad, Michael Page, consulted December 2026).",
+        "Salary of €75,000 to €90,000 gross per year, bonuses and profit-sharing on top (Responsable des Systèmes d'Informations ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

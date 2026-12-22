@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Ingénieur(e) conception microélectronique / ASIC : fiche métier pour docteurs · L'Après-Thèse</title>
+<meta name="description" content="L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:title" content="Ingénieur(e) conception microélectronique / ASIC : fiche métier pour docteurs · L'Après-Thèse">
+<meta property="og:description" content="L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Comment y entrer après une thèse, salaire, offres et pièges.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://apres-these.pages.dev/metiers/ingenieur-conception-microelectronique-asic">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<link rel="canonical" href="https://apres-these.pages.dev/metiers/ingenieur-conception-microelectronique-asic">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Occupation","name":"Ingénieur(e) conception microélectronique / ASIC","alternateName":["Digital / Microelectronics IC Design Engineer","Ingénieur conception microélectronique","Ingénieur conception ASIC","Concepteur ASIC et FPGA","Ingénieur conception de circuits intégrés numériques","IC design engineer"],"description":"Concevez et vérifiez des circuits intégrés numériques, en décrivant leur logique dans un langage de description matérielle puis en les simulant jusqu'à la fabrication. Vous travaillez chez des concepteurs de puces, des fabricants de semi-conducteurs ou dans les centres de conception de grands industriels.","occupationLocation":{"@type":"Country","name":"France"},"qualifications":"Doctorat","skills":"Langages de description matériel : VHDL, Verilog, SystemVerilog ; Simulation et vérification fonctionnelle, dont UVM ; Synthèse logique et analyse de timing statique ; Outils de conception de fournisseurs comme Synopsys, Cadence ou Siemens ; Structures de test (DFT) et placement-routage ; Scripts Python, Tcl, Perl ou Bash pour automatiser les flots, sous Linux ; Anglais professionnel","url":"https://apres-these.pages.dev/metiers/ingenieur-conception-microelectronique-asic"}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+main.wide{max-width:960px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
+h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
+p,li{color:var(--ink2);margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
+a{color:var(--route);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+strong{color:var(--ink);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{text-decoration:underline}
+.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
+.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button:focus-visible{outline-offset:-3px}
+.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
+.meta{font-size:14.5px}
+.lead{font-size:17px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.salary li{color:var(--ink)}
+.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:15px}
+.week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
+.week p{color:var(--ink);margin:0}
+.jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.jobs li{margin:0}
+.jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
+.jobs a:hover{border-color:var(--route)}
+.hint{font-size:14px}
+.soon{font-size:13px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary::-webkit-details-marker{display:none}
+.ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
+.ad[open] summary::before{content:'–'}
+.ad summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:12px}
+.ad-body{padding:4px 22px 18px;background:#fff;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.ad-body h3{margin-top:1.1rem}
+.ad-title{font-size:20px;margin-top:.9rem}
+.ad-note{font-size:14px;font-style:italic}
+.ad-src li{font-size:14px;overflow-wrap:anywhere}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a><span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="Tous les métiers" data-en="All careers">Tous les métiers</a></div>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+
+<section id="fr" lang="fr">
+<p class="kicker">Dispositifs médicaux, électronique, photonique, semi-conducteurs et instrumentation</p>
+<h1>Ingénieur(e) conception microélectronique / ASIC</h1>
+<p class="meta"><strong>Ouvert à :</strong> Physique et ingénierie, Informatique et données</p>
+<p class="lead">Concevez et vérifiez des circuits intégrés numériques, en décrivant leur logique dans un langage de description matérielle puis en les simulant jusqu'à la fabrication. Vous travaillez chez des concepteurs de puces, des fabricants de semi-conducteurs ou dans les centres de conception de grands industriels.</p>
+
+<h2>En bref</h2>
+<p>L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique et de deux à trois ans de conception pour les postes accessibles, plus de sept ans pour un poste de recherche et développement confirmé. Aucune ne cite le doctorat.</p>
+
+<h2>Une semaine type</h2>
+<ul>
+<li>Écrire en VHDL, Verilog ou SystemVerilog un bloc numérique ou un composant programmable.</li>
+<li>Simuler et vérifier le bloc avec un banc de test, parfois sous UVM.</li>
+<li>Lancer la synthèse, analyser les rapports de timing et corriger les violations.</li>
+<li>Préparer le placement-routage, les structures de test (DFT) et les spécifications de test pour la production.</li>
+<li>Participer aux revues de conception, rédiger la documentation et signaler les risques au chef de projet.</li>
+</ul>
+
+<h2>Compétences et outils</h2>
+<ul>
+<li>Langages de description matériel : VHDL, Verilog, SystemVerilog</li>
+<li>Simulation et vérification fonctionnelle, dont UVM</li>
+<li>Synthèse logique et analyse de timing statique</li>
+<li>Outils de conception de fournisseurs comme Synopsys, Cadence ou Siemens</li>
+<li>Structures de test (DFT) et placement-routage</li>
+<li>Scripts Python, Tcl, Perl ou Bash pour automatiser les flots, sous Linux <span class="badge">acquis en thèse</span></li>
+<li>Anglais professionnel</li>
+</ul>
+
+<h2>Intitulés à chercher</h2>
+<ul class="chips">
+<li>Ingénieur conception microélectronique</li>
+<li>Ingénieur conception ASIC</li>
+<li>Concepteur ASIC et FPGA</li>
+<li>Ingénieur conception de circuits intégrés numériques</li>
+<li>IC design engineer</li>
+</ul>
+
+<h2>Comment un docteur y entre</h2>
+<ul>
+<li>L'offre d'ACTIVUS Group, société de conseil, pour un client toulousain qui développe des systèmes électroniques pour le spatial, la défense ou l'industrie, demande de deux à trois ans de conception ASIC ou FPGA : un point d'entrée accessible.</li>
+<li>L'offre de MBDA, dans les Hauts-de-Seine, demande au moins trois ans de conception FPGA ou ASIC et un diplôme d'ingénieur en électronique ou en systèmes embarqués, ou un profil équivalent.</li>
+<li>L'offre de SERMA ID MOS à Pessac demande au moins deux ans, avec de la synthèse logique, du placement-routage et des vérifications de sign-off sur des blocs en environnement mixte analogique-numérique.</li>
+<li>L'offre de Capgemini à Rennes, aujourd'hui clôturée, portait sur la conception de circuits ASIC jusqu'au GDSII et affichait plus de sept ans, tout en précisant que tout niveau d'expérience serait considéré.</li>
+</ul>
+
+<h2>Salaire d'embauche</h2>
+<ul class="salary">
+<li>Famille Apec « ingénierie électrique et électronique » (qui inclut le développement de composants) : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025). <a class="ref" href="#src-fr-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Le salaire annoncé dans l'offre de l'industriel de défense est donné plus bas, dans la fiche de poste type.</p>
+
+<h2>Employeurs types en France</h2>
+<ul>
+<li>Industriels de défense, comme MBDA dans les Hauts-de-Seine.</li>
+<li>Sociétés de conseil et d'ingénierie qui placent des concepteurs chez leurs clients, comme ACTIVUS Group pour un client toulousain.</li>
+<li>SERMA ID MOS à Pessac, filiale du groupe SERMA, pour la conception de circuits intégrés.</li>
+<li>Capgemini à Rennes, pour la recherche et développement ASIC.</li>
+</ul>
+
+<h2>Ce qui fait la différence au recrutement</h2>
+<ul>
+<li>Une thèse en conception de circuits, en traitement du signal embarqué ou en calcul sur FPGA vous met sur le même terrain.</li>
+<li>Une pratique de la vérification et de la lecture de rapports de timing.</li>
+</ul>
+
+<h2>Les pièges</h2>
+<ul>
+<li>Croire qu'une thèse de physique des composants suffit : les offres demandent des langages matériel et des flots maîtrisés.</li>
+<li>Ne pas avoir de projet FPGA personnel à montrer.</li>
+</ul>
+
+<h2>Ce n'est pas pour vous si…</h2>
+<ul>
+<li>Vous voulez fabriquer le composant plutôt que le décrire.</li>
+<li>Vous ne supportez pas le travail de vérification long et répétitif.</li>
+</ul>
+
+<h2>Cette semaine</h2>
+<div class="week"><p>Écrivez un petit compteur en VHDL ou Verilog, simulez-le avec un simulateur gratuit et conservez le banc de test pour le montrer.</p></div>
+
+<details class="ad">
+<summary>Voir une fiche de poste type</summary>
+<div class="ad-body">
+<p class="ad-note">Fiche de poste type, rédigée à partir de plusieurs offres réelles consultées en décembre 2026.</p>
+<h3 class="ad-title">Concepteur(trice) ASIC et FPGA</h3>
+<p><strong>Type d'employeur :</strong> Industriel de défense ou société d'ingénierie</p>
+<h3>Contexte</h3>
+<p>Une entreprise recrute un concepteur de circuits numériques pour développer des composants programmables ou des circuits intégrés destinés à des équipements embarqués.</p>
+<h3>Missions</h3>
+<ul>
+<li>Analyser le besoin et définir les solutions techniques.</li>
+<li>Concevoir et développer en langage matériel, avec simulation et synthèse.</li>
+<li>Mettre en place la stratégie de validation et les tests.</li>
+<li>Intégrer le matériel, le logiciel et le micrologiciel et résoudre les problèmes techniques.</li>
+<li>Participer aux revues, à la documentation et au compte rendu.</li>
+</ul>
+<h3>Profil recherché</h3>
+<ul>
+<li>Diplôme d'ingénieur en électronique ou en systèmes embarqués, ou équivalent.</li>
+<li>De deux à trois ans de conception ASIC ou FPGA selon l'offre ; plus de sept ans pour l'ancien poste de recherche et développement de Rennes.</li>
+<li>VHDL, Verilog, scripts (Tcl, Python), outils de simulation et de synthèse.</li>
+<li>Anglais professionnel.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Temps plein, dans les Hauts-de-Seine pour l'une des offres.</li>
+<li>Salaire annoncé de 42 à 60 k€, avec une part fixe et une part variable ou collective (offre Concepteur FPGA/ASIC, freehire, consultée en décembre 2026).</li>
+</ul>
+<h3>Offres consultées</h3>
+<ul class="ad-src">
+<li>Offre Ingénieur de conception ASIC FPGA, ACTIVUS Group pour un client toulousain, Welcome to the Jungle, consultée le 22 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/activus-group/jobs/ingenieur-de-conception-asic-fpga-h-f_toulouse" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Concepteur FPGA/ASIC, MBDA, relayée par l'agrégateur freehire.me (source d'origine Cadremploi), consultée le 22 décembre 2026. <a href="https://freehire.me/jobs/concepteur-fpga-asic-f-h-mbda-dpoy4cjf" target="_blank" rel="noopener">freehire.me</a></li>
+<li>Offre Ingénieur conception de circuits intégrés numériques, SERMA ID MOS à Pessac, relayée par l'agrégateur freehire.me (source d'origine LinkedIn), consultée le 22 décembre 2026. <a href="https://freehire.me/jobs/ingenieur-conception-de-circuits-integres-numeriques-f-h-kqn-serma-id-mos-5sqjdnzc" target="_blank" rel="noopener">freehire.me</a></li>
+<li>Offre Ingénieure Ingénieur R&amp;D ASIC, Capgemini à Rennes, Welcome to the Jungle (offre clôturée), consultée le 22 décembre 2026. <a href="https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieure-ingenieur-r-d-asic_rennes_CAPGE_7MpWdb0" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>Voir des offres</h2>
+<p class="hint">Recherches préremplies avec « ingénieur conception ASIC ». Elles s'ouvrent dans un nouvel onglet.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=ing%C3%A9nieur%20conception%20ASIC&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (tapez l'intitulé dans la recherche)</a></li>
+</ul>
+
+<h2>Métiers proches</h2>
+<ul>
+<li><a href="/metiers/ingenieur-analogicien">Ingénieur(e) analogicien</a></li>
+<li><a href="/metiers/ingenieur-filiere-semiconducteurs">Ingénieur(e) filière</a></li>
+<li><a href="/metiers/ingenieur-firmware">Ingénieur(e) Firmware</a></li>
+</ul>
+<p>Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.</p>
+<a class="cta" href="/">Faire le diagnostic</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-fr-1">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Dernière mise à jour : décembre 2026.</p>
+</section>
+
+<section id="en" lang="en">
+<p class="kicker">MedTech, Electronics, Photonics, Semiconductors &amp; Instrumentation</p>
+<h1>Digital / Microelectronics IC Design Engineer</h1>
+<p class="meta"><strong>Open to:</strong> Physics &amp; Engineering, Computer Science &amp; Data</p>
+<p class="lead">Design and verify digital integrated circuits, describing their logic in a hardware description language and simulating them all the way to fabrication. You work at chip design companies, semiconductor manufacturers or the design centres of large industrial groups.</p>
+
+<h2>In short</h2>
+<p>The microelectronics design engineer describes an integrated circuit or a programmable component in a hardware language (VHDL, Verilog), simulates it, synthesises it and prepares it for manufacturing. The ads consulted ask for an engineering degree or a master's level in electronics and two to three years of design for the accessible posts, more than seven years for an experienced research and development post. None mentions a PhD.</p>
+
+<h2>A typical week</h2>
+<ul>
+<li>Write a digital block or a programmable component in VHDL, Verilog or SystemVerilog.</li>
+<li>Simulate and verify the block with a testbench, sometimes under UVM.</li>
+<li>Run synthesis, analyse the timing reports and fix violations.</li>
+<li>Prepare place and route, the test structures (DFT) and the test specifications for production.</li>
+<li>Take part in design reviews, write the documentation and flag risks to the project lead.</li>
+</ul>
+
+<h2>Skills and tools</h2>
+<ul>
+<li>Hardware description languages: VHDL, Verilog, SystemVerilog</li>
+<li>Simulation and functional verification, including UVM</li>
+<li>Logic synthesis and static timing analysis</li>
+<li>Vendor design tools such as Synopsys, Cadence or Siemens</li>
+<li>Test structures (DFT) and place and route</li>
+<li>Python, Tcl, Perl or Bash scripts to automate flows, under Linux <span class="badge">from your PhD</span></li>
+<li>Professional English</li>
+</ul>
+
+<h2>Job titles to search for</h2>
+<ul class="chips">
+<li>Ingénieur conception microélectronique</li>
+<li>Ingénieur conception ASIC</li>
+<li>Concepteur ASIC et FPGA</li>
+<li>Ingénieur conception de circuits intégrés numériques</li>
+<li>IC design engineer</li>
+</ul>
+
+<h2>How a PhD gets in</h2>
+<ul>
+<li>The ACTIVUS Group ad, a consulting firm, for a Toulouse client developing electronic systems for space, defence or industry, asks for two to three years of ASIC or FPGA design: an accessible entry point.</li>
+<li>The MBDA ad, in the Hauts-de-Seine, asks for at least three years of FPGA or ASIC design and an engineering degree in electronics or embedded systems, or an equivalent profile.</li>
+<li>The SERMA ID MOS ad in Pessac asks for at least two years, with logic synthesis, place and route and sign-off checks on blocks in a mixed analogue-digital environment.</li>
+<li>The Capgemini ad in Rennes, now closed, covered ASIC design through to GDSII and showed more than seven years, while stating that any level of experience would be considered.</li>
+</ul>
+
+<h2>Starting salary</h2>
+<ul class="salary">
+<li>Apec family &quot;electrical and electronic engineering&quot; (which includes component development): median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition). <a class="ref" href="#src-en-1" aria-label="source 1">[1]</a></li>
+</ul>
+<p class="note">This family groups managers already in post, all ages together; these are not starting salaries. The salary advertised in the defence manufacturer's ad is given below, in the model job ad.</p>
+
+<h2>Typical employers in France</h2>
+<ul>
+<li>Defence manufacturers, such as MBDA in the Hauts-de-Seine.</li>
+<li>Consulting and engineering firms that place designers with their clients, such as ACTIVUS Group for a Toulouse client.</li>
+<li>SERMA ID MOS in Pessac, a subsidiary of the SERMA group, for integrated circuit design.</li>
+<li>Capgemini in Rennes, for ASIC research and development.</li>
+</ul>
+
+<h2>What makes the difference when hiring</h2>
+<ul>
+<li>A thesis in circuit design, embedded signal processing or FPGA computing puts you on the same ground.</li>
+<li>A practice of verification and of reading timing reports.</li>
+</ul>
+
+<h2>Pitfalls</h2>
+<ul>
+<li>Believing a device physics thesis is enough: the ads ask for hardware languages and mastered flows.</li>
+<li>Having no personal FPGA project to show.</li>
+</ul>
+
+<h2>Not for you if…</h2>
+<ul>
+<li>You want to fabricate the component rather than describe it.</li>
+<li>You cannot stand long, repetitive verification work.</li>
+</ul>
+
+<h2>This week</h2>
+<div class="week"><p>Write a small counter in VHDL or Verilog, simulate it with a free simulator and keep the test bench to show.</p></div>
+
+<details class="ad">
+<summary>See a typical job ad</summary>
+<div class="ad-body">
+<p class="ad-note">A typical job ad, written from several real ads consulted in December 2026.</p>
+<h3 class="ad-title">ASIC and FPGA design engineer</h3>
+<p><strong>Type of employer:</strong> Defence manufacturer or engineering firm</p>
+<h3>Context</h3>
+<p>A company recruits a digital circuit designer to develop programmable components or integrated circuits for embedded equipment.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Analyse the need and define technical solutions.</li>
+<li>Design and develop in a hardware language, with simulation and synthesis.</li>
+<li>Set up the validation strategy and the tests.</li>
+<li>Integrate hardware, software and firmware and solve technical problems.</li>
+<li>Take part in reviews, documentation and reporting.</li>
+</ul>
+<h3>What they look for</h3>
+<ul>
+<li>Engineering degree in electronics or embedded systems, or equivalent.</li>
+<li>Two to three years of ASIC or FPGA design depending on the ad; more than seven years for the former research and development post in Rennes.</li>
+<li>VHDL, Verilog, scripts (Tcl, Python), simulation and synthesis tools.</li>
+<li>Professional English.</li>
+</ul>
+<h3>Conditions</h3>
+<ul>
+<li>Full-time, in the Hauts-de-Seine for one of the ads.</li>
+<li>Salary advertised at €42k to €60k, with a fixed part and a variable or collective part (Concepteur FPGA/ASIC ad, freehire, consulted December 2026).</li>
+</ul>
+<h3>Ads consulted</h3>
+<ul class="ad-src">
+<li>Offre Ingénieur de conception ASIC FPGA, ACTIVUS Group pour un client toulousain, Welcome to the Jungle, consulted on 22 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/activus-group/jobs/ingenieur-de-conception-asic-fpga-h-f_toulouse" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+<li>Offre Concepteur FPGA/ASIC, MBDA, relayée par l'agrégateur freehire.me (source d'origine Cadremploi), consulted on 22 December 2026. <a href="https://freehire.me/jobs/concepteur-fpga-asic-f-h-mbda-dpoy4cjf" target="_blank" rel="noopener">freehire.me</a></li>
+<li>Offre Ingénieur conception de circuits intégrés numériques, SERMA ID MOS à Pessac, relayée par l'agrégateur freehire.me (source d'origine LinkedIn), consulted on 22 December 2026. <a href="https://freehire.me/jobs/ingenieur-conception-de-circuits-integres-numeriques-f-h-kqn-serma-id-mos-5sqjdnzc" target="_blank" rel="noopener">freehire.me</a></li>
+<li>Offre Ingénieure Ingénieur R&amp;D ASIC, Capgemini à Rennes, Welcome to the Jungle (offre clôturée), consulted on 22 December 2026. <a href="https://www.welcometothejungle.com/fr/companies/capgemini/jobs/ingenieure-ingenieur-r-d-asic_rennes_CAPGE_7MpWdb0" target="_blank" rel="noopener">www.welcometothejungle.com</a></li>
+</ul>
+</div>
+</details>
+
+<h2>See job offers</h2>
+<p class="hint">Searches prefilled with &quot;ingénieur conception ASIC&quot;. They open in a new tab.</p>
+<ul class="jobs">
+<li><a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">APEC</a></li>
+<li><a href="https://candidat.francetravail.fr/offres/recherche?motsCles=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">France Travail</a></li>
+<li><a href="https://www.welcometothejungle.com/fr/jobs?query=ing%C3%A9nieur%20conception%20ASIC" target="_blank" rel="noopener">Welcome to the Jungle</a></li>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=ing%C3%A9nieur%20conception%20ASIC&amp;location=France" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://emploi.abg.asso.fr/fr/candidatOffres" target="_blank" rel="noopener">ABG (type the job title in the search)</a></li>
+</ul>
+
+<h2>Related careers</h2>
+<ul>
+<li><a href="/metiers/ingenieur-analogicien">Analog Electronics Engineer</a></li>
+<li><a href="/metiers/ingenieur-filiere-semiconducteurs">Semiconductor Technology Integration Engineer</a></li>
+<li><a href="/metiers/ingenieur-firmware">Embedded Firmware Engineer</a></li>
+</ul>
+<p>Torn between several paths? The free assessment ranks the careers for your profile.</p>
+<a class="cta" href="/">Take the assessment</a>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li id="src-en-1">Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025, 2025. <a href="https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf" target="_blank" rel="noopener">corporate.apec.fr</a></li>
+</ol>
+<p class="updated">Last updated: December 2026.</p>
+</section>
+</main>
+<footer>
+  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
+  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
+  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
+  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
+  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
+  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+</footer>
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Ingénieur(e) conception microélectronique / ASIC : fiche métier pour docteurs · L'Après-Thèse","en":"Digital / Microelectronics IC Design Engineer: career guide for PhDs · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
+</body>
+</html>

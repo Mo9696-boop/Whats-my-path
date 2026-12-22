@@ -1,0 +1,239 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "chemical-process-technician",
+  "slug": "technicien-procedes-chimiques",
+  "updated": "2026-12-22",
+  "titles": [
+    "Conducteur de process",
+    "Opérateur de production chimie",
+    "Opérateur de production en chimie fine",
+    "Technicien génie des procédés chimiques",
+    "Chemical process operator"
+  ],
+  "search": "conducteur de process chimie",
+  "research": false,
+  "related": [
+    "chemical-lab-technician",
+    "manufacturing-packaging-shift-lead",
+    "hse-technician"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Pilote d'installations automatisées (publiée en juin 2025)",
+      "year": 2025,
+      "url": "https://www.cidj.com/metiers/pilote-d-installations-automatisees"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Conducteur de Process, Michael Page (PME d'ingrédients de niche, Pleucadeuc, CDI en deux huit, ajoutée le 12 novembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/conducteur-de-process-28-hf/ref/jn-112026-7144401",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Opérateur Production Chimie (F/H), Michael Page (client de la chimie et des produits azotés, Le Grand-Quevilly, intérim de dix-huit mois, mise à jour le 16 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/op%C3%A9rateur-production-chimie-fh/ref/jn-032026-6985225",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Opérateur(trice) de production en chimie fine H/F, Michael Page (fabricant de chimie fine, Carros, CDI, ajoutée le 27 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/op%C3%A9rateurtrice-de-production-en-chimie-fine-hf/ref/jn-102026-7134937",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien de Fabrication 2*8 H/F, Seqens (atelier pharmaceutique cGMP, Aramon, CDI, publiée le 19 décembre 2026)",
+      "url": "https://jobs.seqens.com/job/job-technicien-de-fabrication-2-8-h-f_1876.aspx",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le conducteur de process fait tourner une unité de production chimique : il démarre, surveille et règle les installations depuis un poste de supervision, prélève des échantillons et corrige les dérives. Le travail se fait presque toujours en équipes postées. Les offres lues demandent un niveau technicien ou ouvrier qualifié, pas un doctorat.",
+    "week": [
+      "Démarrer, arrêter et enchaîner les campagnes de production selon les procédures.",
+      "Piloter les installations automatisées depuis les interfaces de supervision et régler le procédé.",
+      "Surveiller les paramètres, faire les prélèvements et les contrôles en cours de fabrication, repérer les dérives et agir.",
+      "Tenir les documents de production selon les bonnes pratiques de fabrication et transmettre les consignes à l'équipe suivante.",
+      "Participer à l'amélioration continue de la sécurité, de la qualité et de la propreté du poste, et intervenir ponctuellement sur le nettoyage ou la maintenance de premier niveau."
+    ],
+    "skills": [
+      {
+        "text": "Lecture de paramètres de procédé (températures, pressions, débits) et réaction rapide à une dérive",
+        "phd": true
+      },
+      {
+        "text": "Rigueur dans l'application de procédures de sécurité et d'environnement",
+        "phd": true
+      },
+      {
+        "text": "Notions de chimie et de transformation industrielle (synthèse, distillation, extraction, purification)",
+        "phd": true
+      },
+      {
+        "text": "Conduite d'installations automatisées depuis une interface de supervision",
+        "phd": false
+      },
+      {
+        "text": "Tenue des documents de production selon les bonnes pratiques de fabrication",
+        "phd": false
+      },
+      {
+        "text": "Travail en équipes alternées, y compris de nuit ou le week-end selon le site",
+        "phd": false
+      },
+      {
+        "text": "Condition physique pour le travail sur le terrain, et absence de vertige sur certaines unités",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre du Morbihan demande un BTS, un BUT ou une licence professionnelle en génie chimique ou des procédés, avec idéalement une première expérience en environnement de process ; l'offre d'Aramon demande un DUT ou un BTS en chimie ou génie chimique et une expérience de conduite d'installations en environnement chimique ou pharmaceutique.",
+      "L'offre de Grand-Quevilly vise un niveau bac à bac plus deux en filière industrielle ou chimique et exige de l'expérience en industrie de process ; celle de Carros accepte un bac professionnel, un CQP ou équivalent en chimie ou procédés, l'expérience étant un plus.",
+      "Le CIDJ, dans sa fiche voisine de pilote d'installations automatisées, liste des formations du bac professionnel à la licence professionnelle (BTS pilotage de procédés, licences professionnelles en chimie industrielle ou en génie des procédés) et cite comme évolutions chef d'équipe, responsable de production ou responsable qualité."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste : la fiche du CIDJ sur le pilotage d'installations ne donne que le smic comme référence. Les trois offres lues affichent des fourchettes précises, citées dans la fiche de poste type, et certaines intègrent des primes de poste ou un treizième mois."
+    },
+    "employers": [
+      "PME industrielles qui fabriquent des ingrédients de niche pour la santé, la nutrition animale et l'agriculture, recrutées par un cabinet.",
+      "Grand groupe européen de la chimie et des produits azotés, avec plusieurs sites de production en Europe.",
+      "Fabricants de chimie fine qui travaillent pour la pharmacie, la cosmétique et la parfumerie.",
+      "Ateliers de production pharmaceutique sous bonnes pratiques de fabrication, qui recrutent des techniciens de fabrication postés en deux huit.",
+      "Industrie chimique (cosmétique, matières plastiques, peinture) et fabrication de médicaments, que le CIDJ cite parmi les secteurs des pilotes d'installations automatisées."
+    ],
+    "edge": [
+      "Montrer une culture de la sécurité : les offres la placent en premier : consignation, règles de sécurité, absence de vertige.",
+      "Avoir déjà travaillé en environnement industriel ou de process, que les trois offres demandent ou valorisent.",
+      "Accepter l'équipe postée sans réserve : horaires de deux huit, trois huit ou cinq huit selon l'offre."
+    ],
+    "pitfalls": [
+      "Sous-estimer l'impact des horaires : le rythme en cinq huit de l'offre de Grand-Quevilly bouleverse la vie hors travail.",
+      "Présenter un doctorat comme un atout sans l'expliquer : ces offres ne le demandent pas et cherchent d'abord la fiabilité en poste."
+    ],
+    "notForYou": [
+      "Vous cherchez un poste en journée, sans travail posté, de nuit ou le week-end.",
+      "Vous voulez concevoir ou optimiser le procédé plutôt que le conduire."
+    ],
+    "thisWeek": "Lisez l'offre de conducteur de process du Morbihan, repérez les trois missions que vous ne savez pas encore décrire (supervision, relèves, bonnes pratiques de fabrication) et cherchez ce qu'elles recouvrent.",
+    "jobAd": {
+      "title": "Conducteur(trice) de process en chimie",
+      "employer": "Site industriel de chimie ou de chimie fine",
+      "context": "Un site de production chimique recrute pour conduire ses installations automatisées en équipes postées, avec un parcours d'intégration et une montée en compétences.",
+      "missions": [
+        "Démarrer, arrêter et changer les campagnes de production, ou conduire les phases de démarrage et d'arrêt selon les procédures.",
+        "Piloter et surveiller les installations automatisées depuis les interfaces de supervision et régler le procédé.",
+        "Prélever des échantillons, réaliser les contrôles en cours de fabrication, détecter les dérives et mettre en place des actions correctives.",
+        "Appliquer les règles de sécurité, de qualité et d'environnement, et signaler les anomalies au chef d'équipe.",
+        "Tenir les documents de production selon les bonnes pratiques de fabrication et assurer les relèves d'équipe.",
+        "Participer à l'amélioration continue et intervenir ponctuellement sur le conditionnement, le nettoyage industriel ou la maintenance de premier niveau."
+      ],
+      "profile": [
+        "Un BTS, un BUT ou une licence professionnelle en génie chimique ou des procédés pour l'offre du Morbihan ; un bac à bac plus deux industriel ou chimique pour celle de Grand-Quevilly ; un bac professionnel ou un CQP en chimie ou procédés pour celle de Carros ; un DUT ou un BTS en chimie ou génie chimique pour celle d'Aramon.",
+        "Une première expérience en environnement de process, idéalement ; l'offre de Grand-Quevilly l'exige en chimie, pétrochimie, papier, ciment ou sucre.",
+        "Des connaissances en chimie, en transformation industrielle ou en extraction et purification sont appréciées.",
+        "Rigueur, autonomie, réactivité, travail d'équipe et forte culture de la sécurité."
+      ],
+      "conditions": [
+        "CDI en deux huit dans le Morbihan et à Aramon, en trois huit à Carros ; mission d'intérim de dix-huit mois en cinq huit à Grand-Quevilly.",
+        "Salaire annoncé de 26 000 à 28 000 € sur treize mois, avec primes de poste, intéressement et participation (offre Conducteur de Process, Michael Page, consultée en décembre 2026).",
+        "À Grand-Quevilly, salaire annoncé de 25 000 à 28 000 € par an, avec une formation de pompier auxiliaire prévue après une éventuelle embauche (offre Opérateur Production Chimie (F/H), Michael Page, consultée en décembre 2026).",
+        "À Carros, salaire annoncé de 2 500 à 3 500 € brut par mois selon l'expérience, avec treizième mois (offre Opérateur(trice) de production en chimie fine H/F, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The process operator runs a chemical production unit: they start, monitor and adjust the installations from a supervision station, take samples and correct drifts. The work is almost always done in shifts. The ads read ask for a technician or skilled-worker level, not a doctorate.",
+    "week": [
+      "Start, stop and chain production campaigns according to procedures.",
+      "Run the automated installations from the supervision interfaces and adjust the process.",
+      "Monitor parameters, take samples and run in-process checks, spot drifts and act.",
+      "Keep the production records according to good manufacturing practice and pass instructions to the next team.",
+      "Take part in continuous improvement of safety, quality and tidiness at the workstation, and occasionally help with cleaning or first-level maintenance."
+    ],
+    "skills": [
+      {
+        "text": "Reading process parameters (temperatures, pressures, flows) and reacting quickly to a drift",
+        "phd": true
+      },
+      {
+        "text": "Rigour in applying safety and environment procedures",
+        "phd": true
+      },
+      {
+        "text": "Basics of chemistry and industrial transformation (synthesis, distillation, extraction, purification)",
+        "phd": true
+      },
+      {
+        "text": "Running automated installations from a supervision interface",
+        "phd": false
+      },
+      {
+        "text": "Keeping production records according to good manufacturing practice",
+        "phd": false
+      },
+      {
+        "text": "Working alternating shifts, including nights or weekends depending on the site",
+        "phd": false
+      },
+      {
+        "text": "Physical fitness for fieldwork, and no fear of heights on some units",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Morbihan ad asks for a BTS, a BUT or a vocational bachelor's degree in chemical or process engineering, ideally with a first experience in a process environment; the Aramon ad asks for a DUT or BTS in chemistry or chemical engineering and experience running installations in a chemical or pharmaceutical environment.",
+      "The Grand-Quevilly ad targets a level from baccalaureate to two years after it in an industrial or chemical field and requires process-industry experience; the Carros one accepts a vocational baccalaureate, a CQP or equivalent in chemistry or industrial processes, experience being a plus.",
+      "The CIDJ, in its neighbouring automated installation operator page, lists training from vocational baccalaureate to vocational bachelor's degree (BTS in process control, vocational bachelor's degrees in industrial chemistry or process engineering) and cites team leader, production manager or quality manager as next steps."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post: the CIDJ sheet on running automated installations gives only the minimum wage as a reference. The three ads read show precise ranges, quoted in the typical job ad, and some include shift allowances or a thirteenth month."
+    },
+    "employers": [
+      "Industrial SMEs making niche ingredients for health, animal nutrition and agriculture, recruited through a firm.",
+      "A large European chemicals and nitrogen products group with several production sites in Europe.",
+      "Fine chemistry makers working for pharmaceuticals, cosmetics and perfumery.",
+      "Pharmaceutical production workshops under good manufacturing practice, which recruit shift manufacturing technicians in two-shift work.",
+      "Chemical industry (cosmetics, plastics, paint) and drug manufacturing, which the CIDJ cites among the sectors of automated installation operators."
+    ],
+    "edge": [
+      "Show a safety culture: the ads put it first: lockout, safety rules, no fear of heights.",
+      "Having already worked in an industrial or process environment, which all three ads ask for or value.",
+      "Accept shift work without reservation: two-shift, three-shift or five-shift schedules depending on the ad."
+    ],
+    "pitfalls": [
+      "Underestimating the impact of the hours: the five-shift pattern of the Grand-Quevilly ad upends life outside work.",
+      "Presenting a doctorate as an asset without explaining it: these ads do not ask for it and look first for reliability on the job."
+    ],
+    "notForYou": [
+      "You want a daytime post, with no shift, night or weekend work.",
+      "You want to design or optimise the process rather than run it."
+    ],
+    "thisWeek": "Read the Morbihan process operator ad, spot the three missions you cannot yet describe (supervision, handovers, good manufacturing practice) and look up what they cover.",
+    "jobAd": {
+      "title": "Chemical process operator",
+      "employer": "Chemical or fine chemistry production site",
+      "context": "A chemical production site recruits to run its automated installations in shifts, with an induction path and skills development.",
+      "missions": [
+        "Start, stop and change production campaigns, or handle start-up and shutdown phases according to procedures.",
+        "Run and monitor the automated installations from the supervision interfaces and adjust the process.",
+        "Take samples, carry out in-process checks, detect drifts and put corrective actions in place.",
+        "Apply safety, quality and environment rules, and report anomalies to the team leader.",
+        "Keep production records according to good manufacturing practice and carry out team handovers.",
+        "Take part in continuous improvement and occasionally help with packaging, industrial cleaning or first-level maintenance."
+      ],
+      "profile": [
+        "A BTS, a BUT or a professional licence in chemical or process engineering for the Morbihan ad; a level from baccalaureate to two years after it in an industrial or chemical field for the Grand-Quevilly one; a vocational baccalaureate or a CQP in chemistry or processes for the Carros one; a DUT or BTS in chemistry or chemical engineering for the Aramon one.",
+        "A first experience in a process environment, ideally; the Grand-Quevilly ad requires it in chemicals, petrochemicals, paper, cement or sugar.",
+        "Knowledge of chemistry, industrial transformation or extraction and purification is appreciated.",
+        "Rigour, autonomy, responsiveness, teamwork and a strong safety culture."
+      ],
+      "conditions": [
+        "Permanent contract in two-shift work in Morbihan and at Aramon, in three-shift work at Carros; eighteen-month temporary assignment in five-shift work at Grand-Quevilly.",
+        "Salary advertised at €26,000 to €28,000 over thirteen months, with shift allowances, profit-sharing and incentive scheme (Conducteur de Process ad, Michael Page, consulted December 2026).",
+        "At Grand-Quevilly, salary advertised at €25,000 to €28,000 per year, with auxiliary firefighter training planned after a possible hire (Opérateur Production Chimie (F/H) ad, Michael Page, consulted December 2026).",
+        "At Carros, salary advertised at €2,500 to €3,500 gross per month depending on experience, with a thirteenth month (Opérateur(trice) de production en chimie fine H/F ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

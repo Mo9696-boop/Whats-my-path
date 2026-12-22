@@ -1,0 +1,222 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "it-support-technician",
+  "slug": "technicien-support-informatique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien support informatique",
+    "Technicien helpdesk",
+    "Technicien support utilisateurs",
+    "Technicien d'exploitation informatique",
+    "IT support specialist"
+  ],
+  "search": "technicien support informatique",
+  "research": false,
+  "related": [
+    "network-cybersecurity-administrator",
+    "it-manager",
+    "devops-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien support informatique N2 expérimenté, ISAGRI (services numériques agricoles et ERP), Welcome to the Jungle (offre clôturée, publiée il y a environ deux mois)",
+      "url": "https://www.welcometothejungle.com/en/companies/isagri/jobs/technicien-ne-support-informatique-n2-experimente-h-f_beauvais",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien helpdesk, Groupe SII (conseil en technologies), Welcome to the Jungle (offre clôturée, publiée il y a environ un an)",
+      "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/technicien-helpdesk-f-h_toulouse",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre IT Support Specialist, Everping (gestion informatique d'entreprises), Welcome to the Jungle (offre clôturée, publiée il y a environ deux mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/everping/jobs/technicien-support-informatique-it-support-specialist-h-f_bordeaux",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien support informatique répond aux demandes des utilisateurs, résout les incidents sur les postes, les comptes et les logiciels, et prépare le matériel. Les annonces consultées sont des CDI de niveau un ou deux, hors de Paris, avec des salaires annoncés modestes : c'est un métier d'entrée dans l'informatique plus qu'une suite naturelle d'un doctorat.",
+    "week": [
+      "Traiter des tickets d'incidents et de demandes dans un outil de suivi (GLPI, JIRA), du diagnostic jusqu'à la résolution.",
+      "Créer, modifier et fermer des comptes utilisateurs et gérer les droits d'accès dans l'annuaire (Active Directory).",
+      "Installer, configurer et dépanner des postes Windows et Mac, à distance ou sur place.",
+      "Appliquer les règles de sécurité des postes (antivirus, détection sur les terminaux) et traiter les premières alertes.",
+      "Suivre le parc de matériel et les inventaires.",
+      "Écrire ou mettre à jour la procédure d'un problème récurrent."
+    ],
+    "skills": [
+      {
+        "text": "Windows et suite bureautique et collaborative Microsoft, annuaire Active Directory",
+        "phd": false
+      },
+      {
+        "text": "Outils de suivi de tickets (GLPI, JIRA) et respect des procédures",
+        "phd": false
+      },
+      {
+        "text": "Postes Mac et déploiement moderne des postes (Autopilot, Apple Business Manager), antivirus et EDR, selon l'annonce",
+        "phd": false
+      },
+      {
+        "text": "Diagnostic méthodique d'une panne, en autonomie pour les cas complexes",
+        "phd": true
+      },
+      {
+        "text": "Expliquer clairement un problème et sa solution, à l'écrit comme à l'oral",
+        "phd": true
+      },
+      {
+        "text": "Sensibilisation à la sécurité de l'information et à la protection des données",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les annonces lues demandent un bac plus deux à un bac plus trois dans une annonce, aucun diplôme précis dans une autre ; le doctorat n'est cité dans aucune.",
+      "L'expérience demandée va d'au moins un an dans un poste similaire à une expérience significative en support de niveau deux : l'entrée se fait au niveau un.",
+      "Un poste de niveau deux s'ouvre après quelques années de niveau un. Aucune annonce ne cite le doctorat : ce métier ne valorise pas un diplôme supérieur au niveau demandé."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire médian pour les techniciens de support : la famille de l'Apec la plus proche concerne des cadres et ne décrit pas ce métier. Seules les annonces consultées affichent une fourchette (voir la fiche de poste type), à lire comme un ordre de grandeur."
+    },
+    "employers": [
+      "Isagri, éditeur de services numériques agricoles et d'ERP pour la profession comptable, pour un poste de niveau deux à Beauvais, d'après son annonce.",
+      "Groupe SII, société de conseil en technologies, pour un poste de technicien helpdesk de niveau un à Toulouse, d'après son annonce.",
+      "Everping, qui gère l'informatique d'entreprises de cinquante à deux cent cinquante salariés, pour un poste de niveau un à Bordeaux, d'après son annonce."
+    ],
+    "edge": [
+      "Un diagnostic méthodique : un doctorant sait isoler une cause et documenter ce qu'il a essayé.",
+      "La qualité des explications écrites aux utilisateurs, mise en avant dans plusieurs annonces.",
+      "Une base technique visible : un petit parc virtualisé avec annuaire, déploiement de postes et sauvegardes, décrit en procédures."
+    ],
+    "pitfalls": [
+      "Viser ce métier comme débouché naturel d'un doctorat : les annonces lues demandent un bac plus deux à bac plus trois, et les salaires annoncés sont ceux d'un poste d'entrée.",
+      "Négliger la relation avec l'utilisateur : une annonce insiste sur la pédagogie, l'empathie et l'écrit.",
+      "Ignorer la sécurité des postes : une annonce de niveau deux demande de gérer antivirus et détection sur les terminaux."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas traiter des demandes répétitives toute la journée au contact d'utilisateurs pressés.",
+      "Vous cherchez un poste d'analyse ou de conception plutôt que d'exploitation au quotidien."
+    ],
+    "thisWeek": "Dans une machine virtuelle, montez un petit annuaire avec trois comptes, une règle de groupe et un poste client, puis rédigez la procédure de création d'un compte et de dépannage d'une connexion refusée.",
+    "jobAd": {
+      "title": "Technicien support informatique",
+      "employer": "Service informatique d'une entreprise, société de conseil en technologies ou prestataire de gestion informatique",
+      "context": "Le poste répond aux utilisateurs d'une entreprise ou d'un client par un outil de tickets, le téléphone ou le courriel, et prépare ou dépanne leurs postes de travail. Selon l'annonce, il s'agit du niveau un ou du niveau deux.",
+      "missions": [
+        "Traiter incidents et demandes dans l'outil de tickets, du diagnostic à la résolution.",
+        "Créer, modifier et fermer des comptes ; gérer droits d'accès et accès physiques.",
+        "Installer et dépanner des logiciels ; configurer et faire évoluer des postes Windows et Mac, à distance ou sur place.",
+        "Appliquer les règles de sécurité des postes et traiter les premières alertes (antivirus, détection sur les terminaux).",
+        "Préparer et assister les salles de réunion et leurs équipements de visioconférence selon l'annonce.",
+        "Suivre le parc et les inventaires ; rédiger la documentation et partager les connaissances."
+      ],
+      "profile": [
+        "Bac plus deux à bac plus trois dans une annonce, aucun diplôme exigé dans une autre.",
+        "Au moins un an dans un poste similaire pour le niveau un ; une expérience significative en support de niveau deux pour le poste expérimenté.",
+        "Windows, suite Microsoft et annuaire ; Mac apprécié ; Linux en plus selon l'annonce.",
+        "Diagnostic méthodique, autonomie sur les cas complexes ; bonnes qualités d'écoute et de rédaction.",
+        "Anglais technique écrit ; français courant."
+      ],
+      "conditions": [
+        "CDI dans les trois annonces consultées, à Beauvais, à Toulouse et à Bordeaux.",
+        "Salaire annoncé de 28 000 à 33 000 € brut par an pour le poste de niveau deux (offre Technicien support informatique N2 expérimenté, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire annoncé de 23 000 à 25 000 € brut par an pour le poste de niveau un (offre Technicien helpdesk, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire annoncé de 26 000 à 32 000 € brut par an, télétravail un à deux jours par semaine (offre IT Support Specialist, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An IT support technician answers user requests, resolves incidents on workstations, accounts and software, and prepares equipment. The ads consulted are permanent level-one or level-two posts outside Paris with modest advertised salaries: it is an entry job into IT more than a natural next step after a doctorate.",
+    "week": [
+      "Handle incident and request tickets in a tracking tool (GLPI, JIRA), from diagnosis to resolution.",
+      "Create, change and close user accounts and manage access rights in the directory (Active Directory).",
+      "Install, configure and troubleshoot Windows and Mac workstations, remotely or on site.",
+      "Apply workstation security rules (antivirus, endpoint detection) and handle the first alerts.",
+      "Track the equipment fleet and inventories.",
+      "Write or update the procedure for a recurring problem."
+    ],
+    "skills": [
+      {
+        "text": "Windows and the Microsoft office and collaboration suite, Active Directory",
+        "phd": false
+      },
+      {
+        "text": "Ticketing tools (GLPI, JIRA) and following procedures",
+        "phd": false
+      },
+      {
+        "text": "Mac workstations and modern workstation deployment (Autopilot, Apple Business Manager), antivirus and EDR, depending on the ad",
+        "phd": false
+      },
+      {
+        "text": "Methodical troubleshooting, working independently on complex cases",
+        "phd": true
+      },
+      {
+        "text": "Explaining a problem and its solution clearly, in writing and orally",
+        "phd": true
+      },
+      {
+        "text": "Awareness of information security and data protection",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads read ask for a two-year to three-year degree in one ad and no specific diploma in another; the doctorate is mentioned in none.",
+      "The experience asked ranges from at least one year in a similar post to significant level-two support experience: entry is at level one.",
+      "A level-two post opens after a few years at level one. No ad mentions the doctorate: this job does not reward a degree above the level asked."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a median salary for support technicians: the closest Apec family covers managers and does not describe this job. Only the ads consulted show a range (see the typical job ad), to be read as an order of magnitude."
+    },
+    "employers": [
+      "Isagri, a provider of digital agricultural services and ERP for the accounting profession, for a level-two post in Beauvais, according to its ad.",
+      "Groupe SII, a technology consulting company, for a level-one helpdesk technician post in Toulouse, according to its ad.",
+      "Everping, which manages IT for companies of fifty to two hundred and fifty employees, for a level-one post in Bordeaux, according to its ad."
+    ],
+    "edge": [
+      "Methodical diagnosis: a doctoral student knows how to isolate a cause and document what was tried.",
+      "The quality of written explanations to users, stressed in several ads.",
+      "A visible technical base: a small virtualised fleet with a directory, workstation deployment and backups, described in procedures."
+    ],
+    "pitfalls": [
+      "Aiming for this job as the natural outcome of a doctorate: the ads read ask for a two-year to three-year degree, and the advertised salaries are those of an entry post.",
+      "Neglecting the relationship with the user: one ad stresses teaching, empathy and writing.",
+      "Ignoring workstation security: a level-two ad asks to manage antivirus and endpoint detection."
+    ],
+    "notForYou": [
+      "You do not want to handle repetitive requests all day for users in a hurry.",
+      "You are looking for an analysis or design post rather than day-to-day operations."
+    ],
+    "thisWeek": "In a virtual machine, set up a small directory with three accounts, a group policy and a client workstation, then write the procedure for creating an account and fixing a refused connection.",
+    "jobAd": {
+      "title": "IT Support Technician",
+      "employer": "Company IT department, technology consulting firm or IT management provider",
+      "context": "The post answers the users of a company or a client through a ticketing tool, phone or email, and prepares or repairs their workstations. Depending on the ad, it is level one or level two.",
+      "missions": [
+        "Handle incidents and requests in the ticketing tool, from diagnosis to resolution.",
+        "Create, change and close accounts; manage access rights and physical access.",
+        "Install and troubleshoot software; configure and update Windows and Mac workstations, remotely or on site.",
+        "Apply workstation security rules and handle the first alerts (antivirus, endpoint detection).",
+        "Prepare and support meeting rooms and their video-conferencing equipment depending on the ad.",
+        "Track the fleet and inventories; write documentation and share knowledge."
+      ],
+      "profile": [
+        "A two-year to three-year degree in one ad, no diploma required in another.",
+        "At least one year in a similar post for level one; significant level-two support experience for the experienced post.",
+        "Windows, the Microsoft suite and directory; Mac appreciated; Linux a plus depending on the ad.",
+        "Methodical diagnosis, independence on complex cases; good listening and writing skills.",
+        "Written technical English; fluent French."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads consulted, in Beauvais, Toulouse and Bordeaux.",
+        "Salary of €28,000 to €33,000 gross per year for the level-two post (Technicien support informatique N2 expérimenté ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary of €23,000 to €25,000 gross per year for the level-one post (Technicien helpdesk ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary of €26,000 to €32,000 gross per year, remote work one to two days a week (IT Support Specialist ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

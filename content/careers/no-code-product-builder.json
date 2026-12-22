@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "no-code-product-builder",
+  "slug": "product-builder-no-code",
+  "updated": "2026-12-22",
+  "titles": [
+    "Product builder no-code",
+    "Low-code / no-code automation specialist",
+    "Low-code automation engineer",
+    "Développeur no-code",
+    "No-code developer"
+  ],
+  "search": "no-code",
+  "research": false,
+  "related": [
+    "product-owner",
+    "software-engineer",
+    "application-integrator"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Low Code No Code Automation Specialist, iad (réseau immobilier), Welcome to the Jungle (offre clôturée, publiée il y a environ un an)",
+      "url": "https://www.welcometothejungle.com/en/companies/iad/jobs/low-code-no-code-automation-specialist-h-f_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Low-Code Automation Engineer, Welcome to the Jungle (équipe informatique et sécurité), Welcome to the Jungle (offre clôturée, publiée il y a plus de trois ans)",
+      "url": "https://www.welcometothejungle.com/en/companies/wttj/jobs/low-code-automation-engineer-h-f_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre FullStack et NoCode Dev, Beev (mobilité électrique), Welcome to the Jungle (offre clôturée, publiée il y a presque deux ans)",
+      "url": "https://welcometothejungle.com/fr/companies/beev/jobs/fullstack-nocode-dev-h-f_paris",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le product builder no-code construit des automatisations, des outils internes et des prototypes avec des plateformes sans code ou à faible code, pour des équipes métiers. Les trois annonces consultées sont des CDI à Paris, toutes clôturées (de un à plus de trois ans), avec des profils allant d'un à plus de cinq ans d'expérience : le métier est réel mais les annonces lues sont peu nombreuses, à aborder avec de la pratique visible.",
+    "week": [
+      "Recueillir un besoin auprès d'une équipe métier (vente, support, marketing, opérations) et le transformer en automatisation ou en outil.",
+      "Construire et maintenir des automatisations entre les outils de l'entreprise avec Make ou Zapier.",
+      "Tenir à jour la base de données et le CRM (Airtable, HubSpot) et éviter les doublons et les erreurs d'intégration.",
+      "Créer des tableaux de bord et suivre des indicateurs pour les équipes.",
+      "Tester de nouveaux outils, déployer ce qui marche, documenter et former les collègues.",
+      "Surveiller les automatisations pour qu'elles restent fiables, sûres et conformes à la protection des données."
+    ],
+    "skills": [
+      {
+        "text": "Outils d'automatisation sans code ou à faible code : Make, Zapier, Airtable, Glide, Softr, WeWeb selon l'annonce",
+        "phd": false
+      },
+      {
+        "text": "Interfaces de programmation et scripts (Python ou Bash) pour aller au-delà des plateformes",
+        "phd": true
+      },
+      {
+        "text": "SQL et tableaux de calcul pour les données et les indicateurs",
+        "phd": true
+      },
+      {
+        "text": "Traduire un besoin métier en processus automatisé, puis le documenter",
+        "phd": true
+      },
+      {
+        "text": "Sécurité et protection des données dans les automatisations",
+        "phd": false
+      },
+      {
+        "text": "Former et accompagner des collègues non techniques",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Les trois annonces demandent des profils variés : un à trois ans comme développeur junior sur des outils sans code et d'automatisation, plus de deux ans avec un diplôme d'ingénieur ou équivalent en informatique, ou plus de cinq ans dans un poste d'automatisation ou de sans code.",
+      "Le doctorat n'est cité dans aucune annonce : ce qui compte, ce sont des automatisations réelles que vous pouvez montrer.",
+      "Dans deux annonces, le poste est rattaché à l'équipe informatique ou à l'équipe d'ingénierie, ce qui en fait aussi une porte d'entrée vers l'intégration d'applications ou le développement."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire pour ce métier : aucune des annonces consultées n'en affiche et les familles de l'Apec ne le décrivent pas. Les fourchettes publiées par des écoles de formation à ces métiers ne sont pas des sources neutres et ne sont pas reprises ici."
+    },
+    "employers": [
+      "Réseaux immobiliers numériques qui automatisent les outils de leurs équipes commerciales, comme iad, d'après son annonce.",
+      "Plateformes d'emploi dont l'équipe informatique et sécurité automatise des processus, comme Welcome to the Jungle, d'après son annonce.",
+      "Entreprises qui mêlent développement et sans code dans un même poste, comme Beev (mobilité électrique), d'après son annonce."
+    ],
+    "edge": [
+      "Un petit portefeuille d'automatisations réelles (avant et après, temps gagné décrit en mots) plutôt qu'une liste de plateformes.",
+      "Un bagage de programmation (Python, SQL) qui permet de dépasser les limites des plateformes sans code.",
+      "Une capacité à comprendre un besoin métier et à documenter ce que vous construisez : c'est la partie que les annonces mettent en avant."
+    ],
+    "pitfalls": [
+      "Se présenter comme un simple utilisateur de plateformes : les annonces demandent aussi de la sécurité, de la protection des données et de la maintenance dans la durée.",
+      "Compter sur des annonces fréquentes : les trois annonces lues sont toutes clôturées, la plus récente depuis environ un an ; vérifiez qu'une offre est ouverte avant de vous préparer.",
+      "Ne pas préciser votre niveau : l'écart va de un à plus de cinq ans d'expérience selon l'annonce."
+    ],
+    "notForYou": [
+      "Vous préférez construire des systèmes en code de bout en bout plutôt que d'assembler des outils existants.",
+      "Vous voulez un travail de fond sur un seul sujet plutôt que des demandes variées d'équipes métiers."
+    ],
+    "thisWeek": "Automatisez un processus réel de votre quotidien (collecte de données, tri de courriels, mise à jour d'un tableau) avec Make ou Zapier, et rédigez une page qui décrit le besoin, le flux, les limites et le temps gagné.",
+    "jobAd": {
+      "title": "Product builder / spécialiste low-code et no-code",
+      "employer": "Entreprise numérique, équipe informatique ou d'ingénierie",
+      "context": "Le poste crée des automatisations et des outils internes pour les équipes métiers (vente, marketing, support, relation client) avec des plateformes sans code ou à faible code, souvent au sein de l'équipe informatique ou d'ingénierie.",
+      "missions": [
+        "Construire et maintenir des automatisations pour des équipes métiers, selon leurs priorités.",
+        "Améliorer la génération, l'orientation et la conversion de contacts commerciaux (annonce du réseau immobilier).",
+        "Créer des outils internes à faible code pour le CRM et garder propres les intégrations entre HubSpot et Airtable.",
+        "Structurer le paysage des automatisations pour qu'il passe à l'échelle ; en assurer la sécurité et la protection des données.",
+        "Construire des tableaux de bord et suivre les indicateurs ; surveiller les outils pour en améliorer la fiabilité.",
+        "Tester de nouveaux outils, documenter les processus et former les collègues."
+      ],
+      "profile": [
+        "Un à trois ans comme développeur junior sur des outils à faible code et d'automatisation dans une annonce ; plus de cinq ans dans un poste d'automatisation ou de sans code dans une autre ; diplôme d'ingénieur ou équivalent en informatique dans la troisième.",
+        "Make et Zapier ; Airtable, HubSpot, Glide, Softr ou WeWeb selon l'annonce.",
+        "Maîtrise d'au moins un langage de programmation (Python ou Bash) ; SQL apprécié.",
+        "Communication claire et patiente ; anglais professionnel."
+      ],
+      "conditions": [
+        "CDI à Paris dans les trois annonces ; télétravail mentionné dans les trois annonces.",
+        "Salaire non précisé dans les annonces consultées.",
+        "Les trois annonces sont clôturées : elles servent de modèle du poste, pas d'offres ouvertes."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The no-code product builder builds automations, internal tools and prototypes with no-code or low-code platforms, for business teams. The three ads consulted are permanent posts in Paris, all closed (one to more than three years old), with profiles ranging from one to more than five years of experience: the job is real but the ads read are few, to be approached with visible practice.",
+    "week": [
+      "Gather a need from a business team (sales, support, marketing, operations) and turn it into an automation or a tool.",
+      "Build and maintain automations between the company's tools with Make or Zapier.",
+      "Keep the database and CRM (Airtable, HubSpot) up to date and avoid duplicates and integration errors.",
+      "Create dashboards and track indicators for the teams.",
+      "Test new tools, roll out what works, document and train colleagues.",
+      "Monitor automations so they stay reliable, secure and compliant with data protection."
+    ],
+    "skills": [
+      {
+        "text": "No-code or low-code automation tools: Make, Zapier, Airtable, Glide, Softr, WeWeb depending on the ad",
+        "phd": false
+      },
+      {
+        "text": "Programming interfaces and scripts (Python or Bash) to go beyond the platforms",
+        "phd": true
+      },
+      {
+        "text": "SQL and spreadsheets for data and indicators",
+        "phd": true
+      },
+      {
+        "text": "Turning a business need into an automated process, then documenting it",
+        "phd": true
+      },
+      {
+        "text": "Security and data protection in automations",
+        "phd": false
+      },
+      {
+        "text": "Training and supporting non-technical colleagues",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The three ads ask for varied profiles: one to three years as a junior developer on no-code and automation tools, more than two years with an engineering degree or equivalent in computing, or more than five years in an automation or no-code post.",
+      "The doctorate is mentioned in no ad: what counts is real automations you can show.",
+      "In two ads, the post is attached to the IT team or the engineering team, which also makes it a way into application integration or development."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a salary for this job: none of the ads consulted shows one and the Apec families do not describe it. Ranges published by schools that train for these jobs are not neutral sources and are not used here."
+    },
+    "employers": [
+      "Digital real-estate networks that automate their sales teams' tools, such as iad, according to its ad.",
+      "Job platforms whose IT and security team automates processes, such as Welcome to the Jungle, according to its ad.",
+      "Companies that mix development and no-code in a single post, such as Beev (electric mobility), according to its ad."
+    ],
+    "edge": [
+      "A small portfolio of real automations (before and after, time saved described in words) rather than a list of platforms.",
+      "A programming background (Python, SQL) that lets you go beyond the limits of no-code platforms.",
+      "An ability to understand a business need and document what you build: that is the part the ads highlight."
+    ],
+    "pitfalls": [
+      "Presenting yourself as a mere platform user: the ads also ask for security, data protection and long-term maintenance.",
+      "Counting on frequent ads: the three ads read are all closed, the most recent for about a year; check that an offer is open before preparing.",
+      "Not stating your level: the gap runs from one to more than five years of experience depending on the ad."
+    ],
+    "notForYou": [
+      "You prefer to build systems in code end to end rather than assemble existing tools.",
+      "You want deep work on a single subject rather than varied requests from business teams."
+    ],
+    "thisWeek": "Automate a real process from your daily life (data collection, email sorting, updating a sheet) with Make or Zapier, and write a page describing the need, the flow, the limits and the time saved.",
+    "jobAd": {
+      "title": "Product Builder / low-code and no-code specialist",
+      "employer": "Digital company, IT or engineering team",
+      "context": "The post creates automations and internal tools for business teams (sales, marketing, support, customer relations) with no-code or low-code platforms, often within the IT or engineering team.",
+      "missions": [
+        "Build and maintain automations for business teams, according to their priorities.",
+        "Improve how sales leads are generated, routed and converted (real estate network ad).",
+        "Create low-code internal tools for the CRM and keep the integrations between HubSpot and Airtable clean.",
+        "Structure the automation landscape so it scales; ensure its security and data protection.",
+        "Build dashboards and track indicators; monitor the tools to improve their reliability.",
+        "Test new tools, document processes and train colleagues."
+      ],
+      "profile": [
+        "One to three years as a junior developer on low-code and automation tools in one ad; more than five years in an automation or no-code post in another; an engineering degree or equivalent in computing in the third.",
+        "Make and Zapier; Airtable, HubSpot, Glide, Softr or WeWeb depending on the ad.",
+        "Command of at least one programming language (Python or Bash); SQL appreciated.",
+        "Clear and patient communication; professional English."
+      ],
+      "conditions": [
+        "Permanent contract in Paris in the three ads; remote work mentioned in all three.",
+        "Salary not stated in the ads consulted.",
+        "The three ads are closed: they serve as a model of the post, not as open offers."
+      ]
+    }
+  }
+}

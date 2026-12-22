@@ -1,0 +1,224 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "acoustics-rd-engineer",
+  "slug": "acousticien-etudes-recherche-developpement",
+  "updated": "2026-12-22",
+  "titles": [
+    "Acousticien en études, recherche et développement",
+    "Ingénieur acousticien",
+    "Ingénieur acoustique industrielle",
+    "Ingénieur acoustique et vibrations",
+    "Acoustics engineer"
+  ],
+  "search": "ingénieur acousticien",
+  "research": true,
+  "related": [
+    "structural-analysis-engineer",
+    "test-trials-engineer",
+    "mechanical-design-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Acoustique Domaine Industriel, BlueDocker à Charmes, relayée par l'agrégateur freehire.me (offre d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/ingenieur-acoustique-domaine-industriel-h-f-bluedocker-o6ub5jw5",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d'études Acoustique Vibrations et Simulation Numérique, Acoem à Limonest, relayée par l'agrégateur freehire.me (ATS Teamtailor)",
+      "url": "https://freehire.me/jobs/ingenieur-d-etudes-acoustique-vibrations-et-simulation-numerique-h-f-acoem-odrqxnwe",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Methods engineer acoustics, L-Acoustics, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/l-acoustics/jobs/methods-engineer-acoustics_saint-michel-sur-orge",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur acousticien en études et développement mesure, modélise et réduit le bruit et les vibrations d'un produit industriel, ou conçoit des méthodes d'essai acoustique. Les offres consultées sont peu nombreuses : un poste de laboratoire d'acoustique chez un fabricant de systèmes de climatisation, un poste de simulation en acoustique et vibrations, et un poste de méthodes d'essais chez un fabricant de systèmes de sonorisation (clôturé). Elles demandent un niveau master (ou bac plus deux ou trois pour le poste de sonorisation) et une première expérience d'essais ou de quatre ans pour le poste de simulation. Aucune offre médicale ou de sciences du vivant n'a été trouvée.",
+    "week": [
+      "Diagnostiquer les performances acoustiques et vibratoires de prototypes (groupes froids, pompes à chaleur, climatiseurs) en laboratoire.",
+      "Mettre au point de nouvelles méthodes d'essai acoustique et évaluer les risques de leur exécution.",
+      "Analyser les résultats et rédiger les rapports d'essai.",
+      "Proposer des modifications de conception ou de fabrication pour atteindre les objectifs de bruit et de vibrations, et accompagner les clients pendant les essais.",
+      "Corréler les mesures avec des simulations par éléments finis."
+    ],
+    "skills": [
+      {
+        "text": "Acoustique, vibrations et dynamique des structures",
+        "phd": true
+      },
+      {
+        "text": "Méthodes de mesure acoustique en chambre d'essai",
+        "phd": true
+      },
+      {
+        "text": "Calcul par éléments finis avec ANSYS, Abaqus, Nastran ou COMSOL",
+        "phd": true
+      },
+      {
+        "text": "Développement de scripts et d'outils de post-traitement",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'essai",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de BlueDocker à Charmes (fabricant de systèmes de climatisation) demande un niveau master (diplôme d'ingénieur ou master deux) en acoustique et au moins deux ans d'acoustique industrielle, alternance comprise, dans une équipe de quatre personnes.",
+      "L'offre d'Acoem à Limonest demande un bac plus cinq ou équivalent en mécanique, vibrations ou dynamique des structures et quatre ans sur un poste similaire, avec le calcul par éléments finis.",
+      "L'offre de L-Acoustics à Saint-Michel-sur-Orge, clôturée, était un poste de méthodes d'essais acoustiques en CDI : diplôme d'au moins bac plus deux ou trois en acoustique, électroacoustique, traitement du signal ou mesures physiques, et une première expérience significative d'essais et de mesures acoustiques."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie énergétique et environnementale » (qui inclut l'acousticien) : médiane de 45 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Le salaire annoncé dans l'offre de BlueDocker est donné plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de systèmes de climatisation, comme BlueDocker à Charmes (PME rattachée à un groupe américain d'après l'offre).",
+      "Acoem à Limonest, qui recrute en acoustique, vibrations et simulation numérique.",
+      "Fabricants de systèmes de sonorisation professionnels, comme L-Acoustics à Saint-Michel-sur-Orge."
+    ],
+    "edge": [
+      "Une thèse en acoustique, en vibrations ou en mécanique des structures, avec de la mesure et de la simulation.",
+      "Une pratique des éléments finis et de la comparaison entre mesures et calculs."
+    ],
+    "pitfalls": [
+      "Chercher un poste de recherche en acoustique : les offres consultées sont industrielles et peu nombreuses.",
+      "Compter sur le médical ou les sciences du vivant : aucune offre d'acoustique de ce secteur n'a été trouvée parmi les offres consultées."
+    ],
+    "notForYou": [
+      "Vous voulez un métier avec de nombreuses offres dans toutes les régions.",
+      "Vous préférez la théorie des ondes à la mesure en chambre d'essai."
+    ],
+    "thisWeek": "Reprenez une mesure acoustique ou vibratoire de votre thèse et écrivez un rapport d'essai d'une page : objectif, méthode, résultat, incertitude, proposition d'amélioration.",
+    "jobAd": {
+      "title": "Ingénieur(e) acoustique, domaine industriel",
+      "employer": "BlueDocker (fabricant de systèmes de climatisation)",
+      "context": "Un fabricant de systèmes de climatisation crée un poste d'ingénieur acoustique rattaché au responsable du laboratoire, dans une équipe de quatre personnes (techniciens de laboratoire et un expert en acoustique), pour des prototypes comme des groupes froids, des pompes à chaleur et des échangeurs.",
+      "missions": [
+        "Diagnostiquer les performances acoustiques et vibratoires des produits.",
+        "Développer et améliorer les méthodes d'essai acoustique et vibratoire.",
+        "Évaluer les risques liés à l'exécution des essais.",
+        "Analyser les résultats et rédiger les rapports d'essai.",
+        "Proposer des modifications de conception ou de fabrication pour atteindre les objectifs de bruit et de vibrations, et accompagner les clients lors des essais."
+      ],
+      "profile": [
+        "Niveau master (diplôme d'ingénieur ou master deux) en acoustique.",
+        "Au moins deux ans d'acoustique industrielle, alternance comprise.",
+        "Anglais suffisant pour échanger.",
+        "Rigueur dans les essais et dans les rapports."
+      ],
+      "conditions": [
+        "CDI à Charmes dans les Vosges, statut cadre, temps plein.",
+        "Salaire annoncé de 40 à 48 k€ selon le profil (offre Ingénieur Acoustique Domaine Industriel, freehire.me, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The acoustics engineer in studies and development measures, models and reduces noise and vibration in an industrial product, or designs acoustic test methods. The ads consulted are few: a laboratory post at an air-conditioning systems maker, a simulation post in acoustics and vibration, and a test methods post at a professional sound systems maker (closed). They ask for a master's level (or two to three years post-baccalaureate for the sound systems post) and either a first test experience or four years for the simulation post. No medical or life-science ad was found.",
+    "week": [
+      "Diagnose the acoustic and vibration performance of prototypes (chillers, heat pumps, air conditioners) in the laboratory.",
+      "Develop new acoustic test methods and assess the risks of running them.",
+      "Analyse results and write test reports.",
+      "Propose design or manufacturing changes to meet noise and vibration targets, and support customers during tests.",
+      "Correlate measurements with finite element simulations."
+    ],
+    "skills": [
+      {
+        "text": "Acoustics, vibrations and structural dynamics",
+        "phd": true
+      },
+      {
+        "text": "Acoustic measurement methods in a test chamber",
+        "phd": true
+      },
+      {
+        "text": "Finite element calculation with ANSYS, Abaqus, Nastran or COMSOL",
+        "phd": true
+      },
+      {
+        "text": "Developing scripts and post-processing tools",
+        "phd": true
+      },
+      {
+        "text": "Writing test reports",
+        "phd": false
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The BlueDocker ad in Charmes (air-conditioning systems maker) asks for a master's level (engineering degree or master's) in acoustics and at least two years of industrial acoustics, work-study included, in a team of four.",
+      "The Acoem ad in Limonest asks for a five-year post-baccalaureate degree or equivalent in mechanics, vibration or structural dynamics and four years in a similar post, with finite element calculation.",
+      "The L-Acoustics ad in Saint-Michel-sur-Orge, closed, was a permanent acoustic test methods post: a degree of at least two to three years post-baccalaureate in acoustics, electroacoustics, signal processing or physical measurements, and a first significant experience of acoustic testing and measurement."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"energy and environmental engineering\" (which includes the acoustician): median €45k gross per year among private-sector managers; 80% earn between €33k and €62k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. The salary advertised in the BlueDocker ad is given below, in the model job ad."
+    },
+    "employers": [
+      "Air-conditioning systems makers, such as BlueDocker in Charmes (an SME part of a US group according to the ad).",
+      "Acoem in Limonest, which recruits in acoustics, vibration and numerical simulation.",
+      "Professional sound systems makers, such as L-Acoustics in Saint-Michel-sur-Orge."
+    ],
+    "edge": [
+      "A thesis in acoustics, vibrations or structural mechanics, with measurement and simulation.",
+      "A practice of finite elements and of comparing measurements with calculations."
+    ],
+    "pitfalls": [
+      "Looking for a research post in acoustics: the ads consulted are industrial and few.",
+      "Counting on medical or life sciences: no acoustics ad from that sector was found among the ads consulted."
+    ],
+    "notForYou": [
+      "You want a job with many ads in every region.",
+      "You prefer wave theory to measurement in a test chamber."
+    ],
+    "thisWeek": "Take an acoustic or vibration measurement from your thesis and write a one-page test report: objective, method, result, uncertainty, improvement proposal.",
+    "jobAd": {
+      "title": "Acoustics engineer, industrial field",
+      "employer": "BlueDocker (air-conditioning systems maker)",
+      "context": "An air-conditioning systems maker creates an acoustics engineer post reporting to the laboratory manager, in a team of four (laboratory technicians and an acoustics expert), for prototypes such as chillers, heat pumps and heat exchangers.",
+      "missions": [
+        "Diagnose the acoustic and vibration performance of the products.",
+        "Develop and improve acoustic and vibration test methods.",
+        "Assess the risks of running the tests.",
+        "Analyse results and write test reports.",
+        "Propose design or manufacturing changes to meet noise and vibration targets, and support customers during tests."
+      ],
+      "profile": [
+        "Master's level (engineering degree or master's) in acoustics.",
+        "At least two years of industrial acoustics, work-study included.",
+        "Enough English to hold a conversation.",
+        "Rigour in tests and reports."
+      ],
+      "conditions": [
+        "Permanent contract in Charmes (Vosges), managerial (cadre) status, full time.",
+        "Salary advertised at €40k to €48k depending on profile (Ingénieur Acoustique Domaine Industriel ad, freehire.me, consulted December 2026)."
+      ]
+    }
+  }
+}

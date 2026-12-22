@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "semiconductor-integration-engineer",
+  "slug": "ingenieur-filiere-semiconducteurs",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur filière",
+    "Ingénieur intégration procédés",
+    "Ingénieur rendement semi-conducteurs",
+    "Ingénieur intégration nanoélectronique",
+    "Semiconductor integration engineer"
+  ],
+  "search": "ingénieur filière semi-conducteurs",
+  "research": true,
+  "related": [
+    "semiconductor-process-engineer",
+    "device-characterization-engineer",
+    "ic-design-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Offre Ingénieur filière, Lynred (Veurey-Voroize), relayée par l'agrégateur freehire.me",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/ingenieur-filiere-h-f-lynred-bzlw6bq7"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur filière, Lynred (Veurey-Voroize), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-filiere-h-f-lynred-bzlw6bq7",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur rendement, Soitec (Bernin), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-rendement-h-f-soitec-fr-gny6hkgx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre CDD Ingénieur process intégration nanoélectronique capteurs d'images, STMicroelectronics à Crolles, relayée par l'agrégateur freehire.me (offre clôturée)",
+      "url": "https://freehire.me/jobs/cdd-ingenieur-process-integration-nanoelectronique-capteurs-d-images-f-h-stmicroelectronics-fwcucudl",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur intégration procédés III-V, layout et caractérisation, ABGi pour un client de Grenoble, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-integration-procedes-iii-v-layout-et-caracterisation-f-h-abgi-rrmubozb",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur filière ou intégration suit l'ensemble des étapes de fabrication d'un composant : il surveille le rendement, traque les dérives de fiabilité et coordonne les corrections entre les modules de procédé. Les offres consultées demandent un niveau master ou ingénieur en matériaux ou en semi-conducteurs, de deux à cinq ans d'expérience chez Lynred, une expérience significative en production chez Soitec, ou cinq ans (ou un doctorat suivi de deux ans) pour un poste d'intégration de procédés photoniques III-V.",
+    "week": [
+      "Analyser le rendement et la capabilité de la production et repérer l'étape de fabrication responsable d'une perte.",
+      "Suivre les dérives de rendement et de fiabilité et piloter les actions correctives et préventives avec les modules de procédé.",
+      "Animer une résolution de problème avec une méthode structurée (DMAIC).",
+      "Analyser comment chaque étape de fabrication modifie les caractéristiques électriques, optiques ou la qualité d'image du produit.",
+      "Participer à l'industrialisation d'un nouveau produit et rendre compte à la production et aux clients."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension des procédés de fabrication d'un composant, de bout en bout",
+        "phd": true
+      },
+      {
+        "text": "Analyse statistique de rendement, JMP (scripts) et méthode Six Sigma",
+        "phd": true
+      },
+      {
+        "text": "Caractérisation électrique et optique et analyse de fiabilité",
+        "phd": true
+      },
+      {
+        "text": "Méthodes de résolution de problème : DMAIC",
+        "phd": false
+      },
+      {
+        "text": "Disposition de masques (layout) selon les règles d'un fondeur, pour les postes photoniques III-V",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Lynred à Veurey-Voroize (CDI, salle blanche) demande un niveau master ou ingénieur et de deux à cinq ans d'expérience, avec l'analyse statistique de données et les méthodes d'amélioration (DMAIC) ; JMP et les technologies semi-conducteurs sont un plus.",
+      "L'offre de Soitec à Bernin pour un ingénieur rendement demande un niveau master en science des matériaux ou en semi-conducteurs et une expérience significative en environnement de production, idéalement en microélectronique ; Six Sigma et JMP sont un plus.",
+      "L'offre de STMicroelectronics à Crolles, en CDD et aujourd'hui clôturée, cherchait un ingénieur matériaux ou un ingénieur physique ou électronique spécialisé en microélectronique, avec des notions d'optique, pour l'intégration de capteurs d'images.",
+      "L'offre d'ABGi pour un client de Grenoble, en intégration de procédés III-V pour la photonique, demande un master ou un doctorat en science des matériaux ou en physique des semi-conducteurs, avec au moins cinq ans d'intégration de procédés, ou un doctorat suivi de deux ans, et un anglais courant."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les offres de Lynred, de Soitec et de STMicroelectronics n'affichent pas de salaire ; la fourchette annoncée par l'offre d'ABGi est donnée plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Lynred à Veurey-Voroize, pour la filière de production de détecteurs.",
+      "Soitec à Bernin.",
+      "STMicroelectronics à Crolles, et sociétés d'ingénierie comme ABGi qui placent des ingénieurs chez un client de Grenoble."
+    ],
+    "edge": [
+      "Une thèse sur un composant ou un matériau où vous avez suivi la chaîne de fabrication, de la croissance à la mesure : l'offre d'ABGi accepte un doctorat suivi de deux ans d'intégration à la place de cinq ans.",
+      "L'habitude des statistiques et de l'analyse de défaillance."
+    ],
+    "pitfalls": [
+      "Prendre ce poste pour de la recherche : l'offre de Lynred parle de rendement, de coûts standard, de crises de fiabilité et de produits douteux en stock.",
+      "Ne pas savoir expliquer un résultat statistique à des ingénieurs de procédé."
+    ],
+    "notForYou": [
+      "Vous voulez travailler sur un seul procédé en profondeur.",
+      "Vous voulez éviter la coordination entre plusieurs équipes."
+    ],
+    "thisWeek": "Reprenez un jeu de données de votre thèse et refaites l'analyse avec JMP (version d'essai) ou un outil équivalent, en cherchant les écarts de dispersion, puis écrivez un rapport d'analyse de cause d'une page sur une dérive que vous avez rencontrée.",
+    "jobAd": {
+      "title": "Ingénieur(e) filière",
+      "employer": "Fabricant de détecteurs ou de composants, ou société d'ingénierie pour un client",
+      "context": "Un fabricant de composants en salle blanche recrute un ingénieur filière pour suivre le rendement et la fiabilité et coordonner les actions entre les modules de procédé.",
+      "missions": [
+        "Piloter le rendement et la capabilité de la production et diriger les actions correctives lors d'une dérive.",
+        "Suivre la performance de la ligne et les coûts standard.",
+        "Détecter les crises de rendement ou de fiabilité et mener les actions correctives et préventives.",
+        "Mener des projets d'amélioration des procédés avec les autres services.",
+        "Participer aux jalons d'industrialisation des nouveaux produits et valider le passage en production."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master en matériaux, en physique ou en semi-conducteurs ; master ou doctorat pour l'offre d'ABGi.",
+        "De deux à cinq ans d'expérience chez Lynred ; expérience significative en production chez Soitec ; au moins cinq ans, ou doctorat et deux ans, pour l'intégration III-V d'ABGi.",
+        "Analyse statistique, méthodes DMAIC ; JMP et Six Sigma souhaités.",
+        "Salle blanche ; anglais courant pour l'offre d'ABGi."
+      ],
+      "conditions": [
+        "CDI en forfait jours chez Lynred ; CDI à Grenoble pour l'offre d'ABGi.",
+        "Salaire non affiché dans les offres de Lynred, de Soitec et de STMicroelectronics.",
+        "Salaire annoncé de 50 à 70 k€ selon le profil, sans devise précisée dans l'annonce (offre Ingénieur intégration procédés III-V, ABGi, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The process integration or line engineer follows all the manufacturing steps of a component: they watch yield, hunt reliability drifts and coordinate corrections between process modules. The ads consulted ask for a master's or engineering level in materials or semiconductors, two to five years of experience at Lynred, significant production experience at Soitec, or five years (or a PhD followed by two years) for a III-V photonic process integration post.",
+    "week": [
+      "Analyse the yield and capability of production and spot the manufacturing step responsible for a loss.",
+      "Follow yield and reliability drifts and lead corrective and preventive actions with the process modules.",
+      "Lead a problem solving with a structured method (DMAIC).",
+      "Analyse how each manufacturing step changes the electrical or optical characteristics or the image quality of the product.",
+      "Take part in the industrialisation of a new product and report to production and to customers."
+    ],
+    "skills": [
+      {
+        "text": "Understanding a component's manufacturing processes end to end",
+        "phd": true
+      },
+      {
+        "text": "Statistical yield analysis, JMP (scripting) and Six Sigma method",
+        "phd": true
+      },
+      {
+        "text": "Electrical and optical characterisation and reliability analysis",
+        "phd": true
+      },
+      {
+        "text": "Problem solving methods: DMAIC",
+        "phd": false
+      },
+      {
+        "text": "Mask layout following a foundry's rules, for III-V photonic posts",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Lynred ad in Veurey-Voroize (permanent contract, cleanroom) asks for a master's or engineering level and two to five years of experience, with statistical data analysis and improvement methods (DMAIC); JMP and semiconductor technologies are a plus.",
+      "The Soitec ad in Bernin for a yield engineer asks for a five-year degree in materials science or semiconductors and significant experience in a production environment, ideally in microelectronics; Six Sigma and JMP are a plus.",
+      "The STMicroelectronics ad in Crolles, a fixed-term contract now closed, sought a materials engineer or a physics or electronics engineer specialised in microelectronics, with some optics, for image sensor integration.",
+      "The ABGi ad for a Grenoble client, in III-V process integration for photonics, asks for a master's or a PhD in materials science or semiconductor physics, with at least five years of process integration, or a PhD followed by two years, and fluent English."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The Lynred, Soitec and STMicroelectronics ads show no salary; the range advertised by the ABGi ad is given below, in the model job ad."
+    },
+    "employers": [
+      "Lynred in Veurey-Voroize, for the detector production line.",
+      "Soitec in Bernin.",
+      "STMicroelectronics in Crolles, and engineering firms such as ABGi that place engineers with a Grenoble client."
+    ],
+    "edge": [
+      "A thesis on a component or a material where you followed the manufacturing chain, from growth to measurement: the ABGi ad accepts a PhD followed by two years of integration in place of five years.",
+      "The habit of statistics and failure analysis."
+    ],
+    "pitfalls": [
+      "Taking this post for research: the Lynred ad speaks of yield, standard costs, reliability crises and doubtful products in stock.",
+      "Not knowing how to explain a statistical result to process engineers."
+    ],
+    "notForYou": [
+      "You want to work in depth on a single process.",
+      "You want to avoid coordination across several teams."
+    ],
+    "thisWeek": "Take a dataset from your thesis and redo the analysis with JMP (trial version) or an equivalent tool, looking for dispersion gaps, then write a one-page root cause report on a drift you encountered.",
+    "jobAd": {
+      "title": "Process integration engineer",
+      "employer": "Detector or component maker, or engineering firm for a client",
+      "context": "A cleanroom component maker recruits a line engineer to follow yield and reliability and coordinate actions between process modules.",
+      "missions": [
+        "Own the yield and capability of production and lead corrective actions when a drift occurs.",
+        "Follow line performance and standard costs.",
+        "Detect yield or reliability crises and run corrective and preventive actions.",
+        "Lead process improvement projects with other departments.",
+        "Take part in new product industrialisation milestones and validate the move to production."
+      ],
+      "profile": [
+        "Engineering degree or master's in materials, physics or semiconductors; master's or PhD for the ABGi ad.",
+        "Two to five years of experience at Lynred; significant production experience at Soitec; at least five years, or PhD and two years, for the ABGi III-V integration.",
+        "Statistical analysis, DMAIC methods; JMP and Six Sigma desired.",
+        "Cleanroom; fluent English for the ABGi ad."
+      ],
+      "conditions": [
+        "Permanent contract on a day-rate basis at Lynred; permanent contract in Grenoble for the ABGi ad.",
+        "Salary not shown in the Lynred, Soitec and STMicroelectronics ads.",
+        "Salary advertised at €50k to €70k depending on profile, with no currency stated in the ad (Ingénieur intégration procédés III-V ad, ABGi, consulted December 2026)."
+      ]
+    }
+  }
+}

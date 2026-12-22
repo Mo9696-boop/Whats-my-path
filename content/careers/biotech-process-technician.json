@@ -1,0 +1,215 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "biotech-process-technician",
+  "slug": "technicien-procedes-biotechnologiques",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien de production fermentation",
+    "Technicien bioprocédés",
+    "Technicien production downstream process",
+    "Technicien de bioproduction",
+    "Biotech process technician"
+  ],
+  "search": "technicien bioprocédés",
+  "research": false,
+  "related": [
+    "bioproduction-technician",
+    "chemical-process-technician",
+    "aseptic-fill-finish-lead"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien de Production Fermentation, Michael Page (groupe industriel international de parfumerie et d'ingrédients, Grasse, CDI, mise à jour le 2 décembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-de-production-fermentation-hf/ref/jn-092026-7107990",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien production downstream process, Randstad (client pharmaceutique, Vitry-sur-Seine, intérim en cinq huit, publiée le 26 novembre 2026)",
+      "url": "https://www.randstad.com/jobs/technicien-production-downstream-process-5x8fh_vitry-sur-seine_47822822/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de production biotechnologique conduit les étapes d'un procédé vivant : préparation et stérilisation des milieux, culture ou fermentation en bioréacteur, puis purification par chromatographie et filtration. Il travaille en environnement contrôlé, en suivant des procédures et des dossiers de lot. Les offres lues demandent un niveau technicien et, pour la purification pharmaceutique, déjà environ trois ans de pratique.",
+    "week": [
+      "Préparer, contrôler et stériliser les milieux, les cuves, les lignes et les équipements.",
+      "Conduire et surveiller les fermentations ou, en aval, les purifications par chromatographie et par filtration tangentielle.",
+      "Prélever des échantillons et contrôler le procédé, ainsi que les utilités comme l'eau, l'air et les surfaces.",
+      "Renseigner les dossiers de lot et la traçabilité, et analyser les résultats avec le laboratoire.",
+      "Faire la maintenance de premier niveau (remplacement de cartouches et de filtres, étalonnage de sondes) et participer à la qualification des équipements."
+    ],
+    "skills": [
+      {
+        "text": "Notions de biotechnologies et de procédés de fermentation",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de résultats d'analyse avec le laboratoire",
+        "phd": true
+      },
+      {
+        "text": "Rigueur et esprit d'analyse sur un procédé vivant",
+        "phd": true
+      },
+      {
+        "text": "Conduite de bioréacteurs, de purification par chromatographie et de filtration tangentielle",
+        "phd": false
+      },
+      {
+        "text": "Bonnes pratiques de fabrication et conditions aseptiques, maîtrise du risque de contamination",
+        "phd": false
+      },
+      {
+        "text": "Tenue de dossiers de lot et traçabilité",
+        "phd": false
+      },
+      {
+        "text": "Travail en équipes alternées, avec nuits ou week-ends possibles selon le site",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Grasse demande un niveau bac plus deux ou trois en biotechnologie, génie biologique, bio-industries ou génie des procédés, avec une expérience en environnement industriel idéale mais non exigée.",
+      "L'offre pharmaceutique de Vitry-sur-Seine vise un niveau bac plus deux en biotechnologie, biologie ou biochimie et environ trois ans d'expérience dans un poste similaire, de préférence en laboratoire pharmaceutique : c'est un palier au-dessus de l'entrée.",
+      "Les deux offres passent par des intermédiaires de recrutement, l'une par un cabinet, l'autre par une agence d'intérim pour un client ; l'intérim est une porte d'entrée possible, à vérifier annonce par annonce."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste : les études de l'Apec ne portent que sur les cadres. Les deux offres lues affichent un salaire mensuel ou annuel, cité dans la fiche de poste type, avec des écarts liés au contrat et au niveau d'expérience."
+    },
+    "employers": [
+      "Groupes industriels internationaux de parfumerie, d'arômes et d'ingrédients de spécialité, qui ont une activité de biotechnologie industrielle.",
+      "Site pharmaceutique de produits biotechnologiques : l'offre de Vitry-sur-Seine, diffusée par Randstad pour Sanofi Winthrop Industries, vise l'atelier Biolaunch, côté purification."
+    ],
+    "edge": [
+      "Une pratique de la culture cellulaire ou microbienne, de la fermentation ou de la chromatographie, même acquise en laboratoire.",
+      "Connaître les bonnes pratiques de fabrication et la technique aseptique, que les offres citent toutes deux.",
+      "Accepter un rythme posté, y compris le cinq huit de l'offre de Vitry-sur-Seine."
+    ],
+    "pitfalls": [
+      "Confondre ce poste avec un poste de recherche : vous exécutez un procédé validé et vous le documentez.",
+      "Viser l'offre de purification pharmaceutique sans pratique en production : elle demande environ trois ans de poste similaire."
+    ],
+    "notForYou": [
+      "Vous voulez mettre au point le procédé plutôt que le conduire à l'identique, lot après lot.",
+      "Vous ne supportez pas les horaires postés, y compris de nuit ou le week-end."
+    ],
+    "thisWeek": "Lisez les deux offres, notez les opérations que vous savez déjà faire (culture, chromatographie, filtration) et celles que vous n'avez jamais pratiquées en conditions de bonnes pratiques de fabrication.",
+    "jobAd": {
+      "title": "Technicien(ne) de production en biotechnologie (fermentation ou purification)",
+      "employer": "Site industriel de biotechnologie ou de production pharmaceutique",
+      "context": "Un site de biotechnologie industrielle ou de production pharmaceutique recrute un technicien pour conduire une étape de son procédé, en environnement maîtrisé et en équipes alternées.",
+      "missions": [
+        "Préparer, contrôler et stériliser les milieux, les cuves, les lignes et les équipements.",
+        "Conduire et surveiller les procédés de fermentation et de conversion, ou les purifications par chromatographie et filtration tangentielle jusqu'à la formulation et au remplissage.",
+        "Prélever des échantillons, réaliser les mesures et les contrôles qualité, et surveiller les utilités (eau, air, surfaces).",
+        "Remplir les dossiers de lot, assurer la traçabilité et suivre les matières premières.",
+        "Faire la maintenance de premier niveau et participer à la qualification des équipements.",
+        "Contribuer à maîtriser les risques de contamination et travailler avec la qualité, le laboratoire, la production et la maintenance."
+      ],
+      "profile": [
+        "Un niveau bac plus deux ou trois en biotechnologie, génie biologique, bio-industries ou génie des procédés, ou en biologie et biochimie pour la purification.",
+        "Une expérience en environnement industriel, de biotechnologie ou de fermentation, idéale à Grasse ; environ trois ans dans un poste similaire pour l'offre pharmaceutique.",
+        "Connaissance des bonnes pratiques de fabrication et du travail en conditions aseptiques.",
+        "Rigueur, organisation, autonomie et esprit d'équipe."
+      ],
+      "conditions": [
+        "CDI à Grasse, avec travail possible de nuit, le week-end et les jours fériés ; mission d'intérim en cinq huit à Vitry-sur-Seine.",
+        "Salaire annoncé de 2 500 à 2 900 € par mois à Grasse, soit 30 000 à 34 800 € par an (offre Technicien de Production Fermentation, Michael Page, consultée en décembre 2026).",
+        "À Vitry-sur-Seine, salaire annoncé à partir de 2 683 € par mois (offre Technicien production downstream process, Randstad, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The biotech production technician runs the steps of a living process: preparing and sterilising media, culture or fermentation in a bioreactor, then purification by chromatography and filtration. They work in a controlled environment, following procedures and batch records. The ads read ask for a technician level and, for pharmaceutical purification, already about three years of practice.",
+    "week": [
+      "Prepare, check and sterilise media, vessels, lines and equipment.",
+      "Run and monitor fermentations or, downstream, purifications by chromatography and tangential flow filtration.",
+      "Take samples and check the process, as well as utilities such as water, air and surfaces.",
+      "Fill in batch records and traceability, and analyse results with the laboratory.",
+      "Carry out first-level maintenance (replacing cartridges and filters, calibrating probes) and take part in equipment qualification."
+    ],
+    "skills": [
+      {
+        "text": "Basics of biotechnology and fermentation processes",
+        "phd": true
+      },
+      {
+        "text": "Interpreting analysis results with the laboratory",
+        "phd": true
+      },
+      {
+        "text": "Rigour and analytical mind on a living process",
+        "phd": true
+      },
+      {
+        "text": "Running bioreactors, chromatography purification and tangential flow filtration",
+        "phd": false
+      },
+      {
+        "text": "Good manufacturing practice and aseptic conditions, control of contamination risk",
+        "phd": false
+      },
+      {
+        "text": "Keeping batch records and traceability",
+        "phd": false
+      },
+      {
+        "text": "Working alternating shifts, with nights or weekends possible depending on the site",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Grasse ad asks for two to three years of higher education in biotechnology, biological engineering, bio-industries or process engineering, with industrial experience ideal but not required.",
+      "The Vitry-sur-Seine pharmaceutical ad targets two years of higher education in biotechnology, biology or biochemistry and about three years in a similar post, preferably in a pharmaceutical laboratory: this is a step above entry level.",
+      "Both ads go through recruitment intermediaries, one through a recruitment firm, the other through a temporary employment agency for a client; temporary work is a possible way in, to be checked ad by ad."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post: Apec studies cover managers only. The two ads read show a monthly or annual salary, quoted in the typical job ad, with gaps linked to the contract and the level of experience."
+    },
+    "employers": [
+      "International industrial groups in perfumery, flavours and specialty ingredients, which have an industrial biotechnology activity.",
+      "Pharmaceutical biotech site: the Vitry-sur-Seine ad, published by Randstad for Sanofi Winthrop Industries, targets the Biolaunch workshop, on the purification side."
+    ],
+    "edge": [
+      "Practice in cell or microbial culture, fermentation or chromatography, even gained in a laboratory.",
+      "Knowing good manufacturing practice and aseptic technique, which both ads cite.",
+      "Accepting a shift pattern, including the five-shift one of the Vitry-sur-Seine ad."
+    ],
+    "pitfalls": [
+      "Confusing this post with a research post: you run a validated process and document it.",
+      "Aiming at the pharmaceutical purification ad without production practice: it asks for about three years in a similar post."
+    ],
+    "notForYou": [
+      "You want to develop the process rather than run it identically, batch after batch.",
+      "You cannot stand shift hours, including nights or weekends."
+    ],
+    "thisWeek": "Read the two ads, note the operations you already know how to do (culture, chromatography, filtration) and those you have never practised under good manufacturing practice.",
+    "jobAd": {
+      "title": "Biotech production technician (fermentation or purification)",
+      "employer": "Industrial biotech site or pharmaceutical production site",
+      "context": "An industrial biotech or pharmaceutical production site recruits a technician to run one step of its process, in a controlled environment and in alternating shifts.",
+      "missions": [
+        "Prepare, check and sterilise media, vessels, lines and equipment.",
+        "Run and monitor fermentation and conversion processes, or purifications by chromatography and tangential flow filtration up to formulation and filling.",
+        "Take samples, carry out measurements and quality checks, and monitor utilities (water, air, surfaces).",
+        "Fill in batch records, ensure traceability and track raw materials.",
+        "Carry out first-level maintenance and take part in equipment qualification.",
+        "Help control contamination risks and work with quality, the laboratory, production and maintenance."
+      ],
+      "profile": [
+        "Two to three years of higher education in biotechnology, biological engineering, bio-industries or process engineering, or in biology and biochemistry for purification.",
+        "Experience in an industrial, biotech or fermentation environment, ideal at Grasse; about three years in a similar post for the pharmaceutical ad.",
+        "Knowledge of good manufacturing practice and of working under aseptic conditions.",
+        "Rigour, organisation, autonomy and team spirit."
+      ],
+      "conditions": [
+        "Permanent contract at Grasse, with night, weekend and public holiday work possible; temporary assignment in five-shift work at Vitry-sur-Seine.",
+        "Salary advertised at €2,500 to €2,900 per month at Grasse, that is €30,000 to €34,800 per year (Technicien de Production Fermentation ad, Michael Page, consulted December 2026).",
+        "At Vitry-sur-Seine, salary advertised from €2,683 per month (Technicien production downstream process ad, Randstad, consulted December 2026)."
+      ]
+    }
+  }
+}

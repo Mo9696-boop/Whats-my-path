@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "software-engineer",
+  "slug": "ingenieur-logiciel",
+  "updated": "2026-12-22",
+  "titles": [
+    "Software Engineer",
+    "Senior Software Engineer",
+    "Ingénieur logiciel",
+    "Ingénieur software",
+    "Ingénieur en études et développement"
+  ],
+  "search": "software engineer",
+  "research": false,
+  "related": [
+    "devops-engineer",
+    "data-engineer",
+    "machine-learning-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "CIDJ, fiche métier Développeur / Développeuse informatique",
+      "year": 2025,
+      "url": "https://www.cidj.com/s-orienter/metiers/developpeur-developpeuse-informatique"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Senior Software Engineer Scientific Engine Python, assureur paramétrique (Descartes Underwriting), Welcome to the Jungle (offre clôturée, publiée il y a sept mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/descartesunderwriting/jobs/senior-software-engineer-scientific-engine-python_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Software Engineer, éditeur de solutions de gestion et d'optimisation des stocks (Wiremind), Welcome to the Jungle (offre clôturée, publiée il y a onze mois)",
+      "url": "https://www.welcometothejungle.com/en/companies/wiremind/jobs/software-engineer-m-f-cdi-paris_paris_WIREM_40NJ8Gp",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur logiciel conçoit, code, teste et fait évoluer des applications en équipe, avec des revues de code et des mises en production régulières. Les annonces consultées demandent un diplôme de niveau bac plus cinq et, selon le poste, une première expérience ou trois ans de pratique ; l'une d'elles vise explicitement des masters en mathématiques, physique ou sciences de la Terre.",
+    "week": [
+      "Développer de nouvelles fonctionnalités en Python ou en TypeScript pour les utilisateurs du produit, avec l'appui d'un développeur senior.",
+      "Faire relire son code et respecter les standards de l'équipe, tests automatiques compris.",
+      "Assurer la maintenance et la supervision de l'application, et réduire la dette technique.",
+      "Participer aux discussions d'architecture et de feuille de route avec l'équipe produit.",
+      "Brancher des API internes et externes, construire des chaînes de traitement de données et suivre le déploiement par intégration continue."
+    ],
+    "skills": [
+      {
+        "text": "Python, et selon le poste TypeScript avec un framework web (Flask, FastAPI, Angular)",
+        "phd": true
+      },
+      {
+        "text": "Tests automatiques, intégration continue et revue de code",
+        "phd": false
+      },
+      {
+        "text": "Git, GitLab et conteneurs (Docker, Kubernetes)",
+        "phd": false
+      },
+      {
+        "text": "Bases de données relationnelles (PostgreSQL) et SQL",
+        "phd": false
+      },
+      {
+        "text": "Architecture logicielle : API, microservices, optimisation des performances",
+        "phd": false
+      },
+      {
+        "text": "Modélisation scientifique et algorithmes, utiles pour un moteur de calcul métier",
+        "phd": true
+      },
+      {
+        "text": "Expliquer ses choix techniques à une équipe produit, en français et en anglais",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Le CIDJ situe l'accès au métier de développeur entre bac plus deux et bac plus cinq, et note que les masters et les diplômes d'ingénieur sont de plus en plus attendus.",
+      "Les deux annonces consultées demandent un diplôme d'ingénieur ou un master (en informatique, mathématiques, physique ou sciences de la Terre pour l'une) : une première expérience du développement pour l'une, trois ans comme ingénieur logiciel ou data scientist, avec du mentorat, pour l'annonce senior.",
+      "Après une thèse riche en code scientifique : visez les postes de moteur de calcul ou de modélisation chez les éditeurs et les assureurs technologiques, ou une thèse CIFRE chez un éditeur comme passerelle."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Développeur débutant : environ 2 100 € brut par mois en début de carrière, selon la fiche métier du CIDJ (publiée en 2025).",
+          "source": 1
+        },
+        {
+          "text": "Famille «  développement informatique » (architecte développement, développeur, ingénieur en études et développement informatiques) chez les cadres du privé : médiane de 50 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 74 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche ; le chiffre du CIDJ concerne un début de carrière tous niveaux de diplôme confondus, de bac plus deux à bac plus cinq. Les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Wiremind, éditeur de solutions de gestion et d'optimisation des stocks, d'après son annonce.",
+      "Assureurs technologiques, comme Descartes Underwriting (assurance paramétrique) pour un moteur scientifique en Python, d'après son annonce.",
+      "Banques et grandes entreprises utilisatrices, sociétés de services informatiques et d'ingénierie, selon le CIDJ."
+    ],
+    "edge": [
+      "Un dépôt public de code lisible, testé et documenté, avec une intégration continue qui tourne.",
+      "Une expérience de modélisation scientifique : une des annonces cherche quelqu'un pour tenir un moteur de calcul métier.",
+      "Savoir expliquer un choix technique à l'équipe produit et le défendre en revue d'architecture."
+    ],
+    "pitfalls": [
+      "Arriver avec du code de thèse sans tests ni intégration continue, alors que les annonces citent le développement piloté par les tests et l'intégration continue.",
+      "Viser d'emblée un poste senior : l'annonce senior demande trois ans de pratique et du mentorat ; commencez par un poste qui accepte une première expérience.",
+      "Oublier l'exploitation : les postes incluent la supervision, la maintenance et parfois l'infrastructure."
+    ],
+    "notForYou": [
+      "Vous préférez creuser une seule question pendant des années plutôt que livrer des fonctionnalités par itérations.",
+      "La maintenance, la dette technique et la supervision d'une application en production vous rebutent."
+    ],
+    "thisWeek": "Prenez un script de votre thèse, ajoutez des tests automatiques et une intégration continue sur GitHub ou GitLab, puis publiez le dépôt avec un README qui explique l'usage.",
+    "jobAd": {
+      "title": "Ingénieur logiciel Python",
+      "employer": "Éditeur de solutions logicielles ou assureur technologique",
+      "context": "Une équipe produit développe une application (solution de gestion de stocks pour un éditeur, ou moteur de modélisation du risque pour un assureur) et recrute un ingénieur pour la faire évoluer, au sein d'une équipe de développeurs.",
+      "missions": [
+        "Développer de nouvelles fonctionnalités pour les utilisateurs, avec un accent sur la qualité du code et l'appui d'un développeur senior.",
+        "Tenir un moteur de calcul scientifique en Python pour un cas d'usage métier, et construire modèles de risque, chaînes de données et visualisations.",
+        "Brancher des API internes et externes.",
+        "Assurer la maintenance, la supervision et la gestion de l'infrastructure, et réduire la dette technique.",
+        "Accompagner la conteneurisation et l'outillage d'intégration continue.",
+        "Proposer ou discuter des choix d'architecture avec l'équipe produit ; pour le poste senior, encadrer un ou deux ingénieurs."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou un master en informatique, mathématiques, physique ou sciences de la Terre.",
+        "Une première expérience du développement logiciel pour un poste, trois ans ou plus comme ingénieur logiciel ou data scientist pour le poste senior.",
+        "Python, ainsi que TypeScript, PostgreSQL, Docker, Kubernetes et GitLab selon l'annonce.",
+        "Pratique des tests automatiques, de l'intégration continue et des microservices.",
+        "Anglais courant ; français courant pour le poste senior."
+      ],
+      "conditions": [
+        "CDI à Paris.",
+        "Organisation hybride avec deux jours de télétravail par semaine dans l'une des annonces, jours de télétravail ponctuels dans l'autre.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A software engineer designs, codes, tests and evolves applications as part of a team, with code reviews and regular releases to production. The ads consulted ask for a degree at bac plus five level and, depending on the post, a first experience or three years of practice; one explicitly targets master's graduates in mathematics, physics or earth sciences.",
+    "week": [
+      "Develop new features in Python or TypeScript for the product's users, with the support of a senior developer.",
+      "Have code reviewed and follow the team's standards, automated tests included.",
+      "Maintain and monitor the application, and reduce technical debt.",
+      "Take part in architecture and roadmap discussions with the product team.",
+      "Connect internal and external APIs, build data-processing pipelines and follow deployment through continuous integration."
+    ],
+    "skills": [
+      {
+        "text": "Python, and depending on the post TypeScript with a web framework (Flask, FastAPI, Angular)",
+        "phd": true
+      },
+      {
+        "text": "Automated tests, continuous integration and code review",
+        "phd": false
+      },
+      {
+        "text": "Git, GitLab and containers (Docker, Kubernetes)",
+        "phd": false
+      },
+      {
+        "text": "Relational databases (PostgreSQL) and SQL",
+        "phd": false
+      },
+      {
+        "text": "Software architecture: APIs, microservices, performance optimisation",
+        "phd": false
+      },
+      {
+        "text": "Scientific modelling and algorithms, useful for a business calculation engine",
+        "phd": true
+      },
+      {
+        "text": "Explaining your technical choices to a product team, in French and English",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The CIDJ places entry to the developer profession between bac plus two and bac plus five, and notes that master's and engineering degrees are increasingly expected.",
+      "The two ads consulted ask for an engineering degree or a master's (in computing, mathematics, physics or earth sciences for one): a first experience of development for one, three years as a software engineer or data scientist, with mentoring, for the senior ad.",
+      "After a PhD rich in scientific code: target calculation-engine or modelling posts at software publishers and insurtech companies, or a CIFRE PhD at a publisher as a bridge."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level developer: about €2,100 gross per month at the start of a career, according to the CIDJ job sheet (published 2025).",
+          "source": 1
+        },
+        {
+          "text": "The \"software development\" family (development architect, developer, IT studies and development engineer) among private-sector managers: median €50k gross per year (fixed and variable); 80% earn between €38k and €74k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages combined, and not starting salaries; the CIDJ figure concerns a career start across all diploma levels, from two to five years of study. The ads consulted do not publish a salary."
+    },
+    "employers": [
+      "Wiremind, a publisher of inventory management and optimisation solutions, according to its ad.",
+      "Insurtech companies, such as Descartes Underwriting (parametric insurance) for a scientific engine in Python, according to its ad.",
+      "Banks and large user companies, IT services and engineering firms, according to the CIDJ."
+    ],
+    "edge": [
+      "A public repository of readable, tested, documented code, with continuous integration running.",
+      "Experience in scientific modelling: one of the ads looks for someone to maintain a business calculation engine.",
+      "Being able to explain a technical choice to the product team and defend it in an architecture review."
+    ],
+    "pitfalls": [
+      "Arriving with thesis code that has no tests or continuous integration, when the ads cite test-driven development and continuous integration.",
+      "Aiming straight at a senior post: the senior ad asks for three years of practice and mentoring; start with a post that accepts a first experience.",
+      "Forgetting operations: the posts include monitoring, maintenance and sometimes infrastructure."
+    ],
+    "notForYou": [
+      "You prefer to dig into a single question for years rather than deliver features in iterations.",
+      "Maintenance, technical debt and monitoring an application in production put you off."
+    ],
+    "thisWeek": "Take a script from your thesis, add automated tests and continuous integration on GitHub or GitLab, then publish the repository with a README explaining how to use it.",
+    "jobAd": {
+      "title": "Python software engineer",
+      "employer": "Software solutions publisher or insurtech company",
+      "context": "A product team develops an application (an inventory-management solution for a publisher, or a risk-modelling engine for an insurer) and recruits an engineer to evolve it, within a team of developers.",
+      "missions": [
+        "Develop new features for users, with a focus on code quality and the support of a senior developer.",
+        "Maintain a scientific calculation engine in Python for a business use case, and build risk models, data pipelines and visualisations.",
+        "Connect internal and external APIs.",
+        "Handle maintenance, monitoring and infrastructure management, and reduce technical debt.",
+        "Support containerisation and continuous-integration tooling.",
+        "Propose or discuss architecture choices with the product team; for the senior post, mentor one or two engineers."
+      ],
+      "profile": [
+        "An engineering degree or a master's in computing, mathematics, physics or earth sciences.",
+        "A first experience of software development for one post, three years or more as a software engineer or data scientist for the senior post.",
+        "Python, plus TypeScript, PostgreSQL, Docker, Kubernetes and GitLab depending on the ad.",
+        "Practice of automated testing, continuous integration and microservices.",
+        "Fluent English; fluent French for the senior post."
+      ],
+      "conditions": [
+        "Permanent contract in Paris.",
+        "Hybrid organisation with two remote days a week in one ad, occasional remote days in the other.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

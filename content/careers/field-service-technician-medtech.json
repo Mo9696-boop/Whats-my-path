@@ -1,0 +1,228 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "field-service-technician-medtech",
+  "slug": "technicien-maintenance-itinerant-medtech",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien de maintenance itinérant",
+    "Technicien biomédical itinérant",
+    "Technicien itinérant dispositifs médicaux",
+    "Field service engineer",
+    "Field service technician"
+  ],
+  "search": "technicien biomédical itinérant",
+  "research": false,
+  "related": [
+    "workshop-maintenance-technician-medtech",
+    "application-engineer",
+    "customer-service-manager"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Technicien de maintenance itinérant",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Technicien-de-maintenance-itinerante.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Responsable service après-vente (SAV)",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Responsable-SAV.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien(ne) de Maintenance, Permobil (fauteuils roulants électriques, Créteil), Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/technicien-de-maintenance-fh/ref/jn-022026-6946478",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Itinérant Technique et Applicatif Dispositifs Médicaux, cabinet Antenor pour la filiale d'un fabricant, relayée par l'agrégateur freehire.me (source d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/technicien-itinerant-technique-et-applicatif-dispositifs-medicaux-aura-h-f-antenor-u24wlmfx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Biomédical Itinérant, Bastide Le Confort Médical (Up To Date), relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/technicien-biomedical-itinerant-h-f-recrutement-bastidemedical-fr-a2vp723p",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Field Service Engineer Molecular Division, Abbott, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/field-service-engineer-molecular-division-paris-h-f-abbott-hddpouq5",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien itinérant installe, entretient et répare des dispositifs médicaux ou des instruments de diagnostic chez les clients : laboratoires, établissements de soins, domicile des patients. La fiche Snitem le décrit comme un métier accessible aux débutants, de niveau bac plus deux ou trois ; les offres consultées demandent de deux à cinq ans de maintenance, ou une première expérience. Aucune ne demande un doctorat : le métier repose sur le terrain et le contact client.",
+    "week": [
+      "Réaliser la maintenance préventive et corrective des équipements sous contrat chez les clients.",
+      "Installer, configurer et mettre en service un nouvel appareil, puis signer le rapport d'installation.",
+      "Former les utilisateurs et dépanner par téléphone quand c'est possible.",
+      "Rédiger les comptes rendus d'intervention et suivre les pièces détachées.",
+      "Se déplacer chez le client quand un problème ne peut pas être résolu à distance."
+    ],
+    "skills": [
+      {
+        "text": "Diagnostic de pannes électroniques et mécaniques",
+        "phd": false
+      },
+      {
+        "text": "Maintenance préventive et corrective de dispositifs médicaux",
+        "phd": false
+      },
+      {
+        "text": "Utilisation d'un outil de gestion de maintenance (GMAO)",
+        "phd": false
+      },
+      {
+        "text": "Relation client et pédagogie auprès des soignants",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports d'intervention",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant pour les constructeurs internationaux",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Permobil à Créteil (fauteuils roulants électriques, dépannage à domicile ou en établissement) demande au moins deux ans de maintenance ou de réparation, une formation en électrotechnique, électronique, mécanique ou automatisme, et l'aisance avec une GMAO.",
+      "L'offre d'un cabinet pour la filiale d'un fabricant de dispositifs médicaux à Lyon demande un niveau bac plus deux ou trois ou un diplôme d'ingénieur, avec de deux à cinq ans de maintenance itinérante de matériel hospitalier ou de laboratoire.",
+      "L'offre d'Abbott pour un technicien en diagnostic moléculaire à Paris demande un niveau bac plus deux en biologie ou en électronique, une première expérience de maintenance, un très bon anglais et jusqu'à trois quarts du temps en déplacement.",
+      "L'offre de Bastide Le Confort Médical (Val-de-Marne) souhaite une formation technique en maintenance, électrotechnique, électronique ou biomédical, pour un poste en CDI avec déplacements quotidiens."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Le salaire annoncé dans l'offre de Créteil est donné plus bas, dans la fiche de poste type ; l'offre de Lyon annonce une partie fixe et une partie variable sans chiffre, et celles d'Abbott et de Bastide n'affichent pas de salaire."
+    },
+    "employers": [
+      "Fabricants de matériel médical et de mobilité, comme Permobil à Créteil.",
+      "Fabricants d'instruments de diagnostic, comme Abbott.",
+      "Entreprises de matériel médical à domicile, comme Bastide Le Confort Médical et sa filiale Up To Date dans le Val-de-Marne."
+    ],
+    "edge": [
+      "Une formation en instrumentation ou en électronique, que votre thèse a pu vous donner, aide pour le diagnostic de pannes.",
+      "Un anglais technique solide et la capacité à expliquer clairement à un non-spécialiste."
+    ],
+    "pitfalls": [
+      "Postuler avec un profil de docteur sans expliquer votre choix : pour un poste de niveau bac plus deux ou trois, la candidature paraît décalée.",
+      "Sous-estimer la fatigue des déplacements, que l'offre de Bastide décrit avec des découchés fréquents."
+    ],
+    "notForYou": [
+      "Vous voulez un emploi de recherche ou de conception.",
+      "Vous ne supportez pas les déplacements fréquents."
+    ],
+    "thisWeek": "Lisez les fiches Snitem du technicien de maintenance itinérant et du responsable SAV : la première est accessible aux débutants, la seconde demande cinq ans minimum en SAV. Dites si ce chemin vous convient.",
+    "jobAd": {
+      "title": "Technicien(ne) de maintenance itinérant(e)",
+      "employer": "Fabricant ou distributeur de dispositifs médicaux",
+      "context": "Un fabricant de dispositifs médicaux recrute un technicien itinérant pour assurer l'installation, la maintenance et la formation sur ses équipements chez les clients.",
+      "missions": [
+        "Assurer la maintenance préventive et corrective des équipements sous contrat.",
+        "Installer, mettre en service et configurer les équipements, puis signer les rapports d'installation.",
+        "Former les médecins et les soignants et transmettre les compétences aux services biomédicaux.",
+        "Réaliser des démonstrations et appuyer les réponses aux appels d'offres des hôpitaux.",
+        "Rédiger les comptes rendus d'intervention."
+      ],
+      "profile": [
+        "Formation technique de niveau bac plus deux ou trois en biomédical, électronique ou informatique industrielle, ou diplôme d'ingénieur.",
+        "D'une première expérience à cinq ans de maintenance selon l'offre, idéalement sur du matériel hospitalier ou de laboratoire.",
+        "Rigueur, autonomie, sens du service client.",
+        "Déplacements fréquents, jusqu'à trois quarts du temps dans l'offre d'Abbott."
+      ],
+      "conditions": [
+        "Poste itinérant, avec base à domicile dans l'offre de Lyon ; CDI dans les offres de Créteil et du Val-de-Marne.",
+        "Salaire annoncé de 34 à 37 k€ en en-tête pour le poste de Créteil, l'encadré des avantages indiquant à partir de 32 k€ (offre Technicien(ne) de Maintenance, Michael Page, consultée en décembre 2026).",
+        "Partie fixe plus variable, sans chiffre, dans l'offre de Lyon."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The field technician installs, maintains and repairs medical devices or diagnostic instruments at customers' premises: laboratories, care facilities, patients' homes. The Snitem sheet describes it as a job open to beginners, at a two- or three-year degree level; the ads consulted ask for two to five years of maintenance, or a first experience. None asks for a doctorate: the job rests on fieldwork and customer contact.",
+    "week": [
+      "Carry out preventive and corrective maintenance of contracted equipment at customers' sites.",
+      "Install, configure and commission a new device, then sign the installation report.",
+      "Train users and troubleshoot by phone when possible.",
+      "Write intervention reports and follow spare parts.",
+      "Travel to the customer when a problem cannot be solved remotely."
+    ],
+    "skills": [
+      {
+        "text": "Diagnosing electronic and mechanical faults",
+        "phd": false
+      },
+      {
+        "text": "Preventive and corrective maintenance of medical devices",
+        "phd": false
+      },
+      {
+        "text": "Use of a maintenance management tool (CMMS)",
+        "phd": false
+      },
+      {
+        "text": "Customer relations and teaching healthcare staff",
+        "phd": false
+      },
+      {
+        "text": "Writing intervention reports",
+        "phd": false
+      },
+      {
+        "text": "Fluent English for international manufacturers",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Permobil ad in Créteil (electric wheelchairs, repairs at homes or care facilities) asks for at least two years of maintenance or repair, training in electrotechnics, electronics, mechanics or automation, and ease with a CMMS.",
+      "The ad from a recruitment firm for a medical device manufacturer's subsidiary in Lyon asks for a two- or three-year degree level or an engineering degree, with two to five years of field maintenance of hospital or laboratory equipment.",
+      "The Abbott ad for a molecular diagnostics technician in Paris asks for a two-year degree in biology or electronics, a first maintenance experience, very good English and up to three quarters of the time travelling.",
+      "The Bastide Le Confort Médical ad (Val-de-Marne) prefers technical training in maintenance, electrotechnics, electronics or biomedical work, for a permanent post with daily travel."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salary advertised in the Créteil ad is given below, in the model job ad; the Lyon ad advertises a fixed and a variable part without a figure, and the Abbott and Bastide ads show no salary."
+    },
+    "employers": [
+      "Makers of medical and mobility equipment, such as Permobil in Créteil.",
+      "Makers of diagnostic instruments, such as Abbott.",
+      "Home medical equipment companies, such as Bastide Le Confort Médical and its subsidiary Up To Date in the Val-de-Marne."
+    ],
+    "edge": [
+      "A background in instrumentation or electronics, which your thesis may have given you, helps with fault diagnosis.",
+      "Solid technical English and the ability to explain clearly to a non-specialist."
+    ],
+    "pitfalls": [
+      "Applying with a doctoral profile without explaining your choice: for a two- or three-year degree level post, the application looks out of place.",
+      "Underestimating the fatigue of travel, which the Bastide ad describes with frequent nights away."
+    ],
+    "notForYou": [
+      "You want a research or design job.",
+      "You cannot stand frequent travel."
+    ],
+    "thisWeek": "Read the Snitem sheets for the field maintenance technician and the after-sales manager: the first is open to beginners, the second asks for five years minimum in after-sales service. Decide whether that path suits you.",
+    "jobAd": {
+      "title": "Field service technician",
+      "employer": "Medical device manufacturer or distributor",
+      "context": "A medical device maker recruits a field technician to handle installation, maintenance and training on its equipment at customers' sites.",
+      "missions": [
+        "Carry out preventive and corrective maintenance of contracted equipment.",
+        "Install, commission and configure equipment, then sign the installation reports.",
+        "Train doctors and care staff and transfer skills to biomedical departments.",
+        "Run demonstrations and support responses to hospital tenders.",
+        "Write the intervention reports."
+      ],
+      "profile": [
+        "Two- or three-year post-baccalaureate technical training in biomedical, electronics or industrial IT, or an engineering degree.",
+        "From a first experience to five years of maintenance depending on the ad, ideally on hospital or laboratory equipment.",
+        "Rigour, autonomy, customer service sense.",
+        "Frequent travel, up to three quarters of the time in the Abbott ad."
+      ],
+      "conditions": [
+        "Field post, with a home-based set-up in the Lyon ad; permanent contract in the Créteil and Val-de-Marne ads.",
+        "Salary advertised at €34k to €37k in the header for the Créteil post, the benefits box saying from €32k (Technicien(ne) de Maintenance ad, Michael Page, consulted December 2026).",
+        "Fixed plus variable pay, with no figure, in the Lyon ad."
+      ]
+    }
+  }
+}

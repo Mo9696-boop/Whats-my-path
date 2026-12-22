@@ -1,0 +1,236 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cybersecurity-engineer",
+  "slug": "ingenieur-cybersecurite",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur cybersécurité",
+    "Ingénieur cybersécurité SOC / CSIRT",
+    "Expert en cybersécurité",
+    "Security engineer",
+    "Cybersecurity engineer"
+  ],
+  "search": "ingénieur cybersécurité",
+  "research": false,
+  "related": [
+    "network-cybersecurity-administrator",
+    "devops-engineer",
+    "cloud-it-systems-architect"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Cybersecurity Engineer AI Automation, StrangeBee (éditeur de logiciels de cybersécurité), Welcome to the Jungle (offre clôturée, publiée il y a neuf mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/strangebee/jobs/security-ai-engineer-h-f_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Software Engineer CSIRT, Scaleway, Welcome to the Jungle (offre clôturée, publiée il y a environ un an)",
+      "url": "https://www.welcometothejungle.com/fr/companies/scaleway/jobs/security-engineer_paris_SCALE_qo3YdjV",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Cybersécurité SOC / CSIRT, CAPFI (ESN), Greenhouse",
+      "url": "https://job-boards.eu.greenhouse.io/capfigroupe/jobs/4142360101",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur cybersécurité protège les systèmes et les données d'une organisation : il surveille les alertes, enquête sur les incidents, suit les vulnérabilités et améliore les règles de détection. Les annonces consultées se concentrent sur la détection et la réponse aux incidents (SOC, CSIRT), avec du Python pour automatiser.",
+    "week": [
+      "Surveiller et trier les alertes de sécurité remontées par les outils de détection, puis enquêter sur les comportements suspects.",
+      "Analyser des journaux d'événements et des flux réseau pour confirmer ou écarter une compromission.",
+      "Suivre les vulnérabilités jusqu'à leur correction avec les équipes qui gèrent les systèmes.",
+      "Améliorer les scénarios de détection et les règles de corrélation du SIEM.",
+      "Automatiser des tâches répétitives en Python ou en Go, par exemple le tri d'incidents ou l'enrichissement d'indicateurs.",
+      "Assurer une veille sur les nouvelles menaces et les indicateurs de compromission."
+    ],
+    "skills": [
+      {
+        "text": "Outils de détection : SIEM, EDR, SOAR, analyse de journaux et de flux réseau",
+        "phd": false
+      },
+      {
+        "text": "Réponse à incident : investigation, gestion de crise, rédaction de rapports",
+        "phd": false
+      },
+      {
+        "text": "Python en production, parfois Go, pour automatiser et construire des outils internes",
+        "phd": true
+      },
+      {
+        "text": "Fondamentaux de la sécurité réseau et environnements Unix et Linux",
+        "phd": false
+      },
+      {
+        "text": "Veille sur les menaces (renseignement sur les menaces, indicateurs de compromission)",
+        "phd": true
+      },
+      {
+        "text": "Raisonnement rigoureux sur des hypothèses et des preuves, et rédaction claire des conclusions",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "L'annonce de l'ESN CAPFI demande un bac plus cinq en informatique ou en cybersécurité, ne chiffre pas l'expérience et ne cite aucune certification : c'est la porte d'entrée la plus accessible parmi les annonces lues.",
+      "Les deux autres annonces consultées demandent plusieurs années d'expérience opérationnelle en sécurité (SOC, réponse à incident, outils SIEM, EDR et SOAR) : visez d'abord un poste de supervision ou de tri d'alertes avant le poste d'ingénieur confirmé.",
+      "Une annonce cite des certifications de sécurité comme un plus (CISSP, GCIA, GCIH, GCFA, GCFE) ; aucune n'est exigée dans les annonces lues."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille «   sécurité informatique » (dont analyste SOC, délégué à la protection des données, ingénieur sécurité informatique, responsable sécurité informatique) chez les cadres du privé : médiane de 60 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 43 et 99 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une seule des trois annonces consultées publie un salaire (voir la fiche de poste type)."
+    },
+    "employers": [
+      "Éditeurs de logiciels de cybersécurité, comme StrangeBee (TheHive et Cortex), d'après son annonce.",
+      "Fournisseurs d'infrastructure numérique avec une équipe CSIRT interne, comme Scaleway, d'après son annonce.",
+      "CAPFI, ESN certifiée B Corp, pour un poste d'ingénieur cybersécurité SOC et CSIRT, d'après son annonce."
+    ],
+    "edge": [
+      "Savoir écrire du code pour automatiser la détection : deux annonces sur trois demandent Python ou Go.",
+      "Une enquête documentée de bout en bout : hypothèse, preuves, conclusion et limites, avec la rigueur d'une analyse scientifique.",
+      "Un projet personnel public : règles de détection, outil d'analyse de journaux ou laboratoire d'investigation."
+    ],
+    "pitfalls": [
+      "Croire que le poste est offensif : les annonces lues décrivent surtout de la détection, de l'investigation et de l'outillage défensif.",
+      "Viser un poste confirmé sans expérience opérationnelle : deux annonces sur trois demandent plusieurs années en SOC ou en réponse à incident.",
+      "Collectionner des certifications sans pratique : aucune annonce lue ne les exige, toutes demandent des compétences d'investigation."
+    ],
+    "notForYou": [
+      "Vous ne supportez pas la pression d'un incident en cours ni les alertes à trier en continu.",
+      "Vous voulez faire de la recherche en cryptographie ou en vulnérabilités à long terme plutôt que de l'exploitation et du suivi d'incidents."
+    ],
+    "thisWeek": "Montez un petit laboratoire (une machine Linux qui produit des journaux, un SIEM libre), écrivez trois règles de détection et publiez-les avec un court README qui explique ce que chaque règle repère.",
+    "jobAd": {
+      "title": "Ingénieur cybersécurité, SOC / CSIRT",
+      "employer": "Éditeur de logiciels de cybersécurité, fournisseur d'infrastructure ou ESN",
+      "context": "L'équipe sécurité surveille un périmètre de systèmes, traite les incidents et construit des outils de détection. Selon l'annonce, le poste est interne (éditeur, fournisseur d'infrastructure) ou au sein d'une ESN, avec des outils SIEM, EDR ou SOAR.",
+      "missions": [
+        "Surveiller et trier les alertes de sécurité, enquêter sur les activités suspectes et les tentatives de compromission.",
+        "Participer à la réponse aux incidents et à la gestion de crise.",
+        "Identifier et analyser les vulnérabilités, suivre leur correction et améliorer les scénarios de détection.",
+        "Analyser les flux réseau et les journaux, améliorer leur collecte et leur intégration au SIEM.",
+        "Construire des outils internes ou des agents d'automatisation en Python ou en Go pour le tri des incidents et l'enrichissement des indicateurs.",
+        "Assurer la veille sur les menaces et intégrer des outils de renseignement sur les menaces."
+      ],
+      "profile": [
+        "Bac plus cinq en informatique ou en cybersécurité dans l'une des annonces ; aucune certification exigée.",
+        "Plusieurs années d'expérience opérationnelle en sécurité (SOC, réponse à incident, analyse de menaces) : au moins trois ans avec des outils SIEM, EDR, SOAR dans une annonce ; plus de cinq ans dans une autre.",
+        "Python en production ; Go apprécié dans une annonce ; environnements Unix et Linux.",
+        "Connaissance des principes de sécurité, de la réponse à incident et de la sécurité réseau.",
+        "Anglais courant ; bon français ; travail en équipe agile."
+      ],
+      "conditions": [
+        "CDI à Paris dans les trois annonces consultées ; télétravail de deux à trois jours par semaine dans deux d'entre elles.",
+        "Salaire annoncé de 62 000 à 65 000 € brut par an dans l'une des annonces (offre Cybersecurity Engineer AI Automation, Welcome to the Jungle, consultée en décembre 2026).",
+        "Les deux autres annonces ne précisent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A cybersecurity engineer protects an organisation's systems and data: monitoring alerts, investigating incidents, tracking vulnerabilities and improving detection rules. The ads consulted focus on detection and incident response (SOC, CSIRT), with Python used to automate.",
+    "week": [
+      "Monitor and triage the security alerts raised by detection tools, then investigate suspicious behaviour.",
+      "Analyse event logs and network flows to confirm or rule out a compromise.",
+      "Track vulnerabilities through to remediation with the teams that run the systems.",
+      "Improve detection scenarios and SIEM correlation rules.",
+      "Automate repetitive tasks in Python or Go, for example incident triage or indicator enrichment.",
+      "Follow new threats and indicators of compromise."
+    ],
+    "skills": [
+      {
+        "text": "Detection tools: SIEM, EDR, SOAR, log and network flow analysis",
+        "phd": false
+      },
+      {
+        "text": "Incident response: investigation, crisis handling, report writing",
+        "phd": false
+      },
+      {
+        "text": "Production Python, sometimes Go, to automate and build internal tools",
+        "phd": true
+      },
+      {
+        "text": "Network security fundamentals and Unix and Linux environments",
+        "phd": false
+      },
+      {
+        "text": "Threat watch (threat intelligence, indicators of compromise)",
+        "phd": true
+      },
+      {
+        "text": "Rigorous reasoning from hypotheses and evidence, and clear writing of conclusions",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ad from the IT services firm CAPFI asks for a bac plus five in computing or cybersecurity, gives no number of years and cites no certification: it is the most accessible way in among the ads read.",
+      "The two other ads consulted ask for several years of operational security experience (SOC, incident response, SIEM, EDR and SOAR tools): aim first for a monitoring or alert-triage post before the experienced engineer post.",
+      "One ad lists security certifications as a plus (CISSP, GCIA, GCIH, GCFA, GCFE); none is required in the ads read."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"IT security\" family (including SOC analyst, data protection officer, IT security engineer, IT security manager) among private-sector managers: median €60k gross per year (fixed and variable); 80% earn between €43k and €99k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. Only one of the three ads consulted publishes a salary (see the typical job ad)."
+    },
+    "employers": [
+      "Cybersecurity software publishers, such as StrangeBee (TheHive and Cortex), according to its ad.",
+      "Digital infrastructure providers with an in-house CSIRT team, such as Scaleway, according to its ad.",
+      "CAPFI, a B Corp certified IT services firm, for a SOC and CSIRT cybersecurity engineer post, according to its ad."
+    ],
+    "edge": [
+      "Being able to write code to automate detection: two of the three ads ask for Python or Go.",
+      "A documented end-to-end investigation: hypothesis, evidence, conclusion and limits, with the rigour of a scientific analysis.",
+      "A public personal project: detection rules, a log analysis tool or an investigation lab."
+    ],
+    "pitfalls": [
+      "Assuming the job is offensive: the ads read mostly describe detection, investigation and defensive tooling.",
+      "Aiming for an experienced post without operational experience: two of the three ads ask for several years in a SOC or incident response.",
+      "Collecting certifications without practice: no ad read requires them, all ask for investigation skills."
+    ],
+    "notForYou": [
+      "You cannot stand the pressure of an ongoing incident or alerts to triage continuously.",
+      "You want to do long-term research in cryptography or vulnerabilities rather than operations and incident follow-up."
+    ],
+    "thisWeek": "Set up a small lab (a Linux machine that produces logs, an open-source SIEM), write three detection rules and publish them with a short README explaining what each rule catches.",
+    "jobAd": {
+      "title": "Cybersecurity Engineer, SOC / CSIRT",
+      "employer": "Cybersecurity software publisher, infrastructure provider or IT services firm",
+      "context": "The security team monitors a perimeter of systems, handles incidents and builds detection tools. Depending on the ad, the post is internal (publisher, infrastructure provider) or within an IT services firm, with SIEM, EDR or SOAR tools.",
+      "missions": [
+        "Monitor and triage security alerts, investigate suspicious activity and compromise attempts.",
+        "Take part in incident response and crisis management.",
+        "Identify and analyse vulnerabilities, track their remediation and improve detection scenarios.",
+        "Analyse network flows and logs, improve their collection and integration into the SIEM.",
+        "Build internal tools or automation agents in Python or Go for incident triage and indicator enrichment.",
+        "Follow threats and integrate threat intelligence tools."
+      ],
+      "profile": [
+        "A five-year degree in computing or cybersecurity in one ad; no certification required.",
+        "Several years of operational security experience (SOC, incident response, threat analysis): at least three years with SIEM, EDR, SOAR tools in one ad; more than five years in another.",
+        "Production Python; Go appreciated in one ad; Unix and Linux environments.",
+        "Knowledge of security principles, incident response and network security.",
+        "Fluent English; good French; teamwork in an agile setting."
+      ],
+      "conditions": [
+        "Permanent contract in Paris in the three ads consulted; two to three remote days a week in two of them.",
+        "Salary of €62,000 to €65,000 gross per year stated in one of the ads (Cybersecurity Engineer AI Automation ad, Welcome to the Jungle, consulted December 2026).",
+        "The two other ads do not state a salary."
+      ]
+    }
+  }
+}

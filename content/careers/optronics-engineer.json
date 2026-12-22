@@ -1,0 +1,235 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "optronics-engineer",
+  "slug": "ingenieur-optronique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur optronique",
+    "Ingénieur système optronique",
+    "Ingénieur optique et électronique",
+    "Ingénieur capteurs d'images",
+    "Optronics engineer"
+  ],
+  "search": "ingénieur optronique",
+  "research": false,
+  "related": [
+    "photonics-optics-engineer",
+    "systems-engineer",
+    "rf-microwave-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur optronique, YellowScan, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/yellowscan/jobs/ingenieur-optronique-h-f_saint-clement-de-riviere",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur système optronique, ARIAL Industries (société de services), HelloWork",
+      "url": "https://www.hellowork.com/fr-fr/emplois/61010281.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur optronique, Thales à Cannes, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/expert-optronique-f-h_cannes",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur optronique, Astek, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-optronique-h-f-astek-46ffwozo",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur optronique associe optique, détecteurs et électronique pour concevoir ou intégrer des caméras, des lidars ou des chaînes de détection de charges utiles spatiales. Les offres consultées demandent un diplôme d'ingénieur ou un master (ou un doctorat chez Thales et YellowScan), de trois à cinq ans d'expérience (non chiffrée chez Astek), et souvent des tests, de l'intégration ou de l'architecture de système. Le doctorat est accepté mais jamais seul requis.",
+    "week": [
+      "Aligner, intégrer et régler un système optique et optronique.",
+      "Définir et exécuter des essais de caractérisation et de validation.",
+      "Analyser les performances d'un détecteur ou d'une chaîne de détection.",
+      "Rédiger des notes techniques et des justifications pour le client.",
+      "Échanger avec les équipes électronique, mécanique et industrialisation."
+    ],
+    "skills": [
+      {
+        "text": "Optique, simulation et modélisation optique",
+        "phd": true
+      },
+      {
+        "text": "Caractérisation de capteurs d'images et de détecteurs infrarouges",
+        "phd": true
+      },
+      {
+        "text": "Développement de bancs de test",
+        "phd": false
+      },
+      {
+        "text": "Électronique analogique et numérique, FPGA",
+        "phd": false
+      },
+      {
+        "text": "Gestion des exigences et cycle en V, avec des outils comme DOORS ou l'ingénierie système basée sur les modèles (MBSE)",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Thales à Cannes (architecture d'une chaîne de détection pour charge utile optique) demande quatre à cinq ans en optronique, capteurs d'images ou caméras, avec un diplôme d'école d'ingénieurs, un doctorat ou un diplôme universitaire en optronique, optique ou semi-conducteurs ; une habilitation de défense est requise.",
+      "L'offre d'Astek à Aix-en-Provence demande un diplôme d'ingénieur ou un master en optique, photonique, optronique ou physique appliquée, avec une expérience prouvée de développement ou d'intégration de systèmes optiques, sans durée précisée.",
+      "L'offre d'ARIAL Industries à Massy demande trois ans au moins comme ingénieur système ou de vérification et validation sur des produits optroniques industriels, pour des projets de défense.",
+      "L'offre de YellowScan, près de Montpellier, aujourd'hui clôturée, acceptait un master, un doctorat ou une expérience équivalente, mais demandait cinq ans dans des postes similaires."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie électrique et électronique » (qui inclut l'optique) : médiane de 50 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 69 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Thales à Cannes, pour l'optronique de charges utiles spatiales.",
+      "Sociétés de services d'ingénierie comme ARIAL Industries (Massy, projets de défense) ou Astek (Aix-en-Provence), qui placent des ingénieurs chez des industriels.",
+      "PME d'instruments optiques comme YellowScan, près de Montpellier."
+    ],
+    "edge": [
+      "Une thèse en optique, en physique des détecteurs ou en imagerie correspond aux diplômes cités par Thales (doctorat) et YellowScan (master ou doctorat).",
+      "Une pratique des bancs de mesure, de la simulation optique et de la caractérisation de capteurs, citées par Astek et Thales."
+    ],
+    "pitfalls": [
+      "Postuler à un poste d'ingénieur système sans connaître la gestion des exigences, le cycle en V et des outils comme DOORS.",
+      "Ne pas anticiper l'habilitation de défense, requise par l'offre de Thales : la procédure a lieu après la sélection."
+    ],
+    "notForYou": [
+      "Vous refusez de travailler sur des applications de défense.",
+      "Vous voulez rester sur de la physique fondamentale."
+    ],
+    "thisWeek": "Ouvrez l'offre d'ARIAL Industries et notez, parmi le cycle en V, DOORS, MBSE et les normes aéronautiques citées, ce que vous n'avez jamais utilisé, puis cherchez une formation ou un tutoriel pour chacun.",
+    "jobAd": {
+      "title": "Ingénieur(e) optronique",
+      "employer": "Industriel du spatial ou de la défense, ou société de services d'ingénierie",
+      "context": "Une entreprise d'optronique recrute un ingénieur pour spécifier, intégrer et tester des systèmes optiques et électroniques ou une chaîne de détection, depuis les exigences jusqu'à la validation.",
+      "missions": [
+        "Rédiger, analyser et suivre les spécifications et la traçabilité des exigences.",
+        "Aligner, intégrer et régler des sous-ensembles optiques et électroniques.",
+        "Définir, exécuter et analyser les essais de caractérisation et de validation.",
+        "Concevoir l'architecture d'une chaîne de détection et suivre les performances radiométriques en vol (Thales).",
+        "Rédiger les documents techniques et les justifications, et contribuer aux réponses à appel d'offres (Astek)."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master en optique, photonique, optronique ou électronique ; un doctorat est accepté par YellowScan et Thales.",
+        "Trois ans (ARIAL), quatre à cinq ans (Thales), cinq ans (YellowScan) ; durée non précisée chez Astek.",
+        "Optique, simulation optique, caractérisation de capteurs, FPGA, outils de CAO, DOORS ou MBSE selon l'offre.",
+        "Anglais requis ; habilitation de défense pour Thales."
+      ],
+      "conditions": [
+        "CDI à Massy pour l'offre d'ARIAL Industries.",
+        "Salaire annoncé de 40 à 45 k€ brut par an (offre Ingénieur système optronique, ARIAL Industries, consultée en décembre 2026).",
+        "Salaire annoncé à partir de 35 k€ pour l'offre d'Astek (offre Ingénieur optronique, Astek, consultée en décembre 2026).",
+        "Salaire annoncé de 38 à 48 k€ pour le poste de YellowScan, aujourd'hui clôturé (offre Ingénieur optronique, YellowScan, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The optronics engineer combines optics, detectors and electronics to design or integrate cameras, lidars or space payload detection chains. The ads consulted ask for an engineering degree or a master's (or a PhD at Thales and YellowScan), three to five years of experience (not quantified at Astek), and often testing, integration or system architecture. A PhD is accepted but never required on its own.",
+    "week": [
+      "Align, integrate and adjust an optical and optronic system.",
+      "Define and run characterisation and validation tests.",
+      "Analyse the performance of a detector or detection chain.",
+      "Write technical notes and justifications for the customer.",
+      "Work with the electronics, mechanics and industrialisation teams."
+    ],
+    "skills": [
+      {
+        "text": "Optics, optical simulation and modelling",
+        "phd": true
+      },
+      {
+        "text": "Characterisation of image sensors and infrared detectors",
+        "phd": true
+      },
+      {
+        "text": "Test bench development",
+        "phd": false
+      },
+      {
+        "text": "Analogue and digital electronics, FPGA",
+        "phd": false
+      },
+      {
+        "text": "Requirements management and V-cycle, with tools such as DOORS or model-based systems engineering (MBSE)",
+        "phd": false
+      },
+      {
+        "text": "Technical English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Thales ad in Cannes (architecture of a detection chain for an optical payload) asks for four to five years in optronics, image sensors or cameras, with an engineering school degree, a PhD or a university degree in optronics, optics or semiconductors; a defence clearance is required.",
+      "The Astek ad in Aix-en-Provence asks for an engineering degree or a master's in optics, photonics, optronics or applied physics, with proven experience in developing or integrating optical systems, no duration stated.",
+      "The ARIAL Industries ad in Massy asks for at least three years as a systems or verification and validation engineer on industrial optronic products, for defence projects.",
+      "The YellowScan ad near Montpellier, now closed, accepted a five-year degree, a PhD or equivalent experience, but asked for five years in similar posts."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"electrical and electronic engineering\" (which includes optics): median €50k gross per year among private-sector managers; 80% earn between €40k and €69k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. The salaries advertised in the ads consulted are given below, in the model job ad."
+    },
+    "employers": [
+      "Thales in Cannes, for the optronics of space payloads.",
+      "Engineering service firms such as ARIAL Industries (Massy, defence projects) or Astek (Aix-en-Provence), which place engineers with manufacturers.",
+      "Optical instrument SMEs such as YellowScan, near Montpellier."
+    ],
+    "edge": [
+      "A thesis in optics, detector physics or imaging matches the degrees cited by Thales (PhD) and YellowScan (five-year degree or PhD).",
+      "A practice of measurement benches, optical simulation and sensor characterisation, cited by Astek and Thales."
+    ],
+    "pitfalls": [
+      "Applying to a systems engineer post without knowing requirements management, the V-cycle and tools such as DOORS.",
+      "Not anticipating the defence clearance, required by the Thales ad: the procedure takes place after selection."
+    ],
+    "notForYou": [
+      "You refuse to work on defence applications.",
+      "You want to stay on fundamental physics."
+    ],
+    "thisWeek": "Open the ARIAL Industries ad and note, among the V-cycle, DOORS, MBSE and the aeronautical standards cited, what you have never used, then look for a course or tutorial for each.",
+    "jobAd": {
+      "title": "Optronics engineer",
+      "employer": "Space or defence manufacturer, or engineering service firm",
+      "context": "An optronics company recruits an engineer to specify, integrate and test optical and electronic systems or a detection chain, from requirements to validation.",
+      "missions": [
+        "Write, analyse and follow specifications and requirements traceability.",
+        "Align, integrate and adjust optical and electronic subassemblies.",
+        "Define, run and analyse characterisation and validation tests.",
+        "Design the architecture of a detection chain and follow in-flight radiometric performance (Thales).",
+        "Write technical documents and justifications, and contribute to tender responses (Astek)."
+      ],
+      "profile": [
+        "Engineering degree or master's in optics, photonics, optronics or electronics; a PhD is accepted by YellowScan and Thales.",
+        "Three years (ARIAL), four to five years (Thales), five years (YellowScan); duration not stated at Astek.",
+        "Optics, optical simulation, sensor characterisation, FPGA, CAD tools, DOORS or MBSE depending on the ad.",
+        "English required; defence clearance for Thales."
+      ],
+      "conditions": [
+        "Permanent contract in Massy for the ARIAL Industries ad.",
+        "Salary advertised at €40k to €45k gross per year (Ingénieur système optronique ad, ARIAL Industries, consulted December 2026).",
+        "Salary advertised from €35k for the Astek ad (Ingénieur optronique ad, Astek, consulted December 2026).",
+        "Salary advertised at €38k to €48k for the YellowScan post, now closed (Ingénieur optronique ad, YellowScan, consulted December 2026)."
+      ]
+    }
+  }
+}

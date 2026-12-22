@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "network-cybersecurity-administrator",
+  "slug": "administrateur-reseau-cybersecurite",
+  "updated": "2026-12-22",
+  "titles": [
+    "Administrateur réseau et sécurité",
+    "Administrateur / ingénieur réseau et sécurité",
+    "Ingénieur réseaux et sécurité",
+    "Network and security engineer",
+    "Network administrator"
+  ],
+  "search": "administrateur réseau sécurité",
+  "research": false,
+  "related": [
+    "cybersecurity-engineer",
+    "it-support-technician",
+    "cloud-it-systems-architect"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Administrateur réseau et sécurité N2, OZITEM (cloud et infogérance), Welcome to the Jungle (offre clôturée, publiée il y a environ deux mois)",
+      "url": "https://www.welcometothejungle.com/en/companies/ozitem/jobs/administrateur-reseau-et-securite-n2-h-f_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Network and Security Engineer, HCLTech, Welcome to the Jungle (offre clôturée, publiée il y a dix mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/hcltech/jobs/network-and-security-engineer_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Administrateur/ingénieur Réseau & Sécurité, structure d'intérêt général (cabinet Michael Page), Michael Page (ouverte à la consultation, mise à jour le 30 novembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/administrateuringenieur-reseau-securite-hf/ref/jn-062026-7032934",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'administrateur réseau et sécurité fait fonctionner les réseaux d'une organisation (commutateurs, routeurs, Wi-Fi, pare-feu, accès distants) et y applique les règles de sécurité. Les annonces consultées vont du niveau deux, avec des déplacements sur site, à l'ingénieur référent d'un réseau multi-sites.",
+    "week": [
+      "Surveiller la disponibilité et les performances du réseau et traiter les incidents de niveau deux remontés par le support.",
+      "Configurer et mettre à jour commutateurs, routeurs, pare-feu et bornes Wi-Fi, avec sauvegarde des configurations et retour arrière prévu.",
+      "Gérer les règles de pare-feu, les accès VPN et le contrôle d'accès au réseau.",
+      "Faire une première analyse des alertes de sécurité avec l'équipe de supervision (SOC) et appliquer les corrections de votre périmètre.",
+      "Accompagner des migrations et des déploiements, parfois avec du câblage ou des remplacements de matériel sur site.",
+      "Tenir la documentation et les procédures à jour."
+    ],
+    "skills": [
+      {
+        "text": "Protocoles réseau : TCP/IP, VLAN, NAT, routage OSPF et BGP",
+        "phd": false
+      },
+      {
+        "text": "Administration de pare-feu (FortiGate, Palo Alto) et de VPN",
+        "phd": false
+      },
+      {
+        "text": "Équipements et fonctions de réseau : HPE Comware, Aruba, Cisco, Juniper, SD-WAN, authentification RADIUS selon l'employeur",
+        "phd": false
+      },
+      {
+        "text": "Analyse de journaux et de captures de paquets pour diagnostiquer un incident",
+        "phd": true
+      },
+      {
+        "text": "Scripts d'automatisation (Python, Ansible) pour configurer et surveiller",
+        "phd": true
+      },
+      {
+        "text": "Documenter une architecture et une procédure pour d'autres équipes",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Les annonces consultées demandent un bac plus deux à un bac plus cinq en réseaux, télécommunications ou informatique ; l'une d'elles accepte une expérience équivalente.",
+      "Elles demandent aussi de l'expérience (plus de cinq ans pour le poste de niveau deux, de sept à dix ans pour le poste de référent multi-sites ; l'annonce de HCLTech ne chiffre rien) : aucune annonce ne cite le doctorat.",
+      "Une annonce cite les certifications CCNA, Aruba, Fortinet ou Palo Alto comme un plus : ce sont des certifications d'éditeurs, passables sans diplôme supplémentaire."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille «    réseaux informatiques et télécoms » (dont administrateur réseaux, architecte réseaux, ingénieur réseaux, ingénieur télécoms) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 76 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une seule des trois annonces consultées publie un salaire (voir la fiche de poste type)."
+    },
+    "employers": [
+      "Prestataires de services cloud et d'infogérance, comme OZITEM (certifié HDS pour l'hébergement de données de santé), qui exploitent le réseau de leurs clients, d'après son annonce.",
+      "HCLTech, groupe technologique proposant des solutions d'IA, de numérique et de cloud, pour un poste d'ingénieur réseau et sécurité à Paris, d'après son annonce.",
+      "Structures à but non lucratif ou d'intérêt général avec un réseau multi-sites, d'après une annonce passée par un cabinet de recrutement."
+    ],
+    "edge": [
+      "Un laboratoire réseau personnel (virtualisé) avec routage, VLAN et pare-feu documenté pas à pas.",
+      "Des scripts d'automatisation publiés (Python, Ansible) pour sauvegarder et contrôler des configurations.",
+      "Un diagnostic raisonné : savoir partir des journaux et des captures pour isoler une panne, comme on isole une variable dans une expérience."
+    ],
+    "pitfalls": [
+      "Postuler à un poste de référent multi-sites sans l'expérience demandée : l'annonce lue demande de sept à dix ans d'administration réseau.",
+      "Ignorer l'aspect physique du métier : une annonce prévoit du câblage, de la fibre et des remplacements d'équipements sur site.",
+      "Sous-estimer l'exigence : l'annonce du poste de référent parle d'environnements multi-sites exigeants, avec SD-WAN, micro-segmentation et contrôle d'accès."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas intervenir sur site : une annonce prévoit du câblage, de la fibre et des remplacements d'équipements.",
+      "Vous cherchez un poste de recherche sur de nouveaux protocoles plutôt que l'exploitation d'un réseau existant."
+    ],
+    "thisWeek": "Montez un réseau virtuel avec deux sites, des VLAN, un routage dynamique et un pare-feu libre, puis décrivez-le dans un schéma et un README avec les commandes de vérification.",
+    "jobAd": {
+      "title": "Administrateur réseau et sécurité",
+      "employer": "Prestataire de services informatiques ou organisation multi-sites",
+      "context": "Le poste exploite un réseau multi-sites (local, étendu, Wi-Fi, centre de données) et applique la politique de sécurité sur les pare-feu, les accès distants et le contrôle d'accès. Il travaille avec les équipes de support et de supervision de la sécurité.",
+      "missions": [
+        "Surveiller la disponibilité et les performances du réseau et traiter les incidents de niveau deux.",
+        "Administrer commutateurs, routeurs, pare-feu et contrôleurs Wi-Fi ; sauvegarder les configurations, valider les changements avec retour arrière.",
+        "Gérer les pare-feu, les VPN et les politiques d'accès, y compris le Wi-Fi sécurisé.",
+        "Faire une première analyse de sécurité avec le SOC et appliquer les corrections.",
+        "Accompagner les migrations et déploiements ; assurer le câblage et le remplacement de matériel sur site selon l'annonce.",
+        "Tenir la documentation et la base de connaissances ; encadrer des profils juniors pour le poste de référent."
+      ],
+      "profile": [
+        "Bac plus deux à bac plus cinq en réseaux, télécommunications ou informatique, ou expérience équivalente.",
+        "Plus de cinq ans d'expérience pour le poste de niveau deux ; de sept à dix ans en administration réseau pour le poste de référent multi-sites.",
+        "TCP/IP, VLAN, NAT, OSPF, BGP, pare-feu, VPN et Wi-Fi ; analyse de journaux et de paquets.",
+        "Anglais technique ; autonomie et sens du service."
+      ],
+      "conditions": [
+        "CDI à Paris dans les trois annonces ; télétravail possible dans l'annonce du cabinet de recrutement et occasionnel dans celle de HCLTech.",
+        "Salaire annoncé de 40 000 à 45 000 € brut par an dans l'une des annonces (offre Administrateur réseau et sécurité N2, Welcome to the Jungle, consultée en décembre 2026).",
+        "Les deux autres annonces ne précisent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A network and security administrator keeps an organisation's networks running (switches, routers, Wi-Fi, firewalls, remote access) and applies the security rules on them. The ads consulted range from a level-two post with on-site travel to a lead engineer for a multi-site network.",
+    "week": [
+      "Monitor network availability and performance and handle level-two incidents escalated by the support desk.",
+      "Configure and update switches, routers, firewalls and Wi-Fi access points, with configuration backups and a planned rollback.",
+      "Manage firewall rules, VPN access and network access control.",
+      "Do a first analysis of security alerts with the monitoring team (SOC) and apply the fixes within your scope.",
+      "Support migrations and deployments, sometimes with cabling or hardware replacement on site.",
+      "Keep documentation and procedures up to date."
+    ],
+    "skills": [
+      {
+        "text": "Network protocols: TCP/IP, VLAN, NAT, OSPF and BGP routing",
+        "phd": false
+      },
+      {
+        "text": "Firewall (FortiGate, Palo Alto) and VPN administration",
+        "phd": false
+      },
+      {
+        "text": "Network equipment and functions: HPE Comware, Aruba, Cisco, Juniper, SD-WAN, RADIUS authentication depending on the employer",
+        "phd": false
+      },
+      {
+        "text": "Log and packet capture analysis to diagnose an incident",
+        "phd": true
+      },
+      {
+        "text": "Automation scripts (Python, Ansible) to configure and monitor",
+        "phd": true
+      },
+      {
+        "text": "Documenting an architecture and a procedure for other teams",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ads consulted ask for a two-year to five-year degree in networks, telecoms or computing; one accepts equivalent experience.",
+      "They also ask for experience (more than five years for the level-two post, seven to ten years for the multi-site lead post; the HCLTech ad gives no figure): no ad mentions the doctorate.",
+      "One ad lists the CCNA, Aruba, Fortinet or Palo Alto certifications as a plus: these are vendor certifications, which can be taken without an additional degree."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"IT networks and telecoms\" family (including network administrator, network architect, network engineer, telecoms engineer) among private-sector managers: median €51k gross per year (fixed and variable); 80% earn between €38k and €76k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. Only one of the three ads consulted publishes a salary (see the typical job ad)."
+    },
+    "employers": [
+      "Cloud and managed-services providers, such as OZITEM (HDS certified for health data hosting), which run their clients' networks, according to its ad.",
+      "HCLTech, a technology group offering AI, digital and cloud solutions, for a network and security engineer post in Paris, according to its ad.",
+      "Non-profit or public-interest organisations with a multi-site network, according to an ad placed by a recruitment firm."
+    ],
+    "edge": [
+      "A personal (virtualised) network lab with routing, VLANs and a firewall, documented step by step.",
+      "Published automation scripts (Python, Ansible) to back up and check configurations.",
+      "Reasoned diagnosis: starting from logs and captures to isolate a fault, the way you isolate a variable in an experiment."
+    ],
+    "pitfalls": [
+      "Applying for a multi-site lead post without the experience asked: the ad read asks for seven to ten years of network administration.",
+      "Overlooking the physical side of the job: one ad includes cabling, fibre and equipment replacement on site.",
+      "Underestimating the demands: the lead post ad speaks of demanding multi-site environments, with SD-WAN, micro-segmentation and access control."
+    ],
+    "notForYou": [
+      "You do not want to work on site: one ad includes cabling, fibre and equipment replacements.",
+      "You are looking for research on new protocols rather than running an existing network."
+    ],
+    "thisWeek": "Build a virtual network with two sites, VLANs, dynamic routing and an open-source firewall, then describe it in a diagram and a README with the verification commands.",
+    "jobAd": {
+      "title": "Network and Security Administrator",
+      "employer": "IT services provider or multi-site organisation",
+      "context": "The post runs a multi-site network (local, wide-area, Wi-Fi, data centre) and applies the security policy on firewalls, remote access and access control. It works with the support and security monitoring teams.",
+      "missions": [
+        "Monitor network availability and performance and handle level-two incidents.",
+        "Administer switches, routers, firewalls and Wi-Fi controllers; back up configurations, validate changes with rollback.",
+        "Manage firewalls, VPNs and access policies, including secure Wi-Fi.",
+        "Do a first security analysis with the SOC and apply the fixes.",
+        "Support migrations and deployments; do cabling and hardware replacement on site depending on the ad.",
+        "Maintain documentation and the knowledge base; mentor junior profiles for the lead post."
+      ],
+      "profile": [
+        "A two-year to five-year degree in networks, telecoms or computing, or equivalent experience.",
+        "More than five years of experience for the level-two post; seven to ten years in network administration for the multi-site lead post.",
+        "TCP/IP, VLAN, NAT, OSPF, BGP, firewalls, VPN and Wi-Fi; log and packet analysis.",
+        "Technical English; autonomy and a service mindset."
+      ],
+      "conditions": [
+        "Permanent contract in Paris in the three ads; remote work possible in the recruitment firm's ad and occasional in HCLTech's.",
+        "Salary of €40,000 to €45,000 gross per year stated in one of the ads (Administrateur réseau et sécurité N2 ad, Welcome to the Jungle, consulted December 2026).",
+        "The two other ads do not state a salary."
+      ]
+    }
+  }
+}

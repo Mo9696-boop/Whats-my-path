@@ -1,0 +1,217 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "biomaterials-implants-engineer",
+  "slug": "ingenieur-biomateriaux",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur biomatériaux",
+    "Ingénieur biomatériaux et implants",
+    "Ingénieur biomécanique dispositifs médicaux",
+    "Ingénieur R&D implants",
+    "Biomaterials engineer"
+  ],
+  "search": "ingénieur biomatériaux implants",
+  "research": true,
+  "related": [
+    "medical-device-rd-engineer",
+    "materials-metallurgy-engineer",
+    "verification-validation-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur biomécanique Orthopédie, Evolutis (implants orthopédiques, Roanne), site de recrutement Evolutis",
+      "url": "https://www.evolutis-group.com/recrutement/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur R&D Biomécanique Dispositifs Médicaux, cabinet VIQI pour un fabricant de dispositifs médicaux, relayée par l'agrégateur freehire.me (source d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/ingenieur-r-d-biomecanique-dispositifs-medicaux-h-f-viqi-3s4kjp6b",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur biomatériaux ou biomécanique conçoit et teste des implants : choix de matériaux, essais mécaniques selon les normes, dossier de conception. Les offres consultées sont rares : un poste de chef de projet d'implants orthopédiques, qui demande quatre ans minimum de gestion de projets de dispositifs médicaux, et un poste de laboratoire d'essais biomécaniques, accessible avec une première expérience. Aucune ne cite le doctorat.",
+    "week": [
+      "Concevoir ou faire évoluer un implant et justifier le choix de ses matériaux.",
+      "Piloter les essais mécaniques selon les normes ISO et ASTM et améliorer les méthodes d'essai existantes.",
+      "Valider les machines et les méthodes d'essai et planifier leur maintenance.",
+      "Rédiger les rapports d'essais et alimenter la gestion des risques du projet.",
+      "Suivre les sous-traitants et appuyer le transfert industriel jusqu'à la série."
+    ],
+    "skills": [
+      {
+        "text": "Science des matériaux et comportement mécanique des implants",
+        "phd": true
+      },
+      {
+        "text": "Essais biomécaniques statiques et dynamiques selon les normes ISO et ASTM",
+        "phd": true
+      },
+      {
+        "text": "Règlement européen sur les dispositifs médicaux et norme qualité du secteur",
+        "phd": false
+      },
+      {
+        "text": "Conception mécanique et gestion de projet de dispositif médical",
+        "phd": false
+      },
+      {
+        "text": "Accréditation de laboratoire d'essais (règles Cofrac)",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'Evolutis à Roanne, pour un ingénieur biomécanique en orthopédie, demande au moins quatre ans de gestion de projets de dispositifs médicaux, idéalement d'implants orthopédiques, et un diplôme d'école d'ingénieurs ou un master en biomécanique, matériaux ou génie biomédical.",
+      "L'offre du cabinet VIQI pour un fabricant de dispositifs médicaux demande une première expérience, idéalement en bureau d'études ou en laboratoire d'essais mécaniques : c'est le poste le plus accessible.",
+      "Dans les sources consultées, les offres de ce type sont peu nombreuses : les deux ci-dessus sont les seules lues, et aucune ne cite le doctorat."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « ingénierie en matériaux » : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 63 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Le salaire annoncé dans l'offre du poste de laboratoire d'essais est donné plus bas, dans la fiche de poste type ; l'offre d'Evolutis le laisse à définir selon le profil."
+    },
+    "employers": [
+      "Fabricants d'implants orthopédiques, comme Evolutis à Roanne.",
+      "Cabinets de conseil pour les industries de santé, comme VIQI, qui diffusent ces postes pour des fabricants de dispositifs médicaux sans les nommer."
+    ],
+    "edge": [
+      "Une thèse en matériaux, en biomécanique ou en génie biomédical où vous avez conduit des essais mécaniques ou caractérisé des matériaux.",
+      "Une pratique des essais mécaniques normalisés et de la rédaction de rapports d'essais."
+    ],
+    "pitfalls": [
+      "Croire que les offres sont nombreuses : dans les sources consultées, elles sont peu nombreuses et dispersées entre quelques fabricants.",
+      "Ne pas connaître les normes d'essais et le cadre réglementaire des implants, que citent les deux offres."
+    ],
+    "notForYou": [
+      "Vous cherchez un métier où les offres sont nombreuses et dans toutes les régions.",
+      "Vous préférez la recherche exploratoire aux essais normatifs."
+    ],
+    "thisWeek": "Choisissez un implant orthopédique courant et notez trois essais mécaniques qui lui sont normalement demandés, puis cherchez la norme qui les décrit.",
+    "jobAd": {
+      "title": "Ingénieur(e) biomécanique, implants",
+      "employer": "Fabricant d'implants ou cabinet de conseil pour un fabricant de dispositifs médicaux",
+      "context": "Un fabricant d'implants recrute un ingénieur pour concevoir, tester et valider des implants, en lien avec la qualité et la réglementation.",
+      "missions": [
+        "Piloter le développement de nouveaux implants et l'amélioration des gammes existantes.",
+        "Définir les objectifs techniques, le planning, les ressources et le budget du projet.",
+        "Réaliser ou piloter les essais mécaniques et les validations, et améliorer les méthodes d'essai.",
+        "Valider les machines d'essai et planifier leur maintenance.",
+        "Suivre les risques du projet et le transfert industriel jusqu'à la série, avec les sous-traitants."
+      ],
+      "profile": [
+        "Diplôme d'école d'ingénieurs ou master en biomécanique, matériaux ou génie biomédical.",
+        "Une première expérience en dispositifs médicaux pour un poste de laboratoire d'essais ; au moins quatre ans de gestion de projets pour un poste de chef de projet.",
+        "Normes ISO et ASTM, règles d'accréditation Cofrac, règlement européen sur les dispositifs médicaux et norme qualité du secteur.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI en France.",
+        "Salaire annoncé de 36 à 50 k€ pour le poste de laboratoire d'essais biomécaniques (offre Ingénieur R&D Biomécanique Dispositifs Médicaux, freehire.me, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The biomaterials or biomechanics engineer designs and tests implants: choice of materials, mechanical testing to standards, design file. The ads consulted are scarce: an orthopaedic implant project lead post, which asks for four years minimum managing medical device projects, and a biomechanical test laboratory post, open with a first experience. Neither cites the doctorate.",
+    "week": [
+      "Design or modify an implant and justify the choice of its materials.",
+      "Lead mechanical tests to ISO and ASTM standards and improve existing test methods.",
+      "Validate the test machines and test methods and plan their maintenance.",
+      "Write the test reports and feed the project risk management.",
+      "Follow subcontractors and support industrial transfer through to series production."
+    ],
+    "skills": [
+      {
+        "text": "Materials science and mechanical behaviour of implants",
+        "phd": true
+      },
+      {
+        "text": "Static and dynamic biomechanical testing to ISO and ASTM standards",
+        "phd": true
+      },
+      {
+        "text": "European medical device regulation and the sector's quality standard",
+        "phd": false
+      },
+      {
+        "text": "Mechanical design and medical device project management",
+        "phd": false
+      },
+      {
+        "text": "Test laboratory accreditation (Cofrac rules)",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Evolutis ad in Roanne, for an orthopaedic biomechanics engineer, asks for at least four years managing medical device projects, ideally orthopaedic implants, and an engineering school degree or a master's in biomechanics, materials or biomedical engineering.",
+      "The ad from the VIQI firm for a medical device manufacturer asks for a first experience, ideally in a design office or a mechanical test laboratory: it is the most accessible post.",
+      "In the sources consulted, ads of this kind are few: the two above are the only ones read, and neither cites the doctorate."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"materials engineering\": median €46k gross per year among private-sector managers; 80% earn between €39k and €63k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. The salary advertised in the test laboratory post ad is given below, in the model job ad; the Evolutis ad leaves it to be set according to the profile."
+    },
+    "employers": [
+      "Orthopaedic implant makers, such as Evolutis in Roanne.",
+      "Consulting firms for the health industries, such as VIQI, which post these jobs for medical device manufacturers without naming them."
+    ],
+    "edge": [
+      "A thesis in materials, biomechanics or biomedical engineering in which you ran mechanical tests or characterised materials.",
+      "A practice of standardised mechanical testing and of writing test reports."
+    ],
+    "pitfalls": [
+      "Believing that ads are plentiful: in the sources consulted they are few and scattered across a handful of manufacturers.",
+      "Not knowing the test standards and the regulatory framework for implants, which both ads cite."
+    ],
+    "notForYou": [
+      "You look for a job with many ads in every region.",
+      "You prefer exploratory research to standardised testing."
+    ],
+    "thisWeek": "Choose a common orthopaedic implant and note three mechanical tests normally required of it, then look up the standard that describes them.",
+    "jobAd": {
+      "title": "Biomechanics engineer, implants",
+      "employer": "Implant maker or consulting firm acting for a medical device manufacturer",
+      "context": "An implant maker recruits an engineer to design, test and validate implants, working with quality and regulatory.",
+      "missions": [
+        "Lead the development of new implants and the improvement of existing ranges.",
+        "Define the project's technical objectives, schedule, resources and budget.",
+        "Carry out or lead mechanical tests and validations, and improve test methods.",
+        "Validate the test machines and plan their maintenance.",
+        "Follow project risks and industrial transfer through to series production, with subcontractors."
+      ],
+      "profile": [
+        "Engineering school degree or master's in biomechanics, materials or biomedical engineering.",
+        "A first experience in medical devices for a test laboratory post; at least four years managing projects for a project lead post.",
+        "ISO and ASTM standards, Cofrac accreditation rules, the European medical device regulation and the sector's quality standard.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Permanent contract in France.",
+        "Salary advertised at €36k to €50k for the biomechanical test laboratory post (Ingénieur R&D Biomécanique Dispositifs Médicaux ad, freehire.me, consulted December 2026)."
+      ]
+    }
+  }
+}

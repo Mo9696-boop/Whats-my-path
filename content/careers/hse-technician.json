@@ -1,0 +1,241 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "hse-technician",
+  "slug": "technicien-hygiene-securite-environnement",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien HSE",
+    "Technicienne hygiène sécurité environnement",
+    "Contrôleur de sécurité chimie",
+    "Chargé de mission environnement industriel",
+    "HSE technician"
+  ],
+  "search": "technicien HSE",
+  "research": false,
+  "related": [
+    "water-treatment-technician",
+    "quality-control-technician",
+    "manufacturing-packaging-shift-lead"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Technicien / technicienne HSE, hygiène, sécurité, environnement (publiée en novembre 2026)",
+      "year": 2026,
+      "url": "https://www.cidj.com/metiers/technicien-technicienne-hse-hygiene-securite-environnement"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Contrôleur sécurité chimie H/F, Michael Page (organisme de prévention des risques professionnels, Paris, CDI, ajoutée le 20 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/contr%C3%B4leur-s%C3%A9curit%C3%A9-chimie-hf/ref/jn-102026-7130220",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable Procédé HSE Rejets Atmosphériques et Aqueux (F/H), Michael Page (secteur pharmaceutique, Bolbec, intérim de douze mois, ajoutée le 22 octobre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-proc%C3%A9d%C3%A9-hse-rejets-atmosph%C3%A9riques-et-aqueux-fh/ref/jn-102026-7131588",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien HSE fait appliquer sur le terrain la prévention des risques et la maîtrise des impacts environnementaux d'un site. Côté chimie, les offres lues décrivent deux versions : le contrôleur de sécurité chimie, qui prélève et évalue les expositions aux agents chimiques chez des entreprises (bac plus deux en chimie et au moins trois ans d'expérience), et le pilote des rejets atmosphériques et aqueux d'un site pharmaceutique. Le CIDJ place l'accès au métier au niveau bac plus deux minimum, licence de chimie comprise.",
+    "week": [
+      "Repérer les risques chimiques et analyser les situations de travail dans différents environnements professionnels.",
+      "Réaliser des prélèvements atmosphériques de polluants chimiques (aérosols, composés organiques volatils, fibres) et participer à l'analyse des expositions.",
+      "Formuler des recommandations et proposer des mesures de prévention adaptées aux entreprises accompagnées.",
+      "Sur un site pharmaceutique : organiser les campagnes de mesures de rejets réalisées par des prestataires, piloter les inventaires d'émissions et analyser les rapports d'intervention.",
+      "Préparer les audits, inspections et contrôles réglementaires, et rédiger les cahiers des charges des prestations environnementales."
+    ],
+    "skills": [
+      {
+        "text": "Analyse des risques chimiques et évaluation des expositions professionnelles",
+        "phd": true
+      },
+      {
+        "text": "Exploitation de données de mesure pour formuler des recommandations",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de recommandations de prévention",
+        "phd": true
+      },
+      {
+        "text": "Prélèvements atmosphériques de polluants chimiques",
+        "phd": false
+      },
+      {
+        "text": "Suivi des rejets atmosphériques et aqueux et des inventaires d'émissions",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de cahiers des charges de prestations et analyse de rapports d'intervention",
+        "phd": false
+      },
+      {
+        "text": "Préparation des audits, des inspections et des contrôles réglementaires",
+        "phd": false
+      },
+      {
+        "text": "Sensibilisation des entreprises et des équipes à la prévention",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de contrôleur de sécurité chimie à Paris demande un diplôme de niveau bac plus deux minimum dans un domaine lié à la chimie ou aux prélèvements atmosphériques, avec au moins trois ans d'expérience dans ces domaines ; elle annonce une formation qualifiante de dix mois en CDI.",
+      "L'offre de Bolbec, dans le secteur pharmaceutique, est une mission d'intérim de douze mois de pilotage des campagnes de mesures environnementales ; elle ne fixe pas de diplôme précis dans la partie lue.",
+      "Le CIDJ place l'accès au niveau bac plus deux minimum : BTS métiers des services à l'environnement, BUT hygiène-sécurité-environnement, licences professionnelles QHSSE ou protection et gestion de l'environnement, et licence de chimie."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ : salaire brut mensuel débutant « à partir de 2 000 € » (fiche publiée en novembre 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Les études de l'Apec ne portent que sur les cadres et ne concernent donc pas ce poste. Les deux offres lues affichent un salaire, cité dans la fiche de poste type, et il varie selon le contrat et le niveau de responsabilité."
+    },
+    "employers": [
+      "Organismes de prévention des risques professionnels à mission de service public, qui conseillent les entreprises et disposent d'un laboratoire sur les risques chimiques, selon l'offre de Paris.",
+      "Sites de production pharmaceutique, où le volet environnement (rejets atmosphériques et aqueux) pèse davantage, selon l'offre de Bolbec.",
+      "Bureaux d'ingénierie, organismes de contrôle, collectivités, assurances et corps de sapeurs-pompiers, cités par le CIDJ comme autres employeurs de la fonction."
+    ],
+    "edge": [
+      "Savoir lire et exploiter des données de mesure : l'offre de Bolbec demande d'analyser des rapports d'intervention et de formuler des recommandations.",
+      "Une formation en chimie : l'offre de Paris la demande et le CIDJ cite la licence de chimie parmi les accès au métier.",
+      "Savoir rédiger une recommandation de prévention claire et convaincre des interlocuteurs non spécialistes, au cœur de l'offre de Paris."
+    ],
+    "pitfalls": [
+      "Croire que le poste est du conseil ou de la recherche en toxicologie : les missions décrites sont des prélèvements, des suivis de mesures et des audits.",
+      "Négliger le contrat : l'offre de Bolbec est une mission d'intérim de douze mois, et l'offre de Paris demande trois ans d'expérience."
+    ],
+    "notForYou": [
+      "Vous voulez rester au laboratoire, sans déplacements fréquents chez des entreprises ni prélèvements sur le terrain.",
+      "Vous cherchez un poste d'expertise scientifique plutôt qu'un rôle de contrôle, de prévention et de suivi."
+    ],
+    "thisWeek": "Lisez l'offre de contrôleur de sécurité chimie de Paris, listez les polluants et les techniques de prélèvement qu'elle cite et repérez ceux que vous avez déjà manipulés ou mesurés en laboratoire.",
+    "jobAd": {
+      "title": "Technicien(ne) chimiste, contrôleur(se) de sécurité",
+      "employer": "Organisme de prévention des risques professionnels ou site de production pharmaceutique",
+      "context": "Une structure recrute une personne pour identifier, évaluer et prévenir les risques chimiques auprès d'entreprises, ou piloter le suivi des rejets d'un site de production.",
+      "missions": [
+        "Repérer les risques chimiques et analyser les situations de travail dans différents environnements professionnels.",
+        "Identifier et évaluer les expositions aux agents chimiques.",
+        "Réaliser des prélèvements atmosphériques de polluants chimiques : aérosols, composés organiques volatils, fibres.",
+        "Formuler des recommandations et proposer des mesures de prévention adaptées.",
+        "Organiser les campagnes de mesures environnementales réalisées par des prestataires et piloter les inventaires d'émissions.",
+        "Préparer les audits, les inspections et les contrôles réglementaires, et apporter un soutien technique aux parties prenantes."
+      ],
+      "profile": [
+        "Diplôme de niveau bac plus deux minimum dans un domaine lié à la chimie ou aux prélèvements atmosphériques.",
+        "Au moins trois ans d'expérience dans ces domaines pour l'offre de Paris.",
+        "Principes de suivi des rejets atmosphériques et aqueux pour l'offre de Bolbec.",
+        "Rigueur, esprit d'analyse, capacités rédactionnelles et aisance relationnelle."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée à Paris, avec des déplacements fréquents en Île-de-France ; mission d'intérim de douze mois à Bolbec.",
+        "Rémunération annoncée de 40 000 € sur quatorze mois à Paris (offre Contrôleur sécurité chimie, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 36 000 à 44 000 € par an à Bolbec (offre Responsable Procédé HSE Rejets Atmosphériques et Aqueux (F/H), Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The HSE technician applies risk prevention and controls the environmental impact of a site in the field. On the chemistry side, the ads read describe two versions: the chemical safety inspector, who samples and assesses exposure to chemical agents at companies (a two-year degree in chemistry and at least three years of experience), and the officer for air and water discharges at a pharmaceutical site. The CIDJ places entry at two-year degree level at least, chemistry degree included.",
+    "week": [
+      "Identify chemical risks and analyse work situations in various occupational environments.",
+      "Take air samples of chemical pollutants (aerosols, volatile organic compounds, fibres) and take part in the analysis of exposures.",
+      "Formulate recommendations and propose suitable prevention measures for the companies supported.",
+      "At a pharmaceutical site: organise the discharge measurement campaigns carried out by contractors, run emission inventories and analyse intervention reports.",
+      "Prepare audits, inspections and regulatory checks, and write the specifications for environmental services."
+    ],
+    "skills": [
+      {
+        "text": "Chemical risk analysis and assessment of occupational exposure",
+        "phd": true
+      },
+      {
+        "text": "Using measurement data to formulate recommendations",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and prevention recommendations",
+        "phd": true
+      },
+      {
+        "text": "Air sampling of chemical pollutants",
+        "phd": false
+      },
+      {
+        "text": "Monitoring air and water discharges and emission inventories",
+        "phd": false
+      },
+      {
+        "text": "Writing service specifications and analysing intervention reports",
+        "phd": false
+      },
+      {
+        "text": "Preparing audits, inspections and regulatory checks",
+        "phd": false
+      },
+      {
+        "text": "Raising awareness of prevention among companies and teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The chemical safety inspector ad in Paris asks for a degree at two-year level at least in a field related to chemistry or air sampling, with at least three years of experience in those fields; it announces a ten-month qualifying training on a permanent contract.",
+      "The Bolbec ad, in the pharmaceutical sector, is a twelve-month interim assignment running environmental measurement campaigns; it sets no specific degree in the part read.",
+      "The CIDJ places entry at two-year degree level at least: BTS in environmental services, BUT in health, safety and environment, professional bachelor's degrees in QHSSE or environmental protection and management, and a chemistry bachelor's degree."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CIDJ: starting gross monthly salary \"from €2,000\" (sheet published in November 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Apec studies cover managers only and so do not concern this post. Both ads read show a salary, quoted in the typical job ad, and it varies with the contract and the level of responsibility."
+    },
+    "employers": [
+      "Occupational risk prevention bodies with a public-service mission, which advise companies and have a laboratory on chemical risks, according to the Paris ad.",
+      "Pharmaceutical production sites, where the environmental side (air and water discharges) weighs more, according to the Bolbec ad.",
+      "Engineering offices, inspection bodies, local authorities, insurers and fire brigades, cited by the CIDJ as other employers of the function."
+    ],
+    "edge": [
+      "Knowing how to read and use measurement data: the Bolbec ad asks to analyse intervention reports and formulate recommendations.",
+      "Training in chemistry: the Paris ad asks for it and the CIDJ cites the chemistry bachelor's degree among the routes into the job.",
+      "Knowing how to write a clear prevention recommendation and convince non-specialists, at the heart of the Paris ad."
+    ],
+    "pitfalls": [
+      "Believing the post is consulting or research in toxicology: the missions described are sampling, monitoring of measurements and audits.",
+      "Overlooking the contract: the Bolbec ad is a twelve-month interim assignment, and the Paris ad asks for three years of experience."
+    ],
+    "notForYou": [
+      "You want to stay in the laboratory, without frequent travel to companies or sampling in the field.",
+      "You are looking for a scientific expertise post rather than a role of control, prevention and monitoring."
+    ],
+    "thisWeek": "Read the chemical safety inspector ad in Paris, list the pollutants and sampling techniques it cites and note which ones you have already handled or measured in the laboratory.",
+    "jobAd": {
+      "title": "Chemist technician, safety inspector",
+      "employer": "Occupational risk prevention body or pharmaceutical production site",
+      "context": "An organisation recruits a person to identify, assess and prevent chemical risks at companies, or to run the monitoring of a production site's discharges.",
+      "missions": [
+        "Identify chemical risks and analyse work situations in various occupational environments.",
+        "Identify and assess exposures to chemical agents.",
+        "Take air samples of chemical pollutants: aerosols, volatile organic compounds, fibres.",
+        "Formulate recommendations and propose suitable prevention measures.",
+        "Organise the environmental measurement campaigns carried out by contractors and run emission inventories.",
+        "Prepare audits, inspections and regulatory checks, and give technical support to stakeholders."
+      ],
+      "profile": [
+        "Degree at two-year level at least in a field related to chemistry or air sampling.",
+        "At least three years of experience in these fields for the Paris ad.",
+        "Principles of monitoring air and water discharges for the Bolbec ad.",
+        "Rigour, analytical mind, writing skills and ease with people."
+      ],
+      "conditions": [
+        "Permanent contract in Paris, with frequent travel in Île-de-France; twelve-month interim assignment in Bolbec.",
+        "Pay advertised at €40,000 over fourteen months in Paris (Contrôleur sécurité chimie ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €36,000 to €44,000 per year in Bolbec (Responsable Procédé HSE Rejets Atmosphériques et Aqueux (F/H) ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

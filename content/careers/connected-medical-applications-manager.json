@@ -1,0 +1,238 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "connected-medical-applications-manager",
+  "slug": "responsable-applications-medicales-connectees",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable applications médicales et connectées",
+    "Responsable applications médicales et connectives",
+    "Digital Workflow Manager",
+    "Manager d'implémentation",
+    "Healthcare Product Manager",
+    "Technical Project Manager dispositifs médicaux"
+  ],
+  "search": "dispositif médical connecté",
+  "research": false,
+  "related": [
+    "digital-health-solutions-manager",
+    "clinical-specialist-medtech",
+    "regulatory-compliance-officer-prrc"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Responsable applications médicales et connectives (IT et applications médicales)",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Responsable-applications-medicales-et-connectives.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Manager d'implémentation (IT et applications médicales)",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Manager-dimplementation.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Product Manager Healthcare, éditeur de dispositifs médicaux numériques, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/theodohealthtech/jobs/healthcare-product-manager_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technical Project Manager Clinical & Regulatory Affairs, fabricant d'objets de santé connectés, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/withings/jobs/technical-project-manager-clinical-regulatory-affairs_issy-les-moulineaux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre MDIP Software Leader, éditeur de logiciels de santé connectée (Philips), Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/cardiologs/jobs/software-leader_paris",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Ce poste coordonne la mise en place et le déploiement de dispositifs médicaux connectés, interopérables avec les systèmes d'information de santé, entre les utilisateurs, les équipes techniques et les partenaires. Selon les annonces, le titre devient chef de produit en santé, chef de projet technique ou responsable de plateforme logicielle ; la fiche du Snitem le désigne aussi par «    digital workflow manager ».",
+    "week": [
+      "Faire la veille des besoins des utilisateurs et des innovations, et analyser les opportunités, d'après la fiche du Snitem.",
+      "Chercher des solutions sur les périphériques connectés, les installations réseau et la connexion au dossier patient informatisé.",
+      "Concevoir et déployer les solutions, et coordonner les acteurs du projet.",
+      "Faire vivre le backlog, les user stories et les sprints avec l'équipe, et traduire les besoins du client en exigences pour les ingénieurs.",
+      "Selon le poste, suivre les dossiers réglementaires (CE, FDA), les courriers des autorités et la veille réglementaire.",
+      "Mettre en place l'amélioration continue et la gestion des risques."
+    ],
+    "skills": [
+      {
+        "text": "Analyser les caractéristiques fonctionnelles, techniques et d'environnement d'un produit et proposer des solutions agiles et pragmatiques",
+        "phd": false
+      },
+      {
+        "text": "Interopérabilité avec les systèmes d'information de santé, dont le dossier patient informatisé",
+        "phd": false
+      },
+      {
+        "text": "Gestion de produit et de projet en mode agile : backlog, user stories, sprints",
+        "phd": false
+      },
+      {
+        "text": "Cadre réglementaire des dispositifs médicaux : marquage CE sous le règlement européen, soumissions à la FDA, normes qualité et logicielles citées dans les annonces",
+        "phd": false
+      },
+      {
+        "text": "Présenter et défendre ses choix auprès de décideurs internes et externes, avec un anglais technique solide",
+        "phd": true
+      },
+      {
+        "text": "Rédiger et vérifier des preuves, jusqu'à reproduire des résultats de validation avec un script Python, comme le demande une annonce",
+        "phd": true
+      },
+      {
+        "text": "Anticiper et évaluer les risques en continu",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Le Snitem situe le poste au niveau d'un diplôme d'ingénieur en informatique ou en réseau (cinq années d'études) ; une double formation avec un master en marketing est un plus. Son poste voisin de manager d'implémentation demande de trois à cinq ans d'expérience sur un poste équivalent.",
+      "Les annonces consultées demandent de deux à cinq ans d'expérience pour un poste de chef de produit en santé, de trois à six ans pour un poste de chef de projet technique réglementaire, et plus de dix ans de management pour le poste de direction logicielle.",
+      "Les annonces consultées ne sont pas des postes de premier emploi : l'annonce de chef de produit en santé demande de deux à cinq ans, idéalement en conseil ou au contact des clients. Visez un poste d'ingénieur ou de chef de projet chez un éditeur de dispositifs médicaux numériques, puis évoluez vers le produit."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire de ce poste en France. Les trois annonces consultées n'indiquent pas de salaire et la fiche du Snitem n'en donne pas."
+    },
+    "employers": [
+      "Fabricants d'objets de santé connectés, comme Withings, d'après son annonce.",
+      "Éditeurs de dispositifs médicaux numériques, comme Theodo HealthTech, qui conçoit des dispositifs médicaux numériques intégrés aux parcours de soins.",
+      "Éditeurs de logiciels de santé connectée, comme l'équipe Cardiologs de Philips d'après son annonce (logiciels, IA, gestion de données et interopérabilité)."
+    ],
+    "edge": [
+      "Une double culture, scientifique et logicielle : savoir lire des preuves cliniques et discuter avec des ingénieurs.",
+      "Un projet où vous avez relié des données de capteurs ou de mesure à un système d'information.",
+      "Une première expérience de dossier réglementaire ou de validation, qu'une annonce de chef de projet technique demande explicitement (soumissions FDA, marquage CE, normes qualité des dispositifs médicaux)."
+    ],
+    "pitfalls": [
+      "Viser le titre exact : les annonces s'appellent chef de produit, chef de projet technique, responsable de plateforme, manager d'implémentation ou digital workflow manager.",
+      "Confondre l'application de santé grand public et le dispositif médical : le second implique marquage CE et dossiers réglementaires.",
+      "Ignorer l'hébergement des données de santé, cité dans une annonce de chef de produit."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas gérer de dossiers réglementaires ni de procédures qualité.",
+      "Vous préférez rester sur la recherche d'un seul algorithme plutôt que de coordonner clients, ingénieurs et partenaires."
+    ],
+    "thisWeek": "Lisez la fiche du Snitem sur le responsable applications médicales et connectives, puis relevez dans trois annonces de dispositifs médicaux numériques les mots qui reviennent (backlog, CE, interopérabilité) et comparez-les à votre CV.",
+    "jobAd": {
+      "title": "Product Manager, dispositifs médicaux numériques",
+      "employer": "Éditeur de dispositifs médicaux numériques ou fabricant d'objets de santé connectés",
+      "context": "Aucune annonce portant l'intitulé exact n'a été trouvée : cette fiche s'appuie sur trois annonces voisines (chef de produit en santé, chef de projet technique réglementaire, direction logicielle) et sur la fiche métier du Snitem. L'équipe produit développe des dispositifs médicaux numériques ou connectés, intégrés au parcours de soins ou aux systèmes des hôpitaux. Le poste fait le lien entre les clients, les ingénieurs et, selon l'annonce, les équipes réglementaires.",
+      "missions": [
+        "Prioriser et livrer les fonctionnalités à forte valeur dans le respect des jalons et des engagements pris avec les clients.",
+        "Gérer la livraison au quotidien avec des méthodes Lean : backlog, user stories, sprint planning.",
+        "Traduire les besoins du produit en exigences claires pour les ingénieurs et anticiper les risques.",
+        "Selon l'annonce : tenir le tableau de bord des dossiers FDA et CE, transformer les courriers de la FDA en plan de travail, assembler et contrôler les dossiers de soumission.",
+        "Selon l'annonce : suivre la veille réglementaire et concurrentielle et maintenir la matrice des autorisations de mise sur le marché.",
+        "Pour le poste de direction logicielle : porter les livrables, le planning et les risques d'un logiciel de santé connectée, encadrer une équipe d'ingénieurs et faire appliquer les procédures qualité."
+      ],
+      "profile": [
+        "Un diplôme d'école d'ingénieur ou un diplôme en informatique ou dans un domaine quantitatif, ou une expérience équivalente.",
+        "De deux à cinq ans d'expérience en produit, avec idéalement du conseil ou un contact client, ou de trois à six ans en gestion de projet technique ; plus de dix ans de management pour le poste de direction logicielle.",
+        "Python ou un langage de script pour le poste de chef de projet technique réglementaire, avec des outils d'IA.",
+        "Anglais courant ; le français est un plus dans l'annonce du fabricant d'objets connectés."
+      ],
+      "conditions": [
+        "CDI à Paris ou à Issy-les-Moulineaux, avec télétravail occasionnel ou fréquent selon l'annonce.",
+        "Salaire non précisé dans les annonces consultées.",
+        "Référentiels cités dans l'annonce de direction logicielle : IEC 62304, ISO 13485 et 21 CFR Part 820 (offre MDIP Software Leader, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "This post coordinates the set-up and roll-out of connected medical devices that interoperate with health information systems, between users, technical teams and partners. Depending on the ad, the title becomes healthcare product manager, technical project manager or software platform manager; the Snitem sheet also calls it \"digital workflow manager\".",
+    "week": [
+      "Monitor user needs and innovations and analyse opportunities, according to the Snitem sheet.",
+      "Look for solutions on connected peripherals, network installations and the link to the electronic patient record.",
+      "Design and deploy the solutions, and coordinate the project's players.",
+      "Run the backlog, user stories and sprints with the team, and turn customer needs into requirements for engineers.",
+      "Depending on the post, track regulatory files (CE, FDA), letters from the authorities and regulatory watch.",
+      "Set up continuous improvement and risk management."
+    ],
+    "skills": [
+      {
+        "text": "Analysing the functional, technical and environmental characteristics of a product and proposing agile, pragmatic solutions",
+        "phd": false
+      },
+      {
+        "text": "Interoperability with health information systems, including the electronic patient record",
+        "phd": false
+      },
+      {
+        "text": "Agile product and project management: backlog, user stories, sprints",
+        "phd": false
+      },
+      {
+        "text": "Medical device regulatory framework: CE marking under the European regulation, FDA submissions, quality and software standards cited in the ads",
+        "phd": false
+      },
+      {
+        "text": "Presenting and defending your choices to internal and external decision makers, with solid technical English",
+        "phd": true
+      },
+      {
+        "text": "Writing and checking evidence, down to reproducing validation results with a Python script, as one ad asks",
+        "phd": true
+      },
+      {
+        "text": "Anticipating and assessing risks continuously",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The Snitem places the post at the level of an engineering degree in computing or networks (five years of study); a dual training with a master's in marketing is a plus. Its neighbouring implementation manager post asks for three to five years of experience in an equivalent post.",
+      "The ads consulted ask for two to five years of experience for a healthcare product manager post, three to six years for a technical regulatory project manager post, and more than ten years of management for the software leadership post.",
+      "The ads consulted are not first-job posts: the healthcare product manager ad asks for two to five years, ideally in consulting or customer-facing work. Aim for an engineer or project post at a digital medical device publisher, then move towards product."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the salary of this post in France. The three ads consulted do not state a salary and the Snitem sheet gives none."
+    },
+    "employers": [
+      "Makers of connected health objects, such as Withings, according to its ad.",
+      "Digital medical device publishers, such as Theodo HealthTech, which designs digital medical devices integrated into care pathways.",
+      "Connected-care software publishers, such as the Philips Cardiologs team according to its ad (software, AI, data management and interoperability)."
+    ],
+    "edge": [
+      "A dual culture, scientific and software: being able to read clinical evidence and talk to engineers.",
+      "A project where you linked sensor or measurement data to an information system.",
+      "A first experience of a regulatory file or of validation, which a technical project manager ad explicitly asks for (FDA submissions, CE marking, medical device quality standards)."
+    ],
+    "pitfalls": [
+      "Aiming at the exact title: ads are called product manager, technical project manager, platform manager, implementation manager or digital workflow manager.",
+      "Confusing a consumer health app with a medical device: the latter involves CE marking and regulatory files.",
+      "Ignoring health data hosting, cited in a product manager ad."
+    ],
+    "notForYou": [
+      "You do not want to handle regulatory files or quality procedures.",
+      "You prefer to stay on research into a single algorithm rather than coordinating customers, engineers and partners."
+    ],
+    "thisWeek": "Read the Snitem sheet on the connected medical applications manager, then note in three digital medical device ads the words that keep coming back (backlog, CE, interoperability) and compare them with your CV.",
+    "jobAd": {
+      "title": "Product Manager, digital medical devices",
+      "employer": "Digital medical device publisher or maker of connected health objects",
+      "context": "No ad with the exact title was found: this page rests on three neighbouring ads (healthcare product manager, technical regulatory project manager, software leadership) and on the Snitem job sheet. The product team develops digital or connected medical devices, integrated into the care pathway or into hospital systems. The post links customers, engineers and, depending on the ad, regulatory teams.",
+      "missions": [
+        "Prioritise and deliver high-value features within the milestones and commitments made to customers.",
+        "Manage delivery day to day with Lean methods: backlog, user stories, sprint planning.",
+        "Turn product needs into clear requirements for engineers and anticipate risks.",
+        "Depending on the ad: keep the FDA and CE submission dashboard, turn FDA letters into a work plan, assemble and check submission packages.",
+        "Depending on the ad: track regulatory and competitive watch and maintain the market authorisation matrix.",
+        "For the software leadership post: own the deliverables, planning and risks of a connected-care software product, manage an engineering team and enforce quality procedures."
+      ],
+      "profile": [
+        "An engineering school degree or a degree in computing or a quantitative field, or equivalent experience.",
+        "Two to five years of product experience, ideally with consulting or customer contact, or three to six years in technical project management; more than ten years of management for the software leadership post.",
+        "Python or a scripting language for the technical regulatory project manager post, with AI tools.",
+        "Fluent English; French is a plus in the connected-objects maker's ad."
+      ],
+      "conditions": [
+        "Permanent contract in Paris or Issy-les-Moulineaux, with occasional or frequent remote work depending on the ad.",
+        "Salary not stated in the ads consulted.",
+        "Standards cited in the software leadership ad: IEC 62304, ISO 13485 and 21 CFR Part 820 (MDIP Software Leader ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

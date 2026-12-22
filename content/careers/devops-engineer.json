@@ -1,0 +1,238 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "devops-engineer",
+  "slug": "ingenieur-devops",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur DevOps",
+    "DevOps Engineer",
+    "Cloud DevOps Engineer",
+    "Platform Engineer",
+    "Ingénieur cloud DevOps"
+  ],
+  "search": "devops",
+  "research": false,
+  "related": [
+    "software-engineer",
+    "mlops-engineer",
+    "cloud-it-systems-architect"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre DevOps Engineer, application sociale, Welcome to the Jungle (offre clôturée, publiée il y a environ deux ans)",
+      "url": "https://welcometothejungle.com/fr/companies/yubo/jobs/devops-engineer_paris_YUBO_y4PArV8",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre DevOps, cyberassureur, Welcome to the Jungle (offre clôturée, publiée il y a environ huit mois)",
+      "url": "https://www.welcometothejungle.com/fr/companies/stoik/jobs/devops_paris_STOK_54Z7dQD",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Cloud DevOps Engineer, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en-GB/companies/quandela-1/jobs/cloud-devops-engineer_paris_rgyztelx",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur DevOps automatise le déploiement, la supervision et la sécurité des applications : chaînes d'intégration continue, infrastructure décrite en code, conteneurs, gestion des incidents. Il fait le lien entre les développeurs et l'exploitation, et les annonces consultées demandent de plusieurs années de pratique du cloud et de Kubernetes.",
+    "week": [
+      "Construire et améliorer les chaînes d'intégration et de déploiement continus.",
+      "Décrire et déployer l'infrastructure cloud avec Terraform et Ansible, et exploiter des applications conteneurisées sous Kubernetes.",
+      "Surveiller la disponibilité et les performances avec des outils comme Grafana, Prometheus ou Datadog.",
+      "Traiter les incidents de build et de production avec les équipes de développement.",
+      "Durcir la sécurité des clusters (ECS, EKS), limiter l'exposition réseau, déployer un registre d'images interne comme Harbor et maîtriser les coûts cloud (FinOps).",
+      "Documenter et partager les pratiques avec les équipes de développement."
+    ],
+    "skills": [
+      {
+        "text": "Linux et administration système",
+        "phd": true
+      },
+      {
+        "text": "Conteneurs et orchestration : Docker (ou Podman), Kubernetes, Helm, ArgoCD",
+        "phd": false
+      },
+      {
+        "text": "Infrastructure comme code : Terraform, Ansible",
+        "phd": false
+      },
+      {
+        "text": "Un cloud public : AWS, GCP ou Azure",
+        "phd": false
+      },
+      {
+        "text": "Intégration et déploiement continus : GitLab CI/CD",
+        "phd": false
+      },
+      {
+        "text": "Supervision et observabilité : Grafana, Prometheus, Loki, Datadog",
+        "phd": false
+      },
+      {
+        "text": "Scripts en Python et en Bash",
+        "phd": true
+      },
+      {
+        "text": "Sécurité et réseau : durcissement de clusters, limitation de l'exposition réseau, registre d'images (Harbor)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Parmi les annonces consultées, l'une demande un master en informatique, en ingénierie ou en technologies de l'information ; les deux autres ne précisent pas de diplôme.",
+      "Les annonces demandent plus de quatre ou cinq ans d'expérience, acquis en société de services, en start-up ou en grande entreprise, pour l'une, plus de trois ans de cloud, de DevOps, de plateforme ou de fiabilité pour une autre, et ne précisent pas d'expérience pour la troisième : ce n'est pas un métier de premier poste direct.",
+      "Une thèse qui vous a fait administrer un cluster de calcul sous Linux, écrire des scripts d'automatisation et déployer des conteneurs est une preuve de pratique : montrez-la avec du code et une infrastructure décrite en Terraform."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire des ingénieurs DevOps en France : aucune famille de métiers de l'Apec ne porte ce métier et les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Éditeurs d'applications grand public, comme Yubo (application sociale), d'après son annonce.",
+      "Cyberassureurs, comme Stoïk, qui assure des PME et des entreprises de taille intermédiaire en Europe, d'après son annonce.",
+      "Entreprises de technologies de pointe, comme Quandela (calcul quantique), d'après son annonce."
+    ],
+    "edge": [
+      "Un dépôt public qui déploie une application conteneurisée sur un cloud avec Terraform et une intégration continue.",
+      "Une expérience de Linux, de scripts et de cluster à haute performance issue de la thèse.",
+      "Savoir parler de coûts, de sécurité et de disponibilité, pas seulement d'outils : les annonces placent la réduction des coûts et la sécurité dans les missions."
+    ],
+    "pitfalls": [
+      "Ne connaître que Docker : les annonces demandent Kubernetes, l'infrastructure comme code et la supervision.",
+      "Négliger la sécurité et le réseau : l'annonce du cyberassureur place la sécurité en premier dans les missions.",
+      "Ignorer le processus de recrutement : l'annonce du cyberassureur décrit une épreuve technique et un entretien avec les fondateurs."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas les incidents de production et la disponibilité permanente d'un service.",
+      "Vous préférez écrire des modèles ou des analyses plutôt que de l'automatisation d'infrastructure."
+    ],
+    "thisWeek": "Écrivez un dépôt qui déploie une petite application conteneurisée sur un cloud avec Terraform, ajoutez une intégration continue et un tableau de bord de supervision, puis documentez-le.",
+    "jobAd": {
+      "title": "Ingénieur DevOps cloud",
+      "employer": "Éditeur de logiciels ou entreprise technologique, à Paris",
+      "context": "L'équipe infrastructure ou plateforme exploite les applications de l'entreprise sur un ou plusieurs clouds, avec des conteneurs et de l'infrastructure décrite en code, au service des équipes de développement.",
+      "missions": [
+        "Concevoir, déployer et maintenir une infrastructure cloud sécurisée et évolutive, décrite en code.",
+        "Construire et améliorer les chaînes d'intégration et de déploiement continus.",
+        "Déployer et exploiter des applications conteneurisées.",
+        "Automatiser la configuration et les tâches d'exploitation.",
+        "Surveiller la disponibilité, la fiabilité et les performances, et traiter les incidents de build et de production.",
+        "Renforcer la sécurité du cluster, limiter l'exposition réseau et maîtriser les coûts.",
+        "Documenter et partager les connaissances, et servir de lien entre infrastructure et développement."
+      ],
+      "profile": [
+        "Un master en informatique, en ingénierie ou en technologies de l'information pour l'une des annonces ; pas de diplôme précisé pour les autres.",
+        "Plus de trois à plus de quatre ou cinq ans d'expérience selon l'annonce ; non précisé pour la troisième.",
+        "Terraform ou un autre outil d'infrastructure comme code, Kubernetes, Docker, Ansible, un cloud (AWS, GCP ou Azure).",
+        "Linux solide, scripts Python et Bash, GitLab CI/CD, supervision (Grafana, Prometheus, Datadog).",
+        "Anglais courant, exigé dans l'une des annonces."
+      ],
+      "conditions": [
+        "CDI à Paris (lieu de travail indiqué à Massy dans une annonce).",
+        "Télétravail fréquent dans deux annonces ; non précisé dans la troisième.",
+        "Salaire non précisé dans les annonces consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A DevOps engineer automates the deployment, monitoring and security of applications: continuous-integration pipelines, infrastructure described as code, containers, incident handling. They link developers and operations, and the ads consulted ask for several years of practice with the cloud and Kubernetes.",
+    "week": [
+      "Build and improve continuous-integration and deployment pipelines.",
+      "Describe and deploy cloud infrastructure with Terraform and Ansible, and operate containerised applications on Kubernetes.",
+      "Monitor availability and performance with tools such as Grafana, Prometheus or Datadog.",
+      "Handle build and production incidents with the development teams.",
+      "Harden cluster security (ECS, EKS), limit network exposure, deploy an internal image registry such as Harbor and control cloud costs (FinOps).",
+      "Document and share practices with the development teams."
+    ],
+    "skills": [
+      {
+        "text": "Linux and system administration",
+        "phd": true
+      },
+      {
+        "text": "Containers and orchestration: Docker (or Podman), Kubernetes, Helm, ArgoCD",
+        "phd": false
+      },
+      {
+        "text": "Infrastructure as code: Terraform, Ansible",
+        "phd": false
+      },
+      {
+        "text": "A public cloud: AWS, GCP or Azure",
+        "phd": false
+      },
+      {
+        "text": "Continuous integration and deployment: GitLab CI/CD",
+        "phd": false
+      },
+      {
+        "text": "Monitoring and observability: Grafana, Prometheus, Loki, Datadog",
+        "phd": false
+      },
+      {
+        "text": "Scripting in Python and Bash",
+        "phd": true
+      },
+      {
+        "text": "Security and networking: cluster hardening, limiting network exposure, image registry (Harbor)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Among the ads consulted, one asks for a master's in computer science, engineering or information technology; the other two do not state a degree.",
+      "The ads ask for more than four or five years of experience, gained at an IT services firm, a start-up or a large company, for one, more than three years of cloud, DevOps, platform or reliability work for another, and state no experience for the third: this is not a direct first-post career.",
+      "A PhD during which you administered a compute cluster on Linux, wrote automation scripts and deployed containers is proof of practice: show it with code and infrastructure described in Terraform."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on DevOps engineer salaries in France: no Apec job family covers this career and the ads consulted do not publish a salary."
+    },
+    "employers": [
+      "Publishers of consumer applications, such as Yubo (social app), according to its ad.",
+      "Cyber insurers, such as Stoïk, which insures SMEs and mid-sized companies in Europe, according to its ad.",
+      "Deep-tech companies, such as Quandela (quantum computing), according to its ad."
+    ],
+    "edge": [
+      "A public repository that deploys a containerised application on a cloud with Terraform and continuous integration.",
+      "Experience of Linux, scripting and high-performance clusters from the PhD.",
+      "Being able to talk about costs, security and availability, not only tools: the ads place cost reduction and security in the missions."
+    ],
+    "pitfalls": [
+      "Knowing only Docker: the ads ask for Kubernetes, infrastructure as code and monitoring.",
+      "Neglecting security and networking: the cyber-insurer's ad puts security first in the missions.",
+      "Ignoring the hiring process: the cyber-insurer's ad describes a technical test and an interview with the founders."
+    ],
+    "notForYou": [
+      "You do not like production incidents and the permanent availability of a service.",
+      "You prefer writing models or analyses to automating infrastructure."
+    ],
+    "thisWeek": "Write a repository that deploys a small containerised application on a cloud with Terraform, add continuous integration and a monitoring dashboard, then document it.",
+    "jobAd": {
+      "title": "Cloud DevOps engineer",
+      "employer": "Software publisher or technology company, in Paris",
+      "context": "The infrastructure or platform team runs the company's applications on one or several clouds, with containers and infrastructure described as code, in service of the development teams.",
+      "missions": [
+        "Design, deploy and maintain secure, scalable cloud infrastructure, described as code.",
+        "Build and improve continuous-integration and deployment pipelines.",
+        "Deploy and operate containerised applications.",
+        "Automate configuration and operational tasks.",
+        "Monitor availability, reliability and performance, and handle build and production incidents.",
+        "Strengthen cluster security, limit network exposure and control costs.",
+        "Document and share knowledge, and act as the link between infrastructure and development."
+      ],
+      "profile": [
+        "A master's in computer science, engineering or information technology for one of the ads; no degree stated for the others.",
+        "More than three to more than four or five years of experience depending on the ad; not stated for the third.",
+        "Terraform or another infrastructure-as-code tool, Kubernetes, Docker, Ansible, a cloud (AWS, GCP or Azure).",
+        "Solid Linux, Python and Bash scripting, GitLab CI/CD, monitoring (Grafana, Prometheus, Datadog).",
+        "Fluent English, required in one of the ads."
+      ],
+      "conditions": [
+        "Permanent contract in Paris (workplace listed as Massy in one ad).",
+        "Frequent remote work in two ads; not stated in the third.",
+        "Salary not stated in the ads consulted."
+      ]
+    }
+  }
+}

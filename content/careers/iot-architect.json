@@ -1,0 +1,242 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "iot-architect",
+  "slug": "architecte-iot",
+  "updated": "2026-12-22",
+  "titles": [
+    "Architecte IoT",
+    "Architecte internet des objets",
+    "IoT Architect",
+    "Architecte IIoT",
+    "Architecte solutions IoT"
+  ],
+  "search": "architecte IoT",
+  "research": false,
+  "related": [
+    "embedded-firmware-engineer",
+    "cloud-it-systems-architect",
+    "industrial-it-engineer"
+  ],
+  "sources": [
+    {
+      "name": "OptionMétier, fiche Architecte IoT - Internet des Objets (consultée en 2026)",
+      "year": 2026,
+      "url": "https://www.optionmetier.fr/metiers/fiche-metier/M1845"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Architecte IoT, LH&TECH (conseil en ingénierie et recrutement), LH&TECH (annonce sans date de publication, embauche dès que possible)",
+      "url": "https://www.lhandtech.com/jobs/lhtech-p528",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Architect IIoT à Paris, Capgemini Engineering, Wizbii (annonce affichée comme ouverte, « expire bientôt », sans date de publication)",
+      "url": "https://www.wizbii.com/company/capgemini/job/architect-iiot-paris-h-f",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Architecte IBM Solutions IoT, IBM France (business group GBS), Wizbii (annonce affichée comme ouverte, « expire bientôt », sans date de publication)",
+      "url": "https://www.wizbii.com/company/ibm/job/architecte-ibm-solutions-iot-h-f-region-ile-de-france",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'architecte IoT conçoit des systèmes d'objets connectés de bout en bout : capteurs, protocoles de communication, plateformes cloud, sécurité et intégration au système d'information du client. Les trois annonces consultées (Capgemini Engineering, IBM, LH&TECH) n'indiquent pas de date de publication et demandent de deux à cinq ans d'expérience : c'est un poste de deuxième étape, après le développement embarqué, le cloud ou l'intégration.",
+    "week": [
+      "Définir les exigences et la spécification d'architecture à partir des besoins du client ou du système.",
+      "Concevoir et mettre en œuvre une architecture d'objets connectés adaptée aux conditions de production et à l'expérience des utilisateurs.",
+      "Estimer l'effort de développement, signaler les effets sur le coût, le calendrier et le périmètre, et évaluer les risques techniques.",
+      "Intégrer la solution au système d'information existant du client.",
+      "Piloter techniquement des projets pilotes qui démontrent la valeur métier.",
+      "Justifier les choix d'architecture et suivre l'évolution du marché de l'internet des objets."
+    ],
+    "skills": [
+      {
+        "text": "Objets connectés, capteurs et protocoles de communication, dont les standards d'interopérabilité machine à machine et les réseaux sans fil à longue portée (LPWAN)",
+        "phd": false
+      },
+      {
+        "text": "Plateformes IoT et cloud (IBM Cloud, Azure, AWS) et architectures multicouches",
+        "phd": false
+      },
+      {
+        "text": "Conception et programmation de systèmes embarqués, plateformes matérielles",
+        "phd": false
+      },
+      {
+        "text": "Sécurité des systèmes d'information et des objets connectés",
+        "phd": false
+      },
+      {
+        "text": "Estimer l'effort, les risques et les ressources d'une solution et justifier les choix",
+        "phd": true
+      },
+      {
+        "text": "Capteurs et mesure : comprendre ce qu'un capteur produit et sa fiabilité",
+        "phd": true
+      },
+      {
+        "text": "Présenter une solution à des clients, y compris en réponse à un appel d'offres",
+        "phd": false
+      },
+      {
+        "text": "Méthodes agiles et anglais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche OptionMétier indique un master en informatique ou un diplôme d'ingénieur en informatique, et mentionne qu'une certification professionnelle en technologies IoT peut compter.",
+      "Les annonces consultées demandent un bac plus cinq en informatique (une annonce), une licence au minimum et un master de préférence (une autre), et n'indiquent pas de diplôme dans la troisième.",
+      "Elles demandent au moins cinq ans dans un rôle similaire, au moins trois ans dans le secteur industriel (aéronautique, énergie) ou au moins deux ans de solutions IoT et de machine à machine, avec un domaine d'application et un cloud : passez d'abord par l'embarqué, le cloud ou l'intégration."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire des architectes IoT en France : aucune famille de l'Apec ne porte ce métier et les annonces consultées ne publient pas de salaire."
+    },
+    "employers": [
+      "Capgemini Engineering (architecte IIoT à Paris) et IBM France, business group GBS (architecte solutions IoT à Bois-Colombes), d'après leurs annonces publiées sur Wizbii.",
+      "LH&TECH, société de conseil en ingénierie et cabinet de recrutement, pour un poste d'architecte IoT sur site à Toulouse chez un client non nommé, en CDI ou en indépendant, d'après son annonce."
+    ],
+    "edge": [
+      "Un projet complet de bout en bout : capteur, protocole radio, passerelle, plateforme cloud et tableau de bord, avec un schéma d'architecture et une analyse de sécurité.",
+      "Une compréhension fine de la mesure et des capteurs, qu'une thèse expérimentale peut apporter.",
+      "Savoir chiffrer l'effort et les risques d'un choix d'architecture : les annonces placent l'estimation et la justification dans les missions."
+    ],
+    "pitfalls": [
+      "Ne connaître que le cloud ou que l'embarqué : les annonces demandent les deux, plus la sécurité et l'intégration au système d'information.",
+      "Ne chercher que le titre exact : une annonce consultée dit «   architecte IIoT » et une autre «   architecte solutions IoT » ; cherchez aussi architecte IoT.",
+      "Ignorer le contact client : l'une des annonces prévoit des déplacements fréquents, des présentations aux directions et des réponses à des appels d'offres."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas présenter une solution à des clients ni déplacer votre travail d'un projet à l'autre.",
+      "Vous préférez rester sur un seul composant, un capteur ou un protocole, plutôt que de cadrer l'ensemble."
+    ],
+    "thisWeek": "Montez un mini-système de bout en bout : un capteur sur microcontrôleur qui envoie ses mesures en MQTT vers un petit service cloud et un tableau de bord, puis publiez le schéma d'architecture avec le code.",
+    "jobAd": {
+      "title": "Architecte IoT",
+      "employer": "Société de conseil ou d'ingénierie, pour des clients industriels",
+      "context": "L'architecte conçoit des solutions d'objets connectés pour des clients, du capteur au cloud, en lien avec les équipes de développement, les équipes commerciales et les directions des clients.",
+      "missions": [
+        "Définir les exigences et la spécification d'architecture à partir des besoins du client.",
+        "Concevoir et mettre en œuvre des architectures d'internet des objets, adaptées aux conditions de production et à l'expérience des utilisateurs.",
+        "Intégrer les solutions au système d'information existant du client.",
+        "Estimer l'effort de développement et évaluer les risques techniques et les effets sur le coût et le calendrier.",
+        "Piloter techniquement des projets pilotes et justifier les choix d'architecture.",
+        "Présenter la stratégie IoT aux directions du client et contribuer aux réponses aux appels d'offres.",
+        "Suivre l'évolution du marché et la partager dans l'équipe."
+      ],
+      "profile": [
+        "Un bac plus cinq en informatique pour une annonce ; licence au minimum, master apprécié pour une autre.",
+        "De deux ans de solutions IoT à au moins cinq ans dans un rôle similaire, selon l'annonce.",
+        "Objets connectés, capteurs, protocoles de communication, réseaux LPWAN, plateformes IoT et cloud.",
+        "Architectures multicouches et orientées services, sécurité des systèmes d'information, systèmes embarqués.",
+        "Français et anglais courants ; méthodes agiles."
+      ],
+      "conditions": [
+        "CDI, à Paris, en Île-de-France ou à Toulouse ; l'annonce de Toulouse propose aussi le statut d'indépendant.",
+        "Sur site à Toulouse avec un à deux jours de télétravail par semaine ; l'annonce d'Île-de-France prévoit des déplacements fréquents chez les clients, jusqu'à environ quatre jours par semaine.",
+        "Salaire non précisé : une annonce annonce une rémunération attractive avec des primes selon le niveau de responsabilité."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The IoT architect designs connected-object systems end to end: sensors, communication protocols, cloud platforms, security and integration with the client's information system. The three ads consulted (Capgemini Engineering, IBM, LH&TECH) give no publication date and ask for two to five years of experience: it is a second-step post, after embedded development, cloud or integration.",
+    "week": [
+      "Define the requirements and the architecture specification from the client's or the system's needs.",
+      "Design and implement a connected-object architecture suited to production conditions and user experience.",
+      "Estimate the development effort, flag the effects on cost, schedule and scope, and assess technical risks.",
+      "Integrate the solution into the client's existing information system.",
+      "Technically lead pilot projects that demonstrate business value.",
+      "Justify architecture choices and follow the evolution of the internet-of-things market."
+    ],
+    "skills": [
+      {
+        "text": "Connected objects, sensors and communication protocols, including machine-to-machine interoperability standards and long-range wireless networks (LPWAN)",
+        "phd": false
+      },
+      {
+        "text": "IoT and cloud platforms (IBM Cloud, Azure, AWS) and multi-tier architectures",
+        "phd": false
+      },
+      {
+        "text": "Embedded systems design and programming, hardware platforms",
+        "phd": false
+      },
+      {
+        "text": "Security of information systems and connected objects",
+        "phd": false
+      },
+      {
+        "text": "Estimating the effort, risks and resources of a solution and justifying the choices",
+        "phd": true
+      },
+      {
+        "text": "Sensors and measurement: understanding what a sensor produces and how reliable it is",
+        "phd": true
+      },
+      {
+        "text": "Presenting a solution to clients, including in response to a call for tenders",
+        "phd": false
+      },
+      {
+        "text": "Agile methods and English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The OptionMétier sheet states a master's in computer science or an engineering degree in computer science, and mentions that a professional certification in IoT technologies may count.",
+      "The ads consulted ask for a bac plus five in computing (one ad), a bachelor's at minimum and a master's preferred (another), and state no degree in the third.",
+      "They ask for at least five years in a similar role, at least three years in the industrial sector (aeronautics, energy) or at least two years of IoT and machine-to-machine solutions, with an application domain and a cloud: go first through embedded, cloud or integration work."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on IoT architect salaries in France: no Apec job family covers this career and the ads consulted do not publish a salary."
+    },
+    "employers": [
+      "Capgemini Engineering (IIoT architect in Paris) and IBM France, GBS business group (IoT solutions architect in Bois-Colombes), according to their ads published on Wizbii.",
+      "LH&TECH, an engineering consulting and recruitment firm, for an IoT architect post on site in Toulouse with an unnamed client, permanent or freelance, according to its ad."
+    ],
+    "edge": [
+      "A complete end-to-end project: sensor, radio protocol, gateway, cloud platform and dashboard, with an architecture diagram and a security analysis.",
+      "A fine understanding of measurement and sensors, which an experimental PhD can provide.",
+      "Being able to cost the effort and risks of an architecture choice: the ads place estimation and justification in the missions."
+    ],
+    "pitfalls": [
+      "Knowing only the cloud or only embedded: the ads ask for both, plus security and integration into the information system.",
+      "Searching only for the exact title: one ad consulted says \"IIoT architect\" and another \"IoT solutions architect\"; also search IoT architect.",
+      "Ignoring client contact: one of the ads involves frequent travel, presentations to management and responses to calls for tenders."
+    ],
+    "notForYou": [
+      "You do not like presenting a solution to clients or moving your work from one project to the next.",
+      "You prefer to stay on a single component, a sensor or a protocol, rather than framing the whole."
+    ],
+    "thisWeek": "Build a mini end-to-end system: a sensor on a microcontroller sending its measurements over MQTT to a small cloud service and a dashboard, then publish the architecture diagram with the code.",
+    "jobAd": {
+      "title": "IoT architect",
+      "employer": "Consulting or engineering firm, for industrial clients",
+      "context": "The architect designs connected-object solutions for clients, from sensor to cloud, alongside development teams, sales teams and the clients' management.",
+      "missions": [
+        "Define the requirements and architecture specification from the client's needs.",
+        "Design and implement internet-of-things architectures suited to production conditions and user experience.",
+        "Integrate the solutions into the client's existing information system.",
+        "Estimate the development effort and assess technical risks and the effects on cost and schedule.",
+        "Technically lead pilot projects and justify the architecture choices.",
+        "Present the IoT strategy to the clients' management and contribute to responses to calls for tenders.",
+        "Follow market trends and share them within the team."
+      ],
+      "profile": [
+        "A bac plus five in computing for one ad; a bachelor's at minimum, a master's appreciated, for another.",
+        "From two years of IoT solutions to at least five years in a similar role, depending on the ad.",
+        "Connected objects, sensors, communication protocols, LPWAN networks, IoT and cloud platforms.",
+        "Multi-tier and service-oriented architectures, information systems security, embedded systems.",
+        "Fluent French and English; agile methods."
+      ],
+      "conditions": [
+        "Permanent contract, in Paris, Île-de-France or Toulouse; the Toulouse ad also offers freelance status.",
+        "On site in Toulouse with one to two remote days a week; the Île-de-France ad involves frequent client travel, up to about four days a week.",
+        "Salary not stated: one ad mentions attractive pay with bonuses depending on the level of responsibility."
+      ]
+    }
+  }
+}

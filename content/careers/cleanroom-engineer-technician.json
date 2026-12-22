@@ -1,0 +1,219 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cleanroom-engineer-technician",
+  "slug": "ingenieur-technicien-salle-blanche",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien salle blanche",
+    "Technicien microélectronique",
+    "Technicien process salle blanche",
+    "Technicien de fabrication en salle blanche",
+    "Cleanroom technician"
+  ],
+  "search": "technicien salle blanche",
+  "research": false,
+  "related": [
+    "semiconductor-process-engineer",
+    "semiconductor-integration-engineer",
+    "quality-control-technician"
+  ],
+  "sources": [
+    {
+      "name": "Offre Technicien.ne Process, Soitec à Bernin, relayée par l'agrégateur freehire.me (ATS iCIMS)",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/technicien-ne-process-soitec-fr-zg6hj6ml"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien.ne Process, Soitec à Bernin, relayée par l'agrégateur freehire.me (offre d'origine sur l'ATS iCIMS de Soitec, non retrouvée)",
+      "url": "https://freehire.me/jobs/technicien-ne-process-soitec-fr-zg6hj6ml",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien microélectronique, Groupe Piment aux Ulis, relayée par l'agrégateur freehire.me (offre d'origine Hellowork)",
+      "url": "https://freehire.me/jobs/technicien-ne-microelectronique-h-f-groupe-piment-jh2ftz2w",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien.ne de maintenance, Soitec à Bernin, relayée par l'agrégateur freehire.me",
+      "url": "https://freehire.me/jobs/technicien-ne-de-maintenance-soitec-fr-7gxas5gg",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien de fabrication semaine nuit, Lynred, relayée par l'agrégateur freehire.me (ATS Talentsoft)",
+      "url": "https://freehire.me/jobs/technicien-de-fabrication-semaine-nuit-h-f-lynred-udfhsfsv",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de salle blanche fait tourner et surveille les équipements et les procédés de fabrication de composants microélectroniques dans un environnement contrôlé. Les offres consultées sont toutes des postes de technicien : bac plus deux ou trois en mesures physiques, chimie, matériaux ou microélectronique, ou niveau bac pour la fabrication, en équipes de jour, de nuit ou de week-end. Le doctorat n'est demandé dans aucune.",
+    "week": [
+      "Surveiller les procédés de salle blanche et résoudre rapidement les dérives techniques.",
+      "Réaliser des dépôts de couches minces, de la photolithographie, de la gravure sèche ou des mesures selon le poste.",
+      "Participer à l'installation et à la qualification de nouveaux équipements.",
+      "Travailler avec la maintenance et les opérateurs pour tenir la production.",
+      "Servir de référent technique et former les équipes de fabrication."
+    ],
+    "skills": [
+      {
+        "text": "Pratique de la salle blanche et de ses règles",
+        "phd": true
+      },
+      {
+        "text": "Procédés : dépôt de couches minces, photolithographie, gravure",
+        "phd": true
+      },
+      {
+        "text": "Mesures physiques et métrologie de surface",
+        "phd": true
+      },
+      {
+        "text": "Maintenance d'équipements de procédé",
+        "phd": false
+      },
+      {
+        "text": "Rigueur et travail en équipes",
+        "phd": false
+      },
+      {
+        "text": "Anglais de base",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de technicien process de Soitec à Bernin demande un bac plus deux ou trois en mesures physiques, chimie ou matériaux (ou équivalent), sans durée d'expérience précisée, avec des horaires alternés de jour, de nuit et de week-end.",
+      "L'offre de technicien microélectronique relayée par Groupe Piment, pour une entreprise partenaire des Ulis, exige une licence en microélectronique, électronique, mesures physiques ou matériaux et une première expérience sur un poste similaire ; une habilitation salle blanche est un plus.",
+      "L'offre de technicien de fabrication de Lynred à Veurey-Voroize, en CDD de six mois et en équipe de nuit, demande un niveau bac (technique de préférence) et de deux à cinq ans d'expérience minimum."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire d'embauche pour ce métier. Les salaires annoncés dans les offres consultées sont donnés plus bas, dans la fiche de poste type."
+    },
+    "employers": [
+      "Soitec à Bernin, qui recrute des techniciens de process et de maintenance en salle blanche.",
+      "Lynred à Veurey-Voroize, fabricant de détecteurs infrarouges (actionnaires Safran et Thales d'après l'offre).",
+      "Groupe Piment, qui recrute des techniciens de microélectronique pour une entreprise partenaire aux Ulis (non nommée dans l'offre)."
+    ],
+    "edge": [
+      "Avoir déjà travaillé en salle blanche universitaire sur des équipements de dépôt ou de gravure : l'offre des Ulis cite une habilitation salle blanche comme un plus.",
+      "L'habitude de documenter précisément un procédé et ses dérives."
+    ],
+    "pitfalls": [
+      "Croire qu'un doctorat ouvre un poste d'ingénieur en salle blanche : les offres consultées sont des postes de technicien, sans mention du doctorat.",
+      "Sous-estimer le travail posté : l'offre de Soitec prévoit des semaines de jour, de nuit et des week-ends, celle de Lynred une équipe de nuit."
+    ],
+    "notForYou": [
+      "Vous voulez un poste d'ingénieur ou de cadre : ces offres sont des postes de technicien.",
+      "Vous refusez les horaires de nuit ou de week-end."
+    ],
+    "thisWeek": "Listez les équipements de salle blanche que vous avez utilisés en thèse et rapprochez-les des procédés cités dans l'offre des Ulis (dépôt de couches minces, photolithographie, gravure sèche, mesures de composants).",
+    "jobAd": {
+      "title": "Technicien(ne) process en salle blanche",
+      "employer": "Soitec (Bernin)",
+      "context": "Un fabricant de composants recrute un technicien process pour surveiller les procédés en salle blanche, résoudre les dérives et aider à qualifier de nouveaux équipements.",
+      "missions": [
+        "Surveiller quotidiennement les procédés de salle blanche.",
+        "Résoudre rapidement les dérives techniques.",
+        "Soutenir l'amélioration continue des procédés.",
+        "Aider à installer et à qualifier de nouveaux équipements.",
+        "Servir de référent technique et former les équipes de fabrication."
+      ],
+      "profile": [
+        "Bac plus deux ou trois en mesures physiques, chimie, matériaux ou équivalent.",
+        "Durée d'expérience non précisée ; l'offre distingue technicien junior et technicien expérimenté.",
+        "Horaires alternés de jour, de nuit et de week-end.",
+        "Rigueur et sens du travail en équipe."
+      ],
+      "conditions": [
+        "Salaire annoncé de 33 à 41 k€ brut par an pour un technicien junior et de 37 à 52 k€ pour un technicien expérimenté, selon l'horaire, avec primes d'équipe et treizième mois (offre Technicien.ne Process, freehire.me, consultée en décembre 2026).",
+        "Salaire annoncé de 32 à 35 k€ pour le poste de technicien microélectronique aux Ulis, en horaire de journée (offre Technicien microélectronique, freehire.me, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The cleanroom technician runs and monitors the equipment and processes used to make microelectronic components in a controlled environment. The ads consulted are all technician posts: two- or three-year post-baccalaureate level in physical measurements, chemistry, materials or microelectronics, or baccalaureate level for manufacturing, on day, night or weekend shifts. None of them asks for a PhD.",
+    "week": [
+      "Monitor cleanroom processes and quickly resolve technical drifts.",
+      "Carry out thin-film deposition, photolithography, dry etching or measurements depending on the post.",
+      "Take part in installing and qualifying new equipment.",
+      "Work with maintenance and operators to keep production running.",
+      "Act as a technical referent and train the manufacturing teams."
+    ],
+    "skills": [
+      {
+        "text": "Practice of the cleanroom and its rules",
+        "phd": true
+      },
+      {
+        "text": "Processes: thin-film deposition, photolithography, etching",
+        "phd": true
+      },
+      {
+        "text": "Physical measurements and surface metrology",
+        "phd": true
+      },
+      {
+        "text": "Maintenance of process equipment",
+        "phd": false
+      },
+      {
+        "text": "Rigour and shift work",
+        "phd": false
+      },
+      {
+        "text": "Basic English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The process technician ad from Soitec in Bernin asks for a two- or three-year post-baccalaureate level in physical measurements, chemistry or materials (or equivalent), with no length of experience stated, on alternating day, night and weekend shifts.",
+      "The microelectronics technician ad relayed by Groupe Piment, for a partner company in Les Ulis, requires a bachelor's degree in microelectronics, electronics, physical measurements or materials and a first experience in a similar role; cleanroom certification is a plus.",
+      "The manufacturing technician ad from Lynred in Veurey-Voroize, a six-month fixed-term contract on the night shift, asks for a baccalaureate level (technical preferred) and a minimum of two to five years of experience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a starting salary for this job. The salaries advertised in the ads consulted are given below, in the model job ad."
+    },
+    "employers": [
+      "Soitec in Bernin, which recruits process and maintenance technicians for the cleanroom.",
+      "Lynred in Veurey-Voroize, an infrared detector maker (shareholders Safran and Thales according to the ad).",
+      "Groupe Piment, which recruits microelectronics technicians for a partner company in Les Ulis (not named in the ad)."
+    ],
+    "edge": [
+      "Having already worked in a university cleanroom on deposition or etching equipment: the Les Ulis ad cites cleanroom certification as a plus.",
+      "The habit of documenting a process and its drifts precisely."
+    ],
+    "pitfalls": [
+      "Believing a PhD opens an engineer post in the cleanroom: the ads consulted are technician posts and do not mention the PhD.",
+      "Underestimating shift work: the Soitec ad has day, night and weekend shifts, the Lynred one a night team."
+    ],
+    "notForYou": [
+      "You want an engineer or manager post: these ads are technician posts.",
+      "You refuse night or weekend hours."
+    ],
+    "thisWeek": "List the cleanroom equipment you used in your thesis and match it with the processes cited in the Les Ulis ad (thin-film deposition, photolithography, dry etching, component measurements).",
+    "jobAd": {
+      "title": "Cleanroom process technician",
+      "employer": "Soitec (Bernin)",
+      "context": "A component maker recruits a process technician to monitor cleanroom processes, resolve drifts and help qualify new equipment.",
+      "missions": [
+        "Monitor cleanroom processes daily.",
+        "Quickly resolve technical drifts.",
+        "Support continuous process improvement.",
+        "Help install and qualify new equipment.",
+        "Act as a technical referent and train the manufacturing teams."
+      ],
+      "profile": [
+        "Two- or three-year post-baccalaureate level in physical measurements, chemistry, materials or equivalent.",
+        "Length of experience not stated; the ad distinguishes junior from experienced technicians.",
+        "Alternating day, night and weekend shifts.",
+        "Rigour and team spirit."
+      ],
+      "conditions": [
+        "Salary advertised at €33k to €41k gross per year for a junior technician and €37k to €52k for an experienced technician, depending on shift, with team bonuses and a 13th month (Technicien.ne Process ad, freehire.me, consulted December 2026).",
+        "Salary advertised at €32k to €35k for the microelectronics technician post in Les Ulis, day shift (Technicien microélectronique ad, freehire.me, consulted December 2026)."
+      ]
+    }
+  }
+}

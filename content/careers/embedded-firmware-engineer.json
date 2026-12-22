@@ -1,0 +1,240 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "embedded-firmware-engineer",
+  "slug": "ingenieur-firmware",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur firmware",
+    "Ingénieur logiciel embarqué",
+    "Embedded Software Engineer",
+    "Ingénieur système embarqué",
+    "Firmware Engineer"
+  ],
+  "search": "ingénieur logiciel embarqué",
+  "research": false,
+  "related": [
+    "iot-architect",
+    "industrial-it-engineer",
+    "medical-electronics-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Logiciel embarqué senior à Paris, Kickmaker (conception de produits pour ses clients), Lever (annonce affichée comme ouverte, sans date de publication)",
+      "url": "https://jobs.lever.co/kickmaker/c2efd6a7-9a41-43e2-97b5-28788a8cc9e5",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Logiciel embarqué à Lyon, Kickmaker (conception de produits pour ses clients), Lever (annonce affichée comme ouverte, sans date de publication)",
+      "url": "https://jobs.lever.co/kickmaker/9172db4d-a43f-4b03-b442-54063206991b",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur système embarqué, Primal (objets connectés), Welcome to the Jungle (annonce ouverte, publiée il y a dix-huit jours)",
+      "url": "https://www.welcometothejungle.com/en/companies/primal/jobs/ingenieur-systeme-embarque-h-f_clapiers_PRIMA_NRVKb5W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur firmware écrit le logiciel embarqué qui fait fonctionner une carte électronique : microcontrôleur, capteurs, liaisons sans fil, souvent en C et C++ et au plus près du matériel. Les trois annonces consultées sont des postes confirmés, qui demandent au moins cinq ans d'expérience : c'est un métier où il faut d'abord se construire un portfolio.",
+    "week": [
+      "Définir les exigences avec le client ou l'équipe produit, puis concevoir et développer le firmware.",
+      "Mettre au point le logiciel sur la carte avec l'oscilloscope et l'analyseur logique, en lisant les schémas électroniques.",
+      "Écrire des tests unitaires et fonctionnels et la documentation technique.",
+      "Faire tourner l'intégration et le déploiement continus sur le code embarqué.",
+      "Travailler en sprints, en intégrant les retours du client ou des équipes de test et d'industrialisation."
+    ],
+    "skills": [
+      {
+        "text": "C et C++ sur microcontrôleurs (familles STM et ESP, puces Nordic)",
+        "phd": false
+      },
+      {
+        "text": "Linux embarqué : Yocto et Qt",
+        "phd": false
+      },
+      {
+        "text": "Bus et protocoles : CAN, liaisons série, UART, SPI, et sans fil comme BLE, LoRa ou LTE",
+        "phd": false
+      },
+      {
+        "text": "Lecture de schémas électroniques et mesure avec oscilloscope et analyseur logique",
+        "phd": false
+      },
+      {
+        "text": "Tests unitaires et fonctionnels, outils de test en Python, intégration continue",
+        "phd": false
+      },
+      {
+        "text": "Rédiger des spécifications et une documentation technique",
+        "phd": true
+      },
+      {
+        "text": "Anglais, exigé dans les annonces de la société de développement de produits",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Les annonces consultées demandent un diplôme d'ingénieur ou un master en informatique embarquée, ou un bac plus cinq en électronique embarquée.",
+      "Les trois annonces demandent au moins cinq ans de développement firmware ou de rôle similaire : aucune n'est un premier poste. Visez d'abord les stages, thèses CIFRE ou postes de développeur embarqué chez un fabricant pour construire cette expérience.",
+      "Une thèse qui a demandé de programmer des instruments, des cartes ou des capteurs peut servir de preuve de pratique : montrez le code, les cartes utilisées et les mesures."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille «   informatique industrielle et technique » (dont ingénieur informatique embarquée, ingénieur informatique industrielle, chef de projet informatique industrielle) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 39 et 71 k€ (Apec, édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Aucune des annonces consultées ne publie de montant ; l'une indique un salaire fixe selon l'expérience, avec une prime collective d'environ un à deux mois de salaire."
+    },
+    "employers": [
+      "Fabricants d'objets connectés, comme Primal (solutions connectées pour la santé, l'environnement et la piscine), d'après son annonce.",
+      "Société de développement de produits travaillant pour des clients, comme Kickmaker (robotique, médical, mobilité, électronique grand public, objets connectés), qui recrute à Paris et à Lyon d'après ses annonces."
+    ],
+    "edge": [
+      "Un projet public de firmware complet sur microcontrôleur : pilotes de capteurs, protocole de communication, tests et documentation.",
+      "Savoir lire un schéma et mesurer un signal à l'oscilloscope : les annonces le demandent.",
+      "Connaître la chaîne complète jusqu'à la production : certification, tests de production, documentation, que l'annonce d'un fabricant demande d'accompagner."
+    ],
+    "pitfalls": [
+      "Ne maîtriser que le C sur PC : les annonces demandent le temps réel sur microcontrôleur, les bus de terrain et le sans-fil.",
+      "Postuler à un poste confirmé en comptant sur la thèse seule : les annonces consultées demandent cinq ans de firmware.",
+      "Négliger les tests et l'intégration continue, que les annonces placent dans les missions."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas déboguer pendant des heures avec une sonde, un oscilloscope et une carte qui ne répond pas.",
+      "Vous préférez travailler uniquement sur un ordinateur, sans toucher au matériel électronique."
+    ],
+    "thisWeek": "Prenez une carte de développement à microcontrôleur, écrivez un pilote pour un capteur, mesurez le signal à l'oscilloscope si vous le pouvez, et publiez le code avec le schéma de câblage.",
+    "jobAd": {
+      "title": "Ingénieur logiciel embarqué",
+      "employer": "Fabricant d'objets connectés ou société de développement de produits pour ses clients",
+      "context": "L'équipe développe le logiciel embarqué de produits électroniques connectés : microcontrôleurs, capteurs, liaisons sans fil, parfois Linux embarqué. Le poste travaille avec les équipes logicielles, les tests et l'industrialisation, ou directement avec le client.",
+      "missions": [
+        "Définir les exigences avec le client, puis concevoir et développer le firmware et le logiciel.",
+        "Concevoir l'architecture matérielle et logicielle d'un équipement, réaliser des prototypes et les tester.",
+        "Développer des protocoles de communication avec les équipes logicielles.",
+        "Écrire des tests unitaires et fonctionnels ainsi que la documentation.",
+        "Assurer l'intégration et le déploiement continus, en sprints itératifs intégrant les retours du client.",
+        "Accompagner la préindustrialisation (dossiers de certification, d'homologation et de brevet, tests de production) ou, chez la société de développement, la qualité, l'hygiène et la sécurité, l'écoconception et la relocalisation industrielle."
+      ],
+      "profile": [
+        "Un diplôme d'ingénieur ou un master en informatique embarquée, ou un bac plus cinq en électronique embarquée.",
+        "Au moins cinq ans de développement firmware pour un produit embarqué, ou dans un rôle similaire.",
+        "C et C++ sur microcontrôleurs (familles STM et ESP, Nordic), Linux embarqué avec Yocto et Qt selon l'annonce.",
+        "CAN, liaisons série, UART, SPI ; BLE, LoRa, LTE ; lecture de schémas, oscilloscope, analyseur logique.",
+        "Anglais exigé ; contrôle de moteurs et algorithmes d'asservissement appréciés."
+      ],
+      "conditions": [
+        "CDI, avec statut cadre dans l'une des annonces.",
+        "Sur site à Paris et à Lyon pour deux annonces ; télétravail occasionnel dans la troisième, près de Montpellier.",
+        "Salaire non précisé : l'annonce de Primal cite un salaire fixe selon l'expérience et une prime collective d'environ un à deux mois de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A firmware engineer writes the embedded software that makes an electronic board work: microcontroller, sensors, wireless links, often in C and C++ and close to the hardware. The three ads consulted are experienced posts asking for at least five years of experience: this is a field where you must first build a portfolio.",
+    "week": [
+      "Define requirements with the client or product team, then design and develop the firmware.",
+      "Bring up the software on the board with the oscilloscope and the logic analyser, reading the electronic schematics.",
+      "Write unit and functional tests and the technical documentation.",
+      "Run continuous integration and deployment on the embedded code.",
+      "Work in sprints, incorporating feedback from the client or from the test and industrialisation teams."
+    ],
+    "skills": [
+      {
+        "text": "C and C++ on microcontrollers (STM and ESP families, Nordic chips)",
+        "phd": false
+      },
+      {
+        "text": "Embedded Linux: Yocto and Qt",
+        "phd": false
+      },
+      {
+        "text": "Buses and protocols: CAN, serial links, UART, SPI, and wireless such as BLE, LoRa or LTE",
+        "phd": false
+      },
+      {
+        "text": "Reading electronic schematics and measuring with an oscilloscope and a logic analyser",
+        "phd": false
+      },
+      {
+        "text": "Unit and functional tests, Python test tools, continuous integration",
+        "phd": false
+      },
+      {
+        "text": "Writing specifications and technical documentation",
+        "phd": true
+      },
+      {
+        "text": "English, required in the product-development firm's ads",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ads consulted ask for an engineering degree or a master's in embedded computing, or a bac plus five in embedded electronics.",
+      "All three ads ask for at least five years of firmware development or a similar role: none is a first post. Aim first for internships, CIFRE PhDs or embedded developer posts at a manufacturer to build that experience.",
+      "A PhD that required programming instruments, boards or sensors can serve as proof of practice: show the code, the boards used and the measurements."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"industrial and technical computing\" family (including embedded computing engineer, industrial computing engineer, industrial computing project manager) among private-sector managers: median €51k gross per year (fixed and variable); 80% earn between €39k and €71k (Apec, 2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. None of the ads consulted states an amount; one mentions a fixed salary depending on experience, with a collective bonus of about one to two months' salary."
+    },
+    "employers": [
+      "Manufacturers of connected objects, such as Primal (connected solutions for health, the environment and swimming pools), according to its ad.",
+      "A product-development firm working for clients, such as Kickmaker (robotics, medical, mobility, consumer electronics, connected objects), which recruits in Paris and Lyon according to its ads."
+    ],
+    "edge": [
+      "A public, complete firmware project on a microcontroller: sensor drivers, a communication protocol, tests and documentation.",
+      "Being able to read a schematic and measure a signal with an oscilloscope: the ads ask for it.",
+      "Knowing the whole chain up to production: certification, production tests, documentation, which a manufacturer's ad asks you to support."
+    ],
+    "pitfalls": [
+      "Mastering only C on a PC: the ads ask for real-time work on microcontrollers, fieldbuses and wireless.",
+      "Applying to an experienced post counting on the thesis alone: the ads consulted ask for five years of firmware.",
+      "Neglecting tests and continuous integration, which the ads place in the missions."
+    ],
+    "notForYou": [
+      "You do not like debugging for hours with a probe, an oscilloscope and a board that does not respond.",
+      "You prefer to work only on a computer, without touching electronic hardware."
+    ],
+    "thisWeek": "Take a microcontroller development board, write a driver for a sensor, measure the signal with an oscilloscope if you can, and publish the code with the wiring diagram.",
+    "jobAd": {
+      "title": "Embedded software engineer",
+      "employer": "Manufacturer of connected objects or product-development firm working for clients",
+      "context": "The team develops the embedded software of connected electronic products: microcontrollers, sensors, wireless links, sometimes embedded Linux. The post works with the software, test and industrialisation teams, or directly with the client.",
+      "missions": [
+        "Define requirements with the client, then design and develop the firmware and software.",
+        "Design the hardware and software architecture of equipment, build prototypes and test them.",
+        "Develop communication protocols with the software teams.",
+        "Write unit and functional tests as well as the documentation.",
+        "Run continuous integration and deployment, in iterative sprints that incorporate client feedback.",
+        "Support pre-industrialisation (certification, homologation and patent files, production tests) or, at the product-development firm, quality, health and safety, eco-design and industrial relocalisation."
+      ],
+      "profile": [
+        "An engineering degree or a master's in embedded computing, or a bac plus five in embedded electronics.",
+        "At least five years of firmware development for an embedded product, or in a similar role.",
+        "C and C++ on microcontrollers (STM and ESP families, Nordic), embedded Linux with Yocto and Qt depending on the ad.",
+        "CAN, serial links, UART, SPI; BLE, LoRa, LTE; schematic reading, oscilloscope, logic analyser.",
+        "English required; motor control and servo-control algorithms appreciated."
+      ],
+      "conditions": [
+        "Permanent contract, with managerial (cadre) status in one ad.",
+        "On site in Paris and Lyon for two ads; occasional remote work in the third, near Montpellier.",
+        "Salary not stated: the Primal ad cites a fixed salary depending on experience and a collective bonus of about one to two months' salary."
+      ]
+    }
+  }
+}

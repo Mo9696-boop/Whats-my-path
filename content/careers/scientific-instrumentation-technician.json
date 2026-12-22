@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "scientific-instrumentation-technician",
+  "slug": "technicien-instrumentation-scientifique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien d'instrumentation scientifique",
+    "Technicien instrumentation et mesures",
+    "Technicien mesures physiques et métrologie",
+    "Technicien bancs de test",
+    "Instrumentation technician"
+  ],
+  "search": "technicien instrumentation mesures",
+  "research": false,
+  "related": [
+    "metrology-technician-engineer",
+    "r-d-lab-technician",
+    "industrial-maintenance-technician"
+  ],
+  "sources": [
+    {
+      "name": "Onisep, fiche Technicien / Technicienne en métrologie (métier voisin)",
+      "year": 2026,
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/technicien-technicienne-en-metrologie"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien mesures physiques métrologie et instrumentation, Chauvin Arnoux (Manumesure) à Eckbolsheim, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/chauvin-arnoux/jobs/technicien-mesures-physiques-metrologie-et-instrumentation-h-f_eckbolsheim_l6pjfvgl",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien en mesures physiques, laboratoire d'acoustique au travail de l'INRS en Lorraine, site de l'INRS (dates de la page incohérentes, à vérifier)",
+      "url": "https://www.inrs.fr/footer/consulter-offres-emploi/IET-02-ACT-I-RHL-26.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien instrumentation, CEA Marcoule, relayée par l'agrégateur freehire.me (source d'origine Talentsoft)",
+      "url": "https://freehire.me/jobs/technicien-instrumentation-h-f-cea-bvnvibim",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien d'instrumentation vérifie, étalonne, installe et dépanne des instruments de mesure et des bancs d'essai, chez un fabricant de métrologie, dans un laboratoire d'organisme de prévention ou dans un centre de recherche appliquée et nucléaire. Les offres consultées demandent un diplôme de niveau bac plus deux ou bac plus trois (mesures physiques, électronique, instrumentation) et vont de débutant accepté à trois à cinq ans d'expérience. Ce n'est pas un métier de docteur : aucune offre ne valorise la thèse, et les salaires annoncés sont ceux de postes de technicien.",
+    "week": [
+      "Vérifier et étalonner les instruments de mesure d'un client (électricité, pesée, température, pression, dimensionnel).",
+      "Réaliser des essais fonctionnels en laboratoire ou sur site selon un protocole défini.",
+      "Analyser la cohérence des résultats et signaler les anomalies ou les dérives.",
+      "Installer, raccorder et mettre en service des capteurs et des instruments de mesure sur une installation, ou monter un banc d'essai et le programmer.",
+      "Rédiger les rapports de métrologie remis au client."
+    ],
+    "skills": [
+      {
+        "text": "Étalonnage et vérification d'instruments de mesure",
+        "phd": false
+      },
+      {
+        "text": "Mise en service de capteurs et d'instruments de mesure et de contrôle",
+        "phd": false
+      },
+      {
+        "text": "Lecture de documents techniques et rédaction de rapports",
+        "phd": true
+      },
+      {
+        "text": "Programmation de bancs d'essai et d'acquisition (Matlab, Python, LabVIEW)",
+        "phd": true
+      },
+      {
+        "text": "Bases de traitement du signal et de capteurs",
+        "phd": true
+      },
+      {
+        "text": "Rigueur et sens de l'organisation",
+        "phd": false
+      },
+      {
+        "text": "Anglais de niveau intermédiaire",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Chauvin Arnoux (agence Manumesure, Eckbolsheim) accepte les débutants et cite des diplômes allant du bac professionnel au BTS ou au BUT en mesures physiques ou en électronique.",
+      "L'offre de l'INRS, pour son laboratoire d'acoustique au travail en Lorraine, accepte les débutants avec un BUT mesures physiques ou une licence professionnelle de métrologie industrielle.",
+      "L'offre du CEA à Marcoule demande un diplôme de niveau bac plus deux ou bac plus trois en instrumentation, mesures physiques, électrotechnique ou automatique, et de trois à cinq ans d'expérience, avec du travail posté pendant les semaines d'essais."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche Onisep « technicien en métrologie », métier voisin : niveau minimum d'accès bac + 2 ; salaire de débutant affiché de 2000 €.",
+          "source": 0
+        }
+      ],
+      "note": "Cette fiche porte sur un métier voisin, la métrologie ; les offres consultées affichent leurs propres montants, donnés plus bas dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants et prestataires d'instruments de mesure, comme Chauvin Arnoux et son agence de métrologie Manumesure.",
+      "Organismes de prévention disposant de laboratoires de mesure, comme l'INRS en Lorraine.",
+      "Organismes de recherche appliquée et nucléaire, comme le CEA à Marcoule."
+    ],
+    "edge": [
+      "Une pratique de l'instrumentation de laboratoire, de la programmation d'acquisition et de la lecture critique de mesures.",
+      "L'autonomie dans le montage d'un banc d'essai complet."
+    ],
+    "pitfalls": [
+      "Postuler à un poste de technicien en insistant sur le doctorat : l'employeur cherche une expérience pratique de niveau technicien.",
+      "Sous-estimer les contraintes de certains sites, comme le travail posté pendant les semaines d'essais et la gestion de matières nucléaires et de déchets à Marcoule."
+    ],
+    "notForYou": [
+      "Vous voulez un poste de cadre ou d'ingénieur.",
+      "Vous refusez des déplacements chez les clients ou le travail en équipes."
+    ],
+    "thisWeek": "Listez les instruments de mesure que vous avez étalonnés ou mis en service pendant votre thèse, avec la grandeur mesurée et l'incertitude, pour en faire un paragraphe de candidature.",
+    "jobAd": {
+      "title": "Technicien(ne) en mesures physiques, métrologie et instrumentation",
+      "employer": "Fabricant ou prestataire d'instruments de mesure",
+      "context": "Un fabricant d'instruments de mesure recrute un technicien pour vérifier et étalonner les instruments de ses clients, en laboratoire et sur site.",
+      "missions": [
+        "Vérifier et étalonner les instruments de mesure des clients.",
+        "Réaliser des essais fonctionnels en laboratoire et sur site client.",
+        "Analyser la cohérence des résultats et signaler les anomalies ou dérives.",
+        "Rédiger les documents de métrologie destinés aux clients.",
+        "Participer aux actions d'amélioration du laboratoire."
+      ],
+      "profile": [
+        "Bac professionnel, BTS, DUT ou BUT en mesures physiques, électronique ou électrotechnique.",
+        "Une première expérience en mesures physiques, métrologie ou instrumentation est appréciée ; les débutants sont acceptés.",
+        "Lecture de documents techniques, rédaction de rapports, rigueur.",
+        "Poste principalement en itinérance chez les clients."
+      ],
+      "conditions": [
+        "CDI à Eckbolsheim, sans télétravail, poste principalement en itinérance chez les clients.",
+        "Salaire annoncé à partir de 2000 € par mois, avec primes et avantages dont un véhicule de service (offre Technicien mesures physiques métrologie et instrumentation, Welcome to the Jungle, consultée en décembre 2026).",
+        "Autre offre de laboratoire : à partir de 32 k€ brut par an (offre Technicien en mesures physiques, INRS, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The instrumentation technician checks, calibrates, installs and troubleshoots measuring instruments and test benches, at a metrology manufacturer, in a prevention body's laboratory or in an applied and nuclear research centre. The ads consulted ask for a two- or three-year post-baccalaureate diploma (physical measurements, electronics, instrumentation) and range from beginners accepted to three to five years of experience. It is not a doctor's job: no ad values the thesis, and the advertised pay is that of technician posts.",
+    "week": [
+      "Check and calibrate a customer's measuring instruments (electricity, weighing, temperature, pressure, dimensional).",
+      "Carry out functional tests in the laboratory or on site against a defined protocol.",
+      "Analyse the consistency of the results and report anomalies or drift.",
+      "Install, connect and commission sensors and measuring instruments on a plant, or build a test bench and program it.",
+      "Write the metrology reports handed to the customer."
+    ],
+    "skills": [
+      {
+        "text": "Calibration and verification of measuring instruments",
+        "phd": false
+      },
+      {
+        "text": "Commissioning of sensors and measurement and control instruments",
+        "phd": false
+      },
+      {
+        "text": "Reading technical documents and writing reports",
+        "phd": true
+      },
+      {
+        "text": "Programming test and acquisition benches (Matlab, Python, LabVIEW)",
+        "phd": true
+      },
+      {
+        "text": "Basics of signal processing and sensors",
+        "phd": true
+      },
+      {
+        "text": "Rigour and organisation",
+        "phd": false
+      },
+      {
+        "text": "Intermediate English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Chauvin Arnoux ad (Manumesure agency, Eckbolsheim) accepts beginners and lists diplomas from a vocational baccalaureate to a BTS or BUT in physical measurements or electronics.",
+      "The INRS ad, for its occupational acoustics laboratory in Lorraine, accepts beginners with a BUT in physical measurements or a professional licence in industrial metrology.",
+      "The CEA ad in Marcoule asks for a two- or three-year post-baccalaureate diploma in instrumentation, physical measurements, electrical engineering or automation, and three to five years of experience, with shift work during test weeks."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Onisep sheet \"metrology technician\", a neighbouring job: minimum entry level two years after the baccalaureate; advertised starting salary of €2000.",
+          "source": 0
+        }
+      ],
+      "note": "This sheet covers a neighbouring job, metrology; the ads consulted show their own amounts, given below in the model job ad."
+    },
+    "employers": [
+      "Measuring instrument makers and providers, such as Chauvin Arnoux and its metrology agency Manumesure.",
+      "Prevention bodies with measurement laboratories, such as INRS in Lorraine.",
+      "Applied and nuclear research bodies, such as the CEA in Marcoule."
+    ],
+    "edge": [
+      "A practice of laboratory instrumentation, acquisition programming and critical reading of measurements.",
+      "Autonomy in building a complete test bench."
+    ],
+    "pitfalls": [
+      "Applying for a technician post while stressing the PhD: the employer wants hands-on technician-level experience.",
+      "Underestimating the constraints of some sites, such as shift work during test weeks and the handling of nuclear materials and waste at Marcoule."
+    ],
+    "notForYou": [
+      "You want a manager or engineer post.",
+      "You refuse travel to customers or shift work."
+    ],
+    "thisWeek": "List the measuring instruments you calibrated or commissioned during your thesis, with the quantity measured and the uncertainty, to make a paragraph for your application.",
+    "jobAd": {
+      "title": "Technician in physical measurements, metrology and instrumentation",
+      "employer": "Measuring instrument maker or provider",
+      "context": "A measuring instrument maker recruits a technician to check and calibrate its customers' instruments, in the laboratory and on site.",
+      "missions": [
+        "Check and calibrate customers' measuring instruments.",
+        "Carry out functional tests in the laboratory and at the customer's site.",
+        "Analyse the consistency of results and flag anomalies or drifts.",
+        "Write the metrology documents intended for customers.",
+        "Take part in laboratory improvement actions."
+      ],
+      "profile": [
+        "Vocational baccalaureate, BTS, DUT or BUT in physical measurements, electronics or electrical engineering.",
+        "A first experience in physical measurements, metrology or instrumentation is appreciated; beginners are accepted.",
+        "Reading technical documents, writing reports, rigour.",
+        "Post mainly itinerant at customers' sites."
+      ],
+      "conditions": [
+        "Permanent contract in Eckbolsheim, no remote work, mostly travelling to customers.",
+        "Salary advertised from €2000 per month, with bonuses and benefits including a company vehicle (Technicien mesures physiques métrologie et instrumentation ad, Welcome to the Jungle, consulted December 2026).",
+        "Another laboratory ad: from €32k gross per year (Technicien en mesures physiques ad, INRS, consulted December 2026)."
+      ]
+    }
+  }
+}
