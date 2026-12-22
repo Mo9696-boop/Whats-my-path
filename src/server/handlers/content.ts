@@ -24,7 +24,6 @@ export const CAREER_ALIASES: Record<string, string> = {
   'research-director': 'r-d-department-director',
   'research-manager': 'r-d-department-director',
   'science-writer': 'medical-writer',
-  'venture-capital-analyst': 'venture-associate',
 };
 
 function paramId(params: Params, key: string): string | null {

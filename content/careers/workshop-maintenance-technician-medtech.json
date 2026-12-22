@@ -12,11 +12,7 @@
   ],
   "search": "technicien atelier biomédical",
   "research": false,
-  "related": [
-    "field-service-technician-medtech",
-    "quality-control-technician",
-    "industrial-maintenance-technician"
-  ],
+  "related": ["field-service-technician-medtech", "quality-control-technician", "scientific-instrumentation-technician"],
   "sources": [
     {
       "name": "Snitem, fiche métier Technicien de maintenance atelier",

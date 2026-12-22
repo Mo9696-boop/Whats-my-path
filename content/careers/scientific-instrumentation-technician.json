@@ -12,11 +12,7 @@
   ],
   "search": "technicien instrumentation mesures",
   "research": false,
-  "related": [
-    "metrology-technician-engineer",
-    "r-d-lab-technician",
-    "industrial-maintenance-technician"
-  ],
+  "related": ["metrology-technician-engineer", "r-d-lab-technician", "workshop-maintenance-technician-medtech"],
   "sources": [
     {
       "name": "Onisep, fiche Technicien / Technicienne en métrologie (métier voisin)",

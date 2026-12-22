@@ -12,11 +12,7 @@
   ],
   "search": "ingénieur procédés chimie",
   "research": false,
-  "related": [
-    "catalysis-chemical-process-engineer",
-    "process-development-scientist",
-    "industrial-methods-engineer"
-  ],
+  "related": ["analytical-development-chemist", "process-development-scientist", "industrial-methods-engineer"],
   "sources": [
     {
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",

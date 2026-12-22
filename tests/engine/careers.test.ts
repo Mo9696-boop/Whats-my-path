@@ -11,9 +11,9 @@ const goals = new Set(content.options.goals.map((g) => g.id));
 const CURRENT_SECTORS = new Set((read('content/seed/sectors.json') as { id: string }[]).slice(0, 14).map((s) => s.id));
 
 describe('careers catalogue', () => {
-  it('publishes the 248 careers of the 2026-12-20 catalogue, in 14 sectors', () => {
+  it('publishes the 222 careers of the 2026-12-20 catalogue, in 14 sectors', () => {
     const pub = content.careers.filter((c) => c.published);
-    expect(pub).toHaveLength(248);
+    expect(pub).toHaveLength(222);
     expect(new Set(pub.map((c) => c.sector)).size).toBe(14);
   });
 

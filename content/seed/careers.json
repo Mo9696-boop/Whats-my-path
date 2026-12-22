@@ -1334,88 +1334,6 @@
     "published": true
   },
   {
-    "id": "packaging-manager",
-    "sector": "bioproduction",
-    "categories": [
-      "ops",
-      "strategy"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Packaging Manager",
-      "fr": "Responsable de conditionnement"
-    },
-    "description": {
-      "en": "Run the packaging workshop of an industrial site, organising teams and lines, tracking performance and leading investment and serialisation projects. You work in the pharmaceutical, cosmetics or food industry.",
-      "fr": "Dirigez l'atelier de conditionnement d'un site industriel, en organisant les équipes et les lignes, en suivant la performance et en pilotant les projets d'investissement et de sérialisation. Vous travaillez dans l'industrie pharmaceutique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "production-director",
-    "sector": "bioproduction",
-    "categories": [
-      "strategy",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 4,
-    "max_stage": 4,
-    "title": {
-      "en": "Production / Manufacturing Director",
-      "fr": "Directeur(trice) de production / fabrication"
-    },
-    "description": {
-      "en": "Direct all production activities of a site, setting targets, managing workshop heads and balancing cost, lead time, quality and safety. You work in the pharmaceutical, biotechnology, cosmetics or food industry.",
-      "fr": "Dirigez l'ensemble des activités de production d'un site, en fixant les objectifs, en encadrant les responsables d'atelier et en arbitrant entre coûts, délais, qualité et sécurité. Vous travaillez dans l'industrie pharmaceutique, biotechnologique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "industrial-site-director",
-    "sector": "bioproduction",
-    "categories": [
-      "strategy",
-      "ops",
-      "partnerships"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 4,
-    "max_stage": 4,
-    "title": {
-      "en": "Industrial Site Director",
-      "fr": "Directeur(trice) de site industriel"
-    },
-    "description": {
-      "en": "Take overall responsibility for an industrial site, from production and quality to safety, human resources and budget, and represent the site to the group and local authorities. You work in the pharmaceutical, chemical, cosmetics or food industry.",
-      "fr": "Prenez la responsabilité globale d'un site industriel, de la production à la qualité, à la sécurité, aux ressources humaines et au budget, et représentez le site auprès du groupe et des autorités locales. Vous travaillez dans l'industrie pharmaceutique, chimique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
     "id": "production-pharmacist",
     "sector": "bioproduction",
     "categories": [
@@ -1491,168 +1409,6 @@
     "description": {
       "en": "Design and test a product's packaging and packaging components, choosing materials, running compatibility tests and preparing industrialisation with suppliers. You work in the pharmaceutical, cosmetics or food industry.",
       "fr": "Concevez et testez les emballages et les articles de conditionnement d'un produit, en choisissant les matériaux, en réalisant les essais de compatibilité et en préparant l'industrialisation avec les fournisseurs. Vous travaillez dans l'industrie pharmaceutique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "lean-continuous-improvement-coordinator",
-    "sector": "bioproduction",
-    "categories": [
-      "ops",
-      "communication",
-      "data"
-    ],
-    "goals": [
-      "industry",
-      "consulting"
-    ],
-    "fields": [
-      "physics",
-      "chemistry",
-      "life_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Lean / Continuous Improvement Coordinator",
-      "fr": "Coordinateur(trice) amélioration continue / Chargé(e) de Lean"
-    },
-    "description": {
-      "en": "Identify waste and malfunctions in processes, run improvement workshops with shop-floor teams and roll out lean tools. You work at a pharmaceutical, cosmetics or food industrial site.",
-      "fr": "Repérez les pertes et les dysfonctionnements dans les processus, animez des chantiers d'amélioration avec les équipes de terrain et déployez les outils du lean. Vous travaillez sur un site industriel pharmaceutique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "planning-scheduling-manager",
-    "sector": "bioproduction",
-    "categories": [
-      "ops",
-      "data"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "math",
-      "physics",
-      "social"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Planning & Scheduling Manager",
-      "fr": "Responsable planning / ordonnancement"
-    },
-    "description": {
-      "en": "Build production plans from sales forecasts, stock levels and workshop capacity, then adjust the daily schedule to meet deadlines. You work at a pharmaceutical, cosmetics or food industrial site.",
-      "fr": "Construisez les plans de production à partir des prévisions de ventes, des stocks et des capacités des ateliers, puis ajustez l'ordonnancement au quotidien pour tenir les délais. Vous travaillez sur un site industriel pharmaceutique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "supply-chain-manager",
-    "sector": "bioproduction",
-    "categories": [
-      "ops",
-      "strategy",
-      "data"
-    ],
-    "goals": [
-      "industry",
-      "consulting"
-    ],
-    "fields": [
-      "physics",
-      "social",
-      "math"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Supply Chain Manager / Project Lead",
-      "fr": "Responsable / Chef(fe) de projet supply chain"
-    },
-    "description": {
-      "en": "Steer the flow of materials and products from suppliers to customers, coordinating purchasing, production, storage and distribution to keep products available at the right cost. You work in an industrial group in health, chemicals or food.",
-      "fr": "Pilotez les flux de matières et de produits, des fournisseurs jusqu'aux clients, en coordonnant les achats, la production, le stockage et la distribution pour garantir la disponibilité des produits au meilleur coût. Vous travaillez dans un groupe industriel de la santé, de la chimie ou de l'agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "logistics-manager",
-    "sector": "bioproduction",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics",
-      "social"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Logistics Manager / Technician",
-      "fr": "Responsable / Technicien(ne) logistique"
-    },
-    "description": {
-      "en": "Organise the receipt, storage and shipping of products while guaranteeing traceability and proper storage conditions, from the cold chain to hazardous goods. You work in a warehouse or a pharmaceutical, cosmetics or food production site.",
-      "fr": "Organisez la réception, le stockage et l'expédition des produits en garantissant leur traçabilité et le respect des conditions de conservation, de la chaîne du froid aux produits dangereux. Vous travaillez dans un entrepôt ou sur un site de production pharmaceutique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "industrial-buyer",
-    "sector": "bioproduction",
-    "categories": [
-      "partnerships",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "physics",
-      "social"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Industrial Buyer",
-      "fr": "Acheteur(euse) industriel(le)"
-    },
-    "description": {
-      "en": "Select suppliers of raw materials, equipment or services, negotiate prices and contracts, and monitor supply quality. You work in the purchasing department of a pharmaceutical, chemical, cosmetics or food industrial group.",
-      "fr": "Sélectionnez les fournisseurs de matières premières, d'équipements ou de services, négociez les prix et les contrats, et suivez la qualité des approvisionnements. Vous travaillez au service achats d'un groupe industriel pharmaceutique, chimique, cosmétique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "industrial-maintenance-technician",
-    "sector": "bioproduction",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Industrial Maintenance Technician / Manager",
-      "fr": "Technicien(ne) / Responsable de maintenance industrielle"
-    },
-    "description": {
-      "en": "Carry out preventive and corrective maintenance on production equipment and utilities, diagnose breakdowns and help make installations more reliable. You work at a pharmaceutical, chemical or food industrial site and can move up to head the maintenance department.",
-      "fr": "Assurez la maintenance préventive et corrective des équipements de production et des utilités, diagnostiquez les pannes et participez à l'amélioration de la fiabilité des installations. Vous travaillez sur un site industriel pharmaceutique, chimique ou agroalimentaire et pouvez évoluer vers la direction du service maintenance."
     },
     "published": true
   },
@@ -3424,34 +3180,6 @@
     "published": true
   },
   {
-    "id": "digital-twin-specialist",
-    "sector": "software-it",
-    "categories": [
-      "data",
-      "design"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "physics",
-      "cs_data",
-      "math"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Digital Twin Specialist",
-      "fr": "Spécialiste en jumeau numérique"
-    },
-    "description": {
-      "en": "Build digital replicas of plants, equipment or buildings, fed by sensor data and simulation models, to anticipate failures and optimise how they run. You work for manufacturers, software vendors or engineering firms.",
-      "fr": "Construisez des répliques numériques d'usines, d'équipements ou de bâtiments, alimentées par des données de capteurs et des modèles de simulation, pour anticiper les pannes et optimiser leur fonctionnement. Vous travaillez chez des industriels, des éditeurs de logiciels ou des sociétés d'ingénierie."
-    },
-    "published": true
-  },
-  {
     "id": "connected-medical-applications-manager",
     "sector": "software-it",
     "categories": [
@@ -3590,33 +3318,6 @@
     "published": true
   },
   {
-    "id": "virtual-production-supervisor",
-    "sector": "software-it",
-    "categories": [
-      "ops",
-      "design"
-    ],
-    "goals": [
-      "industry",
-      "startup"
-    ],
-    "fields": [
-      "cs_data",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Virtual Production Supervisor",
-      "fr": "Superviseur(euse) de production virtuelle"
-    },
-    "description": {
-      "en": "Coordinate virtual-production shoots, where digital sets rendered in real time are displayed on LED walls behind the actors. You bridge directors, technical crews and graphic artists, for film, series, advertising or video game studios.",
-      "fr": "Coordonnez les tournages en production virtuelle, où des décors numériques calculés en temps réel s'affichent sur des murs d'écrans derrière les acteurs. Vous faites le lien entre réalisation, équipes techniques et graphistes, pour des studios de cinéma, de séries, de publicité ou de jeu vidéo."
-    },
-    "published": true
-  },
-  {
     "id": "no-code-product-builder",
     "sector": "software-it",
     "categories": [
@@ -3640,35 +3341,6 @@
     "description": {
       "en": "Build apps, automations and internal tools quickly with no-code and low-code platforms, without writing everything from scratch. You turn teams' needs into usable prototypes, at start-ups, specialist agencies or as a freelancer.",
       "fr": "Créez rapidement des applications, des automatisations et des outils internes à l'aide de plateformes sans code ou à faible code, sans tout programmer vous-même. Vous traduisez les besoins des équipes en prototypes utilisables, dans des start-up, des agences spécialisées ou en indépendant."
-    },
-    "published": true
-  },
-  {
-    "id": "green-it-manager",
-    "sector": "software-it",
-    "categories": [
-      "strategy",
-      "data",
-      "ops"
-    ],
-    "goals": [
-      "industry",
-      "consulting",
-      "policy"
-    ],
-    "fields": [
-      "cs_data",
-      "env_sci"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Green IT Manager",
-      "fr": "Responsable Green IT"
-    },
-    "description": {
-      "en": "Measure and reduce the environmental footprint of an organisation's digital activity, from devices to data centres and software. You produce assessments, set eco-design priorities and raise awareness among teams, in companies, the public sector or consultancies.",
-      "fr": "Mesurez et réduisez l'empreinte environnementale du numérique d'une organisation, des équipements aux centres de données et aux logiciels. Vous réalisez des bilans, fixez des priorités d'écoconception et sensibilisez les équipes, en entreprise, dans le secteur public ou en cabinet de conseil."
     },
     "published": true
   },
@@ -4729,31 +4401,6 @@
     "published": true
   },
   {
-    "id": "ev-battery-maintenance-technician",
-    "sector": "mechanical-aerospace",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "EV Battery Maintenance Technician",
-      "fr": "Technicien(ne) de maintenance de batteries"
-    },
-    "description": {
-      "en": "Diagnose, service and repair electric-vehicle batteries or the equipment in the plants that make them, holding the required electrical safety qualifications. You work in workshops, plants or at battery refurbishment specialists.",
-      "fr": "Diagnostiquez, entretenez et réparez les batteries de véhicules électriques ou les équipements des usines qui les fabriquent, en respectant les habilitations électriques requises. Vous intervenez en atelier, en usine ou chez des spécialistes du reconditionnement de batteries."
-    },
-    "published": true
-  },
-  {
     "id": "test-trials-engineer",
     "sector": "mechanical-aerospace",
     "categories": [
@@ -5049,34 +4696,6 @@
     "published": true
   },
   {
-    "id": "catalysis-chemical-process-engineer",
-    "sector": "chemistry-materials",
-    "categories": [
-      "design",
-      "bench",
-      "data"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Catalysis / Chemical Process Engineer",
-      "fr": "Ingénieur(e) catalyse / procédés"
-    },
-    "description": {
-      "en": "Design and improve catalysts and chemical processes for better yield, selectivity and energy efficiency, combining pilot trials and modelling. You work in R&D in chemicals, refining, energy or bio-based processes.",
-      "fr": "Concevez et améliorez des catalyseurs et des procédés chimiques pour gagner en rendement, en sélectivité et en sobriété énergétique, en combinant essais pilotes et modélisation. Vous travaillez en R&D dans la chimie, le raffinage, l'énergie ou les procédés biosourcés."
-    },
-    "published": true
-  },
-  {
     "id": "glass-ceramics-engineer",
     "sector": "chemistry-materials",
     "categories": [
@@ -5101,35 +4720,6 @@
     "description": {
       "en": "Develop and industrialise technical glass and ceramics by controlling their composition, melting or sintering and final properties. You work in glassmaking, optics, packaging, construction or components for electronics and energy.",
       "fr": "Développez et industrialisez des verres et des céramiques techniques en maîtrisant leur composition, leur fusion ou leur frittage et leurs propriétés finales. Vous travaillez dans la verrerie, l'optique, l'emballage, le bâtiment ou les composants pour l'électronique et l'énergie."
-    },
-    "published": true
-  },
-  {
-    "id": "corrosion-failure-analysis-engineer",
-    "sector": "chemistry-materials",
-    "categories": [
-      "bench",
-      "synthesis",
-      "writing"
-    ],
-    "goals": [
-      "industry",
-      "rd",
-      "consulting"
-    ],
-    "fields": [
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Corrosion & Failure Analysis Engineer",
-      "fr": "Ingénieur(e) corrosion / analyse de défaillances"
-    },
-    "description": {
-      "en": "Examine damaged parts using microscopy, chemical analysis and mechanical testing to find the cause of a fracture or corrosion, then recommend suitable materials or treatments. You work in energy, aerospace, transport or an independent failure analysis lab.",
-      "fr": "Expertisez des pièces endommagées par microscopie, analyses chimiques et essais mécaniques pour comprendre l'origine d'une rupture ou d'une corrosion, puis recommandez des matériaux ou des traitements adaptés. Vous exercez dans l'énergie, l'aéronautique, le transport ou un laboratoire d'expertise."
     },
     "published": true
   },
@@ -5760,34 +5350,6 @@
     "published": true
   },
   {
-    "id": "soil-scientist",
-    "sector": "geosciences",
-    "categories": [
-      "bench",
-      "data",
-      "synthesis"
-    ],
-    "goals": [
-      "consulting",
-      "industry",
-      "policy"
-    ],
-    "fields": [
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Soil Scientist",
-      "fr": "Pédologue"
-    },
-    "description": {
-      "en": "Describe and analyse soils in the field and in the lab to assess their fertility, quality or sensitivity to erosion and pollution. You advise farmers, developers and local authorities from a consultancy, an agricultural advisory body or an agri-food company.",
-      "fr": "Décrivez et analysez les sols sur le terrain et en laboratoire pour évaluer leur fertilité, leur qualité ou leur sensibilité à l'érosion et à la pollution. Vous conseillez agriculteurs, aménageurs et collectivités au sein d'un bureau d'études, d'une chambre d'agriculture ou d'une entreprise agroalimentaire."
-    },
-    "published": true
-  },
-  {
     "id": "geotechnical-engineer",
     "sector": "geosciences",
     "categories": [
@@ -5898,137 +5460,6 @@
     "published": true
   },
   {
-    "id": "oceanographer-hydrographer",
-    "sector": "geosciences",
-    "categories": [
-      "data",
-      "bench"
-    ],
-    "goals": [
-      "industry",
-      "consulting"
-    ],
-    "fields": [
-      "env_sci",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Oceanographer / Hydrographer",
-      "fr": "Océanographe / Hydrographe"
-    },
-    "description": {
-      "en": "Measure and map the seabed, currents and water properties during sea surveys, then process the data for navigation, offshore wind or subsea cables. You work for a survey company, an offshore contractor or the national hydrographic service.",
-      "fr": "Mesurez et cartographiez les fonds marins, les courants et les propriétés de l'eau lors de campagnes en mer, puis traitez les données pour la navigation, l'éolien en mer ou les câbles sous-marins. Vous travaillez pour une société de levés, un industriel offshore ou le service hydrographique de l'État."
-    },
-    "published": true
-  },
-  {
-    "id": "meteorologist-oceanographer-technician",
-    "sector": "geosciences",
-    "categories": [
-      "data",
-      "ops"
-    ],
-    "goals": [
-      "industry",
-      "policy"
-    ],
-    "fields": [
-      "env_sci",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Meteorologist-Oceanographer Technician",
-      "fr": "Technicien(ne) météorologiste-océanographe"
-    },
-    "description": {
-      "en": "Collect, check and interpret weather and ocean observations, maintain measuring instruments and contribute to forecasts. You work for the national weather service, the French Navy or a private weather services company.",
-      "fr": "Recueillez, contrôlez et interprétez les observations météorologiques et océanographiques, entretenez les instruments de mesure et contribuez aux prévisions. Vous travaillez au sein du service météorologique national, de la Marine nationale ou d'une entreprise de services météorologiques."
-    },
-    "published": true
-  },
-  {
-    "id": "subsea-rov-operations-lead",
-    "sector": "geosciences",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Subsea / ROV Operations Lead",
-      "fr": "Chef(fe) d'opérations d'engin sous-marin téléopéré"
-    },
-    "description": {
-      "en": "Plan and direct remotely operated vehicle dives for the inspection, maintenance or installation of offshore equipment, supervising the pilot team on board. You work for a subsea services company, on assignments aboard vessels or platforms.",
-      "fr": "Préparez et dirigez les plongées de robots sous-marins téléopérés pour l'inspection, la maintenance ou l'installation d'équipements offshore, en encadrant l'équipe de pilotes à bord. Vous travaillez pour une société de services sous-marins, en missions sur navire ou sur plateforme."
-    },
-    "published": true
-  },
-  {
-    "id": "drilling-field-geology-technician",
-    "sector": "geosciences",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Drilling / Field Geology Technician",
-      "fr": "Technicien(ne) géologue de sonde / de terrain"
-    },
-    "description": {
-      "en": "Monitor drilling and field surveys by describing samples, recording parameters and keeping borehole logs. You work on site for a drilling contractor, a geotechnical consultancy or a mining or oil company.",
-      "fr": "Suivez les forages et les reconnaissances de terrain en décrivant les échantillons, en relevant les paramètres et en tenant les journaux de sondage. Vous travaillez sur chantier pour une entreprise de forage, un bureau d'études géotechniques ou une compagnie minière ou pétrolière."
-    },
-    "published": true
-  },
-  {
-    "id": "applied-seismologist-volcanologist",
-    "sector": "geosciences",
-    "categories": [
-      "data",
-      "synthesis"
-    ],
-    "goals": [
-      "industry",
-      "consulting",
-      "policy"
-    ],
-    "fields": [
-      "env_sci",
-      "physics"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Applied Seismologist / Volcanologist",
-      "fr": "Sismologue / Volcanologue"
-    },
-    "description": {
-      "en": "Analyse seismic or volcanic data to assess natural hazards and their consequences for critical structures. You work at a hazard consultancy, an operator of critical facilities, a reinsurer or a maker of monitoring instruments.",
-      "fr": "Analysez les données sismiques ou volcaniques pour évaluer les aléas naturels et leurs conséquences sur des ouvrages sensibles. Vous travaillez dans un bureau d'études spécialisé en risques, chez un exploitant d'installations sensibles, un réassureur ou un fabricant d'instruments de surveillance."
-    },
-    "published": true
-  },
-  {
     "id": "technology-transfer-officer",
     "sector": "innovation-ip-funding",
     "categories": [
@@ -6053,60 +5484,6 @@
     "description": {
       "en": "Spot promising research results, assess their technical and commercial value, protect them and negotiate licences or start-up creation with industry partners. You work at a technology transfer company, a valorisation organisation or the partnerships department of a large group.",
       "fr": "Repérez des résultats de recherche prometteurs, évaluez leur intérêt technique et commercial, protégez-les et négociez des licences ou des créations de start-up avec des industriels. Vous travaillez dans une société d'accélération du transfert de technologies, une structure de valorisation ou le service partenariats d'un grand groupe."
-    },
-    "published": true
-  },
-  {
-    "id": "research-valorization-consultant",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "strategy",
-      "partnerships",
-      "writing"
-    ],
-    "goals": [
-      "consulting",
-      "startup"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Research Valorization Consultant",
-      "fr": "Consultant(e) / Chargé(e) de la valorisation de la recherche"
-    },
-    "description": {
-      "en": "Help researchers, start-ups and companies turn their work into value, from market studies to intellectual property strategy and finding partners. You work at an innovation consultancy or a technology transfer organisation.",
-      "fr": "Accompagnez chercheurs, start-up et entreprises dans la valorisation de leurs travaux, de l'étude de marché à la stratégie de propriété intellectuelle et à la recherche de partenaires. Vous exercez en cabinet de conseil en innovation ou dans une structure de transfert de technologies."
-    },
-    "published": true
-  },
-  {
-    "id": "maturation-project-manager",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "ops",
-      "strategy",
-      "partnerships"
-    ],
-    "goals": [
-      "startup",
-      "industry"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Maturation / Proof-of-Concept Project Manager",
-      "fr": "Chef(fe) de projet maturation"
-    },
-    "description": {
-      "en": "Steer a research-born technology towards proof of concept, managing budget, schedule, contractors and protection milestones. You prepare its transfer to a licensee or a start-up, within a technology transfer company.",
-      "fr": "Pilotez le développement d'une technologie issue de la recherche jusqu'à la preuve de concept, en gérant le budget, le calendrier, les prestataires et les étapes de protection. Vous préparez son transfert vers une licence ou une start-up, au sein d'une société de transfert de technologies."
     },
     "published": true
   },
@@ -6204,32 +5581,6 @@
     "published": true
   },
   {
-    "id": "research-partnerships-licensing-lead",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "partnerships",
-      "strategy"
-    ],
-    "goals": [
-      "industry",
-      "startup"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Research Partnerships & Licensing Lead",
-      "fr": "Responsable partenariats de recherche / licensing"
-    },
-    "description": {
-      "en": "Build and negotiate research partnerships, collaboration contracts and licence agreements between a company and its scientific partners. You work in a pharmaceutical, technology or industrial company, at the crossroads of R&D, legal and business development.",
-      "fr": "Construisez et négociez des partenariats de recherche, des contrats de collaboration et des accords de licence entre une entreprise et ses partenaires scientifiques. Vous travaillez dans une entreprise pharmaceutique, technologique ou industrielle, à l'interface entre la R&D, le juridique et le développement commercial."
-    },
-    "published": true
-  },
-  {
     "id": "eu-research-project-manager",
     "sector": "innovation-ip-funding",
     "categories": [
@@ -6280,60 +5631,6 @@
     "description": {
       "en": "Help companies fund their innovation by identifying work eligible for research or innovation tax credits, writing the technical dossiers and defending them during audits. You work at an innovation funding consultancy.",
       "fr": "Aidez les entreprises à financer leur innovation en identifiant leurs travaux éligibles au crédit d'impôt recherche ou innovation, en rédigeant les dossiers techniques et en les défendant lors des contrôles. Vous travaillez en cabinet de conseil en financement de l'innovation."
-    },
-    "published": true
-  },
-  {
-    "id": "venture-associate",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "strategy",
-      "synthesis",
-      "partnerships"
-    ],
-    "goals": [
-      "consulting",
-      "startup"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "DeepTech / Biotech VC Investment Associate",
-      "fr": "Chargé(e) d'investissement (VC / DeepTech)"
-    },
-    "description": {
-      "en": "Source and analyse deeptech or biotech start-ups, assess their technology, market and team, then take part in investment decisions and portfolio follow-up. You work at a venture capital fund or the corporate venture arm of an industrial group.",
-      "fr": "Repérez et analysez des start-up deeptech ou biotech, évaluez leur technologie, leur marché et leur équipe, puis participez aux décisions d'investissement et au suivi des participations. Vous travaillez dans un fonds de capital-risque ou la branche d'investissement d'un groupe industriel."
-    },
-    "published": true
-  },
-  {
-    "id": "startup-support-officer-incubator",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "partnerships",
-      "strategy",
-      "communication"
-    ],
-    "goals": [
-      "startup",
-      "consulting"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Startup Incubator / Venture Builder Manager",
-      "fr": "Responsable accompagnement start-up / incubation"
-    },
-    "description": {
-      "en": "Support founders and young innovative companies, from idea validation to fundraising, by organising mentoring, training and introductions. You work at an incubator, an accelerator or a venture studio.",
-      "fr": "Accompagnez des porteurs de projets et de jeunes entreprises innovantes, de la validation de leur idée à la levée de fonds, en organisant mentorat, formations et mises en relation. Vous travaillez dans un incubateur, un accélérateur ou un studio de création de start-up."
     },
     "published": true
   },
@@ -6714,6 +6011,709 @@
       "fr": "Dirigez le bureau d'études d'une entreprise industrielle, organisez les équipes de conception, arbitrez les choix techniques et garantissez la qualité, les délais et les coûts des projets. Vous faites le lien entre la direction, la production et les clients."
     },
     "published": true
+  },
+  {
+    "id": "packaging-manager",
+    "sector": "bioproduction",
+    "categories": [
+      "ops",
+      "strategy"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Packaging Manager",
+      "fr": "Responsable de conditionnement"
+    },
+    "description": {
+      "en": "Run the packaging workshop of an industrial site, organising teams and lines, tracking performance and leading investment and serialisation projects. You work in the pharmaceutical, cosmetics or food industry.",
+      "fr": "Dirigez l'atelier de conditionnement d'un site industriel, en organisant les équipes et les lignes, en suivant la performance et en pilotant les projets d'investissement et de sérialisation. Vous travaillez dans l'industrie pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "production-director",
+    "sector": "bioproduction",
+    "categories": [
+      "strategy",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 4,
+    "max_stage": 4,
+    "title": {
+      "en": "Production / Manufacturing Director",
+      "fr": "Directeur(trice) de production / fabrication"
+    },
+    "description": {
+      "en": "Direct all production activities of a site, setting targets, managing workshop heads and balancing cost, lead time, quality and safety. You work in the pharmaceutical, biotechnology, cosmetics or food industry.",
+      "fr": "Dirigez l'ensemble des activités de production d'un site, en fixant les objectifs, en encadrant les responsables d'atelier et en arbitrant entre coûts, délais, qualité et sécurité. Vous travaillez dans l'industrie pharmaceutique, biotechnologique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "industrial-site-director",
+    "sector": "bioproduction",
+    "categories": [
+      "strategy",
+      "ops",
+      "partnerships"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 4,
+    "max_stage": 4,
+    "title": {
+      "en": "Industrial Site Director",
+      "fr": "Directeur(trice) de site industriel"
+    },
+    "description": {
+      "en": "Take overall responsibility for an industrial site, from production and quality to safety, human resources and budget, and represent the site to the group and local authorities. You work in the pharmaceutical, chemical, cosmetics or food industry.",
+      "fr": "Prenez la responsabilité globale d'un site industriel, de la production à la qualité, à la sécurité, aux ressources humaines et au budget, et représentez le site auprès du groupe et des autorités locales. Vous travaillez dans l'industrie pharmaceutique, chimique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "lean-continuous-improvement-coordinator",
+    "sector": "bioproduction",
+    "categories": [
+      "ops",
+      "communication",
+      "data"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "fields": [
+      "physics",
+      "chemistry",
+      "life_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Lean / Continuous Improvement Coordinator",
+      "fr": "Coordinateur(trice) amélioration continue / Chargé(e) de Lean"
+    },
+    "description": {
+      "en": "Identify waste and malfunctions in processes, run improvement workshops with shop-floor teams and roll out lean tools. You work at a pharmaceutical, cosmetics or food industrial site.",
+      "fr": "Repérez les pertes et les dysfonctionnements dans les processus, animez des chantiers d'amélioration avec les équipes de terrain et déployez les outils du lean. Vous travaillez sur un site industriel pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "planning-scheduling-manager",
+    "sector": "bioproduction",
+    "categories": [
+      "ops",
+      "data"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "math",
+      "physics",
+      "social"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Planning & Scheduling Manager",
+      "fr": "Responsable planning / ordonnancement"
+    },
+    "description": {
+      "en": "Build production plans from sales forecasts, stock levels and workshop capacity, then adjust the daily schedule to meet deadlines. You work at a pharmaceutical, cosmetics or food industrial site.",
+      "fr": "Construisez les plans de production à partir des prévisions de ventes, des stocks et des capacités des ateliers, puis ajustez l'ordonnancement au quotidien pour tenir les délais. Vous travaillez sur un site industriel pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "supply-chain-manager",
+    "sector": "bioproduction",
+    "categories": [
+      "ops",
+      "strategy",
+      "data"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "fields": [
+      "physics",
+      "social",
+      "math"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Supply Chain Manager / Project Lead",
+      "fr": "Responsable / Chef(fe) de projet supply chain"
+    },
+    "description": {
+      "en": "Steer the flow of materials and products from suppliers to customers, coordinating purchasing, production, storage and distribution to keep products available at the right cost. You work in an industrial group in health, chemicals or food.",
+      "fr": "Pilotez les flux de matières et de produits, des fournisseurs jusqu'aux clients, en coordonnant les achats, la production, le stockage et la distribution pour garantir la disponibilité des produits au meilleur coût. Vous travaillez dans un groupe industriel de la santé, de la chimie ou de l'agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "logistics-manager",
+    "sector": "bioproduction",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics",
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Logistics Manager / Technician",
+      "fr": "Responsable / Technicien(ne) logistique"
+    },
+    "description": {
+      "en": "Organise the receipt, storage and shipping of products while guaranteeing traceability and proper storage conditions, from the cold chain to hazardous goods. You work in a warehouse or a pharmaceutical, cosmetics or food production site.",
+      "fr": "Organisez la réception, le stockage et l'expédition des produits en garantissant leur traçabilité et le respect des conditions de conservation, de la chaîne du froid aux produits dangereux. Vous travaillez dans un entrepôt ou sur un site de production pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "industrial-buyer",
+    "sector": "bioproduction",
+    "categories": [
+      "partnerships",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "physics",
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Industrial Buyer",
+      "fr": "Acheteur(euse) industriel(le)"
+    },
+    "description": {
+      "en": "Select suppliers of raw materials, equipment or services, negotiate prices and contracts, and monitor supply quality. You work in the purchasing department of a pharmaceutical, chemical, cosmetics or food industrial group.",
+      "fr": "Sélectionnez les fournisseurs de matières premières, d'équipements ou de services, négociez les prix et les contrats, et suivez la qualité des approvisionnements. Vous travaillez au service achats d'un groupe industriel pharmaceutique, chimique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "industrial-maintenance-technician",
+    "sector": "bioproduction",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Industrial Maintenance Technician / Manager",
+      "fr": "Technicien(ne) / Responsable de maintenance industrielle"
+    },
+    "description": {
+      "en": "Carry out preventive and corrective maintenance on production equipment and utilities, diagnose breakdowns and help make installations more reliable. You work at a pharmaceutical, chemical or food industrial site and can move up to head the maintenance department.",
+      "fr": "Assurez la maintenance préventive et corrective des équipements de production et des utilités, diagnostiquez les pannes et participez à l'amélioration de la fiabilité des installations. Vous travaillez sur un site industriel pharmaceutique, chimique ou agroalimentaire et pouvez évoluer vers la direction du service maintenance."
+    },
+    "published": false
+  },
+  {
+    "id": "digital-twin-specialist",
+    "sector": "software-it",
+    "categories": [
+      "data",
+      "design"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "physics",
+      "cs_data",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Digital Twin Specialist",
+      "fr": "Spécialiste en jumeau numérique"
+    },
+    "description": {
+      "en": "Build digital replicas of plants, equipment or buildings, fed by sensor data and simulation models, to anticipate failures and optimise how they run. You work for manufacturers, software vendors or engineering firms.",
+      "fr": "Construisez des répliques numériques d'usines, d'équipements ou de bâtiments, alimentées par des données de capteurs et des modèles de simulation, pour anticiper les pannes et optimiser leur fonctionnement. Vous travaillez chez des industriels, des éditeurs de logiciels ou des sociétés d'ingénierie."
+    },
+    "published": false
+  },
+  {
+    "id": "virtual-production-supervisor",
+    "sector": "software-it",
+    "categories": [
+      "ops",
+      "design"
+    ],
+    "goals": [
+      "industry",
+      "startup"
+    ],
+    "fields": [
+      "cs_data",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Virtual Production Supervisor",
+      "fr": "Superviseur(euse) de production virtuelle"
+    },
+    "description": {
+      "en": "Coordinate virtual-production shoots, where digital sets rendered in real time are displayed on LED walls behind the actors. You bridge directors, technical crews and graphic artists, for film, series, advertising or video game studios.",
+      "fr": "Coordonnez les tournages en production virtuelle, où des décors numériques calculés en temps réel s'affichent sur des murs d'écrans derrière les acteurs. Vous faites le lien entre réalisation, équipes techniques et graphistes, pour des studios de cinéma, de séries, de publicité ou de jeu vidéo."
+    },
+    "published": false
+  },
+  {
+    "id": "green-it-manager",
+    "sector": "software-it",
+    "categories": [
+      "strategy",
+      "data",
+      "ops"
+    ],
+    "goals": [
+      "industry",
+      "consulting",
+      "policy"
+    ],
+    "fields": [
+      "cs_data",
+      "env_sci"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Green IT Manager",
+      "fr": "Responsable Green IT"
+    },
+    "description": {
+      "en": "Measure and reduce the environmental footprint of an organisation's digital activity, from devices to data centres and software. You produce assessments, set eco-design priorities and raise awareness among teams, in companies, the public sector or consultancies.",
+      "fr": "Mesurez et réduisez l'empreinte environnementale du numérique d'une organisation, des équipements aux centres de données et aux logiciels. Vous réalisez des bilans, fixez des priorités d'écoconception et sensibilisez les équipes, en entreprise, dans le secteur public ou en cabinet de conseil."
+    },
+    "published": false
+  },
+  {
+    "id": "ev-battery-maintenance-technician",
+    "sector": "mechanical-aerospace",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "EV Battery Maintenance Technician",
+      "fr": "Technicien(ne) de maintenance de batteries"
+    },
+    "description": {
+      "en": "Diagnose, service and repair electric-vehicle batteries or the equipment in the plants that make them, holding the required electrical safety qualifications. You work in workshops, plants or at battery refurbishment specialists.",
+      "fr": "Diagnostiquez, entretenez et réparez les batteries de véhicules électriques ou les équipements des usines qui les fabriquent, en respectant les habilitations électriques requises. Vous intervenez en atelier, en usine ou chez des spécialistes du reconditionnement de batteries."
+    },
+    "published": false
+  },
+  {
+    "id": "catalysis-chemical-process-engineer",
+    "sector": "chemistry-materials",
+    "categories": [
+      "design",
+      "bench",
+      "data"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Catalysis / Chemical Process Engineer",
+      "fr": "Ingénieur(e) catalyse / procédés"
+    },
+    "description": {
+      "en": "Design and improve catalysts and chemical processes for better yield, selectivity and energy efficiency, combining pilot trials and modelling. You work in R&D in chemicals, refining, energy or bio-based processes.",
+      "fr": "Concevez et améliorez des catalyseurs et des procédés chimiques pour gagner en rendement, en sélectivité et en sobriété énergétique, en combinant essais pilotes et modélisation. Vous travaillez en R&D dans la chimie, le raffinage, l'énergie ou les procédés biosourcés."
+    },
+    "published": false
+  },
+  {
+    "id": "corrosion-failure-analysis-engineer",
+    "sector": "chemistry-materials",
+    "categories": [
+      "bench",
+      "synthesis",
+      "writing"
+    ],
+    "goals": [
+      "industry",
+      "rd",
+      "consulting"
+    ],
+    "fields": [
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Corrosion & Failure Analysis Engineer",
+      "fr": "Ingénieur(e) corrosion / analyse de défaillances"
+    },
+    "description": {
+      "en": "Examine damaged parts using microscopy, chemical analysis and mechanical testing to find the cause of a fracture or corrosion, then recommend suitable materials or treatments. You work in energy, aerospace, transport or an independent failure analysis lab.",
+      "fr": "Expertisez des pièces endommagées par microscopie, analyses chimiques et essais mécaniques pour comprendre l'origine d'une rupture ou d'une corrosion, puis recommandez des matériaux ou des traitements adaptés. Vous exercez dans l'énergie, l'aéronautique, le transport ou un laboratoire d'expertise."
+    },
+    "published": false
+  },
+  {
+    "id": "soil-scientist",
+    "sector": "geosciences",
+    "categories": [
+      "bench",
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Soil Scientist",
+      "fr": "Pédologue"
+    },
+    "description": {
+      "en": "Describe and analyse soils in the field and in the lab to assess their fertility, quality or sensitivity to erosion and pollution. You advise farmers, developers and local authorities from a consultancy, an agricultural advisory body or an agri-food company.",
+      "fr": "Décrivez et analysez les sols sur le terrain et en laboratoire pour évaluer leur fertilité, leur qualité ou leur sensibilité à l'érosion et à la pollution. Vous conseillez agriculteurs, aménageurs et collectivités au sein d'un bureau d'études, d'une chambre d'agriculture ou d'une entreprise agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "oceanographer-hydrographer",
+    "sector": "geosciences",
+    "categories": [
+      "data",
+      "bench"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "fields": [
+      "env_sci",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Oceanographer / Hydrographer",
+      "fr": "Océanographe / Hydrographe"
+    },
+    "description": {
+      "en": "Measure and map the seabed, currents and water properties during sea surveys, then process the data for navigation, offshore wind or subsea cables. You work for a survey company, an offshore contractor or the national hydrographic service.",
+      "fr": "Mesurez et cartographiez les fonds marins, les courants et les propriétés de l'eau lors de campagnes en mer, puis traitez les données pour la navigation, l'éolien en mer ou les câbles sous-marins. Vous travaillez pour une société de levés, un industriel offshore ou le service hydrographique de l'État."
+    },
+    "published": false
+  },
+  {
+    "id": "meteorologist-oceanographer-technician",
+    "sector": "geosciences",
+    "categories": [
+      "data",
+      "ops"
+    ],
+    "goals": [
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "env_sci",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Meteorologist-Oceanographer Technician",
+      "fr": "Technicien(ne) météorologiste-océanographe"
+    },
+    "description": {
+      "en": "Collect, check and interpret weather and ocean observations, maintain measuring instruments and contribute to forecasts. You work for the national weather service, the French Navy or a private weather services company.",
+      "fr": "Recueillez, contrôlez et interprétez les observations météorologiques et océanographiques, entretenez les instruments de mesure et contribuez aux prévisions. Vous travaillez au sein du service météorologique national, de la Marine nationale ou d'une entreprise de services météorologiques."
+    },
+    "published": false
+  },
+  {
+    "id": "subsea-rov-operations-lead",
+    "sector": "geosciences",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Subsea / ROV Operations Lead",
+      "fr": "Chef(fe) d'opérations d'engin sous-marin téléopéré"
+    },
+    "description": {
+      "en": "Plan and direct remotely operated vehicle dives for the inspection, maintenance or installation of offshore equipment, supervising the pilot team on board. You work for a subsea services company, on assignments aboard vessels or platforms.",
+      "fr": "Préparez et dirigez les plongées de robots sous-marins téléopérés pour l'inspection, la maintenance ou l'installation d'équipements offshore, en encadrant l'équipe de pilotes à bord. Vous travaillez pour une société de services sous-marins, en missions sur navire ou sur plateforme."
+    },
+    "published": false
+  },
+  {
+    "id": "drilling-field-geology-technician",
+    "sector": "geosciences",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Drilling / Field Geology Technician",
+      "fr": "Technicien(ne) géologue de sonde / de terrain"
+    },
+    "description": {
+      "en": "Monitor drilling and field surveys by describing samples, recording parameters and keeping borehole logs. You work on site for a drilling contractor, a geotechnical consultancy or a mining or oil company.",
+      "fr": "Suivez les forages et les reconnaissances de terrain en décrivant les échantillons, en relevant les paramètres et en tenant les journaux de sondage. Vous travaillez sur chantier pour une entreprise de forage, un bureau d'études géotechniques ou une compagnie minière ou pétrolière."
+    },
+    "published": false
+  },
+  {
+    "id": "applied-seismologist-volcanologist",
+    "sector": "geosciences",
+    "categories": [
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "consulting",
+      "policy"
+    ],
+    "fields": [
+      "env_sci",
+      "physics"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "Applied Seismologist / Volcanologist",
+      "fr": "Sismologue / Volcanologue"
+    },
+    "description": {
+      "en": "Analyse seismic or volcanic data to assess natural hazards and their consequences for critical structures. You work at a hazard consultancy, an operator of critical facilities, a reinsurer or a maker of monitoring instruments.",
+      "fr": "Analysez les données sismiques ou volcaniques pour évaluer les aléas naturels et leurs conséquences sur des ouvrages sensibles. Vous travaillez dans un bureau d'études spécialisé en risques, chez un exploitant d'installations sensibles, un réassureur ou un fabricant d'instruments de surveillance."
+    },
+    "published": false
+  },
+  {
+    "id": "research-valorization-consultant",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "writing"
+    ],
+    "goals": [
+      "consulting",
+      "startup"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "Research Valorization Consultant",
+      "fr": "Consultant(e) / Chargé(e) de la valorisation de la recherche"
+    },
+    "description": {
+      "en": "Help researchers, start-ups and companies turn their work into value, from market studies to intellectual property strategy and finding partners. You work at an innovation consultancy or a technology transfer organisation.",
+      "fr": "Accompagnez chercheurs, start-up et entreprises dans la valorisation de leurs travaux, de l'étude de marché à la stratégie de propriété intellectuelle et à la recherche de partenaires. Vous exercez en cabinet de conseil en innovation ou dans une structure de transfert de technologies."
+    },
+    "published": false
+  },
+  {
+    "id": "maturation-project-manager",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "ops",
+      "strategy",
+      "partnerships"
+    ],
+    "goals": [
+      "startup",
+      "industry"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "Maturation / Proof-of-Concept Project Manager",
+      "fr": "Chef(fe) de projet maturation"
+    },
+    "description": {
+      "en": "Steer a research-born technology towards proof of concept, managing budget, schedule, contractors and protection milestones. You prepare its transfer to a licensee or a start-up, within a technology transfer company.",
+      "fr": "Pilotez le développement d'une technologie issue de la recherche jusqu'à la preuve de concept, en gérant le budget, le calendrier, les prestataires et les étapes de protection. Vous préparez son transfert vers une licence ou une start-up, au sein d'une société de transfert de technologies."
+    },
+    "published": false
+  },
+  {
+    "id": "research-partnerships-licensing-lead",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "partnerships",
+      "strategy"
+    ],
+    "goals": [
+      "industry",
+      "startup"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "Research Partnerships & Licensing Lead",
+      "fr": "Responsable partenariats de recherche / licensing"
+    },
+    "description": {
+      "en": "Build and negotiate research partnerships, collaboration contracts and licence agreements between a company and its scientific partners. You work in a pharmaceutical, technology or industrial company, at the crossroads of R&D, legal and business development.",
+      "fr": "Construisez et négociez des partenariats de recherche, des contrats de collaboration et des accords de licence entre une entreprise et ses partenaires scientifiques. Vous travaillez dans une entreprise pharmaceutique, technologique ou industrielle, à l'interface entre la R&D, le juridique et le développement commercial."
+    },
+    "published": false
+  },
+  {
+    "id": "venture-associate",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "strategy",
+      "synthesis",
+      "partnerships"
+    ],
+    "goals": [
+      "consulting",
+      "startup"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "DeepTech / Biotech VC Investment Associate",
+      "fr": "Chargé(e) d'investissement (VC / DeepTech)"
+    },
+    "description": {
+      "en": "Source and analyse deeptech or biotech start-ups, assess their technology, market and team, then take part in investment decisions and portfolio follow-up. You work at a venture capital fund or the corporate venture arm of an industrial group.",
+      "fr": "Repérez et analysez des start-up deeptech ou biotech, évaluez leur technologie, leur marché et leur équipe, puis participez aux décisions d'investissement et au suivi des participations. Vous travaillez dans un fonds de capital-risque ou la branche d'investissement d'un groupe industriel."
+    },
+    "published": false
+  },
+  {
+    "id": "startup-support-officer-incubator",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "partnerships",
+      "strategy",
+      "communication"
+    ],
+    "goals": [
+      "startup",
+      "consulting"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Startup Incubator / Venture Builder Manager",
+      "fr": "Responsable accompagnement start-up / incubation"
+    },
+    "description": {
+      "en": "Support founders and young innovative companies, from idea validation to fundraising, by organising mentoring, training and introductions. You work at an incubator, an accelerator or a venture studio.",
+      "fr": "Accompagnez des porteurs de projets et de jeunes entreprises innovantes, de la validation de leur idée à la levée de fonds, en organisant mentorat, formations et mises en relation. Vous travaillez dans un incubateur, un accélérateur ou un studio de création de start-up."
+    },
+    "published": false
   },
   {
     "id": "principal-investigator-professor",
