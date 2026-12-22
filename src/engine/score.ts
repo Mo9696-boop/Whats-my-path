@@ -40,6 +40,8 @@ export function fieldTerm(field: string, careerFields: string[] | undefined): nu
 interface Scored extends ScoredCareer {
   goalMatch: boolean;
   valueBonus: number;
+  /** The career is open to the user's research field (or to every field). */
+  fieldMatch: boolean;
   order: number;
 }
 
@@ -55,7 +57,7 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
     .filter((j) => j.published)
     .map((j, order): Scored => {
       const mc = j.categories.filter((c) => cats.has(c));
-      if (!mc.length) return { id: j.id, score: 0, matchedCategories: mc, goalMatch: false, valueBonus: 0, order };
+      if (!mc.length) return { id: j.id, score: 0, matchedCategories: mc, goalMatch: false, valueBonus: 0, fieldMatch: false, order };
       // Geometric mean of the two coverage ratios: a career with a single category no longer gets
       // the full 60 points for matching one of the user's several picks.
       const ss = (CATEGORY_POINTS * mc.length) / Math.sqrt(j.categories.length * cats.size);
@@ -76,6 +78,7 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
         matchedCategories: mc,
         goalMatch,
         valueBonus: vb,
+        fieldMatch: fs === FIELD_BONUS,
         order,
       };
     })
@@ -83,6 +86,7 @@ export function scoreCareers(a: Answers, careers: Career[]): ScoredCareer[] {
     .sort(
       (x, y) =>
         y.score - x.score ||
+        Number(y.fieldMatch) - Number(x.fieldMatch) ||
         Number(y.goalMatch) - Number(x.goalMatch) ||
         y.valueBonus - x.valueBonus ||
         x.order - y.order,

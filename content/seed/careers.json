@@ -198,58 +198,6 @@
     "published": true
   },
   {
-    "id": "r-d-lab-technician",
-    "sector": "pharma-rd",
-    "categories": [
-      "bench"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "R&D / Lab Technician",
-      "fr": "Technicien(ne) de recherche"
-    },
-    "description": {
-      "en": "Carry out lab experiments and tests according to protocols, prepare samples and reagents, and record your results carefully. You work in the R&D lab of a pharmaceutical company, a biotech or a contract research organisation.",
-      "fr": "Réalisez les manipulations et les essais de laboratoire selon les protocoles, préparez les échantillons et les réactifs, et consignez vos résultats avec rigueur. Vous travaillez dans le laboratoire R&D d'une entreprise pharmaceutique, d'une biotech ou d'une société de recherche sous contrat."
-    },
-    "published": true
-  },
-  {
-    "id": "animal-facility-technician",
-    "sector": "pharma-rd",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "life_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Animal Facility Technician / In Vivo Specialist",
-      "fr": "Animalier(ère) de laboratoire"
-    },
-    "description": {
-      "en": "Care for laboratory animals, monitor their health and welfare, and perform the technical procedures set out in in vivo study protocols. You work in the animal facility of a pharmaceutical company or a preclinical contract research organisation, under animal experimentation rules.",
-      "fr": "Prenez soin des animaux de laboratoire, surveillez leur santé et leur bien-être, et réalisez les gestes techniques prévus par les protocoles d'études in vivo. Vous travaillez dans l'animalerie d'un laboratoire pharmaceutique ou d'une société de recherche préclinique, dans le respect de la réglementation sur l'expérimentation animale."
-    },
-    "published": true
-  },
-  {
     "id": "formulation-galenical-scientist",
     "sector": "pharma-rd",
     "categories": [
@@ -300,32 +248,6 @@
     "description": {
       "en": "Develop stable, effective formulas by selecting raw materials and running development trials, then scale them up. You work in the pharmaceutical, cosmetics, chemical or food industry.",
       "fr": "Développez des formules stables et efficaces, en sélectionnant les matières premières et en menant les essais de mise au point puis de montée en échelle. Vous travaillez dans l'industrie pharmaceutique, cosmétique, chimique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "formulation-technician",
-    "sector": "pharma-rd",
-    "categories": [
-      "bench"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "life_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Formulation Technician",
-      "fr": "Technicien(ne) formulation"
-    },
-    "description": {
-      "en": "Prepare formulation trials, weigh and mix raw materials, then check the characteristics of the batches you produce. You work in the formulation lab of a pharmaceutical, cosmetics or chemical manufacturer.",
-      "fr": "Préparez les essais de formulation, pesez et mélangez les matières premières, puis contrôlez les caractéristiques des lots obtenus. Vous travaillez au laboratoire de formulation d'un industriel de la pharmacie, de la cosmétique ou de la chimie."
     },
     "published": true
   },
@@ -898,33 +820,6 @@
     "published": true
   },
   {
-    "id": "biovigilance-officer",
-    "sector": "clinical",
-    "categories": [
-      "ops",
-      "synthesis"
-    ],
-    "goals": [
-      "industry",
-      "policy"
-    ],
-    "fields": [
-      "medicine",
-      "life_sci"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Biovigilance / Hemovigilance Officer",
-      "fr": "Chargé(e) de biovigilance"
-    },
-    "description": {
-      "en": "Monitor incidents and adverse effects involving blood, tissues, cells or organs, from collection to use in patients. You work in a blood transfusion establishment, a tissue bank or a cell therapy company.",
-      "fr": "Surveillez les incidents et les effets indésirables liés au sang, aux tissus, aux cellules ou aux organes, du prélèvement jusqu'à l'utilisation chez le patient. Vous travaillez dans un établissement de transfusion sanguine, une banque de tissus ou une entreprise de thérapie cellulaire."
-    },
-    "published": true
-  },
-  {
     "id": "clinical-specialist-medtech",
     "sector": "clinical",
     "categories": [
@@ -975,57 +870,6 @@
     "description": {
       "en": "Ensure that relations between the company and healthcare professionals follow ethics and compliance rules, by training teams, auditing practices and managing transparency disclosures. You work in a pharmaceutical company or a medical device manufacturer.",
       "fr": "Veillez au respect des règles d'éthique et de déontologie dans les relations entre l'entreprise et les professionnels de santé, en formant les équipes, en contrôlant les pratiques et en gérant les déclarations de transparence. Vous travaillez au sein d'un laboratoire pharmaceutique ou d'un fabricant de dispositifs médicaux."
-    },
-    "published": true
-  },
-  {
-    "id": "medical-biologist",
-    "sector": "clinical",
-    "categories": [
-      "ops",
-      "bench",
-      "communication"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "medicine"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Medical Biologist (Private Labs & Diagnostics)",
-      "fr": "Biologiste médical(e)"
-    },
-    "description": {
-      "en": "Oversee the medical laboratory tests performed for patients, validate the results and advise prescribers on their interpretation. You practise in a private medical biology or diagnostics laboratory, a position reserved for physicians and pharmacists specialised in medical biology.",
-      "fr": "Supervisez les analyses de biologie médicale réalisées pour les patients, validez les résultats et conseillez les prescripteurs sur leur interprétation. Vous exercez dans un laboratoire privé de biologie médicale ou de diagnostic, un poste réservé aux médecins et pharmaciens spécialisés en biologie médicale."
-    },
-    "published": true
-  },
-  {
-    "id": "clinical-laboratory-technician",
-    "sector": "clinical",
-    "categories": [
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "medicine"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Clinical Laboratory Technician",
-      "fr": "Technicien(ne) de laboratoire de biologie médicale"
-    },
-    "description": {
-      "en": "Analyse biological samples in haematology, biochemistry or microbiology using automated analysers and following quality procedures. You work in a private medical biology laboratory or a specialised testing platform.",
-      "fr": "Réalisez les analyses de prélèvements biologiques en hématologie, en biochimie ou en microbiologie, à l'aide d'automates et dans le respect des procédures qualité. Vous travaillez dans un laboratoire privé de biologie médicale ou sur un plateau d'analyses spécialisé."
     },
     "published": true
   },
@@ -1227,32 +1071,6 @@
     "published": true
   },
   {
-    "id": "bioproduction-technician",
-    "sector": "bioproduction",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Bioproduction Technician",
-      "fr": "Technicien(ne) en bioproduction"
-    },
-    "description": {
-      "en": "Carry out the manufacturing steps of biological products in a cleanroom, from media preparation to culture and purification, strictly following procedures and good manufacturing practice. You work at the production site of a pharmaceutical company or a biotech.",
-      "fr": "Conduisez les étapes de fabrication de produits biologiques en salle propre, de la préparation des milieux à la culture et à la purification, en suivant scrupuleusement les procédures et les bonnes pratiques de fabrication. Vous travaillez sur le site de production d'un laboratoire pharmaceutique ou d'une biotech."
-    },
-    "published": true
-  },
-  {
     "id": "process-development-scientist",
     "sector": "bioproduction",
     "categories": [
@@ -1277,32 +1095,6 @@
     "description": {
       "en": "Develop and optimise the upstream cell culture or downstream purification steps of a bioproduction process, then transfer them to manufacturing. You work in process development at a biotech, a pharmaceutical group or a contract manufacturer.",
       "fr": "Développez et optimisez les étapes amont de culture cellulaire ou les étapes aval de purification d'un procédé de bioproduction, puis transférez-les vers la production. Vous travaillez au développement des procédés d'une biotech, d'un groupe pharmaceutique ou d'un façonnier."
-    },
-    "published": true
-  },
-  {
-    "id": "manufacturing-packaging-shift-lead",
-    "sector": "bioproduction",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Manufacturing / Packaging Shift Lead",
-      "fr": "Animateur(trice) d'équipe de fabrication et/ou conditionnement"
-    },
-    "description": {
-      "en": "Lead a team of manufacturing or packaging operators, organise the work of your shift and make sure quality, safety and output targets are met. You work in a pharmaceutical, cosmetics or food plant.",
-      "fr": "Animez une équipe d'opérateurs de fabrication ou de conditionnement, organisez la répartition du travail et veillez au respect des objectifs de qualité, de sécurité et de production. Vous travaillez dans une usine pharmaceutique, cosmétique ou agroalimentaire."
     },
     "published": true
   },
@@ -1334,30 +1126,6 @@
     "published": true
   },
   {
-    "id": "production-pharmacist",
-    "sector": "bioproduction",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "medicine"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Production Pharmacist",
-      "fr": "Pharmacien(ne) de production"
-    },
-    "description": {
-      "en": "Guarantee the pharmaceutical compliance of manufacturing operations by reviewing batch records, managing teams and handling deviations with quality assurance. You work at a pharmaceutical production site, in a position reserved for qualified pharmacists.",
-      "fr": "Garantissez la conformité pharmaceutique des opérations de fabrication, en revoyant les dossiers de lot, en encadrant les équipes et en traitant les déviations avec l'assurance qualité. Vous travaillez sur un site de production pharmaceutique, un poste réservé aux titulaires du diplôme de pharmacien."
-    },
-    "published": true
-  },
-  {
     "id": "industrial-methods-engineer",
     "sector": "bioproduction",
     "categories": [
@@ -1381,34 +1149,6 @@
     "description": {
       "en": "Improve and industrialise manufacturing processes by designing methods, sizing equipment and supporting the transfer of new products to the shop floor. You work at a pharmaceutical, cosmetics, chemical or food industrial site.",
       "fr": "Améliorez et industrialisez les procédés de fabrication, en concevant les méthodes, en dimensionnant les équipements et en accompagnant le transfert des nouveaux produits vers l'atelier. Vous travaillez sur un site industriel pharmaceutique, cosmétique, chimique ou agroalimentaire."
-    },
-    "published": true
-  },
-  {
-    "id": "packaging-development-engineer",
-    "sector": "bioproduction",
-    "categories": [
-      "design",
-      "bench",
-      "partnerships"
-    ],
-    "goals": [
-      "industry",
-      "rd"
-    ],
-    "fields": [
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Packaging Development Technician / Engineer",
-      "fr": "Technicien(ne) de développement emballage / packaging"
-    },
-    "description": {
-      "en": "Design and test a product's packaging and packaging components, choosing materials, running compatibility tests and preparing industrialisation with suppliers. You work in the pharmaceutical, cosmetics or food industry.",
-      "fr": "Concevez et testez les emballages et les articles de conditionnement d'un produit, en choisissant les matériaux, en réalisant les essais de compatibilité et en préparant l'industrialisation avec les fournisseurs. Vous travaillez dans l'industrie pharmaceutique, cosmétique ou agroalimentaire."
     },
     "published": true
   },
@@ -1463,58 +1203,6 @@
     "description": {
       "en": "Make sure production complies with good manufacturing practice. You write and review procedures, handle deviations and complaints, prepare inspections and take part in batch release at a pharmaceutical company, a biotech site, a contract manufacturer or a cosmetics manufacturer.",
       "fr": "Veillez à ce que la production respecte les bonnes pratiques de fabrication. Vous rédigez et révisez les procédures, traitez les déviations et les réclamations, préparez les inspections et participez à la libération des lots, dans un laboratoire pharmaceutique, un site de biotechnologie, chez un sous-traitant ou un industriel de la cosmétique."
-    },
-    "published": true
-  },
-  {
-    "id": "quality-assurance-technician",
-    "sector": "quality-regulatory",
-    "categories": [
-      "ops",
-      "writing"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Quality Assurance Technician",
-      "fr": "Technicien(ne) assurance qualité"
-    },
-    "description": {
-      "en": "Support the quality department day to day on an industrial site. You check batch records, track indicators, keep documentation up to date and take part in internal audits in the pharmaceutical, cosmetics, food or medical device industries.",
-      "fr": "Appuyez le service qualité au quotidien sur un site industriel. Vous vérifiez les dossiers de lot, suivez les indicateurs, mettez à jour la documentation et participez aux audits internes, dans l'industrie pharmaceutique, cosmétique, agroalimentaire ou des dispositifs médicaux."
-    },
-    "published": true
-  },
-  {
-    "id": "quality-control-technician",
-    "sector": "quality-regulatory",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "life_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Quality Control (QC) Operator / Technician",
-      "fr": "Opérateur(trice) / Technicien(ne) contrôle qualité"
-    },
-    "description": {
-      "en": "Run physico-chemical and microbiological tests on raw materials, in-process samples and finished products. You follow validated methods, record results and flag any out-of-specification finding in the control labs of pharmaceutical, cosmetics, chemical or food manufacturers.",
-      "fr": "Réalisez les analyses physico-chimiques et microbiologiques des matières premières, des produits en cours de fabrication et des produits finis. Vous suivez des méthodes validées, consignez les résultats et signalez toute non-conformité, dans les laboratoires de contrôle de l'industrie pharmaceutique, cosmétique, chimique ou agroalimentaire."
     },
     "published": true
   },
@@ -1710,58 +1398,6 @@
     "published": true
   },
   {
-    "id": "responsible-pharmacist",
-    "sector": "quality-regulatory",
-    "categories": [
-      "ops",
-      "strategy"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "medicine"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Responsible Pharmacist",
-      "fr": "Pharmacien(ne) responsable"
-    },
-    "description": {
-      "en": "Put your personal liability as a pharmacist behind a pharmaceutical company's operations. You ensure compliant manufacturing, release, distribution and pharmacovigilance, and represent the company before the health authorities. A pharmacy degree and industrial experience are required.",
-      "fr": "Engagez votre responsabilité personnelle de pharmacien sur les activités d'un établissement pharmaceutique. Vous garantissez la conformité de la fabrication, de la libération, de la distribution et de la pharmacovigilance, et représentez l'entreprise auprès des autorités sanitaires. Le diplôme de pharmacien et une expérience industrielle sont exigés."
-    },
-    "published": true
-  },
-  {
-    "id": "health-life-sciences-legal-counsel",
-    "sector": "quality-regulatory",
-    "categories": [
-      "writing",
-      "partnerships",
-      "strategy"
-    ],
-    "goals": [
-      "industry",
-      "policy"
-    ],
-    "fields": [
-      "social"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Health / Life Sciences Legal Counsel",
-      "fr": "Juriste droit de la santé / Responsable juridique"
-    },
-    "description": {
-      "en": "Advise a health company on the law governing its products and partnerships. You draft and negotiate research, licensing and collaboration agreements, and keep advertising and dealings with health professionals compliant at a pharmaceutical, medtech or biotech company.",
-      "fr": "Conseillez une entreprise de santé sur le droit qui encadre ses produits et ses partenariats. Vous rédigez et négociez les contrats de recherche, de licence et de collaboration, et sécurisez la publicité ainsi que les relations avec les professionnels de santé, au sein d'un laboratoire pharmaceutique, d'une medtech ou d'une biotech."
-    },
-    "published": true
-  },
-  {
     "id": "data-protection-officer-health",
     "sector": "quality-regulatory",
     "categories": [
@@ -1877,32 +1513,6 @@
     "published": true
   },
   {
-    "id": "metrology-technician-engineer",
-    "sector": "quality-regulatory",
-    "categories": [
-      "bench",
-      "ops",
-      "data"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Metrology Technician / Engineer",
-      "fr": "Technicien(ne) / Ingénieur(e) métrologie"
-    },
-    "description": {
-      "en": "Keep the measuring instruments of a plant or laboratory accurate. You plan and carry out calibrations and checks, calculate uncertainties, manage the instrument fleet and deal with drift in the pharmaceutical, aerospace or automotive industries, or at an accredited calibration provider.",
-      "fr": "Garantissez la justesse des instruments de mesure d'un site industriel ou d'un laboratoire. Vous planifiez et réalisez les étalonnages et les vérifications, calculez les incertitudes, gérez le parc d'instruments et traitez les dérives, dans l'industrie pharmaceutique, aéronautique ou automobile, ou chez un prestataire d'étalonnage accrédité."
-    },
-    "published": true
-  },
-  {
     "id": "capa-quality-risk-specialist",
     "sector": "quality-regulatory",
     "categories": [
@@ -1931,32 +1541,6 @@
     "published": true
   },
   {
-    "id": "home-medtech-service-specialist",
-    "sector": "quality-regulatory",
-    "categories": [
-      "ops",
-      "communication"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "medicine",
-      "life_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Home Med-Tech Service Specialist",
-      "fr": "Intervenant(e) médico-technique à domicile"
-    },
-    "description": {
-      "en": "Set up prescribed medical equipment such as respiratory support, infusion or nutrition systems in patients' homes and train them to use it. You handle technical follow-up, maintenance and liaison with care teams for a home healthcare provider, with a lot of travel.",
-      "fr": "Installez au domicile des patients les dispositifs médicaux prescrits, comme l'assistance respiratoire, la perfusion ou la nutrition, et formez-les à leur utilisation. Vous assurez le suivi technique, la maintenance et le lien avec les soignants, pour un prestataire de santé à domicile, avec de nombreux déplacements."
-    },
-    "published": true
-  },
-  {
     "id": "industrial-analysis-lab-director",
     "sector": "quality-regulatory",
     "categories": [
@@ -1981,32 +1565,6 @@
     "description": {
       "en": "Run a private testing laboratory serving industrial clients. You set the technical direction, keep the accreditation, manage the teams, grow the service offer and client base, and answer for the quality of results in a chemical, environmental, food or pharmaceutical testing lab.",
       "fr": "Dirigez un laboratoire privé d'analyses au service de clients industriels. Vous fixez les orientations techniques, maintenez l'accréditation, encadrez les équipes, développez l'offre et la relation client et répondez de la qualité des résultats, dans un laboratoire d'analyses chimiques, environnementales, alimentaires ou pharmaceutiques."
-    },
-    "published": true
-  },
-  {
-    "id": "customs-regulatory-compliance-specialist",
-    "sector": "quality-regulatory",
-    "categories": [
-      "ops",
-      "writing"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "social",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Customs & Regulatory Compliance Specialist",
-      "fr": "Chargé(e) conformité douanière / réglementaire export"
-    },
-    "description": {
-      "en": "Keep your company's international shipments secure and lawful. You classify goods, check licences and export restrictions, especially for dual-use items or regulated substances, prepare declarations and train teams at an exporting manufacturer or a customs broker.",
-      "fr": "Sécurisez les flux internationaux de produits de votre entreprise. Vous classez les marchandises, vérifiez les licences et les restrictions à l'exportation, notamment pour les biens à double usage ou les substances réglementées, préparez les déclarations et formez les équipes, chez un industriel exportateur ou un commissionnaire en douane."
     },
     "published": true
   },
@@ -2064,31 +1622,6 @@
     "published": true
   },
   {
-    "id": "perfumer",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "design",
-      "bench"
-    ],
-    "goals": [
-      "rd"
-    ],
-    "fields": [
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Perfumer / Fragrance Composer (\"Nose\")",
-      "fr": "Compositeur(trice) / parfumeur(se)"
-    },
-    "description": {
-      "en": "Compose fragrances by blending natural and synthetic raw materials to meet a brand's brief. You imagine accords, refine successive trials and adapt formulas to product, cost and regulatory constraints within a fragrance house. Entry often goes through a specialised school.",
-      "fr": "Composez des parfums en associant des matières premières naturelles et de synthèse pour répondre à la demande d'une marque. Vous imaginez des accords, faites évoluer les essais successifs et adaptez les formules aux contraintes des produits, des coûts et de la réglementation, au sein d'une maison de composition. L'accès passe souvent par une école spécialisée."
-    },
-    "published": true
-  },
-  {
     "id": "cosmetic-packaging-engineer",
     "sector": "diagnostics-cosmetics-agrifood",
     "categories": [
@@ -2113,32 +1646,6 @@
     "description": {
       "en": "Develop cosmetic packaging and make sure it can be produced at scale. You choose materials and suppliers, test compatibility with formulas, run line trials and build in eco-design requirements at a cosmetics brand or a packaging manufacturer.",
       "fr": "Développez les emballages des produits cosmétiques et faites en sorte qu'ils puissent être produits en série. Vous choisissez les matériaux et les fournisseurs, testez la compatibilité avec les formules, conduisez les essais sur ligne et intégrez les exigences d'écoconception, chez une marque de cosmétiques ou un fabricant d'emballages."
-    },
-    "published": true
-  },
-  {
-    "id": "cosmetic-lab-microbiology-technician",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "bench"
-    ],
-    "goals": [
-      "industry",
-      "rd"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Cosmetic Lab / Microbiology Technician",
-      "fr": "Technicien(ne) laboratoire / microbiologie cosmétique"
-    },
-    "description": {
-      "en": "Carry out the lab tests that guarantee cosmetic product quality. You run microbiological and physico-chemical checks, stability tests and preservative efficacy tests, and record results at a brand, a contract manufacturer or a testing laboratory.",
-      "fr": "Réalisez les analyses de laboratoire qui garantissent la qualité des produits cosmétiques. Vous effectuez les contrôles microbiologiques et physico-chimiques, les tests de stabilité et d'efficacité des conservateurs, et consignez les résultats, chez une marque, un façonnier ou un laboratoire d'essais."
     },
     "published": true
   },
@@ -3103,30 +2610,6 @@
     "published": true
   },
   {
-    "id": "network-cybersecurity-administrator",
-    "sector": "software-it",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "cs_data"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Network & Cybersecurity Administrator",
-      "fr": "Administrateur(trice) réseau & cybersécurité"
-    },
-    "description": {
-      "en": "Install, configure and monitor an organisation's networks, firewalls and access rights, and apply security rules day to day. You manage accounts, updates and incidents within the IT department of a company, hospital, local authority or service provider.",
-      "fr": "Installez, configurez et surveillez les réseaux, pare-feu et droits d'accès d'une organisation, et appliquez au quotidien les règles de sécurité. Vous gérez les comptes, les mises à jour et les incidents, au sein du service informatique d'une entreprise, d'un hôpital, d'une collectivité ou d'un prestataire."
-    },
-    "published": true
-  },
-  {
     "id": "application-integrator",
     "sector": "software-it",
     "categories": [
@@ -3318,82 +2801,6 @@
     "published": true
   },
   {
-    "id": "no-code-product-builder",
-    "sector": "software-it",
-    "categories": [
-      "design",
-      "data"
-    ],
-    "goals": [
-      "startup",
-      "industry",
-      "open"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "No-Code / Low-Code Product Builder",
-      "fr": "Product Builder No-Code"
-    },
-    "description": {
-      "en": "Build apps, automations and internal tools quickly with no-code and low-code platforms, without writing everything from scratch. You turn teams' needs into usable prototypes, at start-ups, specialist agencies or as a freelancer.",
-      "fr": "Créez rapidement des applications, des automatisations et des outils internes à l'aide de plateformes sans code ou à faible code, sans tout programmer vous-même. Vous traduisez les besoins des équipes en prototypes utilisables, dans des start-up, des agences spécialisées ou en indépendant."
-    },
-    "published": true
-  },
-  {
-    "id": "it-manager",
-    "sector": "software-it",
-    "categories": [
-      "ops",
-      "strategy"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "cs_data"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "IT / Digital Systems Manager",
-      "fr": "Responsable IT / Informatique"
-    },
-    "description": {
-      "en": "Run the IT department of a company or site, from infrastructure to applications and user support. You manage the budget, vendors and team, and adapt tools to business needs, in small and mid-sized firms, industry or healthcare facilities.",
-      "fr": "Dirigez le service informatique d'une entreprise ou d'un site, de l'infrastructure aux applications et au support aux utilisateurs. Vous gérez le budget, les prestataires et l'équipe, et faites évoluer les outils selon les besoins des métiers, dans les PME, l'industrie ou les établissements de santé."
-    },
-    "published": true
-  },
-  {
-    "id": "it-support-technician",
-    "sector": "software-it",
-    "categories": [
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "cs_data"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "IT Operations / Support Technician",
-      "fr": "Technicien(ne) exploitation / support informatique"
-    },
-    "description": {
-      "en": "Keep workstations, servers and software running day to day, answering user requests and resolving incidents. You install hardware, manage accounts and monitor systems, in a company, hospital, local authority or IT services provider.",
-      "fr": "Assurez le bon fonctionnement quotidien des postes de travail, des serveurs et des logiciels, en répondant aux demandes des utilisateurs et en résolvant les incidents. Vous installez le matériel, gérez les comptes et surveillez les systèmes, en entreprise, à l'hôpital, en collectivité ou chez un prestataire informatique."
-    },
-    "published": true
-  },
-  {
     "id": "cto-vp-engineering",
     "sector": "software-it",
     "categories": [
@@ -3559,56 +2966,6 @@
     "description": {
       "en": "Develop and characterise the materials used in implants and prostheses, such as metals, ceramics and polymers, studying their mechanical strength and compatibility with the human body. You work at orthopaedic, dental or cardiovascular implant manufacturers and specialist subcontractors.",
       "fr": "Développez et caractérisez les matériaux des implants et prothèses, comme les métaux, céramiques et polymères, en étudiant leur tenue mécanique et leur compatibilité avec le corps humain. Vous travaillez chez des fabricants d'implants orthopédiques, dentaires ou cardiovasculaires et chez des sous-traitants spécialisés."
-    },
-    "published": true
-  },
-  {
-    "id": "field-service-technician-medtech",
-    "sector": "medtech-electronics",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Field Service Technician (MedTech)",
-      "fr": "Technicien(ne) de maintenance itinérant(e)"
-    },
-    "description": {
-      "en": "Install, service and repair medical equipment on site at hospitals, clinics and laboratories, travelling across a territory. You diagnose faults, carry out preventive maintenance and advise users, on behalf of a manufacturer or service provider.",
-      "fr": "Installez, entretenez et réparez des équipements médicaux directement chez les clients, hôpitaux, cliniques et laboratoires, en vous déplaçant sur un secteur géographique. Vous diagnostiquez les pannes, réalisez la maintenance préventive et conseillez les utilisateurs, pour le compte d'un fabricant ou d'un prestataire."
-    },
-    "published": true
-  },
-  {
-    "id": "workshop-maintenance-technician-medtech",
-    "sector": "medtech-electronics",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Workshop Maintenance Technician (MedTech)",
-      "fr": "Technicien(ne) de maintenance atelier"
-    },
-    "description": {
-      "en": "Repair, test and refurbish medical equipment sent back to the workshop, following precise procedures with rigorous traceability. You work at a manufacturer, a distributor or a hospital's biomedical department, supporting field technicians.",
-      "fr": "Réparez, testez et remettez en état les équipements médicaux renvoyés à l'atelier, en suivant des procédures précises et une traçabilité rigoureuse. Vous travaillez chez un fabricant, un distributeur ou dans le service biomédical d'un hôpital, en appui des techniciens itinérants."
     },
     "published": true
   },
@@ -3876,58 +3233,6 @@
     "published": true
   },
   {
-    "id": "scientific-instrumentation-technician",
-    "sector": "medtech-electronics",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "industry",
-      "rd"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Scientific Instrumentation Technician",
-      "fr": "Technicien(ne) d'instrumentation scientifique"
-    },
-    "description": {
-      "en": "Assemble, calibrate, maintain and repair measuring instruments and experimental set-ups, from electronics to precision mechanics. You support engineers day to day at instrument makers, industrial test centres or company laboratories.",
-      "fr": "Montez, réglez, entretenez et réparez des instruments de mesure et des bancs d'expérience, de l'électronique à la mécanique de précision. Vous travaillez en appui des ingénieurs, chez des fabricants d'instruments, dans des centres d'essais industriels ou des laboratoires d'entreprise."
-    },
-    "published": true
-  },
-  {
-    "id": "cleanroom-engineer-technician",
-    "sector": "medtech-electronics",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Cleanroom Engineer / Technician",
-      "fr": "Ingénieur(e) / Technicien(ne) salle blanche"
-    },
-    "description": {
-      "en": "Keep a cleanroom running by controlling cleanliness, air, utilities and equipment, and carry out or supervise the manufacturing operations inside it. You work in microelectronics, photonics, space, pharmaceuticals or biotechnology.",
-      "fr": "Faites fonctionner une salle blanche en maîtrisant la propreté, l'air, les fluides et les équipements, et réalisez ou supervisez les opérations de fabrication qui s'y déroulent. Vous travaillez dans la microélectronique, la photonique, le spatial, la pharmacie ou les biotechnologies."
-    },
-    "published": true
-  },
-  {
     "id": "mechatronics-engineer",
     "sector": "medtech-electronics",
     "categories": [
@@ -3977,31 +3282,6 @@
     "description": {
       "en": "Study, measure and model sound and vibration to design quieter products or better audio systems. You work in automotive, aerospace, construction, consumer electronics or at a specialist engineering firm.",
       "fr": "Étudiez, mesurez et modélisez le son et les vibrations pour concevoir des produits plus silencieux ou des systèmes audio plus performants. Vous travaillez dans l'automobile, l'aéronautique, le bâtiment, l'électronique grand public ou dans un bureau d'études spécialisé."
-    },
-    "published": true
-  },
-  {
-    "id": "ndt-specialist",
-    "sector": "medtech-electronics",
-    "categories": [
-      "bench",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Non-Destructive Testing (NDT) Specialist",
-      "fr": "Contrôleur(se) / Agent(e) de contrôle non destructif (CND)"
-    },
-    "description": {
-      "en": "Inspect parts and structures without damaging them, using ultrasound, radiography, dye penetrant or eddy currents to detect cracks and defects. You work in workshops or on site, in aerospace, nuclear, metalworking or at inspection firms, holding dedicated certifications.",
-      "fr": "Inspectez des pièces et des structures sans les abîmer, par ultrasons, radiographie, ressuage ou courants de Foucault, pour détecter fissures et défauts. Vous intervenez en atelier ou sur site, dans l'aéronautique, le nucléaire, la métallurgie ou chez des prestataires de contrôle, avec des certifications dédiées."
     },
     "published": true
   },
@@ -4080,31 +3360,6 @@
     "description": {
       "en": "Check by calculation that structures and parts withstand loads, fatigue and vibration, using analytical methods and finite elements. You write justification reports, in aerospace, nuclear, civil engineering, automotive or design offices.",
       "fr": "Vérifiez par le calcul que les structures et les pièces résistent aux charges, à la fatigue et aux vibrations, à l'aide de méthodes analytiques et d'éléments finis. Vous rédigez des notes de calcul justificatives, dans l'aéronautique, le nucléaire, le génie civil, l'automobile ou en bureau d'études."
-    },
-    "published": true
-  },
-  {
-    "id": "cad-cam-engineer",
-    "sector": "mechanical-aerospace",
-    "categories": [
-      "design",
-      "ops"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "CAD / CAM Engineer",
-      "fr": "Ingénieur(e) CAO / CFAO"
-    },
-    "description": {
-      "en": "Model parts with computer-aided design software and prepare machining programs for numerically controlled machines. You also manage the software tools and technical data libraries, in design or methods offices, in the mechanical, aerospace or automotive industries.",
-      "fr": "Modélisez des pièces en conception assistée par ordinateur et préparez les programmes d'usinage des machines à commande numérique. Vous administrez aussi les outils logiciels et les bibliothèques de données techniques, en bureau d'études ou en méthodes, dans l'industrie mécanique, aéronautique ou automobile."
     },
     "published": true
   },
@@ -4209,33 +3464,6 @@
     "description": {
       "en": "Design, integrate and test satellites, launchers or their equipment, accounting for vacuum, radiation and launch vibrations. You work at space manufacturers, space start-ups or space agencies, alongside mission teams.",
       "fr": "Concevez, intégrez et testez des satellites, des lanceurs ou leurs équipements, en tenant compte du vide, des rayonnements et des vibrations du lancement. Vous travaillez chez des industriels du spatial, des start-up du secteur ou des agences spatiales, en lien avec les équipes de mission."
-    },
-    "published": true
-  },
-  {
-    "id": "vehicle-rail-naval-architect",
-    "sector": "mechanical-aerospace",
-    "categories": [
-      "design",
-      "strategy",
-      "synthesis"
-    ],
-    "goals": [
-      "rd",
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Vehicle / Rail / Naval Architect",
-      "fr": "Architecte véhicule / expert naval ou ferroviaire"
-    },
-    "description": {
-      "en": "Define the overall architecture of a vehicle, train or ship, balancing performance, weight, safety and cost. You coordinate specialists from each technical area, at automotive, rail or shipbuilding manufacturers and specialist design firms.",
-      "fr": "Définissez l'architecture d'ensemble d'un véhicule, d'un train ou d'un navire en arbitrant entre performances, masse, sécurité et coûts. Vous coordonnez les spécialistes de chaque domaine technique, chez des constructeurs automobiles, ferroviaires ou navals et dans des bureaux d'études spécialisés."
     },
     "published": true
   },
@@ -4482,108 +3710,6 @@
     "published": true
   },
   {
-    "id": "chemical-lab-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "bench"
-    ],
-    "goals": [
-      "industry",
-      "rd"
-    ],
-    "fields": [
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Chemical Lab Technician",
-      "fr": "Technicien(ne) chimiste"
-    },
-    "description": {
-      "en": "Prepare samples, carry out syntheses and analyses following established procedures, and record the results. You work in the lab of a chemical, pharmaceutical or cosmetics site, or in a testing lab, under strict safety rules.",
-      "fr": "Préparez des échantillons, réalisez des synthèses et des analyses selon des modes opératoires établis, puis consignez les résultats. Vous travaillez au laboratoire d'un site chimique, pharmaceutique ou cosmétique, ou dans un laboratoire de contrôle, en respectant strictement les règles de sécurité."
-    },
-    "published": true
-  },
-  {
-    "id": "chemical-process-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Chemical Process Technician",
-      "fr": "Technicien(ne) en génie des procédés chimiques"
-    },
-    "description": {
-      "en": "Run and monitor chemical production units, adjust process parameters, take samples and step in when the process drifts. You often work in shifts at a chemical, petrochemical or pharmaceutical plant.",
-      "fr": "Conduisez et surveillez des installations de production chimique, réglez les paramètres de procédé, prélevez des échantillons et intervenez en cas de dérive. Vous travaillez souvent en équipes postées sur un site industriel de chimie, de pétrochimie ou de pharmacie."
-    },
-    "published": true
-  },
-  {
-    "id": "biotech-process-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Biotech Process Technician",
-      "fr": "Technicien(ne) en génie des procédés biotechnologiques"
-    },
-    "description": {
-      "en": "Run biotech production steps, from cell or microbial culture in bioreactors to purification, following procedures and good manufacturing practice. You work in cleanrooms at a pharmaceutical, food or bio-based chemistry production site.",
-      "fr": "Conduisez les étapes de production biotechnologique, de la culture cellulaire ou microbienne en bioréacteur à la purification, en suivant les procédures et les bonnes pratiques de fabrication. Vous travaillez en salle propre sur un site de bioproduction pharmaceutique, agroalimentaire ou de chimie biosourcée."
-    },
-    "published": true
-  },
-  {
-    "id": "process-control-regulation-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Process Control & Regulation Technician",
-      "fr": "Technicien(ne) en contrôle industriel et régulation automatique"
-    },
-    "description": {
-      "en": "Install, tune and troubleshoot the sensors, programmable controllers and control loops that drive a production line. You work at chemical, energy or pharmaceutical sites to keep measurements reliable and processes stable.",
-      "fr": "Installez, réglez et dépannez les capteurs, automates et boucles de régulation qui pilotent une ligne de production. Vous intervenez sur des sites chimiques, énergétiques ou pharmaceutiques pour garantir des mesures fiables et un procédé stable."
-    },
-    "published": true
-  },
-  {
     "id": "regulatory-toxicologist",
     "sector": "chemistry-materials",
     "categories": [
@@ -4724,58 +3850,6 @@
     "published": true
   },
   {
-    "id": "hse-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "ops",
-      "communication"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "HSE Technician (Chemistry / Industry)",
-      "fr": "Technicien(ne) hygiène-sécurité-environnement (HSE)"
-    },
-    "description": {
-      "en": "Protect people's safety and ensure environmental rules are followed at an industrial site through inspections, risk analyses and staff awareness sessions. You track emissions, waste and hazardous substances in a chemical or manufacturing plant.",
-      "fr": "Veillez à la sécurité des personnes et au respect des règles environnementales sur un site industriel en réalisant des inspections, des analyses de risques et des sensibilisations auprès des équipes. Vous suivez les rejets, les déchets et les produits dangereux dans une usine chimique ou manufacturière."
-    },
-    "published": true
-  },
-  {
-    "id": "water-treatment-technician",
-    "sector": "chemistry-materials",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "chemistry",
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Water Treatment Technician",
-      "fr": "Technicien(ne) de traitement des eaux"
-    },
-    "description": {
-      "en": "Operate and maintain drinking water, wastewater or process water treatment facilities, run control analyses and adjust reagent dosing. You work for a water utility operator, a local authority or an industrial site.",
-      "fr": "Pilotez et entretenez les installations de traitement d'eau potable, d'eaux usées ou d'eaux de procédé, réalisez les analyses de contrôle et ajustez les dosages de réactifs. Vous travaillez pour un exploitant de stations, une collectivité ou un site industriel."
-    },
-    "published": true
-  },
-  {
     "id": "nuclear-safety-engineer",
     "sector": "energy-environment",
     "categories": [
@@ -4903,31 +3977,6 @@
     "description": {
       "en": "Lead projects to dismantle nuclear facilities or clean up contaminated sites, coordinating studies, contractors, budget, and safety and radiation protection requirements. You work for a nuclear operator or an engineering and services company.",
       "fr": "Pilotez des chantiers de démantèlement d'installations nucléaires ou d'assainissement de sites, en coordonnant les études, les sous-traitants, le budget et les exigences de sûreté et de radioprotection. Vous travaillez chez un exploitant nucléaire ou une entreprise d'ingénierie et de services."
-    },
-    "published": true
-  },
-  {
-    "id": "decarbonized-energy-quality-inspector",
-    "sector": "energy-environment",
-    "categories": [
-      "ops",
-      "bench"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "physics"
-    ],
-    "min_stage": 0,
-    "max_stage": 1,
-    "title": {
-      "en": "Decarbonized Energy Quality Inspector",
-      "fr": "Contrôleur(se) technique qualité des énergies décarbonées"
-    },
-    "description": {
-      "en": "Check the compliance and quality of low-carbon energy equipment and facilities, such as nuclear plants, wind farms or solar installations, during manufacturing, assembly or commissioning. You work for an inspection body or a manufacturer.",
-      "fr": "Contrôlez la conformité et la qualité des équipements et des installations de production d'énergie bas carbone, comme les centrales nucléaires, les parcs éoliens ou les installations solaires, lors de la fabrication, du montage ou de la mise en service. Vous travaillez pour un organisme d'inspection ou un industriel."
     },
     "published": true
   },
@@ -5879,32 +4928,6 @@
     "published": true
   },
   {
-    "id": "customer-service-manager",
-    "sector": "commercial-science",
-    "categories": [
-      "partnerships",
-      "ops",
-      "communication"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Customer Service / Client Manager",
-      "fr": "Responsable service client / Chargé(e) de clientèle"
-    },
-    "description": {
-      "en": "Handle customer requests, orders and complaints, coordinate answers with logistics, quality and technical teams and track satisfaction. You work for a supplier of scientific, pharmaceutical or industrial products, sometimes leading a team.",
-      "fr": "Traitez les demandes, commandes et réclamations des clients, coordonnez les réponses avec la logistique, la qualité et les équipes techniques et suivez la satisfaction. Vous travaillez chez un fournisseur de produits scientifiques, pharmaceutiques ou industriels, en encadrant parfois une équipe."
-    },
-    "published": true
-  },
-  {
     "id": "digital-scientific-marketing-manager",
     "sector": "commercial-science",
     "categories": [
@@ -6011,6 +5034,983 @@
       "fr": "Dirigez le bureau d'études d'une entreprise industrielle, organisez les équipes de conception, arbitrez les choix techniques et garantissez la qualité, les délais et les coûts des projets. Vous faites le lien entre la direction, la production et les clients."
     },
     "published": true
+  },
+  {
+    "id": "r-d-lab-technician",
+    "sector": "pharma-rd",
+    "categories": [
+      "bench"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "R&D / Lab Technician",
+      "fr": "Technicien(ne) de recherche"
+    },
+    "description": {
+      "en": "Carry out lab experiments and tests according to protocols, prepare samples and reagents, and record your results carefully. You work in the R&D lab of a pharmaceutical company, a biotech or a contract research organisation.",
+      "fr": "Réalisez les manipulations et les essais de laboratoire selon les protocoles, préparez les échantillons et les réactifs, et consignez vos résultats avec rigueur. Vous travaillez dans le laboratoire R&D d'une entreprise pharmaceutique, d'une biotech ou d'une société de recherche sous contrat."
+    },
+    "published": false
+  },
+  {
+    "id": "animal-facility-technician",
+    "sector": "pharma-rd",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "life_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Animal Facility Technician / In Vivo Specialist",
+      "fr": "Animalier(ère) de laboratoire"
+    },
+    "description": {
+      "en": "Care for laboratory animals, monitor their health and welfare, and perform the technical procedures set out in in vivo study protocols. You work in the animal facility of a pharmaceutical company or a preclinical contract research organisation, under animal experimentation rules.",
+      "fr": "Prenez soin des animaux de laboratoire, surveillez leur santé et leur bien-être, et réalisez les gestes techniques prévus par les protocoles d'études in vivo. Vous travaillez dans l'animalerie d'un laboratoire pharmaceutique ou d'une société de recherche préclinique, dans le respect de la réglementation sur l'expérimentation animale."
+    },
+    "published": false
+  },
+  {
+    "id": "formulation-technician",
+    "sector": "pharma-rd",
+    "categories": [
+      "bench"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "life_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Formulation Technician",
+      "fr": "Technicien(ne) formulation"
+    },
+    "description": {
+      "en": "Prepare formulation trials, weigh and mix raw materials, then check the characteristics of the batches you produce. You work in the formulation lab of a pharmaceutical, cosmetics or chemical manufacturer.",
+      "fr": "Préparez les essais de formulation, pesez et mélangez les matières premières, puis contrôlez les caractéristiques des lots obtenus. Vous travaillez au laboratoire de formulation d'un industriel de la pharmacie, de la cosmétique ou de la chimie."
+    },
+    "published": false
+  },
+  {
+    "id": "biovigilance-officer",
+    "sector": "clinical",
+    "categories": [
+      "ops",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Biovigilance / Hemovigilance Officer",
+      "fr": "Chargé(e) de biovigilance"
+    },
+    "description": {
+      "en": "Monitor incidents and adverse effects involving blood, tissues, cells or organs, from collection to use in patients. You work in a blood transfusion establishment, a tissue bank or a cell therapy company.",
+      "fr": "Surveillez les incidents et les effets indésirables liés au sang, aux tissus, aux cellules ou aux organes, du prélèvement jusqu'à l'utilisation chez le patient. Vous travaillez dans un établissement de transfusion sanguine, une banque de tissus ou une entreprise de thérapie cellulaire."
+    },
+    "published": false
+  },
+  {
+    "id": "medical-biologist",
+    "sector": "clinical",
+    "categories": [
+      "ops",
+      "bench",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "medicine"
+    ],
+    "min_stage": 3,
+    "max_stage": 4,
+    "title": {
+      "en": "Medical Biologist (Private Labs & Diagnostics)",
+      "fr": "Biologiste médical(e)"
+    },
+    "description": {
+      "en": "Oversee the medical laboratory tests performed for patients, validate the results and advise prescribers on their interpretation. You practise in a private medical biology or diagnostics laboratory, a position reserved for physicians and pharmacists specialised in medical biology.",
+      "fr": "Supervisez les analyses de biologie médicale réalisées pour les patients, validez les résultats et conseillez les prescripteurs sur leur interprétation. Vous exercez dans un laboratoire privé de biologie médicale ou de diagnostic, un poste réservé aux médecins et pharmaciens spécialisés en biologie médicale."
+    },
+    "published": false
+  },
+  {
+    "id": "clinical-laboratory-technician",
+    "sector": "clinical",
+    "categories": [
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Clinical Laboratory Technician",
+      "fr": "Technicien(ne) de laboratoire de biologie médicale"
+    },
+    "description": {
+      "en": "Analyse biological samples in haematology, biochemistry or microbiology using automated analysers and following quality procedures. You work in a private medical biology laboratory or a specialised testing platform.",
+      "fr": "Réalisez les analyses de prélèvements biologiques en hématologie, en biochimie ou en microbiologie, à l'aide d'automates et dans le respect des procédures qualité. Vous travaillez dans un laboratoire privé de biologie médicale ou sur un plateau d'analyses spécialisé."
+    },
+    "published": false
+  },
+  {
+    "id": "bioproduction-technician",
+    "sector": "bioproduction",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Bioproduction Technician",
+      "fr": "Technicien(ne) en bioproduction"
+    },
+    "description": {
+      "en": "Carry out the manufacturing steps of biological products in a cleanroom, from media preparation to culture and purification, strictly following procedures and good manufacturing practice. You work at the production site of a pharmaceutical company or a biotech.",
+      "fr": "Conduisez les étapes de fabrication de produits biologiques en salle propre, de la préparation des milieux à la culture et à la purification, en suivant scrupuleusement les procédures et les bonnes pratiques de fabrication. Vous travaillez sur le site de production d'un laboratoire pharmaceutique ou d'une biotech."
+    },
+    "published": false
+  },
+  {
+    "id": "manufacturing-packaging-shift-lead",
+    "sector": "bioproduction",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Manufacturing / Packaging Shift Lead",
+      "fr": "Animateur(trice) d'équipe de fabrication et/ou conditionnement"
+    },
+    "description": {
+      "en": "Lead a team of manufacturing or packaging operators, organise the work of your shift and make sure quality, safety and output targets are met. You work in a pharmaceutical, cosmetics or food plant.",
+      "fr": "Animez une équipe d'opérateurs de fabrication ou de conditionnement, organisez la répartition du travail et veillez au respect des objectifs de qualité, de sécurité et de production. Vous travaillez dans une usine pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "production-pharmacist",
+    "sector": "bioproduction",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "medicine"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Production Pharmacist",
+      "fr": "Pharmacien(ne) de production"
+    },
+    "description": {
+      "en": "Guarantee the pharmaceutical compliance of manufacturing operations by reviewing batch records, managing teams and handling deviations with quality assurance. You work at a pharmaceutical production site, in a position reserved for qualified pharmacists.",
+      "fr": "Garantissez la conformité pharmaceutique des opérations de fabrication, en revoyant les dossiers de lot, en encadrant les équipes et en traitant les déviations avec l'assurance qualité. Vous travaillez sur un site de production pharmaceutique, un poste réservé aux titulaires du diplôme de pharmacien."
+    },
+    "published": false
+  },
+  {
+    "id": "packaging-development-engineer",
+    "sector": "bioproduction",
+    "categories": [
+      "design",
+      "bench",
+      "partnerships"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "fields": [
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Packaging Development Technician / Engineer",
+      "fr": "Technicien(ne) de développement emballage / packaging"
+    },
+    "description": {
+      "en": "Design and test a product's packaging and packaging components, choosing materials, running compatibility tests and preparing industrialisation with suppliers. You work in the pharmaceutical, cosmetics or food industry.",
+      "fr": "Concevez et testez les emballages et les articles de conditionnement d'un produit, en choisissant les matériaux, en réalisant les essais de compatibilité et en préparant l'industrialisation avec les fournisseurs. Vous travaillez dans l'industrie pharmaceutique, cosmétique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "quality-assurance-technician",
+    "sector": "quality-regulatory",
+    "categories": [
+      "ops",
+      "writing"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Quality Assurance Technician",
+      "fr": "Technicien(ne) assurance qualité"
+    },
+    "description": {
+      "en": "Support the quality department day to day on an industrial site. You check batch records, track indicators, keep documentation up to date and take part in internal audits in the pharmaceutical, cosmetics, food or medical device industries.",
+      "fr": "Appuyez le service qualité au quotidien sur un site industriel. Vous vérifiez les dossiers de lot, suivez les indicateurs, mettez à jour la documentation et participez aux audits internes, dans l'industrie pharmaceutique, cosmétique, agroalimentaire ou des dispositifs médicaux."
+    },
+    "published": false
+  },
+  {
+    "id": "quality-control-technician",
+    "sector": "quality-regulatory",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "life_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Quality Control (QC) Operator / Technician",
+      "fr": "Opérateur(trice) / Technicien(ne) contrôle qualité"
+    },
+    "description": {
+      "en": "Run physico-chemical and microbiological tests on raw materials, in-process samples and finished products. You follow validated methods, record results and flag any out-of-specification finding in the control labs of pharmaceutical, cosmetics, chemical or food manufacturers.",
+      "fr": "Réalisez les analyses physico-chimiques et microbiologiques des matières premières, des produits en cours de fabrication et des produits finis. Vous suivez des méthodes validées, consignez les résultats et signalez toute non-conformité, dans les laboratoires de contrôle de l'industrie pharmaceutique, cosmétique, chimique ou agroalimentaire."
+    },
+    "published": false
+  },
+  {
+    "id": "responsible-pharmacist",
+    "sector": "quality-regulatory",
+    "categories": [
+      "ops",
+      "strategy"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "medicine"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Responsible Pharmacist",
+      "fr": "Pharmacien(ne) responsable"
+    },
+    "description": {
+      "en": "Put your personal liability as a pharmacist behind a pharmaceutical company's operations. You ensure compliant manufacturing, release, distribution and pharmacovigilance, and represent the company before the health authorities. A pharmacy degree and industrial experience are required.",
+      "fr": "Engagez votre responsabilité personnelle de pharmacien sur les activités d'un établissement pharmaceutique. Vous garantissez la conformité de la fabrication, de la libération, de la distribution et de la pharmacovigilance, et représentez l'entreprise auprès des autorités sanitaires. Le diplôme de pharmacien et une expérience industrielle sont exigés."
+    },
+    "published": false
+  },
+  {
+    "id": "health-life-sciences-legal-counsel",
+    "sector": "quality-regulatory",
+    "categories": [
+      "writing",
+      "partnerships",
+      "strategy"
+    ],
+    "goals": [
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Health / Life Sciences Legal Counsel",
+      "fr": "Juriste droit de la santé / Responsable juridique"
+    },
+    "description": {
+      "en": "Advise a health company on the law governing its products and partnerships. You draft and negotiate research, licensing and collaboration agreements, and keep advertising and dealings with health professionals compliant at a pharmaceutical, medtech or biotech company.",
+      "fr": "Conseillez une entreprise de santé sur le droit qui encadre ses produits et ses partenariats. Vous rédigez et négociez les contrats de recherche, de licence et de collaboration, et sécurisez la publicité ainsi que les relations avec les professionnels de santé, au sein d'un laboratoire pharmaceutique, d'une medtech ou d'une biotech."
+    },
+    "published": false
+  },
+  {
+    "id": "metrology-technician-engineer",
+    "sector": "quality-regulatory",
+    "categories": [
+      "bench",
+      "ops",
+      "data"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Metrology Technician / Engineer",
+      "fr": "Technicien(ne) / Ingénieur(e) métrologie"
+    },
+    "description": {
+      "en": "Keep the measuring instruments of a plant or laboratory accurate. You plan and carry out calibrations and checks, calculate uncertainties, manage the instrument fleet and deal with drift in the pharmaceutical, aerospace or automotive industries, or at an accredited calibration provider.",
+      "fr": "Garantissez la justesse des instruments de mesure d'un site industriel ou d'un laboratoire. Vous planifiez et réalisez les étalonnages et les vérifications, calculez les incertitudes, gérez le parc d'instruments et traitez les dérives, dans l'industrie pharmaceutique, aéronautique ou automobile, ou chez un prestataire d'étalonnage accrédité."
+    },
+    "published": false
+  },
+  {
+    "id": "home-medtech-service-specialist",
+    "sector": "quality-regulatory",
+    "categories": [
+      "ops",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "medicine",
+      "life_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Home Med-Tech Service Specialist",
+      "fr": "Intervenant(e) médico-technique à domicile"
+    },
+    "description": {
+      "en": "Set up prescribed medical equipment such as respiratory support, infusion or nutrition systems in patients' homes and train them to use it. You handle technical follow-up, maintenance and liaison with care teams for a home healthcare provider, with a lot of travel.",
+      "fr": "Installez au domicile des patients les dispositifs médicaux prescrits, comme l'assistance respiratoire, la perfusion ou la nutrition, et formez-les à leur utilisation. Vous assurez le suivi technique, la maintenance et le lien avec les soignants, pour un prestataire de santé à domicile, avec de nombreux déplacements."
+    },
+    "published": false
+  },
+  {
+    "id": "customs-regulatory-compliance-specialist",
+    "sector": "quality-regulatory",
+    "categories": [
+      "ops",
+      "writing"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Customs & Regulatory Compliance Specialist",
+      "fr": "Chargé(e) conformité douanière / réglementaire export"
+    },
+    "description": {
+      "en": "Keep your company's international shipments secure and lawful. You classify goods, check licences and export restrictions, especially for dual-use items or regulated substances, prepare declarations and train teams at an exporting manufacturer or a customs broker.",
+      "fr": "Sécurisez les flux internationaux de produits de votre entreprise. Vous classez les marchandises, vérifiez les licences et les restrictions à l'exportation, notamment pour les biens à double usage ou les substances réglementées, préparez les déclarations et formez les équipes, chez un industriel exportateur ou un commissionnaire en douane."
+    },
+    "published": false
+  },
+  {
+    "id": "perfumer",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "design",
+      "bench"
+    ],
+    "goals": [
+      "rd"
+    ],
+    "fields": [
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Perfumer / Fragrance Composer (\"Nose\")",
+      "fr": "Compositeur(trice) / parfumeur(se)"
+    },
+    "description": {
+      "en": "Compose fragrances by blending natural and synthetic raw materials to meet a brand's brief. You imagine accords, refine successive trials and adapt formulas to product, cost and regulatory constraints within a fragrance house. Entry often goes through a specialised school.",
+      "fr": "Composez des parfums en associant des matières premières naturelles et de synthèse pour répondre à la demande d'une marque. Vous imaginez des accords, faites évoluer les essais successifs et adaptez les formules aux contraintes des produits, des coûts et de la réglementation, au sein d'une maison de composition. L'accès passe souvent par une école spécialisée."
+    },
+    "published": false
+  },
+  {
+    "id": "cosmetic-lab-microbiology-technician",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "bench"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Cosmetic Lab / Microbiology Technician",
+      "fr": "Technicien(ne) laboratoire / microbiologie cosmétique"
+    },
+    "description": {
+      "en": "Carry out the lab tests that guarantee cosmetic product quality. You run microbiological and physico-chemical checks, stability tests and preservative efficacy tests, and record results at a brand, a contract manufacturer or a testing laboratory.",
+      "fr": "Réalisez les analyses de laboratoire qui garantissent la qualité des produits cosmétiques. Vous effectuez les contrôles microbiologiques et physico-chimiques, les tests de stabilité et d'efficacité des conservateurs, et consignez les résultats, chez une marque, un façonnier ou un laboratoire d'essais."
+    },
+    "published": false
+  },
+  {
+    "id": "network-cybersecurity-administrator",
+    "sector": "software-it",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "cs_data"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Network & Cybersecurity Administrator",
+      "fr": "Administrateur(trice) réseau & cybersécurité"
+    },
+    "description": {
+      "en": "Install, configure and monitor an organisation's networks, firewalls and access rights, and apply security rules day to day. You manage accounts, updates and incidents within the IT department of a company, hospital, local authority or service provider.",
+      "fr": "Installez, configurez et surveillez les réseaux, pare-feu et droits d'accès d'une organisation, et appliquez au quotidien les règles de sécurité. Vous gérez les comptes, les mises à jour et les incidents, au sein du service informatique d'une entreprise, d'un hôpital, d'une collectivité ou d'un prestataire."
+    },
+    "published": false
+  },
+  {
+    "id": "no-code-product-builder",
+    "sector": "software-it",
+    "categories": [
+      "design",
+      "data"
+    ],
+    "goals": [
+      "startup",
+      "industry",
+      "open"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "No-Code / Low-Code Product Builder",
+      "fr": "Product Builder No-Code"
+    },
+    "description": {
+      "en": "Build apps, automations and internal tools quickly with no-code and low-code platforms, without writing everything from scratch. You turn teams' needs into usable prototypes, at start-ups, specialist agencies or as a freelancer.",
+      "fr": "Créez rapidement des applications, des automatisations et des outils internes à l'aide de plateformes sans code ou à faible code, sans tout programmer vous-même. Vous traduisez les besoins des équipes en prototypes utilisables, dans des start-up, des agences spécialisées ou en indépendant."
+    },
+    "published": false
+  },
+  {
+    "id": "it-manager",
+    "sector": "software-it",
+    "categories": [
+      "ops",
+      "strategy"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "cs_data"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "IT / Digital Systems Manager",
+      "fr": "Responsable IT / Informatique"
+    },
+    "description": {
+      "en": "Run the IT department of a company or site, from infrastructure to applications and user support. You manage the budget, vendors and team, and adapt tools to business needs, in small and mid-sized firms, industry or healthcare facilities.",
+      "fr": "Dirigez le service informatique d'une entreprise ou d'un site, de l'infrastructure aux applications et au support aux utilisateurs. Vous gérez le budget, les prestataires et l'équipe, et faites évoluer les outils selon les besoins des métiers, dans les PME, l'industrie ou les établissements de santé."
+    },
+    "published": false
+  },
+  {
+    "id": "it-support-technician",
+    "sector": "software-it",
+    "categories": [
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "cs_data"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "IT Operations / Support Technician",
+      "fr": "Technicien(ne) exploitation / support informatique"
+    },
+    "description": {
+      "en": "Keep workstations, servers and software running day to day, answering user requests and resolving incidents. You install hardware, manage accounts and monitor systems, in a company, hospital, local authority or IT services provider.",
+      "fr": "Assurez le bon fonctionnement quotidien des postes de travail, des serveurs et des logiciels, en répondant aux demandes des utilisateurs et en résolvant les incidents. Vous installez le matériel, gérez les comptes et surveillez les systèmes, en entreprise, à l'hôpital, en collectivité ou chez un prestataire informatique."
+    },
+    "published": false
+  },
+  {
+    "id": "field-service-technician-medtech",
+    "sector": "medtech-electronics",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Field Service Technician (MedTech)",
+      "fr": "Technicien(ne) de maintenance itinérant(e)"
+    },
+    "description": {
+      "en": "Install, service and repair medical equipment on site at hospitals, clinics and laboratories, travelling across a territory. You diagnose faults, carry out preventive maintenance and advise users, on behalf of a manufacturer or service provider.",
+      "fr": "Installez, entretenez et réparez des équipements médicaux directement chez les clients, hôpitaux, cliniques et laboratoires, en vous déplaçant sur un secteur géographique. Vous diagnostiquez les pannes, réalisez la maintenance préventive et conseillez les utilisateurs, pour le compte d'un fabricant ou d'un prestataire."
+    },
+    "published": false
+  },
+  {
+    "id": "workshop-maintenance-technician-medtech",
+    "sector": "medtech-electronics",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Workshop Maintenance Technician (MedTech)",
+      "fr": "Technicien(ne) de maintenance atelier"
+    },
+    "description": {
+      "en": "Repair, test and refurbish medical equipment sent back to the workshop, following precise procedures with rigorous traceability. You work at a manufacturer, a distributor or a hospital's biomedical department, supporting field technicians.",
+      "fr": "Réparez, testez et remettez en état les équipements médicaux renvoyés à l'atelier, en suivant des procédures précises et une traçabilité rigoureuse. Vous travaillez chez un fabricant, un distributeur ou dans le service biomédical d'un hôpital, en appui des techniciens itinérants."
+    },
+    "published": false
+  },
+  {
+    "id": "scientific-instrumentation-technician",
+    "sector": "medtech-electronics",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Scientific Instrumentation Technician",
+      "fr": "Technicien(ne) d'instrumentation scientifique"
+    },
+    "description": {
+      "en": "Assemble, calibrate, maintain and repair measuring instruments and experimental set-ups, from electronics to precision mechanics. You support engineers day to day at instrument makers, industrial test centres or company laboratories.",
+      "fr": "Montez, réglez, entretenez et réparez des instruments de mesure et des bancs d'expérience, de l'électronique à la mécanique de précision. Vous travaillez en appui des ingénieurs, chez des fabricants d'instruments, dans des centres d'essais industriels ou des laboratoires d'entreprise."
+    },
+    "published": false
+  },
+  {
+    "id": "cleanroom-engineer-technician",
+    "sector": "medtech-electronics",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Cleanroom Engineer / Technician",
+      "fr": "Ingénieur(e) / Technicien(ne) salle blanche"
+    },
+    "description": {
+      "en": "Keep a cleanroom running by controlling cleanliness, air, utilities and equipment, and carry out or supervise the manufacturing operations inside it. You work in microelectronics, photonics, space, pharmaceuticals or biotechnology.",
+      "fr": "Faites fonctionner une salle blanche en maîtrisant la propreté, l'air, les fluides et les équipements, et réalisez ou supervisez les opérations de fabrication qui s'y déroulent. Vous travaillez dans la microélectronique, la photonique, le spatial, la pharmacie ou les biotechnologies."
+    },
+    "published": false
+  },
+  {
+    "id": "ndt-specialist",
+    "sector": "medtech-electronics",
+    "categories": [
+      "bench",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Non-Destructive Testing (NDT) Specialist",
+      "fr": "Contrôleur(se) / Agent(e) de contrôle non destructif (CND)"
+    },
+    "description": {
+      "en": "Inspect parts and structures without damaging them, using ultrasound, radiography, dye penetrant or eddy currents to detect cracks and defects. You work in workshops or on site, in aerospace, nuclear, metalworking or at inspection firms, holding dedicated certifications.",
+      "fr": "Inspectez des pièces et des structures sans les abîmer, par ultrasons, radiographie, ressuage ou courants de Foucault, pour détecter fissures et défauts. Vous intervenez en atelier ou sur site, dans l'aéronautique, le nucléaire, la métallurgie ou chez des prestataires de contrôle, avec des certifications dédiées."
+    },
+    "published": false
+  },
+  {
+    "id": "cad-cam-engineer",
+    "sector": "mechanical-aerospace",
+    "categories": [
+      "design",
+      "ops"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "CAD / CAM Engineer",
+      "fr": "Ingénieur(e) CAO / CFAO"
+    },
+    "description": {
+      "en": "Model parts with computer-aided design software and prepare machining programs for numerically controlled machines. You also manage the software tools and technical data libraries, in design or methods offices, in the mechanical, aerospace or automotive industries.",
+      "fr": "Modélisez des pièces en conception assistée par ordinateur et préparez les programmes d'usinage des machines à commande numérique. Vous administrez aussi les outils logiciels et les bibliothèques de données techniques, en bureau d'études ou en méthodes, dans l'industrie mécanique, aéronautique ou automobile."
+    },
+    "published": false
+  },
+  {
+    "id": "vehicle-rail-naval-architect",
+    "sector": "mechanical-aerospace",
+    "categories": [
+      "design",
+      "strategy",
+      "synthesis"
+    ],
+    "goals": [
+      "rd",
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Vehicle / Rail / Naval Architect",
+      "fr": "Architecte véhicule / expert naval ou ferroviaire"
+    },
+    "description": {
+      "en": "Define the overall architecture of a vehicle, train or ship, balancing performance, weight, safety and cost. You coordinate specialists from each technical area, at automotive, rail or shipbuilding manufacturers and specialist design firms.",
+      "fr": "Définissez l'architecture d'ensemble d'un véhicule, d'un train ou d'un navire en arbitrant entre performances, masse, sécurité et coûts. Vous coordonnez les spécialistes de chaque domaine technique, chez des constructeurs automobiles, ferroviaires ou navals et dans des bureaux d'études spécialisés."
+    },
+    "published": false
+  },
+  {
+    "id": "chemical-lab-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "bench"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "fields": [
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Chemical Lab Technician",
+      "fr": "Technicien(ne) chimiste"
+    },
+    "description": {
+      "en": "Prepare samples, carry out syntheses and analyses following established procedures, and record the results. You work in the lab of a chemical, pharmaceutical or cosmetics site, or in a testing lab, under strict safety rules.",
+      "fr": "Préparez des échantillons, réalisez des synthèses et des analyses selon des modes opératoires établis, puis consignez les résultats. Vous travaillez au laboratoire d'un site chimique, pharmaceutique ou cosmétique, ou dans un laboratoire de contrôle, en respectant strictement les règles de sécurité."
+    },
+    "published": false
+  },
+  {
+    "id": "chemical-process-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Chemical Process Technician",
+      "fr": "Technicien(ne) en génie des procédés chimiques"
+    },
+    "description": {
+      "en": "Run and monitor chemical production units, adjust process parameters, take samples and step in when the process drifts. You often work in shifts at a chemical, petrochemical or pharmaceutical plant.",
+      "fr": "Conduisez et surveillez des installations de production chimique, réglez les paramètres de procédé, prélevez des échantillons et intervenez en cas de dérive. Vous travaillez souvent en équipes postées sur un site industriel de chimie, de pétrochimie ou de pharmacie."
+    },
+    "published": false
+  },
+  {
+    "id": "biotech-process-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Biotech Process Technician",
+      "fr": "Technicien(ne) en génie des procédés biotechnologiques"
+    },
+    "description": {
+      "en": "Run biotech production steps, from cell or microbial culture in bioreactors to purification, following procedures and good manufacturing practice. You work in cleanrooms at a pharmaceutical, food or bio-based chemistry production site.",
+      "fr": "Conduisez les étapes de production biotechnologique, de la culture cellulaire ou microbienne en bioréacteur à la purification, en suivant les procédures et les bonnes pratiques de fabrication. Vous travaillez en salle propre sur un site de bioproduction pharmaceutique, agroalimentaire ou de chimie biosourcée."
+    },
+    "published": false
+  },
+  {
+    "id": "process-control-regulation-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Process Control & Regulation Technician",
+      "fr": "Technicien(ne) en contrôle industriel et régulation automatique"
+    },
+    "description": {
+      "en": "Install, tune and troubleshoot the sensors, programmable controllers and control loops that drive a production line. You work at chemical, energy or pharmaceutical sites to keep measurements reliable and processes stable.",
+      "fr": "Installez, réglez et dépannez les capteurs, automates et boucles de régulation qui pilotent une ligne de production. Vous intervenez sur des sites chimiques, énergétiques ou pharmaceutiques pour garantir des mesures fiables et un procédé stable."
+    },
+    "published": false
+  },
+  {
+    "id": "hse-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "ops",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "HSE Technician (Chemistry / Industry)",
+      "fr": "Technicien(ne) hygiène-sécurité-environnement (HSE)"
+    },
+    "description": {
+      "en": "Protect people's safety and ensure environmental rules are followed at an industrial site through inspections, risk analyses and staff awareness sessions. You track emissions, waste and hazardous substances in a chemical or manufacturing plant.",
+      "fr": "Veillez à la sécurité des personnes et au respect des règles environnementales sur un site industriel en réalisant des inspections, des analyses de risques et des sensibilisations auprès des équipes. Vous suivez les rejets, les déchets et les produits dangereux dans une usine chimique ou manufacturière."
+    },
+    "published": false
+  },
+  {
+    "id": "water-treatment-technician",
+    "sector": "chemistry-materials",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "chemistry",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Water Treatment Technician",
+      "fr": "Technicien(ne) de traitement des eaux"
+    },
+    "description": {
+      "en": "Operate and maintain drinking water, wastewater or process water treatment facilities, run control analyses and adjust reagent dosing. You work for a water utility operator, a local authority or an industrial site.",
+      "fr": "Pilotez et entretenez les installations de traitement d'eau potable, d'eaux usées ou d'eaux de procédé, réalisez les analyses de contrôle et ajustez les dosages de réactifs. Vous travaillez pour un exploitant de stations, une collectivité ou un site industriel."
+    },
+    "published": false
+  },
+  {
+    "id": "decarbonized-energy-quality-inspector",
+    "sector": "energy-environment",
+    "categories": [
+      "ops",
+      "bench"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 1,
+    "title": {
+      "en": "Decarbonized Energy Quality Inspector",
+      "fr": "Contrôleur(se) technique qualité des énergies décarbonées"
+    },
+    "description": {
+      "en": "Check the compliance and quality of low-carbon energy equipment and facilities, such as nuclear plants, wind farms or solar installations, during manufacturing, assembly or commissioning. You work for an inspection body or a manufacturer.",
+      "fr": "Contrôlez la conformité et la qualité des équipements et des installations de production d'énergie bas carbone, comme les centrales nucléaires, les parcs éoliens ou les installations solaires, lors de la fabrication, du montage ou de la mise en service. Vous travaillez pour un organisme d'inspection ou un industriel."
+    },
+    "published": false
+  },
+  {
+    "id": "customer-service-manager",
+    "sector": "commercial-science",
+    "categories": [
+      "partnerships",
+      "ops",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Customer Service / Client Manager",
+      "fr": "Responsable service client / Chargé(e) de clientèle"
+    },
+    "description": {
+      "en": "Handle customer requests, orders and complaints, coordinate answers with logistics, quality and technical teams and track satisfaction. You work for a supplier of scientific, pharmaceutical or industrial products, sometimes leading a team.",
+      "fr": "Traitez les demandes, commandes et réclamations des clients, coordonnez les réponses avec la logistique, la qualité et les équipes techniques et suivez la satisfaction. Vous travaillez chez un fournisseur de produits scientifiques, pharmaceutiques ou industriels, en encadrant parfois une équipe."
+    },
+    "published": false
   },
   {
     "id": "packaging-manager",

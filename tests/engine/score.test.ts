@@ -113,6 +113,15 @@ describe('category term', () => {
 });
 
 describe('ordering', () => {
+  it('puts a career of the user’s field before an off-field one at equal score', () => {
+    // off-field: 2 of 2 categories and the goal; in-field: 1 category and no goal, tuned to the same score
+    const a = { ...base, field: 'social', cats: ['data', 'bench'], goals: ['rd'] };
+    const off = career({ categories: ['data', 'bench'], goals: ['rd'], fields: ['physics'] });
+    const own = career({ categories: ['data', 'bench'], goals: ['policy'], fields: ['social'], max_stage: 2 });
+    expect(scoreOf(a, off)).toBe(scoreOf(a, own));
+    expect(scoreCareers(a, [off, own]).map((s) => s.id)).toEqual([own.id, off.id]);
+  });
+
   it('breaks ties by goal match first', () => {
     const noGoal = career({ goals: ['policy'] });
     const goal = career({ goals: ['rd'] });
