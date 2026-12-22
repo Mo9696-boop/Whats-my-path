@@ -1,0 +1,275 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "polluted-sites-soils-project-manager",
+  "slug": "chef-de-projet-sites-et-sols-pollues",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chef de projet sites et sols pollués",
+    "Chef de projet SSP",
+    "Ingénieur chef de projet pollution des sols",
+    "Chargé d'études sites et sols pollués",
+    "Ingénieur dépollution",
+    "Contaminated sites project manager"
+  ],
+  "search": "sites et sols pollués",
+  "research": false,
+  "related": [
+    "hydrologist-water-resources-engineer",
+    "industrial-risk-hse-manager",
+    "ecotoxicologist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Apec, fiche métier Chef de projet sites et sols pollués (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/production-industrielle-travaux-et-chantier/chef-de-projet-sites-et-sols-pollues.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef de Projet Sites et Sols Pollués F/H, Apec (bureau d'études INOVADIA, Rennes ou Quimper, publiée le 11/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179974433W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef de projets expérimenté Sites et Sols Pollués H/F, site de recrutement de Tauw France (Sin-le-Noble, poste à pourvoir immédiatement, date de publication non affichée, page datée de 2026)",
+      "url": "https://www.tauw.fr/travailler-chez-tauw/recrutement-tauw-france/chef-de-projets-ssp-exp%C3%A9riment%C3%A9-h/f/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef de projets en Sites et Sols Pollués F/H, Welcome to the Jungle (Groupe Fondasol, Bordeaux, offre clôturée, publiée le 9 septembre 2026)",
+      "url": "https://www.welcometothejungle.com/fr/companies/groupe-fondasol/jobs/chef-fe-de-projets-en-sites-et-sols-pollues-bordeaux_bordeaux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef de Projet Sites et Sols Pollués F/H, Welcome to the Jungle (Antea Group, Antony ou Gennevilliers, offre clôturée, publiée le 17 décembre 2025)",
+      "url": "https://www.welcometothejungle.com/fr/companies/antea-group-france/jobs/env-chef-de-projet-sites-et-sols-pollues-f-h-a-antony-ou-gennevilliers-92-ant180_antony_AG_JMWQj0w",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chef de projet sites et sols pollués évalue la pollution d'un terrain, conçoit le plan de gestion et suit les travaux de dépollution pour des industriels, des aménageurs et des collectivités. Les trois offres lues qui chiffrent l'expérience demandent de trois à huit ans, mais l'Apec précise que le poste peut être accessible aux débutants en bureau d'études : on y entre en général comme ingénieur ou chargé d'études.",
+    "week": [
+      "Rechercher l'historique d'un site (usages passés, produits utilisés, incidents) et préparer les prélèvements de sols, d'eaux souterraines et de gaz du sol.",
+      "Rédiger un rapport d'état des lieux avec le schéma conceptuel des polluants, de leurs voies de transfert et des risques sanitaires.",
+      "Comparer plusieurs scénarios de dépollution (coûts, avantages, risques résiduels) dans un plan de gestion adapté à l'usage prévu du terrain.",
+      "Établir une proposition technique et financière pour un client, ou répondre à une consultation.",
+      "Suivre un chantier de dépollution : coordonner les entreprises, contrôler les prélèvements pendant les travaux, tenir budget, planning et exigences qualité-sécurité.",
+      "Relire les rapports des ingénieurs juniors et les accompagner dans leur montée en compétences."
+    ],
+    "skills": [
+      {
+        "text": "Rédaction de rapports techniques structurés et synthèse de données de terrain",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de données analytiques en chimie, géologie ou hydrogéologie",
+        "phd": true
+      },
+      {
+        "text": "Autonomie dans la conduite d'une étude, du cadrage au rapport",
+        "phd": true
+      },
+      {
+        "text": "Méthodologie nationale sites et sols pollués : schéma conceptuel, plan de gestion, évaluation des risques sanitaires et analyse des risques résiduels",
+        "phd": false
+      },
+      {
+        "text": "Norme NF X de prestations en sites et sols pollués et certification LNE des bureaux d'études",
+        "phd": false
+      },
+      {
+        "text": "Techniques de dépollution et maîtrise d'œuvre de travaux",
+        "phd": false
+      },
+      {
+        "text": "Cartographie et conception (QGIS, Covadis, Autocad)",
+        "phd": false
+      },
+      {
+        "text": "Chiffrage, propositions commerciales et relation client",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Entrer en bureau d'études comme ingénieur ou chargé d'études sites et sols pollués : l'Apec indique que le poste de chef de projet peut être accessible aux débutants en bureau d'études, avec un master ou un diplôme d'ingénieur en environnement, géologie, hydrogéologie, chimie ou génie des procédés.",
+      "Monter vers le poste de chef de projet : les offres lues demandent trois ans (Fondasol), six ans (Inovadia) ou six à huit ans (Antea Group) en bureau d'études ; Tauw demande une « expérience solide » sans durée.",
+      "Passer par une entreprise de travaux de dépollution ou un laboratoire, que l'Apec cite parmi les employeurs et que Tauw décrit comme une expérience idéale avec celle d'un bureau d'études spécialisé."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « métiers de l'ingénierie en production industrielle », qui inclut le chef de projet sites et sols pollués : médiane de 54 k€ brut annuel chez les cadres du privé en poste ; 80 % gagnent entre 40 et 76 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Fiche Apec « Chef de projet sites et sols pollués » : sur les offres d'emploi, 80 % proposent entre 33 et 60 k€ brut annuel, pour une moyenne de 43 k€ (fiche consultée en décembre 2026).",
+          "source": 1
+        }
+      ],
+      "note": "La première famille regroupe des cadres déjà en poste, tous âges confondus, et la seconde des salaires proposés dans des offres : ce ne sont pas des salaires d'embauche après une thèse. Sur les quatre offres lues, une seule affiche un salaire."
+    },
+    "employers": [
+      "Bureaux d'études en environnement et en ingénierie des sols, dont les offres lues : Antea Group, Tauw France, Groupe Fondasol, INOVADIA.",
+      "Entreprises spécialisées de dépollution et laboratoires, où l'activité se concentre sur la mise en œuvre de techniques précises (Apec).",
+      "ADEME, qui mandate des bureaux d'études et joue le rôle de maître d'œuvre en l'absence de responsable de la pollution identifié (Apec).",
+      "Collectivités, qui expriment les besoins et supervisent techniquement les phases d'étude et de travaux (Apec)."
+    ],
+    "edge": [
+      "Montrer que vous savez passer de données de terrain à un schéma conceptuel clair, puis à un plan de gestion défendable devant un client et une administration.",
+      "Une écriture claire et synthétique : trois des quatre offres lues (Inovadia, Tauw, Antea Group) mettent en avant la qualité rédactionnelle.",
+      "Un diplôme de master ou d'ingénieur en environnement, géologie, hydrogéologie ou chimie ; une thèse dans l'un de ces domaines apporte le socle scientifique, mais aucune des offres lues ne demande un doctorat.",
+      "Le permis B, exigé par trois des quatre offres lues (Fondasol, Tauw, Antea Group)."
+    ],
+    "pitfalls": [
+      "Viser un poste de chef de projet dès la sortie de thèse : les offres lues qui chiffrent l'expérience demandent de trois à huit ans en sites et sols pollués. Ciblez d'abord les postes d'ingénieur ou de chargé d'études.",
+      "Sous-estimer la part commerciale : propositions techniques et financières, réponses aux appels d'offres et portefeuille clients figurent dans les offres lues.",
+      "Oublier le chantier : le métier va jusqu'à la conception des travaux, la consultation des entreprises et la maîtrise d'œuvre."
+    ],
+    "notForYou": [
+      "Vous voulez rester au laboratoire ou publier : l'essentiel du travail est du terrain, du rapport client et du suivi de chantier.",
+      "Vous n'aimez ni les déplacements ni les contraintes de budget et de délai d'un client."
+    ],
+    "thisWeek": "Lisez la fiche Apec « Chef de projet sites et sols pollués », notez les termes du métier (schéma conceptuel, plan de gestion, analyse des risques résiduels) et vérifiez lesquels vous savez expliquer sans notes.",
+    "jobAd": {
+      "title": "Chef(fe) de projet sites et sols pollués",
+      "employer": "Bureau d'études en environnement ou en ingénierie des sols",
+      "context": "Une agence de bureau d'études renforce son pôle sites et sols pollués et cherche une personne capable de mener seule des diagnostics et des chantiers de réhabilitation, tout en accompagnant les ingénieurs plus juniors.",
+      "missions": [
+        "Conseiller les clients (industriels, promoteurs, collectivités) et établir des propositions techniques et financières, en réponse à des consultations privées ou à des appels d'offres.",
+        "Piloter des diagnostics et des études : recherche historique, évaluation des risques sanitaires, plans de gestion.",
+        "Concevoir les travaux de réhabilitation et en assurer la maîtrise d'œuvre, de la consultation des entreprises au suivi de chantier.",
+        "Préparer les documents réglementaires : le bureau d'études INOVADIA, par exemple, est certifié pour établir des attestations ALUR, SECUR, MÉMOIRE, TRAVAUX et EOLIEN, et certifié par le LNE selon la norme NF X de prestations en sites et sols pollués.",
+        "Tenir le budget, le planning et la qualité, coordonner études et sous-traitants, participer à l'amélioration du système qualité-sécurité.",
+        "Encadrer des ingénieurs et des techniciens et accompagner les juniors dans leur montée en compétences."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master en environnement, géologie, hydrogéologie ou chimie.",
+        "Expérience en bureau d'études : trois ans (Fondasol), six ans (Inovadia), six à huit ans (Antea Group) ; Tauw demande une expérience solide sans durée.",
+        "Maîtrise de la méthodologie nationale sites et sols pollués et de la norme NF X du domaine, avec des connaissances en traitement et en évaluation des risques sanitaires et résiduels.",
+        "Qualités rédactionnelles, autonomie, rigueur et sens commercial ; anglais apprécié chez Antea Group, de bon niveau chez Tauw.",
+        "Permis B exigé pour les déplacements."
+      ],
+      "conditions": [
+        "CDI en bureau d'études, à pourvoir dès que possible, avec télétravail occasionnel dans plusieurs offres.",
+        "Salaire annoncé de 36 000 à 43 000 € brut annuels, pour un minimum de six ans d'expérience (offre Chef de Projet Sites et Sols Pollués F/H, Apec, consultée en décembre 2026).",
+        "Les trois autres offres lues (Tauw, Fondasol, Antea Group) n'affichent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The contaminated sites project manager assesses pollution on a plot of land, designs the management plan and oversees clean-up works for manufacturers, developers and local authorities. The three ads read that quantify experience ask for three to eight years, but Apec states the post can be open to beginners in an engineering consultancy: people usually enter as an engineer or study officer.",
+    "week": [
+      "Research a site's history (past uses, products used, incidents) and prepare soil, groundwater and soil-gas sampling.",
+      "Write a site assessment report with the conceptual model of the pollutants, their transfer pathways and the health risks.",
+      "Compare several clean-up scenarios (costs, benefits, residual risks) in a management plan suited to the planned use of the land.",
+      "Draw up a technical and financial proposal for a client, or answer a tender.",
+      "Follow a clean-up site: coordinate contractors, check sampling during works, keep budget, schedule and quality and safety requirements on track.",
+      "Review the reports of junior engineers and help them build their skills."
+    ],
+    "skills": [
+      {
+        "text": "Writing structured technical reports and summarising field data",
+        "phd": true
+      },
+      {
+        "text": "Interpreting analytical data in chemistry, geology or hydrogeology",
+        "phd": true
+      },
+      {
+        "text": "Autonomy in running a study from scoping to report",
+        "phd": true
+      },
+      {
+        "text": "The national contaminated sites method: conceptual model, management plan, health risk assessment and residual risk analysis",
+        "phd": false
+      },
+      {
+        "text": "The NF X standard for contaminated site services and LNE certification of consultancies",
+        "phd": false
+      },
+      {
+        "text": "Clean-up techniques and works supervision (maîtrise d'œuvre)",
+        "phd": false
+      },
+      {
+        "text": "Mapping and design tools (QGIS, Covadis, Autocad)",
+        "phd": false
+      },
+      {
+        "text": "Costing, commercial proposals and client relations",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Enter an engineering consultancy as an engineer or study officer in contaminated sites: Apec states that the project manager post can be open to beginners in a consultancy, with a master's or engineering degree in environment, geology, hydrogeology, chemistry or process engineering.",
+      "Move up to project manager: the ads read ask for three years (Fondasol), six years (Inovadia) or six to eight years (Antea Group) in a consultancy; Tauw asks for \"solid experience\" without a duration.",
+      "Go through a clean-up contractor or a laboratory, which Apec lists among employers and which Tauw describes as ideal experience alongside that of a specialised consultancy."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"industrial production engineering jobs\", which includes the contaminated sites project manager: median €54k gross per year among private-sector managers in post; 80% earn between €40k and €76k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec job sheet \"Contaminated sites project manager\": across job ads, 80% offer between €33k and €60k gross per year, with an average of €43k (sheet consulted December 2026).",
+          "source": 1
+        }
+      ],
+      "note": "The first family groups managers already in post, all ages together, and the second salaries offered in ads: neither is a starting salary after a PhD. Of the four ads read, only one shows a salary."
+    },
+    "employers": [
+      "Environmental and soil engineering consultancies, including those in the ads read: Antea Group, Tauw France, Groupe Fondasol, INOVADIA.",
+      "Specialised clean-up contractors and laboratories, where activity centres on carrying out specific techniques (Apec).",
+      "ADEME, which commissions design offices and acts as project manager when no responsible party for the pollution is identified (Apec).",
+      "Local authorities, which express needs and technically supervise the study and works phases (Apec)."
+    ],
+    "edge": [
+      "Showing that you can go from field data to a clear conceptual model, then to a management plan that stands up in front of a client and an authority.",
+      "Clear, concise writing: three of the four ads read (Inovadia, Tauw, Antea Group) stress writing quality.",
+      "A master's or engineering degree in environment, geology, hydrogeology or chemistry; a PhD in one of these fields gives the scientific base, but none of the ads read asks for a doctorate.",
+      "A driving licence, required by three of the four ads read (Fondasol, Tauw, Antea Group)."
+    ],
+    "pitfalls": [
+      "Aiming for a project manager post straight after the thesis: the ads read that quantify experience ask for three to eight years in contaminated sites. Target engineer or study officer posts first.",
+      "Underestimating the commercial side: technical and financial proposals, tender responses and a client portfolio appear in the ads read.",
+      "Forgetting the site work: the job goes as far as designing the works, consulting contractors and supervising them."
+    ],
+    "notForYou": [
+      "You want to stay in the lab or publish: most of the work is fieldwork, client reports and site follow-up.",
+      "You dislike travel and a client's budget and deadline constraints."
+    ],
+    "thisWeek": "Read the Apec job sheet \"Contaminated sites project manager\", note the trade's terms (conceptual model, management plan, residual risk analysis) and check which ones you can explain without notes.",
+    "jobAd": {
+      "title": "Contaminated Sites Project Manager",
+      "employer": "Environmental or soil engineering consultancy",
+      "context": "A consultancy branch is strengthening its contaminated sites team and looks for someone able to run diagnostics and remediation projects alone, while supporting more junior engineers.",
+      "missions": [
+        "Advise clients (manufacturers, developers, local authorities) and draw up technical and financial proposals, for private consultations or public tenders.",
+        "Lead diagnostics and studies: historical research, health risk assessment, management plans.",
+        "Design the remediation works and supervise them, from consulting contractors to site follow-up.",
+        "Prepare regulatory documents: the INOVADIA design office, for example, is certified to issue ALUR, SECUR, MÉMOIRE, TRAVAUX and EOLIEN certificates, and certified by the LNE under the NF X standard for contaminated sites services.",
+        "Keep budget, schedule and quality on track, coordinate studies and subcontractors, contribute to improving the quality and safety system.",
+        "Supervise engineers and technicians and support juniors in building their skills."
+      ],
+      "profile": [
+        "Engineering degree or master's in environment, geology, hydrogeology or chemistry.",
+        "Experience in a consultancy: three years (Fondasol), six years (Inovadia), six to eight years (Antea Group); Tauw asks for solid experience without a duration.",
+        "Command of the national contaminated sites method and of the field's NF X standard, with knowledge of treatment techniques and health and residual risk assessment.",
+        "Writing skills, autonomy, rigour and commercial sense; English appreciated at Antea Group, at a good level at Tauw.",
+        "Driving licence required for travel."
+      ],
+      "conditions": [
+        "Permanent contract in a consultancy, to start as soon as possible, with occasional remote work in several ads.",
+        "Salary advertised at €36,000 to €43,000 gross per year, for at least six years of experience (Chef de Projet Sites et Sols Pollués F/H ad, Apec, consulted December 2026).",
+        "The three other ads read (Tauw, Fondasol, Antea Group) show no salary."
+      ]
+    }
+  }
+}

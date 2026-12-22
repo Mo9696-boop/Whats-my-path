@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "hydrogeologist",
+  "slug": "hydrogeologue",
+  "updated": "2026-12-22",
+  "titles": [
+    "Hydrogéologue",
+    "Ingénieur hydrogéologue",
+    "Ingénieur d'études hydrogéologie",
+    "Chargé d'études hydrogéologue",
+    "Chef de projet hydrogéologue",
+    "Hydrogeologist"
+  ],
+  "search": "ingénieur hydrogéologue",
+  "research": false,
+  "related": [
+    "geologist",
+    "geotechnical-engineer",
+    "soil-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Hydrogéologue F/H, Groupe Fondasol à Toulouse, Welcome to the Jungle (publiée « il y a environ deux mois » le jour de la consultation, soit vers octobre 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/groupe-fondasol/jobs/ingenieur-hydrogeologue-f-h_toulouse",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre EAU - Ingénieur d'Étude Hydrogéologie à Aubagne, Antea Group, Welcome to the Jungle (publiée « il y a neuf mois » le jour de la consultation, soit vers mars 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/antea-group-france/jobs/eau-ingenieur-d-etude-hydrogeologie-a-aubagne-13-f-h-ant150_aubagne_AG_PlzLW5L",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d'études hydrogéologue géothermie, EDF, Welcome to the Jungle (publiée « il y a neuf mois » le jour de la consultation, soit vers mars 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/edf/jobs/ingenieur-d-etudes-hydrogeologue-geothermie-h-f_la-defense",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef de projet hydrogéologue, SUEZ, Welcome to the Jungle (publiée « il y a neuf jours » le jour de la consultation, soit vers le 13 décembre 2026 ; offre en ligne lors de la consultation)",
+      "url": "https://www.welcometothejungle.com/fr/companies/suez/jobs/chef-de-projet-hydrogeologue-h-f_nanterre",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'hydrogéologue étudie les eaux souterraines : il mesure les nappes sur le terrain, interprète les essais de pompage et les traceurs, modélise les écoulements, puis dimensionne un forage, un rabattement ou une installation géothermique. Les quatre offres lues demandent un bac plus cinq en hydrogéologie et, sauf une, de trois à dix ans en bureau d'études ; elles viennent de deux bureaux d'ingénierie (Fondasol, Antea), de SUEZ et d'EDF.",
+    "week": [
+      "Conduire une campagne de terrain : essais de pompage, essais d'infiltration, traçages et prélèvements.",
+      "Interpréter les niveaux de nappe et les débits d'un essai de pompage pour conclure sur la ressource.",
+      "Modéliser un écoulement souterrain sur un logiciel de modélisation hydrodynamique.",
+      "Rédiger un rapport technique et le présenter à l'équipe projet ou à l'administration.",
+      "Préparer un dossier réglementaire au titre de la loi sur l'eau ou une étude d'impact.",
+      "Écrire le cahier des charges d'un forage ou d'un système de rabattement et suivre l'entreprise de forage."
+    ],
+    "skills": [
+      {
+        "text": "Hydrogéologie de terrain : essais de pompage, essais d'infiltration, traçages, prélèvements",
+        "phd": true
+      },
+      {
+        "text": "Interprétation de données de piézométrie et de diagraphies",
+        "phd": true
+      },
+      {
+        "text": "Modélisation hydrodynamique et hydrodispersive (FEFLOW et logiciels voisins)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports techniques et de dossiers réglementaires (loi sur l'eau, étude d'impact)",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise d'œuvre de forages, rédaction de cahiers des charges",
+        "phd": false
+      },
+      {
+        "text": "SIG (QGIS)",
+        "phd": false
+      },
+      {
+        "text": "Chiffrage d'une étude et relation avec le client",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Bac plus cinq en hydrogéologie : école d'ingénieur ou master avec une solide formation en géologie (Fondasol), diplôme en hydrogéologie (Antea), spécialisation en hydrogéologie ou en géosciences du sous-sol (SUEZ).",
+      "Le poste d'ingénieur de bureau d'études demande trois à cinq ans de bureau d'études (Fondasol) ou au moins trois ans (Antea) ; l'offre géothermie d'EDF demande une première expérience en hydrogéologie ou en géologie appliquées à la géothermie, sans nombre d'années.",
+      "Le poste de chef de projet de SUEZ est le palier suivant : au moins dix ans en hydrogéologie de la ressource en eau, de préférence en bureau d'études."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire de ce métier précis : les fiches par famille de l'Apec ne le citent pas, et aucune des quatre offres lues n'affiche de salaire."
+    },
+    "employers": [
+      "Bureaux d'ingénierie et de conseil : Groupe Fondasol, qui se présente comme ingénierie-conseil en sols, structures et infrastructures (poste à Toulouse), et Antea Group, ingénierie et conseil en environnement (poste à Aubagne).",
+      "SUEZ (eau et déchets), qui recrute à Nanterre un chef de projet hydrogéologue pour des missions d'ingénierie sur les eaux souterraines et des maîtrises d'œuvre de forages.",
+      "EDF, dont l'offre soutient le développement de Dalkia en géothermie : études de faisabilité du sous-sol et modélisation hydrothermique."
+    ],
+    "edge": [
+      "Le terrain : essais de pompage, traçages et diagraphies sont au cœur des offres, et une thèse d'hydrogéologie ou de géochimie des eaux les a déjà pratiqués.",
+      "La modélisation : les offres citent la modélisation hydrodynamique, hydrodispersive, hydrothermique ou des nappes.",
+      "La rédaction : les offres demandent de la qualité rédactionnelle et un anglais technique pour la géothermie."
+    ],
+    "pitfalls": [
+      "Sous-estimer le critère d'expérience : au moins trois ans de bureau d'études sont exigés dans deux offres, et l'offre la plus récente demande dix ans.",
+      "Oublier le permis B : deux offres le demandent expressément.",
+      "Croire que la géothermie est un secteur à part : les offres la rattachent à l'hydrogéologie, avec des doublets sur nappe, des champs de sondes et des essais de puits."
+    ],
+    "notForYou": [
+      "Vous voulez rester en modélisation pure, sans aller sur le terrain ni parler à un client.",
+      "Vous n'acceptez pas les déplacements fréquents ni le chiffrage d'études."
+    ],
+    "thisWeek": "Ouvrez l'offre d'ingénieur hydrogéologue de Fondasol et celle d'Antea, relevez les essais et les logiciels cités (pompage, traçage, FEFLOW) et marquez ceux que votre thèse vous a fait pratiquer.",
+    "jobAd": {
+      "title": "Ingénieur(e) d'études hydrogéologue",
+      "employer": "Bureau d'ingénierie-conseil, opérateur de l'eau ou énergéticien",
+      "context": "Une équipe d'ingénierie sur les eaux souterraines et la géothermie cherche un hydrogéologue pour mener les études de terrain, la modélisation et la rédaction des rapports, au contact de clients et des autorités.",
+      "missions": [
+        "Conduire les campagnes de terrain : essais de pompage et d'infiltration, traçages, prélèvements et mesures.",
+        "Réaliser les études d'eaux souterraines : niveaux de nappe, débits de pompage, faisabilité d'un doublet sur nappe ou d'un champ de sondes.",
+        "Concevoir des solutions de gestion de l'eau : rabattement de nappe, puits d'infiltration, drainage ; assurer la maîtrise d'œuvre de forages.",
+        "Modéliser les écoulements (modélisation hydrodynamique et hydrodispersive, modélisation hydrothermique).",
+        "Préparer les dossiers réglementaires (loi sur l'eau, études d'impact) et les cahiers des charges, interpréter les essais de puits et les diagraphies.",
+        "Rédiger les rapports techniques et les présenter à l'équipe projet, au client et aux autorités ; répondre aux consultations."
+      ],
+      "profile": [
+        "Bac plus cinq en hydrogéologie (école d'ingénieur ou master), avec une solide formation en géologie.",
+        "Trois à cinq ans de bureau d'études (Fondasol), au moins trois ans (Antea), une première expérience en hydrogéologie appliquée à la géothermie (EDF), dix ans pour le poste de chef de projet (SUEZ).",
+        "Logiciels cités : OUAIP, ATP, FEFLOW, PILESIM et QGIS dans une offre ; les autres parlent de logiciels techniques ou de modélisation hydrodynamique sans les nommer.",
+        "Qualité rédactionnelle, rigueur scientifique, autonomie sur le terrain et en étude ; anglais technique pour la géothermie.",
+        "Permis B obligatoire pour les postes de terrain."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres lues ; télétravail occasionnel ou un à deux jours par semaine selon l'offre, et « pas de télétravail » dans l'en-tête de l'offre d'Antea.",
+        "Aucun salaire affiché dans les quatre offres.",
+        "Déplacements ponctuels sur le terrain, principalement dans la région du bureau (offre d'Antea)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The hydrogeologist studies groundwater: measuring aquifers in the field, interpreting pumping and tracer tests, modelling flows, then sizing a borehole, a dewatering system or a geothermal installation. The four ads read ask for a master's level in hydrogeology and, except one, three to ten years in an engineering firm; they come from two engineering firms (Fondasol, Antea), SUEZ and EDF.",
+    "week": [
+      "Run a field campaign: pumping tests, infiltration tests, tracer tests and sampling.",
+      "Interpret water levels and flow rates from a pumping test to conclude on the resource.",
+      "Model an underground flow in hydrodynamic modelling software.",
+      "Write a technical report and present it to the project team or the authorities.",
+      "Prepare a regulatory file under the Water Act or an impact study.",
+      "Write the specifications for a borehole or a dewatering system and follow the drilling contractor."
+    ],
+    "skills": [
+      {
+        "text": "Field hydrogeology: pumping tests, infiltration tests, tracer tests, sampling",
+        "phd": true
+      },
+      {
+        "text": "Interpreting piezometric and well-logging data",
+        "phd": true
+      },
+      {
+        "text": "Hydrodynamic and hydrodispersive modelling (FEFLOW and similar software)",
+        "phd": true
+      },
+      {
+        "text": "Writing technical reports and regulatory files (Water Act, impact study)",
+        "phd": true
+      },
+      {
+        "text": "Project management of boreholes, writing specifications",
+        "phd": false
+      },
+      {
+        "text": "GIS (QGIS)",
+        "phd": false
+      },
+      {
+        "text": "Pricing a study and handling the client",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Master's level in hydrogeology: engineering school or master's with solid geology training (Fondasol), a hydrogeology degree (Antea), a specialisation in hydrogeology or subsurface geosciences (SUEZ).",
+      "The engineering firm post asks for three to five years in an engineering firm (Fondasol) or at least three years (Antea); the EDF geothermal ad asks for a first experience in hydrogeology or geology applied to geothermal energy, with no number of years.",
+      "The SUEZ project manager post is the next step: at least ten years in water-resource hydrogeology, preferably in an engineering firm."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the pay of this exact job: the Apec family sheets do not list it, and none of the four ads read shows a salary."
+    },
+    "employers": [
+      "Engineering and consulting firms: Groupe Fondasol, which describes itself as consulting engineering in soils, structures and infrastructure (post in Toulouse), and Antea Group, engineering and consulting in the environment (post in Aubagne).",
+      "SUEZ (water and waste), hiring in Nanterre a hydrogeologist project manager for groundwater engineering missions and borehole project management.",
+      "EDF, whose ad supports the development of Dalkia in geothermal energy: subsurface feasibility studies and hydrothermal modelling."
+    ],
+    "edge": [
+      "The field: pumping tests, tracer tests and well logging are at the heart of the ads, and a thesis in hydrogeology or water geochemistry has already practised them.",
+      "Modelling: the ads cite hydrodynamic, hydrodispersive, hydrothermal or groundwater modelling.",
+      "Writing: the ads ask for writing quality and, for geothermal energy, technical English."
+    ],
+    "pitfalls": [
+      "Underestimating the experience criterion: at least three years in an engineering firm are required in two ads, and the most recent ad asks for ten years.",
+      "Forgetting the driving licence: two ads ask for it explicitly.",
+      "Believing geothermal energy is a separate sector: the ads tie it to hydrogeology, with aquifer doublets, probe fields and well tests."
+    ],
+    "notForYou": [
+      "You want to stay in pure modelling, without going into the field or talking to a client.",
+      "You do not accept frequent trips or pricing studies."
+    ],
+    "thisWeek": "Open the Fondasol and Antea hydrogeologist ads, note the tests and software they name (pumping, tracer, FEFLOW) and mark those your thesis made you practise.",
+    "jobAd": {
+      "title": "Hydrogeologist studies engineer",
+      "employer": "Consulting engineering firm, water operator or energy company",
+      "context": "A groundwater and geothermal engineering team is looking for a hydrogeologist to run the field studies, the modelling and the report writing, in contact with clients and the authorities.",
+      "missions": [
+        "Run the field campaigns: pumping and infiltration tests, tracer tests, sampling and measurements.",
+        "Carry out groundwater studies: water levels, pumping rates, feasibility of an aquifer doublet or a probe field.",
+        "Design water management solutions: dewatering, infiltration wells, drainage; manage borehole projects.",
+        "Model flows (hydrodynamic and hydrodispersive modelling, hydrothermal modelling).",
+        "Prepare regulatory files (Water Act, impact studies) and specifications, interpret well tests and logs.",
+        "Write technical reports and present them to the project team, the client and the authorities; answer calls for tenders."
+      ],
+      "profile": [
+        "Master's level in hydrogeology (engineering school or master's), with solid geology training.",
+        "Three to five years in an engineering firm (Fondasol), at least three years (Antea), a first experience in hydrogeology applied to geothermal energy (EDF), ten years for the project manager post (SUEZ).",
+        "Software named: OUAIP, ATP, FEFLOW, PILESIM and QGIS in one ad; the others mention technical software or hydrodynamic modelling without naming it.",
+        "Writing quality, scientific rigour, autonomy in the field and in studies; technical English for geothermal energy.",
+        "Driving licence required for the field posts."
+      ],
+      "conditions": [
+        "Permanent contract in the four ads read; occasional remote work or one to two days a week depending on the ad, and \"no remote work\" in the header of the Antea ad.",
+        "No salary shown in the four ads.",
+        "Occasional field trips, mainly in the office's region (Antea ad)."
+      ]
+    }
+  }
+}

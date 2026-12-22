@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "geologist",
+  "slug": "ingenieur-geologue",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur géologue",
+    "Géologue risques naturels",
+    "Ingénieur études risques naturels",
+    "Géologue / Géotechnicien",
+    "Ingénieur d'affaires en risques géologiques et naturels",
+    "Natural hazards geologist"
+  ],
+  "search": "ingénieur géologue",
+  "research": false,
+  "related": [
+    "geotechnical-engineer",
+    "hydrogeologist",
+    "mining-exploration-geologist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Géologue risques naturels / Géotechnicien, CVA (cabinet de recrutement, client non nommé), site de CVA (publiée le 16 juin 2026, étiquette « Nouveau » lors de la consultation)",
+      "url": "https://group-cva.com/job/geologue-risques-naturels-geotechnicien-chute-de-blocs-instabilite-de-pentes-f-h/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur géologue risques naturels, BRGM, emploi-environnement.com (publiée le 24 août 2026, offre clôturée)",
+      "url": "https://www.emploi-environnement.com/offre/brgm-ingenieur-geologue-risques-naturels-h-f-344956.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Études Risques Naturels, Rocca E Terra (filiale de Groupe Géotec, Haute-Corse), site de Geotec (date de publication non affichée, offre pourvue)",
+      "url": "https://www.geotec.fr/fr/emploi/ingenieur-etudes-risques-naturels-hfth",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d'affaires en risques géologiques et naturels, agence de Marseille (Vitrolles) de Géotec, site de Geotec (date de publication non affichée, offre pourvue)",
+      "url": "https://www.geotec.fr/fr/emploi/ingenieur-daffaires-en-risques-geologiques-et-naturels-hfth",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur géologue de bureau d'ingénierie lit le terrain pour dire où et pourquoi un versant, une paroi ou une cavité peut céder, puis propose le confortement. Les offres lues sont centrées sur les risques naturels (chutes de blocs, instabilités de pentes, cavités) et demandent un bac plus cinq en géologie, pas un doctorat. L'expérience demandée va d'un à cinq ans.",
+    "week": [
+      "Faire un levé géologique et un diagnostic sur un talus, une paroi ou un site d'effondrement, parfois sur corde.",
+      "Modéliser la trajectoire de blocs avec RocFall ou RAMMS pour dimensionner un confortement (filets, ancrages).",
+      "Rédiger le rapport de diagnostic, puis les pièces du dossier de consultation d'une étude de projet en risques naturels.",
+      "Préparer un programme d'études et un devis pour une consultation.",
+      "Cartographier un aléa sur QGIS et le présenter à un maître d'ouvrage.",
+      "Suivre un sous-traitant ou un chantier de travaux de sécurisation."
+    ],
+    "skills": [
+      {
+        "text": "Géologie de terrain : levés, description d'affleurements, lecture de la structure et de la fracturation",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports techniques lisibles par un maître d'ouvrage",
+        "phd": true
+      },
+      {
+        "text": "Cartographie et SIG (QGIS)",
+        "phd": true
+      },
+      {
+        "text": "Modélisation de trajectoires de blocs (RocFall, RAMMS)",
+        "phd": false
+      },
+      {
+        "text": "Calcul géotechnique et dimensionnement d'un confortement (TALREN, GEOFOND, GEOMUR)",
+        "phd": false
+      },
+      {
+        "text": "Chiffrage d'une étude et relation avec le client",
+        "phd": false
+      },
+      {
+        "text": "Aisance en déplacement sur site, parfois sur corde",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres lues demandent un bac plus cinq en géologie ou en risques naturels (CVA), ou un diplôme d'ingénieur ou un master en génie civil ou en géologie appliquée (Geotec).",
+      "L'expérience demandée monte par paliers : un à trois ans pour l'offre du BRGM à Reims, trois ans minimum pour l'offre de Rocca E Terra en Haute-Corse (Bastia), cinq ans pour celle de CVA et celle de Geotec à Marseille.",
+      "Les intitulés changent d'une offre à l'autre (géologue, géotechnicien, ingénieur d'affaires, ingénieur études) : cherchez sur « risques naturels » autant que sur « géologue »."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers des études topographiques et géologiques » (elle cite l'ingénieur géologue, le géomètre topographe, le géophysicien et le géotechnicien) : médiane de 43 k€ brut annuel chez les cadres ; 80 % gagnent entre 34 et 56 k€ (édition 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Dans les offres lues, le salaire n'est pas publié ou reste « à négocier » ou « selon expérience »."
+    },
+    "employers": [
+      "Bureaux d'ingénierie-conseil en géotechnique et en risques naturels : l'une des offres lues émane de Rocca E Terra, filiale de Groupe Géotec basée en Haute-Corse, une autre de l'agence de Marseille (Vitrolles) de ce groupe.",
+      "Le BRGM, service géologique national et établissement public, qui recrute des ingénieurs géologues en risques naturels dans ses délégations régionales.",
+      "Des cabinets de recrutement comme CVA, qui publient le poste sans nommer leur client ; l'offre cite le ferroviaire comme un plus."
+    ],
+    "edge": [
+      "Le bac plus cinq en géologie est le diplôme demandé par les offres de bureaux d'ingénierie lues : un doctorat n'est pas exigé, mais votre géologie de terrain et votre géologie structurale comptent.",
+      "Savoir transformer un levé en une recommandation écrite, avec des plans et un chiffrage, plutôt qu'en un article.",
+      "Être à l'aise en pente et en hauteur : deux offres citent la pratique de la corde comme un atout."
+    ],
+    "pitfalls": [
+      "Croire que le poste est de la recherche : les offres des bureaux d'ingénierie parlent de devis, de consultations, de suivi de sous-traitants et de relation client ; seule l'offre du BRGM mentionne la publication d'articles.",
+      "Sous-estimer le terrain : l'offre CVA annonce des déplacements courts mais réguliers, plusieurs fois par mois, et l'offre de Geotec à Marseille parle de relevés sur corde et de drones.",
+      "Viser un poste de cinq ans d'expérience en sortie de thèse : ciblez plutôt les postes d'un à trois ans, comme celui du BRGM à Reims."
+    ],
+    "notForYou": [
+      "Vous voulez passer vos journées à modéliser : le poste alterne levés sur pente, devis et suivi de chantier.",
+      "Vous ne supportez ni les déplacements fréquents ni le travail en pente."
+    ],
+    "thisWeek": "Relevez les logiciels cités par les offres de risques naturels (RocFall, RAMMS, GEOFOND, TALREN), regardez une démonstration publique de chacun, puis écrivez trois lignes sur le calcul que le versant de votre terrain de thèse aurait demandé.",
+    "jobAd": {
+      "title": "Ingénieur(e) géologue risques naturels",
+      "employer": "Bureau d'ingénierie-conseil en géotechnique et risques naturels, ou établissement public de géologie",
+      "context": "Une équipe qui traite les chutes de blocs, les instabilités de pentes et les cavités cherche un géologue pour passer du diagnostic de terrain à la recommandation de confortement, pour des gestionnaires d'infrastructures, des collectivités ou l'État.",
+      "missions": [
+        "Expertiser sur site après une rupture ou un incident sur un talus, un déblai ou une paroi.",
+        "Réaliser les levés géologiques et les diagnostics d'aléas (chutes de blocs, glissements, cavités souterraines), parfois sur corde.",
+        "Modéliser les trajectoires de blocs et dimensionner un confortement (ancrages, filets, enveloppes).",
+        "Cartographier les risques et proposer des mesures de prévention ou de mise en sécurité (BRGM : diagnostic des cavités anthropiques urbaines, SIG, publication des résultats).",
+        "Rédiger les rapports de diagnostic, les cahiers des charges et les pièces de consultation des études de projet ; piloter les sous-traitants.",
+        "Préparer les programmes d'études et les devis, et assurer la relation technique avec les clients."
+      ],
+      "profile": [
+        "Bac plus cinq en géologie ou en risques naturels, ou diplôme d'ingénieur ou master en génie civil ou en géologie appliquée.",
+        "Un à cinq ans d'expérience selon les offres : un à trois ans (BRGM), trois ans minimum (Rocca E Terra, Bastia), cinq ans (CVA et Geotec Marseille).",
+        "Logiciels cités : modélisation de trajectoires (RAMMS et RocFall, écrit « RokFall » dans l'offre CVA), AutoCAD et QGIS d'un côté ; GEOFOND, GEOMUR, TALREN et GEOLOG de l'autre ; « SIG » seul chez le BRGM.",
+        "Qualités rédactionnelles, aisance relationnelle ; permis B demandé dans l'offre de Rocca E Terra.",
+        "Habilitation ou pratique des déplacements sur corde appréciée dans deux offres."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres lues ; temps plein pour les offres de Geotec.",
+        "Salaire non publié : « à négocier » ou « selon expérience » dans les offres de Geotec, rien d'affiché dans celles de CVA et du BRGM (qui mentionne un salaire versé sur treize mois).",
+        "Déplacements : courts mais réguliers (un à trois jours, plusieurs fois par mois) dans l'offre CVA ; missions possibles dans les filiales du groupe en métropole, outre-mer et en Afrique dans l'offre de Rocca E Terra (Haute-Corse)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The geologist engineer at an engineering firm reads the ground to say where and why a slope, a rock face or a cavity may fail, then recommends the reinforcement. The ads read focus on natural hazards (rockfall, slope instability, cavities) and ask for a master's level in geology, not a doctorate. The experience asked for runs from one to five years.",
+    "week": [
+      "Do a geological survey and diagnosis on a slope, a rock face or a collapse site, sometimes on rope.",
+      "Model block trajectories with RocFall or RAMMS to size a reinforcement (nets, anchors).",
+      "Write the diagnosis report, then the tender documents of a design study in natural hazards.",
+      "Prepare a study programme and a quote for a call for tenders.",
+      "Map a hazard in QGIS and present it to a client.",
+      "Follow a subcontractor or a safety works site."
+    ],
+    "skills": [
+      {
+        "text": "Field geology: surveys, outcrop description, reading structure and fracturing",
+        "phd": true
+      },
+      {
+        "text": "Writing technical reports a client can read",
+        "phd": true
+      },
+      {
+        "text": "Mapping and GIS (QGIS)",
+        "phd": true
+      },
+      {
+        "text": "Modelling block trajectories (RocFall, RAMMS)",
+        "phd": false
+      },
+      {
+        "text": "Geotechnical calculation and reinforcement design (TALREN, GEOFOND, GEOMUR)",
+        "phd": false
+      },
+      {
+        "text": "Pricing a study and handling the client",
+        "phd": false
+      },
+      {
+        "text": "Comfort moving around sites, sometimes on rope",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads read ask for a master's level in geology or natural hazards (CVA), or an engineering degree or a master's in civil engineering or applied geology (Geotec).",
+      "The experience asked for goes up in steps: one to three years for the BRGM ad in Reims, at least three years for the Rocca E Terra ad in Haute-Corse (Bastia), five years for the CVA ad and the Geotec ad in Marseille.",
+      "Job titles change from one ad to another (geologist, geotechnician, business engineer, studies engineer): search on \"natural hazards\" as much as on \"geologist\"."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"topographic and geological studies\" (it lists the geologist engineer, the land surveyor, the geophysicist and the geotechnician): median of €43k gross per year among managers; 80% earn between €34k and €56k (2026 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. In the ads read, pay is not published or stays \"negotiable\" or \"depending on experience\"."
+    },
+    "employers": [
+      "Consulting engineering firms in geotechnics and natural hazards: one of the ads read comes from Rocca E Terra, a subsidiary of Groupe Géotec based in Haute-Corse, another from that group's Marseille agency (Vitrolles).",
+      "BRGM, the national geological survey and a public body, which hires natural hazards geologist engineers in its regional offices.",
+      "Recruitment firms such as CVA, which publish the post without naming their client; the ad lists the railway sector as a plus."
+    ],
+    "edge": [
+      "A master's level in geology is the degree the engineering-firm ads read ask for: a doctorate is not required, but your field geology and structural geology count.",
+      "Being able to turn a survey into a written recommendation with plans and a price, rather than into a paper.",
+      "Being comfortable on slopes and at height: two ads list rope work as an asset."
+    ],
+    "pitfalls": [
+      "Believing the job is research: the engineering-firm ads talk about quotes, tenders, following subcontractors and client relations; only the BRGM ad mentions publishing articles.",
+      "Underestimating the field side: the CVA ad announces short but regular trips, several times a month, and the Geotec ad in Marseille mentions rope surveys and drones.",
+      "Aiming at a five-year post straight after the thesis: target the one-to-three-year posts instead, like the BRGM one in Reims."
+    ],
+    "notForYou": [
+      "You want to spend your days modelling: the job alternates slope surveys, quotes and site follow-up.",
+      "You cannot stand frequent travel or work on slopes."
+    ],
+    "thisWeek": "List the software named in the natural hazards ads (RocFall, RAMMS, GEOFOND, TALREN), watch a public demonstration of each, then write three lines on the calculation the slope in your thesis fieldwork would have required.",
+    "jobAd": {
+      "title": "Natural hazards geologist engineer",
+      "employer": "Consulting engineering firm in geotechnics and natural hazards, or public geological body",
+      "context": "A team that handles rockfall, slope instability and cavities is looking for a geologist to go from field diagnosis to reinforcement recommendation, for infrastructure managers, local authorities or the State.",
+      "missions": [
+        "Carry out expert site visits after a failure or incident on a slope, a cutting or a rock face.",
+        "Do the geological surveys and hazard diagnoses (rockfall, landslides, underground cavities), sometimes on rope.",
+        "Model block trajectories and size a reinforcement (anchors, nets, wrapping).",
+        "Map the risks and propose prevention or securing measures (BRGM: diagnosis of urban man-made cavities, GIS, publishing results).",
+        "Write the diagnosis reports, the specifications and the tender documents of design studies; manage subcontractors.",
+        "Prepare study programmes and quotes, and handle the technical relationship with clients."
+      ],
+      "profile": [
+        "Master's level in geology or natural hazards, or an engineering degree or master's in civil engineering or applied geology.",
+        "One to five years of experience depending on the ad: one to three (BRGM), at least three (Rocca E Terra, Bastia), five (CVA and Geotec Marseille).",
+        "Software named: trajectory modelling (RAMMS and RocFall, spelled \"RokFall\" in the CVA ad), AutoCAD and QGIS on one side; GEOFOND, GEOMUR, TALREN and GEOLOG on the other; just \"GIS\" at BRGM.",
+        "Writing skills, good people skills; driving licence required in the Rocca E Terra ad.",
+        "Rope-access certification or practice appreciated in two ads."
+      ],
+      "conditions": [
+        "Permanent contract in the four ads read; full-time for the Geotec ads.",
+        "Pay not published: \"negotiable\" or \"depending on experience\" in the Geotec ads, nothing shown in the CVA and BRGM ones (which mentions pay over thirteen months).",
+        "Travel: short but regular (one to three days, several times a month) in the CVA ad; possible assignments in the group's subsidiaries in mainland France, overseas and Africa in the Rocca E Terra ad (Haute-Corse)."
+      ]
+    }
+  }
+}

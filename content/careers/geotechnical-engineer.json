@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "geotechnical-engineer",
+  "slug": "ingenieur-geotechnicien",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur géotechnicien",
+    "Ingénieur géotechnique",
+    "Ingénieur chargé d'affaires en géotechnique",
+    "Ingénieur de projet en géotechnique",
+    "Ingénieur confirmé géotechnique",
+    "Geotechnical engineer"
+  ],
+  "search": "ingénieur géotechnique",
+  "research": false,
+  "related": [
+    "geologist",
+    "hydrogeologist",
+    "gis-manager-geomatician"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Géotechnique F/H, Groupe Fondasol à Toulouse, Welcome to the Jungle (publiée « il y a environ deux mois » le jour de la consultation, soit vers octobre 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/groupe-fondasol/jobs/ingenieur-geotechnique-f-h_toulouse",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur confirmé Géotechnique F/H, Groupe Fondasol à Metz, Welcome to the Jungle (publiée « il y a 17 jours » le jour de la consultation, soit vers le 5 décembre 2026 ; offre en ligne lors de la consultation)",
+      "url": "https://www.welcometothejungle.com/en/companies/groupe-fondasol/jobs/ingenieur-confirme-geotechnique-f-h_metz_gb7afaix",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre INFRASTRUCTURES - Ingénieur de projet en géotechnique, Antea Group (Grenoble, Antony ou Rouen selon l'annonce), Welcome to the Jungle (publiée « il y a environ 1 an » le jour de la consultation, soit vers décembre 2025 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/antea-group-france/jobs/infrastructures-ingenieur-de-projet-en-geotechnique-f-h-a-antony-92-ou-a-rouen-76-f-h-ant067_grenoble",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Études Risques Naturels, Rocca E Terra (filiale de Groupe Géotec, Haute-Corse), site de Geotec (date de publication non affichée, offre pourvue)",
+      "url": "https://www.geotec.fr/fr/emploi/ingenieur-etudes-risques-naturels-hfth",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur géotechnicien caractérise les sols et les roches par des sondages et des essais, construit le modèle géotechnique, puis dimensionne fondations, soutènements et terrassements. Dans un bureau d'ingénierie, il vend et pilote aussi ses études, de la reconnaissance à la conception. Les offres lues demandent un diplôme d'ingénieur ou un master en géotechnique, génie civil ou travaux publics, et, quand elles chiffrent l'expérience, de trois à dix ans.",
+    "week": [
+      "Définir un programme de reconnaissance : sondages, essais en place, essais en laboratoire.",
+      "Construire le modèle géotechnique d'un site et en tirer les paramètres de calcul.",
+      "Dimensionner une fondation ou un soutènement et rédiger le rapport de la mission d'étude de projet.",
+      "Répondre à une consultation : analyser le besoin du client, chiffrer et coordonner les experts internes.",
+      "Suivre les travaux d'un chantier routier ou d'un ouvrage en tant que mission de suivi géotechnique.",
+      "Rédiger les pièces du dossier de consultation des entreprises d'une étude de projet."
+    ],
+    "skills": [
+      {
+        "text": "Mécanique des sols et des roches, interprétation d'essais de sol",
+        "phd": true
+      },
+      {
+        "text": "Modélisation géotechnique et paramètres de calcul",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'étude lus par un maître d'ouvrage ou une entreprise",
+        "phd": true
+      },
+      {
+        "text": "Logiciels de calcul géotechnique (TALREN, GEOFOND, GEOMUR, GEOLOG)",
+        "phd": false
+      },
+      {
+        "text": "Les missions géotechniques normalisées, de la mission G un à la mission G cinq",
+        "phd": false
+      },
+      {
+        "text": "Chiffrage, réponse à consultation et relation client",
+        "phd": false
+      },
+      {
+        "text": "Direction de sondages et suivi de chantiers",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Diplôme d'ingénieur ou master en géotechnique, génie civil ou travaux publics (offres Fondasol) ; bac plus cinq d'une école d'ingénieur ou équivalent (offre Antea) ; diplôme d'ingénieur spécialisé en géotechnique ou en géologie appliquée (offre Geotec).",
+      "Une expérience similaire significative en bureau d'ingénierie géotechnique ou chez un spécialiste des fondations est demandée par Fondasol ; trois ans minimum par l'offre de Rocca E Terra en Haute-Corse ; plus de cinq ans par l'offre d'Antea sur les risques naturels.",
+      "Le poste de Fondasol à Metz est un palier confirmé : cinq à dix ans en bureau d'ingénierie géotechnique ou chez un spécialiste des fondations."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers des études topographiques et géologiques » (elle cite le géotechnicien, l'ingénieur géologue, le géomètre topographe et le géophysicien) : médiane de 43 k€ brut annuel chez les cadres ; 80 % gagnent entre 34 et 56 k€ (édition 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Deux des offres lues affichent une fourchette, citée dans les conditions de la fiche de poste."
+    },
+    "employers": [
+      "Groupe Fondasol, ingénierie-conseil en sols, structures et infrastructures (postes à Toulouse et à Metz), pour des bâtiments, des infrastructures et des ouvrages souterrains.",
+      "Antea Group, ingénierie et conseil en environnement, dont l'activité infrastructures couvre les risques naturels, les carrières, les digues, les barrages et les fondations.",
+      "Rocca E Terra, filiale de Groupe Géotec basée en Haute-Corse, dont les ingénieurs peuvent être envoyés dans les autres filiales du groupe en métropole, en outre-mer et en Afrique."
+    ],
+    "edge": [
+      "Votre habitude de construire un modèle à partir de données incomplètes : c'est le cœur du modèle géotechnique.",
+      "Un mémoire de thèse est un rapport long et défendu : les offres demandent de la rédaction technique et de la relation client.",
+      "Si votre thèse touche aux sols, aux roches ou aux pentes, citez-le : les offres valorisent des ingénieurs formés en géotechnique ou en géologie appliquée."
+    ],
+    "pitfalls": [
+      "Croire que le poste est du calcul seul : l'offre de Fondasol décrit d'abord le cycle commercial (contact client, réponse aux consultations) avant les études.",
+      "Sous-estimer le palier d'expérience : trois à dix ans sont demandés dans les offres qui chiffrent l'expérience, et les postes de chargé d'affaires exigent de savoir vendre une étude.",
+      "Sous-estimer le terrain : définir et superviser des investigations de site fait partie du poste, et certaines offres parlent de relevés sur corde ou en montagne."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la modélisation numérique sans jamais aller sur un site ni parler à un client.",
+      "Vous refusez de répondre à des consultations avec un prix et un délai."
+    ],
+    "thisWeek": "Relisez l'offre de Fondasol à Metz, notez les cinq tâches de la mission d'étude (cycle commercial, besoin client, études, programme d'investigations, modèle) et dites laquelle votre thèse vous a déjà fait pratiquer.",
+    "jobAd": {
+      "title": "Ingénieur(e) géotechnicien(ne)",
+      "employer": "Bureau d'ingénierie-conseil en géotechnique ou en environnement",
+      "context": "Un bureau d'ingénierie cherche un ingénieur pour conduire des études géotechniques de bout en bout, de la réponse à la consultation au dimensionnement, sur des bâtiments, des infrastructures, des ouvrages souterrains et des ouvrages en terre.",
+      "missions": [
+        "Gérer le cycle commercial : contact client, réponse aux consultations, consultations directes.",
+        "Analyser les besoins du client et coordonner les experts internes pour proposer une solution d'ingénierie intégrée.",
+        "Mener les études géotechniques, de la mission G un à la mission G cinq, y compris plusieurs études de projet.",
+        "Définir et superviser les programmes d'investigations de site, puis construire les modèles géotechniques et les paramètres de calcul.",
+        "Rédiger les notes de calcul, les rapports et les pièces de consultation d'une étude de projet ; superviser les chantiers.",
+        "Piloter la maîtrise d'œuvre spécialisée : carrières, digues, barrages, risques naturels, fondations."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master en géotechnique, génie civil ou travaux publics.",
+        "Entre trois et dix ans d'expérience en bureau d'ingénierie géotechnique ou chez un spécialiste des fondations : une expérience similaire significative (Fondasol Toulouse), cinq à dix ans (Fondasol Metz), plus de cinq ans en risques naturels (Antea), trois ans minimum (Rocca E Terra).",
+        "Maîtrise de logiciels géotechniques ; TALREN, GEOFOND, GEOMUR et GEOLOG cités dans l'offre de Rocca E Terra.",
+        "Sens du client, curiosité, autonomie et travail en équipe.",
+        "Permis B exigé dans l'offre de Rocca E Terra."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres lues ; télétravail occasionnel (jusqu'à deux jours par semaine chez Fondasol).",
+        "Salaire annoncé de 38 à 45 k€ brut annuel (offre Ingénieur Géotechnique F/H, Welcome to the Jungle, consultée en décembre 2026).",
+        "Même fourchette de 38 à 45 k€ brut annuel pour le poste confirmé de Metz (offre Ingénieur confirmé Géotechnique F/H, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The geotechnical engineer characterises soils and rocks through boreholes and tests, builds the geotechnical model, then designs foundations, retaining structures and earthworks. In an engineering firm, they also sell and run their studies, from site investigation to design. The ads read ask for an engineering degree or a master's in geotechnics, civil engineering or public works, and, where they give a figure, three to ten years of experience.",
+    "week": [
+      "Define a site investigation programme: boreholes, in-situ tests, laboratory tests.",
+      "Build the geotechnical model of a site and derive the calculation parameters.",
+      "Design a foundation or retaining structure and write the design-study report.",
+      "Answer a call for tenders: analyse the client's need, price it and coordinate the in-house experts.",
+      "Follow a road works site or a structure as a geotechnical supervision mission.",
+      "Write the contractor tender documents of a design study."
+    ],
+    "skills": [
+      {
+        "text": "Soil and rock mechanics, interpreting ground tests",
+        "phd": true
+      },
+      {
+        "text": "Geotechnical modelling and calculation parameters",
+        "phd": true
+      },
+      {
+        "text": "Writing study reports read by a client or a contractor",
+        "phd": true
+      },
+      {
+        "text": "Geotechnical calculation software (TALREN, GEOFOND, GEOMUR, GEOLOG)",
+        "phd": false
+      },
+      {
+        "text": "The standardised geotechnical missions, from mission G one to mission G five",
+        "phd": false
+      },
+      {
+        "text": "Pricing, answering tenders and client relations",
+        "phd": false
+      },
+      {
+        "text": "Directing boreholes and following sites",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Engineering degree or master's in geotechnics, civil engineering or public works (Fondasol ads); master's level from an engineering school or equivalent (Antea ad); engineering degree specialised in geotechnics or applied geology (Geotec ad).",
+      "Significant similar experience in a geotechnical engineering firm or with a foundations specialist is asked by Fondasol; at least three years by the Rocca E Terra ad in Haute-Corse; more than five years by the Antea ad on natural hazards.",
+      "The Fondasol post in Metz is a confirmed step: five to ten years in a geotechnical engineering firm or with a foundations specialist."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"topographic and geological studies\" (it lists the geotechnician, the geologist engineer, the land surveyor and the geophysicist): median of €43k gross per year among managers; 80% earn between €34k and €56k (2026 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. Two of the ads read show a range, quoted in the conditions of the job ad."
+    },
+    "employers": [
+      "Groupe Fondasol, consulting engineering in soils, structures and infrastructure (posts in Toulouse and Metz), for buildings, infrastructure and underground works.",
+      "Antea Group, engineering and environmental consulting, whose infrastructure activity covers natural hazards, quarries, dikes, dams and foundations.",
+      "Rocca E Terra, a subsidiary of Groupe Géotec based in Haute-Corse, whose engineers may be sent to the group's other subsidiaries in mainland France, overseas and Africa."
+    ],
+    "edge": [
+      "Your habit of building a model from incomplete data: it is the core of the geotechnical model.",
+      "A thesis is a long, defended report: the ads ask for technical writing and client relations.",
+      "If your thesis touches soils, rocks or slopes, say so: the ads value engineers trained in geotechnics or applied geology."
+    ],
+    "pitfalls": [
+      "Believing the job is calculation alone: the Fondasol ad lists the sales cycle (client contact, answering tenders) before the studies.",
+      "Underestimating the experience step: three to ten years are asked in the ads that give a figure, and business engineer posts require selling a study.",
+      "Underestimating the field: defining and supervising site investigations is part of the job, and some ads mention rope or mountain surveys."
+    ],
+    "notForYou": [
+      "You want to do numerical modelling without ever going to a site or talking to a client.",
+      "You refuse to answer tenders with a price and a deadline."
+    ],
+    "thisWeek": "Reread the Fondasol ad in Metz, note the five tasks of the study mission (sales cycle, client need, studies, investigation programme, model) and say which one your thesis already made you practise.",
+    "jobAd": {
+      "title": "Geotechnical engineer",
+      "employer": "Consulting engineering firm in geotechnics or the environment",
+      "context": "An engineering firm is looking for an engineer to run geotechnical studies end to end, from the tender answer to the design, on buildings, infrastructure, underground works and earth structures.",
+      "missions": [
+        "Manage the sales cycle: client contact, answers to tenders, direct consultations.",
+        "Analyse the client's needs and coordinate in-house experts to propose an integrated engineering solution.",
+        "Carry out geotechnical studies, from mission G one to mission G five, including several design studies.",
+        "Define and supervise the site investigation programmes, then build the geotechnical models and calculation parameters.",
+        "Write the calculation notes, the reports and the tender documents of a design study; supervise sites.",
+        "Lead specialised project management: quarries, dikes, dams, natural hazards, foundations."
+      ],
+      "profile": [
+        "Engineering degree or master's in geotechnics, civil engineering or public works.",
+        "Between three and ten years of experience in a geotechnical engineering firm or with a foundations specialist: significant similar experience (Fondasol Toulouse), five to ten years (Fondasol Metz), more than five years in natural hazards (Antea), at least three years (Rocca E Terra).",
+        "Command of geotechnical software; TALREN, GEOFOND, GEOMUR and GEOLOG named in the Rocca E Terra ad.",
+        "Client focus, curiosity, autonomy and teamwork.",
+        "Driving licence required in the Rocca E Terra ad."
+      ],
+      "conditions": [
+        "Permanent contract in the four ads read; occasional remote work (up to two days a week at Fondasol).",
+        "Advertised salary of €38k to €45k gross per year (Ingénieur Géotechnique F/H ad, Welcome to the Jungle, consulted December 2026).",
+        "Same range of €38k to €45k gross per year for the confirmed post in Metz (Ingénieur confirmé Géotechnique F/H ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

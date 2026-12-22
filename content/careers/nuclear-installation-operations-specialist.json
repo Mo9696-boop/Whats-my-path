@@ -1,0 +1,239 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "nuclear-installation-operations-specialist",
+  "slug": "exploitant-installation-nucleaire",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur d'exploitation nucléaire",
+    "Ingénieur exploitation service conduite",
+    "Technicien d'exploitation nucléaire",
+    "Opérateur d'exploitation",
+    "Opérateur industriel nucléaire",
+    "Nuclear operations engineer"
+  ],
+  "search": "ingénieur exploitation nucléaire",
+  "research": false,
+  "related": [
+    "nuclear-safety-engineer",
+    "naval-nuclear-propulsion-specialist",
+    "radiation-protection-specialist"
+  ],
+  "sources": [
+    {
+      "name": "EDF Recrute, fiche métier Ingénieure / Ingénieur d'exploitation (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.edf.fr/edf-recrute/nos-metiers/decouvrez-les-metiers-du-groupe-edf/rejoignez-nos-equipes-de-la-production-et-de-l-ingenierie-nucleaire-et-thermique/ingenieure-ingenieur-d-exploitation"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur/ ingénieure exploitation, EDF Recrute (centrale nucléaire, mise en ligne le 14 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-184342",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicienne/Technicien Exploitation Nucléaire, EDF Recrute (centrale nucléaire, mise en ligne le 15 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-188998",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Opérateur d'exploitation, Welcome to the Jungle (Orano, La Hague, ouverte au moment de la consultation, publiée il y a six jours)",
+      "url": "https://www.welcometothejungle.com/en/companies/orano/jobs/operateur-d-exploitation-f-h_la-hague",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'exploitant d'une installation nucléaire la conduit et la surveille en temps réel, depuis la salle de commande et sur le terrain, en équipes postées. Pour un profil bac plus cinq, la porte d'entrée lue ici est le poste d'ingénieur d'exploitation d'une centrale EDF, débutant accepté, avec deux ans de formation interne. Aucune offre lue ne demande un doctorat : ce métier récompense la rigueur procédurale plus que l'expertise scientifique pointue.",
+    "week": [
+      "Conduire l'installation et surveiller les paramètres en salle de commande, en fonctionnement normal comme en situation perturbée.",
+      "Coordonner les techniciens d'exploitation en salle de commande et sur le terrain.",
+      "Réaliser des essais périodiques sur les matériels pour garantir leur bon fonctionnement.",
+      "Appliquer la documentation et les procédures d'exploitation, réagir aux alarmes et détecter les dysfonctionnements.",
+      "Travailler avec les équipes de maintenance, notamment pour la consignation des matériels avant intervention.",
+      "S'entraîner sur simulateur et participer au retour d'expérience avec les autres équipes de quart."
+    ],
+    "skills": [
+      {
+        "text": "Connaissance du fonctionnement d'un réacteur nucléaire, de la neutronique à la production d'électricité",
+        "phd": false
+      },
+      {
+        "text": "Application rigoureuse de procédures et de référentiels",
+        "phd": false
+      },
+      {
+        "text": "Analyse, diagnostic et synthèse en situation perturbée",
+        "phd": true
+      },
+      {
+        "text": "Gestion du stress et prise de recul",
+        "phd": false
+      },
+      {
+        "text": "Travail en équipe, en services continus et dans un espace clos",
+        "phd": false
+      },
+      {
+        "text": "Animation d'équipe et coordination de techniciens",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Ingénieur d'exploitation chez EDF : bac plus cinq en école d'ingénieurs ou à l'université, avec une spécialité nucléaire pour l'offre lue ; la fiche métier EDF indique « débutant ou première expérience ».",
+      "L'offre de Saint-Laurent prévoit une formation interne de deux ans, avec cours théoriques sur l'installation et simulateur, avant de tenir pleinement le poste.",
+      "Technicien d'exploitation, poste de niveau bac plus deux (EDF) ou opérateur de niveau bac professionnel à bac plus deux (Orano) : une voie d'entrée possible, mais d'un niveau inférieur à un master ou un doctorat.",
+      "La fiche métier EDF cite comme évolutions possibles ingénieur sûreté, chef d'exploitation, formateur, management et projet."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche métier EDF Recrute, ingénieur d'exploitation : de 35 à 45 k€ brut annuel global selon le diplôme et l'expérience, couverture sociale et variables individuel et collectif inclus (page sans année affichée).",
+          "source": 0
+        }
+      ],
+      "note": "Ce chiffre vient de l'employeur lui-même ; l'offre de Saint-Laurent affiche un salaire de base différent, rapporté dans la fiche de poste type."
+    },
+    "employers": [
+      "Centrales nucléaires de production d'électricité d'EDF (service Conduite), où l'ingénieur d'exploitation coordonne les techniciens.",
+      "Orano, qui recrute des opérateurs d'exploitation en salle de conduite à La Hague, via sa business unit démantèlement et services (contrat temporaire dans l'offre lue)."
+    ],
+    "edge": [
+      "Une bonne connaissance du fonctionnement d'un réacteur : l'offre EDF de Saint-Laurent attend un master ou une école avec une spécialité nucléaire.",
+      "Un premier contact avec le site : l'offre souhaite idéalement un stage ou une alternance.",
+      "Montrer que vous acceptez le travail en trois-huit, en week-end compris, et le cadre procédural."
+    ],
+    "pitfalls": [
+      "Croire que le poste est un travail scientifique : l'ingénieur d'exploitation applique des procédures et coordonne une équipe de quart.",
+      "Oublier le rythme : l'offre indique des services continus en trois-huit, week-ends compris, et peut comporter une astreinte avec résidence dans un périmètre prescrit.",
+      "Confondre les niveaux d'accès : ingénieur d'exploitation à bac plus cinq, technicien à bac plus deux, opérateur du bac professionnel à bac plus deux. Les offres lues ne mélangent pas ces postes."
+    ],
+    "notForYou": [
+      "Vous voulez poursuivre un projet de recherche ou de modélisation de longue durée.",
+      "Vous ne supportez pas le travail posté, de nuit et le week-end, ni un cadre très prescrit."
+    ],
+    "thisWeek": "Lisez la fiche métier EDF d'ingénieur d'exploitation, puis relisez l'offre de Saint-Laurent en notant les trois connaissances de fonctionnement d'un réacteur que vous devriez consolider.",
+    "jobAd": {
+      "title": "Ingénieur(e) d'exploitation nucléaire",
+      "employer": "Exploitant de centrales nucléaires de production d'électricité",
+      "context": "Le service Conduite d'une centrale, responsable de l'exploitation continue des réacteurs, recrute une personne pour conduire l'installation et coordonner les techniciens d'une équipe de quart.",
+      "missions": [
+        "Conduire l'installation et surveiller la salle de commande, en fonctionnement normal comme en situation perturbée.",
+        "Garantir la sûreté de l'installation en temps réel et s'adapter aux besoins du réseau électrique.",
+        "Coordonner les techniciens d'exploitation en salle de commande et sur le terrain, dans le respect de la sécurité et des procédures.",
+        "Réaliser les essais périodiques de l'ensemble des installations.",
+        "Collaborer régulièrement avec les métiers de maintenance.",
+        "Suivre la formation interne : cours théoriques sur l'installation et entraînement sur simulateur."
+      ],
+      "profile": [
+        "Bac plus cinq en école d'ingénieurs ou master universitaire avec une spécialité dans le nucléaire.",
+        "Première expérience idéale : stage ou alternance ; l'offre affiche deux à cinq ans d'expérience dans son en-tête mais décrit un poste de débutant, et la fiche métier indique débutant ou première expérience.",
+        "Bonne connaissance du fonctionnement d'un réacteur nucléaire et goût de la technique.",
+        "Engagement, autonomie, rigueur, bon sens relationnel, capacité d'analyse et de synthèse.",
+        "Permis de conduire, le poste pouvant comporter une astreinte avec résidence dans un périmètre prescrit."
+      ],
+      "conditions": [
+        "CDI en centrale nucléaire, en services continus en trois-huit, week-ends compris, avec deux ans de formation interne.",
+        "Salaire annoncé de 38 500 à 46 500 € brut annuels de base hors primes (offre Ingénieur/ ingénieure exploitation, EDF Recrute, consultée en décembre 2026).",
+        "Pour comparaison, le poste de technicien d'exploitation affiche 26 000 à 32 000 € brut annuels hors rémunérations variables (offre Technicienne/Technicien Exploitation Nucléaire, EDF Recrute, consultée en décembre 2026).",
+        "L'offre d'opérateur d'Orano est un contrat temporaire, accessible du bac professionnel à bac plus deux, sans salaire affiché."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The operator of a nuclear facility runs and monitors it in real time, from the control room and in the field, on shift teams. For a five-year-degree profile, the entry point read here is the operations engineer post at an EDF power plant, beginners accepted, with two years of internal training. No ad read asks for a doctorate: the job rewards procedural rigour more than sharp scientific expertise.",
+    "week": [
+      "Run the facility and monitor parameters in the control room, in normal operation as well as in disturbed situations.",
+      "Coordinate the operations technicians in the control room and in the field.",
+      "Carry out periodic tests on equipment to ensure it works properly.",
+      "Apply operating documentation and procedures, react to alarms and detect malfunctions.",
+      "Work with maintenance teams, in particular on equipment lock-out before an intervention.",
+      "Train on a simulator and take part in feedback sessions with the other shift teams."
+    ],
+    "skills": [
+      {
+        "text": "Knowledge of how a nuclear reactor works, from neutronics to electricity production",
+        "phd": false
+      },
+      {
+        "text": "Rigorous application of procedures and standards",
+        "phd": false
+      },
+      {
+        "text": "Analysis, diagnosis and synthesis in disturbed situations",
+        "phd": true
+      },
+      {
+        "text": "Stress management and perspective",
+        "phd": false
+      },
+      {
+        "text": "Teamwork, continuous shifts and work in an enclosed space",
+        "phd": false
+      },
+      {
+        "text": "Team leadership and coordination of technicians",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Operations engineer at EDF: five-year degree from an engineering school or university, with a nuclear specialty in the ad read; the EDF job sheet indicates \"beginner or first experience\".",
+      "The Saint-Laurent ad provides two years of internal training, with theory courses on the facility and a simulator, before holding the post fully.",
+      "Operations technician, a two-year-degree level post (EDF), or operator at vocational baccalaureate to two-year level (Orano): a possible way in, but at a level below a master's or a doctorate.",
+      "The EDF job sheet cites nuclear safety engineer, operations manager, trainer, management and project as possible next steps."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "EDF Recrute job sheet, operations engineer: €35k to €45k gross per year in total, depending on degree and experience, social cover and individual and collective variable pay included (no year shown on the page).",
+          "source": 0
+        }
+      ],
+      "note": "This figure comes from the employer itself; the Saint-Laurent ad shows a different base salary, reported in the typical job ad."
+    },
+    "employers": [
+      "EDF nuclear power plants (Conduite department), where the operations engineer coordinates the technicians.",
+      "Orano, which hires operators for the control room at La Hague, through its decommissioning and services business unit (temporary contract in the ad read)."
+    ],
+    "edge": [
+      "Good knowledge of how a reactor works: the EDF Saint-Laurent ad expects a master's or engineering school with a nuclear specialty.",
+      "A first contact with the site: the ad ideally wants an internship or a work-study period.",
+      "Showing that you accept three-shift work, weekends included, and the procedural framework."
+    ],
+    "pitfalls": [
+      "Believing the job is scientific work: the operations engineer applies procedures and coordinates a shift team.",
+      "Forgetting the rhythm: the ad states continuous three-shift work, weekends included, and may involve on-call duty with residence within a prescribed area.",
+      "Mixing up the entry levels: operations engineer at five-year level, technician at two-year level, operator from vocational baccalaureate to two-year level. The ads read do not mix these posts."
+    ],
+    "notForYou": [
+      "You want to pursue a long-term research or modelling project.",
+      "You cannot stand shift work, nights and weekends, or a highly prescribed framework."
+    ],
+    "thisWeek": "Read the EDF operations engineer job sheet, then re-read the Saint-Laurent ad and note the three reactor operating topics you should consolidate.",
+    "jobAd": {
+      "title": "Nuclear Operations Engineer",
+      "employer": "Operator of nuclear power plants",
+      "context": "A plant's Conduite department, responsible for the continuous operation of the reactors, is hiring someone to run the facility and coordinate the technicians of a shift team.",
+      "missions": [
+        "Run the facility and monitor the control room, in normal operation as well as in disturbed situations.",
+        "Guarantee the safety of the facility in real time and adapt to the needs of the electricity grid.",
+        "Coordinate the operations technicians in the control room and in the field, respecting safety and procedures.",
+        "Carry out the periodic tests of all installations.",
+        "Collaborate regularly with maintenance trades.",
+        "Follow the internal training: theory courses on the facility and simulator practice."
+      ],
+      "profile": [
+        "Five-year degree from an engineering school or a university master's with a nuclear specialty.",
+        "First experience ideally an internship or work-study period; the ad shows two to five years of experience in its header but describes a beginner post, and the job sheet indicates beginner or first experience.",
+        "Good knowledge of how a nuclear reactor works and a taste for technical matters.",
+        "Commitment, autonomy, rigour, good interpersonal skills, analytical and synthesis ability.",
+        "Driving licence, as the post may involve on-call duty with residence within a prescribed area."
+      ],
+      "conditions": [
+        "Permanent contract at a nuclear plant, on continuous three-shift work, weekends included, with two years of internal training.",
+        "Salary advertised at €38,500 to €46,500 gross per year base, excluding bonuses (Ingénieur/ ingénieure exploitation ad, EDF Recrute, consulted December 2026).",
+        "For comparison, the operations technician post advertises €26,000 to €32,000 gross per year excluding variable pay (Technicienne/Technicien Exploitation Nucléaire ad, EDF Recrute, consulted December 2026).",
+        "The Orano operator ad is a temporary contract, open from vocational baccalaureate to two-year level, with no salary shown."
+      ]
+    }
+  }
+}

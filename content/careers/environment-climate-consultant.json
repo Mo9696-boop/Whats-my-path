@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "environment-climate-consultant",
+  "slug": "ingenieur-bilan-carbone-acv",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur ACV",
+    "Ingénieur ACV et écoconception",
+    "Consultant ACV et carbone",
+    "Consultant bilan carbone",
+    "Business Analyst RSE ACV",
+    "LCA engineer"
+  ],
+  "search": "ingénieur ACV",
+  "research": false,
+  "related": [
+    "decarbonization-climate-transition-manager",
+    "csr-esg-manager",
+    "air-quality-emissions-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Consultant confirmé / senior ACV et carbone, InExtenso Innovation Croissance (cabinet de conseil à Lyon), Welcome to the Jungle (publiée le 4 décembre 2026)",
+      "url": "https://www.welcometothejungle.com/en/companies/in-extenso/jobs/consultant-confirme-senior-acv-et-carbone-h-f_lyon",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur ACV H/F, Akkodis France, Wizbii (date de publication non affichée, mention « expire bientôt »)",
+      "url": "https://www.wizbii.com/company/akka-technologies/job/ingenieur-acv-h-f",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre INGENIEUR ACV Ecoconception, Diapason Informatique, Apec (publiée le 27 novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179892683W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Business Analyst RSE - Analyse du cycle de vie (ACV) - Lyon, Groupe Talents Handicap pour CIMPA, Apec (publiée le 16 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179998630W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur ACV et carbone mesure l'impact environnemental d'un produit, d'un procédé ou d'une organisation, puis traduit les résultats en leviers de réduction. Les quatre offres lues viennent d'un cabinet de conseil, d'une société de conseil et de services d'ingénierie, d'une société de services informatiques et d'un prestataire qui place un business analyst chez un acteur du transport public. Elles demandent de zéro à plus de cinq ans d'expérience : une offre accepte une première expérience, les autres veulent deux à trois ans ou plus.",
+    "week": [
+      "Collecter les données d'un produit ou d'un procédé auprès des équipes projet et des fournisseurs, et tracer les hypothèses.",
+      "Modéliser une analyse de cycle de vie dans un logiciel comme SimaPro, openLCA ou GaBi avec une base de données d'impacts.",
+      "Interpréter les résultats multicritères et comparer des scénarios d'écoconception.",
+      "Chiffrer les émissions évitées d'un projet industriel pour un dossier de financement ou un appel d'offres.",
+      "Présenter les conclusions au client ou à l'équipe, et suivre l'évolution des méthodes et de la réglementation."
+    ],
+    "skills": [
+      {
+        "text": "Modélisation de flux de matière et d'énergie, bilans de masse",
+        "phd": true
+      },
+      {
+        "text": "Rigueur sur les données, les hypothèses et les incertitudes",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports techniques et restitution des résultats",
+        "phd": true
+      },
+      {
+        "text": "Logiciels d'ACV (SimaPro, openLCA, GaBi) et base de données EcoInvent",
+        "phd": false
+      },
+      {
+        "text": "Normes ISO de l'analyse de cycle de vie et méthodologie de l'ADEME",
+        "phd": false
+      },
+      {
+        "text": "Méthode du bilan carbone et comptabilité des gaz à effet de serre",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Rejoindre une société de conseil comme ingénieur ACV : l'offre d'Akkodis préfère une première expérience en analyse d'impact environnemental sans l'exiger, avec un diplôme bac plus cinq ayant idéalement une orientation énergie, environnement ou développement durable.",
+      "Entrer comme business analyst RSE sur l'ACV : l'offre lue accepte « aucune expérience exigée » dans l'en-tête, mais le corps du texte attend une première expérience de business analyst ou de consultant avec une pratique de l'ACV.",
+      "Viser le poste de consultant confirmé en conseil : l'offre lue demande une formation bac plus cinq scientifique ou technique et au moins trois ans en évaluation d'impact environnemental, ce qui suppose un premier poste avant."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie énergétique et environnementale » : médiane de 45 k€ brut annuel chez les cadres ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille ne porte pas le nom du métier : elle regroupe des cadres déjà en poste, tous âges confondus, et ne donne pas un salaire d'embauche. Les fourchettes des offres affichées sont dans la fiche de poste type."
+    },
+    "employers": [
+      "Cabinets de conseil en innovation et transition écologique, qui recrutent des consultants ACV et carbone, comme l'offre lyonnaise lue (quantification des émissions évitées pour des dossiers de financement européens).",
+      "Sociétés de conseil et de services, qui emploient des ingénieurs ACV, comme Akkodis dans sa ligne Consulting & Solutions.",
+      "Sociétés de services informatiques qui font de l'assistance technique chez leurs clients, comme Diapason dans l'offre lue (ACV de produits et de services, écoconception de mobilier, avec SimaPro).",
+      "Prestataires qui placent des consultants chez un acteur du transport public pour des ACV sur ses projets numériques et ses équipements, comme CIMPA dans l'offre lue."
+    ],
+    "edge": [
+      "La maîtrise d'un logiciel d'ACV et d'une base de données d'impacts : trois des offres lues en citent explicitement.",
+      "Un parcours en matériaux, énergie, chimie ou procédés : l'offre du cabinet de conseil demande la compréhension des procédés industriels et des bilans de masse et d'énergie.",
+      "Savoir documenter chaque hypothèse : la critique des données est au centre du métier."
+    ],
+    "pitfalls": [
+      "Croire que l'ACV est un exercice académique : les livrables sont des rapports, des comparaisons de scénarios et des outils pour les clients et les appels d'offres.",
+      "Sous-estimer le temps de collecte de données auprès d'équipes et de fournisseurs qui n'ont pas de temps à vous consacrer."
+    ],
+    "notForYou": [
+      "Vous voulez développer une nouvelle méthode scientifique plutôt qu'appliquer des méthodes normalisées à des cas clients.",
+      "Vous ne supportez pas de livrer un résultat fondé sur des données imparfaites."
+    ],
+    "thisWeek": "Ouvrez deux offres d'ingénieur ACV sur l'Apec, relevez le logiciel et la base de données qu'elles citent, et regardez si une version d'essai ou un tutoriel gratuit existe pour vous initier.",
+    "jobAd": {
+      "title": "Ingénieur(e) ACV et écoconception",
+      "employer": "Cabinet de conseil ou société de services",
+      "context": "Une société réalise des analyses de cycle de vie pour des clients industriels, ou pour ses propres produits, et veut une personne capable de modéliser, d'interpréter et de restituer.",
+      "missions": [
+        "Réaliser des analyses de cycle de vie multicritères de produits, de services ou de procédés, avec les données collectées auprès des équipes projet.",
+        "Mettre en œuvre une démarche d'écoconception et conseiller sur les matériaux, l'économie circulaire et la décarbonation.",
+        "Appuyer les réponses aux appels d'offres avec des analyses de cycle de vie simplifiées et chiffrer les émissions évitées d'un projet.",
+        "Définir ou utiliser des outils pour automatiser la collecte et l'analyse des données de performance environnementale.",
+        "Enrichir le catalogue de données environnementales de l'entreprise.",
+        "Interpréter les résultats et présenter les conclusions à l'équipe ou au client.",
+        "Assurer une veille scientifique, technique et réglementaire."
+      ],
+      "profile": [
+        "Un diplôme bac plus cinq d'école d'ingénieur ou de master, scientifique ou technique, avec idéalement une orientation environnement, énergie ou analyse de cycle de vie ; une offre accepte aussi un niveau bac plus deux à bac plus quatre.",
+        "De zéro à plus de cinq ans d'expérience selon l'offre : une première expérience préférée sans être exigée, deux ans en ACV et écoconception, ou trois ans minimum en évaluation d'impact pour un poste confirmé.",
+        "Maîtrise d'un logiciel d'ACV (SimaPro avec EcoInvent, openLCA ou GaBi), des normes ISO de l'ACV et de la méthodologie de l'ADEME, et connaissance du bilan carbone.",
+        "Compréhension des procédés industriels et des bilans de masse et d'énergie.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres lues, à Lyon, à Pau, à Plaisir et sur un poste de business analyst à Lyon.",
+        "Salaire de 40 à 45 k€ brut annuel pour deux ans d'expérience minimum, sans télétravail (offre INGENIEUR ACV Ecoconception, Apec, consultée en décembre 2026).",
+        "Les offres du cabinet de conseil et d'Akkodis n'affichent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The LCA and carbon engineer measures the environmental impact of a product, process or organisation, then turns the results into reduction levers. The four ads read come from a consulting firm, an engineering consulting and services company, an IT services company and a provider that places a business analyst with a public transport operator. They ask for zero to more than five years of experience: one ad accepts a first experience, the others want two to three years or more.",
+    "week": [
+      "Collect the data of a product or process from project teams and suppliers, and trace the assumptions.",
+      "Model a life cycle assessment in software such as SimaPro, openLCA or GaBi with an impact database.",
+      "Interpret the multi-criteria results and compare ecodesign scenarios.",
+      "Quantify the avoided emissions of an industrial project for a funding application or a tender.",
+      "Present the conclusions to the client or the team, and follow changes in methods and regulation."
+    ],
+    "skills": [
+      {
+        "text": "Modelling of material and energy flows, mass balances",
+        "phd": true
+      },
+      {
+        "text": "Rigour on data, assumptions and uncertainties",
+        "phd": true
+      },
+      {
+        "text": "Writing technical reports and presenting results",
+        "phd": true
+      },
+      {
+        "text": "LCA software (SimaPro, openLCA, GaBi) and the EcoInvent database",
+        "phd": false
+      },
+      {
+        "text": "ISO standards for life cycle assessment and the ADEME methodology",
+        "phd": false
+      },
+      {
+        "text": "Carbon footprint method and greenhouse gas accounting",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Join a consulting firm as an LCA engineer: the Akkodis ad prefers a first experience in environmental impact analysis without requiring it, with a master's-level degree ideally oriented to energy, environment or sustainable development.",
+      "Enter as a CSR business analyst on LCA: the ad read accepts \"no experience required\" in its header, but the body expects a first experience as a business analyst or consultant with LCA practice.",
+      "Aim for the experienced consultant post: the ad read asks for a scientific or technical master's-level education and at least three years in environmental impact assessment, which implies a first post beforehand."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"energy and environmental engineering jobs\": median €45k gross per year among managers; 80% earn between €33k and €62k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family does not carry the name of the job: it groups managers already in post, all ages together, and does not give a starting salary. The ranges of the ads that display one are in the typical job ad."
+    },
+    "employers": [
+      "Innovation and ecological transition consulting firms, which recruit LCA and carbon consultants, like the Lyon ad read (quantifying avoided emissions for European funding applications).",
+      "Consulting and services firms, which employ LCA engineers, like Akkodis in its Consulting & Solutions line.",
+      "IT services companies that provide technical assistance at their clients, like Diapason in the ad read (LCAs of products and services, furniture eco-design, with SimaPro).",
+      "Providers that place consultants with a public transport operator for LCAs on its digital projects and equipment, like CIMPA in the ad read."
+    ],
+    "edge": [
+      "Command of an LCA software and an impact database: three of the ads read name them explicitly.",
+      "A background in materials, energy, chemistry or processes: the consultancy ad asks for an understanding of industrial processes and of mass and energy balances.",
+      "Knowing how to document every assumption: data scrutiny is at the heart of the job."
+    ],
+    "pitfalls": [
+      "Believing LCA is an academic exercise: the deliverables are reports, scenario comparisons and tools for clients and tenders.",
+      "Underestimating the time spent collecting data from teams and suppliers who have no time for you."
+    ],
+    "notForYou": [
+      "You want to develop a new scientific method rather than apply standardised methods to client cases.",
+      "You cannot stand delivering a result based on imperfect data."
+    ],
+    "thisWeek": "Open two LCA engineer ads on Apec, note the software and the database they cite, and check whether a free trial or tutorial exists to get started.",
+    "jobAd": {
+      "title": "LCA and Ecodesign Engineer",
+      "employer": "Consultancy or services company",
+      "context": "A company carries out life cycle assessments for industrial clients, or for its own products, and wants someone able to model, interpret and present.",
+      "missions": [
+        "Carry out multi-criteria life cycle assessments of products, services or processes, with data collected from project teams.",
+        "Implement an ecodesign approach and advise on materials, circular economy and decarbonisation.",
+        "Support tender responses with simplified life cycle assessments and quantify the avoided emissions of a project.",
+        "Define or use tools to automate the collection and analysis of environmental performance data.",
+        "Enrich the company's environmental data catalogue.",
+        "Interpret the results and present the conclusions to the team or the client.",
+        "Keep a scientific, technical and regulatory watch."
+      ],
+      "profile": [
+        "A master's-level degree from an engineering school or a master's, scientific or technical, ideally oriented to environment, energy or life cycle assessment; one ad also accepts a two-to-four-year higher-education level.",
+        "Zero to more than five years of experience depending on the ad: a first experience preferred but not required, two years in LCA and ecodesign, or at least three years in impact assessment for an experienced post.",
+        "Command of an LCA software (SimaPro with EcoInvent, openLCA or GaBi), of the ISO standards for LCA and of the ADEME methodology, and knowledge of carbon footprinting.",
+        "Understanding of industrial processes and of mass and energy balances.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Permanent contract in the four ads read, in Lyon, Pau, Plaisir and a business analyst post in Lyon.",
+        "Salary of €40k to €45k gross per year for at least two years of experience, no remote work (INGENIEUR ACV Ecoconception ad, Apec, consulted December 2026).",
+        "The consultancy and Akkodis ads do not show a salary."
+      ]
+    }
+  }
+}

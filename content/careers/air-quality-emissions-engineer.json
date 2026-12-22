@@ -1,0 +1,258 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "air-quality-emissions-engineer",
+  "slug": "ingenieur-qualite-air-emissions",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur qualité de l'air",
+    "Ingénieur d'études air et climat",
+    "Ingénieur d'études qualité de l'air",
+    "Chargé d'études qualité de l'air",
+    "Ingénieur environnement air",
+    "Air quality engineer"
+  ],
+  "search": "ingénieur qualité de l'air",
+  "research": false,
+  "related": [
+    "hydrologist-water-resources-engineer",
+    "environment-climate-consultant",
+    "industrial-risk-hse-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, fiche métier Ingénieur d'études environnement (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/etudes-recherche-et-developpement/ingenieur-detudes-environnement.html"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur d'études air et climat F/H, Apec (association agréée Air Pays de la Loire, Nantes, CDD, publiée le 21/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180035703W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre INGÉNIEUR ACOUSTIQUE / QUALITÉ DE L’AIR / CLIMAT URBAIN F/H, Apec (bureau d'études SEGIC Ingénierie, Nice, publiée le 03/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179924436W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre MESURES - Technicien Environnement Mesure Air, Apec (Antea Group, Antony, poste de technicien, publiée le 09/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179959152W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur qualité de l'air mesure, inventorie et modélise les polluants de l'air ambiant ou des rejets industriels, puis rédige les études qui servent aux collectivités, aux maîtres d'ouvrage et aux industriels. Des deux offres d'ingénieur lues, l'une en association de surveillance (contrat de douze mois) demande une formation scientifique bac plus cinq et accepte tous niveaux d'expérience ; l'autre, en bureau d'études, regroupe air, acoustique et climat urbain, affiche deux ans minimum et décrit une première expérience dans l'une de ces thématiques.",
+    "week": [
+      "Préparer et réaliser des campagnes de mesures de la qualité de l'air avec des moyens mobiles : état initial, proximité routière ou industrielle.",
+      "Alimenter et exploiter un inventaire des émissions de polluants atmosphériques et de gaz à effet de serre, et en tirer des indicateurs pour les collectivités.",
+      "Modéliser la dispersion atmosphérique d'un projet de route ou d'aménagement et comparer des variantes.",
+      "Piloter ou superviser des prélèvements de rejets atmosphériques d'un site industriel, envoyer les échantillons à un laboratoire et exploiter les résultats.",
+      "Rédiger le rapport d'étude et présenter les résultats à une collectivité ou à un client."
+    ],
+    "skills": [
+      {
+        "text": "Programmation et analyse de données (Python)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et restitution à des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des émissions de polluants et de gaz à effet de serre, de la qualité de l'air et du climat",
+        "phd": true
+      },
+      {
+        "text": "Bases de données (PostgreSQL) et visualisation (Power BI)",
+        "phd": false
+      },
+      {
+        "text": "Modélisation de la dispersion atmosphérique avec un outil métier comme ARIA Impact ou équivalent",
+        "phd": false
+      },
+      {
+        "text": "Préparation et réalisation de campagnes de mesures sur le terrain",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du fonctionnement des collectivités territoriales",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Association agréée de surveillance de la qualité de l'air : l'offre lue, en CDD de douze mois, est ouverte à tous niveaux d'expérience et demande une formation scientifique de niveau master en sciences de l'atmosphère ou en environnement.",
+      "Bureau d'études en environnement : l'offre de Nice affiche deux ans minimum, décrit une première expérience dans l'une des trois thématiques (air, acoustique ou climat urbain) et précise qu'il n'est pas nécessaire de maîtriser les trois : les autres s'apprennent sur place.",
+      "Le versant terrain : le poste de technicien de mesures de l'air d'Antea Group va du bac professionnel à la licence, avec une première expérience de préférence dans le texte (l'en-tête de l'offre affiche pourtant quatre ans minimum) ; c'est un métier voisin, pas un poste d'ingénieur."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche Apec « Ingénieur d'études environnement », métier voisin : sur les offres d'emploi, 80 % proposent entre 30 et 48 k€ brut annuel, pour une moyenne de 39 k€ (fiche consultée en décembre 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille Apec « métiers de l'ingénierie énergétique et environnementale » : médiane de 45 k€ brut annuel chez les cadres du privé en poste ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Aucune fiche Apec consultée ne porte sur l'ingénieur qualité de l'air lui-même : ces chiffres concernent des métiers voisins. La famille regroupe des cadres en poste, tous âges confondus, et la fiche des salaires proposés dans des offres ; ce ne sont pas des salaires d'embauche après une thèse."
+    },
+    "employers": [
+      "Associations agréées de surveillance de la qualité de l'air, comme Air Pays de la Loire (association d'une trentaine de salariés), qui s'appuie sur des mesures fixes et mobiles, de la modélisation et un inventaire des émissions.",
+      "Bureaux d'études en environnement et en ingénierie, comme SEGIC Ingénierie, qui traitent la qualité de l'air, l'acoustique et le climat urbain pour des projets d'infrastructures.",
+      "Groupes de conseil en environnement dont l'activité de mesures de l'air (exposition professionnelle, rejets atmosphériques, air ambiant) s'adresse aux industriels, aux collectivités et aux institutionnels, comme Antea Group dans l'offre de technicien lue."
+    ],
+    "edge": [
+      "Savoir programmer en Python et manipuler une base de données : l'offre de l'association le demande explicitement, avec une visualisation de type Power BI.",
+      "Maîtriser un outil de modélisation de la dispersion : le bureau d'études en utilise un précis (ARIA Impact) mais accepte un logiciel métier équivalent ; la pratique des outils SIG est citée comme un atout.",
+      "Un diplôme scientifique en sciences de l'atmosphère ou en environnement, que la thèse prolonge."
+    ],
+    "pitfalls": [
+      "Imaginer un poste de recherche en physique de l'atmosphère : les offres lues portent sur des inventaires, des études d'impact et des campagnes de mesures.",
+      "Confondre ingénieur et technicien de mesures : les profils, les diplômes et les missions ne sont pas les mêmes.",
+      "Ignorer que certains postes sont en CDD : l'offre de l'association lue est un contrat de douze mois."
+    ],
+    "notForYou": [
+      "Vous voulez publier ou faire de la recherche fondamentale sur l'atmosphère.",
+      "Vous refusez les campagnes de terrain et les déplacements."
+    ],
+    "thisWeek": "Ouvrez le site d'une association de surveillance de la qualité de l'air proche de chez vous et lisez son dernier rapport d'étude : repérez la méthode de mesure ou de modélisation et le public auquel il s'adresse.",
+    "jobAd": {
+      "title": "Ingénieur(e) qualité de l'air et émissions",
+      "employer": "Association agréée de surveillance de la qualité de l'air ou bureau d'études en environnement",
+      "context": "Une structure de surveillance ou d'ingénierie renforce son équipe air-climat-énergie pour exploiter ses données d'émissions et ses outils de modélisation, ou pour réaliser des études d'impact sur la qualité de l'air de projets d'infrastructures.",
+      "missions": [
+        "Exploiter et valoriser les résultats d'un inventaire des émissions de polluants et de gaz à effet de serre pour les collectivités et les partenaires.",
+        "Produire des indicateurs et des supports de restitution, et présenter les résultats aux collectivités.",
+        "Améliorer les méthodes de calcul, par exemple pour la prise en compte des émissions indirectes.",
+        "Préparer et réaliser des campagnes de mesures de la qualité de l'air et caractériser l'état initial d'un projet.",
+        "Modéliser la dispersion atmosphérique, évaluer les impacts et comparer des variantes de projet.",
+        "Garantir la qualité technique et méthodologique des études et devenir référent de l'entreprise sur la thématique."
+      ],
+      "profile": [
+        "Formation scientifique de niveau master en sciences de l'atmosphère, en environnement ou équivalent.",
+        "Deux ans d'expérience demandés par le bureau d'études ; tous niveaux d'expérience acceptés par l'association.",
+        "Bonne pratique de Python, de PostgreSQL et d'un outil de visualisation de données de type Power BI pour l'inventaire.",
+        "Pratique d'un logiciel de modélisation de la dispersion pour le bureau d'études, ou d'un outil équivalent.",
+        "Esprit d'initiative, capacités d'analyse et de synthèse, aisance à l'écrit et à l'oral.",
+        "Permis de conduire et déplacements sur le terrain : l'offre de Nice prévoit des déplacements sur tout le territoire, celle du technicien d'Antea Group exige le permis B."
+      ],
+      "conditions": [
+        "CDD de douze mois en association à Nantes, CDI en bureau d'études à Nice, avec télétravail ponctuel pour l'offre de l'association.",
+        "Salaire annoncé de 35 000 à 38 000 € brut annuels pour le CDD (offre Ingénieur d'études air et climat F/H, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 32 000 à 36 000 € brut annuels, pour deux ans d'expérience minimum (offre INGÉNIEUR ACOUSTIQUE / QUALITÉ DE L’AIR / CLIMAT URBAIN F/H, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The air quality engineer measures, inventories and models pollutants in ambient air or industrial releases, then writes the studies used by local authorities, project owners and manufacturers. Of the two engineer ads read, one, in a monitoring association (twelve-month contract), asks for a five-year science degree and accepts all experience levels; the other, in an engineering consultancy, covers air, acoustics and urban climate, shows two years minimum and describes a first experience in one of these themes.",
+    "week": [
+      "Prepare and run air quality measurement campaigns with mobile equipment: baseline, roadside or industrial proximity.",
+      "Feed and exploit an inventory of air pollutant and greenhouse gas emissions, and draw indicators for local authorities from it.",
+      "Model the atmospheric dispersion of a road or development project and compare variants.",
+      "Lead or supervise sampling of an industrial site's air releases, send the samples to a laboratory and exploit the results.",
+      "Write the study report and present the results to a local authority or a client."
+    ],
+    "skills": [
+      {
+        "text": "Programming and data analysis (Python)",
+        "phd": true
+      },
+      {
+        "text": "Report writing and presenting to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of pollutant and greenhouse gas emissions, air quality and climate",
+        "phd": true
+      },
+      {
+        "text": "Databases (PostgreSQL) and visualisation (Power BI)",
+        "phd": false
+      },
+      {
+        "text": "Atmospheric dispersion modelling with a professional tool such as ARIA Impact or equivalent",
+        "phd": false
+      },
+      {
+        "text": "Preparing and running field measurement campaigns",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of how local authorities work",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Accredited air quality monitoring association: the ad read, a twelve-month fixed-term contract, is open to all experience levels and asks for a science degree at master's level in atmospheric science or environment.",
+      "Environmental engineering consultancy: the Nice ad shows two years minimum, describes a first experience in one of the three themes (air, acoustics or urban climate) and states that mastering all three is not required: the others are learned on the job.",
+      "The field side: Antea Group's air measurement technician post runs from the vocational baccalaureate to a bachelor's degree, with a first experience preferred in the text (the ad header nevertheless shows four years minimum); it is a neighbouring trade, not an engineer post."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec job sheet \"Environmental studies engineer\", a neighbouring job: across job ads, 80% offer between €30k and €48k gross per year, with an average of €39k (sheet consulted December 2026).",
+          "source": 0
+        },
+        {
+          "text": "Apec family \"energy and environmental engineering jobs\": median €45k gross per year among private-sector managers in post; 80% earn between €33k and €62k (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "No Apec sheet consulted covers the air quality engineer itself: these figures concern neighbouring jobs. The family groups managers in post, all ages together, and the sheet salaries offered in ads; neither is a starting salary after a PhD."
+    },
+    "employers": [
+      "Accredited air quality monitoring associations, such as Air Pays de la Loire (an association of about thirty staff), which relies on fixed and mobile measurements, modelling and an emissions inventory.",
+      "Environmental and engineering consultancies, such as SEGIC Ingénierie, which handle air quality, acoustics and urban climate for infrastructure projects.",
+      "Environmental consulting groups whose air measurement activity (occupational exposure, atmospheric releases, ambient air) serves manufacturers, local authorities and institutions, such as Antea Group in the technician ad read."
+    ],
+    "edge": [
+      "Being able to program in Python and handle a database: the association's ad asks for it explicitly, with Power BI-type visualisation.",
+      "Mastering a dispersion modelling tool: the consultancy uses a specific one (ARIA Impact) but accepts an equivalent professional software; practice of GIS tools is cited as an asset.",
+      "A science degree in atmospheric science or environment, which the thesis extends."
+    ],
+    "pitfalls": [
+      "Imagining a research post in atmospheric physics: the ads read cover inventories, impact studies and measurement campaigns.",
+      "Mixing up engineer and measurement technician: the profiles, degrees and tasks are not the same.",
+      "Overlooking that some posts are fixed-term: the association ad read is a twelve-month contract."
+    ],
+    "notForYou": [
+      "You want to publish or do fundamental research on the atmosphere.",
+      "You refuse field campaigns and travel."
+    ],
+    "thisWeek": "Open the website of an air quality monitoring association near you and read its latest study report: spot the measurement or modelling method and the audience it addresses.",
+    "jobAd": {
+      "title": "Air Quality and Emissions Engineer",
+      "employer": "Accredited air quality monitoring association or environmental engineering consultancy",
+      "context": "A monitoring or engineering structure strengthens its air-climate-energy team to exploit its emissions data and modelling tools, or to carry out air quality impact studies for infrastructure projects.",
+      "missions": [
+        "Exploit and promote the results of an inventory of pollutant and greenhouse gas emissions for local authorities and partners.",
+        "Produce indicators and presentation material, and present the results to local authorities.",
+        "Improve calculation methods, for example to account for indirect emissions.",
+        "Prepare and run air quality measurement campaigns and characterise a project's baseline.",
+        "Model atmospheric dispersion, assess impacts and compare project variants.",
+        "Ensure the technical and methodological quality of studies and become the company's lead on the theme."
+      ],
+      "profile": [
+        "Science degree at master's level in atmospheric science, environment or equivalent.",
+        "Two years of experience asked by the consultancy; all experience levels accepted by the association.",
+        "Good practice of Python, PostgreSQL and a Power BI-type data visualisation tool for the inventory.",
+        "Practice of a dispersion modelling software for the consultancy, or an equivalent tool.",
+        "Initiative, analytical and synthesis skills, ease in writing and speaking.",
+        "Driving licence and field travel: the Nice ad plans travel across the whole territory, the Antea Group technician ad requires a B licence."
+      ],
+      "conditions": [
+        "Twelve-month fixed-term contract in an association in Nantes, permanent contract in a consultancy in Nice, with occasional remote work for the association ad.",
+        "Salary advertised at €35,000 to €38,000 gross per year for the fixed-term contract (Ingénieur d'études air et climat F/H ad, Apec, consulted December 2026).",
+        "Salary advertised at €32,000 to €36,000 gross per year, for two years of experience minimum (INGÉNIEUR ACOUSTIQUE / QUALITÉ DE L’AIR / CLIMAT URBAIN F/H ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

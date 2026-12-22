@@ -1,0 +1,252 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "csr-esg-manager",
+  "slug": "responsable-rse",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable RSE",
+    "Responsable développement durable",
+    "Responsable QSE-RSE",
+    "Responsable HSE-RSE",
+    "Chargé de mission RSE",
+    "CSR manager"
+  ],
+  "search": "responsable RSE",
+  "research": false,
+  "related": [
+    "decarbonization-climate-transition-manager",
+    "industrial-risk-hse-manager",
+    "quality-systems-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Apec, fiche métier Responsable RSE (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/ressources-humaines/responsable-rse.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable RSE H/F, Delabie, Welcome to the Jungle (offre ouverte, « il y a environ un mois » au moment de la lecture, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/en/companies/delabie-fr/jobs/responsable-rse-h-f_friville-escarbotin",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable RSE, cabinet Donati pour un groupe de communication, Apec (publiée le 9 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179960391W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable HSE-RSE (H/F), Michael Page pour une entreprise agroalimentaire, Michael Page (mise à jour le 2 décembre 2026, date de publication non affichée)",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-hse-rse-hf/ref/jn-032026-6984866",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable RSE définit la politique de responsabilité sociétale d'une entreprise, suit ses indicateurs environnementaux, sociaux et de gouvernance et produit le reporting. Selon l'offre, il est rattaché au directeur qualité d'un site industriel, à la direction administrative et financière d'un groupe de communication, ou cumule la fonction avec la santé-sécurité et l'environnement. Les deux offres qui affichent une durée d'expérience demandent plus de trois ans et cinq ans minimum ; le doctorat n'est cité dans aucune.",
+    "week": [
+      "Suivre la feuille de route RSE et les plans d'action avec les directions concernées.",
+      "Collecter et consolider les données de performance RSE, puis remplir un questionnaire d'évaluation extra-financière comme EcoVadis.",
+      "Mettre à jour le bilan carbone avec un prestataire et suivre les actions de réduction.",
+      "Préparer un audit interne ou externe et suivre les plans d'action qui en découlent.",
+      "Animer une séance de sensibilisation et surveiller les évolutions de la réglementation et des référentiels."
+    ],
+    "skills": [
+      {
+        "text": "Collecte et fiabilisation de données issues de plusieurs services",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de politiques, synthèse",
+        "phd": true
+      },
+      {
+        "text": "Animation de projets transverses sans autorité hiérarchique",
+        "phd": false
+      },
+      {
+        "text": "Référentiels RSE : norme ISO de responsabilité sociétale, GRI, VSME, CSRD et ESRS",
+        "phd": false
+      },
+      {
+        "text": "Bilan carbone sur les trois périmètres d'émissions et méthodes de l'ADEME",
+        "phd": false
+      },
+      {
+        "text": "Systèmes de management certifiables et techniques d'audit",
+        "phd": false
+      },
+      {
+        "text": "Excel avancé et anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le poste de responsable RSE de l'offre industrielle lue demande un bac plus cinq en RSE, développement durable, qualité ou QHSE, plus de trois ans d'expérience, idéalement en milieu industriel.",
+      "Passer par un poste combiné : l'offre de responsable HSE-RSE d'une entreprise agroalimentaire associe la politique sécurité et environnement à l'animation de la RSE du groupe.",
+      "La fiche Apec cite des masters en développement durable, environnement, QHSE, finance durable, droit ou ressources humaines, ainsi que des diplômes d'ingénieur, d'école de commerce ou d'IEP, et indique qu'une expérience de cinq ans minimum est fréquemment requise."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers en hygiène-sécurité-environnement (HSE) », qui inclut le directeur développement durable : médiane de 54 k€ brut annuel chez les cadres ; 80 % gagnent entre 39 et 79 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "La fiche Apec du responsable RSE indique « pas de données disponibles » pour la rémunération : la famille HSE est la plus proche dans l'étude Apec. Elle regroupe des cadres déjà en poste, tous âges confondus, et ne donne pas un salaire d'embauche. Les fourchettes des offres lues figurent dans la fiche de poste type."
+    },
+    "employers": [
+      "Industriels, où le responsable RSE tient aussi les systèmes de management environnement et santé-sécurité, comme l'offre d'un fabricant d'équipements sanitaires en Baie de Somme (poste rattaché au directeur qualité) ; la fiche Apec situe le métier surtout dans les PMI-PME.",
+      "Entreprises agroalimentaires, qui recrutent des profils HSE-RSE par l'intermédiaire de cabinets de recrutement comme Michael Page.",
+      "Groupes de communication, qui rattachent la RSE à la direction administrative et financière, comme dans l'offre du cabinet Donati pour un client de Charente-Maritime.",
+      "Cabinets de conseil et d'audit en stratégie RSE et ESG, que la fiche Apec cite parmi les employeurs du métier (aucune offre de ce type n'a été lue)."
+    ],
+    "edge": [
+      "Une pratique des référentiels cités par les offres : norme ISO de responsabilité sociétale, EcoVadis, VSME, GRI, CSRD et ESRS.",
+      "Savoir produire un bilan carbone ou piloter un prestataire qui le réalise, ce que demandent deux des trois offres lues.",
+      "Un premier poste en qualité, sécurité ou environnement : les offres industrielles associent la RSE à ces fonctions."
+    ],
+    "pitfalls": [
+      "Croire que la RSE est une fonction de communication : les offres lues parlent de collecte de données, d'audits, de systèmes de management et de conformité réglementaire.",
+      "Viser un poste de direction RSE trop tôt : la fiche Apec indique que cinq ans d'expérience sont fréquemment requis."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur un seul sujet scientifique plutôt que d'en tenir une dizaine à la fois.",
+      "Vous n'aimez pas les audits, les tableaux de bord et les échanges avec des services qui n'ont pas l'habitude de la RSE."
+    ],
+    "thisWeek": "Lisez la fiche Apec du responsable RSE, puis ouvrez deux offres sur l'Apec et soulignez les référentiels cités (VSME, CSRD, EcoVadis, norme ISO de responsabilité sociétale) pour apprendre ceux que vous ne connaissez pas.",
+    "jobAd": {
+      "title": "Responsable RSE (entreprise industrielle)",
+      "employer": "PME ou ETI industrielle",
+      "context": "Une entreprise industrielle veut structurer sa démarche RSE, tenir ses certifications et produire le reporting demandé par ses clients et ses parties prenantes.",
+      "missions": [
+        "Définir et piloter la feuille de route RSE et mettre à jour les politiques.",
+        "Piloter les systèmes de management environnement et santé-sécurité, préparer les audits internes et externes et suivre les plans d'action.",
+        "Collecter et analyser les données ESG, produire le rapport RSE annuel et mener l'évaluation EcoVadis et le rapport d'avancement du Pacte mondial.",
+        "Actualiser le bilan carbone sur les trois périmètres d'émissions et suivre les actions de réduction.",
+        "Suivre la réglementation et les normes, gérer les risques et opportunités ESG.",
+        "Animer la sensibilisation des équipes, les achats responsables et la qualité de vie au travail.",
+        "Dans un poste combiné, piloter aussi la sécurité et l'environnement et dialoguer avec l'administration."
+      ],
+      "profile": [
+        "Un diplôme bac plus cinq en RSE, développement durable, QHSE ou management de la qualité.",
+        "Plus de trois ans d'expérience dans l'offre industrielle lue, et cinq ans minimum affichés dans l'offre du cabinet Donati ; l'offre agroalimentaire n'indique pas de durée ; une expérience en milieu industriel est préférée.",
+        "Connaissance des référentiels : norme ISO de responsabilité sociétale, GRI, VSME, CSRD, ESRS, EcoVadis, Pacte mondial, méthodes de bilan carbone de l'ADEME.",
+        "Excel avancé et anglais professionnel.",
+        "Autonomie, rigueur, esprit de synthèse et capacité à fédérer les services autour de projets transverses."
+      ],
+      "conditions": [
+        "CDI dans les trois offres lues, sur un site de fabricant en Baie de Somme (télétravail occasionnel), à Périgny en Charente-Maritime et à Chalon-sur-Saône.",
+        "Rémunération de 40 à 50 k€ brut annuel pour plus de trois ans d'expérience dans l'industrie (offre Responsable RSE H/F, Welcome to the Jungle, consultée en décembre 2026).",
+        "Rémunération de 42 à 45 k€ brut annuel pour un poste combiné HSE-RSE dans l'agroalimentaire, avec une équipe à manager (offre Responsable HSE-RSE (H/F), Michael Page, consultée en décembre 2026).",
+        "Rémunération à partir de 35 000 € brut annuel, négociable, pour un poste d'un groupe de communication, cinq ans minimum affichés (offre Responsable RSE, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The CSR manager defines a company's corporate social responsibility policy, tracks its environmental, social and governance indicators and produces the reporting. Depending on the ad, the post reports to the quality director of an industrial site, to the administrative and finance department of a communication group, or combines the function with health, safety and environment. The two ads that show a length of experience ask for more than three years and five years minimum; none mentions the doctorate.",
+    "week": [
+      "Follow the CSR roadmap and action plans with the departments concerned.",
+      "Collect and consolidate CSR performance data, then fill in an extra-financial rating questionnaire such as EcoVadis.",
+      "Update the carbon footprint with a provider and follow the reduction actions.",
+      "Prepare an internal or external audit and follow the resulting action plans.",
+      "Run an awareness session and watch changes in regulations and frameworks."
+    ],
+    "skills": [
+      {
+        "text": "Collecting and validating data from several departments",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and policies, synthesis",
+        "phd": true
+      },
+      {
+        "text": "Leading cross-functional projects without hierarchical authority",
+        "phd": false
+      },
+      {
+        "text": "CSR frameworks: the ISO social responsibility standard, GRI, VSME, CSRD and ESRS",
+        "phd": false
+      },
+      {
+        "text": "Carbon footprint across the three emission scopes and ADEME methods",
+        "phd": false
+      },
+      {
+        "text": "Certifiable management systems and audit techniques",
+        "phd": false
+      },
+      {
+        "text": "Advanced Excel and professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The CSR manager post in the industrial ad read asks for a master's level in CSR, sustainable development, quality or QHSE, more than three years of experience, ideally in an industrial setting.",
+      "Go through a combined post: the HSE and CSR manager ad from an agri-food company combines safety and environment policy with running the group's CSR.",
+      "The Apec sheet cites master's degrees in sustainable development, environment, QHSE, sustainable finance, law or human resources, as well as engineering, business school or political science institute degrees, and states that a minimum of five years of experience is frequently required."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"health, safety and environment (HSE) jobs\", which includes the sustainability director: median €54k gross per year among managers; 80% earn between €39k and €79k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec sheet for the CSR manager states \"no data available\" for pay: the HSE family is the closest one in the Apec study. It groups managers already in post, all ages together, and does not give a starting salary. The ranges of the ads read are in the typical job ad."
+    },
+    "employers": [
+      "Manufacturers, where the CSR manager also runs the environment and health and safety management systems, like the ad of a sanitary equipment maker in the Baie de Somme (post reporting to the quality director); the Apec sheet places the job mostly in small and medium industrial companies.",
+      "Agri-food companies, which recruit HSE and CSR profiles through recruitment firms such as Michael Page.",
+      "Communication groups, which place CSR under the administrative and finance department, as in the Donati firm's ad for a client in Charente-Maritime.",
+      "Consulting and audit firms in CSR and ESG strategy, which the Apec sheet lists among the employers of the job (no ad of this type was read)."
+    ],
+    "edge": [
+      "Practice with the frameworks cited in the ads: the ISO social responsibility standard, EcoVadis, VSME, GRI, CSRD and ESRS.",
+      "Knowing how to produce a carbon footprint or manage a provider who does it, which two of the three ads read ask for.",
+      "A first post in quality, safety or environment: the industrial ads combine CSR with these functions."
+    ],
+    "pitfalls": [
+      "Believing CSR is a communication function: the ads read speak of data collection, audits, management systems and regulatory compliance.",
+      "Aiming for a CSR director post too early: the Apec sheet states that five years of experience are frequently required."
+    ],
+    "notForYou": [
+      "You want to stay on a single scientific subject rather than juggle ten at once.",
+      "You dislike audits, dashboards and exchanges with departments that are not used to CSR."
+    ],
+    "thisWeek": "Read the Apec sheet for the CSR manager, then open two ads on Apec and underline the frameworks they cite (VSME, CSRD, EcoVadis, the ISO social responsibility standard) to learn the ones you do not know.",
+    "jobAd": {
+      "title": "CSR Manager (industrial company)",
+      "employer": "Industrial SME or mid-sized company",
+      "context": "An industrial company wants to structure its CSR approach, keep its certifications and produce the reporting required by its customers and stakeholders.",
+      "missions": [
+        "Define and run the CSR roadmap and update the policies.",
+        "Run the environment and health-and-safety management systems, prepare internal and external audits and follow the action plans.",
+        "Collect and analyse ESG data, produce the annual CSR report and lead the EcoVadis assessment and the Global Compact progress report.",
+        "Update the carbon footprint across the three emission scopes and follow the reduction actions.",
+        "Follow regulations and standards, manage ESG risks and opportunities.",
+        "Run awareness for teams, responsible purchasing and quality of working life.",
+        "In a combined post, also run safety and environment and deal with the authorities."
+      ],
+      "profile": [
+        "A master's-level degree in CSR, sustainable development, QHSE or quality management.",
+        "More than three years of experience in the industrial ad read, and five years minimum shown in the Donati firm's ad; the agri-food ad gives no length; experience in an industrial setting is preferred.",
+        "Knowledge of the frameworks: ISO social responsibility standard, GRI, VSME, CSRD, ESRS, EcoVadis, Global Compact, ADEME carbon footprint methods.",
+        "Advanced Excel and professional English.",
+        "Autonomy, rigour, synthesis and the ability to rally departments around cross-functional projects."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads read, at a manufacturing site in the Baie de Somme (occasional remote work), in Périgny in Charente-Maritime and in Chalon-sur-Saône.",
+        "Pay of €40k to €50k gross per year for more than three years of experience in industry (Responsable RSE H/F ad, Welcome to the Jungle, consulted December 2026).",
+        "Pay of €42k to €45k gross per year for a combined HSE and CSR post in agri-food, with a team to manage (Responsable HSE-RSE (H/F) ad, Michael Page, consulted December 2026).",
+        "Pay from €35,000 gross per year, negotiable, for a communication group post, five years minimum shown (Responsable RSE ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

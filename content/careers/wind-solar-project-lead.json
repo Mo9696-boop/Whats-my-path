@@ -1,0 +1,258 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "wind-solar-project-lead",
+  "slug": "chef-de-projet-eolien-photovoltaique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chef de projet éolien",
+    "Chef de projet développement photovoltaïque",
+    "Chef de projets énergies renouvelables",
+    "Chargé de développement éolien",
+    "Wind project manager",
+    "Renewable energy project developer"
+  ],
+  "search": "chef de projet éolien photovoltaïque développement",
+  "research": false,
+  "related": [
+    "electrical-grid-engineer",
+    "environment-climate-consultant",
+    "hydrogen-fuel-cell-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "L'Étudiant, fiche métier Chef de projet en éolien (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.letudiant.fr/metiers/secteur/environnement/chef-de-projet-en-eolien.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef(fe) de projets - Développement PV, Welcome to the Jungle (développeur et producteur photovoltaïque, CDI, Paris, offre clôturée, publiée « il y a trois mois » selon la page, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/electricitedazur-fr/jobs/chef-fe-de-projets-developpement-pv_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef.fe de projets Prospection EnR, Welcome to the Jungle (développeur éolien et solaire, CDI, Rueil-Malmaison, offre clôturée, publiée « il y a six mois » selon la page, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/en/companies/eurowindenergy/jobs/chef-fe-de-projet-origination-experimente-e-eolien-terrestre-photovoltaique_rueil-malmaison",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chef.Fe de Projets Éoliens, Jobs that makesense (cabinet de recrutement pour un client non nommé, CDI, phase de construction, dates affichées contradictoires en décembre 2026 et janvier 2027)",
+      "url": "https://jobs.makesense.org/fr/jobs/aequis-group-cheffe-de-projets-eoliens-project-manager-hf-GoMxpXRap0ftxcV9UGdE",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chef de projet éolien ou photovoltaïque conduit un parc de la sécurisation du site jusqu'à l'autorisation, parfois jusqu'à la construction : accords avec propriétaires et élus, études d'impact par des bureaux d'études, dépôt et suivi du permis. Selon l'entreprise, le foncier relève d'une équipe de prospection distincte. C'est un métier de négociation et de coordination, pas de calcul. Les trois offres de développement lues demandent au moins trois à cinq ans d'expérience dans les énergies renouvelables : le poste s'atteint rarement directement en sortie de thèse.",
+    "week": [
+      "Échanger avec des propriétaires fonciers, des agriculteurs et des élus pour sécuriser l'accès à un site.",
+      "Coordonner les bureaux d'études qui réalisent les études de faisabilité et les études environnementales.",
+      "Préparer, déposer et suivre le dossier de demande d'autorisation jusqu'à l'instruction par les services de l'État.",
+      "Préparer une enquête publique ou une réunion de concertation locale.",
+      "Faire le point en interne sur l'avancement, les coûts et les risques de chaque projet du portefeuille.",
+      "Transmettre un projet autorisé à l'équipe de pré-construction ou de construction."
+    ],
+    "skills": [
+      {
+        "text": "Conduite de plusieurs projets à des stades différents, en autonomie",
+        "phd": true
+      },
+      {
+        "text": "Lecture et coordination d'études environnementales (projets soumis à évaluation environnementale)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction et expression orale devant des interlocuteurs variés",
+        "phd": true
+      },
+      {
+        "text": "Sécurisation foncière et négociation avec propriétaires, exploitants agricoles et collectivités",
+        "phd": false
+      },
+      {
+        "text": "Procédures d'urbanisme et d'autorisation des installations renouvelables",
+        "phd": false
+      },
+      {
+        "text": "Pilotage de budget, de planning et de risques de projet",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, allemand ou espagnol selon les groupes",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les trois offres lues demandent de trois à plus de cinq ans d'expérience : le plus réaliste est de passer d'abord par un poste d'études, de bureau d'études ou de développement d'énergies renouvelables, puis de monter chef de projet.",
+      "L'Étudiant indique que l'accès se fait à un niveau bac plus cinq : ingénieur généraliste ou spécialisé en énergie ou en environnement, ou master en énergie, gestion de l'environnement ou mécanique-génie énergétique, parfois complété par un mastère spécialisé en énergies renouvelables.",
+      "Un parcours en bureau d'études environnement ou en consultance énergie-climat donne la connaissance des études d'impact que les offres demandent."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie énergétique et environnementale » (elle inclut ingénieur énergies renouvelables) : médiane de 45 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "L'Étudiant, fiche « chef de projet en éolien » : salaire moyen annuel de 41 600 € brut, calculé à partir des salaires publiés dans les offres de l'Apec (page sans année affichée).",
+          "source": 1
+        }
+      ],
+      "note": "Cette famille regroupe plusieurs métiers de cadres déjà en poste, tous âges confondus : ce ne sont pas des salaires d'embauche. La seule offre lue qui affiche un salaire est celle d'un poste de construction, indiquée dans la fiche de poste type."
+    },
+    "employers": [
+      "Développeurs et producteurs d'énergies renouvelables de taille variable : les offres lues viennent d'une jeune entreprise photovoltaïque parisienne et d'un développeur éolien et solaire d'origine danoise installé à Rueil-Malmaison.",
+      "Cabinets de recrutement qui publient des postes de chef de projet éolien en phase de construction pour un client non nommé.",
+      "Selon L'Étudiant : EDF Renouvelables, Engie Green, TotalEnergies Renouvelables et les producteurs d'électricité indépendants."
+    ],
+    "edge": [
+      "Avoir déjà suivi un projet jusqu'à l'autorisation, ou une expérience d'études d'impact environnemental.",
+      "Savoir parler à un agriculteur ou à un maire : les offres insistent sur le contact et le sens commercial.",
+      "Une connaissance du monde agricole est citée comme un plus pour le photovoltaïque au sol."
+    ],
+    "pitfalls": [
+      "Croire que le poste est technique : l'essentiel est du foncier, de l'autorisation et de la concertation.",
+      "Ne pas distinguer développement (jusqu'au permis) et construction : les offres lues séparent les deux phases et demandent des profils différents.",
+      "Viser une grande entreprise sans expérience : les offres lues demandent plusieurs années d'expérience."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas aller à la rencontre de propriétaires, d'élus ou d'habitants opposés au projet.",
+      "Vous préférez la modélisation à la négociation.",
+      "Vous n'acceptez pas de déplacements réguliers : l'une des offres demande un permis de conduire et une mobilité nationale."
+    ],
+    "thisWeek": "Lisez l'offre « Chef(fe) de projets - Développement PV » sur Welcome to the Jungle et notez les étapes du projet qu'elle couvre, de la sécurisation foncière au permis : repérez celles que vous savez déjà expliquer.",
+    "jobAd": {
+      "title": "Chef(fe) de projet éolien ou photovoltaïque (développement)",
+      "employer": "Développeur de projets d'énergies renouvelables",
+      "context": "Un développeur de projets éoliens ou solaires cherche une personne pour conduire plusieurs projets de la prospection à l'autorisation, en lien avec les propriétaires, les élus et les bureaux d'études.",
+      "missions": [
+        "Prospecter les collectivités et les propriétaires pour obtenir des accords et sécuriser l'accès aux terrains.",
+        "Identifier tôt les contraintes techniques, les servitudes et les enjeux environnementaux d'un site.",
+        "Coordonner les bureaux d'études et les études de faisabilité et d'impact.",
+        "Préparer et déposer les demandes d'autorisation, puis suivre leur instruction et préparer l'enquête publique.",
+        "Représenter le projet auprès des acteurs locaux.",
+        "Rendre compte de l'avancement, des coûts et des risques, puis transmettre le projet à l'équipe de construction."
+      ],
+      "profile": [
+        "Formation technique de niveau bac plus cinq, souvent d'ingénieur ; l'offre de construction précise « bac plus cinq technique ».",
+        "Au moins trois ans d'expérience en gestion de projets d'énergies renouvelables pour le poste de développement photovoltaïque ; au moins cinq ans en prospection et sécurisation de projets pour le poste de prospection.",
+        "Bonne connaissance des projets soumis à évaluation environnementale.",
+        "Capacité à mener plusieurs projets à des stades différents, avec un fort sens du contact.",
+        "Qualités de rédaction et d'expression orale ; anglais courant pour les postes à portée internationale."
+      ],
+      "conditions": [
+        "CDI en Île-de-France pour les postes de développement lus ; le salaire n'est pas affiché dans ces offres.",
+        "Pour un poste voisin de chef de projets éoliens en phase de construction, partiellement en télétravail et avec déplacements, le salaire annoncé va de 45 000 à 65 000 € brut par an pour trois à dix ans d'expérience (offre Chef.Fe de Projets Éoliens, Jobs that makesense, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The wind or solar project lead takes a farm from site securing to its permit, sometimes to construction: agreements with landowners and local officials, impact studies by consultancies, filing and following the permit. Depending on the company, land is handled by a separate prospecting team. It is a job of negotiation and coordination, not calculation. The three development ads read ask for at least three to five years of renewable energy experience: the post is rarely reached directly after a doctorate.",
+    "week": [
+      "Talk with landowners, farmers and local officials to secure access to a site.",
+      "Coordinate the consultancies that carry out feasibility and environmental studies.",
+      "Prepare, file and follow the permit application until its review by the State services.",
+      "Prepare a public inquiry or a local consultation meeting.",
+      "Review internally the progress, costs and risks of each project in the portfolio.",
+      "Hand an authorised project over to the pre-construction or construction team."
+    ],
+    "skills": [
+      {
+        "text": "Running several projects at different stages, autonomously",
+        "phd": true
+      },
+      {
+        "text": "Reading and coordinating environmental studies (projects subject to environmental assessment)",
+        "phd": true
+      },
+      {
+        "text": "Writing and speaking to a variety of audiences",
+        "phd": true
+      },
+      {
+        "text": "Securing land and negotiating with landowners, farmers and local authorities",
+        "phd": false
+      },
+      {
+        "text": "Planning and permitting procedures for renewable installations",
+        "phd": false
+      },
+      {
+        "text": "Managing project budget, schedule and risks",
+        "phd": false
+      },
+      {
+        "text": "Fluent English, German or Spanish depending on the group",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The three ads read ask for three to over five years of experience: the most realistic path is to go first through a studies, consultancy or renewable development post, then move up to project lead.",
+      "L'Étudiant indicates that entry is at five-year degree level: a generalist engineering degree or one specialised in energy or environment, or a master's in energy, environmental management or mechanics and energy engineering, sometimes completed by a specialised master's in renewable energy.",
+      "A background in an environmental consultancy or energy-climate consulting gives the knowledge of impact studies that the ads ask for."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"energy and environmental engineering\" (it includes renewable energy engineer): median €45k gross per year among private-sector managers; 80% earn between €33k and €62k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "L'Étudiant sheet \"wind project manager\": average annual salary of €41,600 gross, calculated from the salaries published in Apec job ads (no year shown on the page).",
+          "source": 1
+        }
+      ],
+      "note": "This family groups several manager jobs already in post, all ages together: these are not starting salaries. The only ad read that shows a salary is for a construction post, given in the typical job ad."
+    },
+    "employers": [
+      "Renewable energy developers and producers of varying size: the ads read come from a young Paris photovoltaic company and a Danish-origin wind and solar developer based in Rueil-Malmaison.",
+      "Recruitment firms that publish wind project lead posts for the construction phase for an unnamed client.",
+      "According to L'Étudiant: EDF Renouvelables, Engie Green, TotalEnergies Renouvelables and independent electricity producers."
+    ],
+    "edge": [
+      "Having already followed a project to its permit, or experience of environmental impact studies.",
+      "Knowing how to talk to a farmer or a mayor: the ads stress contact and commercial sense.",
+      "Knowledge of farming is cited as a plus for ground-mounted photovoltaic."
+    ],
+    "pitfalls": [
+      "Believing the job is technical: most of it is land, permitting and consultation.",
+      "Not telling development (up to the permit) from construction: the ads read separate the two phases and ask for different profiles.",
+      "Aiming at a large company without experience: the ads read ask for several years of experience."
+    ],
+    "notForYou": [
+      "You do not want to meet landowners, local officials or residents opposed to the project.",
+      "You prefer modelling to negotiating.",
+      "You do not accept regular travel: one of the ads asks for a driving licence and national mobility."
+    ],
+    "thisWeek": "Read the \"Chef(fe) de projets - Développement PV\" ad on Welcome to the Jungle and note the project stages it covers, from land securing to the permit: spot the ones you can already explain.",
+    "jobAd": {
+      "title": "Wind or solar project lead (development)",
+      "employer": "Renewable energy project developer",
+      "context": "A wind or solar project developer looks for someone to run several projects from prospecting to permit, working with landowners, local officials and consultancies.",
+      "missions": [
+        "Prospect local authorities and landowners to obtain agreements and secure access to land.",
+        "Identify early the technical constraints, easements and environmental issues of a site.",
+        "Coordinate consultancies and feasibility and impact studies.",
+        "Prepare and file permit applications, then follow their review and prepare the public inquiry.",
+        "Represent the project to local stakeholders.",
+        "Report on progress, costs and risks, then hand the project over to the construction team."
+      ],
+      "profile": [
+        "Technical training at five-year degree level, often an engineering degree; the construction ad specifies \"technical five-year degree\".",
+        "At least three years of renewable energy project management experience for the photovoltaic development post; at least five years of prospecting and securing projects for the prospecting post.",
+        "Good knowledge of projects subject to environmental assessment.",
+        "Ability to run several projects at different stages, with a strong sense of contact.",
+        "Writing and speaking skills; fluent English for posts with an international scope."
+      ],
+      "conditions": [
+        "Permanent contract in the Paris region for the development posts read; the salary is not shown in these ads.",
+        "For a neighbouring wind project lead post in the construction phase, partly remote with travel, the salary advertised is €45,000 to €65,000 gross per year for three to ten years of experience (Chef.Fe de Projets Éoliens ad, Jobs that makesense, consulted December 2026)."
+      ]
+    }
+  }
+}

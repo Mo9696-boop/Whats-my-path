@@ -1,0 +1,267 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "nuclear-safety-engineer",
+  "slug": "ingenieur-surete-nucleaire",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur sûreté nucléaire",
+    "Ingénieur sûreté",
+    "Ingénieur sûreté d'exploitation",
+    "Ingénieur sûreté nucléaire de conception",
+    "Ingénieur calculs sûreté criticité",
+    "Nuclear safety engineer"
+  ],
+  "search": "ingénieur sûreté nucléaire",
+  "research": false,
+  "related": [
+    "radiation-protection-specialist",
+    "nuclear-decommissioning-manager",
+    "industrial-risk-hse-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Apec, fiche métier Ingénieur sûreté nucléaire (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/services-techniques/ingenieur-surete-nucleaire.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre I&C Nuclear Safety Engineer, EDF Recrute (mise en ligne le 17 novembre 2026, statut d'ouverture non vérifiable)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-187340",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre AMOA - Ingénieur Sûreté Creys-Malville, EDF Recrute (filiale d'ingénierie de démantèlement, mise en ligne le 14 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-182487",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur junior Calculs Sûreté Criticité, Welcome to the Jungle (Orano, offre clôturée, publiée environ dix-neuf jours avant la capture, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/en/companies/orano/jobs/ingenieur-junior-calculs-surete-criticite-f-h_bagnols-sur-ca-ze",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur sûreté opérationnelle pérennité résilience, Welcome to the Jungle (Orano, La Hague, ouverte au moment de la consultation, publiée il y a six jours, ouverte aux ingénieurs juniors)",
+      "url": "https://www.welcometothejungle.com/en/companies/orano/jobs/ingenieur-surete-operationnelle-perenite-resilience-f-h_la-hague",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur sûreté nucléaire démontre qu'une installation nucléaire reste sûre, en exploitation comme en conception, et en rend compte à l'autorité de sûreté (ASNR). Le poste est réglementé et très cadré : les débutants sont acceptés en bureau d'études et, chez Orano à La Hague, avec une formation sur place ; en centrale, en démantèlement et en contrôle-commande, les offres lues demandent plusieurs années d'expérience.",
+    "week": [
+      "Évaluer l'état de sûreté d'une installation et en discuter avec le chef d'exploitation.",
+      "Analyser un écart ou un événement, caractériser sa gravité et rédiger la déclaration vers l'autorité de sûreté.",
+      "Mettre à jour le référentiel de sûreté d'une installation et suivre les actions issues du réexamen périodique.",
+      "Réaliser ou vérifier des calculs de criticité ou de radioprotection pour une étude de conception.",
+      "Préparer une inspection de l'autorité de sûreté et animer une sensibilisation sûreté auprès des équipes.",
+      "Relire les livrables de sûreté d'un système classé, comme la spécification des exigences ou le plan de vérification et de validation."
+    ],
+    "skills": [
+      {
+        "text": "Calcul de criticité et codes de neutronique (CRISTAL, SCALE, TRIPOLI cités dans l'offre Orano)",
+        "phd": false
+      },
+      {
+        "text": "Analyse de risques et démonstration de sûreté",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports techniques et de dossiers réglementaires",
+        "phd": true
+      },
+      {
+        "text": "Python ou VBA pour automatiser les études",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des normes et du référentiel de sûreté nucléaire (contrôle-commande, qualité nucléaire)",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, écrit et oral",
+        "phd": true
+      },
+      {
+        "text": "Rigueur et capacité à défendre un avis devant des équipes d'exploitation",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "En bureau d'études, l'Apec indique que le poste est accessible en début de carrière avec un bac plus cinq : master en ingénierie nucléaire ou en génie mécanique, ou école d'ingénieurs.",
+      "Chez Orano, l'offre de calculs de sûreté-criticité junior demande une formation d'ingénieur de niveau bac plus cinq spécialisée en physique nucléaire ou en neutronique, ou une formation universitaire équivalente, avec moins de cinq ans d'expérience.",
+      "Sur un site de gestion des combustibles, l'Apec indique qu'au moins cinq ans d'expérience sont appréciés ; l'offre d'ingénieur sûreté opérationnelle d'Orano à La Hague accepte pourtant un ingénieur junior, formé sur place à la maîtrise des risques nucléaires. En centrale, l'Apec cite dix-huit à vingt-quatre mois de formation EDF en alternance avant de tenir pleinement le poste.",
+      "Les postes de sûreté en démantèlement et en contrôle-commande affichent trois à quatorze ans, voire plus de dix ans d'expérience (offres EDF Recrute) : ils se visent après un premier poste en études ou en exploitation."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers en hygiène-sécurité-environnement (HSE) », qui regroupe l'ingénieur sûreté nucléaire : médiane de 54 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 39 et 79 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Fiche Apec « ingénieur sûreté nucléaire » : 80 % des offres publiées proposent entre 33 et 48 k€ brut annuel, moyenne de 40 k€ (année non affichée sur la page).",
+          "source": 1
+        }
+      ],
+      "note": "La première famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Les offres lues ici n'affichent pas de salaire."
+    },
+    "employers": [
+      "Exploitants nucléaires (EDF pour les centrales, Orano pour le cycle du combustible), qui recrutent des ingénieurs sûreté d'exploitation.",
+      "Filiales d'ingénierie de démantèlement et de gestion des déchets d'un grand exploitant, qui fournissent des ingénieurs sûreté à leurs clients sur site.",
+      "Maîtres d'œuvre de systèmes de turbines à vapeur nucléaires, dont une offre EDF Recrute d'ingénieur sûreté contrôle-commande à Nanterre.",
+      "Autres entreprises qui publient des offres d'ingénieur sûreté nucléaire sur l'Apec (NUVIA, à Aix-en-Provence)."
+    ],
+    "edge": [
+      "L'offre Orano de calculs junior accepte une formation universitaire équivalente à la formation d'ingénieur en physique nucléaire ou en neutronique : mettez en avant votre pratique des codes de calcul et de Python.",
+      "Une démonstration écrite solide : le métier consiste à convaincre un exploitant puis une autorité, par écrit.",
+      "Être prêt à passer une enquête administrative : Orano l'indique dans son offre de La Hague."
+    ],
+    "pitfalls": [
+      "Viser directement un poste de sûreté en démantèlement ou en contrôle-commande : les offres EDF Recrute lues demandent de trois à plus de dix ans d'expérience.",
+      "Sous-estimer la formation : en centrale, l'Apec cite dix-huit à vingt-quatre mois de formation EDF en alternance avant de tenir pleinement le poste.",
+      "Se fier à l'en-tête d'une offre : celle d'EDF en contrôle-commande annonce de cinq à dix ans d'expérience, mais son texte réclame un minimum de trois ans."
+    ],
+    "notForYou": [
+      "Vous cherchez un poste de recherche ouverte : le travail est encadré par un référentiel et un régulateur.",
+      "Vous ne souhaitez pas travailler sous habilitation ou enquête administrative."
+    ],
+    "thisWeek": "Ouvrez la fiche Apec « ingénieur sûreté nucléaire », relevez les cinq termes de la rubrique des compétences techniques que vous ne maîtrisez pas, puis cherchez chacun.",
+    "jobAd": {
+      "title": "Ingénieur(e) sûreté nucléaire",
+      "employer": "Exploitant nucléaire, filiale d'ingénierie ou industriel du cycle du combustible",
+      "context": "Une installation nucléaire ou un projet de conception a besoin d'une personne pour garantir le niveau de sûreté, préparer les dossiers destinés à l'autorité et appuyer les équipes d'exploitation ou d'études.",
+      "missions": [
+        "Évaluer l'état de sûreté de l'installation et conduire les confrontations avec le chef d'exploitation.",
+        "Mettre à jour le référentiel de sûreté et vérifier l'application des règles générales d'exploitation.",
+        "Analyser et caractériser les écarts, puis rédiger les déclarations d'événements vers l'autorité de sûreté.",
+        "Préparer les inspections de l'autorité et suivre les actions issues du réexamen périodique.",
+        "Réaliser ou vérifier des calculs de sûreté-criticité ou de radioprotection pour une étude de conception.",
+        "Préparer et relire les livrables de sûreté d'un système classé (plan de développement, spécification des exigences, plan de vérification et de validation)."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master de niveau bac plus cinq : physique nucléaire, neutronique, contrôle-commande ou équivalent.",
+        "Expérience demandée très variable : moins de cinq ans pour l'offre junior de calculs, ingénieur confirmé ou junior pour l'offre de La Hague, trois ans minimum pour l'offre de contrôle-commande, sept à quatorze ans pour l'offre de démantèlement.",
+        "Connaissance des codes de calcul de criticité (CRISTAL, SCALE, TRIPOLI) pour les postes de calcul, ou des normes de contrôle-commande nucléaire pour l'offre de contrôle-commande.",
+        "Anglais courant à l'écrit et à l'oral.",
+        "Disponibilité pour une enquête administrative et, selon le poste, un déplacement sur site."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres lues ; les offres n'affichent aucun salaire.",
+        "Postes sur site nucléaire (La Hague, Creys-Malville) ou en bureau (Nanterre, Bagnols-sur-Cèze).",
+        "Enquête administrative préalable à l'embauche signalée dans l'offre de La Hague."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The nuclear safety engineer shows that a nuclear facility remains safe, in operation and in design, and reports to the safety regulator (ASNR). The job is regulated and tightly framed: beginners are accepted in design offices and, at Orano in La Hague, with on-site training; at a power plant, in decommissioning and in instrumentation and control, the ads read ask for several years of experience.",
+    "week": [
+      "Assess the safety status of a facility and discuss it with the operations manager.",
+      "Analyse a deviation or an event, characterise its seriousness and write the declaration to the safety authority.",
+      "Update a facility's safety baseline and follow the actions arising from the periodic review.",
+      "Carry out or check criticality or radiation protection calculations for a design study.",
+      "Prepare an inspection by the safety authority and run a safety awareness session for the teams.",
+      "Review the safety deliverables of a classified system, such as the requirements specification or the verification and validation plan."
+    ],
+    "skills": [
+      {
+        "text": "Criticality calculation and neutronics codes (CRISTAL, SCALE, TRIPOLI named in the Orano ad)",
+        "phd": false
+      },
+      {
+        "text": "Risk analysis and safety demonstration",
+        "phd": false
+      },
+      {
+        "text": "Writing technical reports and regulatory files",
+        "phd": true
+      },
+      {
+        "text": "Python or VBA to automate studies",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of nuclear safety standards and baseline (instrumentation and control, nuclear quality)",
+        "phd": false
+      },
+      {
+        "text": "Fluent English, written and spoken",
+        "phd": true
+      },
+      {
+        "text": "Rigour and the ability to defend an opinion before operating teams",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "In a design office, Apec indicates that the post is accessible early in a career with a five-year degree: a master's in nuclear or mechanical engineering, or an engineering school.",
+      "At Orano, the junior safety-criticality calculation ad asks for a five-year engineering degree specialised in nuclear physics or neutronics, or equivalent university training, with under five years of experience.",
+      "At a fuel management site, Apec indicates that at least five years of experience is appreciated; yet Orano's operational safety engineer ad in La Hague accepts a junior engineer, trained on site in nuclear risk control. At a power plant, Apec cites eighteen to twenty-four months of alternating EDF training before holding the post fully.",
+      "Safety posts in decommissioning and in instrumentation and control show three to fourteen years, even more than ten years of experience (EDF Recrute ads): they are reached after a first post in studies or operations."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"hygiene, safety and environment (HSE) jobs\", which includes the nuclear safety engineer: median €54k gross per year among private-sector managers; 80% earn between €39k and €79k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec sheet \"nuclear safety engineer\": 80% of published ads offer between €33k and €48k gross per year, average €40k (year not shown on the page).",
+          "source": 1
+        }
+      ],
+      "note": "The first family groups managers already in post, all ages together; they are not starting salaries. The ads read here show no salary."
+    },
+    "employers": [
+      "Nuclear operators (EDF for power plants, Orano for the fuel cycle), which hire operations safety engineers.",
+      "Decommissioning and waste engineering subsidiaries of a large operator, which supply safety engineers to their clients on site.",
+      "Prime contractors for nuclear steam turbine systems, including an EDF Recrute ad for an instrumentation and control safety engineer in Nanterre.",
+      "Other companies that post nuclear safety engineer ads on Apec (NUVIA, in Aix-en-Provence)."
+    ],
+    "edge": [
+      "The Orano junior calculation ad accepts university training equivalent to an engineering degree in nuclear physics or neutronics: highlight your practice of calculation codes and Python.",
+      "A solid written demonstration: the job is about convincing an operator and then an authority, in writing.",
+      "Being ready to undergo an administrative inquiry: Orano states this in its La Hague ad."
+    ],
+    "pitfalls": [
+      "Aiming straight at a safety post in decommissioning or in instrumentation and control: the EDF Recrute ads read ask for three to more than ten years of experience.",
+      "Underestimating the training: at a plant, Apec cites eighteen to twenty-four months of alternating EDF training before holding the post fully.",
+      "Trusting an ad's header: the EDF instrumentation and control ad announces five to ten years of experience, but its text asks for a three-year minimum."
+    ],
+    "notForYou": [
+      "You want open-ended research: the work is framed by a baseline and a regulator.",
+      "You do not want to work under clearance or an administrative inquiry."
+    ],
+    "thisWeek": "Open the Apec sheet \"nuclear safety engineer\", note the five terms in its technical skills section that you do not master, then look each one up.",
+    "jobAd": {
+      "title": "Nuclear Safety Engineer",
+      "employer": "Nuclear operator, engineering subsidiary or fuel cycle manufacturer",
+      "context": "A nuclear facility or a design project needs someone to guarantee the safety level, prepare the files for the authority and support the operations or studies teams.",
+      "missions": [
+        "Assess the safety status of the facility and lead the reviews with the operations manager.",
+        "Update the safety baseline and check the application of the general operating rules.",
+        "Analyse and characterise deviations, then write event declarations to the safety authority.",
+        "Prepare the authority's inspections and follow the actions arising from the periodic review.",
+        "Carry out or check safety-criticality or radiation protection calculations for a design study.",
+        "Prepare and review the safety deliverables of a classified system (development plan, requirements specification, verification and validation plan)."
+      ],
+      "profile": [
+        "Engineering degree or master's at five-year level: nuclear physics, neutronics, instrumentation and control or equivalent.",
+        "Very variable experience asked: under five years for the junior calculation ad, experienced or junior engineer for the La Hague ad, three years minimum for the instrumentation and control ad, seven to fourteen years for the decommissioning ad.",
+        "Knowledge of criticality calculation codes (CRISTAL, SCALE, TRIPOLI) for calculation posts, or of nuclear instrumentation and control standards for the instrumentation and control ad.",
+        "Fluent English, written and spoken.",
+        "Availability for an administrative inquiry and, depending on the post, travel to site."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads read; the ads show no salary.",
+        "Posts on a nuclear site (La Hague, Creys-Malville) or in an office (Nanterre, Bagnols-sur-Cèze).",
+        "Administrative inquiry before hiring stated in the La Hague ad."
+      ]
+    }
+  }
+}

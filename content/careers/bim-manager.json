@@ -1,0 +1,263 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "bim-manager",
+  "slug": "bim-manager",
+  "updated": "2026-12-22",
+  "titles": [
+    "BIM Manager",
+    "Chef de projet BIM",
+    "Coordinateur BIM",
+    "BIM Manager nucléaire",
+    "Responsable synthèse technique BIM",
+    "Gestionnaire de données du bâtiment"
+  ],
+  "search": "BIM manager",
+  "research": false,
+  "related": [
+    "smart-building-digitalization-expert",
+    "project-planning-engineer",
+    "data-architect"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025 (famille « ingénierie du BTP », qui liste le BIM manager)",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Apec, fiche métier BIM manager (rémunération des offres publiées, page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/etudes-recherche-et-developpement/bim-manager.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Bim Manager, Equans France (entité d'ingénierie nucléaire, Cherbourg-en-Cotentin), Hellowork (publiée le 15/12/2026, aucune clôture affichée)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83367369.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Bim Manager - Synthèse Technique, cabinet de recrutement pour un bureau d'ingénierie, Hellowork (publiée le 18/12/2026, aucune clôture affichée)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85578000.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Bim Coordinateur, Consultys (société de services numériques, programme nucléaire à Cherbourg-en-Cotentin), Hellowork (publiée le 19/12/2026, aucune clôture affichée)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85662008.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Bim Manager Courants Faibles CFA - Île-De-France, ProjectTech Engineering, Hellowork (publiée le 13/12/2026, aucune clôture affichée)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86460872.html",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le BIM manager garantit la maquette numérique d'un ouvrage ou d'une installation industrielle : il fixe les règles de modélisation, fait vérifier que les maquettes de chaque métier s'assemblent et traque les conflits entre elles avant le chantier. Dans l'énergie et le nucléaire, le poste existe surtout dans les bureaux d'ingénierie. Les offres lues demandent de l'expérience : aucune ne s'adresse à un débutant ni ne cite le doctorat.",
+    "week": [
+      "Rédiger ou mettre à jour la convention BIM du projet : qui modélise quoi, avec quel niveau de détail et dans quel format d'échange.",
+      "Rassembler les maquettes des différents métiers (structure, fluides, électricité, process) dans un outil de revue et lancer la détection de conflits.",
+      "Animer la réunion de synthèse : présenter les conflits, faire désigner un responsable pour chacun et suivre leur résolution.",
+      "Vérifier que les livrables numériques respectent la convention avant leur remise au client.",
+      "Aider les modeleurs et les ingénieurs d'études sur la méthode et les outils, et développer de petits scripts pour automatiser les contrôles."
+    ],
+    "skills": [
+      {
+        "text": "Coordination de maquettes dans Navisworks, exigé « obligatoire » ou « indispensable » dans les offres nucléaires lues",
+        "phd": false
+      },
+      {
+        "text": "Modélisation dans Revit ; AutoCAD, Solibri, BIMcollab ou Revizto cités en complément selon les offres",
+        "phd": false
+      },
+      {
+        "text": "Convention BIM, formats d'échange et gestion des données de la maquette",
+        "phd": false
+      },
+      {
+        "text": "Programmation pour automatiser les contrôles (Dynamo, Python, C# cités par l'Apec)",
+        "phd": true
+      },
+      {
+        "text": "Animation de réunions techniques entre métiers qui ne parlent pas le même langage",
+        "phd": true
+      },
+      {
+        "text": "Rigueur, autonomie et capacité de rédaction de procédures",
+        "phd": true
+      },
+      {
+        "text": "Anglais technique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Par un poste de coordinateur ou de modeleur BIM dans un bureau d'ingénierie : l'offre de coordinateur BIM lue pour un programme nucléaire demande un diplôme d'ingénieur ou un master spécialisé et trois ans de coordination ; elle n'est pas ouverte à un débutant.",
+      "Par un poste d'ingénieur d'études du bâtiment et des travaux publics ou d'économiste de la construction, que l'Apec cite comme métiers précédents du BIM manager.",
+      "Par une formation spécialisée au BIM de niveau master, citée comme alternative au diplôme d'ingénieur dans l'offre de coordinateur BIM lue.",
+      "L'Apec attend de deux à cinq ans d'expérience dans le bâtiment, le génie civil ou les infrastructures ; les offres nucléaires lues demandent de trois à six ans. Un docteur sans expérience de chantier ou de bureau d'études se positionne d'abord plus bas dans la chaîne."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche Apec « BIM manager » : 80 % des offres publiées proposent entre 34 et 50 k€ brut par an, moyenne de 41 k€ (consultée en décembre 2026).",
+          "source": 1
+        },
+        {
+          "text": "Famille Apec « ingénierie du BTP », qui contient le BIM manager : médiane de 48 k€ brut annuel chez les cadres en poste ; 80 % gagnent entre 40 et 66 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "La fiche Apec chiffre les offres publiées. La famille de métiers regroupe des cadres en poste, tous âges confondus : ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Bureaux d'ingénierie nucléaire et énergétique, comme ECIA, entité d'ingénierie nucléaire du groupe Equans France, qui recrute un BIM manager à Cherbourg-en-Cotentin pour des projets avec EDF, Orano ou Framatome.",
+      "Sociétés de services numériques qui recrutent plusieurs coordinateurs BIM pour un programme nucléaire à Cherbourg-en-Cotentin, comme Consultys.",
+      "Sociétés de conseil et d'ingénierie sur de grands projets industriels : un projet de type gigafactory dans la région de Grenoble (offre d'un cabinet de recrutement qui ne nomme pas son client) et des centres de données en Île-de-France (ProjecTTech Engineering)."
+    ],
+    "edge": [
+      "Maîtriser Navisworks : c'est l'outil que les deux offres nucléaires lues exigent expressément.",
+      "Savoir programmer pour automatiser des contrôles de maquette, ce que l'Apec range parmi les compétences du poste.",
+      "Avoir déjà vu un projet industriel lourd de l'intérieur : l'offre de synthèse technique lue dit l'expérience en environnement industriel indispensable."
+    ],
+    "pitfalls": [
+      "Croire que le poste se prépare en publiant ; il s'apprend sur des maquettes réelles, et les offres exigent de l'expérience de projet.",
+      "Confondre BIM manager, qui pilote la méthode, et modeleur ou projeteur, qui dessine : l'offre de synthèse technique de Grenoble demande d'encadrer des projeteurs HVAC et de contrôler leurs livrables.",
+      "Sous-estimer la part de coordination humaine : l'essentiel du poste est de faire converger les métiers, pas de modéliser."
+    ],
+    "notForYou": [
+      "Vous voulez poursuivre une recherche expérimentale ou de modélisation scientifique : le BIM est un outil de coordination de projet.",
+      "Vous n'aimez pas arbitrer entre métiers et relancer sur des livrables."
+    ],
+    "thisWeek": "Ouvrez l'offre de coordinateur BIM lue pour le programme nucléaire de Cherbourg-en-Cotentin et notez chaque outil ou terme que vous ne connaissez pas encore (convention BIM, conflits, formats d'échange), puis cherchez-en la définition.",
+    "jobAd": {
+      "title": "BIM Manager (installations nucléaires et industrielles)",
+      "employer": "Bureau d'ingénierie nucléaire ou industrielle",
+      "context": "Un bureau d'ingénierie qui mène des projets nucléaires ou industriels de grande taille cherche une personne pour coordonner les maquettes numériques entre les métiers et garantir le respect de la convention BIM.",
+      "missions": [
+        "Coordonner les maquettes numériques interdisciplinaires et vérifier qu'elles respectent le modèle de coordination.",
+        "Contrôler que les livrables BIM répondent aux exigences de la convention BIM du projet.",
+        "Identifier et suivre les conflits entre maquettes de métiers, sans porter la résolution technique.",
+        "Animer les revues BIM : avancement, risques et actions correctives.",
+        "Superviser les dessinateurs et vérifier la qualité de leurs livrables lors de la synthèse technique.",
+        "Faciliter les échanges de données entre équipes et appliquer les règles de qualité des données."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou master dans le BIM, le génie industriel, le bâtiment ou les fluides ; le diplôme n'est pas précisé dans l'offre d'une entité nucléaire.",
+        "Au moins six ans sur un poste similaire pour l'offre de BIM manager d'une entité nucléaire ; au moins cinq ans pour l'offre de synthèse technique ; trois ans de coordination pour l'offre de coordinateur BIM.",
+        "Maîtrise de Navisworks, obligatoire ; Revit, et selon les offres des outils de planification liée à la maquette.",
+        "Expérience en environnement industriel indispensable pour l'offre de synthèse technique ; l'expérience dans le nucléaire ou l'énergie est appréciée pour l'offre de coordinateur BIM.",
+        "Communication, organisation et sens de l'animation d'équipes pluridisciplinaires."
+      ],
+      "conditions": [
+        "CDI à Cherbourg-en-Cotentin pour l'entité d'ingénierie nucléaire d'un groupe de services à l'énergie ; salaire non indiqué (offre Bim Manager, Hellowork, consultée en décembre 2026).",
+        "Salaire annoncé de 35 000 à 50 000 € par an pour le poste de synthèse technique BIM à Grenoble, CDI, via un cabinet de recrutement (offre Bim Manager - Synthèse Technique, Hellowork, consultée en décembre 2026).",
+        "Pour comparaison, le poste de BIM manager courants faibles pour des centres de données en Île-de-France affiche 42 000 à 65 000 € par an, deux à cinq ans d'expérience (offre Bim Manager Courants Faibles CFA - Île-De-France, Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The BIM manager owns the digital model of a building or industrial installation: they set the modelling rules, have each trade's models checked against each other and hunt down conflicts between them before construction. In energy and nuclear, the post exists mostly in engineering firms. The ads read ask for experience: none targets a beginner or cites a doctorate.",
+    "week": [
+      "Write or update the project's BIM agreement: who models what, at what level of detail and in which exchange format.",
+      "Gather the models of the different trades (structure, fluids, electrical, process) in a review tool and run clash detection.",
+      "Lead the coordination meeting: present the clashes, have an owner assigned to each and follow their resolution.",
+      "Check that digital deliverables comply with the agreement before they go to the client.",
+      "Help modellers and design engineers with method and tools, and write small scripts to automate checks."
+    ],
+    "skills": [
+      {
+        "text": "Model coordination in Navisworks, stated as \"mandatory\" or \"essential\" in the nuclear ads read",
+        "phd": false
+      },
+      {
+        "text": "Modelling in Revit; AutoCAD, Solibri, BIMcollab or Revizto cited as extras depending on the ad",
+        "phd": false
+      },
+      {
+        "text": "BIM agreement, exchange formats and model data management",
+        "phd": false
+      },
+      {
+        "text": "Programming to automate checks (Dynamo, Python, C# cited by Apec)",
+        "phd": true
+      },
+      {
+        "text": "Running technical meetings between trades that do not speak the same language",
+        "phd": true
+      },
+      {
+        "text": "Rigour, autonomy and the ability to write procedures",
+        "phd": true
+      },
+      {
+        "text": "Technical English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Through a BIM coordinator or modeller post in an engineering firm: the BIM coordinator ad read for a nuclear programme asks for an engineering degree or a specialised master's and three years of coordination; it is not open to a beginner.",
+      "Through a civil engineering design engineer or construction cost estimator post, which Apec lists as previous jobs of the BIM manager.",
+      "Through a specialised master's-level BIM training, cited as an alternative to the engineering degree in the BIM coordinator ad read.",
+      "Apec expects two to five years of experience in building, civil engineering or infrastructure; the nuclear ads read ask for three to six years. A doctor with no site or design office experience first positions lower in the chain."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec sheet \"BIM manager\": 80% of published offers pay between €34k and €50k gross per year, average €41k (consulted December 2026).",
+          "source": 1
+        },
+        {
+          "text": "Apec family \"civil engineering\" (BTP), which contains the BIM manager: median €48k gross per year among managers in post; 80% earn between €40k and €66k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec sheet counts published offers. The job family groups managers already in post, all ages together: these are not starting salaries."
+    },
+    "employers": [
+      "Nuclear and energy engineering firms, such as ECIA, the nuclear engineering entity of the Equans France group, which recruits a BIM manager in Cherbourg-en-Cotentin for projects with EDF, Orano or Framatome.",
+      "Digital services companies that recruit several BIM coordinators for a nuclear programme in Cherbourg-en-Cotentin, such as Consultys.",
+      "Consulting and engineering firms on large industrial projects: a gigafactory-type project in the Grenoble area (ad from a recruitment firm that does not name its client) and data centres in Île-de-France (ProjecTTech Engineering)."
+    ],
+    "edge": [
+      "Mastering Navisworks: it is the tool the two nuclear ads read expressly require.",
+      "Knowing how to program to automate model checks, which Apec lists among the skills of the post.",
+      "Having already seen a heavy industrial project from inside: the technical synthesis ad read calls experience in an industrial environment indispensable."
+    ],
+    "pitfalls": [
+      "Believing the job can be prepared by publishing; it is learned on real models, and the ads require project experience.",
+      "Confusing BIM manager, who runs the method, with modeller or draughtsperson, who draws: the Grenoble technical synthesis ad asks to supervise HVAC draughtspeople and check their deliverables.",
+      "Underestimating the human coordination part: most of the job is making trades converge, not modelling."
+    ],
+    "notForYou": [
+      "You want to keep doing experimental or scientific modelling research: BIM is a project coordination tool.",
+      "You dislike arbitrating between trades and chasing deliverables."
+    ],
+    "thisWeek": "Open the BIM coordinator ad read for the Cherbourg-en-Cotentin nuclear programme and note every tool or term you do not yet know (BIM agreement, clashes, exchange formats), then look up each definition.",
+    "jobAd": {
+      "title": "BIM Manager (nuclear and industrial installations)",
+      "employer": "Nuclear or industrial engineering firm",
+      "context": "An engineering firm running large nuclear or industrial projects is looking for someone to coordinate digital models across trades and ensure compliance with the BIM agreement.",
+      "missions": [
+        "Coordinate interdisciplinary digital models and check that they fit the coordination model.",
+        "Check that BIM deliverables meet the requirements of the project's BIM agreement.",
+        "Identify and track clashes between trade models, without owning the technical resolution.",
+        "Lead BIM reviews: progress, risks and corrective actions.",
+        "Supervise draftspeople and check the quality of their deliverables during technical synthesis.",
+        "Ease data exchange between teams and apply data quality rules."
+      ],
+      "profile": [
+        "An engineering degree or master's in BIM, industrial engineering, building or fluids; the degree is not stated in the ad from a nuclear entity.",
+        "At least six years in a similar post for the nuclear entity's BIM manager ad; at least five years for the technical synthesis ad; three years of coordination for the BIM coordinator ad.",
+        "Navisworks mastery, mandatory; Revit, and depending on the ad, model-linked planning tools.",
+        "Experience in an industrial environment indispensable for the technical synthesis ad; nuclear or energy experience appreciated for the BIM coordinator ad.",
+        "Communication, organisation and a sense of leading multidisciplinary teams."
+      ],
+      "conditions": [
+        "Permanent contract in Cherbourg-en-Cotentin for the nuclear engineering entity of an energy services group; salary not stated (Bim Manager ad, Hellowork, consulted December 2026).",
+        "Salary advertised at €35,000 to €50,000 per year for the BIM technical synthesis post in Grenoble, permanent contract, via a recruitment firm (Bim Manager - Synthèse Technique ad, Hellowork, consulted December 2026).",
+        "For comparison, the low-current BIM manager post for data centres in Île-de-France advertises €42,000 to €65,000 per year, two to five years of experience (Bim Manager Courants Faibles CFA - Île-De-France ad, Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

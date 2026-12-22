@@ -1,0 +1,243 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "geophysicist-seismic-interpreter",
+  "slug": "geophysicien-interpretation",
+  "updated": "2026-12-22",
+  "titles": [
+    "Géophysicien",
+    "Ingénieur géophysicien",
+    "Ingénieur géophysique",
+    "Ingénieur chercheur géophysicien méthodes sismiques",
+    "Docteur en géophysique",
+    "Geophysicist"
+  ],
+  "search": "géophysicien",
+  "research": false,
+  "related": [
+    "geologist",
+    "mining-exploration-geologist",
+    "geotechnical-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Docteur.e junior.e en géophysique, SpotLight Earth (Massy), Welcome to the Jungle (publiée « il y a 6 mois » le jour de la consultation, soit vers juin 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/spotlight-earth/jobs/docteur-e-junior-en-geophysique_massy",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Géophysique H/F/TH, Geotec (équipe de Plaisir), site de Geotec (date de publication non affichée, offre pourvue)",
+      "url": "https://www.geotec.fr/fr/emploi/ingenieur-geophysique-hfth",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur chercheur géophysicien méthodes sismiques, BRGM, emploi-environnement.com (publiée le 21 juin 2026, offre clôturée)",
+      "url": "https://www.emploi-environnement.com/offre/brgm-ingenieur-chercheur-geophysicien-methodes-sismiques-h-f-342740.html",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le géophysicien traite et interprète des mesures sismiques, électriques, gravimétriques ou radar pour imager le sous-sol. Les offres lues en France se partagent entre la géophysique d'ingénierie en bureau d'études, la surveillance sismique du stockage de CO₂ dans une jeune entreprise et la R&D sismique d'un établissement public. Une thèse en géophysique est demandée ou préférée dans deux des trois.",
+    "week": [
+      "Préparer et suivre un chantier de mesures : géoradar, sismique réfraction, tomographie de résistivité électrique ou gravimétrie.",
+      "Traiter les données de terrain : filtrage, débruitage, inversion et imagerie du sous-sol.",
+      "Développer en Python un prototype de traitement du signal sismique sur des données de projets réels.",
+      "Rédiger le rapport et présenter les résultats à un client.",
+      "Répondre à un appel à projets ou à une consultation avec un partenaire industriel ou un institut."
+    ],
+    "skills": [
+      {
+        "text": "Traitement du signal sismique : débruitage, corrections statiques, démultiple, analyse de champs d'ondes",
+        "phd": true
+      },
+      {
+        "text": "Imagerie et inversion sismique (migration, inversion de formes d'onde)",
+        "phd": true
+      },
+      {
+        "text": "Programmation scientifique (Python, Fortran, MPI, Matlab)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de publications",
+        "phd": true
+      },
+      {
+        "text": "Mesures de terrain : sismique réfraction, tomographie de résistivité électrique, géoradar, gravimétrie",
+        "phd": false
+      },
+      {
+        "text": "Montage de projets et réponse à appels à projets",
+        "phd": false
+      },
+      {
+        "text": "Relation avec les clients industriels",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Bureau d'études de géophysique d'ingénierie : bac plus cinq en géophysique, les débutants sont bienvenus et une expérience similaire est préférée (offre Geotec).",
+      "Jeune entreprise de surveillance sismique du stockage de CO₂ : doctorat en géophysique de préférence, expérience significative en recherche appliquée ou scientifique (plus de deux ans dans l'en-tête de l'annonce), une première année surtout consacrée à la formation (offre SpotLight Earth).",
+      "Établissement public de géologie appliquée : doctorat en géophysique et cinq à dix ans d'expérience pour un poste d'ingénieur-chercheur en méthodes sismiques (offre du BRGM)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers des études topographiques et géologiques » (elle cite le géophysicien, l'ingénieur géologue, le géomètre topographe et le géotechnicien) : médiane de 43 k€ brut annuel chez les cadres ; 80 % gagnent entre 34 et 56 k€ (édition 2026).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Une offre lue affiche une fourchette, citée dans les conditions de la fiche de poste."
+    },
+    "employers": [
+      "Une jeune entreprise francilienne d'une vingtaine de salariés qui propose une surveillance prédictive du stockage géologique de CO₂ (offre SpotLight Earth).",
+      "Geotec, entreprise familiale d'ingénierie, dont l'équipe de géophysiciens est à Plaisir (offre Geotec).",
+      "Le BRGM, service géologique national, dans une unité de géophysique et de télédétection profonde à Orléans."
+    ],
+    "edge": [
+      "Une thèse en géophysique qui a manipulé des données sismiques réelles : deux offres sur trois la demandent ou la préfèrent.",
+      "Un code de traitement propre et documenté : la jeune entreprise confie une grande part du poste à du code exploratoire, en Python, sur des données de projets industriels réels.",
+      "Un anglais courant : le BRGM le demande à l'écrit comme à l'oral."
+    ],
+    "pitfalls": [
+      "Croire que le poste d'ingénieur-chercheur du BRGM est un poste d'entrée : il demande cinq à dix ans d'expérience.",
+      "Sous-estimer le terrain en bureau d'ingénierie : l'offre de Geotec parle de mesures sur site, de permis B et de déplacements.",
+      "Attendre un poste d'interprétation pure : les offres lues mélangent terrain, traitement, R&D et rédaction."
+    ],
+    "notForYou": [
+      "Vous voulez ne faire que de l'interprétation de données déjà traitées, sans mesure ni développement.",
+      "Vous ne voulez ni missions de terrain ni déplacements."
+    ],
+    "thisWeek": "Listez les méthodes citées par les offres (sismique réfraction, MASW, tomographie électrique, géoradar, inversion de formes d'onde) et cochez celles que votre thèse vous a fait appliquer, puis écrivez une page de présentation d'un de vos jeux de données.",
+    "jobAd": {
+      "title": "Géophysicien(ne) / Ingénieur(e) géophysique",
+      "employer": "Bureau d'ingénierie de géophysique, jeune entreprise de surveillance sismique ou établissement public de géosciences",
+      "context": "Une équipe de géophysique cherche une personne pour acquérir, traiter et interpréter des données sismiques ou électriques, de la préparation du chantier à la remise du rapport.",
+      "missions": [
+        "Préparer et suivre les chantiers de mesures géophysiques : géoradar, sismique réfraction et ondes de surface, gravimétrie, tomographie de résistivité électrique, sondages électriques, mesures entre forages.",
+        "Traiter les données de terrain et en tirer une image du sous-sol.",
+        "Développer des méthodes de traitement, d'imagerie et d'inversion sismique et les tester sur des données de projets réels.",
+        "Concevoir, superviser ou contribuer à des campagnes sismiques sur terre ou en mer et en interpréter les résultats.",
+        "Rédiger les rapports et présenter les résultats aux clients.",
+        "Répondre à des appels à projets avec des instituts de recherche et des entreprises."
+      ],
+      "profile": [
+        "Bac plus cinq en géophysique (bureau d'ingénierie) ou doctorat en géophysique (jeune entreprise et établissement public).",
+        "Expérience variable : débutants bienvenus chez Geotec, expérience significative en recherche appliquée chez SpotLight Earth, cinq à dix ans au BRGM.",
+        "Traitement sismique (BRGM) : corrections statiques, débruitage, démultiple, construction de modèle de vitesse, migration, inversion de formes d'onde ; programmation en Fortran, MPI, Matlab ou Python. SpotLight Earth demande Python et la connaissance des méthodes de traitement sismique.",
+        "Autonomie, rigueur, esprit d'équipe ; permis B pour le terrain ; anglais courant.",
+        "Intérêt pour des méthodes géophysiques légères et pour le stockage de CO₂ dans la jeune entreprise."
+      ],
+      "conditions": [
+        "CDI à Massy, salaire annoncé de 37 à 45 k€ bruts annuels fixes selon profil (offre Docteur.e junior.e en géophysique, Welcome to the Jungle, consultée en décembre 2026).",
+        "CDI à temps plein chez Geotec, salaire à négocier selon compétences et expérience ; CDI à Orléans au BRGM avec un salaire versé sur treize mois.",
+        "Télétravail occasionnel chez SpotLight Earth ; déplacements de moyenne à longue durée en France et à l'étranger au BRGM."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The geophysicist processes and interprets seismic, electrical, gravity or radar measurements to image the subsurface. The ads read in France split between engineering geophysics in a consultancy, seismic monitoring of CO₂ storage in a young company, and seismic R&D at a public body. A thesis in geophysics is required or preferred in two of the three.",
+    "week": [
+      "Prepare and follow a measurement campaign: ground-penetrating radar, seismic refraction, electrical resistivity tomography or gravimetry.",
+      "Process the field data: filtering, denoising, inversion and subsurface imaging.",
+      "Develop in Python a seismic signal processing prototype on real project data.",
+      "Write the report and present the results to a client.",
+      "Answer a call for projects or a tender with an industrial partner or an institute."
+    ],
+    "skills": [
+      {
+        "text": "Seismic signal processing: denoising, static corrections, demultiple, wavefield analysis",
+        "phd": true
+      },
+      {
+        "text": "Seismic imaging and inversion (migration, full-waveform inversion)",
+        "phd": true
+      },
+      {
+        "text": "Scientific programming (Python, Fortran, MPI, Matlab)",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and papers",
+        "phd": true
+      },
+      {
+        "text": "Field measurements: seismic refraction, electrical resistivity tomography, ground-penetrating radar, gravimetry",
+        "phd": false
+      },
+      {
+        "text": "Building projects and answering calls for projects",
+        "phd": false
+      },
+      {
+        "text": "Relations with industrial clients",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Engineering geophysics consultancy: a master's level in geophysics, beginners welcome and similar experience preferred (Geotec ad).",
+      "Young company monitoring CO₂ storage seismically: a doctorate in geophysics preferred, significant applied or scientific research experience (more than two years in the ad header), a first year mostly devoted to training (SpotLight Earth ad).",
+      "Public applied geology body: a doctorate in geophysics and five to ten years of experience for a research engineer post in seismic methods (BRGM ad)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"topographic and geological studies\" (it lists the geophysicist, the geologist engineer, the land surveyor and the geotechnician): median of €43k gross per year among managers; 80% earn between €34k and €56k (2026 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, all ages together; these are not starting salaries. One ad read shows a range, quoted in the conditions of the job ad."
+    },
+    "employers": [
+      "A young company of about twenty employees near Paris offering predictive monitoring of geological CO₂ storage (SpotLight Earth ad).",
+      "Geotec, a family-owned engineering firm, whose geophysics team is in Plaisir (Geotec ad).",
+      "BRGM, the national geological survey, in a deep geophysics and remote sensing unit in Orléans."
+    ],
+    "edge": [
+      "A thesis in geophysics that handled real seismic data: two ads out of three require or prefer it.",
+      "Clean, documented code: the young company devotes a large share of the post to exploratory code, in Python, on real industrial project data.",
+      "Fluent English: BRGM asks for it in writing and speaking."
+    ],
+    "pitfalls": [
+      "Believing the BRGM research engineer post is an entry-level one: it asks for five to ten years of experience.",
+      "Underestimating the field side at an engineering firm: the Geotec ad talks about on-site measurements, the driving licence and travel.",
+      "Expecting a pure interpretation post: the ads read mix field work, processing, R&D and writing."
+    ],
+    "notForYou": [
+      "You want to only interpret already processed data, with no measurement or development.",
+      "You want neither field missions nor travel."
+    ],
+    "thisWeek": "List the methods the ads name (seismic refraction, MASW, electrical tomography, ground-penetrating radar, full-waveform inversion) and tick those your thesis made you apply, then write a one-page presentation of one of your datasets.",
+    "jobAd": {
+      "title": "Geophysicist / Geophysics engineer",
+      "employer": "Engineering geophysics firm, young seismic monitoring company or public geosciences body",
+      "context": "A geophysics team is looking for someone to acquire, process and interpret seismic or electrical data, from site preparation to report delivery.",
+      "missions": [
+        "Prepare and follow the geophysical measurement campaigns: ground-penetrating radar, seismic refraction and surface waves, gravimetry, electrical resistivity tomography, vertical electrical soundings, cross-hole measurements.",
+        "Process the field data and derive an image of the subsurface.",
+        "Develop seismic processing, imaging and inversion methods and test them on real project data.",
+        "Design, supervise or contribute to land and marine seismic campaigns and interpret the results.",
+        "Write the reports and present the results to clients.",
+        "Answer calls for projects with research institutes and companies."
+      ],
+      "profile": [
+        "Master's level in geophysics (engineering firm) or a doctorate in geophysics (young company and public body).",
+        "Variable experience: beginners welcome at Geotec, significant applied research experience at SpotLight Earth, five to ten years at BRGM.",
+        "Seismic processing (BRGM): static corrections, denoising, demultiple, velocity model building, migration, full-waveform inversion; programming in Fortran, MPI, Matlab or Python. SpotLight Earth asks for Python and knowledge of seismic processing methods.",
+        "Autonomy, rigour, team spirit; driving licence for field work; fluent English.",
+        "Interest in light geophysical methods and in CO₂ storage at the young company."
+      ],
+      "conditions": [
+        "Permanent contract in Massy, advertised salary of €37k to €45k fixed gross per year depending on profile (Docteur.e junior.e en géophysique ad, Welcome to the Jungle, consulted December 2026).",
+        "Full-time permanent contract at Geotec, salary negotiable depending on skills and experience; permanent contract in Orléans at BRGM with pay over thirteen months.",
+        "Occasional remote work at SpotLight Earth; medium- to long-term travel in France and abroad at BRGM."
+      ]
+    }
+  }
+}

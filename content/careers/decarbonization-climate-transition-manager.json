@@ -1,0 +1,258 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "decarbonization-climate-transition-manager",
+  "slug": "responsable-decarbonation-transition-climatique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable décarbonation",
+    "Chargé de mission décarbonation",
+    "Chef de projet décarbonation",
+    "Responsable climat",
+    "Senior Climate Officer",
+    "Climate transition manager"
+  ],
+  "search": "responsable décarbonation",
+  "research": false,
+  "related": [
+    "environment-climate-consultant",
+    "csr-esg-manager",
+    "industrial-risk-hse-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Climate Officer (adresse « senior-climate-officer »), Rexel France, Welcome to the Jungle (offre ouverte, « il y a six jours » au moment de la lecture, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/rexel-france/jobs/senior-climate-officer_paris_RF_DG7Gqmm",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Une Chargée ou un Chargé de Décarbonation et de sensibilisation, une mairie d’Île-de-France, Apec (publiée le 26 août 2026, actualisée le 26 novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179315808W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur.e Efficacité Énergétique et Décarbonation, EDF, Apec (publiée le 23 novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179860377W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant.e Climat Sénior / Chef.fe de projet, Sami, Welcome to the Jungle (offre clôturée, « il y a environ un an » au moment de la lecture)",
+      "url": "https://www.welcometothejungle.com/fr/companies/sami/jobs/consultant-e-climat-senior-chef-fe-de-projet",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable décarbonation transforme un objectif climat en feuille de route chiffrée, puis la fait appliquer par les autres directions. Les offres consultées sont des postes de cadre expérimenté : elles demandent de trois à neuf ans d'expérience, et aucune n'est un poste de débutant. Le seuil le plus bas lu est celui d'une collectivité (trois ans souhaités, quatre ans minimum affichés dans l'en-tête).",
+    "week": [
+      "Consolider les données d'émissions des filiales ou des directions et suivre l'avancement par rapport aux objectifs de réduction.",
+      "Animer un point d'étape avec les achats, l'énergie ou les opérations sur leurs plans de réduction.",
+      "Analyser la performance de décarbonation d'un pays, d'un site ou d'une offre commerciale pour éclairer une décision.",
+      "Construire un outil, un support de formation ou un kit de sensibilisation pour les équipes de terrain ou les commerciaux.",
+      "Rechercher des financements et suivre la réglementation et les référentiels climat qui s'appliquent à l'entreprise."
+    ],
+    "skills": [
+      {
+        "text": "Analyse de données et restitution chiffrée devant des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Veille réglementaire et lecture de référentiels techniques",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de synthèses et animation de réunions de travail",
+        "phd": true
+      },
+      {
+        "text": "Méthodes Bilan Carbone et GHG Protocol, analyse de cycle de vie (ACV)",
+        "phd": false
+      },
+      {
+        "text": "Démarches de trajectoire climat comme ACT Pas-à-pas, citée dans l'offre du cabinet Sami",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet transverse et conduite du changement",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, indispensable dans l'offre d'un groupe international",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Commencer comme chargé de mission décarbonation en collectivité : l'offre de la mairie lue accepte un niveau bac plus trois à bac plus cinq en environnement, développement durable ou aménagement, avec trois ans en conduite de projets de transition écologique souhaités (l'en-tête de l'offre affiche quatre ans minimum).",
+      "Passer par le conseil climat et carbone, puis rejoindre une entreprise : l'offre Climate Officer attend cinq à neuf ans d'expérience, idéalement en gestion de programme transverse, et celle du cabinet Sami demandait cinq ans ou plus en conseil et gestion de projet avec une expertise climat et carbone.",
+      "Entrer par l'efficacité énergétique chez un énergéticien : l'offre d'ingénieur efficacité énergétique et décarbonation d'EDF demande une école d'ingénieur avec une spécialité en énergie ou en procédés et au moins cinq ans d'expérience, une expérience en bureau d'études étant fortement recommandée."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie énergétique et environnementale » : médiane de 45 k€ brut annuel chez les cadres ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Famille Apec « les métiers en hygiène-sécurité-environnement (HSE) », qui inclut le directeur développement durable : médiane de 54 k€ brut annuel ; 80 % gagnent entre 39 et 79 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Aucune de ces familles ne porte le nom du métier : ce sont les plus proches dans l'étude. Elles regroupent des cadres déjà en poste, tous âges confondus, et ne donnent pas un salaire d'embauche."
+    },
+    "employers": [
+      "Groupes internationaux multi-pays, qui confient à un responsable climat les feuilles de route de décarbonation par pays, comme l'offre de Rexel France.",
+      "Collectivités territoriales : la mairie lue recrute un chargé de décarbonation pour le bilan des émissions, le budget vert et la rénovation énergétique.",
+      "Énergéticiens, qui accompagnent la décarbonation de clients industriels, comme EDF dans l'offre lue.",
+      "Cabinets de conseil climat qui éditent aussi un logiciel de comptabilité carbone, comme Sami (offre clôturée depuis environ un an au moment de la lecture)."
+    ],
+    "edge": [
+      "Savoir passer d'un résultat chiffré à une décision : les offres insistent sur l'analyse de performance et la restitution aux directions.",
+      "Une pratique des méthodes de comptabilité carbone et d'ACV : l'offre Climate Officer la dit appréciée, celle de Sami demande la maîtrise du bilan carbone et du GHG Protocol, celle de la mairie apprécie la formation Bilan Carbone de premier niveau.",
+      "Une expérience de conduite de projet transverse : l'offre de Rexel parle de programme et de conduite du changement dans un environnement international."
+    ],
+    "pitfalls": [
+      "Viser ce poste directement après la thèse : toutes les offres lues demandent plusieurs années d'expérience, et aucune ne cite le doctorat.",
+      "Confondre trois métiers sous le même mot : pilotage climat d'un groupe, projet technique d'efficacité énergétique chez un client industriel, poste de collectivité. Lisez les missions, pas le titre."
+    ],
+    "notForYou": [
+      "Vous voulez modéliser ou mesurer vous-même plutôt que faire agir d'autres directions.",
+      "Vous ne supportez pas de convaincre des interlocuteurs sans autorité hiérarchique sur eux."
+    ],
+    "thisWeek": "Ouvrez trois offres de chargé ou de responsable décarbonation sur l'Apec, notez les référentiels et les outils qu'elles citent, et cherchez le sens de ceux que vous ne connaissez pas encore.",
+    "jobAd": {
+      "title": "Responsable décarbonation / Senior Climate Officer",
+      "employer": "Groupe international, énergéticien ou collectivité",
+      "context": "L'entreprise veut structurer sa démarche climat : fixer des objectifs de réduction, les décliner par pays ou par direction, puis les faire appliquer et suivre leurs résultats.",
+      "missions": [
+        "Structurer la démarche climat avec la direction du développement durable et fixer des objectifs carbone par pays ou par site.",
+        "Piloter les feuilles de route de décarbonation et suivre les résultats et l'engagement des équipes.",
+        "Analyser la performance de décarbonation et les offres de l'entreprise pour éclairer les décisions internes et celles des clients.",
+        "Co-piloter le bilan des émissions de gaz à effet de serre et les rapports de développement durable (poste en collectivité).",
+        "Accompagner les directions dans leurs projets de réduction : énergie, achats responsables, rénovation, économie circulaire.",
+        "Construire des outils, des supports de formation et une gouvernance pour que les équipes de terrain et commerciales portent les offres bas carbone.",
+        "Assurer la veille et rechercher des financements."
+      ],
+      "profile": [
+        "Bac plus cinq (école d'ingénieur, gestion, environnement ou équivalent) ; un niveau bac plus trois à bac plus cinq est accepté dans l'offre de collectivité.",
+        "De trois à neuf ans d'expérience selon l'offre : cinq à neuf ans en pilotage transverse dans l'offre du groupe international, au moins cinq ans en efficacité énergétique et décarbonation chez l'énergéticien, trois ans en transition écologique en collectivité.",
+        "Maîtrise de l'analyse de données et de la restitution visuelle ; la connaissance du bilan carbone et de l'ACV est appréciée mais pas exigée dans l'offre du groupe international.",
+        "Anglais courant indispensable dans l'offre du groupe international.",
+        "Gestion de projet et conduite du changement, travail transversal."
+      ],
+      "conditions": [
+        "CDI dans les trois offres lues (Paris, Marseille et une commune d'Île-de-France).",
+        "Rémunération de base hors primes de 39 à 49 k€ brut annuel pour le poste d'ingénieur efficacité énergétique et décarbonation, au moins cinq ans d'expérience (offre Ingénieur.e Efficacité Énergétique et Décarbonation, Apec, consultée en décembre 2026).",
+        "Les offres du groupe international et de la collectivité n'affichent pas de rémunération."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The decarbonisation manager turns a climate target into a costed roadmap, then gets the other departments to carry it out. The ads read are experienced-manager posts: they ask for three to nine years of experience, and none is an entry-level post. The lowest threshold read is a local authority's (three years preferred, four years minimum shown in the ad header).",
+    "week": [
+      "Consolidate the emissions data of subsidiaries or departments and track progress against reduction targets.",
+      "Hold a progress meeting with procurement, energy or operations on their reduction plans.",
+      "Analyse the decarbonisation performance of a country, a site or a commercial offer to inform a decision.",
+      "Build a tool, a training deck or an awareness kit for field or sales teams.",
+      "Look for funding and follow the regulations and climate frameworks that apply to the company."
+    ],
+    "skills": [
+      {
+        "text": "Data analysis and presenting figures to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Regulatory watch and reading of technical frameworks",
+        "phd": true
+      },
+      {
+        "text": "Writing syntheses and running working meetings",
+        "phd": true
+      },
+      {
+        "text": "Bilan Carbone and GHG Protocol methods, life cycle assessment (LCA)",
+        "phd": false
+      },
+      {
+        "text": "Climate trajectory approaches such as ACT Pas-à-pas, cited in the Sami consultancy ad",
+        "phd": false
+      },
+      {
+        "text": "Cross-functional project management and change management",
+        "phd": false
+      },
+      {
+        "text": "Fluent English, essential in the international group's ad",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Start as a decarbonisation officer in a local authority: the town hall ad read accepts a bachelor's to master's level in environment, sustainable development or planning, with three years in ecological transition projects preferred (the ad header shows four years minimum).",
+      "Go through climate and carbon consulting, then join a company: the Climate Officer ad expects five to nine years of experience, ideally in cross-functional programme management, and the Sami consultancy ad asked for five years or more in consulting and project management with climate and carbon expertise.",
+      "Enter through energy efficiency at an energy company: the EDF energy efficiency and decarbonisation engineer ad asks for an engineering school with an energy or process specialisation and at least five years of experience, design office experience being strongly recommended."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"energy and environmental engineering jobs\": median €45k gross per year among managers; 80% earn between €33k and €62k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec family \"health, safety and environment (HSE) jobs\", which includes the sustainability director: median €54k gross per year; 80% earn between €39k and €79k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "Neither family carries the name of the job: they are the closest ones in the study. They group managers already in post, all ages together, and do not give a starting salary."
+    },
+    "employers": [
+      "International multi-country groups, which give a climate manager the country decarbonisation roadmaps, as in the Rexel France ad.",
+      "Local authorities: the town hall read recruits a decarbonisation officer for the emissions inventory, the green budget and energy renovation.",
+      "Energy companies, which support the decarbonisation of industrial clients, like EDF in the ad read.",
+      "Climate consultancies that also publish carbon accounting software, such as Sami (ad closed about a year before reading)."
+    ],
+    "edge": [
+      "Knowing how to go from a figure to a decision: the ads stress performance analysis and reporting back to management.",
+      "Practice with carbon accounting methods and life cycle assessment: the Climate Officer ad calls them appreciated, the Sami ad asks for mastery of the carbon footprint method and the GHG Protocol, the town hall ad appreciates first-level Bilan Carbone training.",
+      "Experience of cross-functional projects: the Rexel ad speaks of a programme and change management in an international setting."
+    ],
+    "pitfalls": [
+      "Aiming for this post straight after the thesis: every ad read asks for several years of experience, and none mentions the doctorate.",
+      "Mixing up three jobs under one word: group climate steering, a technical energy efficiency project at an industrial client, a local authority post. Read the missions, not the title."
+    ],
+    "notForYou": [
+      "You want to model or measure yourself rather than get other departments to act.",
+      "You cannot stand persuading people over whom you have no hierarchical authority."
+    ],
+    "thisWeek": "Open three decarbonisation officer or manager ads on Apec, note the frameworks and tools they cite, and look up what the ones you do not know cover.",
+    "jobAd": {
+      "title": "Decarbonisation Manager / Senior Climate Officer",
+      "employer": "International group, energy company or local authority",
+      "context": "The organisation wants to structure its climate approach: set reduction targets, roll them out by country or department, then get them applied and track the results.",
+      "missions": [
+        "Structure the climate approach with the sustainability department and set carbon targets by country or site.",
+        "Run the decarbonisation roadmaps and track results and team engagement.",
+        "Analyse decarbonisation performance and the company's offers to inform internal decisions and those of clients.",
+        "Co-lead the greenhouse gas inventory and the sustainability reports (local authority post).",
+        "Support departments in their reduction projects: energy, responsible purchasing, renovation, circular economy.",
+        "Build tools, training material and governance so that field and sales teams carry the low-carbon offers.",
+        "Keep a regulatory watch and look for funding."
+      ],
+      "profile": [
+        "Master's level (engineering school, management, environment or equivalent); a bachelor's to master's level is accepted in the local authority ad.",
+        "Three to nine years of experience depending on the ad: five to nine in cross-functional management in the international group ad, at least five in energy efficiency and decarbonisation at the energy company, three in ecological transition in the local authority.",
+        "Command of data analysis and visual reporting; knowledge of carbon footprinting and LCA is appreciated but not required in the international group ad.",
+        "Fluent English essential in the international group's ad.",
+        "Project management and change management, cross-functional work."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads read (Paris, Marseille and a town in the Paris region).",
+        "Base pay before bonuses of €39k to €49k gross per year for the energy efficiency and decarbonisation engineer post, at least five years of experience (Ingénieur.e Efficacité Énergétique et Décarbonation ad, Apec, consulted December 2026).",
+        "The international group and local authority ads do not show a salary."
+      ]
+    }
+  }
+}

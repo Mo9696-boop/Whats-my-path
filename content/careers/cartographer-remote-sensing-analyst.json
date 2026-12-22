@@ -1,0 +1,218 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cartographer-remote-sensing-analyst",
+  "slug": "analyste-teledetection",
+  "updated": "2026-12-22",
+  "titles": [
+    "Analyste télédétection",
+    "Ingénieur télédétection",
+    "Analyste imagerie satellite",
+    "Ingénieur d'études physique de la mesure",
+    "Cartographe télédétection",
+    "Remote sensing analyst"
+  ],
+  "search": "télédétection",
+  "research": false,
+  "related": [
+    "gis-manager-geomatician",
+    "geophysicist-seismic-interpreter",
+    "oceanographer-hydrographer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur(e) d'Etude Physique de la Mesure - Spatial - Toulouse, CS (filiale du groupe Sopra Steria, unité Espace), Welcome to the Jungle (publiée « il y a 8 mois » le jour de la consultation, soit vers avril 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/cs-group/jobs/ingenieur-d-etude-physique-de-la-mesure-spatial-toulouse_toulouse_CS_Pd5k1b2",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyste imagerie satellite, CLS (Collecte Localisation Satellites, Plouzané), Welcome to the Jungle (publiée « il y a 10 mois » le jour de la consultation, soit vers février 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/cls-group/jobs/analyste-imagerie-satellite-h-f_plouzane_CCLS_WmXPQrN",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'analyste télédétection exploite des images et des mesures de satellites pour en tirer une information fiable : un produit de surface, une qualité d'image, une détection. Les deux offres lues ne portent pas sur la cartographie d'occupation des sols mais sur l'ingénierie des mesures spatiales et l'analyse d'images maritimes ; l'une accepte une thèse en télédétection et demande plus de cinq ans, l'autre est un contrat temporaire ouvert au-delà de bac plus deux.",
+    "week": [
+      "Étudier les processus physiques du rayonnement de surfaces et de l'atmosphère et leur interaction avec les capteurs.",
+      "Définir des algorithmes de traitement scientifique : qualité d'image, étalonnage de capteurs.",
+      "Contribuer à l'élaboration de produits de niveau deux pour des missions spatiales de l'Agence spatiale européenne.",
+      "Analyser des images satellites à haute résolution et les corréler avec d'autres données.",
+      "Planifier et simuler la programmation de satellites sur plusieurs constellations, ou lancer un service de traitement pour un client."
+    ],
+    "skills": [
+      {
+        "text": "Physique du signal : rayonnement visible, proche infrarouge et infrarouge thermique, transfert radiatif",
+        "phd": true
+      },
+      {
+        "text": "Algorithmes de traitement scientifique d'images satellites, étalonnage et qualité image",
+        "phd": true
+      },
+      {
+        "text": "Programmation scientifique : Python, Fortran, clusters Linux",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'étude en français ou en anglais",
+        "phd": true
+      },
+      {
+        "text": "Analyse d'images à haute résolution et corrélation avec d'autres données",
+        "phd": false
+      },
+      {
+        "text": "Programmation de capteurs et planification de prises de vues",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Pour le poste d'ingénieur d'études en physique de la mesure : bac plus cinq d'une école d'ingénieur ou équivalent, ou thèse avec une spécialisation en télédétection, transfert radiatif ou optique, et plus de cinq ans d'expérience.",
+      "Pour le poste d'analyste d'imagerie satellite : une formation supérieure à bac plus deux (ou équivalent militaire), une connaissance du monde maritime et du comportement des navires en mer, de l'anglais ; l'offre est un contrat temporaire."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire de ce métier : les fiches par famille de l'Apec ne le citent pas, et aucune des deux offres lues n'affiche de salaire."
+    },
+    "employers": [
+      "CS, société d'ingénierie de systèmes critiques et filiale du groupe Sopra Steria, dont l'unité Espace de Toulouse recrute pour des missions de l'Agence spatiale européenne.",
+      "CLS (Collecte Localisation Satellites), qui se décrit comme proposant des solutions satellitaires pour l'observation et la surveillance de la Terre, filiale du CNES et de CNP, avec un poste à Plouzané."
+    ],
+    "edge": [
+      "Une thèse en télédétection, en transfert radiatif ou en optique : l'offre de la société d'ingénierie la place au même niveau qu'un diplôme d'ingénieur.",
+      "Une pratique de Python, de Fortran et de clusters Linux : ce sont les outils cités par l'offre de CS.",
+      "La rédaction d'études en français ou en anglais : l'offre la mentionne comme une compétence."
+    ],
+    "pitfalls": [
+      "Viser un poste de cartographe : les deux offres lues portent sur la physique de la mesure et l'analyse d'images maritimes, pas sur des cartes d'occupation des sols.",
+      "Sous-estimer le critère d'expérience : l'offre d'ingénierie demande plus de cinq ans, même avec une thèse.",
+      "Ignorer les horaires de l'analyse d'imagerie : l'offre de CLS parle d'horaires variables en semaine et le week-end, avec des livrables attendus en vingt minutes à quelques heures selon le client."
+    ],
+    "notForYou": [
+      "Vous voulez produire des cartes thématiques pour une collectivité plutôt que travailler sur la physique du signal ou les flux d'images satellites.",
+      "Vous ne supportez pas les horaires décalés ni la pression des délais."
+    ],
+    "thisWeek": "Lisez l'offre de la société d'ingénierie, notez les missions spatiales qu'elle cite (LSTM, CHIME) et lisez la page publique de présentation de l'une d'elles pour repérer les produits de niveau deux attendus.",
+    "jobAd": {
+      "title": "Ingénieur(e) d'études en télédétection / Analyste imagerie satellite",
+      "employer": "Société d'ingénierie spatiale ou opérateur de données satellitaires",
+      "context": "Une équipe spatiale cherche une personne pour passer du signal mesuré par le capteur à un produit utilisable, soit en développant des algorithmes de traitement, soit en analysant des images pour des clients.",
+      "missions": [
+        "Étudier et développer les processus physiques du rayonnement des surfaces et de l'atmosphère et leur interaction avec les capteurs.",
+        "Définir les algorithmes de traitement scientifique sur la qualité image et l'étalonnage des capteurs.",
+        "Contribuer aux méthodes d'élaboration de produits de niveau deux pour des missions spatiales européennes.",
+        "Analyser des images satellites à haute résolution et les corréler avec d'autres données.",
+        "Suivre les outils d'acquisition et de programmation des satellites, simuler et planifier les prises de vues sur plusieurs constellations.",
+        "Lancer un service de traitement et d'analyse pour un client, assurer le support technique et améliorer la chaîne de traitement."
+      ],
+      "profile": [
+        "Bac plus cinq d'une école d'ingénieur ou équivalent, ou thèse en télédétection, transfert radiatif ou optique ; ou formation supérieure à bac plus deux pour l'analyse d'imagerie.",
+        "Plus de cinq ans d'expérience pour le poste d'ingénierie ; une expérience de production et de travail en équipe pour le poste d'analyse.",
+        "Maîtrise des processus physiques de génération du signal (visible, proche infrarouge, infrarouge thermique) ; Python, Fortran et cluster Linux.",
+        "Connaissance du monde maritime et du comportement des navires en mer pour l'analyse d'imagerie ; anglais ; méthode, rigueur, travail en équipe.",
+        "Rédaction de rapports d'étude en français ou en anglais."
+      ],
+      "conditions": [
+        "CDI à Toulouse pour le poste d'ingénierie ; contrat temporaire à Plouzané pour le poste d'analyse.",
+        "Aucun salaire affiché dans les deux offres.",
+        "Horaires variables en semaine et le week-end pour le poste d'analyse, avec des déplacements ponctuels en France."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The remote sensing analyst uses satellite images and measurements to draw out reliable information: a surface product, an image quality figure, a detection. The two ads read are not about land-use mapping but about space measurement engineering and maritime image analysis; one accepts a thesis in remote sensing and asks for more than five years, the other is a temporary contract open above a two-year degree.",
+    "week": [
+      "Study the physical processes of surface and atmospheric radiation and their interaction with sensors.",
+      "Define scientific processing algorithms: image quality, sensor calibration.",
+      "Contribute to the development of level two products for European Space Agency missions.",
+      "Analyse high-resolution satellite images and correlate them with other data.",
+      "Plan and simulate satellite tasking across several constellations, or launch a processing service for a client."
+    ],
+    "skills": [
+      {
+        "text": "Signal physics: visible, near-infrared and thermal infrared radiation, radiative transfer",
+        "phd": true
+      },
+      {
+        "text": "Scientific satellite image processing algorithms, calibration and image quality",
+        "phd": true
+      },
+      {
+        "text": "Scientific programming: Python, Fortran, Linux clusters",
+        "phd": true
+      },
+      {
+        "text": "Writing study reports in French or English",
+        "phd": true
+      },
+      {
+        "text": "Analysing high-resolution images and correlating them with other data",
+        "phd": false
+      },
+      {
+        "text": "Sensor tasking and image planning",
+        "phd": false
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "For the measurement physics studies engineer post: a master's level from an engineering school or equivalent, or a thesis with a specialisation in remote sensing, radiative transfer or optics, and more than five years of experience.",
+      "For the satellite imagery analyst post: higher education above a two-year degree (or military equivalent), knowledge of the maritime world and vessel behaviour at sea, English; the ad is a temporary contract."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the pay of this job: the Apec family sheets do not list it, and neither of the two ads read shows a salary."
+    },
+    "employers": [
+      "CS, a critical-systems engineering company and subsidiary of the Sopra Steria group, whose Toulouse space unit is hiring for European Space Agency missions.",
+      "CLS (Collecte Localisation Satellites), which describes itself as offering satellite solutions for Earth observation and monitoring, a subsidiary of CNES and CNP, with a post in Plouzané."
+    ],
+    "edge": [
+      "A thesis in remote sensing, radiative transfer or optics: the engineering company's ad places it on a par with an engineering degree.",
+      "Practice in Python, Fortran and Linux clusters: these are the tools named.",
+      "Writing studies in French or English: the ad lists it as a skill."
+    ],
+    "pitfalls": [
+      "Aiming at a cartographer post: the two ads read are about measurement physics and maritime image analysis, not land-use maps.",
+      "Underestimating the experience criterion: the engineering ad asks for more than five years, even with a thesis.",
+      "Ignoring the hours of imagery analysis: the CLS ad speaks of variable hours on weekdays and weekends, with deliverables expected within about twenty minutes to a few hours depending on the client."
+    ],
+    "notForYou": [
+      "You want to produce thematic maps for a local authority rather than work on signal physics or satellite image flows.",
+      "You cannot stand irregular hours or deadline pressure."
+    ],
+    "thisWeek": "Read the engineering company's ad, note the space missions it cites (LSTM, CHIME) and read the public presentation page of one of them to spot the level two products expected.",
+    "jobAd": {
+      "title": "Remote sensing studies engineer / Satellite imagery analyst",
+      "employer": "Space engineering company or satellite data operator",
+      "context": "A space team is looking for someone to go from the signal measured by the sensor to a usable product, either by developing processing algorithms or by analysing images for clients.",
+      "missions": [
+        "Study and develop the physical processes of surface and atmospheric radiation and their interaction with sensors.",
+        "Define the scientific processing algorithms on image quality and sensor calibration.",
+        "Contribute to the methods for building level two products for European space missions.",
+        "Analyse high-resolution satellite images and correlate them with other data.",
+        "Follow the satellite acquisition and tasking tools, simulate and plan image acquisitions across several constellations.",
+        "Launch a processing and analysis service for a client, provide technical support and improve the processing chain."
+      ],
+      "profile": [
+        "Master's level from an engineering school or equivalent, or a thesis in remote sensing, radiative transfer or optics; or higher education above a two-year degree for imagery analysis.",
+        "More than five years of experience for the engineering post; production and teamwork experience for the analysis post.",
+        "Command of the physical processes of signal generation (visible, near-infrared, thermal infrared); Python, Fortran and Linux cluster.",
+        "Knowledge of the maritime world and vessel behaviour at sea for imagery analysis; English; method, rigour, teamwork.",
+        "Writing study reports in French or English."
+      ],
+      "conditions": [
+        "Permanent contract in Toulouse for the engineering post; temporary contract in Plouzané for the analysis post.",
+        "No salary shown in the two ads.",
+        "Variable hours on weekdays and weekends for the analysis post, with occasional travel in France."
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "decarbonized-energy-quality-inspector",
+  "slug": "controleur-technique-qualite-energies-decarbonees",
+  "updated": "2026-12-22",
+  "titles": [
+    "Contrôleur technique qualité",
+    "Inspecteur qualité",
+    "Inspecteur qualité éolien",
+    "Contrôleur qualité nucléaire",
+    "Ingénieur qualité fournisseurs",
+    "Quality inspector"
+  ],
+  "search": "inspecteur qualité nucléaire éolien",
+  "research": false,
+  "related": [
+    "nuclear-safety-engineer",
+    "ndt-specialist",
+    "metrology-technician-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Université Paris-Saclay, certification Contrôleur technique qualité des installations et équipements des énergies décarbonées (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.universite-paris-saclay.fr/controleur-technique-qualite-des-installations-et-equipements-des-energies-decarbonees"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Inspecteur Qualité F/H, EDF Recrute (annonce Framatome, Beaumont-Hague, CDI, mise en ligne le 5 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-26370",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Inspecteur qualité (F/H), Michael Page (client de l'éolien non nommé, intérim de six mois, Saint-Nazaire, mise à jour le 30 juillet 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/inspecteur-qualit%C3%A9-fh/ref/jn-062026-7040068",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Qualité Fournisseurs F/H, EDF Recrute (annonce Framatome, Jeumont, CDI, mise en ligne le 12 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-26491",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Contrôleur soudeur F/H, EDF Recrute (annonce Framatome, Jeumont, CDD, mise en ligne le 25 septembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-27840",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le contrôleur technique qualité vérifie que les pièces, les équipements et les installations des filières bas carbone (nucléaire, éolien, solaire) respectent les exigences du contrat et de la réglementation, de la fabrication à la mise en service. C'est un métier de dossier et d'atelier. Les offres lues demandent un niveau de technicien supérieur en qualité pour les postes d'inspecteur et un master QHSE pour le poste d'ingénieur : aucune ne cite un doctorat.",
+    "week": [
+      "Contrôler des pièces fabriquées et vérifier les procès-verbaux et les rapports de contrôle qui les accompagnent.",
+      "Suivre le plan de surveillance d'un fournisseur et rédiger le résultat de chaque action de surveillance.",
+      "Ouvrir, suivre et clore les non-conformités et les fiches d'écart.",
+      "Valider la documentation finale d'une fourniture avant sa livraison.",
+      "Arrêter une opération quand la conformité du produit n'est plus assurée, puis définir avec le management les conditions de reprise.",
+      "Auditer un fournisseur et l'aider à améliorer sa qualité documentaire."
+    ],
+    "skills": [
+      {
+        "text": "Lecture de plans, de gammes de fabrication et de plans de contrôle",
+        "phd": false
+      },
+      {
+        "text": "Contrôles dimensionnels et contrôles non destructifs (une certification COFREND de niveau deux en radiographie ou en contrôle visuel est citée comme un atout)",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du soudage, de la chaudronnerie, de la tuyauterie ou de la mécanique, en environnement nucléaire pour les postes du nucléaire",
+        "phd": false
+      },
+      {
+        "text": "Traitement des non-conformités et analyse de causes (méthode des huit disciplines, QRQC)",
+        "phd": false
+      },
+      {
+        "text": "Rédaction de rapports de contrôle rigoureux et traçables",
+        "phd": true
+      },
+      {
+        "text": "Esprit critique et souci du détail devant des données ou des documents",
+        "phd": true
+      },
+      {
+        "text": "Anglais de travail, exigé dans l'offre d'ingénieur qualité fournisseurs",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le poste d'inspecteur qualité de Beaumont-Hague demande une formation de technicien supérieur en qualité et une expérience significative du soudage, de la chaudronnerie, de la tuyauterie ou de la mécanique en environnement nucléaire.",
+      "La certification de l'Université Paris-Saclay « contrôleur technique qualité des installations et équipements des énergies décarbonées » dure douze mois pour quatre cents heures et se prépare en formation continue, en alternance ou par validation des acquis ; elle est de niveau licence, vise le nucléaire, le photovoltaïque et l'éolien, et demande une expérience professionnelle significative dans un secteur technique.",
+      "Les emplois d'entrée peuvent être temporaires : l'offre d'inspecteur éolien lue est en intérim de six mois, celle de contrôleur soudeur nucléaire en CDD.",
+      "Le poste d'ingénieur qualité fournisseurs de Jeumont demande un master QHSE ou équivalent et cinq ans d'expérience : c'est le palier ingénieur."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de la qualité » : médiane de 51 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 76 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres concernent des cadres déjà en poste, tous âges confondus : ce ne sont pas des salaires d'embauche. Les offres d'inspecteur lues affichent des fourchettes nettement plus basses, indiquées dans la fiche de poste type ; celle d'ingénieur, de niveau master, en affiche une plus proche."
+    },
+    "employers": [
+      "Framatome, dont les annonces lues sont publiées sur le site EDF Recrute (sites de Beaumont-Hague et de Jeumont).",
+      "Des fabricants de l'éolien : l'annonce lue à Saint-Nazaire est publiée par Michael Page pour un client du secteur éolien, sans le nommer.",
+      "Les cabinets de recrutement et d'intérim qui publient ces postes pour leurs clients industriels."
+    ],
+    "edge": [
+      "Une expérience concrète du soudage, de la chaudronnerie ou de la tuyauterie en environnement nucléaire, demandée explicitement.",
+      "Une certification de contrôle non destructif de niveau deux, citée comme un atout.",
+      "Savoir conduire une analyse de causes structurée et rédiger un écart que le fournisseur comprend du premier coup."
+    ],
+    "pitfalls": [
+      "Croire que le métier récompense un diplôme élevé : les offres lues posent surtout une exigence d'expérience d'atelier ou de site, qu'un parcours de laboratoire ne remplit pas.",
+      "Négliger le rythme : l'offre éolienne lue annonce des équipes alternées ou de nuit.",
+      "Sous-estimer la fermeté demandée : le poste inclut de décider d'arrêter une opération."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir ou modéliser plutôt que contrôler et documenter.",
+      "Vous n'êtes pas à l'aise pour dire non à un fournisseur ou à une équipe de production.",
+      "Vous refusez les horaires postés ou les déplacements fréquents."
+    ],
+    "thisWeek": "Ouvrez l'offre « Inspecteur Qualité » de Beaumont-Hague sur EDF Recrute, notez les savoir-faire de terrain demandés et repérez celui que vous pourriez acquérir par un stage ou une formation courte.",
+    "jobAd": {
+      "title": "Inspecteur(trice) qualité (fabrication, énergies bas carbone)",
+      "employer": "Industriel du nucléaire ou de l'éolien",
+      "context": "Un industriel qui fabrique des pièces pour le nucléaire ou l'éolien cherche une personne chargée de vérifier la conformité des fabrications, chez ses fournisseurs ou dans ses ateliers, avant livraison.",
+      "missions": [
+        "Vérifier que les exigences du contrat sont prises en compte à chaque étape de la fabrication, du montage ou de la maintenance.",
+        "Mettre en œuvre le plan de surveillance ou le plan de contrôle et tenir les enregistrements à jour.",
+        "Réaliser les contrôles dimensionnels et les contrôles non destructifs et en interpréter les résultats.",
+        "Rédiger les procès-verbaux de contrôle et valider la documentation finale.",
+        "Ouvrir et suivre les non-conformités et les écarts, jusqu'à leur clôture.",
+        "Décider l'arrêt d'une opération quand la conformité n'est plus assurée.",
+        "Représenter l'entreprise auprès des fournisseurs lors des actions de surveillance."
+      ],
+      "profile": [
+        "Formation de technicien supérieur en qualité, en métallurgie ou en chaudronnerie pour les postes d'inspecteur ; master QHSE pour le poste d'ingénieur.",
+        "Expérience significative du soudage, de la chaudronnerie, de la tuyauterie ou du contrôle qualité industriel ; de deux à cinq ans sur les postes de contrôleur, cinq ans sur le poste d'ingénieur.",
+        "Maîtrise des instruments de mesure et lecture de plans techniques.",
+        "Connaissance des méthodes d'analyse de causes et d'un système de management de la qualité.",
+        "Rigueur, sens de l'analyse et capacité à communiquer avec la production, la qualité et les inspections."
+      ],
+      "conditions": [
+        "CDI à Beaumont-Hague, annonce mise en ligne en décembre 2026 ; salaire annoncé de 30 000 à 35 000 € brut par an (offre Inspecteur Qualité F/H, EDF Recrute, consultée en décembre 2026).",
+        "Intérim de six mois à Saint-Nazaire dans l'éolien, en deux-huit ou en nuit fixe ; salaire annoncé de 33 000 à 36 000 € par an (offre Inspecteur qualité (F/H), Michael Page, consultée en décembre 2026).",
+        "Pour comparaison, le poste d'ingénieur qualité fournisseurs à Jeumont, en CDI, affiche de 45 000 à 55 000 € brut par an (offre Ingénieur Qualité Fournisseurs F/H, EDF Recrute, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The quality technical inspector checks that the parts, equipment and installations of low-carbon industries (nuclear, wind, solar) meet contract and regulatory requirements, from manufacturing to commissioning. It is a job of files and workshops. The ads read ask for a higher technician level in quality for inspector posts and a master's in QHSE for the engineer post: none mentions a doctorate.",
+    "week": [
+      "Inspect manufactured parts and check the test records and inspection reports that come with them.",
+      "Follow a supplier's surveillance plan and write up the result of each surveillance action.",
+      "Open, follow and close non-conformities and deviation sheets.",
+      "Validate the final documentation of a supply before delivery.",
+      "Stop an operation when product conformity is no longer assured, then agree the conditions of restart with management.",
+      "Audit a supplier and help it improve its documentation quality."
+    ],
+    "skills": [
+      {
+        "text": "Reading drawings, manufacturing routings and control plans",
+        "phd": false
+      },
+      {
+        "text": "Dimensional checks and non-destructive testing (a COFREND level-two certification in radiography or visual testing is cited as an asset)",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of welding, boilermaking, piping or mechanics, in a nuclear environment for nuclear posts",
+        "phd": false
+      },
+      {
+        "text": "Handling non-conformities and root-cause analysis (eight disciplines method, QRQC)",
+        "phd": false
+      },
+      {
+        "text": "Writing rigorous, traceable inspection reports",
+        "phd": true
+      },
+      {
+        "text": "Critical thinking and attention to detail with data or documents",
+        "phd": true
+      },
+      {
+        "text": "Working English, required in the supplier quality engineer ad",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The quality inspector post in Beaumont-Hague asks for a higher technician training in quality and significant experience in welding, boilermaking, piping or mechanics in a nuclear environment.",
+      "The Université Paris-Saclay certification \"quality technical inspector for low-carbon energy installations and equipment\" lasts twelve months for four hundred hours and is taken as continuing education, work-study or through validation of prior experience; it is at bachelor's level, targets nuclear, photovoltaic and wind, and asks for significant professional experience in a technical sector.",
+      "Entry jobs can be temporary: the wind inspector ad read is a six-month temp contract, the nuclear welding inspector one a fixed-term contract.",
+      "The supplier quality engineer post in Jeumont asks for a master's in QHSE or equivalent and five years of experience: this is the engineer step."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"quality jobs\": median €51k gross per year among private-sector managers; 80% earn between €38k and €76k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures concern managers already in post, all ages together: they are not starting salaries. The inspector ads read advertise clearly lower ranges, given in the typical job ad; the master's-level engineer ad advertises a closer one."
+    },
+    "employers": [
+      "Framatome, whose ads read are published on the EDF Recrute site (Beaumont-Hague and Jeumont sites).",
+      "Wind manufacturers: the Saint-Nazaire ad read is published by Michael Page for a wind-sector client, unnamed.",
+      "Recruitment and temp agencies that publish these posts for their industrial clients."
+    ],
+    "edge": [
+      "Hands-on experience of welding, boilermaking or piping in a nuclear environment, explicitly requested.",
+      "A level-two non-destructive testing certification, cited as an asset.",
+      "Being able to run a structured root-cause analysis and write a deviation the supplier understands first time."
+    ],
+    "pitfalls": [
+      "Believing the job rewards a high degree: the ads read mainly set a workshop or site experience requirement that a laboratory background does not meet.",
+      "Overlooking the schedule: the wind ad read announces alternating or night shifts.",
+      "Underestimating the firmness required: the post includes deciding to stop an operation."
+    ],
+    "notForYou": [
+      "You want to design or model rather than inspect and document.",
+      "You are not comfortable saying no to a supplier or a production team.",
+      "You refuse shift work or frequent travel."
+    ],
+    "thisWeek": "Open the Beaumont-Hague \"Inspecteur Qualité\" ad on EDF Recrute, note the hands-on skills it asks for and pick the one you could acquire through an internship or a short course.",
+    "jobAd": {
+      "title": "Quality inspector (manufacturing, low-carbon energy)",
+      "employer": "Nuclear or wind industrial manufacturer",
+      "context": "An industrial company that makes parts for nuclear or wind power looks for someone to check the conformity of manufacturing, at its suppliers or in its workshops, before delivery.",
+      "missions": [
+        "Check that contract requirements are taken into account at each stage of manufacturing, assembly or maintenance.",
+        "Implement the surveillance plan or control plan and keep the records up to date.",
+        "Carry out dimensional checks and non-destructive tests and interpret the results.",
+        "Write inspection records and validate the final documentation.",
+        "Open and follow non-conformities and deviations until they are closed.",
+        "Decide to stop an operation when conformity is no longer assured.",
+        "Represent the company with suppliers during surveillance actions."
+      ],
+      "profile": [
+        "Higher technician training in quality, metallurgy or boilermaking for inspector posts; a master's in QHSE for the engineer post.",
+        "Significant experience of welding, boilermaking, piping or industrial quality control; two to five years for inspector posts, five years for the engineer post.",
+        "Command of measuring instruments and reading of technical drawings.",
+        "Knowledge of root-cause analysis methods and of a quality management system.",
+        "Rigour, analytical sense and the ability to communicate with production, quality and inspections."
+      ],
+      "conditions": [
+        "Permanent contract in Beaumont-Hague, ad posted in December 2026; salary advertised at €30,000 to €35,000 gross per year (Inspecteur Qualité F/H ad, EDF Recrute, consulted December 2026).",
+        "Six-month temporary contract in Saint-Nazaire in wind power, on two-shift or fixed night work; salary advertised at €33,000 to €36,000 per year (Inspecteur qualité (F/H) ad, Michael Page, consulted December 2026).",
+        "For comparison, the supplier quality engineer post in Jeumont, permanent, advertises €45,000 to €55,000 gross per year (Ingénieur Qualité Fournisseurs F/H ad, EDF Recrute, consulted December 2026)."
+      ]
+    }
+  }
+}

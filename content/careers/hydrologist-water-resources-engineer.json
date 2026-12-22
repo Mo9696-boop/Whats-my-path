@@ -1,0 +1,263 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "hydrologist-water-resources-engineer",
+  "slug": "ingenieur-hydrologue",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur hydrologue",
+    "Ingénieur hydrologue hydraulicien",
+    "Ingénieur études hydrauliques",
+    "Chargé d'études hydrologie hydraulique",
+    "Chef de projets hydraulique fluviale",
+    "Hydrologist"
+  ],
+  "search": "ingénieur hydrologue",
+  "research": false,
+  "related": [
+    "polluted-sites-soils-project-manager",
+    "air-quality-emissions-engineer",
+    "environment-climate-consultant"
+  ],
+  "sources": [
+    {
+      "name": "Apec, fiche métier Hydraulicien (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/etudes-recherche-et-developpement/hydraulicien.html"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieure / Ingénieur hydrologue F/H, Apec (EDF, unité d'ingénierie DTG, Toulouse, publiée le 11/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179973614W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Cheffe / Chef de projets MOE Hydraulique fluviale F/H, Apec (Artelia, Bordeaux, publiée le 21/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180035386W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre EAU- Ingénieur de Projet Aménagements Hydrauliques & Milieux Aquatiques, Apec (Antea Group, Fresnes-lès-Montauban ou Nancy, publiée le 21/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180024700W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé de Projets en Hydraulique Urbaine spécialisé en modélisation (F/H/NG) F/H, Apec (SCE - Groupe KERAN, Montrouge, publiée le 17/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180015490W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur hydrologue étudie les débits, les crues, les étiages et les apports en eau, puis les traduit en études pour des producteurs d'énergie, des collectivités ou des maîtres d'ouvrage. Les offres lues mêlent hydrologie, statistiques, modélisation hydraulique et suivi de projet, et demandent de trois à cinq ans d'expérience : l'Apec indique toutefois que le métier d'hydraulicien est accessible en début de carrière en bureau d'études.",
+    "week": [
+      "Réaliser une étude de crue ou de pluie extrême en traitant des séries de mesures et en mobilisant statistiques et programmation.",
+      "Mener une étude d'étiage ou d'apports en eau, en intégrant le changement climatique.",
+      "Construire, caler et exploiter un modèle hydraulique d'un cours d'eau ou d'un réseau pour comparer des scénarios d'aménagement.",
+      "Rédiger une étude réglementaire, par exemple une étude de dangers de digue ou la gestion des eaux pluviales d'un aménagement.",
+      "Suivre un projet : budget, délais, échanges avec le client, qualité des livrables, réponse à un appel d'offres."
+    ],
+    "skills": [
+      {
+        "text": "Statistiques et traitement de séries de données hydrologiques",
+        "phd": true
+      },
+      {
+        "text": "Programmation en R ou Python",
+        "phd": true
+      },
+      {
+        "text": "Modélisation numérique hydrologique et hydraulique, à surface libre ou en charge",
+        "phd": true
+      },
+      {
+        "text": "Rédaction d'études et de rapports techniques",
+        "phd": true
+      },
+      {
+        "text": "Outils de modélisation hydraulique (HEC-RAS, EPANET, Porteau, InfoWorks, Mike) et SIG",
+        "phd": false
+      },
+      {
+        "text": "Réglementation sur l'eau et l'environnement, marchés publics",
+        "phd": false
+      },
+      {
+        "text": "Conduite de projet de maîtrise d'œuvre : budget, délais, relation client",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Bureau d'études en eau et aménagement : l'Apec indique que le poste d'hydraulicien est accessible en début de carrière en bureau d'études, avec un master ou une école d'ingénieurs en mécanique des fluides, hydrologie ou hydraulique ; les offres de chargé de projets lues demandent toutefois trois à cinq ans.",
+      "Unité d'ingénierie d'un énergéticien : l'offre d'EDF pour un ingénieur hydrologue demande cinq ans mais décrit surtout une expérience d'utilisation de modèles, d'analyse et de manipulation de jeux de données ; présentez votre thèse sous cet angle.",
+      "Hydraulique urbaine pour les collectivités : l'offre de SCE (modélisation de réseaux d'eau potable et d'assainissement) vise une personne de formation hydraulique urbaine, génie de l'eau ou environnement."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche Apec « Hydraulicien » : sur les offres d'emploi, 80 % proposent entre 31 et 50 k€ brut annuel, pour une moyenne de 40 k€ (fiche consultée en décembre 2026).",
+          "source": 0
+        },
+        {
+          "text": "Famille Apec « métiers de l'ingénierie énergétique et environnementale », qui inclut l'hydraulicien : médiane de 45 k€ brut annuel chez les cadres du privé en poste ; 80 % gagnent entre 33 et 62 k€ (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "La famille regroupe des cadres déjà en poste, tous âges confondus, et la fiche des salaires proposés dans des offres : ce ne sont pas des salaires d'embauche après une thèse. Aucune fiche Apec ne porte sur l'hydrologue seul."
+    },
+    "employers": [
+      "EDF, dont l'unité d'ingénierie DTG produit des prévisions hydrométéorologiques et des études hydrologiques pour les producteurs d'électricité du groupe.",
+      "Bureaux d'études et groupes d'ingénierie en eau : Artelia (ouvrages de protection contre les crues, digues, renaturation de cours d'eau), Antea Group (aménagements hydrauliques et milieux aquatiques), SCE, groupe Keran (réseaux d'eau potable et d'assainissement).",
+      "Clients de ces bureaux d'études : collectivités et autres acteurs publics, majoritaires dans l'offre de SCE, et maîtres d'ouvrage de digues et d'ouvrages hydrauliques."
+    ],
+    "edge": [
+      "Une maîtrise de la statistique pour les débits et pluies extrêmes et d'un langage (R ou Python) : l'offre d'EDF les place au cœur du poste.",
+      "Savoir présenter une thèse comme une expérience de modèles et de jeux de données.",
+      "La capacité à vulgariser un résultat technique pour un client, citée par l'Apec parmi les savoir-être de l'hydraulicien."
+    ],
+    "pitfalls": [
+      "Viser uniquement l'hydrologie pure : une partie des offres lues porte sur l'hydraulique, les ouvrages et la maîtrise d'œuvre.",
+      "Sous-estimer la part de gestion de projet et de réponse aux appels d'offres, présente dans les offres des bureaux d'études.",
+      "Croire que la thèse suffit : trois offres sur quatre demandent cinq ans, et la quatrième trois ans dans son texte (quatre ans minimum dans son en-tête)."
+    ],
+    "notForYou": [
+      "Vous voulez publier ou rester sur de la recherche fondamentale en hydrologie.",
+      "Vous n'aimez pas la dimension projet, client et suivi de travaux."
+    ],
+    "thisWeek": "Choisissez une offre d'hydrologue ou d'hydraulicien sur l'Apec et listez ses outils (HEC-RAS, EPANET, R, Python, SIG) ; repérez ceux que vous avez déjà utilisés et un jeu de données ouvert pour vous exercer sur les autres.",
+    "jobAd": {
+      "title": "Ingénieur(e) hydrologue / hydraulicien(ne)",
+      "employer": "Unité d'ingénierie d'un énergéticien ou bureau d'études en eau et aménagement",
+      "context": "Un service d'ingénierie de l'eau cherche une personne pour produire des études de crues, d'étiages et d'apports en eau, ou pour concevoir et suivre des aménagements hydrauliques, en lien avec des clients publics et privés.",
+      "missions": [
+        "Réaliser des études de crues et de pluies extrêmes, d'étiage et d'apports en eau, en intégrant le changement climatique.",
+        "Construire, caler et exploiter des modèles hydrauliques de cours d'eau ou de réseaux d'eau potable et d'assainissement, et comparer des scénarios.",
+        "Concevoir des aménagements et assurer la maîtrise d'œuvre : protection contre les crues, digues, seuils, renaturation de cours d'eau.",
+        "Rédiger des études réglementaires, comme l'étude de dangers d'une digue ou la gestion des eaux pluviales.",
+        "Gérer les projets sur les plans technique, financier et contractuel, et animer les réunions avec les acteurs.",
+        "Participer au développement commercial : appels d'offres et relation client, ou développer des outils et méthodes."
+      ],
+      "profile": [
+        "Formation d'ingénieur ou de master en hydraulique, hydrologie, génie de l'eau ou environnement ; l'offre d'Artelia accepte aussi le génie civil, les travaux publics ou la géotechnique.",
+        "Expérience demandée : cinq ans chez EDF, Artelia et SCE (en bureau d'études pour les deux dernières), trois ans dans le texte de l'offre d'Antea Group (quatre ans minimum dans l'en-tête).",
+        "Statistiques et programmation en R ou Python pour l'hydrologie ; outils de modélisation hydraulique et SIG pour les bureaux d'études.",
+        "Capacités relationnelles et rédactionnelles, autonomie, sens de l'organisation.",
+        "Permis B, car des déplacements sur le terrain sont possibles."
+      ],
+      "conditions": [
+        "CDI, à pourvoir dès que possible ; télétravail possible selon l'employeur.",
+        "Salaire annoncé de 40 000 à 55 000 € brut annuels, selon diplôme et expérience (offre Ingénieure / Ingénieur hydrologue F/H, Apec, consultée en décembre 2026).",
+        "Salaire annoncé de 40 000 à 55 000 € brut annuels pour le poste de chef de projets en hydraulique fluviale (offre Cheffe / Chef de projets MOE Hydraulique fluviale F/H, Apec, consultée en décembre 2026).",
+        "Les deux autres offres lues (Antea Group, SCE) n'affichent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The hydrologist studies flows, floods, low flows and water inputs, then turns them into studies for energy producers, local authorities or project owners. The ads read mix hydrology, statistics, hydraulic modelling and project follow-up, and ask for three to five years of experience: Apec nonetheless states that the hydraulic engineer job is open early in a career in an engineering consultancy.",
+    "week": [
+      "Carry out a flood or extreme rainfall study by processing measurement series with statistics and programming.",
+      "Run a low-flow or water inflow study, taking climate change into account.",
+      "Build, calibrate and run a hydraulic model of a river or a network to compare development scenarios.",
+      "Write a regulatory study, for example a levee hazard study or the stormwater management of a development.",
+      "Follow a project: budget, deadlines, exchanges with the client, deliverable quality, answering a tender."
+    ],
+    "skills": [
+      {
+        "text": "Statistics and processing of hydrological data series",
+        "phd": true
+      },
+      {
+        "text": "Programming in R or Python",
+        "phd": true
+      },
+      {
+        "text": "Numerical hydrological and hydraulic modelling, free-surface or pressurised",
+        "phd": true
+      },
+      {
+        "text": "Writing studies and technical reports",
+        "phd": true
+      },
+      {
+        "text": "Hydraulic modelling tools (HEC-RAS, EPANET, Porteau, InfoWorks, Mike) and GIS",
+        "phd": false
+      },
+      {
+        "text": "Water and environmental regulation, public procurement",
+        "phd": false
+      },
+      {
+        "text": "Running design-and-supervision projects: budget, deadlines, client relations",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Water and development engineering consultancy: Apec states the hydraulic engineer post is open early in a career in a consultancy, with a master's or an engineering school in fluid mechanics, hydrology or hydraulics; the project officer ads read nonetheless ask for three to five years.",
+      "Engineering unit of an energy company: EDF's hydrologist ad asks for five years but mostly describes experience in using models, analysing and handling datasets; present your thesis from that angle.",
+      "Urban hydraulics for local authorities: SCE's ad (modelling drinking water and sewer networks) targets someone trained in urban hydraulics, water engineering or environment."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec job sheet \"Hydraulic engineer\": across job ads, 80% offer between €31k and €50k gross per year, with an average of €40k (sheet consulted December 2026).",
+          "source": 0
+        },
+        {
+          "text": "Apec family \"energy and environmental engineering jobs\", which includes the hydraulic engineer: median €45k gross per year among private-sector managers in post; 80% earn between €33k and €62k (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "The family groups managers already in post, all ages together, and the sheet salaries offered in ads: neither is a starting salary after a PhD. No Apec sheet covers the hydrologist alone."
+    },
+    "employers": [
+      "EDF, whose DTG engineering unit produces hydrometeorological forecasts and hydrological studies for the group's electricity producers.",
+      "Water and development engineering consultancies and groups: Artelia (flood protection works, levees, river restoration), Antea Group (hydraulic developments and aquatic environments), SCE, Keran group (drinking water and sewer networks).",
+      "Clients of these consultancies: local authorities and other public bodies, the majority in SCE's ad, and owners of levees and hydraulic structures."
+    ],
+    "edge": [
+      "Command of statistics for extreme flows and rainfall and a language (R or Python): EDF's ad puts them at the heart of the post.",
+      "Knowing how to present a thesis as experience with models and datasets.",
+      "The ability to explain a technical result to a client, which Apec lists among the hydraulic engineer's soft skills."
+    ],
+    "pitfalls": [
+      "Aiming only at pure hydrology: part of the ads read cover hydraulics, structures and works supervision.",
+      "Underestimating project management and tender answering, present in the consultancies' ads.",
+      "Believing the thesis is enough: three ads out of four ask for five years, and the fourth three years in its text (four years minimum in its header)."
+    ],
+    "notForYou": [
+      "You want to publish or stay in fundamental hydrology research.",
+      "You dislike the project, client and works follow-up side."
+    ],
+    "thisWeek": "Pick a hydrologist or hydraulic engineer ad on Apec and list its tools (HEC-RAS, EPANET, R, Python, GIS); spot the ones you have already used and an open dataset to practise on the others.",
+    "jobAd": {
+      "title": "Hydrologist / Hydraulic Engineer",
+      "employer": "Engineering unit of an energy company or water and development consultancy",
+      "context": "A water engineering team looks for someone to produce flood, low-flow and water inflow studies, or to design and follow hydraulic developments, working with public and private clients.",
+      "missions": [
+        "Carry out flood and extreme rainfall, low-flow and water inflow studies, taking climate change into account.",
+        "Build, calibrate and run hydraulic models of rivers or of drinking water and sewer networks, and compare scenarios.",
+        "Design developments and supervise their works: flood protection, levees, weirs, river restoration.",
+        "Write regulatory studies, such as a levee hazard study or stormwater management.",
+        "Run projects technically, financially and contractually, and lead meetings with stakeholders.",
+        "Contribute to business development: tenders and client relations, or develop tools and methods."
+      ],
+      "profile": [
+        "Engineering or master's degree in hydraulics, hydrology, water engineering or environment; the Artelia ad also accepts civil engineering, public works or geotechnics.",
+        "Experience asked: five years at EDF, Artelia and SCE (in a design office for the last two), three years in the text of the Antea Group ad (four years minimum in its header).",
+        "Statistics and programming in R or Python for hydrology; hydraulic modelling tools and GIS for the consultancies.",
+        "Relational and writing skills, autonomy, sense of organisation.",
+        "Driving licence, as field trips are possible."
+      ],
+      "conditions": [
+        "Permanent contract, to start as soon as possible; remote work possible depending on the employer.",
+        "Salary advertised at €40,000 to €55,000 gross per year, depending on degree and experience (Ingénieure / Ingénieur hydrologue F/H ad, Apec, consulted December 2026).",
+        "Salary advertised at €40,000 to €55,000 gross per year for the fluvial hydraulics project lead post (Cheffe / Chef de projets MOE Hydraulique fluviale F/H ad, Apec, consulted December 2026).",
+        "The two other ads read (Antea Group, SCE) show no salary."
+      ]
+    }
+  }
+}

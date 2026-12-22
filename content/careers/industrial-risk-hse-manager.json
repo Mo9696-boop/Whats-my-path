@@ -1,0 +1,260 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "industrial-risk-hse-manager",
+  "slug": "responsable-hse-risques-industriels",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable HSE",
+    "Responsable QHSE",
+    "Responsable hygiène sécurité environnement",
+    "Ingénieur HSE",
+    "Coordinateur HSE",
+    "HSE manager"
+  ],
+  "search": "responsable HSE",
+  "research": false,
+  "related": [
+    "hse-technician",
+    "air-quality-emissions-engineer",
+    "quality-systems-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Apec, fiche métier Responsable HSE (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/tous-nos-metiers/services-techniques/responsable-hse.html"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable HSE – Industrie chimique et pharmaceutique - H/F – Rouen 76 F/H, Apec (cabinet Algoe Executive, publiée le 17/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180015107W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Coordinateur HSE Central F/H, Apec (cabinet Victoire Partners, Martigues, publiée le 20/12/2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180025700W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable HSE, Welcome to the Jungle (Avril, Bassens, offre clôturée, publiée le 26 juin 2026)",
+      "url": "https://www.welcometothejungle.com/fr/companies/avril-fr/jobs/responsable-hse_bassens",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable HSE pilote la prévention des risques professionnels et industriels d'un site : analyses de risques, conformité réglementaire, plans d'urgence, relations avec la DREAL et culture sécurité. Aucune des trois offres lues n'est un poste de débutant : elles demandent cinq ans et plus sur un site classé, dont, pour l'une, cinq ans déjà comme responsable HSE dans la chimie. La fiche Apec indique trois ans minimum en management et prévention des risques.",
+    "week": [
+      "Suivre les indicateurs HSE du site, analyser les écarts et piloter les plans d'action correspondants.",
+      "Mettre à jour les analyses de risques et préparer les études de dangers et les dossiers réglementaires pour la DREAL et la préfecture.",
+      "Organiser un exercice de gestion de crise avec les secours extérieurs et tenir à jour le plan d'opération interne.",
+      "Analyser un incident ou un accident, en chercher les causes et définir les actions correctives.",
+      "Tenir les obligations annuelles d'environnement : registre des déchets, déclaration GEREP, suivi des déchets sur la plateforme réglementaire.",
+      "Animer l'équipe HSE, former les équipes et préparer le comité santé, sécurité et conditions de travail."
+    ],
+    "skills": [
+      {
+        "text": "Analyse de données et d'événements pour remonter aux causes d'un incident",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de dossiers techniques et réglementaires",
+        "phd": true
+      },
+      {
+        "text": "Risque chimique et toxicologie industrielle, lecture des fiches de données de sécurité",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": true
+      },
+      {
+        "text": "Réglementation des sites classés (ICPE, Seveso), DUERP, études de dangers",
+        "phd": false
+      },
+      {
+        "text": "Méthodes d'analyse de risques et d'accidents, systèmes de management HSE",
+        "phd": false
+      },
+      {
+        "text": "Animation d'équipe, conduite du changement et culture sécurité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Se former d'abord à la prévention des risques : la fiche Apec cite un master avec une formation complémentaire en HSE, en management de la qualité ou en management des risques, ou des certifications HSE générales ou sectorielles. Aucune des offres lues ne s'adresse à un débutant.",
+      "Viser le poste de responsable ensuite : l'Apec cite généralement trois ans minimum en management et prévention des risques, et les offres lues demandent cinq ans, avec un site classé ICPE ou Seveso.",
+      "Sur un site chimique, miser sur la chimie : l'offre de coordinateur HSE d'un site Seveso exige une spécialisation en chimie et précise qu'une formation généraliste en HSE ne suffit pas."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « métiers en hygiène-sécurité-environnement (HSE) » : médiane de 54 k€ brut annuel chez les cadres du privé en poste ; 80 % gagnent entre 39 et 79 k€ (édition 2025).",
+          "source": 0
+        },
+        {
+          "text": "Fiche Apec « Responsable HSE » : sur les offres d'emploi, 80 % proposent entre 33 et 65 k€ brut annuel, pour une moyenne de 46 k€ (fiche consultée en décembre 2026).",
+          "source": 1
+        }
+      ],
+      "note": "La première famille regroupe des cadres déjà en poste, tous âges confondus, et la seconde des salaires proposés dans des offres : ce ne sont pas des salaires d'embauche après une thèse. Sur les trois offres lues, une seule affiche un salaire, pour un poste de coordinateur."
+    },
+    "employers": [
+      "Sites industriels de chimie et de pharmacie, dont un fabricant de produits pharmaceutiques de base à Rouen, classé Seveso (offre diffusée par le cabinet Algoe Executive).",
+      "Groupes agro-industriels, comme Avril (transformation végétale), qui recrutait un responsable HSE pour deux établissements à Bassens.",
+      "Sites industriels du bassin de l'Étang de Berre classés Seveso seuil haut, dont un opérateur de manutention portuaire (offre diffusée par le cabinet Victoire Partners).",
+      "Cabinets de recrutement comme Algoe Executive ou Victoire Partners, qui publient ces postes sans nommer toujours leur client."
+    ],
+    "edge": [
+      "Une spécialisation en chimie ou en génie des procédés quand le site est chimique : c'est le point bloquant de l'offre de coordinateur.",
+      "Avoir déjà conduit une analyse de risques ou d'accident et pouvoir la raconter avec ses conclusions et ses actions.",
+      "Savoir faire évoluer les comportements : les offres de responsable demandent un leadership et une capacité à installer une culture HSE."
+    ],
+    "pitfalls": [
+      "Croire qu'une thèse remplace l'expérience de site : les offres de responsable lues demandent cinq ans en milieu industriel classé.",
+      "Se présenter en généraliste HSE pour un site chimique : l'offre de coordinateur écarte ce profil sans connaissances approfondies en chimie.",
+      "Sous-estimer l'astreinte et la gestion de crise, qui font partie du poste de responsable d'un site Seveso."
+    ],
+    "notForYou": [
+      "Vous voulez un travail de bureau sans astreinte ni gestion de crise.",
+      "Vous préférez produire des résultats seul plutôt que convaincre des équipes de changer leurs pratiques."
+    ],
+    "thisWeek": "Ouvrez une offre de responsable HSE sur l'Apec et repérez chaque document ou instance cité (étude de dangers, plan d'opération interne, DUERP, déclaration GEREP) ; cherchez pour chacun qui le rédige et qui le contrôle.",
+    "jobAd": {
+      "title": "Responsable HSE (site industriel classé Seveso)",
+      "employer": "Site industriel de chimie ou de pharmacie classé Seveso",
+      "context": "Un site de production classé Seveso cherche une personne rattachée à la direction du site pour piloter sa politique santé, sécurité, environnement et sûreté, et en faire un sujet de culture partagée par les équipes.",
+      "missions": [
+        "Définir, déployer et faire appliquer les procédures et les standards HSE du site, avec des indicateurs et des plans d'action suivis.",
+        "Identifier, évaluer et anticiper les risques des activités, des nouveaux produits et des projets industriels, et garantir la mise à jour des analyses de risques.",
+        "Superviser la préparation des études de dangers et des dossiers réglementaires, dont les demandes d'autorisation d'exploiter.",
+        "Organiser les exercices de crise avec les secours extérieurs, tenir le plan d'opération interne et les dispositifs d'astreinte.",
+        "Analyser les événements accidentels et définir les actions correctives.",
+        "Être l'interlocuteur des autorités (DREAL, préfecture, inspection du travail, pompiers) et manager l'équipe HSE.",
+        "Gérer les déchets et les effluents et tenir les déclarations réglementaires."
+      ],
+      "profile": [
+        "Formation d'ingénieur ou équivalent industriel ; pour un site chimique, une spécialisation en chimie, génie chimique ou génie des procédés est attendue.",
+        "Cinq ans d'expérience au moins : comme responsable HSE dans la chimie dans l'offre de Rouen, avec management d'une équipe HSE de taille significative ; de cinq à sept ans sur un site classé ICPE, idéalement Seveso, dans l'offre d'Avril.",
+        "Bonne connaissance des risques chimiques, des équipements sous pression et des installations complexes.",
+        "Leadership et capacité à installer une culture sécurité, gestion de crise et relations avec les autorités.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI, poste de cadre à pourvoir dès que possible, sans télétravail.",
+        "Le poste de responsable lu n'affiche pas de salaire ; le poste voisin de coordinateur HSE annonce 40 000 à 50 000 € brut annuels (offre Coordinateur HSE Central F/H, Apec, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The HSE manager runs the prevention of occupational and industrial risks on a site: risk analyses, regulatory compliance, emergency plans, relations with the regional environment authority (DREAL) and safety culture. None of the three ads read is an entry-level post: they ask for five years and more on a classified site, one of them for five years already as an HSE manager in chemicals. The Apec sheet states three years minimum in risk management and prevention.",
+    "week": [
+      "Follow the site's HSE indicators, analyse the gaps and run the matching action plans.",
+      "Update risk analyses and prepare hazard studies and regulatory files for the DREAL and the prefecture.",
+      "Organise a crisis exercise with outside emergency services and keep the internal operations plan up to date.",
+      "Analyse an incident or accident, find its causes and define corrective actions.",
+      "Meet annual environmental duties: waste register, GEREP declaration, waste tracking on the regulatory platform.",
+      "Lead the HSE team, train staff and prepare the health, safety and working conditions committee."
+    ],
+    "skills": [
+      {
+        "text": "Analysing data and events to trace the causes of an incident",
+        "phd": true
+      },
+      {
+        "text": "Writing technical and regulatory files",
+        "phd": true
+      },
+      {
+        "text": "Chemical risk and industrial toxicology, reading safety data sheets",
+        "phd": true
+      },
+      {
+        "text": "Working English",
+        "phd": true
+      },
+      {
+        "text": "Regulation of classified sites (ICPE, Seveso), DUERP, hazard studies",
+        "phd": false
+      },
+      {
+        "text": "Risk and accident analysis methods, HSE management systems",
+        "phd": false
+      },
+      {
+        "text": "Team leadership, change management and safety culture",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Train in risk prevention first: the Apec sheet cites a master's degree with additional training in HSE, quality management or risk management, or general or sector HSE certifications. None of the ads read targets a beginner.",
+      "Aim for the manager post afterwards: Apec generally cites three years minimum in risk management and prevention, and the ads read ask for five years, with an ICPE or Seveso site.",
+      "On a chemical site, bet on chemistry: the HSE coordinator ad for a Seveso site requires a chemistry specialisation and says a general HSE training is not enough."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"health, safety and environment (HSE) jobs\": median €54k gross per year among private-sector managers in post; 80% earn between €39k and €79k (2025 edition).",
+          "source": 0
+        },
+        {
+          "text": "Apec job sheet \"HSE manager\": across job ads, 80% offer between €33k and €65k gross per year, with an average of €46k (sheet consulted December 2026).",
+          "source": 1
+        }
+      ],
+      "note": "The first family groups managers already in post, all ages together, and the second salaries offered in ads: neither is a starting salary after a PhD. Of the three ads read, only one shows a salary, for a coordinator post."
+    },
+    "employers": [
+      "Chemical and pharmaceutical production sites, including a manufacturer of basic pharmaceutical products in Rouen, classified Seveso (ad published by the firm Algoe Executive).",
+      "Agri-industrial groups, such as Avril (plant-based processing), which was recruiting an HSE manager for two establishments in Bassens.",
+      "Industrial sites around the Étang de Berre classified as upper-tier Seveso, including a port handling operator (ad published by the firm Victoire Partners).",
+      "Recruitment firms such as Algoe Executive or Victoire Partners, which publish these posts without always naming their client."
+    ],
+    "edge": [
+      "A chemistry or process engineering specialisation when the site is chemical: it is the blocking point of the coordinator ad.",
+      "Having already led a risk or accident analysis and being able to tell it with its conclusions and actions.",
+      "Knowing how to change behaviours: the manager ads ask for leadership and the ability to build an HSE culture."
+    ],
+    "pitfalls": [
+      "Believing a PhD replaces site experience: the manager ads read ask for five years in a classified industrial setting.",
+      "Presenting as a general HSE profile for a chemical site: the coordinator ad rules this out without deep chemistry knowledge.",
+      "Underestimating on-call duty and crisis management, which belong to the manager's job on a Seveso site."
+    ],
+    "notForYou": [
+      "You want an office job without on-call duty or crisis management.",
+      "You prefer producing results alone to convincing teams to change their practices."
+    ],
+    "thisWeek": "Open an HSE manager ad on Apec and spot every document or body it cites (hazard study, internal operations plan, DUERP, GEREP declaration); for each, look up who writes it and who checks it.",
+    "jobAd": {
+      "title": "HSE Manager (Seveso-classified industrial site)",
+      "employer": "Seveso-classified chemical or pharmaceutical industrial site",
+      "context": "A Seveso-classified production site looks for someone reporting to site management to run its health, safety, environment and security policy and make it a culture shared by the teams.",
+      "missions": [
+        "Define, roll out and enforce the site's HSE procedures and standards, with indicators and tracked action plans.",
+        "Identify, assess and anticipate the risks of activities, new products and industrial projects, and keep risk analyses up to date.",
+        "Oversee the preparation of hazard studies and regulatory files, including applications for operating authorisation.",
+        "Organise crisis exercises with outside emergency services, keep the internal operations plan and on-call arrangements.",
+        "Analyse accidental events and define corrective actions.",
+        "Be the contact for the authorities (DREAL, prefecture, labour inspectorate, fire services) and manage the HSE team.",
+        "Manage waste and effluents and keep regulatory declarations."
+      ],
+      "profile": [
+        "Engineering training or an industrial equivalent; for a chemical site, a specialisation in chemistry, chemical engineering or process engineering is expected.",
+        "At least five years of experience: as an HSE manager in chemicals in the Rouen ad, with management of a sizeable HSE team; five to seven years on an ICPE-classified site, ideally Seveso, in the Avril ad.",
+        "Good knowledge of chemical risks, pressure equipment and complex installations.",
+        "Leadership and the ability to build a safety culture, crisis management and relations with the authorities.",
+        "Working English."
+      ],
+      "conditions": [
+        "Permanent contract, executive-level post to start as soon as possible, no remote work.",
+        "The manager post read shows no salary; the neighbouring HSE coordinator post advertises €40,000 to €50,000 gross per year (Coordinateur HSE Central F/H ad, Apec, consulted December 2026)."
+      ]
+    }
+  }
+}

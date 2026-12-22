@@ -1,0 +1,232 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "gis-manager-geomatician",
+  "slug": "responsable-sig-geomaticien",
+  "updated": "2026-12-22",
+  "titles": [
+    "Géomaticien",
+    "Chargé de mission SIG",
+    "Responsable SIG",
+    "Géomaticien SIG",
+    "Chef de projet SIG",
+    "GIS officer"
+  ],
+  "search": "géomaticien SIG",
+  "research": false,
+  "related": [
+    "cartographer-remote-sensing-analyst",
+    "geologist",
+    "hydrogeologist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Géomaticien SIG, Communauté de communes des Sablons, emploi-territorial.fr (publiée le 14 décembre 2026, candidatures jusqu'au 14 janvier 2027, offre en ligne)",
+      "url": "https://www.emploi-territorial.fr/offre/o060261214000890-geomaticien-sig",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé de mission SIG Géomatique, Métropole Aix-Marseille-Provence, emploi-territorial.fr (publiée le 30 octobre 2026, offre clôturée le 2 décembre 2026)",
+      "url": "https://www.emploi-territorial.fr/offre/o013261030000445-charge-mission-sig-geomatique",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Géomaticien Chargé de mission SIG Environnement Eau, Établissement public interdépartemental de la Dordogne, emploi-territorial.fr (publiée le 20 mars 2026, offre clôturée le 19 mai 2026)",
+      "url": "https://www.emploi-territorial.fr/offre/o024260320000881-geomaticien-charge-mission-sig-environnement-eau",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé de mission SIG F/H, Unseenlabs (Cesson-Sévigné), Welcome to the Jungle (publiée « il y a 3 mois » le jour de la consultation, soit vers septembre 2026 ; offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/unseenlabs/jobs/charge-de-mission-sig-f-h_cesson-sevigne",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le géomaticien collecte, structure et analyse des données géographiques, administre les bases de données spatiales et produit les cartes et les applications cartographiques qu'utilisent les services d'une collectivité ou d'une entreprise. Les offres lues viennent surtout de collectivités et d'établissements publics, où le poste relève d'un cadre d'emplois, et d'une entreprise spatiale. Les employeurs demandent QGIS, PostgreSQL et un niveau bac plus trois à bac plus cinq en géomatique.",
+    "week": [
+      "Mettre à jour les plans des réseaux d'eau potable, d'eaux usées et d'eaux pluviales et les données associées.",
+      "Maintenir les sources de données utilisées pour l'instruction des permis de construire : documents d'urbanisme, servitudes, cadastre.",
+      "Développer ou maintenir une application cartographique web ou bureautique et produire une carte ou une extraction de données à la demande.",
+      "Automatiser un traitement de données avec Python, FME ou un outil sans code.",
+      "Former et aider les utilisateurs, suivre l'évolution des standards et des logiciels."
+    ],
+    "skills": [
+      {
+        "text": "Analyse spatiale et cartographie thématique",
+        "phd": true
+      },
+      {
+        "text": "Python ou R pour automatiser des traitements de données",
+        "phd": true
+      },
+      {
+        "text": "QGIS, et ArcGIS dans une offre",
+        "phd": false
+      },
+      {
+        "text": "Bases de données spatiales : PostgreSQL et PostGIS, SQL, modélisation de données",
+        "phd": false
+      },
+      {
+        "text": "Outils d'échange et de publication : FME, GeoServer, Lizmap, formats et services OGC",
+        "phd": false
+      },
+      {
+        "text": "Pédagogie : former et accompagner des utilisateurs non spécialistes",
+        "phd": false
+      },
+      {
+        "text": "Connaissance du contexte réglementaire et institutionnel (eau, inondations, urbanisme)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Un diplôme supérieur en géomatique, de bac plus trois à bac plus cinq pour l'offre de la communauté de communes ; un bac plus cinq (master ou école d'ingénieur) en SIG, géomatique ou analyse de données spatiales pour l'entreprise spatiale.",
+      "Dans la fonction publique territoriale, les offres lues sont ouvertes en priorité aux fonctionnaires (grade d'ingénieur ou d'attaché) ; les contractuels y sont admis à titre dérogatoire, avec un contrat de trois ans renouvelable jusqu'à six ans selon la métropole.",
+      "L'expérience demandée est d'un niveau confirmé : une fonction similaire (communauté de communes), un niveau confirmé (métropole et établissement public de la Dordogne), plus de trois ans (entreprise spatiale)."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire de ce métier : la famille Apec qui cite le géomaticien regroupe surtout des métiers de la data et ne le décrit pas, et aucune des quatre offres lues n'affiche de salaire."
+    },
+    "employers": [
+      "Les collectivités : la communauté de communes des Sablons (Oise), dont le SIG couvre les réseaux d'eau et d'assainissement et l'instruction du droit des sols, et la métropole Aix-Marseille-Provence, dont le poste appartient à la cellule de veille hydrométéorologique.",
+      "L'établissement public interdépartemental de la Dordogne (poste à Castelnaud-la-Chapelle), pour l'animation du réseau Natura et un outil de gestion du domaine public fluvial.",
+      "Unseenlabs (Cesson-Sévigné), entreprise de détection radiofréquence depuis l'espace, pour des analyses spatiales d'appui au marketing et aux ventes et des outils SIG."
+    ],
+    "edge": [
+      "L'analyse spatiale et les statistiques que vous maniez déjà : les offres demandent de structurer, nettoyer et analyser des données.",
+      "Un peu de Python ou de R pour automatiser : plusieurs offres le citent.",
+      "Une pédagogie réelle : les offres demandent de former les utilisateurs et de produire de la documentation."
+    ],
+    "pitfalls": [
+      "Ignorer le statut : dans les offres territoriales, le poste relève du statut de fonctionnaire ; le contrat est une dérogation, limitée à trois ans renouvelables jusqu'à six.",
+      "Sous-estimer la part de support et d'administration : mise à jour de réseaux, assistance aux utilisateurs, veille sur les géostandards.",
+      "Mélanger SIG et data science : la plupart des offres demandent de la maintenance de données et d'applications, peu de modélisation avancée."
+    ],
+    "notForYou": [
+      "Vous voulez des publications et de la modélisation avancée plutôt que de la maintenance de bases de données et du support utilisateurs.",
+      "Vous refusez de passer par un statut de contractuel dans la fonction publique ou par une candidature sur dossier."
+    ],
+    "thisWeek": "Installez QGIS, chargez les données ouvertes d'une commune (cadastre, réseau hydrographique) dans une base PostgreSQL avec PostGIS et produisez une carte thématique que vous pourrez joindre à une candidature.",
+    "jobAd": {
+      "title": "Géomaticien(ne) / Chargé(e) de mission SIG",
+      "employer": "Collectivité, établissement public ou entreprise",
+      "context": "Une structure qui gère des réseaux, de l'urbanisme ou des données environnementales cherche un géomaticien pour administrer son système d'information géographique, produire des cartes et outiller les utilisateurs.",
+      "missions": [
+        "Créer, structurer et maintenir les jeux de données géographiques et alphanumériques ; qualifier et nettoyer les données.",
+        "Mettre à jour les plans de réseaux (eau potable, eaux usées, eaux pluviales) et les données d'inspection et de conformité.",
+        "Maintenir les données de l'urbanisme et de l'instruction des permis : documents d'urbanisme, servitudes, cadastre.",
+        "Développer, maintenir et publier des applications cartographiques web et bureautiques ; concevoir cartes et visualisations.",
+        "Administrer les bases de données (architecture, droits des utilisateurs), automatiser les traitements avec Python ou des outils sans code.",
+        "Former et accompagner les utilisateurs, produire la documentation, assurer une veille sur les standards et les logiciels."
+      ],
+      "profile": [
+        "Diplôme supérieur en géomatique, bac plus trois à bac plus cinq ; bac plus cinq en SIG, géomatique ou analyse de données spatiales pour l'entreprise spatiale ; diplôme d'ingénieur en SIG et géomatique exigé pour les contractuels de la métropole.",
+        "Expérience confirmée : fonction similaire, plus de trois ans.",
+        "QGIS, PostgreSQL et SQL de façon avancée ; ArcGIS, FME, Python, GeoServer, Lizmap et un outil GNSS pour le terrain selon les offres.",
+        "Pédagogie, force de proposition, autonomie, rigueur et esprit d'analyse.",
+        "Permis B exigé dans l'offre de la métropole, avec déplacements fréquents et astreinte."
+      ],
+      "conditions": [
+        "Temps complet, emploi permanent de la fonction publique territoriale ouvert aux contractuels à titre dérogatoire (grade d'ingénieur ou d'attaché dans les offres lues) ; CDI dans l'entreprise spatiale.",
+        "Aucun salaire affiché dans les quatre offres.",
+        "Télétravail possible dans l'offre de la métropole et dans celle de l'établissement public ; télétravail occasionnel dans l'entreprise spatiale."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The geomatician collects, structures and analyses geographic data, administers spatial databases and produces the maps and mapping applications that a local authority's or a company's departments use. The ads read come mostly from local authorities and public bodies, where the post falls under a civil service framework, and from one space company. Employers ask for QGIS, PostgreSQL and a bachelor's to master's level in geomatics.",
+    "week": [
+      "Update the plans of drinking water, wastewater and stormwater networks and the related data.",
+      "Maintain the data sources used to review planning permits: urban planning documents, easements, cadastre.",
+      "Develop or maintain a web or desktop mapping application and produce a map or data extract on request.",
+      "Automate a data process with Python, FME or a no-code tool.",
+      "Train and help users, follow the evolution of standards and software."
+    ],
+    "skills": [
+      {
+        "text": "Spatial analysis and thematic mapping",
+        "phd": true
+      },
+      {
+        "text": "Python or R to automate data processing",
+        "phd": true
+      },
+      {
+        "text": "QGIS, and ArcGIS in one ad",
+        "phd": false
+      },
+      {
+        "text": "Spatial databases: PostgreSQL and PostGIS, SQL, data modelling",
+        "phd": false
+      },
+      {
+        "text": "Exchange and publishing tools: FME, GeoServer, Lizmap, OGC formats and services",
+        "phd": false
+      },
+      {
+        "text": "Teaching: training and supporting non-specialist users",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of the regulatory and institutional context (water, floods, urban planning)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A higher degree in geomatics, bachelor's to master's level for the intercommunal authority's ad; a master's level (master's or engineering school) in GIS, geomatics or spatial data analysis for the space company.",
+      "In the local civil service, the ads read are open first to civil servants (engineer or attaché grade); contract staff are admitted on an exceptional basis, with a three-year contract renewable up to six years according to the metropolitan authority.",
+      "The experience asked for is at confirmed level: a similar position (intercommunal authority), a confirmed level (metropolitan authority and the Dordogne public body), more than three years (space company)."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the pay of this job: the Apec family that lists the geomatician groups mostly data jobs and does not describe it, and none of the four ads read shows a salary."
+    },
+    "employers": [
+      "Local authorities: the Communauté de communes des Sablons (Oise), whose GIS covers water and sanitation networks and land-use permit review, and the Aix-Marseille-Provence metropolitan authority, whose post belongs to the hydrometeorological watch unit.",
+      "The Dordogne inter-departmental public body (post in Castelnaud-la-Chapelle), for Natura network coordination and a tool to manage the public river domain.",
+      "Unseenlabs (Cesson-Sévigné), a company detecting radio frequencies from space, for spatial analyses supporting marketing and sales and GIS tools."
+    ],
+    "edge": [
+      "The spatial analysis and statistics you already handle: the ads ask for structuring, cleaning and analysing data.",
+      "A little Python or R to automate: several ads cite it.",
+      "Real teaching skill: the ads ask for training users and producing documentation."
+    ],
+    "pitfalls": [
+      "Ignoring the status: in the local authority ads, the post falls under the civil servant framework; a contract is a derogation, limited to three years renewable up to six.",
+      "Underestimating the support and administration share: network updates, user help, watching geostandards.",
+      "Mixing up GIS and data science: most ads ask for data and application maintenance, little advanced modelling."
+    ],
+    "notForYou": [
+      "You want publications and advanced modelling rather than database maintenance and user support.",
+      "You refuse a contract-staff status in the public service or an application on file."
+    ],
+    "thisWeek": "Install QGIS, load a municipality's open data (cadastre, hydrographic network) into a PostgreSQL database with PostGIS and produce a thematic map you can attach to an application.",
+    "jobAd": {
+      "title": "Geomatician / GIS project officer",
+      "employer": "Local authority, public body or company",
+      "context": "An organisation that manages networks, urban planning or environmental data is looking for a geomatician to administer its geographic information system, produce maps and equip users.",
+      "missions": [
+        "Create, structure and maintain geographic and non-geographic datasets; qualify and clean the data.",
+        "Update network plans (drinking water, wastewater, stormwater) and inspection and compliance data.",
+        "Maintain the urban planning and permit review data: planning documents, easements, cadastre.",
+        "Develop, maintain and publish web and desktop mapping applications; design maps and visualisations.",
+        "Administer the databases (architecture, user rights), automate processing with Python or no-code tools.",
+        "Train and support users, produce documentation, keep watch on standards and software."
+      ],
+      "profile": [
+        "A higher degree in geomatics, bachelor's to master's level; master's level in GIS, geomatics or spatial data analysis for the space company; an engineering degree in GIS and geomatics required for the metropolitan authority's contract staff.",
+        "Confirmed experience: a similar position, more than three years.",
+        "Advanced QGIS, PostgreSQL and SQL; ArcGIS, FME, Python, GeoServer, Lizmap and a GNSS tool for field work depending on the ad.",
+        "Teaching skill, initiative, autonomy, rigour and an analytical mind.",
+        "Driving licence required in the metropolitan authority's ad, with frequent travel and on-call duty."
+      ],
+      "conditions": [
+        "Full-time, permanent local civil service post open to contract staff on an exceptional basis (engineer or attaché grade in the ads read); permanent contract at the space company.",
+        "No salary shown in the four ads.",
+        "Remote work possible in the metropolitan authority's ad and the public body's one; occasional remote work at the space company."
+      ]
+    }
+  }
+}

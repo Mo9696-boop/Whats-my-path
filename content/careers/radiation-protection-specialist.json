@@ -1,0 +1,251 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "radiation-protection-specialist",
+  "slug": "technicien-ingenieur-radioprotection",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur radioprotection",
+    "Technicien radioprotection",
+    "Conseiller en radioprotection (CRP)",
+    "Personne compétente en radioprotection (PCR)",
+    "Ingénieur études de radioprotection",
+    "Radiation protection engineer"
+  ],
+  "search": "ingénieur radioprotection",
+  "research": false,
+  "related": [
+    "nuclear-safety-engineer",
+    "nuclear-decommissioning-manager",
+    "industrial-risk-hse-manager"
+  ],
+  "sources": [
+    {
+      "name": "Onisep, fiche métier Ingénieur / Ingénieure radioprotection (page non datée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/ingenieur-ingenieure-radioprotection"
+    },
+    {
+      "name": "Code du travail, article R4451-125 (Code du travail numérique, version mise à jour le 1er janvier 2025)",
+      "year": 2025,
+      "url": "https://code.travail.gouv.fr/code-du-travail/r4451-125"
+    },
+    {
+      "name": "Code du travail, article R4451-112 (Code du travail numérique, version du 1er juillet 2018)",
+      "year": 2018,
+      "url": "https://code.travail.gouv.fr/code-du-travail/r4451-112"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur expérimenté en radioprotection, EDF Recrute (ingénierie de démantèlement, mise en ligne le 14 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-188245",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Santé Sécurité Radioprotection, EDF Recrute (poste Framatome, mise en ligne le 10 décembre 2026)",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28089",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Radioprotection, Welcome to the Jungle (Orano, Is-sur-Tille, offre clôturée, publiée environ trois mois avant la capture, date exacte non affichée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/orano/jobs/technicien-radioprotection-f-h_is-sur-tille_ORANO_x2ZeArM",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le radioprotectionniste évalue les risques liés aux rayonnements ionisants, définit les zones, les protections et la dosimétrie, et prépare les interventions des travailleurs exposés. Les offres lues se répartissent entre postes d'ingénieur en études (démantèlement, conception), postes d'ingénieur santé-sécurité de site et postes de terrain pour techniciens ; la fonction réglementaire de conseiller en radioprotection exige un certificat de formation propre.",
+    "week": [
+      "Rédiger une procédure de suivi radiologique et préparer une intervention en zone, avec le choix du matériel et l'estimation des doses.",
+      "Réaliser des contrôles radiologiques sur une installation ou un chantier.",
+      "Dimensionner une protection biologique ou un confinement pour un projet de démantèlement ou de gestion de déchets.",
+      "Présenter une solution technique en comité ALARA ou en revue de projet.",
+      "Contrôler une étude de radioprotection produite par un collègue ou un prestataire, en critiquant données d'entrée et hypothèses.",
+      "Signaler une anomalie au responsable d'exploitation et proposer les mesures de reprise."
+    ],
+    "skills": [
+      {
+        "text": "Démarche ALARA et analyse des risques radiologiques",
+        "phd": false
+      },
+      {
+        "text": "Simulation des rayonnements (MCNP cité dans l'offre EDF)",
+        "phd": true
+      },
+      {
+        "text": "Dosimétrie, balisage, cartographie radiologique et zonage",
+        "phd": false
+      },
+      {
+        "text": "Rédaction technique et lecture critique d'une étude",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des référentiels de radioprotection et de la réglementation",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "Pour un poste d'ingénieur d'études, l'offre EDF de démantèlement demande un bac plus cinq en génie nucléaire ou équivalent, avec au moins sept ans en radioprotection, et indique qu'un parcours différent peut être étudié s'il s'accompagne d'une expérience significative.",
+      "L'offre Framatome demande un bac plus cinq en HSE, avec les basiques de la radioprotection, au moins cinq ans sur un poste similaire en installation classée ou nucléaire de base, et un certificat de conseiller en radioprotection est un plus.",
+      "Le poste de technicien d'Orano demande un diplôme de technicien en radioprotection de niveau bac plus deux et plus d'un an d'expérience.",
+      "Le Code du travail distingue deux formes de conseiller en radioprotection : la personne compétente en radioprotection, salariée de l'établissement, qui doit détenir un certificat de formation délivré par un organisme de formation certifié, et l'organisme compétent en radioprotection, personne morale certifiée. Ce certificat s'ajoute au diplôme."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Fiche Onisep « ingénieur radioprotection » : salaire de débutant à partir de 3070 euros brut par mois, pour un niveau d'accès bac plus cinq (page sans année affichée).",
+          "source": 0
+        }
+      ],
+      "note": "L'Onisep ne publie ni méthode ni année pour ce chiffre : c'est un repère de début de carrière, pas une moyenne de marché. Les deux offres d'ingénieur d'études n'affichent aucun salaire ; celle d'ingénieur santé-sécurité de site en affiche un, repris dans la fiche de poste type."
+    },
+    "employers": [
+      "Orano, pour des postes de technicien sur des sites du cycle du combustible ou de démantèlement (l'offre lue concerne le site CEA de Valduc, via la business unit démantèlement et services).",
+      "Ingénierie de démantèlement et de gestion des déchets radioactifs d'une filiale d'EDF (offre de Lyon).",
+      "Framatome, avec des postes à la fois santé-sécurité et radioprotection sur un site (offre de Sully-sur-Loire).",
+      "Selon l'Onisep : EDF, Framatome, Engie, Orano, bureaux d'études et d'ingénierie, ou PME spécialisées."
+    ],
+    "edge": [
+      "Une pratique des codes de transport de rayonnement comme MCNP, que l'offre EDF cite pour définir ou vérifier une stratégie de calcul.",
+      "Savoir critiquer des données d'entrée et des hypothèses, ce que la même offre demande pour relire les études.",
+      "Passer tôt le certificat de conseiller en radioprotection : il est cité comme un plus dans l'offre Framatome et le Code du travail l'exige pour être désigné personne compétente en radioprotection."
+    ],
+    "pitfalls": [
+      "Viser un poste d'ingénieur d'études sans expérience : l'offre EDF lue demande au moins sept ans en radioprotection.",
+      "Croire que tout poste d'ingénieur inclut la fonction de conseiller en radioprotection : l'offre EDF précise qu'elle n'inclut pas les missions réglementaires de conseiller.",
+      "Sous-estimer les conditions d'accès : l'offre Framatome demande l'absence d'inaptitude médicale DATR et prévoit des astreintes."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la recherche fondamentale sur les rayonnements : le métier applique des référentiels et des limites réglementaires.",
+      "Vous ne souhaitez ni astreintes ni contrôle médical d'aptitude aux travaux sous rayonnements."
+    ],
+    "thisWeek": "Lisez la fiche Onisep « ingénieur radioprotection », puis ouvrez l'offre EDF de Lyon pour repérer les outils (MCNP) et les sujets cités, comme les émetteurs alpha ou le tritium, et notez ceux que votre thèse vous a déjà fait pratiquer.",
+    "jobAd": {
+      "title": "Ingénieur(e) radioprotection",
+      "employer": "Ingénierie de démantèlement, exploitant ou fabricant nucléaire",
+      "context": "Une équipe de projet ou un site a besoin d'une personne pour analyser les risques radiologiques, concevoir les protections et contrôler les études de radioprotection.",
+      "missions": [
+        "Réaliser ou piloter des études de radioprotection en avant-projet, en conception ou en exécution.",
+        "Dimensionner les protections biologiques, le confinement et les conditions d'intervention.",
+        "Définir et exploiter les zonages radiologiques.",
+        "Présenter les solutions retenues en revue de projet ou en comité ALARA.",
+        "Relire et contrôler les études et livrables de l'équipe ou des prestataires.",
+        "Contribuer au suivi de conformité HSE et radioprotection d'un site : plans d'action, visites préventives, exercices de situation d'urgence."
+      ],
+      "profile": [
+        "Bac plus cinq en génie nucléaire ou en HSE selon l'offre, ou équivalent avec expérience significative.",
+        "Au moins sept ans en radioprotection pour l'offre d'études, au moins cinq ans sur un poste similaire pour l'offre de site.",
+        "Maîtrise de la démarche ALARA, du zonage et de la dosimétrie ; MCNP apprécié.",
+        "Certificat de conseiller en radioprotection apprécié pour l'offre de site ; l'offre d'études n'inclut pas les missions réglementaires de conseiller.",
+        "Anglais professionnel, selon les offres intermédiaire ou pratiqué."
+      ],
+      "conditions": [
+        "CDI à Lyon ou à Sully-sur-Loire, avec déplacements ponctuels sur des sites de démantèlement pour l'offre de Lyon.",
+        "Salaire annoncé de 45 000 à 55 000 € brut annuels (offre Ingénieur Santé Sécurité Radioprotection, EDF Recrute, consultée en décembre 2026).",
+        "L'offre d'études n'affiche pas de salaire ; l'offre de technicien n'en affiche pas non plus."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The radiation protection specialist assesses the risks of ionising radiation, defines zones, shielding and dosimetry, and prepares the work of exposed workers. The ads read split between study engineer posts (decommissioning, design), site health-and-safety engineer posts and field posts for technicians; the regulatory role of radiation protection adviser requires its own training certificate.",
+    "week": [
+      "Write a radiological monitoring procedure and prepare an intervention in a controlled area, with equipment choice and dose estimates.",
+      "Carry out radiological checks on a facility or a worksite.",
+      "Size a biological shield or a containment for a decommissioning or waste management project.",
+      "Present a technical solution to an ALARA committee or a project review.",
+      "Check a radiation protection study produced by a colleague or a contractor, challenging input data and assumptions.",
+      "Report an anomaly to the operations manager and propose the measures to resume work."
+    ],
+    "skills": [
+      {
+        "text": "ALARA approach and radiological risk analysis",
+        "phd": false
+      },
+      {
+        "text": "Radiation simulation (MCNP named in the EDF ad)",
+        "phd": true
+      },
+      {
+        "text": "Dosimetry, area marking, radiological mapping and zoning",
+        "phd": false
+      },
+      {
+        "text": "Technical writing and critical reading of a study",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of radiation protection standards and regulation",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "For an engineering studies post, the EDF decommissioning ad asks for a five-year degree in nuclear engineering or equivalent, with at least seven years in radiation protection, and states that a different background may be considered if backed by significant experience.",
+      "The Framatome ad asks for a five-year degree in HSE, with the basics of radiation protection, at least five years in a similar post in a classified or basic nuclear installation, and a radiation protection advisor certificate is a plus.",
+      "The Orano technician post asks for a two-year radiation protection technician diploma and more than one year of experience.",
+      "The French Labour Code distinguishes two forms of radiation protection adviser: the competent person in radiation protection, an employee of the establishment, who must hold a training certificate issued by a certified training body, and the competent radiation protection body, a certified legal entity. This certificate comes on top of the degree."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Onisep sheet \"radiation protection engineer\": starting salary from 3070 euros gross per month, for a five-year degree entry level (no year shown on the page).",
+          "source": 0
+        }
+      ],
+      "note": "Onisep publishes neither method nor year for this figure: it is a career-start benchmark, not a market average. The two study engineer ads show no salary; the site health-and-safety engineer ad shows one, quoted in the typical job ad."
+    },
+    "employers": [
+      "Orano, for technician posts at fuel cycle or decommissioning sites (the ad read concerns the CEA Valduc site, through its decommissioning and services business unit).",
+      "Decommissioning and radioactive waste engineering at an EDF subsidiary (Lyon ad).",
+      "Framatome, with posts combining health-safety and radiation protection on a site (Sully-sur-Loire ad).",
+      "According to Onisep: EDF, Framatome, Engie, Orano, engineering and design offices, or specialised small companies."
+    ],
+    "edge": [
+      "Practice with radiation transport codes such as MCNP, which the EDF ad names to define or check a calculation strategy.",
+      "Knowing how to challenge input data and assumptions, which the same ad asks for when reviewing studies.",
+      "Take the radiation protection adviser certificate early: it is cited as a plus in the Framatome ad and the Labour Code requires it to be designated competent person in radiation protection."
+    ],
+    "pitfalls": [
+      "Aiming at an engineering studies post with no experience: the EDF ad read asks for at least seven years in radiation protection.",
+      "Believing every engineer post includes the radiation protection advisor role: the EDF ad states that it does not include the advisor's regulatory missions.",
+      "Underestimating access conditions: the Framatome ad requires no medical unfitness for DATR work and includes on-call duty."
+    ],
+    "notForYou": [
+      "You want to do fundamental research on radiation: the job applies standards and regulatory limits.",
+      "You do not want on-call duty or a medical fitness check for work under radiation."
+    ],
+    "thisWeek": "Read the Onisep sheet \"radiation protection engineer\", then open the EDF Lyon ad to spot the tools (MCNP) and subjects it cites, such as alpha emitters or tritium, and note the ones your thesis already had you practise.",
+    "jobAd": {
+      "title": "Radiation Protection Engineer",
+      "employer": "Decommissioning engineering firm, operator or nuclear manufacturer",
+      "context": "A project team or a site needs someone to analyse radiological risks, design shielding and check radiation protection studies.",
+      "missions": [
+        "Carry out or lead radiation protection studies at pre-project, design or execution stage.",
+        "Size biological shielding, containment and intervention conditions.",
+        "Define and operate radiological zoning.",
+        "Present the chosen solutions to a project review or an ALARA committee.",
+        "Review and check the studies and deliverables of the team or contractors.",
+        "Contribute to a site's HSE and radiation protection compliance: action plans, preventive visits, emergency exercises."
+      ],
+      "profile": [
+        "Five-year degree in nuclear engineering or in HSE depending on the ad, or equivalent with significant experience.",
+        "At least seven years in radiation protection for the studies ad, at least five years in a similar post for the site ad.",
+        "Command of the ALARA approach, zoning and dosimetry; MCNP appreciated.",
+        "Radiation protection advisor certificate appreciated for the site ad; the studies ad does not include the advisor's regulatory missions.",
+        "Professional English, intermediate or practised depending on the ads."
+      ],
+      "conditions": [
+        "Permanent contract in Lyon or Sully-sur-Loire, with occasional travel to decommissioning sites for the Lyon ad.",
+        "Salary advertised at €45,000 to €55,000 gross per year (Ingénieur Santé Sécurité Radioprotection ad, EDF Recrute, consulted December 2026).",
+        "The studies ad shows no salary; the technician ad shows none either."
+      ]
+    }
+  }
+}
