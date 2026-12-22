@@ -1,0 +1,227 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "technology-transfer-officer",
+  "slug": "charge-transfert-technologies",
+  "updated": "2026-12-22",
+  "titles": [
+    "Business developer transfert de technologies",
+    "Chargé d'affaires transfert de technologies",
+    "Chargé de transfert de technologies",
+    "Business Developer Santé",
+    "Technology transfer officer",
+    "Licensing manager"
+  ],
+  "search": "business developer transfert de technologies",
+  "research": false,
+  "related": [
+    "research-valorization-consultant",
+    "patent-engineer",
+    "research-partnerships-licensing-lead"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Business Developer Santé, Aquitaine Science Transfert (SATT), site de l'employeur (offre ouverte, publiée le 22 septembre 2026)",
+      "url": "https://www.ast-innovations.com/decouvrez-ast/nous-rejoindre/emploi-business-developer-sante",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé(e) de missions innovation Biotechnologies et Medtech, SATT Paris-Saclay, site de l'employeur (offre clôturée, valable jusqu'au 30 mars 2026)",
+      "url": "https://satt-paris-saclay.fr/wp-content/uploads/2026/01/Fiche-Poste_Chargee-Missions-Innovation_-Biotech_Medtech_Dec-2025.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Directeur.trice du transfert, Pulsalys (SATT), Réseau SATT (offre ouverte, publiée le 21 septembre 2026)",
+      "url": "https://www.satt.fr/offre-demploi/directeur-trice-du-transfert-f-h/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le business developer en transfert de technologies, ou chargé d'affaires, transforme les innovations issues de la recherche publique en licences, en partenariats et en start-up : il pilote un portefeuille de technologies, définit la stratégie de valorisation, prospecte les industriels et négocie les accords jusqu'à la signature. Ces postes se trouvent surtout dans les sociétés d'accélération du transfert de technologies (SATT), des sociétés par actions simplifiées, et demandent plusieurs années de développement d'affaires technologique.",
+    "week": [
+      "Qualifier une technologie issue d'un laboratoire : niveau de maturité, marché visé, concurrence, protection par brevet.",
+      "Prospecter les industriels et les start-up susceptibles de prendre une licence, et entretenir ce réseau de partenaires.",
+      "Négocier les termes d'une licence ou d'un accord de partenariat jusqu'à la signature, avec les juristes et les ingénieurs brevets.",
+      "Recommander, projet par projet, une licence, un partenariat industriel ou la création d'une start-up.",
+      "Présenter un portefeuille de technologies au comité d'investissement de la SATT et défendre la stratégie de valorisation."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension rapide d'une technologie de santé ou de biotechnologie et de son application",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de synthèses et de recommandations de valorisation",
+        "phd": true
+      },
+      {
+        "text": "Présentation devant des interlocuteurs variés, chercheurs comme industriels",
+        "phd": true
+      },
+      {
+        "text": "Négociation de licences, de co-développements et de partenariats stratégiques",
+        "phd": false
+      },
+      {
+        "text": "Propriété intellectuelle appliquée à l'innovation : brevets, droits d'exploitation, copropriété",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des cycles de développement des produits de santé et des attentes des industriels",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant, à l'oral comme à l'écrit",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Business developer santé à la SATT Aquitaine Science Transfert (CDI, Talence) : ingénieur ou docteur en sciences du vivant, biotechnologies ou pharmacie, au moins cinq ans en développement d'affaires à fort contenu technologique ou en transfert de technologies, et expérience de la négociation de contrats complexes.",
+      "Poste d'entrée plus accessible, à la SATT Paris-Saclay (offre clôturée) : chargé de missions innovation en biotechnologies et medtech, CDD de vingt-quatre mois, doctorat ou diplôme d'ingénieur, avec une première expérience réussie en entreprise privée (grand groupe, PME, start-up deeptech, conseil), en valorisation de la recherche ou en propriété industrielle.",
+      "Évolution : directeur du transfert à Pulsalys (SATT de Lyon et de Saint-Étienne), dix ans minimum en transfert de technologies (SATT, université, innovation en entreprise ou conseil en stratégie d'innovation), avec l'encadrement de deux business developers."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour ce métier. Les trois offres relevées indiquent « selon profil et expérience » ou « selon expérience » sans chiffre."
+    },
+    "employers": [
+      "SATT, sociétés d'accélération du transfert de technologies : Aquitaine Science Transfert (Talence et Pau), Pulsalys (Villeurbanne) et la SATT Paris-Saclay (Orsay) publient des offres de business developer, de direction du transfert et de chargé de missions.",
+      "Treize SATT sont listées sur le site du réseau : un marché étroit, où la page de recrutement d'Aquitaine Science Transfert affiche surtout des CDD d'ingénieurs d'étude et de maturation, à côté d'un seul CDI de business developer santé."
+    ],
+    "edge": [
+      "Un doctorat en sciences du vivant, biotechnologies ou pharmacie : les offres d'Aquitaine Science Transfert et de la SATT Paris-Saclay le citent.",
+      "Une expérience hors laboratoire, en entreprise privée, en conseil, en start-up deeptech ou en propriété industrielle : demandée par la SATT Paris-Saclay, et cinq ans de développement d'affaires technologique par Aquitaine Science Transfert.",
+      "La propriété intellectuelle appliquée à l'innovation en santé et la connaissance des cycles de développement des produits de santé, citées dans l'offre d'Aquitaine Science Transfert."
+    ],
+    "pitfalls": [
+      "Viser directement un poste de business developer : l'offre ouverte demande cinq ans de pratique de la négociation et du développement d'affaires, et l'entrée passe plutôt par un CDD de vingt-quatre mois.",
+      "Confondre transfert de technologies et recherche : le travail porte sur des licences, des négociations et des réseaux industriels, pas sur des expériences."
+    ],
+    "notForYou": [
+      "Vous voulez continuer à mener vos propres expériences.",
+      "Vous n'aimez pas prospecter des industriels ni négocier des clauses de licence."
+    ],
+    "thisWeek": "Prenez l'offre de business developer santé d'Aquitaine Science Transfert, listez ses exigences une à une et notez, pour chacune, une preuve tirée de votre parcours ou ce qu'il vous manque.",
+    "jobAd": {
+      "title": "Business developer transfert de technologies (santé)",
+      "employer": "Société d'accélération du transfert de technologies (SATT)",
+      "context": "La SATT transforme des innovations issues de la recherche publique en licences auprès d'industriels ou de start-up. Le poste pilote un portefeuille d'actifs technologiques dans un domaine précis, ici la santé et les biotechnologies.",
+      "missions": [
+        "Piloter un portefeuille d'actifs technologiques et définir, pour chacun, la stratégie de valorisation adaptée aux besoins du marché.",
+        "Analyser le positionnement technico-économique des technologies et recommander une licence, un partenariat industriel ou la création d'une start-up, en intégrant la propriété intellectuelle.",
+        "Développer un réseau de partenaires industriels et prospecter les entreprises et les start-up susceptibles de prendre une licence.",
+        "Conduire les négociations jusqu'à la conclusion des accords : licences, co-développement, partenariats stratégiques.",
+        "Apporter une vision du plan de développement technologique nécessaire pour atteindre le marché.",
+        "Dans un poste de direction : définir la stratégie de licensing du portefeuille, soutenir le comité d'investissement et encadrer deux business developers."
+      ],
+      "profile": [
+        "Ingénieur ou docteur en sciences du vivant, biotechnologies, pharmacie ou domaine connexe : le doctorat est cité par Aquitaine Science Transfert et par la SATT Paris-Saclay.",
+        "Au moins cinq ans en développement d'affaires technologique ou en transfert de technologies (Aquitaine Science Transfert) ; première expérience réussie en environnement privé, en valorisation ou en propriété industrielle pour un poste de chargé de missions (SATT Paris-Saclay).",
+        "Négociation de contrats complexes, de co-développement ou de partenariats stratégiques.",
+        "Propriété intellectuelle appliquée à l'innovation en santé et connaissance des cycles de développement des produits de santé.",
+        "Anglais courant."
+      ],
+      "conditions": [
+        "CDI statut cadre à Talence (Aquitaine Science Transfert) ; CDD de vingt-quatre mois à Orsay (SATT Paris-Saclay, offre clôturée) ; CDI à Villeurbanne pour la direction du transfert (Pulsalys).",
+        "Rémunération non chiffrée : « selon profil et expérience » ou « selon expérience » ; télétravail mis en place dans l'entreprise à la SATT Paris-Saclay."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The technology transfer business developer, or account manager, turns innovations from public research into licences, partnerships and start-ups: they run a portfolio of technologies, set the valorisation strategy, prospect industrial companies and negotiate agreements through to signature. These posts are found mostly in technology transfer acceleration companies (SATTs), simplified joint-stock companies, and ask for several years of technology business development.",
+    "week": [
+      "Qualify a technology from a laboratory: maturity level, target market, competition, patent protection.",
+      "Prospect industrial companies and start-ups that could take a licence, and keep up this network of partners.",
+      "Negotiate the terms of a licence or partnership agreement through to signature, with the lawyers and patent engineers.",
+      "Recommend, project by project, a licence, an industrial partnership or the creation of a start-up.",
+      "Present a technology portfolio to the SATT's investment committee and defend the valorisation strategy."
+    ],
+    "skills": [
+      {
+        "text": "Quickly understanding a health or biotechnology technology and its application",
+        "phd": true
+      },
+      {
+        "text": "Writing syntheses and valorisation recommendations",
+        "phd": true
+      },
+      {
+        "text": "Presenting to varied audiences, researchers and industrial companies alike",
+        "phd": true
+      },
+      {
+        "text": "Negotiating licences, co-developments and strategic partnerships",
+        "phd": false
+      },
+      {
+        "text": "Intellectual property applied to innovation: patents, exploitation rights, co-ownership",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of health product development cycles and of industrial companies' expectations",
+        "phd": false
+      },
+      {
+        "text": "Fluent English, spoken and written",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Health business developer at the SATT Aquitaine Science Transfert (permanent, Talence): engineer or doctorate in life sciences, biotechnology or pharmacy, at least five years in technology-heavy business development or technology transfer, and experience negotiating complex contracts.",
+      "A more accessible entry, at SATT Paris-Saclay (closed ad): innovation project officer in biotechnology and medtech, twenty-four-month fixed-term contract, doctorate or engineering degree, with a first successful experience in a private company (large group, SME, deeptech start-up, consulting), in research valorisation or in industrial property.",
+      "Next step: transfer director at Pulsalys (SATT of Lyon and Saint-Étienne), ten years minimum in technology transfer (SATT, university, corporate innovation or innovation strategy consulting), managing two business developers."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for this job. The three ads found say \"depending on profile and experience\" or \"depending on experience\" with no figure."
+    },
+    "employers": [
+      "SATTs, technology transfer acceleration companies: Aquitaine Science Transfert (Talence and Pau), Pulsalys (Villeurbanne) and SATT Paris-Saclay (Orsay) post business developer, transfer director and project officer ads.",
+      "Thirteen SATTs are listed on the network's site: a narrow market, where Aquitaine Science Transfert's recruitment page shows mostly fixed-term contracts for study and maturation engineers, next to a single permanent health business developer post."
+    ],
+    "edge": [
+      "A doctorate in life sciences, biotechnology or pharmacy: the Aquitaine Science Transfert and SATT Paris-Saclay ads name it.",
+      "Experience outside the lab, in a private company, consulting, a deeptech start-up or industrial property: asked for by SATT Paris-Saclay, and five years of technology business development by Aquitaine Science Transfert.",
+      "Intellectual property applied to health innovation and knowledge of health product development cycles, named in the Aquitaine Science Transfert ad."
+    ],
+    "pitfalls": [
+      "Aiming straight at a business developer post: the open ad asks for five years of negotiation and business development practice, and entry rather goes through a twenty-four-month fixed-term contract.",
+      "Mistaking technology transfer for research: the work is about licences, negotiations and industrial networks, not experiments."
+    ],
+    "notForYou": [
+      "You want to keep running your own experiments.",
+      "You dislike prospecting industrial companies or negotiating licence clauses."
+    ],
+    "thisWeek": "Take Aquitaine Science Transfert's health business developer ad, list its requirements one by one and note, for each, a proof from your background or what you are missing.",
+    "jobAd": {
+      "title": "Technology transfer business developer (health)",
+      "employer": "Technology transfer acceleration company (SATT)",
+      "context": "The SATT turns innovations from public research into licences with industrial companies or start-ups. The post runs a portfolio of technology assets in a precise field, here health and biotechnology.",
+      "missions": [
+        "Run a portfolio of technology assets and define, for each, the valorisation strategy suited to market needs.",
+        "Analyse the technical and economic positioning of technologies and recommend a licence, an industrial partnership or a start-up, factoring in intellectual property.",
+        "Build a network of industrial partners and prospect the companies and start-ups likely to take a licence.",
+        "Lead negotiations through to the conclusion of agreements: licences, co-development, strategic partnerships.",
+        "Provide a view of the technology development plan needed to reach the market.",
+        "In a director post: define the portfolio's licensing strategy, support the investment committee and manage two business developers."
+      ],
+      "profile": [
+        "Engineer or doctorate in life sciences, biotechnology, pharmacy or a related field: the doctorate is named by Aquitaine Science Transfert and by SATT Paris-Saclay.",
+        "At least five years in technology business development or technology transfer (Aquitaine Science Transfert); first successful experience in a private environment, in valorisation or in industrial property for a project officer post (SATT Paris-Saclay).",
+        "Negotiation of complex contracts, co-development or strategic partnerships.",
+        "Intellectual property applied to health innovation and knowledge of health product development cycles.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contract, cadre status, in Talence (Aquitaine Science Transfert); twenty-four-month fixed-term contract in Orsay (SATT Paris-Saclay, closed ad); permanent contract in Villeurbanne for the transfer director post (Pulsalys).",
+        "Pay not quantified: \"depending on profile and experience\" or \"depending on experience\"; remote work in place in the company at SATT Paris-Saclay."
+      ]
+    }
+  }
+}

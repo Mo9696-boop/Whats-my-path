@@ -1,0 +1,244 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "patent-engineer",
+  "slug": "ingenieur-brevets",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur brevets",
+    "Ingénieur(e) brevets confirmé(e)",
+    "Ingénieur brevet",
+    "Chargé de propriété industrielle",
+    "Patent engineer",
+    "Patent attorney trainee"
+  ],
+  "search": "ingénieur brevets",
+  "research": false,
+  "related": [
+    "industrial-property-attorney",
+    "patent-advisory-manager",
+    "technology-transfer-officer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Brevet, Air Liquide (groupe industriel), Apec (offre ouverte, publiée le 9 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179953840W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Brevets X/F/H, Genfit (société biopharmaceutique), Apec (offre ouverte, publiée le 2 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179919319W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur(e) Brevets Sciences de la Vie & Chimie, SATT Paris-Saclay, site de l’employeur (CDI de remplacement, date de publication non affichée)",
+      "url": "https://satt-paris-saclay.fr/wp-content/uploads/2026/04/Offre-demploi_IB_CDI-SDV.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Brevets, Ouest Valorisation (SATT), site de l’employeur (date de publication non affichée)",
+      "url": "https://www.ceipi.edu/websites/ceipi/Documents/Bourse_a_l_emploi/2026/Offre_Ouest__Valorisation_Ingenieur_brevets_CDI.pdf",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur brevets rédige, dépose et défend les brevets d'une entreprise ou d'un client, après avoir vérifié qu'une invention est nouvelle et qu'elle peut être exploitée sans enfreindre les droits d'autrui. C'est un métier d'écriture et de droit appliqué à des sujets techniques. Les quatre offres relevées demandent toutes le diplôme du CEIPI et, pour les postes confirmés, au moins trois ans d'expérience.",
+    "week": [
+      "Analyser une invention déclarée par une équipe de R&D : recherche d'antériorités, analyse de brevetabilité, premier avis.",
+      "Rédiger ou relire une demande de brevet avec les inventeurs, puis la déposer auprès des offices en France et à l'étranger.",
+      "Répondre à une notification d'un examinateur d'un office de brevets et décider de l'argumentation.",
+      "Lire les brevets de concurrents et rendre un avis de liberté d'exploitation ou de validité.",
+      "Suivre les échéances du portefeuille : maintien en vigueur, renouvellements, oppositions éventuelles."
+    ],
+    "skills": [
+      {
+        "text": "Lecture rapide de littérature technique et compréhension d'une invention hors de sa spécialité",
+        "phd": true
+      },
+      {
+        "text": "Rédaction précise et argumentée",
+        "phd": true
+      },
+      {
+        "text": "Esprit d'analyse et de synthèse sur des documents complexes",
+        "phd": true
+      },
+      {
+        "text": "Droit des brevets français, européen et international (diplôme du CEIPI)",
+        "phd": false
+      },
+      {
+        "text": "Pratique des bases de données de brevets et des procédures devant les offices",
+        "phd": false
+      },
+      {
+        "text": "Rédaction juridique en français et en anglais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Offre d'Ouest Valorisation (SATT de Bretagne et Pays de la Loire), à Rennes : master ou diplôme d'ingénieur en chimie, matériaux, mécanique, physique ou TIC, plus le diplôme du CEIPI mention brevets d'invention. Deux à trois ans en cabinet, en structure de valorisation ou en industrie sont appréciés, et la qualification de mandataire européen (EQE), obtenue ou en cours, est un plus. C'est l'entrée la plus ouverte parmi les offres relevées.",
+      "Offre de la SATT Paris-Saclay : bac plus cinq en sciences de la vie ou en chimie, diplôme du CEIPI, et idéalement trois à cinq ans dans un service brevets (cabinet, entreprise ou établissement de recherche publique).",
+      "Offre d'Air Liquide : ingénieur ou docteur dans un domaine technique, CEIPI, qualification de mandataire européen obtenue ou en cours, au moins trois ans comme ingénieur brevets, dont l'expérience des oppositions et des procédures orales devant l'OEB. Offre de Genfit : bac plus cinq en chimie ou biologie, CEIPI, examen européen de qualification passé ou en cours, quatre ans minimum (la fiche Apec affiche cinq ans), de préférence dans le service propriété intellectuelle d'une entreprise pharmaceutique."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers des brevets et affaires réglementaires », qui inclut l'ingénieur brevets : médiane de 52 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 75 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe aussi les affaires réglementaires et des cadres déjà en poste, tous âges confondus : ce n'est pas un salaire d'embauche. Les quatre offres relevées n'affichent aucun chiffre."
+    },
+    "employers": [
+      "Services propriété intellectuelle de groupes industriels, comme celui d'Air Liquide dans l'offre lue.",
+      "Sociétés biopharmaceutiques : Genfit recrute un ingénieur brevets pour son portefeuille et ses études de liberté d'exploitation.",
+      "Sociétés d'accélération du transfert de technologies (SATT, sociétés par actions) : la SATT Paris-Saclay et Ouest Valorisation recrutent des ingénieurs brevets qui travaillent avec les chefs de projet.",
+      "Cabinets de conseil en propriété industrielle, cités comme lieu d'expérience dans les offres lues."
+    ],
+    "edge": [
+      "Le diplôme du CEIPI, demandé dans les quatre offres : le passer en parallèle d'un premier poste ou avant de candidater change votre profil.",
+      "Une expertise scientifique précise : les offres ciblent des domaines techniques (chimie, sciences de la vie, physique, matériaux, mécanique, TIC) et l'offre d'Air Liquide cite explicitement le docteur.",
+      "Avoir entamé l'examen européen de qualification (EQE) : Air Liquide, Genfit et Ouest Valorisation le demandent ou le valorisent.",
+      "Une connaissance du fonctionnement de la recherche publique, appréciée par la SATT Paris-Saclay et exigée par Ouest Valorisation, dont les inventions viennent des laboratoires."
+    ],
+    "pitfalls": [
+      "Croire que la thèse suffit : les quatre offres exigent le diplôme du CEIPI, et les postes confirmés demandent de trois à cinq ans de pratique, parfois avec l'expérience des oppositions devant l'OEB.",
+      "Sous-estimer la part juridique et procédurale : réponses aux offices, oppositions, délais, plus que de la recherche."
+    ],
+    "notForYou": [
+      "Vous voulez continuer à produire des résultats expérimentaux plutôt qu'à décrire ceux des autres.",
+      "Vous supportez mal le travail de précision sur des textes juridiques, avec des délais impératifs."
+    ],
+    "thisWeek": "Prenez un brevet publié dans votre spécialité, lisez ses revendications et résumez en cinq lignes ce qu'il protège vraiment, puis consultez le programme du diplôme du CEIPI.",
+    "jobAd": {
+      "title": "Ingénieur(e) brevets",
+      "employer": "Service propriété intellectuelle d'un groupe industriel, d'une société biopharmaceutique ou d'une SATT",
+      "context": "Le service propriété intellectuelle protège les inventions de la R&D ou des laboratoires accompagnés et surveille les droits des concurrents. Un ingénieur brevets prend en charge un ou plusieurs domaines techniques.",
+      "missions": [
+        "Repérer et évaluer les inventions avec les équipes de R&D ou les chefs de projet : recherches d'antériorités et analyse de brevetabilité.",
+        "Rédiger et déposer les demandes de brevet en France et à l'étranger, avec les inventeurs et les cabinets de conseil en propriété industrielle.",
+        "Suivre les procédures d'examen et de délivrance et répondre aux objections des offices.",
+        "Conduire des études de liberté d'exploitation et des analyses de validité sur les brevets de tiers.",
+        "Gérer le portefeuille : maintien, renouvellements, budget, et opposition ou défense avec des avocats externes si besoin.",
+        "Relire les clauses de propriété intellectuelle des contrats de licence, de cession ou de collaboration.",
+        "Former les chercheurs et les équipes à la propriété intellectuelle."
+      ],
+      "profile": [
+        "Bac plus cinq en chimie, sciences de la vie, physique, mécanique ou matériaux selon le domaine ; le docteur est accepté dans l'offre du groupe industriel.",
+        "Diplôme du CEIPI (diplôme universitaire de brevets d'invention).",
+        "Qualification de mandataire européen obtenue ou en cours chez Air Liquide, examen européen de qualification passé ou en cours chez Genfit, un plus chez Ouest Valorisation.",
+        "Expérience : trois ans minimum chez Air Liquide, quatre ans minimum chez Genfit (cinq sur la fiche Apec), trois à cinq ans idéalement à la SATT Paris-Saclay, deux à trois ans appréciés chez Ouest Valorisation.",
+        "Très bonne rédaction en français et en anglais et maîtrise des bases de données de brevets."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres : Paris (Air Liquide), Lille (Genfit), Orsay (SATT Paris-Saclay, CDI de remplacement) et Rennes (Ouest Valorisation, statut cadre).",
+        "Rémunération non chiffrée : « à négocier » sur Apec pour Air Liquide et Genfit, « selon expérience » à la SATT Paris-Saclay, prétentions salariales demandées par Ouest Valorisation.",
+        "Télétravail : mis en place dans l'entreprise à la SATT Paris-Saclay, jusqu'à deux jours par semaine selon la charte d'Ouest Valorisation."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The patent engineer drafts, files and defends the patents of a company or a client, after checking that an invention is new and can be used without infringing others' rights. It is a job of writing and applied law on technical subjects. All four ads found ask for the CEIPI diploma and, for experienced posts, at least three years of experience.",
+    "week": [
+      "Analyse an invention declared by an R&D team: prior-art search, patentability analysis, first opinion.",
+      "Draft or review a patent application with the inventors, then file it with offices in France and abroad.",
+      "Answer a patent office examiner's notification and decide on the argument.",
+      "Read competitors' patents and give a freedom-to-operate or validity opinion.",
+      "Track portfolio deadlines: maintenance, renewals, possible oppositions."
+    ],
+    "skills": [
+      {
+        "text": "Reading technical literature fast and understanding an invention outside your own specialty",
+        "phd": true
+      },
+      {
+        "text": "Precise, argued writing",
+        "phd": true
+      },
+      {
+        "text": "Analysis and synthesis of complex documents",
+        "phd": true
+      },
+      {
+        "text": "French, European and international patent law (CEIPI diploma)",
+        "phd": false
+      },
+      {
+        "text": "Use of patent databases and of procedures before the offices",
+        "phd": false
+      },
+      {
+        "text": "Legal writing in French and English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Ouest Valorisation ad (SATT for Brittany and Pays de la Loire), in Rennes: a master's or engineering degree in chemistry, materials, mechanics, physics or ICT, plus the CEIPI diploma in the patents option. Two to three years in a firm, a technology-transfer body or industry are appreciated, and the European patent attorney qualification (EQE), obtained or in progress, is a plus. It is the most open entry among the ads found.",
+      "SATT Paris-Saclay ad: a five-year degree in life sciences or chemistry, the CEIPI diploma, and ideally three to five years in a patent department (firm, company or public research body).",
+      "Air Liquide ad: an engineer or doctor in a technical field, CEIPI, European patent attorney qualification obtained or in progress, at least three years as a patent engineer, including experience of oppositions and oral proceedings before the EPO. Genfit ad: a five-year degree in chemistry or biology, CEIPI, European qualifying examination passed or in progress, four years minimum (the Apec page shows five), preferably in the IP department of a pharmaceutical company."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"patents and regulatory affairs jobs\", which includes the patent engineer: median €52k gross per year among private-sector managers; 80% earn between €38k and €75k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family also covers regulatory affairs and managers already in post, all ages together: it is not a starting salary. The four ads found show no figure."
+    },
+    "employers": [
+      "IP departments of industrial groups, such as Air Liquide's in the ad read.",
+      "Biopharmaceutical companies: Genfit recruits a patent engineer for its portfolio and freedom-to-operate studies.",
+      "Technology transfer acceleration companies (SATTs, companies limited by shares): SATT Paris-Saclay and Ouest Valorisation hire patent engineers who work with the project managers.",
+      "IP counsel firms, cited as a place to gain experience in the ads read."
+    ],
+    "edge": [
+      "The CEIPI diploma, asked for in all four ads: taking it alongside a first post or before applying changes your profile.",
+      "Precise scientific expertise: the ads target technical fields (chemistry, life sciences, physics, materials, mechanics, ICT) and Air Liquide's ad explicitly names the doctorate.",
+      "Having started the European qualifying examination (EQE): Air Liquide, Genfit and Ouest Valorisation ask for it or value it.",
+      "Knowledge of how public research works, appreciated by SATT Paris-Saclay and required by Ouest Valorisation, whose inventions come from the laboratories."
+    ],
+    "pitfalls": [
+      "Believing the thesis is enough: all four ads require the CEIPI diploma, and experienced posts ask for three to five years of practice, sometimes with experience of EPO oppositions.",
+      "Underestimating the legal and procedural share: answers to offices, oppositions, deadlines, rather than research."
+    ],
+    "notForYou": [
+      "You want to keep producing experimental results rather than describing other people's.",
+      "You dislike precision work on legal texts with firm deadlines."
+    ],
+    "thisWeek": "Take a published patent in your specialty, read its claims and sum up in five lines what it really protects, then look at the CEIPI diploma programme.",
+    "jobAd": {
+      "title": "Patent engineer",
+      "employer": "IP department of an industrial group, a biopharmaceutical company or a SATT",
+      "context": "The IP department protects the inventions of R&D or of the supported laboratories and watches competitors' rights. A patent engineer takes charge of one or several technical fields.",
+      "missions": [
+        "Spot and assess inventions with R&D teams or project managers: prior-art searches and patentability analysis.",
+        "Draft and file patent applications in France and abroad, with the inventors and the IP counsel firms.",
+        "Follow examination and grant procedures and answer the offices' objections.",
+        "Run freedom-to-operate studies and validity analyses on third-party patents.",
+        "Manage the portfolio: maintenance, renewals, budget, and opposition or defence with outside lawyers when needed.",
+        "Review the IP clauses of licence, assignment or collaboration contracts.",
+        "Train researchers and teams in intellectual property."
+      ],
+      "profile": [
+        "Five-year degree in chemistry, life sciences, physics, mechanics or materials depending on the field; a doctorate is accepted in the industrial group's ad.",
+        "CEIPI diploma (university diploma in patents).",
+        "European patent attorney qualification obtained or in progress at Air Liquide, European qualifying examination passed or in progress at Genfit, a plus at Ouest Valorisation.",
+        "Experience: three years minimum at Air Liquide, four years minimum at Genfit (five on the Apec page), ideally three to five years at SATT Paris-Saclay, two to three years appreciated at Ouest Valorisation.",
+        "Very good writing in French and English and command of patent databases."
+      ],
+      "conditions": [
+        "Permanent contract in all four ads: Paris (Air Liquide), Lille (Genfit), Orsay (SATT Paris-Saclay, replacement post) and Rennes (Ouest Valorisation, cadre status).",
+        "Pay not quantified: \"negotiable\" on Apec for Air Liquide and Genfit, \"depending on experience\" at SATT Paris-Saclay, salary expectations requested by Ouest Valorisation.",
+        "Remote work: in place in the company at SATT Paris-Saclay, up to two days a week under Ouest Valorisation's charter."
+      ]
+    }
+  }
+}
