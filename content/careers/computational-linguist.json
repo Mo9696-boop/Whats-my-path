@@ -1,0 +1,270 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "computational-linguist",
+  "slug": "linguiste-informaticien",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur linguiste",
+    "Ingénieur TAL",
+    "Chef de projet en ressources linguistiques",
+    "Model Behavior Architect"
+  ],
+  "search": "ingénieur linguiste TAL",
+  "research": false,
+  "related": [
+    "generative-ai-llm-engineer",
+    "machine-learning-engineer",
+    "data-analyst"
+  ],
+  "sources": [
+    {
+      "name": "CIDJ, fiche métier Ingénieur en programmation linguistique",
+      "year": 2025,
+      "url": "https://www.cidj.com/s-orienter/metiers/ingenieur-ingenieure-en-programmation-linguistique"
+    },
+    {
+      "name": "Offre Junior Project Manager en TAL, ELDA, liste de diffusion Corpora (février 2026)",
+      "year": 2026,
+      "url": "https://www.mail-archive.com/corpora@list.elra.info/msg05547.html"
+    },
+    {
+      "name": "Offre Chef de projet IA senior, LLM et ressources linguistiques, ELDA, résumé relayé par l'agrégateur Jobijoba (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.jobijoba.com/fr/annonce/54/9c0682a1406cb34361f6d5914a37bfea"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef de projet IA senior, LLM et ressources linguistiques, ELDA, résumé relayé par l'agrégateur Jobijoba (publiée en décembre 2026)",
+      "url": "https://www.jobijoba.com/fr/annonce/54/9c0682a1406cb34361f6d5914a37bfea",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Junior Project Manager en TAL, ELDA, liste de diffusion Corpora (diffusée en février 2026)",
+      "url": "https://www.mail-archive.com/corpora@list.elra.info/msg05547.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Model Behavior Architect, Safety, Mistral AI, Welcome to the Jungle (publiée en juin 2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/mistral-ai/jobs/model-behavior-architect_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Model Behavior Architect, Multilingual, Mistral AI, relayée par le site d'emploi de Redpoint Ventures (publiée en juillet 2026, offre clôturée)",
+      "url": "https://careers.redpoint.com/companies/mistral-ai-2/jobs/84981810-model-behavior-architect-multilingual",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le linguiste informaticien met sa connaissance de la langue au service des outils qui la traitent : corpus, lexiques et terminologies, consignes d'annotation, évaluation de modèles de langage. Le marché visible est étroit : les offres françaises consultées viennent de deux employeurs seulement et demandent du code ou une bonne pratique des outils de traitement automatique des langues (TAL).",
+    "week": [
+      "Analyser un corpus : registres, supports, particularités de la langue.",
+      "Spécifier des données linguistiques à produire et rédiger les consignes.",
+      "Recruter et encadrer une équipe d'annotation ou de transcription, puis contrôler la qualité.",
+      "Écrire des scripts de préparation et d'analyse des données.",
+      "Concevoir des évaluations d'un modèle de langage et identifier les cas où il se trompe.",
+      "Suivre le planning et le budget, documenter les ressources et rendre compte aux partenaires, souvent en anglais."
+    ],
+    "skills": [
+      {
+        "text": "Analyse linguistique fine et maîtrise d'une ou plusieurs langues",
+        "phd": true
+      },
+      {
+        "text": "Construire un protocole, des critères et une mesure de qualité",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de livrables en anglais",
+        "phd": true
+      },
+      {
+        "text": "Programmation de scripts, en Python par exemple",
+        "phd": false
+      },
+      {
+        "text": "Outils d'annotation et de transcription",
+        "phd": false
+      },
+      {
+        "text": "Évaluation de grands modèles de langage et consignes de données",
+        "phd": false
+      },
+      {
+        "text": "Conduite de projet : équipe, délais, budget",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le CIDJ indique un bac plus cinq : master en traitement automatique des langues, en informatique avec cette spécialité, en mathématiques ou statistiques, ou diplôme d'ingénieur.",
+      "Le poste junior consulté, chez ELDA, demande un master en TAL ou en linguistique, et accepte aussi un master en management avec un goût pour les technologies de la langue.",
+      "Le doctorat compte pour certains postes : l'offre senior d'ELDA publiée en décembre exige un doctorat en IA et au moins trois ans de gestion de projet.",
+      "Les offres de Mistral AI citaient la linguistique, la langue et la traduction parmi les domaines à maîtriser (au moins un domaine de la liste), mais demandaient aussi une expertise de l'évaluation des modèles."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur en programmation linguistique débutant : environ 3 000 € brut mensuel, selon la fiche métier du CIDJ (publiée en 2025).",
+          "source": 0
+        },
+        {
+          "text": "Chef de projet junior en TAL chez ELDA à Paris : entre 28 000 et 38 000 € brut annuel, selon l'offre diffusée en février 2026.",
+          "source": 1
+        },
+        {
+          "text": "Chef de projet senior en IA chez ELDA, doctorat exigé : de 40 000 à 50 000 € brut annuel, selon l'offre publiée en décembre 2026.",
+          "source": 2
+        }
+      ],
+      "note": "Les montants d'annonces viennent d'un seul employeur et ne décrivent pas tout le marché."
+    },
+    "employers": [
+      "Producteurs et distributeurs de ressources linguistiques, comme ELDA à Paris, une petite structure qui travaille sur des projets français et européens (offres consultées).",
+      "Éditeurs de modèles d'IA, comme Mistral AI à Paris (offres clôturées).",
+      "Entreprises qui développent des outils de traitement de la langue, comme des agents conversationnels, selon le CIDJ."
+    ],
+    "edge": [
+      "Un petit projet public : un corpus annoté avec son guide et une mesure de l'accord entre annotateurs.",
+      "Savoir écrire des scripts : la programmation est demandée au-delà de la linguistique.",
+      "La maîtrise d'une autre langue européenne en plus du français et de l'anglais, un atout cité par l'offre junior d'ELDA."
+    ],
+    "pitfalls": [
+      "Chercher seulement l'intitulé « linguiste » : les postes passent aussi par « ingénieur TAL », « chef de projet » ou des titres en anglais.",
+      "Attendre un marché large : peu d'offres françaises ont été trouvées, préparez une candidature spontanée.",
+      "Confondre ce métier avec les missions ponctuelles d'annotation ou de rédaction de consignes, souvent proposées hors salariat."
+    ],
+    "notForYou": [
+      "Vous refusez de programmer, même à petite échelle.",
+      "Vous voulez étudier la langue pour elle-même plutôt que produire des données et des évaluations livrables."
+    ],
+    "thisWeek": "Posez vingt questions ambiguës en français à un assistant conversationnel, classez ses erreurs en quelques catégories linguistiques et rédigez la consigne qui permettrait à une autre personne de les annoter comme vous.",
+    "jobAd": {
+      "title": "Ingénieur linguiste / chef de projet en ressources linguistiques",
+      "employer": "Entreprise spécialisée dans les technologies de la langue ou éditeur de modèles d'IA",
+      "context": "Vous participez à des projets qui produisent des données linguistiques et évaluent des modèles, avec une équipe technique et des partenaires français ou européens.",
+      "missions": [
+        "Spécifier les ressources linguistiques à produire et en contrôler la qualité.",
+        "Recruter et encadrer les personnes affectées à la production des données.",
+        "Suivre les délais, le budget et la documentation des ressources produites.",
+        "Concevoir des évaluations et des consignes de données pour des modèles de langage.",
+        "Coordonner des projets de recherche et développement nationaux et européens."
+      ],
+      "profile": [
+        "Master en TAL, en linguistique ou domaine proche ; doctorat en IA pour le poste senior consulté.",
+        "Pratique des outils de traitement automatique des langues et de la programmation de scripts.",
+        "Anglais courant à l'écrit et bon français.",
+        "Sens de l'organisation et aptitude à encadrer une équipe."
+      ],
+      "conditions": [
+        "CDI à Paris ; l'offre junior exige la nationalité d'un pays de l'Union européenne ou un titre de séjour.",
+        "Pour le poste junior : 28 000 à 38 000 € brut annuel (offre Junior Project Manager en TAL, ELDA, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The computational linguist applies knowledge of language to the tools that process it: corpora, lexicons and terminologies, annotation instructions, evaluation of language models. The visible market is narrow: the French ads consulted come from only two employers and ask for coding or solid practice of natural language processing (NLP) tools.",
+    "week": [
+      "Analyse a corpus: registers, media, features of the language.",
+      "Specify the language data to be produced and write the guidelines.",
+      "Recruit and supervise an annotation or transcription team, then check quality.",
+      "Write scripts to prepare and analyse data.",
+      "Design evaluations of a language model and find the cases where it fails.",
+      "Track schedule and budget, document resources and report to project partners, often in English."
+    ],
+    "skills": [
+      {
+        "text": "Fine-grained linguistic analysis and command of one or more languages",
+        "phd": true
+      },
+      {
+        "text": "Building a protocol, criteria and a quality measure",
+        "phd": true
+      },
+      {
+        "text": "Writing deliverables in English",
+        "phd": true
+      },
+      {
+        "text": "Scripting, in Python for example",
+        "phd": false
+      },
+      {
+        "text": "Annotation and transcription tools",
+        "phd": false
+      },
+      {
+        "text": "Evaluation of large language models and data guidelines",
+        "phd": false
+      },
+      {
+        "text": "Project management: team, deadlines, budget",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "CIDJ indicates a five-year degree: a master's in natural language processing, in computer science with that specialisation, in mathematics or statistics, or an engineering degree.",
+      "The junior post consulted, at ELDA, asks for a master's in NLP or linguistics, and also accepts a management master's with an interest in language technologies.",
+      "A doctorate counts for some posts: the ELDA senior ad published in December requires a doctorate in AI and at least three years of project management.",
+      "The Mistral AI ads listed linguistics, language and translation among the areas to master (at least one area from the list), but also asked for expertise in model evaluation."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Entry-level linguistic programming engineer: about €3,000 gross per month, according to the CIDJ career sheet (published 2025).",
+          "source": 0
+        },
+        {
+          "text": "Junior NLP project manager at ELDA in Paris: €28,000 to €38,000 gross per year, according to the ad circulated in February 2026.",
+          "source": 1
+        },
+        {
+          "text": "Senior AI project manager at ELDA, doctorate required: €40,000 to €50,000 gross per year, according to the ad published in December 2026.",
+          "source": 2
+        }
+      ],
+      "note": "The amounts from ads come from a single employer and do not describe the whole market."
+    },
+    "employers": [
+      "Producers and distributors of language resources, such as ELDA in Paris, a small company working on French and European projects (ads consulted).",
+      "AI model developers, such as Mistral AI in Paris (closed ads).",
+      "Companies developing language processing tools, such as conversational agents, according to CIDJ."
+    ],
+    "edge": [
+      "A small public project: an annotated corpus with its guidelines and an inter-annotator agreement measure.",
+      "Being able to script: programming is required beyond linguistics.",
+      "Command of another European language besides French and English, a plus named in ELDA's junior ad."
+    ],
+    "pitfalls": [
+      "Searching only for the title \"linguist\": posts also go under \"NLP engineer\", \"project manager\" or English titles.",
+      "Expecting a large market: few French ads were found, so prepare unsolicited applications.",
+      "Confusing this job with one-off annotation or prompt-writing assignments, often offered outside salaried employment."
+    ],
+    "notForYou": [
+      "You refuse to code, even on a small scale.",
+      "You want to study language for its own sake rather than produce deliverable data and evaluations."
+    ],
+    "thisWeek": "Ask a conversational assistant twenty ambiguous questions in French, sort its errors into a few linguistic categories and write the guideline that would let another person annotate them as you do.",
+    "jobAd": {
+      "title": "Linguistic engineer / language resources project manager",
+      "employer": "Language technology company or AI model developer",
+      "context": "You work on projects that produce language data and evaluate models, with a technical team and French or European partners.",
+      "missions": [
+        "Specify the language resources to be produced and control their quality.",
+        "Recruit and supervise the people assigned to data production.",
+        "Track deadlines, budget and documentation of the resources produced.",
+        "Design evaluations and data guidelines for language models.",
+        "Coordinate national and European R&D projects."
+      ],
+      "profile": [
+        "Master's in NLP, linguistics or a close field; doctorate in AI for the senior post consulted.",
+        "Practice of natural language processing tools and scripting.",
+        "Fluent written English and good French.",
+        "Organisational sense and ability to supervise a team."
+      ],
+      "conditions": [
+        "Permanent contract in Paris; the junior ad requires EU citizenship or a residence permit.",
+        "For the junior post: €28,000 to €38,000 gross per year (Junior Project Manager en TAL ad, ELDA, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "instructional-designer",
+  "slug": "ingenieur-pedagogique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur pédagogique",
+    "Ingénieur pédagogique digital learning",
+    "Concepteur e-learning",
+    "Concepteur pédagogique digital"
+  ],
+  "search": "ingénieur pédagogique",
+  "research": false,
+  "related": [
+    "ux-researcher",
+    "human-factors-ergonomics-specialist",
+    "medical-writer"
+  ],
+  "sources": [
+    {
+      "name": "Offre Ingénieur pédagogique / Concepteur e-learning, agap2, Apec (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022767W"
+    },
+    {
+      "name": "Offre Ingénieur pédagogique / Concepteur Digital Learning, Guarani, Apec (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180041919W"
+    },
+    {
+      "name": "Offre Ingénieur Pédagogique, PRO BTP, relayée par Hellowork sur Apec (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179992916W"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur pédagogique / Concepteur e-learning, agap2, Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180022767W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur pédagogique / Concepteur Digital Learning, Guarani, Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180041919W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Pédagogique, PRO BTP, relayée par Hellowork sur Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179992916W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Concepteur pédagogique, TAKOMA, Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179975415W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur pédagogique transforme un savoir d'experts en formation : il analyse le besoin, fixe les objectifs, scénarise des parcours en présentiel ou en ligne, produit les modules et vérifie ce que les apprenants ont acquis. Il travaille dans un grand organisme ou pour une société d'ingénierie, de services numériques ou un cabinet spécialisé en formation, avec des outils auteurs comme Articulate Storyline.",
+    "week": [
+      "Recueillir le besoin auprès des experts métier et des formateurs.",
+      "Cartographier des contenus techniques ou réglementaires et repérer ce qui manque.",
+      "Définir les objectifs pédagogiques et la progression de chaque séquence.",
+      "Écrire les synopsis et les storyboards.",
+      "Produire des modules interactifs, les publier sur la plateforme de formation et les tester.",
+      "Créer les évaluations, analyser les retours et corriger les supports."
+    ],
+    "skills": [
+      {
+        "text": "Synthétiser un savoir complexe et le reformuler simplement",
+        "phd": true
+      },
+      {
+        "text": "Questionner des experts et structurer leurs réponses",
+        "phd": true
+      },
+      {
+        "text": "Rédiger des contenus clairs et des évaluations",
+        "phd": true
+      },
+      {
+        "text": "Ingénierie pédagogique et pédagogie des adultes (andragogie)",
+        "phd": false
+      },
+      {
+        "text": "Articulate Storyline et Rise",
+        "phd": false
+      },
+      {
+        "text": "Plateformes de formation (LMS, Moodle par exemple) et format SCORM",
+        "phd": false
+      },
+      {
+        "text": "Conduite de projet, relation client et notions de montage vidéo",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres demandent le plus souvent une formation en ingénierie pédagogique, sciences de l'éducation, digital learning ou multimédia, à partir d'un bac plus trois.",
+      "L'expérience demandée va d'aucune (TAKOMA, pour un bac plus quatre ou cinq en ingénierie pédagogique, UX design, multimédia, graphisme ou communication digitale) à un an (offres de Lille et de Guarani) ou deux ans (PRO BTP) ; TAKOMA indique pouvoir accompagner la prise en main des outils.",
+      "Aucune des offres consultées ne cite le doctorat : l'enseignement donné pendant la thèse ne remplace pas un module que vous avez réalisé vous-même avec un outil auteur."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Ingénieur pédagogique en société d'ingénierie à Lille (un an d'expérience au minimum) : de 30 000 à 40 000 € brut annuel, selon l'offre d'agap2 publiée en décembre 2026.",
+          "source": 0
+        },
+        {
+          "text": "Concepteur digital learning en société de services à Nantes : de 32 000 à 35 000 € brut annuel, selon l'offre de Guarani publiée en décembre 2026.",
+          "source": 1
+        },
+        {
+          "text": "Ingénieur pédagogique chez PRO BTP à Vincennes (deux ans au minimum) : 3 781,2 € brut mensuel, avec un treizième mois et une prime de vacances, selon l'offre publiée en décembre 2026.",
+          "source": 2
+        }
+      ],
+      "note": "Ce sont les montants de trois annonces précises, pas une moyenne du marché."
+    },
+    "employers": [
+      "Sociétés d'ingénierie qui conçoivent des formations techniques pour des clients industriels, ici du ferroviaire (offre consultée à Lille).",
+      "Cabinets spécialisés dans la formation et la transmission des connaissances, comme TAKOMA, qui conçoivent pour leurs clients (offre consultée).",
+      "Sociétés de services numériques qui accompagnent la prise en main d'applications, comme Guarani (offre consultée).",
+      "Grands organismes avec une équipe interne de formation, comme PRO BTP, groupe de protection sociale (offre consultée)."
+    ],
+    "edge": [
+      "Un portfolio de modules courts réalisés avec un outil auteur.",
+      "La connaissance d'un secteur technique ou réglementé où vous pouvez dialoguer avec les experts.",
+      "Une pratique réfléchie des outils d'IA et de vidéo pour produire les supports."
+    ],
+    "pitfalls": [
+      "Confondre enseigner et concevoir : le poste consiste surtout à scénariser et à produire des supports que d'autres utiliseront.",
+      "Postuler sans avoir ouvert Storyline, que plusieurs offres exigent.",
+      "Écrire des modules exhaustifs : il faut hiérarchiser selon les situations de travail des apprenants."
+    ],
+    "notForYou": [
+      "Vous voulez surtout être devant un groupe : la conception occupe l'essentiel du temps.",
+      "Vous n'aimez pas reprendre vos supports après les retours des experts et les mises à jour."
+    ],
+    "thisWeek": "Transformez un protocole que vous maîtrisez en un module de dix minutes : trois objectifs, un storyboard, puis une version interactive avec un essai gratuit d'un outil auteur et une évaluation finale.",
+    "jobAd": {
+      "title": "Ingénieur pédagogique digital learning",
+      "employer": "Société d'ingénierie, de services numériques, cabinet de formation ou grand organisme",
+      "context": "Vous concevez des formations, surtout digitales, pour faire monter en compétences des équipes, avec des experts métier et des chefs de projet.",
+      "missions": [
+        "Analyser le besoin avec les référents et les formateurs.",
+        "Définir les objectifs et scénariser les parcours.",
+        "Rédiger les storyboards et les déroulés.",
+        "Développer les modules e-learning et les supports.",
+        "Concevoir les évaluations des acquis.",
+        "Tester, corriger et mettre à jour les contenus sur la plateforme de formation.",
+        "Planifier le projet et échanger avec le client ou les services internes."
+      ],
+      "profile": [
+        "Formation en ingénierie pédagogique, sciences de l'éducation, digital learning ou multimédia.",
+        "D'aucune à deux années d'expérience en conception de formations digitales, selon le poste.",
+        "Maîtrise d'Articulate Storyline, souvent de Rise, et connaissance des LMS.",
+        "Capacité d'écoute, d'analyse et de rédaction.",
+        "Autonomie et organisation en mode projet."
+      ],
+      "conditions": [
+        "CDI, avec du télétravail selon les offres.",
+        "Salaire affiché : 30 000 à 40 000 € brut annuel (offre Ingénieur pédagogique / Concepteur e-learning, agap2, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The instructional designer turns experts' knowledge into training: analysing the need, setting objectives, scripting face-to-face or online courses, producing modules and checking what learners have gained. The job is found in large organisations or at engineering firms, digital services firms and training consultancies, using authoring tools such as Articulate Storyline.",
+    "week": [
+      "Collect the need from subject experts and trainers.",
+      "Map technical or regulatory content and spot what is missing.",
+      "Set learning objectives and the progression of each sequence.",
+      "Write synopses and storyboards.",
+      "Produce interactive modules, publish them on the learning platform and test them.",
+      "Create assessments, analyse feedback and correct materials."
+    ],
+    "skills": [
+      {
+        "text": "Synthesising complex knowledge and restating it simply",
+        "phd": true
+      },
+      {
+        "text": "Questioning experts and structuring their answers",
+        "phd": true
+      },
+      {
+        "text": "Writing clear content and assessments",
+        "phd": true
+      },
+      {
+        "text": "Instructional design and adult learning (andragogy)",
+        "phd": false
+      },
+      {
+        "text": "Articulate Storyline and Rise",
+        "phd": false
+      },
+      {
+        "text": "Learning management systems (Moodle for example) and the SCORM format",
+        "phd": false
+      },
+      {
+        "text": "Project management, client relations and basic video editing",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads mostly ask for training in instructional design, education sciences, digital learning or multimedia, from a three-year degree upwards.",
+      "Experience asked ranges from none (TAKOMA, for a four- or five-year degree in instructional design, UX design, multimedia, graphic design or digital communication) to one year (the Lille and Guarani ads) or two (PRO BTP); TAKOMA says it can help new hires learn the tools.",
+      "None of the ads consulted mentions a doctorate: teaching done during the thesis does not replace a module you have built yourself with an authoring tool."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Instructional designer at an engineering firm in Lille (at least one year of experience): €30,000 to €40,000 gross per year, according to the agap2 ad published in December 2026.",
+          "source": 0
+        },
+        {
+          "text": "Digital learning designer at a digital services firm in Nantes: €32,000 to €35,000 gross per year, according to the Guarani ad published in December 2026.",
+          "source": 1
+        },
+        {
+          "text": "Instructional designer at PRO BTP in Vincennes (at least two years): €3,781.20 gross per month, plus a thirteenth month and holiday bonus, according to the ad published in December 2026.",
+          "source": 2
+        }
+      ],
+      "note": "These are the amounts in three specific ads, not a market average."
+    },
+    "employers": [
+      "Engineering firms that design technical training for industrial clients, here in rail (ad consulted in Lille).",
+      "Consultancies specialised in training and knowledge transfer, such as TAKOMA, designing for their clients (ad consulted).",
+      "Digital services firms supporting the adoption of software applications, such as Guarani (ad consulted).",
+      "Large organisations with an in-house training team, such as PRO BTP, a social protection group (ad consulted)."
+    ],
+    "edge": [
+      "A portfolio of short modules built with an authoring tool.",
+      "Knowledge of a technical or regulated field where you can talk with experts.",
+      "Thoughtful use of AI and video tools to produce materials."
+    ],
+    "pitfalls": [
+      "Confusing teaching with designing: the job is mainly scripting and producing materials others will use.",
+      "Applying without ever having opened Storyline, which several ads require.",
+      "Writing exhaustive modules: you must prioritise according to learners' work situations."
+    ],
+    "notForYou": [
+      "You mainly want to be in front of a group: design takes up most of the time.",
+      "You dislike reworking your materials after expert feedback and updates."
+    ],
+    "thisWeek": "Turn a protocol you know well into a ten-minute module: three objectives, a storyboard, then an interactive version with a free trial of an authoring tool and a final assessment.",
+    "jobAd": {
+      "title": "Instructional designer, digital learning",
+      "employer": "Engineering firm, digital services firm, training consultancy or large organisation",
+      "context": "You design mostly digital training to build the skills of teams, with subject experts and project leads.",
+      "missions": [
+        "Analyse needs with subject leads and trainers.",
+        "Set objectives and script learning paths.",
+        "Write storyboards and session plans.",
+        "Build e-learning modules and materials.",
+        "Design learning assessments.",
+        "Test, correct and update content on the learning platform.",
+        "Plan the project and liaise with the client or internal teams."
+      ],
+      "profile": [
+        "Training in instructional design, education sciences, digital learning or multimedia.",
+        "From none to two years of experience designing digital training, depending on the post.",
+        "Command of Articulate Storyline, often Rise, and knowledge of LMS.",
+        "Listening, analytical and writing skills.",
+        "Autonomy and organisation in project work."
+      ],
+      "conditions": [
+        "Permanent contract, with remote work depending on the ad.",
+        "Advertised salary: €30,000 to €40,000 gross per year (Ingénieur pédagogique / Concepteur e-learning ad, agap2, consulted December 2026)."
+      ]
+    }
+  }
+}

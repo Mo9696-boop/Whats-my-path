@@ -1,0 +1,224 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "mobility-studies-officer",
+  "slug": "charge-etudes-mobilite-transports",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé d'études mobilité",
+    "Chargé d'études transports et déplacements",
+    "Consultant mobilités",
+    "Chef de projet études amont mobilité",
+    "Chargé de projet prévisions, tarification et data",
+    "Transport planner"
+  ],
+  "search": "chargé d'études mobilité",
+  "research": false,
+  "related": [
+    "urban-planning-studies-officer",
+    "data-analyst",
+    "gis-manager-geomatician"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef de projet stratégie et études amont mobilité, SYSTRA, Hellowork, annonce de décembre 2026",
+      "url": "https://www.hellowork.com/fr-fr/emplois/81078958.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé de projet prévisions, tarification et data, Transdev, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/transdev/jobs/charge-de-projet-previsions-tarification-data-h-f_issy-les-moulineaux_TRANS_o4APeLQ",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant mobilités, Espelia, Flatchr (offre clôturée)",
+      "url": "https://espelia.flatchr.io/fr/company/espelia/vacancy/k5amxpqjx5jdgz2o-consultant-e-mobilites-transports-publics-stationnement-cdi/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Data Analyst Modélisateur mobilité et transport, doctorat obligatoire, Paprika IA, relayée par l'agrégateur TAFFin.Tech, février 2026 (offre expirée)",
+      "url": "https://web.taffin.tech/jobs/MjIzNjU5",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études mobilité mesure et prévoit les déplacements : collecte et analyse de données, modèles de trafic ou de fréquentation, évaluation d'un projet, d'une offre de transport ou d'une politique de stationnement. Il travaille en bureau d'études, en cabinet de conseil auprès des collectivités ou chez un opérateur de transport. Les annonces consultées attendent un profil à l'aise avec les données ; l'une d'elles exigeait un doctorat.",
+    "week": [
+      "Collecter et traiter des données de déplacement et de stationnement.",
+      "Nettoyer et analyser de grands fichiers avec des outils statistiques et cartographiques.",
+      "Établir un diagnostic de mobilité et construire des scénarios, ou une prévision de fréquentation et de recettes.",
+      "Rédiger le rapport d'étude et le présenter à des clients, des techniciens ou des élus.",
+      "Contribuer à une réponse à un appel d'offres ou à une délégation de service public de transport."
+    ],
+    "skills": [
+      {
+        "text": "Analyse statistique de données et rédaction d'un rapport",
+        "phd": true
+      },
+      {
+        "text": "Construire un protocole d'enquête ou de comptage",
+        "phd": true
+      },
+      {
+        "text": "R ou Python, outils décisionnels",
+        "phd": false
+      },
+      {
+        "text": "Systèmes d'information géographique",
+        "phd": false
+      },
+      {
+        "text": "Modélisation et prévision : trafic, fréquentation, recettes",
+        "phd": false
+      },
+      {
+        "text": "Acteurs et contrats du transport public : autorités organisatrices, délégations, appels d'offres",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les annonces consultées ouvrent ces postes aux diplômés d'une école d'ingénieurs, d'une université, d'un institut d'études politiques ou d'une école d'urbanisme, en transport, mobilité ou aménagement ; l'annonce de SYSTRA cite aussi la géographie et les politiques publiques.",
+      "Une annonce d'une société lyonnaise, aujourd'hui expirée, rendait le doctorat obligatoire pour un poste d'études et de modélisation, avec du développement en Python ; une expérience en bureau d'études y était un atout.",
+      "Une annonce de Transdev, désormais close, demandait un bac plus cinq, idéalement d'ingénieur spécialisé en transport, et une première expérience en analyse de mobilité et en modèles de prévision.",
+      "Depuis la géographie, l'économie ou la science politique : mettez en avant la cartographie et les données, et envisagez une thèse CIFRE chez un opérateur ou dans un bureau d'études comme passerelle."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire propre à ce métier : aucune des annonces consultées n'affiche de montant, et l'Apec n'a pas de famille de métiers qui le cite."
+    },
+    "employers": [
+      "Sociétés d'ingénierie et de conseil, comme SYSTRA.",
+      "Cabinets de conseil aux collectivités sur leurs services de transport, comme Espelia et sa filiale Tecurbis.",
+      "Opérateurs de transport, comme Transdev, pour les prévisions de fréquentation et de recettes.",
+      "Petites sociétés d'études et de modélisation, comme Paprika IA à Lyon."
+    ],
+    "edge": [
+      "Un projet personnel sur des données de transport ouvertes, avec une carte et une conclusion utile à une commune.",
+      "Une vraie compétence de rédaction : le livrable est un rapport lu par des non-spécialistes.",
+      "Une connaissance des enquêtes, utile pour les diagnostics et les études d'usages."
+    ],
+    "pitfalls": [
+      "Se présenter sur les seules politiques de mobilité sans montrer que vous manipulez des données.",
+      "Confondre les métiers : modélisation, conseil en contrats de transport et prévision chez un opérateur n'attendent pas la même chose."
+    ],
+    "notForYou": [
+      "Vous n'aimez ni les tableaux de données ni les modèles.",
+      "Vous voulez travailler sans clients publics ni échéances d'appels d'offres."
+    ],
+    "thisWeek": "Téléchargez un jeu de données de fréquentation ou de comptage d'une agglomération, cartographiez-le sous QGis et écrivez une page sur ce qu'il permet de conclure, et sur ce qu'il ne permet pas.",
+    "jobAd": {
+      "title": "Chargé d'études transport et mobilités",
+      "employer": "Bureau d'études mobilité, ingénierie ou cabinet de conseil auprès des collectivités",
+      "context": "Le cabinet réalise des études de mobilité, de transport collectif et de stationnement pour des collectivités, des institutions et des acteurs privés.",
+      "missions": [
+        "Collecter et traiter les données de mobilité, de transport et de stationnement.",
+        "Réaliser des diagnostics territoriaux et des scénarios de déplacement.",
+        "Modéliser, analyser des résultats complexes, prévoir la fréquentation ou les recettes.",
+        "Rédiger les rapports d'étude et les présenter aux clients.",
+        "Assister des clients publics sur leurs contrats de transport et de stationnement.",
+        "Participer aux réponses aux appels d'offres."
+      ],
+      "profile": [
+        "École d'ingénieurs, université, institut d'études politiques ou école d'urbanisme, en transport, mobilité, aménagement ou géographie ; une annonce exigeait un doctorat.",
+        "Une première expérience pour les postes d'études, une expérience confirmée pour un poste de chef de projet.",
+        "Capacités d'analyse et de rédaction, aisance à l'oral avec les clients.",
+        "Systèmes d'information géographique et outils bureautiques ; R ou Python selon l'annonce.",
+        "Anglais professionnel exigé dans une annonce."
+      ],
+      "conditions": [
+        "CDI en région parisienne pour trois des annonces ; à Lyon, un CDD reconductible en CDI pour la quatrième.",
+        "Aucune des annonces consultées n'indique de montant de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A mobility studies officer measures and forecasts travel: data collection and analysis, traffic or ridership models, assessment of a project, a transport service or a parking policy. They work in a consultancy, in an advisory firm serving local authorities or at a transport operator. The ads consulted expect someone at ease with data; one of them required a doctorate.",
+    "week": [
+      "Collect and process travel and parking data.",
+      "Clean and analyse large files with statistical and mapping tools.",
+      "Produce a mobility diagnosis and build scenarios, or a ridership and revenue forecast.",
+      "Write the study report and present it to clients, technical staff or elected officials.",
+      "Contribute to a tender response or a public transport service delegation."
+    ],
+    "skills": [
+      {
+        "text": "Statistical data analysis and report writing",
+        "phd": true
+      },
+      {
+        "text": "Designing a survey or count protocol",
+        "phd": true
+      },
+      {
+        "text": "R or Python, business intelligence tools",
+        "phd": false
+      },
+      {
+        "text": "Geographic information systems",
+        "phd": false
+      },
+      {
+        "text": "Modelling and forecasting: traffic, ridership, revenue",
+        "phd": false
+      },
+      {
+        "text": "Public transport players and contracts: transport authorities, delegations, tenders",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads consulted open these posts to graduates of an engineering school, a university, an institute of political studies or an urban planning school, in transport, mobility or planning; the SYSTRA ad also names geography and public policy.",
+      "An ad from a Lyon company, now expired, made the doctorate compulsory for a studies and modelling post, with Python development; experience in a consultancy was an asset.",
+      "A Transdev ad, now closed, asked for a master's, ideally an engineering degree specialising in transport, and a first experience in mobility analysis and forecasting models.",
+      "From geography, economics or political science: put mapping and data forward, and consider a CIFRE PhD with an operator or a consultancy as a bridge."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on pay specific to this job: none of the ads consulted gives a figure, and no Apec job family lists it."
+    },
+    "employers": [
+      "Engineering and consulting companies, such as SYSTRA.",
+      "Firms advising local authorities on their transport services, such as Espelia and its subsidiary Tecurbis.",
+      "Transport operators, such as Transdev, for ridership and revenue forecasting.",
+      "Small studies and modelling companies, such as Paprika IA in Lyon."
+    ],
+    "edge": [
+      "A personal project on open transport data, with a map and a conclusion useful to a town.",
+      "Real writing skill: the deliverable is a report read by non-specialists.",
+      "Survey know-how, useful for diagnoses and studies of travel habits."
+    ],
+    "pitfalls": [
+      "Presenting yourself on mobility policy alone without showing that you handle data.",
+      "Confusing the jobs: modelling, transport contract advice and operator forecasting do not expect the same things."
+    ],
+    "notForYou": [
+      "You like neither data tables nor models.",
+      "You want to work without public clients or tender deadlines."
+    ],
+    "thisWeek": "Download a ridership or traffic count dataset for a city, map it in QGis and write one page on what it lets you conclude, and what it does not.",
+    "jobAd": {
+      "title": "Transport and mobility studies officer",
+      "employer": "Mobility consultancy, engineering company or advisory firm serving local authorities",
+      "context": "The firm carries out mobility, public transport and parking studies for local authorities, institutions and private clients.",
+      "missions": [
+        "Collect and process mobility, transport and parking data.",
+        "Carry out territorial diagnoses and travel scenarios.",
+        "Model, analyse complex results, forecast ridership or revenue.",
+        "Write study reports and present them to clients.",
+        "Assist public clients with their transport and parking contracts.",
+        "Help respond to tenders."
+      ],
+      "profile": [
+        "Engineering school, university, institute of political studies or urban planning school, in transport, mobility, planning or geography; one ad required a doctorate.",
+        "A first experience for studies posts, solid experience for a project lead post.",
+        "Analytical and writing skills, ease in speaking with clients.",
+        "GIS and office tools; R or Python depending on the ad.",
+        "Professional English required in one ad."
+      ],
+      "conditions": [
+        "Permanent contract in the Paris region for three of the ads; in Lyon, a fixed-term contract that can become permanent for the fourth.",
+        "None of the ads consulted gives a salary figure."
+      ]
+    }
+  }
+}

@@ -280,16 +280,16 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(ui.en.intro.no2.text).toContain('I mapped');
   });
 
-  it('says 184 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
+  it('says 201 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
     for (const f of ['public/index.html', 'public/privacy.html']) {
       const t = readFileSync(f, 'utf8');
       expect(t, f).not.toContain('80+');
       expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
     }
-    expect(uiPart('fr')).toContain('cent quatre-vingt-quatre');
+    expect(uiPart('fr')).toContain('deux cent un');
     expect(uiPart('fr')).not.toContain('quatre-vingts');
     expect(uiPart('fr')).not.toContain('cinquante');
-    expect(uiPart('en')).toContain('I mapped [[184]].');
+    expect(uiPart('en')).toContain('I mapped [[201]].');
     expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://apres-these.pages.dev/">');
   });
 
@@ -395,14 +395,14 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     }
   });
 
-  it('says 184 careers and has exactly 184 published careers', () => {
+  it('says 201 careers and has exactly 201 published careers', () => {
     const careers = JSON.parse(readFileSync('content/seed/careers.json', 'utf8')) as { published: boolean }[];
-    expect(careers.filter((c) => c.published)).toHaveLength(184);
-    expect(ui.fr.introStats[0][0]).toBe('184');
-    expect(ui.en.introStats[0][0]).toBe('184');
+    expect(careers.filter((c) => c.published)).toHaveLength(201);
+    expect(ui.fr.introStats[0][0]).toBe('201');
+    expect(ui.en.introStats[0][0]).toBe('201');
     const methode = readFileSync('public/methode.html', 'utf8');
-    expect(methode).toContain('cent quatre-vingt-quatre métiers');
-    expect(methode).toContain('the 184 careers');
+    expect(methode).toContain('deux cent un métiers');
+    expect(methode).toContain('the 201 careers');
     expect(methode).not.toMatch(/quatre-vingts|\b80 careers/);
   });
 

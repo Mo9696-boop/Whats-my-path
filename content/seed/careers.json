@@ -5036,6 +5036,508 @@
     "published": true
   },
   {
+    "id": "ux-researcher",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "design",
+      "data",
+      "communication"
+    ],
+    "goals": [
+      "industry",
+      "startup"
+    ],
+    "fields": [
+      "social",
+      "cs_data"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "UX Researcher",
+      "fr": "UX Researcher"
+    },
+    "description": {
+      "en": "Study how people actually use a product through interviews, usability tests and usage data, then turn your findings into recommendations for design and product teams. You mostly work for a consulting or digital services firm, on assignment at a client, sometimes in a software company's own team.",
+      "fr": "Étudiez la façon dont les utilisateurs se servent réellement d'un produit, par des entretiens, des tests d'utilisabilité et des données d'usage, puis traduisez vos constats en recommandations pour les équipes design et produit. Vous travaillez le plus souvent dans une société de conseil ou de services numériques, en mission chez un client, parfois dans l'équipe d'un éditeur de logiciels."
+    },
+    "published": true
+  },
+  {
+    "id": "survey-research-analyst",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "design",
+      "synthesis"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "social",
+      "math"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Survey and Market Research Analyst",
+      "fr": "Chargé(e) d'études qualitatives et quantitatives"
+    },
+    "description": {
+      "en": "Design and run surveys: questionnaires, interviews and focus groups, statistical analysis of the answers, then a report and recommendations for the client. You work for a research or polling institute, or a specialised consultancy.",
+      "fr": "Concevez et menez des enquêtes : questionnaires, entretiens et groupes de discussion, traitement statistique des réponses, puis un rapport et des recommandations pour le commanditaire. Vous travaillez dans un institut d'études ou de sondages, ou un cabinet spécialisé."
+    },
+    "published": true
+  },
+  {
+    "id": "consumer-insights-manager",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "strategy",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Consumer Insights Manager",
+      "fr": "Responsable études et insights consommateurs"
+    },
+    "description": {
+      "en": "Run a brand's research programme: frame the question, choose the agency, analyse the results and turn them into marketing and innovation decisions. You work on the client side, in consumer goods, retail or services.",
+      "fr": "Pilotez les études d'une marque : cadrer la question, choisir l'institut, analyser les résultats et en tirer des décisions pour le marketing et l'innovation. Vous travaillez chez un annonceur, dans la grande consommation, la distribution ou les services."
+    },
+    "published": true
+  },
+  {
+    "id": "human-factors-ergonomics-specialist",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "design",
+      "data",
+      "synthesis"
+    ],
+    "goals": [
+      "industry",
+      "consulting",
+      "rd"
+    ],
+    "fields": [
+      "social",
+      "physics"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Ergonomist / Human Factors Specialist",
+      "fr": "Ergonome / Spécialiste facteurs humains"
+    },
+    "description": {
+      "en": "Analyse real work and the interactions between people, tools and organisation, then recommend changes that reduce errors and strain. You work in industry or for a consulting and engineering firm.",
+      "fr": "Analysez le travail réel et les interactions entre les personnes, les outils et l'organisation, puis proposez des aménagements qui réduisent les erreurs et la pénibilité. Vous travaillez dans l'industrie ou dans une société de conseil et d'ingénierie."
+    },
+    "published": true
+  },
+  {
+    "id": "computational-linguist",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "design",
+      "writing"
+    ],
+    "goals": [
+      "rd",
+      "industry",
+      "startup"
+    ],
+    "fields": [
+      "social",
+      "cs_data"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Computational Linguist / Language Engineer (NLP)",
+      "fr": "Linguiste informaticien(ne) / Ingénieur(e) linguiste (TAL)"
+    },
+    "description": {
+      "en": "Bring your knowledge of language to the tools that process it: corpora and annotation guidelines, terminologies, evaluation of language models and conversational assistants. You work for a language technology company or an AI model developer.",
+      "fr": "Apportez votre connaissance de la langue aux outils qui la traitent : corpus et guides d'annotation, terminologies, évaluation de modèles de langage et d'assistants conversationnels. Vous travaillez dans une entreprise des technologies de la langue ou chez un éditeur de modèles d'IA."
+    },
+    "published": true
+  },
+  {
+    "id": "instructional-designer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "communication",
+      "writing",
+      "design"
+    ],
+    "goals": [
+      "industry",
+      "scicomm"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Instructional Designer (e-learning)",
+      "fr": "Ingénieur(e) pédagogique (e-learning)"
+    },
+    "description": {
+      "en": "Design training courses and online modules: analyse the need, structure content with experts, choose formats and check what learners retain. You work for a large organisation, an engineering firm, a digital services company or a training consultancy.",
+      "fr": "Concevez des formations et des modules en ligne : analyser le besoin, structurer les contenus avec les experts, choisir les formats et vérifier ce que les apprenants retiennent. Vous travaillez dans un grand organisme, une société d'ingénierie ou de services numériques, ou un cabinet spécialisé en formation."
+    },
+    "published": true
+  },
+  {
+    "id": "public-policy-evaluation-consultant",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "synthesis",
+      "data",
+      "writing"
+    ],
+    "goals": [
+      "consulting",
+      "policy"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Public Policy Evaluation Consultant",
+      "fr": "Consultant(e) en évaluation des politiques publiques"
+    },
+    "description": {
+      "en": "Assess what a policy actually delivers for the State or local authorities: evaluation framework, interviews, surveys, data analysis and recommendations. You work in a specialised consultancy.",
+      "fr": "Évaluez pour l'État ou les collectivités ce que produit une politique : référentiel, entretiens, enquêtes, analyse de données et recommandations. Vous travaillez dans un cabinet de conseil spécialisé."
+    },
+    "published": true
+  },
+  {
+    "id": "economist-consultant",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "synthesis",
+      "writing"
+    ],
+    "goals": [
+      "consulting",
+      "policy",
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Economist in a Consulting Firm",
+      "fr": "Économiste en cabinet de conseil"
+    },
+    "description": {
+      "en": "Produce economic analysis for companies, lawyers or public authorities: econometric models, impact studies, competition and regulation analysis. You work in an economic consultancy or in the economist team of a large consulting firm.",
+      "fr": "Produisez des analyses économiques pour des entreprises, des avocats ou des pouvoirs publics : modèles économétriques, études d'impact, analyses de concurrence et de régulation. Vous travaillez dans un cabinet de conseil en économie ou dans l'équipe d'économistes d'un grand cabinet."
+    },
+    "published": true
+  },
+  {
+    "id": "ngo-meal-officer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "ops",
+      "writing"
+    ],
+    "goals": [
+      "policy",
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "medicine",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "NGO Monitoring and Evaluation Officer (MEAL)",
+      "fr": "Chargé(e) de suivi-évaluation en ONG (MEAL)"
+    },
+    "description": {
+      "en": "Monitor and evaluate international aid projects: indicators, field data collection, quality, accountability to communities and lessons learned. You work at headquarters or in the field for a non-governmental organisation.",
+      "fr": "Suivez et évaluez des projets de solidarité internationale : indicateurs, collecte de données sur le terrain, qualité, redevabilité envers les populations et capitalisation. Vous travaillez au siège ou sur le terrain pour une organisation non gouvernementale."
+    },
+    "published": true
+  },
+  {
+    "id": "public-affairs-consultant",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "strategy",
+      "writing",
+      "partnerships"
+    ],
+    "goals": [
+      "policy",
+      "consulting"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Public Affairs Consultant / Officer",
+      "fr": "Consultant(e) / Chargé(e) des affaires publiques"
+    },
+    "description": {
+      "en": "Track upcoming legislation, analyse its effects and prepare an organisation's positions for public decision-makers: monitoring, briefing notes, amendments, meetings. You work for a consultancy, a trade association, a company or a non-profit.",
+      "fr": "Suivez les textes en préparation, analysez leurs effets et préparez les positions d'une organisation face aux décideurs publics : veille, notes, amendements, rendez-vous. Vous travaillez dans un cabinet, une fédération professionnelle, une entreprise ou une association."
+    },
+    "published": true
+  },
+  {
+    "id": "geopolitical-risk-analyst",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "synthesis",
+      "writing",
+      "data"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Business Intelligence / Geopolitical Risk Analyst",
+      "fr": "Analyste en intelligence économique / risques géopolitiques"
+    },
+    "description": {
+      "en": "Research, cross-check and analyse open information about a country, an actor or a threat, then write briefs that inform a decision. You work for a specialist company, a consulting firm or a State service hiring on contract.",
+      "fr": "Recherchez, recoupez et analysez l'information ouverte sur un pays, un acteur ou une menace, puis rédigez des notes qui éclairent une décision. Vous travaillez dans une société spécialisée, un cabinet de conseil ou un service de l'État qui recrute sur contrat."
+    },
+    "published": true
+  },
+  {
+    "id": "working-conditions-consultant",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "communication",
+      "synthesis",
+      "strategy"
+    ],
+    "goals": [
+      "consulting",
+      "industry"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Occupational Health and Working Conditions Consultant",
+      "fr": "Consultant(e) en santé au travail et qualité de vie au travail"
+    },
+    "description": {
+      "en": "Analyse an organisation's working conditions and psychosocial risks: interviews, questionnaires, observation, expert reports for employee representatives and action plans. You work in a consultancy or an accredited expert firm.",
+      "fr": "Analysez les conditions de travail et les risques psychosociaux d'une organisation : entretiens, questionnaires, observation, expertises pour les représentants du personnel et plans d'action. Vous travaillez dans un cabinet de conseil ou d'expertise."
+    },
+    "published": true
+  },
+  {
+    "id": "hr-studies-people-analytics-officer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "ops",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "math"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "HR Studies / People Analytics Officer",
+      "fr": "Chargé(e) d'études RH / People analytics"
+    },
+    "description": {
+      "en": "Use a company's payroll and headcount data to inform its employment decisions: headcount, pay, gender equality, labour costs. You work in the human resources department of a company or group.",
+      "fr": "Exploitez les données de paie et d'effectifs d'une entreprise pour éclairer ses décisions sur l'emploi : effectifs, rémunérations, égalité professionnelle, coûts salariaux. Vous travaillez à la direction des ressources humaines d'une entreprise ou d'un groupe."
+    },
+    "published": true
+  },
+  {
+    "id": "urban-planning-studies-officer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "synthesis",
+      "partnerships",
+      "design"
+    ],
+    "goals": [
+      "consulting",
+      "policy"
+    ],
+    "fields": [
+      "social",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Urban and Regional Planning Studies Officer",
+      "fr": "Chargé(e) d'études urbanisme et aménagement"
+    },
+    "description": {
+      "en": "Carry out territorial assessments and studies on housing, uses and urban projects, including consultation with residents and elected officials. You work for a consultancy, a planning agency or a social housing landlord.",
+      "fr": "Réalisez des diagnostics de territoire et des études sur l'habitat, les usages et les projets urbains, avec concertation des habitants et des élus. Vous travaillez dans un bureau d'études, une agence d'urbanisme ou chez un bailleur social."
+    },
+    "published": true
+  },
+  {
+    "id": "mobility-studies-officer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "synthesis",
+      "partnerships"
+    ],
+    "goals": [
+      "consulting",
+      "industry",
+      "policy"
+    ],
+    "fields": [
+      "social",
+      "math",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Mobility and Transport Studies Officer",
+      "fr": "Chargé(e) d'études mobilité et transports"
+    },
+    "description": {
+      "en": "Study travel and its effects: data collection, assessments, traffic models and forecasts, transport contracts. You work for a consultancy, an advisory firm serving local authorities or a transport operator.",
+      "fr": "Étudiez les déplacements et leurs effets : collecte de données, diagnostics, modèles et prévisions de trafic, contrats de transport. Vous travaillez dans un bureau d'études, un cabinet de conseil aux collectivités ou chez un opérateur de transport."
+    },
+    "published": true
+  },
+  {
+    "id": "preventive-archaeologist",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "bench",
+      "ops",
+      "writing"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "social",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Rescue (Preventive) Archaeologist",
+      "fr": "Archéologue en archéologie préventive"
+    },
+    "description": {
+      "en": "Excavate and study sites threatened by construction: fieldwork, recording, study of finds and the operation report submitted to the State. You work for an accredited rescue archaeology operator.",
+      "fr": "Fouillez et étudiez les sites menacés par des travaux : terrain, enregistrement, étude du mobilier et rapport d'opération remis à l'État. Vous travaillez chez un opérateur d'archéologie préventive agréé."
+    },
+    "published": true
+  },
+  {
+    "id": "foresight-strategic-planner",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "strategy",
+      "synthesis",
+      "communication"
+    ],
+    "goals": [
+      "consulting",
+      "industry"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Strategic Planner",
+      "fr": "Planneur(se) stratégique"
+    },
+    "description": {
+      "en": "Analyse culture, habits and social trends to guide a brand: monitoring, studies, insights, recommendations. You work for a media agency, an event agency or a social media agency.",
+      "fr": "Analysez la culture, les usages et les tendances de société pour orienter une marque : veille, études, insights, recommandations. Vous travaillez dans une agence média, une agence événementielle ou une agence spécialisée dans les réseaux sociaux."
+    },
+    "published": true
+  },
+  {
+    "id": "social-impact-evaluation-officer",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "data",
+      "synthesis",
+      "partnerships"
+    ],
+    "goals": [
+      "consulting",
+      "policy"
+    ],
+    "fields": [
+      "social"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Social Impact Evaluation Officer",
+      "fr": "Chargé(e) d'évaluation d'impact social"
+    },
+    "description": {
+      "en": "Measure what a social programme really changes: evaluation questions, indicators, surveys of beneficiaries and reporting to funders. You work for a charity, a foundation, a social enterprise or a specialised consultancy.",
+      "fr": "Mesurez ce que change réellement un programme social : questions d'évaluation, indicateurs, enquêtes auprès des bénéficiaires et restitution aux financeurs. Vous travaillez dans une association, une fondation, une entreprise sociale ou un cabinet spécialisé."
+    },
+    "published": false
+  },
+  {
     "id": "r-d-lab-technician",
     "sector": "pharma-rd",
     "categories": [
@@ -7470,35 +7972,6 @@
     "max_stage": 4
   },
   {
-    "id": "ux-researcher",
-    "sector": "Industry",
-    "categories": [
-      "design",
-      "data",
-      "communication"
-    ],
-    "goals": [
-      "industry",
-      "startup",
-      "open"
-    ],
-    "fields": [
-      "social",
-      "cs_data"
-    ],
-    "min_stage": 1,
-    "title": {
-      "en": "UX Researcher",
-      "fr": "UX Researcher"
-    },
-    "description": {
-      "en": "Study how people actually use a product through interviews, usability tests, and usage data, then turn what you learn into clear recommendations for design and product teams.",
-      "fr": "Étudiez la façon dont les utilisateurs se servent réellement d'un produit grâce à des entretiens, des tests d'utilisabilité et des données d'usage, puis traduisez vos constats en recommandations claires pour les équipes design et produit."
-    },
-    "published": false,
-    "max_stage": 4
-  },
-  {
     "id": "independent-scientific-consultant",
     "sector": "Consulting",
     "categories": [
@@ -7878,64 +8351,6 @@
     "description": {
       "en": "Build your own audience by explaining science on YouTube, in podcasts, or on social media, funded by sponsorships, partnerships, or commissions. Creative and independent, with an income that takes time to build.",
       "fr": "Construisez votre propre audience en expliquant la science sur YouTube, en podcast ou sur les réseaux sociaux, grâce à des partenariats, des sponsors ou des commandes. Un métier créatif et indépendant, dont les revenus mettent du temps à se construire."
-    },
-    "published": false,
-    "max_stage": 4
-  },
-  {
-    "id": "instructional-designer",
-    "sector": "Communication",
-    "categories": [
-      "communication",
-      "writing",
-      "synthesis"
-    ],
-    "goals": [
-      "scicomm",
-      "industry",
-      "open"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 1,
-    "title": {
-      "en": "Instructional Designer (e-learning)",
-      "fr": "Ingénieur pédagogique (e-learning)"
-    },
-    "description": {
-      "en": "Design training courses and e-learning modules for companies, universities, or training providers - structuring content, choosing formats, and checking what learners actually retain.",
-      "fr": "Concevez des formations et des modules e-learning pour des entreprises, des universités ou des organismes de formation : structurer les contenus, choisir les formats et vérifier ce que les apprenants retiennent vraiment."
-    },
-    "published": false,
-    "max_stage": 4
-  },
-  {
-    "id": "survey-research-analyst",
-    "sector": "Consulting",
-    "categories": [
-      "data",
-      "design",
-      "synthesis"
-    ],
-    "goals": [
-      "consulting",
-      "industry",
-      "policy",
-      "open"
-    ],
-    "fields": [
-      "social",
-      "math"
-    ],
-    "min_stage": 1,
-    "title": {
-      "en": "Survey and Market Research Analyst (qualitative and quantitative)",
-      "fr": "Chargé d'études qualitatives et quantitatives (études et sondages)"
-    },
-    "description": {
-      "en": "Design and run surveys for research institutes, public bodies, or companies: questionnaires, interviews and focus groups, statistical analysis of the answers, then a report and recommendations for the client. Your training in research methods is exactly what the job asks for.",
-      "fr": "Concevez et menez des enquêtes pour des instituts d'études, des organismes publics ou des entreprises : questionnaires, entretiens et groupes de discussion, traitement statistique des réponses, puis un rapport et des recommandations pour le commanditaire. Votre formation aux méthodes d'enquête est exactement ce que le métier demande."
     },
     "published": false,
     "max_stage": 4

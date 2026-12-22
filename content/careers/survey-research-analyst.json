@@ -1,0 +1,257 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "survey-research-analyst",
+  "slug": "charge-etudes-qualitatives-quantitatives",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé d'études quantitatives",
+    "Chargé d'études qualitatives",
+    "Chargé d'études marketing",
+    "Chargé d'études"
+  ],
+  "search": "chargé d'études qualitatives quantitatives",
+  "research": false,
+  "related": [
+    "consumer-insights-manager",
+    "ux-researcher",
+    "public-policy-evaluation-consultant"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Offre Chargé d'études, Ipsos, Apec (publiée en septembre 2026, actualisée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179422970W"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé d'études quanti, Enov, site de l'employeur (publiée en novembre 2026)",
+      "url": "https://enov.fr/carriere/charge-etudes-quanti-cdi",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé d'études, Ipsos, Apec (publiée en septembre 2026, actualisée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179422970W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé d'études qualitatives et prospectives, S&you, Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179988299W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé d'études, Agence Phare (offre clôturée, valable jusqu'en février 2026)",
+      "url": "https://assets.ctfassets.net/a238ktfg7r23/60qTix6xzwYSiILbfu7tH9/5679e3604414c19c1a370bb62c74d790/Agence_Phare_Offre_d-emploi_charge-e_d-etudes.pdf",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études conçoit et mène des enquêtes : questionnaires, entretiens, observations, traitement des réponses, puis rapport et recommandations pour le commanditaire. Il travaille dans un institut d'études marketing, une agence d'études en sciences sociales ou un organisme professionnel.",
+    "week": [
+      "Clarifier la demande du commanditaire et proposer une méthode d'enquête.",
+      "Rédiger et tester un questionnaire ou un guide d'entretien.",
+      "Suivre la collecte : quotas, contrôles de qualité, avancement du terrain.",
+      "Conduire des entretiens et animer des groupes de travail.",
+      "Vérifier les tris et les bases de données, puis analyser les résultats.",
+      "Mettre les résultats en graphiques, rédiger le rapport et le présenter."
+    ],
+    "skills": [
+      {
+        "text": "Construire un dispositif d'enquête à partir d'une question",
+        "phd": true
+      },
+      {
+        "text": "Conduire des entretiens semi-directifs et des observations",
+        "phd": true
+      },
+      {
+        "text": "Analyse statistique avec R ou Stata, cités par une offre",
+        "phd": true
+      },
+      {
+        "text": "Rédiger un rapport clair et structuré",
+        "phd": true
+      },
+      {
+        "text": "Échantillonnage, quotas et contrôle de qualité de la collecte",
+        "phd": false
+      },
+      {
+        "text": "Outils de traitement et de restitution : Excel et PowerPoint",
+        "phd": false
+      },
+      {
+        "text": "Conseil au client et gestion de plusieurs projets en parallèle",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de l'Agence Phare demande un master deux ou un doctorat, en valorisant les sciences humaines, sociales ou politiques, avec au moins une expérience en conseil, en bureau d'études ou en laboratoire sur l'action publique : c'est la seule offre consultée qui cite le doctorat.",
+      "L'offre d'études qualitatives et prospectives demande un bac plus cinq en économie, sociologie ou gestion, et deux ans d'expérience en études ou en prospective.",
+      "Côté institut, Ipsos demande un master deux (institut d'études politiques, école de commerce ou spécialisation en marketing et études) sans exiger d'expérience, même si une première expérience dans les études est un plus ; Enov demande au moins un an."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « études socio-économiques et marketing » (dont chargé d'études marketing, chargé d'études socio-économiques, responsable d'études marketing et statisticien) chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 36 et 78 k€ (Apec, édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Chargé d'études en institut à Paris, sans expérience exigée : à partir de 33 000 € brut annuel, selon l'offre d'Ipsos publiée en septembre 2026.",
+          "source": 1
+        }
+      ],
+      "note": "La médiane de l'Apec porte sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche ; le montant d'Ipsos est celui d'une seule annonce."
+    },
+    "employers": [
+      "Instituts d'études marketing et de sondages, comme Ipsos à Paris et Enov à Lyon (offres consultées).",
+      "Agences d'études, de recherche et de conseil en sciences sociales, comme l'Agence Phare à Paris, sur l'évaluation des politiques publiques et l'impact social.",
+      "Organismes professionnels, ici du secteur de l'assurance, qui suivent l'évolution des métiers (offre diffusée par le cabinet S&you)."
+    ],
+    "edge": [
+      "Une double pratique du qualitatif et du quantitatif, demandée par l'offre de l'Agence Phare.",
+      "Joindre une production (rapport, article, chapitre de thèse) à la candidature, comme cette agence le recommande.",
+      "Une maîtrise de la conception de questionnaires et de l'échantillonnage, et pas seulement de l'analyse."
+    ],
+    "pitfalls": [
+      "Sous-estimer la production : contrôler des tableaux et mettre en forme des graphiques fait partie du poste en institut.",
+      "Parler de votre sujet de recherche au lieu des méthodes que vous savez appliquer à une autre question.",
+      "Oublier la dimension commerciale : certaines agences attendent une participation aux réponses aux appels d'offres."
+    ],
+    "notForYou": [
+      "Vous voulez choisir vos sujets et aller au bout de chaque analyse : ici le commanditaire fixe la question et le délai.",
+      "Vous n'aimez pas mener plusieurs études de front."
+    ],
+    "thisWeek": "Prenez une question de commanditaire (« pourquoi nos adhérents partent-ils ? »), rédigez un questionnaire de dix questions et un guide d'entretien, puis faites-les tester par deux personnes hors de votre discipline.",
+    "jobAd": {
+      "title": "Chargé d'études qualitatives et quantitatives",
+      "employer": "Institut ou agence d'études",
+      "context": "Vous rejoignez une équipe d'études et réalisez des enquêtes pour des commanditaires, avec un directeur d'études, du cadrage à la restitution.",
+      "missions": [
+        "Participer au cadrage et définir la méthode d'enquête.",
+        "Concevoir les questionnaires et les guides d'entretien.",
+        "Suivre la collecte et contrôler la qualité des données.",
+        "Mener des entretiens et animer des groupes de travail.",
+        "Analyser les données qualitatives et quantitatives.",
+        "Rédiger les rapports, préparer les graphiques et présenter les résultats."
+      ],
+      "profile": [
+        "Bac plus cinq en sciences sociales, économie, gestion, marketing ou études ; doctorat cité par une offre.",
+        "Une première expérience en institut, en cabinet, en bureau d'études ou en laboratoire, souhaitée ou exigée selon le poste.",
+        "Maîtrise de l'enquête de terrain et des bases de données ; R ou Stata demandés pour certains postes.",
+        "Très bonnes qualités de synthèse et de rédaction ; anglais opérationnel en institut international."
+      ],
+      "conditions": [
+        "CDI, avec du télétravail selon les offres.",
+        "Salaire affiché pour un poste demandant au moins un an d'expérience : 32 000 à 39 000 € (offre Chargé d'études quanti, Enov, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The research analyst designs and runs studies: questionnaires, interviews, observation, processing of answers, then a report and recommendations for the client. The job is found in market research institutes, social science research agencies and trade bodies.",
+    "week": [
+      "Clarify the client's request and propose a study method.",
+      "Write and test a questionnaire or an interview guide.",
+      "Monitor data collection: quotas, quality checks, fieldwork progress.",
+      "Conduct interviews and facilitate working groups.",
+      "Check tabulations and databases, then analyse the results.",
+      "Chart the results, write the report and present it."
+    ],
+    "skills": [
+      {
+        "text": "Building a study design from a question",
+        "phd": true
+      },
+      {
+        "text": "Conducting semi-structured interviews and observations",
+        "phd": true
+      },
+      {
+        "text": "Statistical analysis with R or Stata, named in one ad",
+        "phd": true
+      },
+      {
+        "text": "Writing a clear, structured report",
+        "phd": true
+      },
+      {
+        "text": "Sampling, quotas and data collection quality control",
+        "phd": false
+      },
+      {
+        "text": "Processing and reporting tools: Excel and PowerPoint",
+        "phd": false
+      },
+      {
+        "text": "Client advice and handling several projects at once",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Agence Phare ad asks for a master's degree or a doctorate, favouring humanities, social or political sciences, with at least one experience in consulting, a study office or a lab working on public action: it is the only ad consulted that mentions a doctorate.",
+      "The qualitative and foresight study ad asks for a five-year degree in economics, sociology or management, and two years of experience in research or foresight.",
+      "On the institute side, Ipsos asks for a second-year master's (political science institute, business school or specialisation in marketing and research) with no experience required, although a first research experience is a plus; Enov asks for at least one year."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"socio-economic and marketing research\" family (including marketing research officer, socio-economic research officer, marketing research manager and statistician) among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €36k and €78k (Apec, 2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "Research analyst at an institute in Paris, no experience required: from €33,000 gross per year, according to the Ipsos ad published in September 2026.",
+          "source": 1
+        }
+      ],
+      "note": "The Apec median covers managers already in post, all ages together, not starting salaries; the Ipsos amount comes from a single ad."
+    },
+    "employers": [
+      "Market research and polling institutes, such as Ipsos in Paris and Enov in Lyon (ads consulted).",
+      "Social science research and consulting agencies, such as Agence Phare in Paris, on public policy evaluation and social impact.",
+      "Trade bodies, here in insurance, that track changes in occupations (ad posted by the recruiter S&you)."
+    ],
+    "edge": [
+      "Practice of both qualitative and quantitative methods, requested by the Agence Phare ad.",
+      "Attaching a piece of work (report, article, thesis chapter) to the application, as that agency recommends.",
+      "Command of questionnaire design and sampling, not only of analysis."
+    ],
+    "pitfalls": [
+      "Underestimating production work: checking tables and formatting charts is part of the institute job.",
+      "Talking about your research topic instead of the methods you can apply to another question.",
+      "Forgetting the commercial side: some agencies expect you to help answer calls for tenders."
+    ],
+    "notForYou": [
+      "You want to choose your topics and take every analysis to the end: here the client sets the question and the deadline.",
+      "You dislike running several studies at once."
+    ],
+    "thisWeek": "Take a client question (\"why are our members leaving?\"), write a ten-question questionnaire and an interview guide, then have two people outside your discipline test them.",
+    "jobAd": {
+      "title": "Qualitative and quantitative research analyst",
+      "employer": "Research institute or agency",
+      "context": "You join a research team and run studies for clients alongside a research director, from scoping to reporting.",
+      "missions": [
+        "Help scope projects and define the study method.",
+        "Design questionnaires and interview guides.",
+        "Monitor data collection and check data quality.",
+        "Conduct interviews and facilitate working groups.",
+        "Analyse qualitative and quantitative data.",
+        "Write reports, prepare charts and present results."
+      ],
+      "profile": [
+        "Five-year degree in social sciences, economics, management, marketing or research; a doctorate is mentioned in one ad.",
+        "A first experience in an institute, consultancy, study office or lab, preferred or required depending on the post.",
+        "Command of fieldwork and databases; R or Stata required for some posts.",
+        "Very good synthesis and writing skills; working English at international institutes."
+      ],
+      "conditions": [
+        "Permanent contract, with remote work depending on the ad.",
+        "Advertised salary for a post asking for at least one year of experience: €32,000 to €39,000 (Chargé d'études quanti ad, Enov, consulted December 2026)."
+      ]
+    }
+  }
+}

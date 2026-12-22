@@ -1,7 +1,7 @@
 import type { Career, Lang } from '../../engine/types';
 import { t } from '../../engine/i18n';
 import countries from '../../../content/countries.json';
-// Sector labels are static and only translated, so they ship with the code like countries: the 14 current
+// Sector labels are static and only translated, so they ship with the code like countries: the 15 current
 // sectors, then the 8 sectors of the first catalogue, kept for unpublished careers and saved results.
 import sectorsSeed from '../../../content/seed/sectors.json';
 import { error, guarded, json, parseLang } from '../http';

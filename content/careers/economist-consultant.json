@@ -1,0 +1,226 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "economist-consultant",
+  "slug": "economiste-conseil",
+  "updated": "2026-12-22",
+  "titles": [
+    "Économiste en cabinet de conseil",
+    "Consultant en économie de la concurrence",
+    "Consultant junior économiste",
+    "Senior Associate Antitrust and Competition Economics",
+    "Analyst Competition Practice"
+  ],
+  "search": "économiste concurrence",
+  "research": false,
+  "related": [
+    "public-policy-evaluation-consultant",
+    "quantitative-analyst",
+    "data-scientist"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Senior Associate Antitrust and Competition Economics, docteurs 2027, Charles River Associates (publiée le 17 septembre 2026)",
+      "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8205109",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyst Competition Practice Paris, Compass Lexecon (publiée le 4 novembre 2026, clôture annoncée le 31 mars 2027)",
+      "url": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Analyst---Competition-Practice---Paris_JR261356",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant Junior Économiste Impact, Deloitte, relayée par l'agrégateur ZipRecruiter (publiée le 24 octobre 2026, expirée sur ce site)",
+      "url": "https://www.ziprecruiter.fr/jobs/631329686-consultant-junior-economiste-impact-economic-advisory-f-h-a-deloitte",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'économiste en cabinet de conseil produit des analyses qui doivent tenir devant une autorité de concurrence, un tribunal, un régulateur ou un décideur public : fusions, ententes, abus de position dominante, aides d'État, chiffrage de dommages, études d'impact. Il travaille avec des avocats, des entreprises ou des acteurs publics, sur des données et des modèles économétriques. Une offre consultée recrute explicitement des docteurs en économie, et une autre présente une équipe qui en compte une dizaine.",
+    "week": [
+      "Nettoyer et analyser des données de prix, de ventes ou de coûts avec Stata, R ou Python.",
+      "Spécifier un modèle économique et l'estimer, puis tester sa robustesse.",
+      "Lire la littérature et les décisions antérieures sur un marché ou une pratique.",
+      "Rédiger un rapport d'expert destiné à une autorité ou à un tribunal.",
+      "Présenter les résultats au client et à ses avocats.",
+      "Encadrer le travail des analystes plus juniors de l'équipe."
+    ],
+    "skills": [
+      {
+        "text": "Microéconométrie appliquée et stratégie d'identification",
+        "phd": true
+      },
+      {
+        "text": "Programmation statistique (Stata, R, Python) sur des bases volumineuses",
+        "phd": true
+      },
+      {
+        "text": "Rédaction d'un argument technique défendable point par point",
+        "phd": true
+      },
+      {
+        "text": "Économie industrielle appliquée au droit de la concurrence",
+        "phd": false
+      },
+      {
+        "text": "Travail avec des avocats et des clients, dans des délais fixés par une procédure",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail courant",
+        "phd": false
+      },
+      {
+        "text": "Vulgarisation d'un résultat économétrique pour un non-économiste",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "L'offre destinée aux docteurs demande un doctorat en économie en cours d'achèvement, avec une spécialisation appliquée : microéconométrie, économie industrielle, du travail, de la santé, comportementale ou publique. Le dossier comprend un article de recherche ou la thèse et des lettres de recommandation.",
+      "L'offre junior de Deloitte cite les grandes écoles d'ingénieurs, d'économie ou de commerce, avec une formation solide en microéconomie, en économétrie et en analyse de données, la maîtrise de R et de Stata, et le français et l'anglais courants.",
+      "L'offre d'analyste de Compass Lexecon demande un master d'économie, idéalement avec de la microéconomie, de l'économie industrielle et de l'économétrie, le français et l'anglais courants, et passe par une étude de cas écrite."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un économiste en cabinet de conseil : aucune des offres consultées n'affiche de montant."
+    },
+    "employers": [
+      "Cabinets de conseil en économie implantés à Paris, comme Charles River Associates.",
+      "Compass Lexecon, pour son équipe de concurrence à Paris.",
+      "Les équipes d'économistes de grands cabinets de conseil, comme Economic Advisory chez Deloitte, orientée vers les études d'impact et l'évaluation de politiques publiques."
+    ],
+    "edge": [
+      "Un doctorat en économie appliquée : les cabinets consultés recrutent un profil capable de construire et défendre une estimation.",
+      "Un article de recherche qui montre votre façon de traiter des données imparfaites : il est demandé au dossier pour le recrutement de docteurs.",
+      "Le français et l'anglais au niveau professionnel, avec des autorités françaises et européennes comme interlocuteurs."
+    ],
+    "pitfalls": [
+      "Présenter la contribution théorique de la thèse au lieu de votre capacité à répondre à une question posée par quelqu'un d'autre.",
+      "Arriver à l'étude de cas sans avoir révisé les bases de l'économie de la concurrence : marché pertinent, pouvoir de marché, effets d'une fusion.",
+      "Rater le calendrier : le recrutement des docteurs est ouvert longtemps avant la prise de poste."
+    ],
+    "notForYou": [
+      "Vous voulez choisir vos questions : elles viennent des dossiers des clients.",
+      "Vous n'acceptez pas les pics de charge liés aux échéances d'une procédure.",
+      "Une thèse sans aucune pratique quantitative ne vous donnera pas accès à ce métier."
+    ],
+    "thisWeek": "Cette semaine, lisez une décision récente de l'Autorité de la concurrence ou de la Commission européenne sur une fusion, repérez l'analyse économique utilisée et notez ce que vous auriez estimé autrement.",
+    "jobAd": {
+      "title": "Économiste en cabinet de conseil, pratique concurrence",
+      "employer": "Cabinet international de conseil en économie",
+      "context": "À Paris, vous rejoignez une équipe qui produit des analyses économiques pour des dossiers de concurrence, de régulation, de dommages ou d'évaluation de politiques publiques.",
+      "missions": [
+        "Collecter et analyser les données des clients.",
+        "Construire et estimer des modèles économiques et économétriques.",
+        "Faire la revue de la littérature et des décisions.",
+        "Rédiger des rapports et des notes d'expert.",
+        "Participer aux réunions avec les clients et leurs avocats.",
+        "Accompagner les membres plus juniors de l'équipe."
+      ],
+      "profile": [
+        "Master ou doctorat en économie, ou formation quantitative équivalente, avec de l'économétrie.",
+        "Maîtrise de Stata ou de R ; Excel et Python sont des atouts.",
+        "Français et anglais courants.",
+        "Rigueur, rédaction claire et goût du travail en équipe."
+      ],
+      "conditions": [
+        "Poste basé à Paris.",
+        "Les offres consultées n'affichent pas de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An economist in a consulting firm produces analysis that has to stand up before a competition authority, a court, a regulator or a public decision maker: mergers, cartels, abuse of dominance, State aid, damages estimation, impact studies. You work with lawyers, companies or public bodies, on data and econometric models. One ad consulted explicitly recruits PhDs in economics, and another describes a team that includes around ten of them.",
+    "week": [
+      "Clean and analyse price, sales or cost data with Stata, R or Python.",
+      "Specify an economic model, estimate it and test its robustness.",
+      "Read the literature and earlier decisions on a market or a practice.",
+      "Draft an expert report for an authority or a court.",
+      "Present results to the client and its lawyers.",
+      "Supervise the work of more junior analysts in the team."
+    ],
+    "skills": [
+      {
+        "text": "Applied microeconometrics and identification strategy",
+        "phd": true
+      },
+      {
+        "text": "Statistical programming (Stata, R, Python) on large datasets",
+        "phd": true
+      },
+      {
+        "text": "Writing a technical argument that can be defended point by point",
+        "phd": true
+      },
+      {
+        "text": "Industrial organisation applied to competition law",
+        "phd": false
+      },
+      {
+        "text": "Working with lawyers and clients on deadlines set by a procedure",
+        "phd": false
+      },
+      {
+        "text": "Fluent working English",
+        "phd": false
+      },
+      {
+        "text": "Explaining an econometric result to a non-economist",
+        "phd": true
+      }
+    ],
+    "routes": [
+      "The ad aimed at PhDs asks for a doctorate in economics nearing completion, with an applied specialisation: microeconometrics, industrial organisation, labour, health, behavioural or public economics. The application includes a research paper or the dissertation, and recommendation letters.",
+      "The Deloitte junior ad names engineering, economics or business schools, with solid training in microeconomics, econometrics and data analysis, command of R and Stata, and fluent French and English.",
+      "The Compass Lexecon analyst ad asks for a master's in economics, ideally with microeconomics, industrial organisation and econometrics, fluent French and English, and includes a written case study."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of an economist in a consulting firm: none of the ads consulted shows a figure."
+    },
+    "employers": [
+      "Economic consultancies with a Paris office, such as Charles River Associates.",
+      "Compass Lexecon, for its competition team in Paris.",
+      "Economist teams inside large consulting firms, such as Economic Advisory at Deloitte, focused on impact studies and public policy evaluation."
+    ],
+    "edge": [
+      "A doctorate in applied economics: the firms consulted hire people able to build and defend an estimation.",
+      "A research paper showing how you handle imperfect data: it is requested in the application for PhD recruitment.",
+      "Professional-level French and English, with French and European authorities as counterparts."
+    ],
+    "pitfalls": [
+      "Presenting the theoretical contribution of your thesis instead of your ability to answer someone else's question.",
+      "Reaching the case study without revising competition economics basics: relevant market, market power, merger effects.",
+      "Missing the calendar: PhD recruitment opens long before the start date."
+    ],
+    "notForYou": [
+      "You want to choose your own questions: they come from client cases.",
+      "You do not accept workload peaks tied to procedural deadlines.",
+      "A doctorate with no quantitative practice at all will not get you into this job."
+    ],
+    "thisWeek": "This week, read a recent merger decision by the French competition authority or the European Commission, identify the economic analysis used and note what you would have estimated differently.",
+    "jobAd": {
+      "title": "Economist, competition practice",
+      "employer": "International economic consultancy",
+      "context": "In Paris, you join a team producing economic analysis for competition, regulation, damages or public policy evaluation cases.",
+      "missions": [
+        "Collect and analyse client data.",
+        "Build and estimate economic and econometric models.",
+        "Review the literature and decisions.",
+        "Draft reports and expert notes.",
+        "Take part in meetings with clients and their lawyers.",
+        "Support more junior team members."
+      ],
+      "profile": [
+        "Master's or doctorate in economics, or equivalent quantitative training, with econometrics.",
+        "Command of Stata or R; Excel and Python are assets.",
+        "Fluent French and English.",
+        "Rigour, clear writing and a taste for teamwork."
+      ],
+      "conditions": [
+        "Position based in Paris.",
+        "The ads consulted show no salary."
+      ]
+    }
+  }
+}

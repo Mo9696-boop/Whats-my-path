@@ -1,0 +1,260 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "geopolitical-risk-analyst",
+  "slug": "analyste-intelligence-economique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Analyste géopolitique",
+    "Analyste en intelligence économique",
+    "Consultant en intelligence économique",
+    "Analyste OSINT",
+    "Threat Intelligence Analyst"
+  ],
+  "search": "analyste géopolitique",
+  "research": false,
+  "related": [
+    "competitive-intelligence-analyst",
+    "foresight-strategic-planner",
+    "public-affairs-consultant"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Offre Threat Intelligence Analyst, Sahar (2026, offre clôturée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/fr/companies/sahar/jobs/threat-intelligence-analyst-osint-cti_paris"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Threat Intelligence Analyst OSINT CTI, Sahar via Welcome to the Jungle (2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/sahar/jobs/threat-intelligence-analyst-osint-cti_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyste OSINT Europe continentale, VIGINUM, relayée par l'agrégateur Jobijoba (publiée le 10 décembre 2026, contrat à durée déterminée)",
+      "url": "https://www.jobijoba.com/fr/annonce/54/b181ba6a55929da7e887feb43c485473",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant junior Compliance, Intelligence économique, Investigation, Grant Thornton, relayée par Neria (publiée le 6 octobre 2026, offre pourvue)",
+      "url": "https://neria-compta.com/offres/grant-thornton-france/consultant-junior-profil-hybride-compliance-intelligence-economique-investigatio/a9da8f86-aae3-4dfa-a50c-ec7288766411",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyste cybercriminalité et darkweb, XMCO (publiée le 26 octobre 2026)",
+      "url": "https://xmco.recruitee.com/o/analyste-cybercriminalite-et-darkweb-hf",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'analyste en intelligence économique ou en risques géopolitiques recherche, recoupe et analyse de l'information ouverte sur un pays, un acteur ou une menace, puis écrit ce qu'un décideur doit en retenir. Les postes consultés se trouvent chez des spécialistes du renseignement en sources ouvertes et de la cybersécurité, en cabinet de conseil et dans un service de l'État qui recrute sur contrat. Le marché est étroit et les langues rares peuvent faire la différence.",
+    "week": [
+      "Faire une veille sur des zones ou des acteurs, en sources ouvertes, réseaux sociaux et bases de données.",
+      "Vérifier et recouper une information avant de la retenir, en indiquant le degré de confiance.",
+      "Enquêter sur une campagne d'influence ou une infrastructure d'attaque, avec des précautions de sécurité opérationnelle.",
+      "Rédiger notes d'alerte et synthèses pour des publics différents.",
+      "Alimenter une base de connaissances ou une plateforme comme OpenCTI.",
+      "En cabinet, vérifier un partenaire ou un dirigeant d'entreprise avant une décision (due diligence) et signaler les risques."
+    ],
+    "skills": [
+      {
+        "text": "Critique des sources et recoupement",
+        "phd": true
+      },
+      {
+        "text": "Connaissance approfondie d'une aire géographique et de sa langue",
+        "phd": true
+      },
+      {
+        "text": "Synthèse écrite courte, sous délai",
+        "phd": true
+      },
+      {
+        "text": "Méthodes d'investigation en sources ouvertes (OSINT) et sécurité opérationnelle",
+        "phd": false
+      },
+      {
+        "text": "Cadres de la menace cyber : MITRE ATT&CK, Cyber Kill Chain",
+        "phd": false
+      },
+      {
+        "text": "Manipulations de l'information et influence en ligne",
+        "phd": false
+      },
+      {
+        "text": "Recherches sur des entreprises et leurs dirigeants, lecture de données comptables et financières, pour les postes en cabinet",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Sahar demande une expérience en OSINT d'une à trois années, l'anglais, et considère une langue rare (arabe, russe, chinois, persan) comme un atout majeur.",
+      "L'offre de VIGINUM demande un niveau master en science politique, géopolitique ou relations internationales, au moins un an sur un poste similaire, l'anglais et le russe, et la nationalité française.",
+      "L'offre junior de Grant Thornton associe conformité, intelligence économique et investigation, avec des recherches en sources ouvertes et des synthèses en français et en anglais ; l'offre de XMCO, plus technique, demande au moins trois à quatre ans d'expérience en cybersécurité."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « les métiers des études socio-économiques et du marketing » (dont chargé d'intelligence économique) chez les cadres du privé : médiane de 49 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 36 et 78 k€ (Apec, édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Offre clôturée d'analyste OSINT : 47 000 à 52 000 € brut annuel (Sahar, Paris).",
+          "source": 1
+        }
+      ],
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. La famille regroupe aussi des métiers d'études et de marketing."
+    },
+    "employers": [
+      "Sociétés spécialisées en renseignement sur la menace, en sources ouvertes ou en cybersécurité, comme Sahar et XMCO.",
+      "Cabinets de conseil ayant des missions d'intelligence économique et d'investigation, comme Grant Thornton.",
+      "Services de l'État qui recrutent des analystes sur contrat, comme VIGINUM."
+    ],
+    "edge": [
+      "Une langue rare et la connaissance réelle d'une zone, acquises par la thèse ou le terrain.",
+      "Des notes d'analyse publiables que vous pouvez montrer, fondées uniquement sur des sources ouvertes.",
+      "Une pratique vérifiable des outils d'investigation en ligne."
+    ],
+    "pitfalls": [
+      "Écrire comme dans un article : le lecteur veut la conclusion et le niveau de confiance en tête de note.",
+      "Publier ou enquêter sans précautions sur des sujets sensibles.",
+      "Se présenter comme spécialiste de la géopolitique en général, sans zone ni thème."
+    ],
+    "notForYou": [
+      "Une enquête de sécurité ou une condition de nationalité vous bloque pour certains postes publics ou de défense.",
+      "Vous ne voulez pas d'astreintes ni d'actualité à traiter dans l'heure.",
+      "Vous avez besoin de signer vos travaux : ils restent souvent confidentiels."
+    ],
+    "thisWeek": "Cette semaine, choisissez un événement récent dans votre zone, rédigez une note d'une page avec vos sources ouvertes et votre degré de confiance, puis faites-la relire par quelqu'un qui n'est pas du domaine.",
+    "jobAd": {
+      "title": "Analyste en sources ouvertes et risques géopolitiques",
+      "employer": "Société de renseignement en sources ouvertes ou de cybersécurité, cabinet de conseil ou service public spécialisé",
+      "context": "Vous surveillez des acteurs et des zones à partir d'informations ouvertes et livrez des analyses qui éclairent des décisions.",
+      "missions": [
+        "Collecter et vérifier l'information en sources ouvertes et sur les réseaux sociaux.",
+        "Analyser les acteurs, les menaces et leur contexte géopolitique ou économique.",
+        "Rédiger des notes claires adaptées à chaque destinataire.",
+        "Contribuer, en cabinet, aux vérifications sur des entreprises et des partenaires (due diligence).",
+        "Alimenter les bases de connaissances et, selon le poste, orienter le travail des profils techniques.",
+        "Appliquer les règles de sécurité des investigations."
+      ],
+      "profile": [
+        "Niveau master en science politique, géopolitique, relations internationales, économie ou intelligence économique.",
+        "Une première expérience en investigation ou en analyse ; les postes les plus techniques demandent davantage.",
+        "Anglais courant ; une autre langue de la zone est un avantage fort.",
+        "Rigueur, discrétion et esprit d'initiative."
+      ],
+      "conditions": [
+        "Selon l'employeur, contrat à durée indéterminée ou déterminée.",
+        "De 47 000 à 52 000 € brut annuel (offre Threat Intelligence Analyst, Sahar, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A business intelligence or geopolitical risk analyst searches, cross-checks and analyses open information about a country, an actor or a threat, then writes what a decision maker should take from it. The posts consulted are with open source intelligence and cybersecurity specialists, in a consulting firm and in a State service that hires on contract. The market is narrow and rare languages can make the difference.",
+    "week": [
+      "Monitor areas or actors through open sources, social networks and databases.",
+      "Verify and cross-check information before keeping it, stating the confidence level.",
+      "Investigate an influence campaign or an attack infrastructure, with operational security precautions.",
+      "Write alerts and summaries for different readers.",
+      "Feed a knowledge base or a platform such as OpenCTI.",
+      "In a consultancy, check a business partner or company director before a decision (due diligence) and flag the risks."
+    ],
+    "skills": [
+      {
+        "text": "Source criticism and cross-checking",
+        "phd": true
+      },
+      {
+        "text": "Deep knowledge of a geographical area and its language",
+        "phd": true
+      },
+      {
+        "text": "Short written synthesis on deadline",
+        "phd": true
+      },
+      {
+        "text": "Open source investigation methods (OSINT) and operational security",
+        "phd": false
+      },
+      {
+        "text": "Cyber threat frameworks: MITRE ATT&CK, Cyber Kill Chain",
+        "phd": false
+      },
+      {
+        "text": "Information manipulation and online influence",
+        "phd": false
+      },
+      {
+        "text": "Research on companies and their directors, reading accounting and financial data, for consultancy posts",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Sahar ad asks for one to three years of OSINT experience, English, and treats a rare language (Arabic, Russian, Chinese, Persian) as a major plus.",
+      "The VIGINUM ad asks for master's level in political science, geopolitics or international relations, at least one year in a similar post, English and Russian, and French nationality.",
+      "The Grant Thornton junior ad combines compliance, business intelligence and investigation, with open source research and summaries in French and English; the more technical XMCO ad asks for at least three to four years of cybersecurity experience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family of socio-economic and marketing research jobs (including business intelligence officer) among private-sector managers: median €49k gross per year (fixed and variable); 80% earn between €36k and €78k (Apec, 2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "Closed OSINT analyst ad: €47,000 to €52,000 gross per year (Sahar, Paris).",
+          "source": 1
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The family also includes research and marketing jobs."
+    },
+    "employers": [
+      "Companies specialising in threat intelligence, open sources or cybersecurity, such as Sahar and XMCO.",
+      "Consulting firms with business intelligence and investigation assignments, such as Grant Thornton.",
+      "State services hiring analysts on contract, such as VIGINUM."
+    ],
+    "edge": [
+      "A rare language and real knowledge of an area, gained through the doctorate or fieldwork.",
+      "Publishable analysis notes you can show, based only on open sources.",
+      "Demonstrable practice of online investigation tools."
+    ],
+    "pitfalls": [
+      "Writing as in an article: the reader wants the conclusion and confidence level at the top.",
+      "Publishing or investigating carelessly on sensitive subjects.",
+      "Presenting yourself as a generalist in geopolitics, with no area or theme."
+    ],
+    "notForYou": [
+      "A security check or nationality requirement blocks you from some public or defence posts.",
+      "You do not want on-call duty or news to handle within the hour.",
+      "You need to sign your work: it often stays confidential."
+    ],
+    "thisWeek": "This week, choose a recent event in your area, write a one-page note with your open sources and confidence level, then have someone outside the field read it.",
+    "jobAd": {
+      "title": "Open source and geopolitical risk analyst",
+      "employer": "Open source intelligence or cybersecurity company, consulting firm or specialised public service",
+      "context": "You monitor actors and areas from open information and deliver analysis that informs decisions.",
+      "missions": [
+        "Collect and verify information from open sources and social networks.",
+        "Analyse actors, threats and their geopolitical or economic context.",
+        "Write clear notes suited to each reader.",
+        "In a consultancy, contribute to checks on companies and business partners (due diligence).",
+        "Feed the knowledge bases and, depending on the post, guide the work of technical colleagues.",
+        "Apply investigation security rules."
+      ],
+      "profile": [
+        "Master's level in political science, geopolitics, international relations, economics or business intelligence.",
+        "A first experience in investigation or analysis; the most technical posts ask for more.",
+        "Fluent English; another language of the area is a strong advantage.",
+        "Rigour, discretion and initiative."
+      ],
+      "conditions": [
+        "Permanent or fixed-term contract depending on the employer.",
+        "€47,000 to €52,000 gross per year (Threat Intelligence Analyst ad, Sahar, consulted December 2026)."
+      ]
+    }
+  }
+}

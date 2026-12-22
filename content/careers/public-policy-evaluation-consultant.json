@@ -1,0 +1,223 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "public-policy-evaluation-consultant",
+  "slug": "consultant-evaluation-politiques-publiques",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé d'études en évaluation des politiques publiques",
+    "Consultant évaluation des politiques publiques",
+    "Consultant politiques publiques",
+    "Public policy evaluation consultant"
+  ],
+  "search": "évaluation des politiques publiques",
+  "research": false,
+  "related": [
+    "economist-consultant",
+    "public-affairs-consultant",
+    "survey-research-analyst"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé-e d'études, Agence Phare (2026, offre clôturée, candidatures jusqu'au 20 février 2026)",
+      "url": "https://assets.ctfassets.net/a238ktfg7r23/60qTix6xzwYSiILbfu7tH9/5679e3604414c19c1a370bb62c74d790/Agence_Phare_Offre_d-emploi_charge-e_d-etudes.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé(e) d'études junior Emploi, Formation et Orientation, Pluricité (juin 2026, offre clôturée, candidatures avant le 16 juin 2026)",
+      "url": "https://www.pluricite.fr/wp-content/uploads/2026/06/2026-Charge-detudes-PEFOP-Pluricite-Fiche-de-poste.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant(e) Politiques Publiques, études emploi-formation, Kyu (publiée en novembre 2026)",
+      "url": "https://www.kyu.fr/jobs/consultante-politiques-publiques/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le consultant en évaluation des politiques publiques est chargé par une administration, une collectivité ou un autre acteur public d'établir ce qu'un dispositif produit réellement, et ce qu'il faudrait changer. Il travaille dans une agence d'études ou un cabinet spécialisé, par missions, souvent obtenues en répondant à des appels d'offres. L'une des offres consultées met le doctorat au même niveau que le master.",
+    "week": [
+      "Mener des entretiens semi-directifs et des observations avec des agents, des élus, des partenaires et des bénéficiaires d'un dispositif.",
+      "Construire et administrer un questionnaire, puis traiter la base obtenue sous R ou Stata.",
+      "Analyser les documents et les données statistiques disponibles sur le dispositif évalué.",
+      "Rédiger le rapport d'étude et ses recommandations, puis les restituer au commanditaire.",
+      "Animer un groupe de travail ou un atelier de diagnostic sur le terrain.",
+      "Contribuer à la réponse à un appel d'offres : méthode proposée, calendrier, équipe."
+    ],
+    "skills": [
+      {
+        "text": "Conduite d'entretiens semi-directifs et d'observations non participantes",
+        "phd": true
+      },
+      {
+        "text": "Construction de questionnaires et analyse de bases de données (R, Stata)",
+        "phd": true
+      },
+      {
+        "text": "Rédaction longue, structurée, tenue dans un délai",
+        "phd": true
+      },
+      {
+        "text": "Traduire un résultat d'enquête en recommandation qu'un élu ou un directeur peut appliquer",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des acteurs publics et de leurs champs d'action (emploi, formation, insertion, logement, santé)",
+        "phd": false
+      },
+      {
+        "text": "Contribution aux réponses aux appels d'offres et aux propositions commerciales",
+        "phd": false
+      },
+      {
+        "text": "Animation de réunions avec des participants aux intérêts divergents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de l'Agence Phare demande un master ou un doctorat, avec une forte valorisation des sciences humaines et sociales et de la science politique, et au moins une expérience en agence de conseil, bureau d'études ou laboratoire sur l'action publique.",
+      "L'offre junior de Pluricité cite les sciences sociales, les sciences politiques, l'économie, l'intervention sociale ou une formation équivalente ; une première expérience, stage compris, est appréciée, et aucune expérience salariée n'est exigée.",
+      "L'offre de Kyu demande un diplôme d'institut d'études politiques, d'école d'ingénieurs ou de commerce, ou une formation universitaire en sociologie ou en science politique, avec une à trois années d'expérience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un consultant en évaluation des politiques publiques : les offres consultées indiquent seulement que la rémunération dépend du profil ou de l'expérience."
+    },
+    "employers": [
+      "Agences d'études spécialisées en évaluation et en mesure d'impact social, comme l'Agence Phare à Paris.",
+      "Cabinets spécialisés dans les politiques publiques, comme Pluricité (Lyon, Paris, Bordeaux), qui intervient auprès de ministères, de collectivités, d'agences publiques et de fondations.",
+      "Cabinets d'études sur l'emploi et la formation, comme Kyu à Paris, où le métier se rapproche davantage des études que de l'évaluation."
+    ],
+    "edge": [
+      "Une thèse en sociologie ou en science politique avec enquête de terrain : présentez-la comme une enquête livrée à des interlocuteurs, avec entretiens, accès négocié et restitution.",
+      "La maîtrise conjointe de l'enquête qualitative et du traitement statistique, demandée par l'Agence Phare.",
+      "Une connaissance réelle d'un champ d'action publique (action sociale, éducation, emploi, santé, environnement) tirée de votre sujet."
+    ],
+    "pitfalls": [
+      "Envoyer un CV académique : le cabinet cherche des missions menées à terme, pas une liste de communications.",
+      "Promettre une rigueur de laboratoire dans un calendrier de mission : il faut dire ce que vous savez prouver avec peu de temps.",
+      "Oublier la dimension commerciale : les réponses aux appels d'offres et les propositions figurent dans les offres consultées."
+    ],
+    "notForYou": [
+      "Vous voulez travailler longtemps sur une seule question : les missions s'enchaînent sur des sujets différents.",
+      "Vous ne voulez pas vous déplacer : les offres consultées annoncent des déplacements fréquents.",
+      "Rédiger sous échéance des recommandations qui peuvent être discutées politiquement vous pèse."
+    ],
+    "thisWeek": "Cette semaine, choisissez un rapport d'évaluation publié par une collectivité ou par l'État dans votre champ, puis écrivez en une page sa question évaluative, sa méthode et ce que vous auriez fait autrement. Joignez cette page à votre première candidature.",
+    "jobAd": {
+      "title": "Chargé ou chargée d'études en évaluation des politiques publiques",
+      "employer": "Agence d'études ou cabinet spécialisé en politiques publiques",
+      "context": "Au sein d'une équipe à taille humaine, vous réalisez des évaluations et des études pour des collectivités, des services de l'État et d'autres acteurs publics, sur des politiques sociales, d'emploi, de formation ou territoriales.",
+      "missions": [
+        "Réaliser les enquêtes de terrain : entretiens, observations, questionnaires.",
+        "Analyser les données qualitatives et quantitatives.",
+        "Rédiger les livrables et présenter les résultats au commanditaire.",
+        "Préparer et animer des réunions et des groupes de travail.",
+        "Contribuer aux réponses aux appels d'offres et au développement de l'activité."
+      ],
+      "profile": [
+        "Master ou doctorat, en particulier en sciences humaines et sociales ou en science politique.",
+        "Une première expérience en lien avec l'action publique, en cabinet, bureau d'études ou laboratoire.",
+        "Entretiens semi-directifs, questionnaires et traitement de données (R ou Stata).",
+        "Aisance rédactionnelle, esprit d'analyse et de synthèse."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée à Paris, avec des déplacements fréquents en France.",
+        "Rémunération selon le profil et l'expérience ; aucun montant n'est affiché."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A public policy evaluation consultant is engaged by a government body, local authority or other public player to establish what a scheme actually produces and what should change. You work in a research agency or specialist consultancy, on assignments often won through calls for tenders. One of the ads consulted puts the doctorate on the same level as the master's degree.",
+    "week": [
+      "Run semi-structured interviews and observations with officials, elected representatives, partners and beneficiaries of a scheme.",
+      "Design and administer a questionnaire, then process the resulting dataset in R or Stata.",
+      "Analyse the documents and statistical data available on the scheme being evaluated.",
+      "Write the study report and its recommendations, then present them to the client.",
+      "Facilitate a working group or diagnostic workshop on site.",
+      "Contribute to a tender response: proposed method, timetable, team."
+    ],
+    "skills": [
+      {
+        "text": "Conducting semi-structured interviews and non-participant observation",
+        "phd": true
+      },
+      {
+        "text": "Questionnaire design and database analysis (R, Stata)",
+        "phd": true
+      },
+      {
+        "text": "Long, structured writing delivered on deadline",
+        "phd": true
+      },
+      {
+        "text": "Turning a survey finding into a recommendation an elected official or director can act on",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of public bodies and their policy areas (employment, training, social inclusion, housing, health)",
+        "phd": false
+      },
+      {
+        "text": "Contribution to tender responses and commercial proposals",
+        "phd": false
+      },
+      {
+        "text": "Chairing meetings where participants have diverging interests",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Agence Phare ad asks for a master's degree or a doctorate, strongly values social sciences and political science, and expects at least one experience in a consultancy, study office or research lab on public action.",
+      "The Pluricité junior ad lists social sciences, political science, economics, social work or an equivalent degree; a first experience, internships included, is welcome, and no salaried experience is required.",
+      "The Kyu ad asks for a degree from a political studies institute, engineering or business school, or a university degree in sociology or political science, with one to three years of experience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the salary of a public policy evaluation consultant: the ads consulted only say that pay depends on profile or experience."
+    },
+    "employers": [
+      "Research agencies specialising in evaluation and social impact measurement, such as Agence Phare in Paris.",
+      "Consultancies specialising in public policy, such as Pluricité (Lyon, Paris, Bordeaux), which works with ministries, local authorities, public agencies and foundations.",
+      "Employment and training study firms, such as Kyu in Paris, where the job is closer to research studies than to evaluation."
+    ],
+    "edge": [
+      "A fieldwork-based doctorate in sociology or political science: present it as an investigation delivered to people, with interviews, negotiated access and feedback sessions.",
+      "Command of both qualitative fieldwork and statistical processing, requested by Agence Phare.",
+      "Real knowledge of a public policy field (social action, education, employment, health, environment) drawn from your topic."
+    ],
+    "pitfalls": [
+      "Sending an academic CV: the firm looks for assignments carried through, not a list of talks.",
+      "Promising laboratory rigour on an assignment timetable: say what you can demonstrate in little time.",
+      "Forgetting the business side: tender responses and proposals appear in the ads consulted."
+    ],
+    "notForYou": [
+      "You want to work on a single question for a long time: assignments follow one another on different subjects.",
+      "You do not want to travel: the ads consulted announce frequent trips.",
+      "Writing recommendations on deadline that may be politically disputed weighs on you."
+    ],
+    "thisWeek": "This week, pick an evaluation report published by a local authority or the State in your field, then write one page on its evaluation question, its method and what you would have done differently. Attach that page to your first application.",
+    "jobAd": {
+      "title": "Research officer, public policy evaluation",
+      "employer": "Research agency or public policy consultancy",
+      "context": "In a small team, you carry out evaluations and studies for local authorities, State services and other public bodies on social, employment, training or territorial policies.",
+      "missions": [
+        "Carry out fieldwork: interviews, observations, questionnaires.",
+        "Analyse qualitative and quantitative data.",
+        "Write deliverables and present results to the client.",
+        "Prepare and facilitate meetings and working groups.",
+        "Contribute to tender responses and business development."
+      ],
+      "profile": [
+        "Master's degree or doctorate, especially in social sciences or political science.",
+        "A first experience related to public action, in a consultancy, study office or research lab.",
+        "Semi-structured interviews, questionnaires and data processing (R or Stata).",
+        "Strong writing, analysis and synthesis skills."
+      ],
+      "conditions": [
+        "Permanent contract in Paris, with frequent travel in France.",
+        "Pay depends on profile and experience; no figure is shown."
+      ]
+    }
+  }
+}

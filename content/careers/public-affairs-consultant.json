@@ -1,0 +1,260 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "public-affairs-consultant",
+  "slug": "charge-affaires-publiques",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé de mission affaires publiques",
+    "Chargé d'affaires publiques",
+    "Consultant en affaires publiques",
+    "Chargé de plaidoyer",
+    "Public affairs consultant"
+  ],
+  "search": "affaires publiques",
+  "research": false,
+  "related": [
+    "public-policy-evaluation-consultant",
+    "geopolitical-risk-analyst",
+    "foresight-strategic-planner"
+  ],
+  "sources": [
+    {
+      "name": "Offre Chargé(e) de mission Affaires Publiques, MEDEF (offre clôturée, consultée en décembre 2026)",
+      "year": 2026,
+      "url": "https://taleez.com/apply/charge-e-de-mission-affaires-publiques-h-f-paris-medef-national-cdi"
+    },
+    {
+      "name": "Offre Chargé-e de plaidoyer et des relations presse, FN-CIDFF (juin 2026, offre clôturée)",
+      "year": 2026,
+      "url": "https://fncidff.info/wp-content/uploads/2026/06/OffredemploiChargeplaidoyeretrelationpresse0626.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé(e) de mission Affaires Publiques, MEDEF via Taleez (publiée le 23 novembre 2026, offre clôturée)",
+      "url": "https://taleez.com/apply/charge-e-de-mission-affaires-publiques-h-f-paris-medef-national-cdi",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé d'Affaires Publiques Sanitaires Sociaux et Médico-Sociaux, Groupe VYV via Hellowork (publiée le 14 décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86481044.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant(e) en affaires publiques européennes, services financiers, Bruxelles, Euralia (juillet 2026)",
+      "url": "https://www.euralia.eu/wp-content/uploads/2026/07/EURALIA_20260731_Consultante-services-financiers_BXL_CDI-1.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé-e de plaidoyer et des relations presse, FN-CIDFF (publiée le 22 juin 2026, offre clôturée)",
+      "url": "https://fncidff.info/wp-content/uploads/2026/06/OffredemploiChargeplaidoyeretrelationpresse0626.pdf",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé ou consultant en affaires publiques suit les textes en préparation, mesure ce qu'ils changeraient pour une organisation et défend sa position auprès des décideurs. Il travaille pour une fédération, une entreprise, une association ou un cabinet de conseil. Aucune des offres consultées ne demande de doctorat, et plusieurs attendent une expérience préalable des institutions.",
+    "week": [
+      "Suivre l'actualité parlementaire, gouvernementale et européenne sur vos sujets.",
+      "Analyser un projet de texte et en écrire les effets pour l'organisation.",
+      "Rédiger notes, argumentaires, propositions d'amendements et éléments de langage.",
+      "Cartographier les acteurs et préparer les rendez-vous et les auditions.",
+      "Consolider la position commune avec les services internes, les adhérents ou les fédérations partenaires.",
+      "Tenir le reporting des actions de représentation d'intérêts, dont la déclaration annuelle à la HATVP."
+    ],
+    "skills": [
+      {
+        "text": "Analyse d'un dossier technique et synthèse en une page",
+        "phd": true
+      },
+      {
+        "text": "Expertise de fond sur un secteur (santé, finance, environnement, social)",
+        "phd": true
+      },
+      {
+        "text": "Procédure législative française et européenne",
+        "phd": false
+      },
+      {
+        "text": "Rédaction d'amendements et de positions",
+        "phd": false
+      },
+      {
+        "text": "Cartographie d'acteurs et stratégie d'influence",
+        "phd": false
+      },
+      {
+        "text": "Réseau, diplomatie et prise de parole",
+        "phd": false
+      },
+      {
+        "text": "Encadrement déontologique du lobbying et déclarations à la HATVP",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres consultées demandent un niveau master : institut d'études politiques, droit, économie, histoire, science politique, affaires publiques, santé publique ou communication selon le secteur.",
+      "Les offres du MEDEF et du Groupe VYV attendent plusieurs années d'affaires publiques, au Parlement, en cabinet ministériel, dans une organisation professionnelle, une administration, une entreprise ou un cabinet.",
+      "Les postes consultés les plus accessibles demandent une expérience sur un poste similaire ou quelques années dans les affaires européennes ; l'expérience d'assistant parlementaire est un atout."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Offre clôturée du MEDEF : 50 à 55 k€ selon le profil et l'expérience, pour un poste demandant plusieurs années d'affaires publiques.",
+          "source": 0
+        },
+        {
+          "text": "Offre clôturée de la FN-CIDFF (plaidoyer et relations presse) : 3 044,70 € brut mensuel selon accord d'entreprise, prime Ségur incluse.",
+          "source": 1
+        }
+      ],
+      "note": "Deux offres ne font pas un barème : les écarts tiennent à l'employeur, organisation patronale ou fédération associative, et à l'expérience demandée."
+    },
+    "employers": [
+      "Organisations professionnelles et patronales, comme le MEDEF.",
+      "Groupes mutualistes et entreprises, comme le Groupe VYV dans le champ sanitaire et social.",
+      "Cabinets de conseil en affaires publiques, comme Euralia à Paris et Bruxelles.",
+      "Fédérations associatives avec un poste de plaidoyer, comme la FN-CIDFF."
+    ],
+    "edge": [
+      "Une thèse sur un secteur régulé : vous comprenez le fond du texte avant les autres.",
+      "Un passage par le Parlement, une administration ou une organisation professionnelle, même court.",
+      "Une note d'analyse d'une page sur un texte en cours, à montrer en entretien."
+    ],
+    "pitfalls": [
+      "Confondre expertise et influence : le décideur attend une position claire, pas un état de l'art.",
+      "Candidater sans connaître les positions publiques de l'organisation.",
+      "Ignorer les règles de transparence du lobbying."
+    ],
+    "notForYou": [
+      "Défendre la position d'un employeur que vous ne partagez qu'en partie vous est impossible.",
+      "Vous préférez l'analyse longue aux réactions rapides et aux rendez-vous."
+    ],
+    "thisWeek": "Cette semaine, choisissez un texte en discussion dans votre domaine, écrivez une note d'une page avec ses effets pour un acteur précis et une proposition d'amendement, puis demandez un entretien à un chargé d'affaires publiques de ce secteur.",
+    "jobAd": {
+      "title": "Chargé ou chargée de mission affaires publiques",
+      "employer": "Fédération professionnelle, groupe, association ou cabinet de conseil",
+      "context": "Vous suivez les politiques publiques qui touchent l'organisation et portez ses positions auprès des institutions.",
+      "missions": [
+        "Assurer la veille politique, parlementaire et réglementaire.",
+        "Définir et suivre la stratégie d'influence.",
+        "Rédiger notes, positions et propositions d'amendements.",
+        "Préparer auditions et rendez-vous avec les décideurs.",
+        "Coordonner les positions avec les adhérents et les partenaires.",
+        "Rendre compte des actions menées."
+      ],
+      "profile": [
+        "Niveau master : science politique, droit, économie, affaires publiques ou discipline du secteur.",
+        "Expérience des institutions ou d'un poste similaire.",
+        "Excellentes capacités de rédaction et de synthèse.",
+        "Aisance relationnelle ; anglais indispensable pour les postes européens."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée, à Paris ou à Bruxelles.",
+        "De 50 à 55 k€ selon le profil et l'expérience (offre Chargé(e) de mission Affaires Publiques, MEDEF, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A public affairs officer or consultant tracks legislation in preparation, assesses what it would change for an organisation and defends its position with decision makers. You work for a federation, a company, a non-profit or a consultancy. None of the ads consulted asks for a doctorate, and several expect prior experience of institutions.",
+    "week": [
+      "Follow parliamentary, government and European news on your subjects.",
+      "Analyse a draft text and write up its effects on the organisation.",
+      "Write briefings, arguments, proposed amendments and talking points.",
+      "Map stakeholders and prepare meetings and hearings.",
+      "Consolidate a common position with internal departments, members or partner federations.",
+      "Keep records of lobbying activity, including the annual return to the French transparency authority (HATVP)."
+    ],
+    "skills": [
+      {
+        "text": "Analysing a technical file and summarising it on one page",
+        "phd": true
+      },
+      {
+        "text": "Subject expertise in a sector (health, finance, environment, social)",
+        "phd": true
+      },
+      {
+        "text": "French and European legislative procedure",
+        "phd": false
+      },
+      {
+        "text": "Drafting amendments and position papers",
+        "phd": false
+      },
+      {
+        "text": "Stakeholder mapping and influence strategy",
+        "phd": false
+      },
+      {
+        "text": "Networking, diplomacy and speaking",
+        "phd": false
+      },
+      {
+        "text": "Lobbying ethics rules and HATVP returns",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads consulted ask for master's level: political studies institute, law, economics, history, political science, public affairs, public health or communication depending on the sector.",
+      "The MEDEF and Groupe VYV ads expect several years of public affairs, in Parliament, a ministerial office, a professional organisation, an administration, a company or a consultancy.",
+      "The most accessible posts consulted ask for experience in a similar post or a couple of years in European affairs; experience as a parliamentary assistant is a plus."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Closed MEDEF ad: €50k to €55k depending on profile and experience, for a post requiring several years of public affairs.",
+          "source": 0
+        },
+        {
+          "text": "Closed FN-CIDFF ad (advocacy and press relations): €3,044.70 gross per month under the company agreement, Ségur bonus included.",
+          "source": 1
+        }
+      ],
+      "note": "Two ads do not make a scale: the gap reflects the employer, business organisation or non-profit federation, and the experience required."
+    },
+    "employers": [
+      "Professional and employers' organisations, such as MEDEF.",
+      "Mutual groups and companies, such as Groupe VYV in health and social care.",
+      "Public affairs consultancies, such as Euralia in Paris and Brussels.",
+      "Non-profit federations with an advocacy post, such as FN-CIDFF."
+    ],
+    "edge": [
+      "A doctorate on a regulated sector: you understand the substance of a text before others.",
+      "Time spent in Parliament, an administration or a professional organisation, even briefly.",
+      "A one-page analysis of a pending text to show at interview."
+    ],
+    "pitfalls": [
+      "Confusing expertise with influence: a decision maker expects a clear position, not a literature review.",
+      "Applying without knowing the organisation's public positions.",
+      "Ignoring lobbying transparency rules."
+    ],
+    "notForYou": [
+      "Defending an employer's position you only partly share is impossible for you.",
+      "You prefer long analysis to quick reactions and meetings."
+    ],
+    "thisWeek": "This week, pick a text under discussion in your field, write a one-page note on its effects for a specific player with a proposed amendment, then ask a public affairs officer in that sector for a conversation.",
+    "jobAd": {
+      "title": "Public affairs officer",
+      "employer": "Professional federation, group, non-profit or consultancy",
+      "context": "You follow the public policies affecting the organisation and carry its positions to institutions.",
+      "missions": [
+        "Monitor political, parliamentary and regulatory developments.",
+        "Define and follow the influence strategy.",
+        "Write briefings, position papers and proposed amendments.",
+        "Prepare hearings and meetings with decision makers.",
+        "Coordinate positions with members and partners.",
+        "Report on actions taken."
+      ],
+      "profile": [
+        "Master's level: political science, law, economics, public affairs or the sector's discipline.",
+        "Experience of institutions or of a similar post.",
+        "Excellent writing and synthesis.",
+        "Good interpersonal skills; English essential for European posts."
+      ],
+      "conditions": [
+        "Permanent contract, in Paris or Brussels.",
+        "€50k to €55k depending on profile and experience (Chargé(e) de mission Affaires Publiques ad, MEDEF, consulted December 2026)."
+      ]
+    }
+  }
+}

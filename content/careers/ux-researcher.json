@@ -1,0 +1,263 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ux-researcher",
+  "slug": "ux-researcher",
+  "updated": "2026-12-22",
+  "titles": [
+    "UX Researcher",
+    "UX Researcher / Designer",
+    "Consultant UX Researcher",
+    "Senior UX Researcher"
+  ],
+  "search": "ux researcher",
+  "research": false,
+  "related": [
+    "human-factors-ergonomics-specialist",
+    "product-owner",
+    "survey-research-analyst"
+  ],
+  "sources": [
+    {
+      "name": "Offre UX Researcher / Designer, Shift Consulting, Hellowork (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.hellowork.com/fr-fr/emplois/85259170.html"
+    },
+    {
+      "name": "Offre Ux Researcher/Designer confirmé, Altrion, Apec (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179924833W"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre UX Researcher / Designer, Shift Consulting, Hellowork (publiée en décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85259170.html",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ux Researcher/Designer confirmé, Altrion, Apec (publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179924833W",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre UX Researcher, Scaleway, Welcome to the Jungle (publiée en novembre 2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/scaleway/jobs/ux-researcher_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Analyste UX, UI et industrialisation du design, Wavestone, diffusée par Handicap Job sur Apec (publiée en novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179876420W",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le UX researcher observe la façon dont des personnes utilisent réellement un produit ou un service, par des entretiens, des observations de terrain, des enquêtes et des tests utilisateurs, puis en tire des recommandations pour les équipes design et produit. Les offres consultées viennent surtout de sociétés de conseil et de services numériques, plus un éditeur de services cloud qui recrute pour ses propres produits ; plusieurs associent la recherche à la conception des interfaces.",
+    "week": [
+      "Cadrer la question avec l'équipe produit et rédiger le protocole de recherche.",
+      "Recruter les participants, puis mener des entretiens, des observations sur le terrain et des ateliers.",
+      "Faire passer des tests utilisateurs sur des maquettes ou un produit existant.",
+      "Concevoir une enquête par questionnaire et analyser les réponses.",
+      "Formaliser des personas, des parcours utilisateurs et les irritants observés.",
+      "Restituer les résultats et défendre les recommandations auprès des designers, des développeurs et des métiers."
+    ],
+    "skills": [
+      {
+        "text": "Construire un protocole et choisir la méthode adaptée à une question",
+        "phd": true
+      },
+      {
+        "text": "Mener des entretiens et des observations sans orienter les réponses",
+        "phd": true
+      },
+      {
+        "text": "Analyser des données qualitatives et quantitatives, et dire ce que les données ne montrent pas",
+        "phd": true
+      },
+      {
+        "text": "Tests utilisateurs, audits UX et benchmark",
+        "phd": false
+      },
+      {
+        "text": "Outils cités par les offres : Figma, FigJam, outils d'analyse d'usage des produits",
+        "phd": false
+      },
+      {
+        "text": "Méthodes design thinking, lean UX et design sprint, en équipe agile",
+        "phd": false
+      },
+      {
+        "text": "Animer un atelier et convaincre une équipe produit, souvent aussi en anglais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de Shift Consulting cite un cursus en transformation digitale, en design numérique ou en psychologie cognitive ; son texte demande au moins deux ans comme designer UX/UI, alors que le site d'emploi indique que les débutants sont acceptés.",
+      "L'offre d'analyste chez Wavestone n'exige aucune expérience : grande école, université ou école de design avec un intérêt pour l'UX, et un stage ou une première expérience en UX/UI ou en gestion de produit.",
+      "Les offres de chercheur confirmé demandent une expérience réelle en recherche utilisateur : Altrion attend un portfolio de projets menés en phase exploratoire, et Scaleway plusieurs années de pratique, dont des études sur des produits complexes destinés aux professionnels.",
+      "Aucune des offres consultées ne cite le doctorat : il faut le traduire en méthodes (protocole, entretiens, statistiques) et montrer une étude appliquée à un produit."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "UX researcher / designer en société de services à Clermont-Ferrand : de 30 000 à 50 000 € brut annuel, selon l'offre de Shift Consulting publiée en décembre 2026.",
+          "source": 0
+        },
+        {
+          "text": "UX researcher confirmé (cinq ans d'expérience au minimum) à Villeneuve-d'Ascq : de 50 000 à 80 000 € brut annuel, selon l'offre d'Altrion publiée en décembre 2026.",
+          "source": 1
+        }
+      ],
+      "note": "Ce sont des fourchettes affichées par deux annonces, pas une moyenne du marché."
+    },
+    "employers": [
+      "Sociétés de services numériques qui placent leurs consultants chez des clients, comme Shift Consulting et Altrion (offres consultées).",
+      "Cabinets de conseil avec une équipe de design, comme Wavestone (offre consultée).",
+      "Éditeurs de produits numériques avec leur propre équipe de recherche, comme Scaleway, dans le cloud (offre clôturée).",
+      "Grands comptes clients de ces prestataires : les offres citent le commerce, le luxe, l'industrie et la banque."
+    ],
+    "edge": [
+      "Une étude menée de bout en bout sur un produit réel, présentée en quelques pages : question, protocole, participants, résultats, décision prise.",
+      "Une formation en psychologie cognitive, qu'une des offres consultées cite explicitement.",
+      "La capacité à combiner entretiens et enquêtes chiffrées, demandées ensemble par l'offre d'Altrion."
+    ],
+    "pitfalls": [
+      "Envoyer un CV de chercheur sans portfolio ni exemple de recommandation appliquée à un produit.",
+      "Ignorer la conception : plusieurs postes associent recherche, maquettes et prototypes.",
+      "Présenter des résultats comme un article, sans dire ce que l'équipe doit changer."
+    ],
+    "notForYou": [
+      "Vous voulez prendre des mois pour étudier une question : ici les résultats doivent arriver au rythme des équipes agiles.",
+      "Vous ne voulez jamais toucher à la conception d'interfaces, alors que la plupart des postes consultés l'associent à la recherche."
+    ],
+    "thisWeek": "Choisissez un service en ligne que vous connaissez mal, faites passer un même scénario à cinq personnes, notez où elles bloquent et résumez en une page ce que vous changeriez.",
+    "jobAd": {
+      "title": "UX researcher",
+      "employer": "Société de conseil, de services numériques ou éditeur de logiciels",
+      "context": "En mission chez un grand compte ou dans l'équipe d'un éditeur, vous cherchez à comprendre les usages et les points de friction d'utilisateurs aux profils variés, avec les designers et les équipes produit.",
+      "missions": [
+        "Définir les objectifs et le protocole de recherche.",
+        "Recruter les utilisateurs et conduire des entretiens, des observations et des ateliers.",
+        "Mener des enquêtes quantitatives et des audits UX.",
+        "Organiser les tests utilisateurs et analyser les retours.",
+        "Formaliser les personas, les parcours et les enseignements.",
+        "Restituer les résultats et recommander des améliorations aux équipes design et produit."
+      ],
+      "profile": [
+        "Formation supérieure, en design numérique, psychologie cognitive, ingénierie ou management.",
+        "Expérience en recherche utilisateur ou en UX/UI, de la première expérience à plusieurs années selon le niveau du poste.",
+        "Maîtrise des outils de conception et de recherche (Figma, FigJam, outils d'analyse d'usage).",
+        "Aisance pour animer des ateliers, écouter et faire preuve de pédagogie.",
+        "Anglais demandé par plusieurs offres."
+      ],
+      "conditions": [
+        "CDI, avec du télétravail selon les offres.",
+        "Salaire affiché : de 30 000 à 50 000 € brut annuel (offre UX Researcher / Designer, Shift Consulting, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The UX researcher studies how people actually use a product or service, through interviews, field observation, surveys and user tests, then turns the findings into recommendations for design and product teams. The ads consulted mostly come from consulting and digital services firms, plus one cloud services company hiring for its own products; several combine research with interface design.",
+    "week": [
+      "Frame the question with the product team and write the research protocol.",
+      "Recruit participants, then run interviews, field observations and workshops.",
+      "Run user tests on mock-ups or on an existing product.",
+      "Design a questionnaire survey and analyse the answers.",
+      "Turn findings into personas, user journeys and observed pain points.",
+      "Present results and defend recommendations to designers, developers and business teams."
+    ],
+    "skills": [
+      {
+        "text": "Building a protocol and choosing the right method for a question",
+        "phd": true
+      },
+      {
+        "text": "Running interviews and observations without steering answers",
+        "phd": true
+      },
+      {
+        "text": "Analysing qualitative and quantitative data, and saying what the data does not show",
+        "phd": true
+      },
+      {
+        "text": "User testing, UX audits and benchmarking",
+        "phd": false
+      },
+      {
+        "text": "Tools named in the ads: Figma, FigJam, product analytics platforms",
+        "phd": false
+      },
+      {
+        "text": "Design thinking, lean UX and design sprint methods, in agile teams",
+        "phd": false
+      },
+      {
+        "text": "Facilitating a workshop and convincing a product team, often in English too",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Shift Consulting ad names a background in digital transformation, digital design or cognitive psychology; its text asks for at least two years as a UX/UI designer, although the job site says beginners are accepted.",
+      "Wavestone's analyst ad requires no experience: engineering or business school, university or design school with an interest in UX, and an internship or first experience in UX/UI or product management.",
+      "Ads for experienced researchers ask for actual user research experience: Altrion expects a portfolio of discovery-phase projects, and Scaleway several years of practice, including research on complex business products.",
+      "None of the ads consulted mentions a doctorate: translate it into methods (protocol, interviews, statistics) and show a study applied to a product."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "UX researcher / designer at a digital services firm in Clermont-Ferrand: €30,000 to €50,000 gross per year, according to the Shift Consulting ad published in December 2026.",
+          "source": 0
+        },
+        {
+          "text": "Experienced UX researcher (at least five years) in Villeneuve-d'Ascq: €50,000 to €80,000 gross per year, according to the Altrion ad published in December 2026.",
+          "source": 1
+        }
+      ],
+      "note": "These are ranges shown in two ads, not a market average."
+    },
+    "employers": [
+      "Digital services firms that place consultants with clients, such as Shift Consulting and Altrion (ads consulted).",
+      "Consultancies with a design team, such as Wavestone (ad consulted).",
+      "Digital product companies with their own research team, such as Scaleway, in cloud services (closed ad).",
+      "Large client companies of these providers: the ads mention retail, luxury, industry and banking."
+    ],
+    "edge": [
+      "A study run end to end on a real product, presented in a few pages: question, protocol, participants, results, decision taken.",
+      "A background in cognitive psychology, which one of the ads consulted names explicitly.",
+      "The ability to combine interviews and quantitative surveys, both requested by the Altrion ad."
+    ],
+    "pitfalls": [
+      "Sending a researcher CV with no portfolio and no example of a recommendation applied to a product.",
+      "Ignoring design: several posts combine research, mock-ups and prototypes.",
+      "Presenting results like a paper, without saying what the team should change."
+    ],
+    "notForYou": [
+      "You want months to study a question: here results must arrive at the pace of agile teams.",
+      "You never want to touch interface design, although most posts consulted combine it with research."
+    ],
+    "thisWeek": "Pick an online service you barely know, have five people go through the same scenario, note where they get stuck and sum up on one page what you would change.",
+    "jobAd": {
+      "title": "UX researcher",
+      "employer": "Consulting firm, digital services firm or software company",
+      "context": "On assignment at a large client or within a software company's team, you work to understand the uses and pain points of users with varied profiles, alongside designers and product teams.",
+      "missions": [
+        "Define research objectives and protocol.",
+        "Recruit users and run interviews, observations and workshops.",
+        "Run quantitative surveys and UX audits.",
+        "Organise user tests and analyse feedback.",
+        "Formalise personas, journeys and insights.",
+        "Report results and recommend improvements to design and product teams."
+      ],
+      "profile": [
+        "Higher education in digital design, cognitive psychology, engineering or management.",
+        "Experience in user research or UX/UI, from a first experience to several years depending on seniority.",
+        "Command of design and research tools (Figma, FigJam, product analytics platforms).",
+        "Ease in facilitating workshops, listening and explaining.",
+        "English requested by several ads."
+      ],
+      "conditions": [
+        "Permanent contract, with remote work depending on the ad.",
+        "Advertised salary: €30,000 to €50,000 gross per year (UX Researcher / Designer ad, Shift Consulting, consulted December 2026)."
+      ]
+    }
+  }
+}

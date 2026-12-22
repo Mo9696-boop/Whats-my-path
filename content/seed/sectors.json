@@ -168,6 +168,18 @@
     }
   },
   {
+    "id": "studies-consulting-society",
+    "label": {
+      "en": "Studies, Consulting & Society",
+      "fr": "Études, conseil et société"
+    },
+    "colors": {
+      "bg": "#9D3C72",
+      "light": "#F8E8F0",
+      "text": "#4A1633"
+    }
+  },
+  {
     "id": "Academia",
     "label": {
       "en": "Academia",

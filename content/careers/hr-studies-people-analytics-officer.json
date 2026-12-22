@@ -1,0 +1,273 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "hr-studies-people-analytics-officer",
+  "slug": "charge-etudes-rh-people-analytics",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé d'études RH",
+    "HR data analyst",
+    "Chargé d'études rémunération",
+    "Analyste données sociales",
+    "People analytics manager"
+  ],
+  "search": "chargé d'études RH",
+  "research": false,
+  "related": [
+    "data-analyst",
+    "survey-research-analyst",
+    "working-conditions-consultant"
+  ],
+  "sources": [
+    {
+      "name": "Offre Chargé d'études rémunération et avantages sociaux, site carrières MACIF (salaire annoncé)",
+      "year": 2026,
+      "url": "https://macif-career.talent-soft.com/offre-de-emploi/emploi-charge-d-etudes-remuneration-et-avantages-sociaux-h-f_9667.aspx"
+    },
+    {
+      "name": "Offre HR Data Analyst et Performance RH, Michael Page (salaire annoncé)",
+      "year": 2026,
+      "url": "https://www.michaelpage.fr/job-detail/hr-data-analyst-et-performance-rh-hf/ref/jn-062026-7043709"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé d'études rémunération et avantages sociaux, site carrières MACIF, annonce de décembre 2026",
+      "url": "https://macif-career.talent-soft.com/offre-de-emploi/emploi-charge-d-etudes-remuneration-et-avantages-sociaux-h-f_9667.aspx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre HR Data Analyst et Performance RH, Michael Page, annonce de juin 2026",
+      "url": "https://www.michaelpage.fr/job-detail/hr-data-analyst-et-performance-rh-hf/ref/jn-062026-7043709",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé d'études RH, Fiducial, relayée par l'agrégateur freehire.me (offre clôturée)",
+      "url": "https://freehire.me/jobs/charge-e-d-etudes-rh-h-f-fiducial-3r5lnb2y",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre People Analytics Manager, Clarins, relayée par l'agrégateur freehire.me (offre clôturée)",
+      "url": "https://freehire.me/jobs/cdi-people-analytics-manager-h-f-x-careers-groupeclarins-com-scy6fddd",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'études RH transforme les données de paie, d'effectifs et d'enquêtes d'une entreprise en tableaux de bord et en analyses qui servent à décider : bilan social, égalité professionnelle, rémunérations, coûts salariaux. C'est un métier de chiffres et de conformité, rattaché à la direction des ressources humaines. Les offres consultées demandent de l'expérience et ne citent pas le doctorat.",
+    "week": [
+      "Extraire les données de la paie et du système d'information des ressources humaines (SIRH), et contrôler leur qualité.",
+      "Mettre à jour les indicateurs d'effectifs, d'absentéisme, d'égalité professionnelle et de coûts salariaux.",
+      "Préparer les documents réglementaires : bilan social, index de l'égalité, transparence des rémunérations, enquêtes obligatoires.",
+      "Simuler l'effet d'une mesure salariale et positionner les rémunérations par rapport au marché.",
+      "Automatiser un reporting et expliquer les résultats à des responsables RH et à des managers."
+    ],
+    "skills": [
+      {
+        "text": "Statistiques et lecture critique d'un indicateur",
+        "phd": true
+      },
+      {
+        "text": "Documenter une méthode et la rendre reproductible",
+        "phd": true
+      },
+      {
+        "text": "Expliquer un résultat et ses limites à un public non spécialiste",
+        "phd": true
+      },
+      {
+        "text": "Tableur avancé : tableaux croisés, formules complexes, Power Query",
+        "phd": false
+      },
+      {
+        "text": "Outils de visualisation et de reporting (Power BI, Tableau, BO)",
+        "phd": false
+      },
+      {
+        "text": "SIRH et logiciels de paie (SAP, ADP, Cegid, Lucca, SuccessFactors)",
+        "phd": false
+      },
+      {
+        "text": "Obligations sociales : bilan social, index de l'égalité, négociation annuelle obligatoire",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les annonces consultées demandent des formations en ressources humaines, contrôle de gestion sociale, finance, école de commerce ou analyse de données, de bac plus deux à bac plus cinq selon le poste. Aucune ne cite la sociologie ni le doctorat.",
+      "Depuis les sciences sociales, l'argument est la méthode quantitative : enquêtes, statistiques, traitement de fichiers. Ajoutez-y la paie, les obligations sociales et un tableur avancé.",
+      "Trois des offres demandent cinq ans d'expérience ou davantage : entrez par un poste d'assistant ou de chargé d'études junior, une alternance en données sociales ou une thèse CIFRE dans une direction des ressources humaines, qui sert de passerelle."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Chargé d'études rémunération et avantages sociaux, à Niort, avec cinq ans d'expérience : de 42 000 à 48 000 € brut par an, treizième mois et prime de vacances compris, selon l'annonce de la MACIF.",
+          "source": 0
+        },
+        {
+          "text": "HR data analyst et performance RH, à Neuilly-sur-Seine, avec cinq ans d'expérience : de 50 000 à 55 000 € brut par an, selon une annonce Michael Page.",
+          "source": 1
+        },
+        {
+          "text": "Famille « relations sociales et qualité de vie au travail » chez les cadres du privé : médiane de 53 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 80 k€ (Apec, édition 2026). L'Apec n'y cite pas le chargé d'études RH, mais des métiers voisins : contrôleur de gestion sociale et responsable rémunérations.",
+          "source": 2
+        }
+      ],
+      "note": "Les deux annonces citées visent des profils expérimentés et la famille de l'Apec est plus large que ce métier. Je n'ai pas trouvé de source publique qui donne le salaire d'un débutant sur ce métier précis."
+    },
+    "employers": [
+      "Mutuelles et grands groupes qui ont une équipe de rémunération ou de données sociales, comme la MACIF ou Clarins, d'après leurs annonces.",
+      "Sociétés de services aux entreprises, comme Fiducial.",
+      "Entreprises à effectif important, dans la logistique par exemple, qui recrutent parfois par un cabinet."
+    ],
+    "edge": [
+      "Un travail quantitatif mené de bout en bout, du fichier brut à la conclusion, que vous savez montrer sans données confidentielles.",
+      "Connaître le calcul de l'index de l'égalité professionnelle et le contenu d'un bilan social avant l'entretien.",
+      "Une compétence d'enquête (questionnaire, entretiens) qui complète les chiffres de la paie."
+    ],
+    "pitfalls": [
+      "Se présenter comme sociologue du travail alors que le poste est d'abord du reporting social et du contrôle de gestion.",
+      "Sous-estimer le tableur : trois des annonces consultées demandent de le maîtriser.",
+      "Lire « people analytics » et imaginer un poste de recherche : l'annonce consultée sous ce titre est un poste de gouvernance des indicateurs, avec sept ans d'expérience ou plus."
+    ],
+    "notForYou": [
+      "Contrôler des fichiers de paie et respecter un calendrier de déclarations vous ennuie.",
+      "Vous cherchez avant tout du terrain et des entretiens : les offres consultées portent surtout sur des données déjà collectées."
+    ],
+    "thisWeek": "Prenez un jeu de données ouvert sur l'emploi ou les salaires, construisez dans un tableur un tableau de bord d'une page avec trois indicateurs commentés, et préparez-vous à expliquer comment vous avez contrôlé les données.",
+    "jobAd": {
+      "title": "Chargé d'études RH et données sociales",
+      "employer": "Direction des ressources humaines d'une grande entreprise ou d'un groupe",
+      "context": "Rattaché à la direction des ressources humaines, le poste produit les indicateurs et les études qui servent aux décisions sur les effectifs et les rémunérations, avec les équipes paie, SIRH et contrôle de gestion.",
+      "missions": [
+        "Collecter, consolider et fiabiliser les données RH et paie.",
+        "Concevoir et diffuser des tableaux de bord : effectifs, absentéisme, égalité professionnelle, coûts salariaux.",
+        "Établir les rapports sociaux obligatoires et répondre aux enquêtes externes.",
+        "Réaliser des études de rémunération, des simulations et des prévisions de masse salariale.",
+        "Appuyer la négociation annuelle obligatoire et les campagnes de rémunération.",
+        "Automatiser le reporting et mener des études ponctuelles pour la direction."
+      ],
+      "profile": [
+        "Une formation en ressources humaines, contrôle de gestion, finance ou analyse de données, le plus souvent bac plus cinq.",
+        "Une expérience en données sociales, rémunération ou contrôle de gestion : au moins cinq ans dans trois des annonces.",
+        "Maîtrise avancée du tableur ; Power BI, Tableau ou BO appréciés.",
+        "Connaissance d'un SIRH ou d'un logiciel de paie.",
+        "Rigueur, aisance avec les chiffres et pédagogie avec les équipes internes."
+      ],
+      "conditions": [
+        "CDI à temps plein, avec télétravail partiel dans plusieurs annonces.",
+        "De 42 000 à 48 000 € brut par an (offre Chargé d'études rémunération et avantages sociaux, site carrières MACIF, consultée en décembre 2026).",
+        "De 50 000 à 55 000 € brut par an (offre HR Data Analyst et Performance RH, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An HR studies officer turns an organisation's payroll, headcount and survey data into dashboards and analyses used to make decisions: the annual social report, gender equality, pay, labour costs. It is a job of figures and compliance, within the HR department. The ads consulted ask for experience and do not mention the doctorate.",
+    "week": [
+      "Extract data from payroll and the HR information system, and check its quality.",
+      "Update indicators on headcount, absenteeism, gender equality and labour costs.",
+      "Prepare statutory documents: social report, gender equality index, pay transparency, mandatory surveys.",
+      "Simulate the effect of a pay measure and benchmark salaries against the market.",
+      "Automate a report and explain the results to HR leads and managers."
+    ],
+    "skills": [
+      {
+        "text": "Statistics and critical reading of an indicator",
+        "phd": true
+      },
+      {
+        "text": "Documenting a method and making it reproducible",
+        "phd": true
+      },
+      {
+        "text": "Explaining a result and its limits to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Advanced spreadsheets: pivot tables, complex formulas, Power Query",
+        "phd": false
+      },
+      {
+        "text": "Visualisation and reporting tools (Power BI, Tableau, BO)",
+        "phd": false
+      },
+      {
+        "text": "HR information systems and payroll software (SAP, ADP, Cegid, Lucca, SuccessFactors)",
+        "phd": false
+      },
+      {
+        "text": "Employment reporting duties: social report, gender equality index, mandatory annual negotiation",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads consulted ask for training in human resources, payroll and HR management control, finance, business school or data analysis, from two to five years of higher education depending on the post. None mentions sociology or the doctorate.",
+      "Coming from the social sciences, your argument is quantitative method: surveys, statistics, data files. Add payroll, employment reporting duties and advanced spreadsheet skills.",
+      "Three of the ads ask for five years of experience or more: get in through an assistant or junior studies post, an apprenticeship in HR data, or a CIFRE PhD in an HR department as a bridge."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Compensation and benefits studies officer in Niort, with five years of experience: €42,000 to €48,000 gross per year, including the thirteenth month and holiday bonus, according to the MACIF ad.",
+          "source": 0
+        },
+        {
+          "text": "HR data and performance analyst in Neuilly-sur-Seine, with five years of experience: €50,000 to €55,000 gross per year, according to a Michael Page ad.",
+          "source": 1
+        },
+        {
+          "text": "The \"social relations and quality of life at work\" family among private-sector managers: median €53k gross per year (fixed and variable); 80% earn between €38k and €80k (Apec, 2026 edition). Apec does not list the HR studies officer there, but neighbouring jobs: social management controller and compensation manager.",
+          "source": 2
+        }
+      ],
+      "note": "The two ads quoted target experienced profiles and the Apec family is broader than this job. I have not found a public source giving a starting salary for this exact job."
+    },
+    "employers": [
+      "Mutual insurers and large groups with a compensation or HR data team, such as MACIF or Clarins, according to their ads.",
+      "Business services companies, such as Fiducial.",
+      "Large employers, in logistics for instance, which sometimes recruit through an agency."
+    ],
+    "edge": [
+      "A quantitative piece of work carried through from raw file to conclusion, which you can show without confidential data.",
+      "Knowing how the French gender equality index is calculated and what a social report contains before the interview.",
+      "Survey skills (questionnaire, interviews) that complement payroll figures."
+    ],
+    "pitfalls": [
+      "Presenting yourself as a sociologist of work when the post is first about HR reporting and management control.",
+      "Underrating spreadsheets: three of the ads consulted require command of them.",
+      "Reading \"people analytics\" and imagining a research post: the ad consulted under that title is about governing indicators, with seven years of experience or more."
+    ],
+    "notForYou": [
+      "Checking payroll files and keeping to a reporting calendar bores you.",
+      "You mainly want fieldwork and interviews: the ads consulted are mostly about data already collected."
+    ],
+    "thisWeek": "Take an open dataset on employment or pay, build a one-page spreadsheet dashboard with three commented indicators, and be ready to explain how you checked the data.",
+    "jobAd": {
+      "title": "HR studies and HR data officer",
+      "employer": "HR department of a large company or group",
+      "context": "Within the HR department, the post produces the indicators and studies used for headcount and pay decisions, working with the payroll, HR information system and management control teams.",
+      "missions": [
+        "Collect, consolidate and verify HR and payroll data.",
+        "Design and circulate dashboards: headcount, absenteeism, gender equality, labour costs.",
+        "Produce mandatory social reports and answer external surveys.",
+        "Carry out pay studies, simulations and payroll cost forecasts.",
+        "Support the mandatory annual pay negotiation and pay review campaigns.",
+        "Automate reporting and run ad hoc studies for management."
+      ],
+      "profile": [
+        "A degree in human resources, management control, finance or data analysis, most often at master's level.",
+        "Experience in HR data, compensation or management control: at least five years in three of the ads.",
+        "Advanced spreadsheet skills; Power BI, Tableau or BO appreciated.",
+        "Knowledge of an HR information system or payroll software.",
+        "Rigour, ease with figures and a teaching approach with internal teams."
+      ],
+      "conditions": [
+        "Permanent full-time contract, with partial remote work in several ads.",
+        "€42,000 to €48,000 gross per year (Chargé d'études rémunération et avantages sociaux ad, site carrières MACIF, consulted December 2026).",
+        "€50,000 to €55,000 gross per year (HR Data Analyst et Performance RH ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

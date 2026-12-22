@@ -1,0 +1,277 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "working-conditions-consultant",
+  "slug": "consultant-sante-au-travail-qvct",
+  "updated": "2026-12-22",
+  "titles": [
+    "Consultant santé au travail",
+    "Consultant QVCT et RPS",
+    "Consultant SSCT",
+    "Consultant expert conditions de travail",
+    "Psychologue du travail consultant"
+  ],
+  "search": "consultant conditions de travail",
+  "research": false,
+  "related": [
+    "human-factors-ergonomics-specialist",
+    "hr-studies-people-analytics-officer",
+    "industrial-risk-hse-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Code du travail numérique, article R2315-51 (habilitation de l'expert du comité social et économique)",
+      "year": 2020,
+      "url": "https://code.travail.gouv.fr/code-du-travail/r2315-51"
+    },
+    {
+      "name": "INPI, annuaire des activités et professions, fiche « Psychologue »",
+      "year": 2026,
+      "url": "https://www.inpi.fr/annuaire-activites-et-professions/psychologue"
+    },
+    {
+      "name": "Cnam, master Ergonomie, parcours Intervenir en ergonomie (certification d'ergonome junior certifié)",
+      "year": 2026,
+      "url": "https://www.cnam.fr/formation/transport-logistique/manutention/master-ergonomie-parcours-intervenir-en-ergonomie"
+    },
+    {
+      "name": "Offre Consultant QVCT/RPS, Qualisocial (salaire annoncé, offre clôturée)",
+      "year": 2026,
+      "url": "https://careers.werecruit.io/fr/qualisocial/offres/consultante-qvctrps---prevention-primaire--secondaire-f28fc1"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Consultant QVCT et RPS, cabinet de prévention en santé mentale, Werecruit (offre clôturée)",
+      "url": "https://careers.werecruit.io/fr/qualisocial/offres/consultante-qvctrps---prevention-primaire--secondaire-f28fc1",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant Expert SSCT Expérimenté, Groupe 3E (date de publication non indiquée)",
+      "url": "https://www.groupe3e.fr/consultant_expert_ssct_experimente_cdi",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant ergonome ou psychologue du travail (SSCT), juniors et seniors, 2E CSE (date de publication non indiquée)",
+      "url": "https://www.2e-cse.com/recrutement/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Consultant psychologue du travail, Empreinte Humaine, annonce datée de mars 2026",
+      "url": "https://empreintehumaine.com/carrieres/consultante-psychologue-du-travail-junior-confirmee-h-f/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le consultant en santé au travail analyse ce qui, dans l'organisation du travail, abîme ou protège la santé : charge, horaires, projets de réorganisation, risques psychosociaux (RPS). Il intervient soit pour les élus du comité social et économique (CSE), au titre d'une expertise, soit pour des directions et des services de ressources humaines, au titre d'un diagnostic de qualité de vie et des conditions de travail (QVCT). La plupart des annonces consultées demandent plusieurs années d'expérience ; un cabinet d'expertise recrute aussi des juniors.",
+    "week": [
+      "Mener des entretiens individuels et collectifs avec des salariés, des managers et des élus.",
+      "Observer des situations de travail réelles et analyser des documents et des données de l'entreprise.",
+      "Cadrer une mission avec les représentants du personnel et la direction, et coordonner l'équipe d'intervention.",
+      "Rédiger le rapport : analyse, diagnostic et recommandations.",
+      "Présenter les résultats en réunion préparatoire puis devant l'instance ou le comité de direction.",
+      "Animer des formations ou des sensibilisations, et accompagner un plan d'action."
+    ],
+    "skills": [
+      {
+        "text": "Entretien, observation et analyse qualitative de situations de travail",
+        "phd": true
+      },
+      {
+        "text": "Rédaction d'un rapport argumenté, avec des preuves et des limites explicites",
+        "phd": true
+      },
+      {
+        "text": "Construire un questionnaire et exploiter ses résultats",
+        "phd": true
+      },
+      {
+        "text": "Modèles et méthodes de la prévention des RPS et de la démarche QVCT",
+        "phd": false
+      },
+      {
+        "text": "Droit du dialogue social : rôle du CSE, expertises pour projet important ou risque grave",
+        "phd": false
+      },
+      {
+        "text": "Posture de conseil devant des élus et des directions aux attentes opposées",
+        "phd": false
+      },
+      {
+        "text": "Vendre et piloter des missions : propositions, budget, délais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les annonces consultées citent la psychologie du travail et des organisations, l'ergonomie, la sociologie et la prévention des risques professionnels, au niveau bac plus cinq ; celle d'Empreinte Humaine rend obligatoire un master de psychologie. Aucune ne cite le doctorat.",
+      "Le titre de psychologue est protégé par la loi : d'après l'INPI, il faut une licence puis un master de psychologie avec un stage professionnel, ou un diplôme reconnu équivalent. Une thèse de sociologie ou de psychologie ne suffit pas à elle seule pour le porter. Le titre d'ergonome européen est, lui, délivré par une association, l'ARTEE ; un master d'ergonomie comme celui du Cnam donne la certification d'ergonome junior certifié.",
+      "Pour les expertises du CSE, le code du travail impose un expert habilité : l'habilitation est une certification délivrée par un organisme accrédité. Vous l'exercez en rejoignant un cabinet qui la détient.",
+      "Plusieurs annonces demandent de trois à cinq ans d'expérience au moins, mais un cabinet d'expertise indique recruter des consultants juniors comme seniors. Un stage, une mission de diagnostic RPS ou une thèse CIFRE sur le travail peuvent aussi servir de passerelle."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « relations sociales et qualité de vie au travail » (qui comprend le chef de projet ergonomie et prévention des risques professionnels et le psychologue du travail) chez les cadres du privé : médiane de 53 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 80 k€ (Apec, édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Consultant QVCT et RPS avec quatre ans d'expérience au minimum, à Paris : de 45 000 à 55 000 € par an, selon une annonce de Qualisocial aujourd'hui clôturée.",
+          "source": 4
+        }
+      ],
+      "note": "L'Apec porte sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Je n'ai pas trouvé de salaire publié pour un débutant."
+    },
+    "employers": [
+      "Cabinets d'expertise auprès des CSE, comme le Groupe LeGrand, qui recrute pour son pôle santé, sécurité et conditions de travail.",
+      "Cabinets spécialisés en prévention des RPS et en santé mentale au travail, comme Qualisocial ou Empreinte Humaine."
+    ],
+    "edge": [
+      "Un terrain de thèse ou de mémoire sur le travail, raconté comme une intervention : demande, méthode, restitution, effets.",
+      "Savoir croiser entretiens, observation et chiffres (absentéisme, effectifs, questionnaire) dans un même diagnostic.",
+      "Connaître le déroulement d'une expertise CSE avant le premier entretien."
+    ],
+    "pitfalls": [
+      "Écrire « psychologue » sur son CV sans remplir les conditions légales du titre.",
+      "Confondre les deux marchés : l'expertise pour les élus et le conseil aux directions n'ont ni le même client ni le même ton.",
+      "Présenter un diagnostic sans recommandations applicables : les annonces demandent les deux."
+    ],
+    "notForYou": [
+      "Les situations de conflit entre direction et représentants du personnel vous épuisent.",
+      "Vous refusez les déplacements et les délais courts d'une mission de conseil."
+    ],
+    "thisWeek": "Ouvrez une annonce de cabinet d'expertise et une annonce de cabinet de prévention, puis écrivez pour chacune, en une page, comment un de vos terrains de recherche répond à la mission : question posée, personnes rencontrées, ce que vous avez restitué et à qui.",
+    "jobAd": {
+      "title": "Consultant santé, sécurité et conditions de travail",
+      "employer": "Cabinet d'expertise auprès des CSE ou cabinet de prévention des risques psychosociaux",
+      "context": "Le cabinet intervient auprès d'entreprises publiques et privées et d'associations, à la demande des élus du personnel ou des directions. Le consultant pilote des missions ou y contribue en équipe, avec des déplacements chez les clients.",
+      "missions": [
+        "Conduire des expertises pour le CSE sur des projets importants et des risques graves.",
+        "Mener des entretiens, analyser les données sociales (effectifs, absentéisme) et poser un diagnostic des situations de travail.",
+        "Négocier le cadre d'intervention, puis animer l'équipe et coordonner les aspects techniques.",
+        "Rédiger le rapport, avec analyses, diagnostic et recommandations, et le présenter à l'instance.",
+        "Animer des formations et des sensibilisations auprès des salariés, des managers et des élus.",
+        "Contribuer au développement du cabinet : propositions, relations clients, événements."
+      ],
+      "profile": [
+        "Bac plus cinq en psychologie du travail et des organisations, en ergonomie, en sociologie ou en prévention des risques professionnels, selon l'annonce.",
+        "Une expérience en cabinet auprès d'entreprises ou d'instances représentatives : de trois à cinq ans au moins dans plusieurs annonces ; une autre est ouverte aux juniors.",
+        "Goût pour le dialogue social et l'amélioration des conditions de travail.",
+        "Qualités rédactionnelles, aisance à l'oral et pédagogie.",
+        "Capacité à piloter en autonomie comme à travailler en équipe."
+      ],
+      "conditions": [
+        "CDI à temps plein, souvent au statut cadre, avec des déplacements possibles dans toute la France.",
+        "Dans une annonce aujourd'hui clôturée, de 45 000 à 55 000 € par an (offre Consultant QVCT et RPS, Werecruit, consultée en décembre 2026).",
+        "Les autres annonces ne donnent aucun montant."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An occupational health consultant analyses what, in the way work is organised, damages or protects health: workload, working hours, reorganisation projects, psychosocial risks. They work either for the elected members of the works council (CSE), as an expert assessment, or for management and HR departments, as a diagnosis of quality of life and working conditions (QVCT). Most of the ads consulted ask for several years of experience; one expert firm also recruits juniors.",
+    "week": [
+      "Run individual and group interviews with employees, managers and elected representatives.",
+      "Observe real work situations and analyse the organisation's documents and data.",
+      "Scope an assignment with staff representatives and management, and coordinate the intervention team.",
+      "Write the report: analysis, diagnosis and recommendations.",
+      "Present the findings at a preparatory meeting, then to the council or the management committee.",
+      "Lead training or awareness sessions, and support an action plan."
+    ],
+    "skills": [
+      {
+        "text": "Interviewing, observation and qualitative analysis of work situations",
+        "phd": true
+      },
+      {
+        "text": "Writing a reasoned report, with explicit evidence and limits",
+        "phd": true
+      },
+      {
+        "text": "Designing a questionnaire and analysing its results",
+        "phd": true
+      },
+      {
+        "text": "Models and methods of psychosocial risk prevention and of the QVCT approach",
+        "phd": false
+      },
+      {
+        "text": "Law of social dialogue: role of the CSE, expert assessments for a major project or a serious risk",
+        "phd": false
+      },
+      {
+        "text": "Consulting posture with elected representatives and managers who expect opposite things",
+        "phd": false
+      },
+      {
+        "text": "Selling and running assignments: proposals, budget, deadlines",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads consulted name work and organisational psychology, ergonomics, sociology and occupational risk prevention, at master's level; the Empreinte Humaine ad makes a psychology master's compulsory. None of them mentions the doctorate.",
+      "The title of psychologist is protected by law: according to the INPI, you need a psychology bachelor's then master's with a professional internship, or a diploma recognised as equivalent. A PhD in sociology or psychology alone does not allow you to use it. The title of European ergonomist is awarded by an association, ARTEE; an ergonomics master's such as the Cnam one grants the junior certified ergonomist certification.",
+      "For CSE expert assessments, the French Labour Code requires an accredited expert (expert habilité): the accreditation is a certification issued by an accredited certifying body. You practise it by joining a firm that holds it.",
+      "Several ads ask for at least three to five years of experience, but one expert firm says it recruits junior as well as senior consultants. An internship, a psychosocial risk diagnosis assignment or a CIFRE PhD on work can also serve as a bridge."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The \"social relations and quality of life at work\" family (which includes the ergonomics and occupational risk prevention project lead and the work psychologist) among private-sector managers: median €53k gross per year (fixed and variable); 80% earn between €38k and €80k (Apec, 2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "QVCT and psychosocial risk consultant with at least four years of experience, in Paris: €45,000 to €55,000 per year, according to a Qualisocial ad that is now closed.",
+          "source": 4
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. I have not found a published salary for a beginner."
+    },
+    "employers": [
+      "Firms providing expert assessments to works councils, such as Groupe LeGrand, which recruits for its health, safety and working conditions unit.",
+      "Firms specialising in psychosocial risk prevention and mental health at work, such as Qualisocial or Empreinte Humaine."
+    ],
+    "edge": [
+      "A PhD or master's fieldwork on work, told as an intervention: request, method, feedback, effects.",
+      "Knowing how to combine interviews, observation and figures (absenteeism, headcount, questionnaire) in one diagnosis.",
+      "Knowing how a CSE expert assessment unfolds before the first interview."
+    ],
+    "pitfalls": [
+      "Writing \"psychologist\" on your CV without meeting the legal conditions for the title.",
+      "Confusing the two markets: assessments for elected representatives and advice to management have neither the same client nor the same tone.",
+      "Presenting a diagnosis without applicable recommendations: the ads ask for both."
+    ],
+    "notForYou": [
+      "Conflict between management and staff representatives drains you.",
+      "You do not want the travel and short deadlines of consulting work."
+    ],
+    "thisWeek": "Open one ad from a works-council expert firm and one from a prevention consultancy, then write one page for each on how one of your research fieldworks answers the assignment: question asked, people met, what you reported back and to whom.",
+    "jobAd": {
+      "title": "Health, safety and working conditions consultant",
+      "employer": "Works-council expert firm or psychosocial risk prevention consultancy",
+      "context": "The firm works with public and private organisations and non-profits, at the request of staff representatives or of management. The consultant leads assignments or contributes to them as part of a team, travelling to clients.",
+      "missions": [
+        "Carry out CSE expert assessments on major projects and serious risks.",
+        "Run interviews, analyse employment data (headcount, absenteeism) and diagnose work situations.",
+        "Negotiate the scope of the intervention, then lead the team and coordinate the technical side.",
+        "Write the report, with analyses, diagnosis and recommendations, and present it to the council.",
+        "Run training and awareness sessions for employees, managers and elected representatives.",
+        "Contribute to the firm's development: proposals, client relations, events."
+      ],
+      "profile": [
+        "A master's in work and organisational psychology, ergonomics, sociology or occupational risk prevention, depending on the ad.",
+        "Consultancy experience with organisations or staff representative bodies: at least three to five years in several ads; another one is open to juniors.",
+        "An interest in social dialogue and in improving working conditions.",
+        "Writing skills, ease in speaking and a teaching approach.",
+        "Able to lead independently as well as work in a team."
+      ],
+      "conditions": [
+        "Permanent full-time contract, often with managerial status, with possible travel across France.",
+        "In an ad that is now closed, €45,000 to €55,000 per year (Consultant QVCT et RPS ad, Werecruit, consulted December 2026).",
+        "The other ads give no figure."
+      ]
+    }
+  }
+}

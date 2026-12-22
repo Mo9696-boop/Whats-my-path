@@ -1,0 +1,293 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ngo-meal-officer",
+  "slug": "charge-suivi-evaluation-ong",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé de suivi-évaluation",
+    "Responsable suivi évaluation",
+    "Responsable MEAL",
+    "Responsable de département SERA",
+    "Monitoring Evaluation Accountability and Learning Manager"
+  ],
+  "search": "MEAL suivi évaluation ONG",
+  "research": false,
+  "related": [
+    "geopolitical-risk-analyst",
+    "survey-research-analyst",
+    "public-policy-evaluation-consultant"
+  ],
+  "sources": [
+    {
+      "name": "Triangle Génération Humanitaire, Travailler avec TGH, conditions d'engagement (août 2026)",
+      "year": 2026,
+      "url": "https://www.trianglegh.org/wp-content/uploads/2026/08/TRAVAILLER_AVEC_TGH_08-26.pdf"
+    },
+    {
+      "name": "Offre Responsable de Département SERA Goma, Solidarités International (prise de poste en janvier 2027)",
+      "year": 2026,
+      "url": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117930"
+    },
+    {
+      "name": "Offre MEAL Manager Gaza, Solidarités International (prise de poste en décembre 2026)",
+      "year": 2026,
+      "url": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=118009"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable de Département SERA Goma, Solidarités International (prise de poste en janvier 2027)",
+      "url": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117930",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Monitoring Evaluation Accountability and Learning Manager Gaza, Solidarités International (prise de poste en décembre 2026)",
+      "url": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=118009",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable suivi évaluation, Sidaction, siège à Paris (2026, offre clôturée, candidatures avant le 26 juin 2026)",
+      "url": "https://www.coordinationsud.org/wp-content/uploads/OP.-Responsable-suivi-evaluation_2026.pdf",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Assistant(e) MEAL, Triangle Génération Humanitaire, relayée par l'agrégateur Jobscar (juillet 2026, offre clôturée)",
+      "url": "https://jobscar.info/jobs/triangle-generation-humanitaire-assistante-meal/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé de suivi-évaluation d'une organisation de solidarité internationale vérifie que les projets font ce qu'ils annoncent et que les personnes aidées peuvent le contester. Le sigle MEAL (en français SERA) réunit suivi, évaluation, redevabilité et apprentissage. L'entrée depuis la France est étroite : toutes les offres consultées demandent déjà une expérience préalable.",
+    "week": [
+      "Tenir le plan de suivi d'un projet : indicateurs du cadre logique, fréquence, responsables.",
+      "Préparer les formulaires de collecte sous Kobo Toolbox ou ODK et former les enquêteurs.",
+      "Contrôler la qualité et la protection des données, puis les analyser dans Excel ou Power BI.",
+      "Faire fonctionner le mécanisme de plaintes et de retours des bénéficiaires, par exemple une ligne verte.",
+      "Organiser une évaluation ou un atelier de retour d'expérience et en rédiger les leçons.",
+      "Alimenter les rapports destinés aux bailleurs et appuyer les équipes et les partenaires."
+    ],
+    "skills": [
+      {
+        "text": "Échantillonnage, construction d'enquêtes et analyse de données",
+        "phd": true
+      },
+      {
+        "text": "Entretiens et discussions de groupe",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de notes de capitalisation",
+        "phd": true
+      },
+      {
+        "text": "Cadre logique et indicateurs SMART",
+        "phd": false
+      },
+      {
+        "text": "Kobo Toolbox, ODK et tableaux de bord",
+        "phd": false
+      },
+      {
+        "text": "Redevabilité envers les populations et gestion des plaintes sensibles",
+        "phd": false
+      },
+      {
+        "text": "Management et formation d'une équipe locale, en contexte de sécurité dégradé",
+        "phd": false
+      },
+      {
+        "text": "Anglais ou autre langue de travail de la mission",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres de responsable consultées demandent un diplôme en sciences sociales, statistiques, économie, développement international, santé publique, gestion de projet humanitaire ou suivi-évaluation, et plusieurs années dans l'humanitaire, dont une partie dans un poste similaire.",
+      "Le niveau assistant demande un diplôme en gestion de projet, suivi-évaluation ou statistiques et au moins deux ans dans un poste similaire.",
+      "Le poste au siège de Sidaction demande un niveau master en économie du développement, statistiques appliquées, sociologie appliquée, santé publique ou épidémiologie, et au moins cinq ans d'expérience ; le terrain en Afrique y est très apprécié.",
+      "La grille d'engagement de Triangle Génération Humanitaire compte l'expérience en ONG à part entière, l'expérience dans le privé pour moitié avec un plafond, et ne compte pas les stages."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Offre de responsable de département SERA à Goma (Solidarités International) : à partir de 2 860 € bruts par mois selon l'expérience, indemnité de congé annuel comprise, plus un per diem mensuel de 800 USD.",
+          "source": 1
+        },
+        {
+          "text": "Offre de MEAL Manager à Gaza (Solidarités International) : à partir de 2 310 € bruts par mois selon l'expérience, indemnité de congé annuel comprise, plus un per diem mensuel de 750 USD.",
+          "source": 2
+        },
+        {
+          "text": "Grille d'expatriation de Triangle Génération Humanitaire, niveau chargé ou assistant (dont SERA) : 1 824 € à l'entrée, 2 266 € après cinq ans (août 2026).",
+          "source": 0
+        },
+        {
+          "text": "Même grille, niveau responsable (dont SERA) : 1 957 € à l'entrée, 2 678 € après cinq ans (août 2026).",
+          "source": 0
+        }
+      ],
+      "note": "La grille de Triangle Génération Humanitaire ne précise ni s'il s'agit de brut ou de net ni la période couverte. Ces montants valent pour des postes d'expatriation dans ces organisations, pas pour les postes au siège."
+    },
+    "employers": [
+      "Organisations non gouvernementales d'urgence et de développement, comme Solidarités International et Triangle Génération Humanitaire.",
+      "Associations qui financent et accompagnent des programmes, comme Sidaction à Paris.",
+      "Les postes se trouvent sur le terrain (expatriés et recrutements locaux) et au siège."
+    ],
+    "edge": [
+      "Une expérience de collecte de données dans un pays ou auprès d'une population difficile d'accès.",
+      "Un doctorat en géographie, anthropologie, sociologie ou santé publique apporte la méthode ; montrez en plus que vous savez former des enquêteurs et livrer vite.",
+      "Une langue utile à la zone visée, en plus du français et de l'anglais."
+    ],
+    "pitfalls": [
+      "Croire qu'un doctorat remplace l'expérience humanitaire : les offres consultées demandent une expérience préalable, le plus souvent humanitaire.",
+      "Négliger la redevabilité et ne parler que de statistiques.",
+      "Accepter une mission sans lire les conditions de sécurité, de logement et de contrat."
+    ],
+    "notForYou": [
+      "Vous ne pouvez pas partir plusieurs mois, parfois dans une zone à forte contrainte sécuritaire.",
+      "Vous voulez d'emblée un contrat à durée indéterminée : les missions de terrain sont limitées dans le temps, et les postes au siège sont une autre voie.",
+      "Manager une équipe et répondre aux bailleurs sous délai ne vous attire pas."
+    ],
+    "thisWeek": "Cette semaine, créez un compte Kobo Toolbox, construisez un formulaire de suivi avec contrôles de cohérence, puis rédigez une page expliquant comment un bénéficiaire pourrait signaler un problème.",
+    "jobAd": {
+      "title": "Responsable suivi, évaluation, redevabilité et apprentissage",
+      "employer": "Organisation non gouvernementale de solidarité internationale",
+      "context": "Sur une mission à l'étranger, vous structurez le suivi et l'évaluation des programmes et appuyez les équipes de plusieurs bases.",
+      "missions": [
+        "Définir la stratégie et les outils de suivi-évaluation.",
+        "Superviser la collecte, la qualité et la protection des données.",
+        "Faire vivre le mécanisme de plaintes et de retours.",
+        "Organiser les évaluations et la capitalisation.",
+        "Former et encadrer l'équipe nationale.",
+        "Contribuer aux rapports et aux propositions de projets."
+      ],
+      "profile": [
+        "Diplôme en sciences sociales, statistiques, développement, santé publique ou équivalent.",
+        "Plusieurs années d'expérience humanitaire, dont une partie en suivi-évaluation.",
+        "Cadre logique, enquêtes quantitatives et qualitatives, Kobo ou ODK, Excel.",
+        "Capacité à encadrer et à travailler en contexte instable."
+      ],
+      "conditions": [
+        "Sur le terrain : missions de quelques mois à un an ; Triangle Génération Humanitaire propose des contrats à durée déterminée d'usage, et Solidarités International couvre le logement.",
+        "Au siège : contrat à durée indéterminée à Paris dans l'offre de Sidaction, rémunération selon profil.",
+        "Sur le terrain : à partir de 2 860 € bruts par mois selon l'expérience, plus un per diem (offre Responsable de Département SERA Goma, Solidarités International, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A monitoring and evaluation officer in an international solidarity organisation checks that projects do what they announce and that the people helped can challenge them. The acronym MEAL (SERA in French) covers monitoring, evaluation, accountability and learning. Entry from France is narrow: every ad consulted already requires prior experience.",
+    "week": [
+      "Keep a project monitoring plan: logframe indicators, frequency, people in charge.",
+      "Build collection forms in Kobo Toolbox or ODK and train enumerators.",
+      "Check data quality and protection, then analyse in Excel or Power BI.",
+      "Run the beneficiaries' complaints and feedback mechanism, for instance a hotline.",
+      "Organise an evaluation or lessons-learned workshop and write up the lessons.",
+      "Feed donor reports and support teams and partners."
+    ],
+    "skills": [
+      {
+        "text": "Sampling, survey design and data analysis",
+        "phd": true
+      },
+      {
+        "text": "Interviews and focus groups",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and lessons-learned notes",
+        "phd": true
+      },
+      {
+        "text": "Logframe and SMART indicators",
+        "phd": false
+      },
+      {
+        "text": "Kobo Toolbox, ODK and dashboards",
+        "phd": false
+      },
+      {
+        "text": "Accountability to affected people and handling sensitive complaints",
+        "phd": false
+      },
+      {
+        "text": "Managing and training a local team in a degraded security context",
+        "phd": false
+      },
+      {
+        "text": "English or another working language of the mission",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The manager ads consulted ask for a degree in social sciences, statistics, economics, international development, public health, humanitarian project management or monitoring and evaluation, and several years of humanitarian work, part of it in a similar post.",
+      "The assistant level asks for a diploma in project management, monitoring and evaluation or statistics and at least two years in a similar post.",
+      "The Sidaction headquarters post asks for master's level in development economics, applied statistics, applied sociology, public health or epidemiology, and at least five years of experience; fieldwork in Africa is highly valued.",
+      "Triangle Génération Humanitaire's terms count NGO experience in full, private sector experience at half with a cap, and do not count internships."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "SERA department manager ad in Goma (Solidarités International): from €2,860 gross per month depending on experience, annual leave allowance included, plus a monthly per diem of USD 800.",
+          "source": 1
+        },
+        {
+          "text": "MEAL Manager ad in Gaza (Solidarités International): from €2,310 gross per month depending on experience, annual leave allowance included, plus a monthly per diem of USD 750.",
+          "source": 2
+        },
+        {
+          "text": "Triangle Génération Humanitaire expatriate grid, officer or assistant level (including MEAL): €1,824 on entry, €2,266 after five years (August 2026).",
+          "source": 0
+        },
+        {
+          "text": "Same grid, manager level (including MEAL): €1,957 on entry, €2,678 after five years (August 2026).",
+          "source": 0
+        }
+      ],
+      "note": "The Triangle Génération Humanitaire grid states neither whether the amounts are gross or net nor the period they cover. These figures apply to expatriate posts in these organisations, not to headquarters posts."
+    },
+    "employers": [
+      "Emergency and development NGOs, such as Solidarités International and Triangle Génération Humanitaire.",
+      "Non-profits that fund and support programmes, such as Sidaction in Paris.",
+      "Posts are in the field (expatriate and local hires) and at headquarters."
+    ],
+    "edge": [
+      "Experience of data collection in a country or among a population that is hard to reach.",
+      "A doctorate in geography, anthropology, sociology or public health brings the method; also show you can train enumerators and deliver fast.",
+      "A language useful in the target area, on top of French and English."
+    ],
+    "pitfalls": [
+      "Believing a doctorate replaces humanitarian experience: the ads consulted require prior experience, mostly humanitarian.",
+      "Neglecting accountability and only talking about statistics.",
+      "Accepting a mission without reading the security, housing and contract conditions."
+    ],
+    "notForYou": [
+      "You cannot leave for several months, sometimes to an area with heavy security constraints.",
+      "You want a permanent contract from the start: field missions are time-limited, and headquarters posts are a different route.",
+      "Managing a team and answering donors on deadline does not appeal to you."
+    ],
+    "thisWeek": "This week, create a Kobo Toolbox account, build a monitoring form with consistency checks, then write one page explaining how a beneficiary could report a problem.",
+    "jobAd": {
+      "title": "Monitoring, evaluation, accountability and learning manager",
+      "employer": "International solidarity NGO",
+      "context": "On a mission abroad, you structure programme monitoring and evaluation and support teams across several bases.",
+      "missions": [
+        "Define the monitoring and evaluation strategy and tools.",
+        "Oversee data collection, quality and protection.",
+        "Run the complaints and feedback mechanism.",
+        "Organise evaluations and lessons learned.",
+        "Train and manage the national team.",
+        "Contribute to reports and project proposals."
+      ],
+      "profile": [
+        "Degree in social sciences, statistics, development, public health or equivalent.",
+        "Several years of humanitarian experience, part of it in monitoring and evaluation.",
+        "Logframe, quantitative and qualitative surveys, Kobo or ODK, Excel.",
+        "Able to manage people and work in an unstable context."
+      ],
+      "conditions": [
+        "In the field: missions of a few months to a year; Triangle Génération Humanitaire offers French fixed-term contracts, and Solidarités International covers accommodation.",
+        "At headquarters: permanent contract in Paris in the Sidaction ad, pay depending on profile.",
+        "In the field: from €2,860 gross per month depending on experience, plus a per diem (Responsable de Département SERA Goma ad, Solidarités International, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "social-impact-evaluation-officer",
+  "slug": "charge-evaluation-impact-social",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé d'évaluation d'impact",
+    "Chargé de mission mesure d'impact",
+    "Chargé de mission impacts",
+    "Social impact evaluation officer"
+  ],
+  "search": "évaluation d'impact social",
+  "research": false,
+  "related": [
+    "public-policy-evaluation-consultant",
+    "ngo-meal-officer",
+    "survey-research-analyst"
+  ],
+  "sources": [
+    {
+      "name": "Fiche de poste Chargé de mission mesure d'impact, CRESS de Mayotte (juillet 2026)",
+      "year": 2026,
+      "url": "https://www.cress-mayotte.org/wp-content/uploads/FP_CM_Mesure_dimpact.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé(e) de mission mesure d'impact, CRESS de Mayotte (mise en ligne le 8 juillet 2026, contrat à durée déterminée)",
+      "url": "https://www.cress-mayotte.org/emplois/charge-e-de-mission-mesure-dimpact-cress-de-mayotte/",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé-e d'études, Agence Phare (2026, offre clôturée, candidatures jusqu'au 20 février 2026)",
+      "url": "https://assets.ctfassets.net/a238ktfg7r23/60qTix6xzwYSiILbfu7tH9/5679e3604414c19c1a370bb62c74d790/Agence_Phare_Offre_d-emploi_charge-e_d-etudes.pdf",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé d'évaluation d'impact social aide les porteurs d'un programme social à savoir ce que leur action change pour les personnes concernées. Il choisit les questions et les indicateurs, enquête, analyse et restitue. C'est un petit marché : les offres récentes portant ce titre sont rares.",
+    "week": [
+      "Cadrer une évaluation avec les responsables du dispositif : questions, périmètre, calendrier.",
+      "Définir avec les équipes les effets attendus et les indicateurs de suivi.",
+      "Préparer les outils de collecte, des questionnaires aux guides d'entretien, puis interroger les bénéficiaires et les partenaires.",
+      "Analyser les données quantitatives et qualitatives, par exemple les parcours des personnes en insertion.",
+      "Rédiger un bilan d'impact ou un rapport d'étude et le restituer avec des pistes d'amélioration.",
+      "Animer un atelier ou contribuer à une réponse à un appel d'offres."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'un protocole d'enquête adapté à une question et à un budget",
+        "phd": true
+      },
+      {
+        "text": "Entretiens semi-directifs et questionnaires",
+        "phd": true
+      },
+      {
+        "text": "Analyse statistique descriptive et traitement d'enquête",
+        "phd": true
+      },
+      {
+        "text": "Construction d'indicateurs avec les équipes de terrain",
+        "phd": false
+      },
+      {
+        "text": "Animation d'ateliers et prise de parole devant des financeurs",
+        "phd": false
+      },
+      {
+        "text": "Connaissance de l'économie sociale et solidaire et de ses acteurs, dont les structures d'insertion",
+        "phd": false
+      },
+      {
+        "text": "Travail en mode projet avec des collectivités, des entreprises et des associations",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de la CRESS de Mayotte demande un niveau master en statistique, souhaite au moins deux ans d'expérience dans ce domaine et apprécie la connaissance de l'insertion par l'activité économique ou de la responsabilité sociale des entreprises.",
+      "L'offre de l'Agence Phare, spécialisée en évaluation et en mesure d'impact social, demande un master ou un doctorat, avec une forte valorisation des sciences humaines et sociales, et une première expérience sur l'action publique.",
+      "Les deux offres attendent de savoir collecter et analyser des données ; l'Agence Phare cite l'enquête de terrain, les entretiens et les logiciels R et Stata."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Offre CRESS de Mayotte (juillet 2026, contrat à durée déterminée) : 2 701 € brut mensuel sur 12 mois.",
+          "source": 0
+        }
+      ],
+      "note": "Ce montant vient d'une seule offre, à Mayotte et à durée déterminée : il ne constitue pas une référence du marché."
+    },
+    "employers": [
+      "Agences d'études couvrant l'évaluation de politiques publiques et la mesure d'impact social, comme l'Agence Phare à Paris.",
+      "Structures de l'économie sociale et solidaire qui mesurent les effets de leurs dispositifs, comme la Chambre régionale de l'économie sociale et solidaire de Mayotte."
+    ],
+    "edge": [
+      "Une thèse avec enquête auprès de personnes : vous savez obtenir une parole exploitable et protéger les répondants.",
+      "La capacité à dire ce que les données ne permettent pas de conclure, sans décourager le commanditaire.",
+      "Une expérience associative réelle, qui montre que vous connaissez les contraintes d'une équipe de terrain."
+    ],
+    "pitfalls": [
+      "Proposer un protocole de recherche trop lourd pour le budget d'une association.",
+      "Parler d'impact sans distinguer réalisations, résultats et effets.",
+      "Ignorer la part commerciale en cabinet : l'offre de l'Agence Phare inclut les réponses aux appels d'offres."
+    ],
+    "notForYou": [
+      "Vous cherchez un marché large avec beaucoup d'offres à ce titre : elles sont rares.",
+      "Vous voulez produire des preuves causales à chaque mission : le budget le permet rarement.",
+      "Animer des ateliers et convaincre des équipes ne vous intéresse pas."
+    ],
+    "thisWeek": "Cette semaine, choisissez une association que vous connaissez, écrivez trois effets qu'elle espère produire, un indicateur pour chacun et la façon de le recueillir, puis demandez à un salarié ce qui est irréaliste dans votre proposition.",
+    "jobAd": {
+      "title": "Chargé ou chargée d'évaluation d'impact social",
+      "employer": "Agence d'études spécialisée ou structure de l'économie sociale et solidaire",
+      "context": "Vous évaluez ce que produisent des actions et des dispositifs sociaux, pour votre structure ou pour ses commanditaires.",
+      "missions": [
+        "Cadrer les évaluations et choisir la méthode.",
+        "Définir les indicateurs de suivi.",
+        "Concevoir les outils de collecte et mener les enquêtes et les entretiens.",
+        "Réaliser les analyses statistiques et qualitatives.",
+        "Rédiger les bilans d'impact et les rapports, puis présenter les résultats.",
+        "Animer des ateliers et contribuer, en cabinet, aux réponses aux appels d'offres."
+      ],
+      "profile": [
+        "Niveau master ou doctorat, en statistique ou en sciences humaines et sociales.",
+        "Méthodes d'enquête quantitatives et qualitatives.",
+        "Rédaction, synthèse, diplomatie et animation.",
+        "Intérêt pour l'économie sociale et solidaire ou les politiques sociales."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée ou déterminée selon l'employeur.",
+        "2 701 € brut mensuel sur douze mois pour un contrat à durée déterminée à Mayotte (offre Chargé(e) de mission mesure d'impact, CRESS de Mayotte, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A social impact evaluation officer helps those running a social programme find out what their work changes for the people concerned. You choose the questions and indicators, run surveys, analyse and report. It is a small market: recent ads with this title are rare.",
+    "week": [
+      "Scope an evaluation with the programme managers: questions, perimeter, timetable.",
+      "Define expected effects and monitoring indicators with the teams.",
+      "Prepare collection tools, from questionnaires to interview guides, then question beneficiaries and partners.",
+      "Analyse quantitative and qualitative data, for example the paths of people in work integration schemes.",
+      "Write an impact review or study report and present it with suggested improvements.",
+      "Run a workshop or contribute to a tender response."
+    ],
+    "skills": [
+      {
+        "text": "Designing a survey protocol that fits a question and a budget",
+        "phd": true
+      },
+      {
+        "text": "Semi-structured interviews and questionnaires",
+        "phd": true
+      },
+      {
+        "text": "Descriptive statistics and survey processing",
+        "phd": true
+      },
+      {
+        "text": "Building indicators with field teams",
+        "phd": false
+      },
+      {
+        "text": "Facilitating workshops and speaking to funders",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of the social and solidarity economy and its players, including work integration organisations",
+        "phd": false
+      },
+      {
+        "text": "Project work with local authorities, companies and non-profits",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The CRESS de Mayotte ad asks for master's level in statistics, hopes for at least two years of experience in that field and values knowledge of work integration or corporate social responsibility.",
+      "The Agence Phare ad, from a firm specialising in evaluation and social impact measurement, asks for a master's degree or a doctorate, strongly values social sciences, and expects a first experience related to public action.",
+      "Both ads expect you to collect and analyse data; Agence Phare names fieldwork, interviews and the R and Stata software."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "CRESS de Mayotte ad (July 2026, fixed-term contract): €2,701 gross per month over 12 months.",
+          "source": 0
+        }
+      ],
+      "note": "This figure comes from a single fixed-term ad in Mayotte: it is not a market benchmark."
+    },
+    "employers": [
+      "Research agencies covering public policy evaluation and social impact measurement, such as Agence Phare in Paris.",
+      "Social and solidarity economy organisations measuring the effects of their own schemes, such as the regional chamber of the social and solidarity economy in Mayotte."
+    ],
+    "edge": [
+      "A doctorate with fieldwork among people: you know how to obtain usable accounts and protect respondents.",
+      "The ability to say what the data cannot conclude without discouraging the client.",
+      "Real voluntary sector experience, showing you know the constraints of a field team."
+    ],
+    "pitfalls": [
+      "Proposing a research protocol too heavy for a non-profit's budget.",
+      "Talking about impact without separating outputs, outcomes and effects.",
+      "Ignoring the commercial side in a consultancy: the Agence Phare ad includes tender responses."
+    ],
+    "notForYou": [
+      "You want a broad market with many ads under this title: they are rare.",
+      "You want to produce causal evidence on every assignment: budgets rarely allow it.",
+      "Facilitating workshops and persuading teams does not interest you."
+    ],
+    "thisWeek": "This week, pick a non-profit you know, write three effects it hopes to produce, one indicator for each and how to collect it, then ask an employee what is unrealistic in your proposal.",
+    "jobAd": {
+      "title": "Social impact evaluation officer",
+      "employer": "Specialist research agency or social and solidarity economy organisation",
+      "context": "You evaluate what social programmes and schemes produce, for your organisation or its clients.",
+      "missions": [
+        "Scope evaluations and choose the method.",
+        "Define monitoring indicators.",
+        "Design collection tools and run surveys and interviews.",
+        "Carry out statistical and qualitative analysis.",
+        "Write impact reviews and reports, then present results.",
+        "Run workshops and, in a consultancy, contribute to tender responses."
+      ],
+      "profile": [
+        "Master's level or doctorate, in statistics or social sciences.",
+        "Quantitative and qualitative survey methods.",
+        "Writing, synthesis, diplomacy and facilitation.",
+        "Interest in the social and solidarity economy or social policy."
+      ],
+      "conditions": [
+        "Permanent or fixed-term contract depending on the employer.",
+        "€2,701 gross per month over twelve months for a fixed-term contract in Mayotte (Chargé(e) de mission mesure d'impact ad, CRESS de Mayotte, consulted December 2026)."
+      ]
+    }
+  }
+}
