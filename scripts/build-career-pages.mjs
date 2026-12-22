@@ -496,6 +496,10 @@ mkdirSync(outDir, { recursive: true });
 // pages of careers that left the catalogue (or lost their content file) are removed
 const keep = new Set(['index.html', ...pages.map((p) => `${p.slug}.html`)]);
 for (const f of readdirSync(outDir)) if (f.endsWith('.html') && !keep.has(f)) unlinkSync(join(outDir, f));
+
+// Retired careers: Cloudflare keeps serving deleted pages from its cache for up to a week, and old links may exist.
+const retired = readdirSync(join(ROOT, 'content/careers-retired')).filter((f) => f.endsWith('.json')).map((f) => readJson(`content/careers-retired/${f}`).slug).sort();
+writeFileSync(join(ROOT, 'public/_redirects'), retired.map((slug) => `/metiers/${slug} /metiers/ 302\n`).join(''));
 const slugs = new Set();
 for (const p of pages) {
   if (slugs.has(p.slug)) throw new Error(`duplicate slug ${p.slug}`);
