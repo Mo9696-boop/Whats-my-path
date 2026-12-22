@@ -1,0 +1,264 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "product-manager-biotech-medtech",
+  "slug": "chef-de-produit-dispositif-medical",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chef de produit dispositif médical",
+    "Chef de produit",
+    "Product manager medtech",
+    "Responsable produit",
+    "Chef de gamme",
+    "Technical product owner medtech"
+  ],
+  "search": "chef de produit dispositif médical",
+  "research": false,
+  "related": [
+    "digital-scientific-marketing-manager",
+    "clinical-specialist-medtech",
+    "key-account-manager"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Chef de produit dispositif médical",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Chef-de-produit-DM.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef de produit Widex, fabricant d'aides auditives, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/wsaudiology-france/jobs/chef-de-produit-widex-h-f_saint-ouen-sur-seine",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technical Product Owner MedTech, start-up de dispositifs médicaux, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/hinlab/jobs/product-owner-medtech_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Lead Product Manager MedTech, cabinet de recrutement pour une entreprise de santé numérique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/licorne-society/jobs/lead-product-manager-medtech-avignon_avignon",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chef de produit définit la stratégie d'un dispositif médical ou d'une gamme, suit son cycle de vie, fait le lien entre la R&D et les équipes commerciales et anime les leaders d'opinion. La fiche du Snitem recommande une à trois années d'expérience et ne cite pas le doctorat : le master de biologie, l'ingénieur biomédical, le pharmacien et le médecin y figurent.",
+    "week": [
+      "Faire la veille des tendances du marché et de la concurrence et en tirer des opportunités pour la gamme.",
+      "Décliner la stratégie du groupe en plan marketing local pour vos produits, dans le budget fixé.",
+      "Suivre les ventes et les stocks par rapport aux objectifs et en rendre compte.",
+      "Mettre à jour la documentation marketing des produits dans le respect de la réglementation.",
+      "Former et accompagner les commerciaux sur la gamme.",
+      "Relayer entre la R&D et les services commerciaux, et animer un groupe de leaders d'opinion lors de congrès."
+    ],
+    "skills": [
+      {
+        "text": "Comprendre les attentes des patients et des professionnels de santé et les traduire en besoins de développement",
+        "phd": true
+      },
+      {
+        "text": "Capacités rédactionnelles reconnues pour créer des contenus",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant, demandé par la fiche du Snitem et par une offre",
+        "phd": true
+      },
+      {
+        "text": "Travail avec des équipes pluridisciplinaires : R&D, qualité, réglementaire, commerciales",
+        "phd": true
+      },
+      {
+        "text": "Connaissance du secteur du dispositif médical et de son environnement réglementaire",
+        "phd": false
+      },
+      {
+        "text": "Conception et déploiement d'un plan marketing et d'un mix marketing dans un budget",
+        "phd": false
+      },
+      {
+        "text": "Outils de pilotage et de données : CRM, analyse web, tableaux de bord (Power BI cité dans une offre)",
+        "phd": false
+      },
+      {
+        "text": "Pilotage d'un backlog, de jalons et d'exigences réglementaires, pour les postes de product owner technique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem recommande une à trois années d'expérience et cite comme formations un master de marketing-vente ou de biologie, un diplôme d'ingénieur biomédical, ou un diplôme de pharmacien ou de médecin ; une double formation scientifique et marketing y est présentée comme un plus.",
+      "Les offres consultées demandent une expérience de product management, de marketing produit ou de développement produit, en santé ou en medtech, sans citer le doctorat.",
+      "Aucune source consultée ne décrit une voie directe de la thèse au poste de chef de produit : une première expérience chez un fabricant (support, application, développement commercial) est la lecture la plus prudente des offres.",
+      "Les postes de product owner technique ou de product manager de logiciel médical demandent aussi des compétences d'ingénieur (informatique, systèmes embarqués) : ne les confondez pas avec le chef de produit marketing."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de la gestion de produit (chef de produit, etc.) » : médiane de 57 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 41 et 85 k€ ; 63 % ont une part variable, de 4 900 € en médiane (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Cette famille n'est pas propre au dispositif médical ; elle regroupe des cadres déjà en poste, tous âges confondus, et non des salaires d'embauche. Les offres consultées ne publient pas de salaire, sauf une, reprise dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux : une offre consultée émane de WS Audiology France (marque Widex), fabricant d'aides auditives, à Saint-Ouen-sur-Seine.",
+      "Start-ups de dispositifs médicaux à logiciel embarqué, où le poste est plus technique (offre de product owner consultée).",
+      "Entreprises de santé numérique et de medtech qui recrutent des product managers de niveau senior : l'offre consultée, passée par un cabinet de recrutement, demande de l'expérience en e-santé ou en medtech."
+    ],
+    "edge": [
+      "Une double formation scientifique et marketing, présentée comme un plus par la fiche du Snitem.",
+      "Une expérience de product management, de marketing produit ou de développement produit en santé ou en medtech, demandée par les offres consultées.",
+      "L'anglais, parfois obligatoire jusqu'au CV, dans l'offre d'un fabricant international.",
+      "La maîtrise des tableaux de bord et des données de vente, citée dans une offre."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat est la voie standard : ni la fiche du Snitem ni les offres consultées ne le citent.",
+      "Confondre chef de produit marketing et product owner technique : le second demande des compétences d'ingénieur et de pilotage agile.",
+      "Viser un poste de lead product manager : l'offre consultée demande huit ans de product management."
+    ],
+    "notForYou": [
+      "Vous voulez rester proche de la paillasse et de l'expérimentation : ce poste porte sur le marché, la gamme et les chiffres de vente.",
+      "Vous n'aimez pas arbitrer entre les attentes des commerciaux, de la R&D et des utilisateurs."
+    ],
+    "thisWeek": "Lisez la fiche du Snitem et deux offres de chef de produit en dispositif médical, soulignez les compétences de marketing et de données demandées, puis notez lesquelles vous pouvez prouver par un projet de votre parcours.",
+    "jobAd": {
+      "title": "Chef de produit (product manager), dispositif médical",
+      "employer": "Fabricant de dispositifs médicaux ou entreprise de santé numérique, filiale française d'un groupe ou start-up",
+      "context": "L'entreprise veut piloter la stratégie, la feuille de route et le cycle de vie d'un produit ou d'une gamme et faire le lien entre la R&D, les commerciaux et les utilisateurs.",
+      "missions": [
+        "Piloter la stratégie, la feuille de route et le cycle de vie des produits en France.",
+        "Être le référent d'une solution et piloter son adoption par les clients.",
+        "Analyser le marché et la concurrence et produire des tableaux de bord de suivi.",
+        "Arbitrer entre contraintes techniques, exigences réglementaires et besoins des utilisateurs.",
+        "Suivre les signalements de surveillance après commercialisation et maintenir la documentation de conformité.",
+        "Participer à des projets transverses, par exemple l'accompagnement des équipes commerciales.",
+        "Coordonner les équipes internes et les partenaires."
+      ],
+      "profile": [
+        "Études supérieures ; diplôme d'ingénieur ou équivalent dans l'offre de product owner technique ; aucun doctorat cité dans les offres consultées.",
+        "Expérience de product management, de marketing produit ou de développement produit, de trois à cinq ans dans l'offre technique et d'au moins huit ans dans celle de lead.",
+        "Français et anglais courants ; CV en anglais exigé dans une offre.",
+        "Expérience en medtech, en santé ou en environnement réglementé appréciée.",
+        "Aisance dans les outils de pilotage (Jira, Power BI) selon l'offre."
+      ],
+      "conditions": [
+        "CDI dans les trois offres consultées ; télétravail jusqu'à deux jours par semaine dans deux offres, occasionnel dans la troisième.",
+        "Salaire de 65 000 à 90 000 € par an affiché, le texte indiquant environ 65 000 à 75 000 €, pour un lead product manager (offre Lead Product Manager MedTech, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire non précisé dans les deux autres offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The product manager defines the strategy of a medical device or range, follows its life cycle, links R&D and sales teams and runs a group of opinion leaders. The Snitem sheet recommends one to three years of experience and does not cite the PhD: the master's in biology, the biomedical engineer, the pharmacist and the physician are listed.",
+    "week": [
+      "Watch market and competitor trends and draw opportunities for the range from them.",
+      "Turn group strategy into a local marketing plan for your products, within the set budget.",
+      "Track sales and stock against targets and report on them.",
+      "Update product marketing documentation in line with regulation.",
+      "Train and support the sales team on the range.",
+      "Relay between R&D and sales departments, and run a group of opinion leaders at congresses."
+    ],
+    "skills": [
+      {
+        "text": "Understanding patients' and healthcare professionals' expectations and turning them into development needs",
+        "phd": true
+      },
+      {
+        "text": "Recognised writing skills for creating content",
+        "phd": true
+      },
+      {
+        "text": "Fluent English, asked for by the Snitem sheet and by one ad",
+        "phd": true
+      },
+      {
+        "text": "Working with multidisciplinary teams: R&D, quality, regulatory, sales",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of the medical device sector and its regulatory environment",
+        "phd": false
+      },
+      {
+        "text": "Designing and deploying a marketing plan and marketing mix within a budget",
+        "phd": false
+      },
+      {
+        "text": "Management and data tools: CRM, web analytics, dashboards (Power BI named in one ad)",
+        "phd": false
+      },
+      {
+        "text": "Running a backlog, milestones and regulatory requirements, for technical product owner posts",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem sheet recommends one to three years of experience and lists as qualifications a master's in marketing-sales or biology, a biomedical engineering degree, or a pharmacist or physician degree; a dual science and marketing training is presented there as a plus.",
+      "The ads consulted ask for product management, product marketing or product development experience, in healthcare or medtech, without citing the PhD.",
+      "No source consulted describes a direct route from the thesis to a product manager post: a first experience at a manufacturer (support, application, business development) is the most cautious reading of the ads.",
+      "Technical product owner or medical software product manager posts also require engineering skills (computing, embedded systems): do not confuse them with the marketing product manager."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"product management jobs (product manager, etc.)\": median of €57k gross per year (fixed plus variable) for private-sector managers; 80% earn between €41k and €85k; 63% have a variable part, median €4,900 (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "This family is not specific to medical devices; it groups managers already in post, all ages together, not starting salaries. The ads consulted publish no salary except one, listed in the typical job ad."
+    },
+    "employers": [
+      "Medical device manufacturers: one ad consulted comes from WS Audiology France (Widex brand), a hearing aid maker, in Saint-Ouen-sur-Seine.",
+      "Medical device start-ups with embedded software, where the post is more technical (product owner ad consulted).",
+      "Digital health and medtech companies hiring senior-level product managers: the ad consulted, placed through a recruitment firm, asks for e-health or medtech experience."
+    ],
+    "edge": [
+      "A dual science and marketing training, presented as a plus by the Snitem sheet.",
+      "Product management, product marketing or product development experience in healthcare or medtech, asked for by the ads consulted.",
+      "English, sometimes required down to the CV, in an international manufacturer's ad.",
+      "Command of dashboards and sales data, cited in one ad."
+    ],
+    "pitfalls": [
+      "Believing the PhD is the standard route: neither the Snitem sheet nor the ads consulted cite it.",
+      "Confusing the marketing product manager with the technical product owner: the latter requires engineering and agile management skills.",
+      "Aiming for a lead product manager post: the ad consulted asks for eight years of product management."
+    ],
+    "notForYou": [
+      "You want to stay close to the bench and experimentation: this post is about the market, the range and sales figures.",
+      "You dislike arbitrating between the expectations of sales teams, R&D and users."
+    ],
+    "thisWeek": "Read the Snitem sheet and two medical device product manager ads, underline the marketing and data skills asked for, then note which of them you can prove with a project from your background.",
+    "jobAd": {
+      "title": "Product manager, medical device",
+      "employer": "Medical device manufacturer or digital health company, French subsidiary of a group or start-up",
+      "context": "The company wants to run the strategy, roadmap and life cycle of a product or range and link R&D, sales teams and users.",
+      "missions": [
+        "Run the strategy, roadmap and life cycle of the products in France.",
+        "Be the reference for a solution and drive its adoption by customers.",
+        "Analyse the market and competitors and produce tracking dashboards.",
+        "Arbitrate between technical constraints, regulatory requirements and user needs.",
+        "Follow post-market surveillance reports and maintain compliance documentation.",
+        "Take part in cross-functional projects, for example supporting sales teams.",
+        "Coordinate internal teams and partners."
+      ],
+      "profile": [
+        "Higher education; engineering degree or equivalent in the technical product owner ad; no doctorate cited in the ads consulted.",
+        "Product management, product marketing or product development experience, three to five years in the technical ad and at least eight years in the lead one.",
+        "Fluent French and English; CV in English required in one ad.",
+        "Experience in medtech, healthcare or a regulated environment appreciated.",
+        "Ease with management tools (Jira, Power BI) depending on the ad."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads consulted; remote work up to two days a week in two ads, occasional in the third.",
+        "Salary of €65,000 to €90,000 per year advertised, the text saying about €65,000 to €75,000, for a lead product manager (Lead Product Manager MedTech ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary not stated in the two other ads consulted."
+      ]
+    }
+  }
+}

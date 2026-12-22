@@ -1,0 +1,249 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "bioproduction-engineer",
+  "slug": "ingenieur-bioproduction",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur bioproduction",
+    "Ingénieur bioprocédés",
+    "Ingénieur production biotechnologies",
+    "Ingénieur support production pharmaceutique",
+    "Bioprocess engineer"
+  ],
+  "search": "ingénieur bioproduction",
+  "research": false,
+  "related": [
+    "process-development-scientist",
+    "bioproduction-technician",
+    "industrial-development-lead-bioproduction"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Leem, référentiel métier Technicien(ne) de bioproduction (étapes upstream et downstream)",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Technicien%28ne%29%20de%20bioproduction.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Bioprocess Engineer, Phagos (biotech de phages), Suresnes, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/phagos-1/jobs/bioprocess-engineer_suresnes",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Expert Support Technique Biotech, ATV Technologies (groupe Avril), Venette, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/avril-fr/jobs/expert-experte-support-technique-biotech_venette",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur(e) Support Production Pharmaceutique, Michael Page, Idron (site de production stérile)",
+      "url": "https://www.michaelpage.fr/job-detail/ing%C3%A9nieur%C2%B7e-support-production-pharmaceutique-fh/ref/jn-102026-7122652",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en bioproduction fait fonctionner et améliore la fabrication d'un produit biologique : cultures, fermentation, purification, avec les équipes de production et la qualité. Selon l'entreprise, il passe plus ou moins de temps sur le terrain ou sur le passage à l'échelle d'un procédé. Les annonces lues demandent un master ou un diplôme d'ingénieur, pas un doctorat, et une expérience industrielle.",
+    "week": [
+      "Suivre les paramètres d'une fermentation ou d'une culture en cours et décider d'un réajustement avec les opérateurs.",
+      "Analyser les données de production d'un lot et proposer une amélioration du rendement ou de la reproductibilité.",
+      "Rédiger ou mettre à jour des procédures opératoires standardisées conformes à la réglementation.",
+      "Résoudre un problème de procédé pour que la production continue, puis l'expliquer à la qualité.",
+      "Participer à la montée en échelle d'un procédé et à la définition de la purification des produits récoltés.",
+      "Préparer la maintenance et la disponibilité des fermenteurs avec les équipes techniques."
+    ],
+    "skills": [
+      {
+        "text": "Analyse de données expérimentales et statistiques appliquées à un procédé",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de procédures claires",
+        "phd": true
+      },
+      {
+        "text": "Résolution de problème méthodique, de la cause racine à l'action corrective",
+        "phd": true
+      },
+      {
+        "text": "Fermentation bactérienne ou culture cellulaire, et techniques analytiques associées",
+        "phd": false
+      },
+      {
+        "text": "Montée en échelle d'un procédé du laboratoire au pilote puis à la production",
+        "phd": false
+      },
+      {
+        "text": "Notions de contrôle qualité et exigences réglementaires (BPF)",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre Phagos demande un master en génie chimique ou biologique, biochimie ou biotechnologies, et une expérience avérée de montée en échelle de procédés biotechnologiques, de préférence sur la fermentation microbienne.",
+      "L'offre ATV Technologies exige un diplôme d'ingénieur en biotechnologie ou domaine proche et dix ans environ d'expérience sur un poste comparable : c'est un poste d'expert, pas un poste d'entrée.",
+      "Pour entrer sans cette expérience, le poste de technicien décrit par le Leem (cultures upstream, purification downstream) permet de connaître l'atelier, mais la durée de ce chemin n'est documentée dans aucune source lue.",
+      "L'offre de support à la production d'un site stérile (Michael Page) demande une expérience en environnement stérile dans l'industrie pharmaceutique, sans diplôme précisé."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique » (elle inclut l'ingénieur en biotechnologies) : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre à l'ingénieur en bioproduction. Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Les offres Phagos et ATV Technologies lues n'affichent aucun salaire."
+    },
+    "employers": [
+      "Biotechs de production, comme Phagos à Suresnes, qui développe des traitements à base de bactériophages et passe à l'échelle sa fermentation.",
+      "ATV Technologies, filiale du groupe Avril à Venette, spécialisée dans la montée en échelle de procédés de chimie et de biotechnologie, d'après l'annonce.",
+      "Sites de production de sociétés pharmaceutiques internationales, qui recrutent des ingénieurs de support à la production, par exemple pour des lignes de remplissage stérile."
+    ],
+    "edge": [
+      "Une expérience concrète de fermentation ou de culture, même à l'échelle du laboratoire, avec des chiffres de rendement que vous savez expliquer.",
+      "Savoir écrire une procédure qu'un opérateur peut appliquer sans vous.",
+      "Pouvoir parler de montée en échelle : ce qui change quand on passe du litre au bioréacteur de production."
+    ],
+    "pitfalls": [
+      "Parler comme en recherche : en production, une conclusion sans procédure ni traçabilité n'a pas de valeur.",
+      "Sous-estimer l'astreinte et le contact avec les équipes postées, qui font partie du poste d'ingénieur en atelier."
+    ],
+    "notForYou": [
+      "Vous voulez publier ou explorer de nouvelles questions plutôt que fiabiliser un procédé existant.",
+      "Vous n'aimez pas être sollicité en urgence quand un lot dérive."
+    ],
+    "thisWeek": "Choisissez un procédé de votre thèse et écrivez-le comme une procédure d'atelier d'une page : matières, étapes, paramètres critiques, critères d'arrêt, et ce qui déclenche une déviation.",
+    "jobAd": {
+      "title": "Ingénieur(e) bioprocédés (production biotechnologique)",
+      "employer": "Biotech ou site de production biotechnologique",
+      "context": "Une entreprise qui produit un agent biologique à passer à plus grande échelle cherche un ingénieur pour fiabiliser la fermentation et définir la purification en aval.",
+      "missions": [
+        "Participer à la montée en échelle de la production et à son transfert de l'échelle pilote vers l'atelier.",
+        "Développer et optimiser les procédés de fermentation bactérienne.",
+        "Définir les procédés de purification en aval des produits récoltés.",
+        "Analyser les données de production et proposer des améliorations.",
+        "Rédiger et appliquer des procédures opératoires standardisées conformes à la réglementation.",
+        "Résoudre les problèmes de procédé pour assurer une production continue."
+      ],
+      "profile": [
+        "Master en génie chimique ou biologique, biochimie, biotechnologies ou domaine proche ; diplôme d'ingénieur en biotechnologie pour le poste d'expert d'ATV Technologies.",
+        "Expérience avérée de montée en échelle de procédés biotechnologiques ; dix ans environ pour le poste d'expert.",
+        "Bases solides en fermentation bactérienne et en techniques analytiques.",
+        "Connaissance des principes de contrôle qualité et des exigences réglementaires.",
+        "Capacité à résoudre des problèmes et à travailler avec des équipes transversales."
+      ],
+      "conditions": [
+        "CDI à Suresnes, avec télétravail occasionnel (offre Bioprocess Engineer, clôturée).",
+        "Aucun salaire n'est affiché dans les deux offres de biotech lues.",
+        "Le poste d'expert d'ATV Technologies est au forfait jours, avec télétravail fréquent (offre clôturée)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The bioproduction engineer keeps the manufacture of a biological product running and improves it: cultures, fermentation, purification, with production and quality teams. Depending on the company, they spend more or less time on the shop floor or on scaling a process up. The ads read ask for a master's or an engineering degree, not a doctorate, and industrial experience.",
+    "week": [
+      "Follow the parameters of a fermentation or culture under way and decide on an adjustment with the operators.",
+      "Analyse a batch's production data and suggest an improvement in yield or reproducibility.",
+      "Write or update standard operating procedures that comply with regulations.",
+      "Solve a process problem so that production continues, then explain it to quality.",
+      "Take part in scaling a process up and in defining the purification of harvested products.",
+      "Prepare maintenance and the availability of the fermenters with the technical teams."
+    ],
+    "skills": [
+      {
+        "text": "Analysis of experimental data and statistics applied to a process",
+        "phd": true
+      },
+      {
+        "text": "Writing clear reports and procedures",
+        "phd": true
+      },
+      {
+        "text": "Methodical problem solving, from root cause to corrective action",
+        "phd": true
+      },
+      {
+        "text": "Bacterial fermentation or cell culture, and the related analytical techniques",
+        "phd": false
+      },
+      {
+        "text": "Scaling a process from laboratory to pilot to production",
+        "phd": false
+      },
+      {
+        "text": "Quality control basics and regulatory requirements (GMP)",
+        "phd": false
+      },
+      {
+        "text": "Working English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Phagos ad asks for a master's in chemical or biological engineering, biochemistry or biotechnology, and proven experience scaling up biotech processes, preferably microbial fermentation.",
+      "The ATV Technologies ad requires an engineering degree in biotechnology or a related field and about ten years of experience in a comparable post: this is an expert post, not an entry post.",
+      "To enter without that experience, the technician post described by Leem (upstream cultures, downstream purification) lets you learn the shop floor, but no source read documents how long that route takes.",
+      "The production support ad for a sterile site (Michael Page) asks for experience in a sterile environment in the pharmaceutical industry, with no degree stated."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\" (it includes the biotechnology engineer): median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the bioproduction engineer. This family groups managers already in post, all ages together; they are not starting salaries. The Phagos and ATV Technologies ads read show no salary."
+    },
+    "employers": [
+      "Production biotechs, such as Phagos in Suresnes, which develops bacteriophage treatments and is scaling up its fermentation.",
+      "ATV Technologies, a subsidiary of the Avril group in Venette, which according to its ad specialises in scaling up chemistry and biotechnology processes.",
+      "Production sites of international pharmaceutical companies, which hire production support engineers, for example for sterile filling lines."
+    ],
+    "edge": [
+      "Hands-on fermentation or culture experience, even at laboratory scale, with yield figures you can explain.",
+      "Knowing how to write a procedure that an operator can follow without you.",
+      "Being able to talk about scale-up: what changes when you go from a litre to a production bioreactor."
+    ],
+    "pitfalls": [
+      "Speaking as in research: in production, a conclusion without a procedure or traceability has no value.",
+      "Underestimating on-call duty and contact with shift teams, which are part of a shop-floor engineer's job."
+    ],
+    "notForYou": [
+      "You want to publish or explore new questions rather than make an existing process reliable.",
+      "You dislike being called at short notice when a batch drifts."
+    ],
+    "thisWeek": "Pick a process from your thesis and write it as a one-page shop-floor procedure: materials, steps, critical parameters, stop criteria, and what triggers a deviation.",
+    "jobAd": {
+      "title": "Bioprocess engineer (biotech production)",
+      "employer": "Biotech or biotech production site",
+      "context": "A company that produces a biological agent and has to scale it up is looking for an engineer to make fermentation reliable and to define downstream purification.",
+      "missions": [
+        "Take part in scaling production up and in transferring it from pilot scale to the workshop.",
+        "Develop and optimise bacterial fermentation processes.",
+        "Define the purification processes downstream of the harvested products.",
+        "Analyse production data and suggest improvements.",
+        "Write and apply standard operating procedures that comply with regulations.",
+        "Solve process problems to keep production running."
+      ],
+      "profile": [
+        "A master's in chemical or biological engineering, biochemistry, biotechnology or a related field; an engineering degree in biotechnology for the ATV Technologies expert post.",
+        "Proven experience scaling up biotech processes; about ten years for the expert post.",
+        "Solid grounding in bacterial fermentation and analytical techniques.",
+        "Knowledge of quality control principles and regulatory requirements.",
+        "Ability to solve problems and work with cross-functional teams."
+      ],
+      "conditions": [
+        "Permanent contract in Suresnes, with occasional remote work (Bioprocess Engineer ad, closed).",
+        "No salary is shown in the two biotech ads read.",
+        "The ATV Technologies expert post is on a day-based annual package, with frequent remote work (closed ad)."
+      ]
+    }
+  }
+}

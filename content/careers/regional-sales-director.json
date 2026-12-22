@@ -1,0 +1,257 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "regional-sales-director",
+  "slug": "directeur-regional-des-ventes",
+  "updated": "2026-12-22",
+  "titles": [
+    "Directeur régional des ventes",
+    "Directeur régional",
+    "Responsable régional des ventes",
+    "District manager",
+    "Directeur commercial dispositifs médicaux",
+    "Regional sales director"
+  ],
+  "search": "directeur régional des ventes santé",
+  "research": false,
+  "related": [
+    "key-account-manager",
+    "hospital-pharmaceutical-sales-rep",
+    "business-development-manager-life-sciences"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Directeur régional des ventes",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Directeur-regional-des-ventes.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Directeur Commercial Dispositifs Médicaux, Expanscience, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/expanscience/jobs/directeur-commercial-dispositifs-medicaux_courbevoie",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Directeur Régional Dispositif Médical, Laboratoires Coloplast (soins en stomie), Snitem (offre clôturée, mise à jour en avril 2024)",
+      "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/directeur-regional-dispositif-medical-f-h-2/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le directeur régional des ventes définit et met en œuvre la stratégie commerciale sur un territoire, anime l'équipe de commerciaux, négocie les appels d'offres importants et entretient les relations avec les leaders d'opinion. C'est un poste de manager : la fiche du Snitem demande au moins huit ans de vente de dispositifs médicaux, et une offre consultée dix ans dans la santé.",
+    "week": [
+      "Fixer avec chaque commercial ses objectifs de chiffre d'affaires et son plan d'action sur le territoire.",
+      "Suivre les tableaux de bord de la région et décider des actions correctives.",
+      "Accompagner un commercial sur le terrain, en rendez-vous chez un praticien ou dans un établissement.",
+      "Conduire une négociation à enjeu : appel d'offres hospitalier, grand compte, distributeur.",
+      "Animer le lancement d'un produit avec le marketing, et préparer un congrès ou un symposium.",
+      "Coordonner avec les équipes médicales, juridiques et réglementaires pour respecter la réglementation."
+    ],
+    "skills": [
+      {
+        "text": "Capacités d'analyse fortes, lecture de tableaux de bord et de données de marché",
+        "phd": true
+      },
+      {
+        "text": "Pédagogie et sens de la négociation",
+        "phd": true
+      },
+      {
+        "text": "Anglais technique, cité par la fiche du Snitem ; niveau intermédiaire supérieur au minimum dans l'offre d'un fabricant",
+        "phd": true
+      },
+      {
+        "text": "Connaissance fine de l'environnement de santé, de ville et hospitalier, de son territoire",
+        "phd": false
+      },
+      {
+        "text": "Circuits et financements hospitaliers, code des marchés publics, procédures d'appels d'offres",
+        "phd": false
+      },
+      {
+        "text": "Management d'une équipe de vente : fixer les priorités, piloter les objectifs, faire progresser les collaborateurs",
+        "phd": false
+      },
+      {
+        "text": "Contraintes réglementaires du dispositif médical et charte des pratiques professionnelles",
+        "phd": false
+      },
+      {
+        "text": "Maîtrise d'Excel et de PowerPoint ; Salesforce et Power BI appréciés dans une offre",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem demande au moins huit ans d'expérience dans la vente de dispositifs médicaux et cite comme formations un diplôme de gestion ou de commerce, un diplôme scientifique, ou un diplôme d'État de médecin ou de pharmacien ou un PhD avec une spécialisation en vente ou en marketing.",
+      "Le doctorat est donc cité, mais seulement avec une spécialisation commerciale et après plusieurs années de vente : ce n'est pas un poste de sortie de thèse.",
+      "Les offres consultées exigent une expérience significative de la santé ou de l'hôpital avec du management, dont dix ans de vente dans la santé et cinq ans de management de managers pour un poste de directeur commercial.",
+      "La trajectoire décrite par la fiche du Snitem est un poste de directeur régional évoluant vers directeur national des ventes : le chemin passe d'abord par la vente de terrain."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers du management commercial » (dont directeur commercial régional) : médiane de 64 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 42 et 100 k€ ; 74 % ont une part variable, de 10 000 € en médiane (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Les offres consultées ne publient pas de montant ; l'une précise que la rémunération comprend un fixe, une part variable sur objectifs, de l'intéressement et de la participation."
+    },
+    "employers": [
+      "Filiales françaises de groupes internationaux de dispositifs médicaux : l'offre consultée émane des Laboratoires Coloplast, unité de soins en stomie, pour la région Paris nord-est, publiée sur le site du Snitem.",
+      "Entreprises pharmaceutiques ou de santé qui commercialisent des dispositifs médicaux avec une force de vente organisée en directions régionales (offre consultée).",
+      "Dans l'une des offres, les directeurs régionaux rapportent au directeur commercial dispositifs médicaux, qui encadre aussi les délégués commerciaux."
+    ],
+    "edge": [
+      "Des années de vente de dispositifs médicaux et une connaissance du circuit hospitalier, première exigence des offres et de la fiche du Snitem.",
+      "Une expérience de management de commerciaux, voire de managers.",
+      "La maîtrise des appels d'offres et du code des marchés publics, jugée impérative dans l'offre du fabricant.",
+      "Un PhD complété d'une spécialisation en vente ou en marketing, seule forme de doctorat citée par la fiche du Snitem."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat ouvre ce poste : il y faut huit à dix ans de vente dans la santé.",
+      "Sous-estimer la dimension managériale : le poste consiste à faire réussir des commerciaux, plus qu'à vendre soi-même.",
+      "Oublier les déplacements : une offre consultée exige le permis de conduire et un véhicule de fonction pour des déplacements fréquents."
+    ],
+    "notForYou": [
+      "Vous cherchez un premier poste après la thèse : ce métier suppose d'abord une carrière commerciale.",
+      "Vous ne voulez pas manager des équipes ni répondre de résultats commerciaux chaque trimestre."
+    ],
+    "thisWeek": "Lisez la fiche du Snitem sur le directeur régional des ventes et notez les huit années de vente qu'elle exige ; puis repérez dans votre réseau deux personnes qui ont fait ce chemin et demandez-leur quels postes de terrain ils ont occupés avant.",
+    "jobAd": {
+      "title": "Directeur régional des ventes, dispositifs médicaux",
+      "employer": "Fabricant de dispositifs médicaux ou groupe de santé, filiale française d'un groupe",
+      "context": "L'entreprise confie à un manager un territoire et une équipe de commerciaux : il garantit le chiffre d'affaires, la part de marché et l'exécution terrain.",
+      "missions": [
+        "Garantir le chiffre d'affaires et le gain de parts de marché sur la région.",
+        "Piloter le budget et la performance des comptes clients.",
+        "Définir le plan d'action régional et répartir les objectifs commerciaux entre les commerciaux.",
+        "Animer les campagnes de vente et de marketing, dont les lancements de produits.",
+        "Manager l'équipe et la faire monter en compétences.",
+        "Conduire les négociations à enjeu, dont les appels d'offres, et entretenir les relations avec les leaders d'opinion.",
+        "Assurer la veille concurrentielle et la conformité réglementaire."
+      ],
+      "profile": [
+        "Diplôme de commerce de niveau master, ou formation scientifique ou de santé complétée par une solide expérience commerciale ; aucun doctorat cité dans les offres.",
+        "Au moins dix ans de vente dans la santé, dont au moins cinq de management de managers, dans l'offre d'un poste de directeur commercial.",
+        "Négociation des appels d'offres hospitaliers jugée impérative dans l'offre du fabricant.",
+        "Anglais professionnel apprécié, ou niveau intermédiaire supérieur au minimum selon l'offre.",
+        "Permis de conduire et déplacements fréquents."
+      ],
+      "conditions": [
+        "CDI dans les deux offres consultées ; territoire régional avec déplacements fréquents et véhicule de fonction ; télétravail occasionnel dans l'une.",
+        "Salaire non précisé ; rémunération composée d'un fixe, d'une part variable sur objectifs, d'intéressement et de participation selon l'offre du fabricant."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The regional sales director defines and runs the sales strategy for a territory, leads the sales team, negotiates major tenders and keeps up relations with opinion leaders. It is a manager's post: the Snitem sheet asks for at least eight years of selling medical devices, and one ad consulted ten years in healthcare.",
+    "week": [
+      "Set with each sales rep their revenue targets and territory action plan.",
+      "Follow the region's dashboards and decide corrective actions.",
+      "Accompany a rep in the field, in a meeting with a practitioner or at an institution.",
+      "Run a high-stakes negotiation: hospital tender, key account, distributor.",
+      "Lead a product launch with marketing, and prepare a congress or symposium.",
+      "Coordinate with medical, legal and regulatory teams to comply with regulation."
+    ],
+    "skills": [
+      {
+        "text": "Strong analytical skills, reading dashboards and market data",
+        "phd": true
+      },
+      {
+        "text": "Teaching and negotiating skills",
+        "phd": true
+      },
+      {
+        "text": "Technical English, cited by the Snitem sheet; upper-intermediate level at minimum in one manufacturer's ad",
+        "phd": true
+      },
+      {
+        "text": "Detailed knowledge of the healthcare environment, community and hospital, in their territory",
+        "phd": false
+      },
+      {
+        "text": "Hospital circuits and funding, public procurement code, tender procedures",
+        "phd": false
+      },
+      {
+        "text": "Managing a sales team: setting priorities, steering targets, developing staff",
+        "phd": false
+      },
+      {
+        "text": "Regulatory constraints of medical devices and the code of professional practice",
+        "phd": false
+      },
+      {
+        "text": "Command of Excel and PowerPoint; Salesforce and Power BI appreciated in one ad",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem sheet asks for at least eight years of experience selling medical devices and lists as qualifications a management or business degree, a science degree, or a state diploma as physician or pharmacist or a PhD with a specialisation in sales or marketing.",
+      "The doctorate is therefore cited, but only with a commercial specialisation and after several years of selling: this is not a post straight out of the thesis.",
+      "The ads consulted require significant healthcare or hospital experience with management, including ten years of healthcare sales and five of managing managers for a sales director post.",
+      "The path the Snitem sheet describes is a regional director post leading to national sales director: the route goes first through field sales."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"commercial management jobs\" (including regional sales director): median of €64k gross per year (fixed plus variable) for private-sector managers; 80% earn between €42k and €100k; 74% have a variable part, median €10,000 (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. The ads consulted publish no amount; one states that pay includes a fixed part, a variable part on targets, profit-sharing and incentive schemes."
+    },
+    "employers": [
+      "French subsidiaries of international medical device groups: the ad consulted comes from Laboratoires Coloplast, stoma care unit, for the north-east Paris region, published on the Snitem site.",
+      "Pharmaceutical or healthcare companies marketing medical devices with a sales force organised in regional directorates (ad consulted).",
+      "In one of the ads, the regional directors report to the medical device sales director, who also oversees the sales reps."
+    ],
+    "edge": [
+      "Years of selling medical devices and knowledge of the hospital circuit, the first requirement of the ads and the Snitem sheet.",
+      "Experience managing sales reps, even managers.",
+      "Command of tenders and the public procurement code, deemed essential in the manufacturer's ad.",
+      "A PhD completed with a specialisation in sales or marketing, the only form of doctorate cited by the Snitem sheet."
+    ],
+    "pitfalls": [
+      "Believing the doctorate opens this post: it takes eight to ten years of healthcare sales.",
+      "Underestimating the managerial side: the job is making sales reps succeed more than selling yourself.",
+      "Forgetting the travel: one ad consulted requires a driving licence and a company car for frequent travel."
+    ],
+    "notForYou": [
+      "You are looking for a first post after the thesis: this job first requires a sales career.",
+      "You do not want to manage teams or answer for sales results every quarter."
+    ],
+    "thisWeek": "Read the Snitem sheet on the regional sales director and note the eight years of selling it requires; then find two people in your network who took this path and ask what field posts they held before.",
+    "jobAd": {
+      "title": "Regional sales director, medical devices",
+      "employer": "Medical device manufacturer or healthcare group, French subsidiary of a group",
+      "context": "The company entrusts a manager with a territory and a team of sales reps: they guarantee revenue, market share and field execution.",
+      "missions": [
+        "Guarantee revenue and market share gains in the region.",
+        "Manage the budget and the performance of customer accounts.",
+        "Define the regional action plan and split sales targets among the reps.",
+        "Lead sales and marketing campaigns, including product launches.",
+        "Manage the team and develop its skills.",
+        "Run high-stakes negotiations, including tenders, and keep up relations with opinion leaders.",
+        "Ensure competitive watch and regulatory compliance."
+      ],
+      "profile": [
+        "Master's-level business degree, or scientific or healthcare training completed by solid sales experience; no doctorate cited in the ads.",
+        "At least ten years of healthcare sales, of which at least five managing managers, in the sales director ad.",
+        "Negotiating hospital tenders deemed essential in the manufacturer's ad.",
+        "Professional English appreciated, or upper-intermediate level at minimum depending on the ad.",
+        "Driving licence and frequent travel."
+      ],
+      "conditions": [
+        "Permanent contract in the two ads consulted; regional territory with frequent travel and a company car; occasional remote work in one.",
+        "Salary not stated; pay made of a fixed part, a variable part on targets, incentive and profit-sharing schemes in the manufacturer's ad."
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cosmetic-formulator",
+  "slug": "formulateur-cosmetique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Formulateur cosmétique",
+    "Formulatrice R&D cosmétique",
+    "Ingénieur formulation cosmétique",
+    "Responsable développement formulation soin",
+    "Cosmetic formulation scientist"
+  ],
+  "search": "formulateur cosmétique",
+  "research": false,
+  "related": [
+    "formulation-engineer",
+    "sensory-analyst",
+    "cosmetic-safety-assessor"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Formulateur / Technicien Laboratoire R&D, Biologique Recherche (Suresnes), Welcome to the Jungle (remplacement en CDI, non clôturée à la consultation)",
+      "url": "https://www.welcometothejungle.com/fr/companies/biologique-recherche-fr/jobs/technicien-laboratoire-r-d-h-f_suresnes_BR_7WyAK9d",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre CDI Responsable Développement Formulation Soin, Hermès Parfum & Beauté (Le Vaudreuil), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/hermes/jobs/cdi-responsable-developpement-formulation-soin-h-f-hermes-parfum-beaute_le-vaudreuil_HERMS_lXYZGdZ",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre CDD Responsable Laboratoire de Formulation, Groupe Rocher (Issy-les-Moulineaux), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/groupe-rocher/jobs/cdd-responsable-laboratoire-de-formulation-h-f-x-groupe-rocher_issy-les-moulineaux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre CDD Bac +2/3 Technicien de Formulation, L'Oréal Recherche & Innovation (Chevilly-Larue), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/l-oreal/jobs/fr-r-i-cdd-bac-2-3-technicien-de-formulation-l-oreal-recherche-innovation-h-f_chevilly-larue",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le formulateur cosmétique invente la recette d'un produit de soin, de maquillage ou de parfumerie dérivée : il choisit les matières premières, règle la texture et la stabilité, puis passe de l'essai de paillasse à la fabrication. C'est un métier où la physico-chimie des émulsions compte autant que la chimie, et où l'ancienneté pèse lourd : les offres lues demandent soit un niveau technicien, soit plusieurs années de formulation en cosmétique.",
+    "week": [
+      "Réaliser des essais de formulation (soin visage, corps, cheveux, solaire) en respectant les bonnes pratiques de fabrication.",
+      "Ajuster la texture, la sensorialité et l'efficacité d'une formule selon le brief du marketing, dans les limites de coût et de délai.",
+      "Lancer et suivre les études de stabilité préliminaires et accélérées, et consigner les résultats.",
+      "Chercher et qualifier avec les achats et le réglementaire une matière première de substitution.",
+      "Rendre compte de l'avancement du projet et signaler les risques techniques avant le passage au pilote puis à l'industrie."
+    ],
+    "skills": [
+      {
+        "text": "Physico-chimie appliquée : émulsions, tensioactifs, rhéologie, colloïdes",
+        "phd": true
+      },
+      {
+        "text": "Conception d'expériences et lecture critique des résultats",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports d'étude et traçabilité des essais",
+        "phd": true
+      },
+      {
+        "text": "Maîtrise des galéniques cosmétiques : émulsions, gels, laits, lotions, huiles, sérums, sprays",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des matières premières fonctionnelles et des actifs cosmétiques",
+        "phd": false
+      },
+      {
+        "text": "Réglementation cosmétique et bonnes pratiques de fabrication",
+        "phd": false
+      },
+      {
+        "text": "Évaluation sensorielle d'un produit fini",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Aucune des offres lues ne vise explicitement un docteur : les postes d'entrée sont des postes de technicien de formulation (niveau bac plus deux ou trois en chimie ou en formulation, un à deux ans d'expérience en cosmétique chez Biologique Recherche), souvent en CDD chez L'Oréal Recherche & Innovation.",
+      "Les postes d'ingénieur et de responsable de formulation demandent un niveau master en formulation, chimie ou biotechnologie et plusieurs années de pratique : environ huit ans pour diriger un laboratoire de formulation chez Groupe Rocher, environ dix pour un responsable de développement soin chez Hermès.",
+      "Pour un docteur en chimie, physico-chimie ou matière molle, la voie réaliste est donc un premier poste de formulateur ou de chargé d'études, où la thèse sert de preuve de méthode et non de substitut à l'expérience du produit fini."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique », dont l'ingénieur formulation : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre au formulateur cosmétique, et aucune des offres lues n'affiche de salaire. Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche."
+    },
+    "employers": [
+      "Maisons de luxe avec un site de développement et de production, comme Hermès Parfum & Beauté au Vaudreuil.",
+      "Grands groupes de cosmétiques avec une direction de la formulation : Groupe Rocher à Issy-les-Moulineaux, L'Oréal Recherche & Innovation à Chevilly-Larue et Saint-Ouen.",
+      "Marques de soin disposant d'un laboratoire de formulation, comme Biologique Recherche à Suresnes."
+    ],
+    "edge": [
+      "Savoir présenter une formule comme un compromis : texture, stabilité, coût et contraintes réglementaires.",
+      "Avoir déjà formulé, même hors cosmétique : émulsions, gels ou dispersions montrent que vous maîtrisez la physico-chimie des formes galéniques.",
+      "Une première expérience de stabilité et d'évaluation sensorielle d'un produit fini."
+    ],
+    "pitfalls": [
+      "Candidater à un poste de responsable de formulation sans l'expérience de plusieurs années que les offres exigent.",
+      "Présenter la thèse comme un niveau de formulateur confirmé : sans produit lancé, les recruteurs vous placeront au niveau junior.",
+      "Oublier que le métier est encadré par les achats, le réglementaire et le marketing : une formule performante mais non conforme ne sort pas."
+    ],
+    "notForYou": [
+      "Vous voulez rester sur une question de recherche fondamentale sans livrer de produit.",
+      "Vous n'aimez pas travailler avec des briefs de marketing, des délais de lancement et des arbitrages de coût."
+    ],
+    "thisWeek": "Ouvrez l'offre de formulateur de Biologique Recherche et celle de responsable de formulation de Hermès. Notez, dans chacune, les galéniques et les analyses citées, puis cherchez dans votre thèse une expérience de formulation, de stabilité ou de rhéologie qui répond à une ligne.",
+    "jobAd": {
+      "title": "Formulateur(trice) cosmétique",
+      "employer": "Marque de cosmétiques",
+      "context": "Une marque de soin renforce son laboratoire de formulation. Les offres lues se répartissent en deux niveaux : un poste de formulateur ou de technicien de laboratoire R&D, et un poste de responsable de développement de formulation qui encadre des formulateurs.",
+      "missions": [
+        "Réaliser des essais de formulation pour les gammes soin, corps, cheveux et solaire, dans le respect des bonnes pratiques de fabrication.",
+        "Concevoir et affiner des formules innovantes (textures, actifs) à partir de briefs, dans des contraintes de procédé, de budget et de délai.",
+        "Qualifier des matières premières de substitution avec les services achats et réglementaire.",
+        "Réaliser des analyses physico-chimiques et sensorielles et des études de stabilité préliminaires, et consigner les résultats.",
+        "Piloter la phase de blocage de la formule, valider sa libération et transmettre les données clés à l'industrialisation (poste de responsable).",
+        "Entretenir le laboratoire, envoyer des échantillons à des laboratoires d'essais et former les nouveaux arrivants."
+      ],
+      "profile": [
+        "Formulateur ou technicien : bac plus deux ou trois en chimie ou en formulation, de préférence en produits liquides et pâteux, avec un à deux ans de formulation en cosmétique.",
+        "Responsable de formulation : niveau master en formulation cosmétique, chimie ou biotechnologie, avec environ huit à dix ans de formulation réussie, dont une expertise en soin du visage.",
+        "Maîtrise des galéniques (émulsions, gels, laits, lotions, huiles, sérums, sprays) et de la physico-chimie appliquée.",
+        "Connaissance de la réglementation cosmétique et des matières premières fonctionnelles et actifs.",
+        "Rigueur, organisation, polyvalence et anglais professionnel (niveau intermédiaire pour le poste de formulateur)."
+      ],
+      "conditions": [
+        "CDI à temps plein, en région parisienne pour la marque de soin (remplacement d'une absence) et en Normandie pour la maison de luxe ; démarrage dès que possible.",
+        "Pas de télétravail annoncé pour le poste de formulateur ; déplacements en France et à l'étranger pour le poste de responsable.",
+        "Aucun salaire affiché dans les offres lues."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The cosmetic formulator invents the recipe of a skincare, make-up or fragrance-derivative product: choosing raw materials, setting texture and stability, then moving from the bench trial to manufacturing. It is a job where the physical chemistry of emulsions matters as much as chemistry, and where seniority weighs heavily: the ads read ask either for a technician level or for several years of cosmetic formulation.",
+    "week": [
+      "Run formulation trials (face care, body, hair, sun care) in line with good manufacturing practice.",
+      "Adjust the texture, sensory feel and efficacy of a formula to the marketing brief, within cost and time limits.",
+      "Start and follow preliminary and accelerated stability studies and record the results.",
+      "Look for and qualify a substitute raw material with purchasing and regulatory.",
+      "Report project progress and flag technical risks before moving to pilot and then industrial scale."
+    ],
+    "skills": [
+      {
+        "text": "Applied physical chemistry: emulsions, surfactants, rheology, colloids",
+        "phd": true
+      },
+      {
+        "text": "Experimental design and critical reading of results",
+        "phd": true
+      },
+      {
+        "text": "Writing study reports and keeping trials traceable",
+        "phd": true
+      },
+      {
+        "text": "Mastery of cosmetic dosage forms: emulsions, gels, milks, lotions, oils, serums, sprays",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of functional raw materials and cosmetic actives",
+        "phd": false
+      },
+      {
+        "text": "Cosmetic regulation and good manufacturing practice",
+        "phd": false
+      },
+      {
+        "text": "Sensory evaluation of a finished product",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "None of the ads read explicitly targets a PhD: entry posts are formulation technician posts (two- or three-year post-baccalaureate level in chemistry or formulation, one to two years of cosmetic experience at Biologique Recherche), often on fixed-term contracts at L'Oréal Recherche & Innovation.",
+      "Engineer and formulation manager posts ask for a master's level in formulation, chemistry or biotechnology and several years of practice: about eight years to run a formulation laboratory at Groupe Rocher, about ten for a skincare development manager at Hermès.",
+      "For a doctor in chemistry, physical chemistry or soft matter, the realistic route is therefore a first post as formulator or study officer, where the thesis proves method rather than replacing experience of the finished product."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\", which includes the formulation engineer: median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the cosmetic formulator, and none of the ads read shows a salary. This family groups managers already in post, all ages together; they are not starting salaries."
+    },
+    "employers": [
+      "Luxury houses with a development and production site, such as Hermès Parfum & Beauté in Le Vaudreuil.",
+      "Large cosmetics groups with a formulation department: Groupe Rocher in Issy-les-Moulineaux, L'Oréal Recherche & Innovation in Chevilly-Larue and Saint-Ouen.",
+      "Skincare brands with a formulation laboratory, such as Biologique Recherche in Suresnes."
+    ],
+    "edge": [
+      "Knowing how to present a formula as a compromise: texture, stability, cost and regulatory constraints.",
+      "Having already formulated, even outside cosmetics: emulsions, gels or dispersions show that you master the physical chemistry of dosage forms.",
+      "A first experience of stability and sensory evaluation of a finished product."
+    ],
+    "pitfalls": [
+      "Applying to a formulation manager post without the several years of experience the ads demand.",
+      "Presenting the thesis as the level of a confirmed formulator: without a launched product, recruiters will place you at junior level.",
+      "Forgetting that the job is framed by purchasing, regulatory and marketing: a high-performing but non-compliant formula does not ship."
+    ],
+    "notForYou": [
+      "You want to stay on a fundamental research question without delivering a product.",
+      "You dislike working with marketing briefs, launch deadlines and cost trade-offs."
+    ],
+    "thisWeek": "Open the Biologique Recherche formulator ad and the Hermès formulation manager ad. In each, note the dosage forms and analyses cited, then look in your thesis for an experience of formulation, stability or rheology that answers one line.",
+    "jobAd": {
+      "title": "Cosmetic formulator",
+      "employer": "Cosmetics brand",
+      "context": "A skincare brand reinforces its formulation laboratory. The ads read fall into two levels: a formulator or R&D laboratory technician post, and a formulation development manager post that supervises formulators.",
+      "missions": [
+        "Run formulation trials for the skincare, body, hair and sun care ranges, in line with good manufacturing practice.",
+        "Design and refine innovative formulas (textures, actives) from briefs, within process, budget and time constraints.",
+        "Qualify substitute raw materials with the purchasing and regulatory departments.",
+        "Run physico-chemical and sensory analyses and preliminary stability studies, and record the results.",
+        "Lead the formula freeze phase, approve its release and hand key data to industrialisation (manager post).",
+        "Maintain the laboratory, ship samples to testing laboratories and train newcomers."
+      ],
+      "profile": [
+        "Formulator or technician: two or three years of post-baccalaureate study in chemistry or formulation, preferably in liquid and paste products, with one to two years of cosmetic formulation.",
+        "Formulation manager: master's level in cosmetic formulation, chemistry or biotechnology, with about eight to ten years of successful formulation, including facial skincare expertise.",
+        "Mastery of dosage forms (emulsions, gels, milks, lotions, oils, serums, sprays) and applied physical chemistry.",
+        "Knowledge of cosmetic regulation and of functional raw materials and actives.",
+        "Rigour, organisation, versatility and professional English (intermediate for the formulator post)."
+      ],
+      "conditions": [
+        "Full-time permanent contract, in the Paris area for the skincare brand (replacing an absence) and in Normandy for the luxury house; start as soon as possible.",
+        "No remote work advertised for the formulator post; travel in France and abroad for the manager post.",
+        "No salary shown in the ads read."
+      ]
+    }
+  }
+}

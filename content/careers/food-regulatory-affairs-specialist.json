@@ -1,0 +1,233 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "food-regulatory-affairs-specialist",
+  "slug": "charge-reglementation-alimentaire",
+  "updated": "2026-12-22",
+  "titles": [
+    "Chargé des affaires réglementaires alimentaires",
+    "Expert affaires réglementaires sécurité alimentaire",
+    "Chargé de réglementation nutrition et étiquetage",
+    "Responsable conformité réglementaire agroalimentaire",
+    "Food regulatory affairs specialist"
+  ],
+  "search": "affaires réglementaires agroalimentaire",
+  "research": false,
+  "related": [
+    "regulatory-affairs-specialist",
+    "food-quality-safety-specialist",
+    "regulatory-toxicologist"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé(e) des affaires réglementaires, PepsiCo (Colombes), Wizbii (offre proche de l'expiration, date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/pepsico/job/charge-e-des-affaires-reglementaires-cdi-h-f",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé.e d’affaires réglementaires compléments alimentaires, Statera (Île-de-France), site Statera (disponibilité annoncée en mai 2025, page toujours en ligne)",
+      "url": "https://statera-corp.com/charge-e-daffaires-reglementaires-complements-alimentaires-h-f/",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le chargé des affaires réglementaires alimentaires vérifie que chaque produit, chaque recette et chaque étiquette respecte la réglementation avant la mise en marché : composition, allégations, additifs, étiquetage, nutrition. Il fait le lien entre la R&D, le marketing, la qualité et les autorités. Les offres lues demandent un master ou un diplôme d'ingénieur et de un à huit ans d'expérience selon le niveau.",
+    "week": [
+      "Vérifier la conformité d'une recette ou d'un nouveau produit à la réglementation européenne et française : ingrédients, additifs, contaminants, allégations.",
+      "Relire un projet d'étiquette ou de communication avant le lancement et valider les mentions obligatoires.",
+      "Répondre à une question réglementaire de la R&D, du marketing ou d'une filiale à l'étranger.",
+      "Suivre les évolutions des textes et des positions des autorités, et alerter les équipes concernées.",
+      "Tenir à jour les dossiers produits et les spécifications dans l'outil de gestion de l'entreprise."
+    ],
+    "skills": [
+      {
+        "text": "Lecture et interprétation de textes juridiques et scientifiques",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de notes d'analyse claires pour des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Réglementation alimentaire européenne : composition, additifs, contaminants, allégations nutritionnelles et de santé",
+        "phd": false
+      },
+      {
+        "text": "Étiquetage des denrées alimentaires",
+        "phd": false
+      },
+      {
+        "text": "Sécurité alimentaire et nutrition",
+        "phd": false
+      },
+      {
+        "text": "Outils de gestion de données produits (par exemple SAP) et outils bureautiques",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Poste débutant ou intermédiaire : PepsiCo demande un diplôme d'ingénieur en agroalimentaire ou un master spécialisé en réglementation, avec une à trois années d'expérience en agroalimentaire, dans une fonction réglementaire ou en qualité, et une bonne connaissance des produits et des règles d'étiquetage.",
+      "Poste d'expert sur les compléments alimentaires : l'offre de Statera, en Île-de-France, demande un master ou un doctorat propre aux industries de santé et huit ans d'expérience en affaires réglementaires, avec une expertise confirmée en compléments alimentaires.",
+      "Aucune offre lue ne cible un docteur ; la voie est un master ou une formation spécialisée en droit et réglementation alimentaire, ou un stage chez un industriel, qui permet de montrer la maîtrise des textes."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers des brevets et des affaires réglementaires », dont le chargé des affaires réglementaires : médiane de 52 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 38 et 75 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste, de tous secteurs (pharmacie, dispositifs médicaux, agroalimentaire, propriété industrielle), tous âges confondus : c'est la famille la plus proche, pas un chiffre propre à l'alimentaire. Les offres lues n'affichent pas de salaire."
+    },
+    "employers": [
+      "Groupes de l'agroalimentaire et des boissons avec une direction réglementaire, comme PepsiCo à Colombes.",
+      "Société qui publie des postes réglementaires sur les compléments alimentaires, comme Statera en Île-de-France."
+    ],
+    "edge": [
+      "Avoir déjà lu et analysé des textes réglementaires ou des avis d'autorités sanitaires dans votre domaine.",
+      "Une première expérience en qualité ou en réglementation, même en stage, en agroalimentaire.",
+      "Savoir expliquer en deux phrases une règle à un chef de produit qui veut lancer une allégation."
+    ],
+    "pitfalls": [
+      "Confondre conformité réglementaire et recherche : l'essentiel du travail est de lire, d'appliquer et de dire non, pas de produire des données.",
+      "Viser un poste d'expert qui demande huit ans de métier alors que le premier poste est un poste débutant ou intermédiaire.",
+      "Négliger l'étiquetage : c'est le sujet quotidien des équipes marketing."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas dire non à un projet qui avance bien parce qu'un texte l'interdit.",
+      "Vous voulez produire de la donnée scientifique plutôt que l'interpréter pour un cadre juridique."
+    ],
+    "thisWeek": "Lisez l'offre de PepsiCo et notez les types de textes cités. Ouvrez ensuite le texte européen sur l'information des consommateurs sur les denrées alimentaires et repérez les mentions obligatoires d'une étiquette.",
+    "jobAd": {
+      "title": "Chargé(e) des affaires réglementaires alimentaires",
+      "employer": "Groupe de l'agroalimentaire",
+      "context": "Le chargé ou l'expert rejoint une direction réglementaire ou qualité et rend compte à son responsable. Il traite les sujets de composition, de nutrition et de sécurité alimentaire pour des produits vendus en France et à l'étranger.",
+      "missions": [
+        "Vérifier la conformité des produits et des recettes à la réglementation applicable : composition, additifs, contaminants, nutrition.",
+        "Valider les étiquettes et les projets de communication avant mise en marché.",
+        "Conseiller la R&D, le marketing et les filiales sur les exigences réglementaires et les allégations.",
+        "Assurer la veille réglementaire et alerter les équipes sur les évolutions des textes.",
+        "Mettre à jour les données et les dossiers produits dans l'outil de gestion de l'entreprise.",
+        "Pour un poste d'expert : participer à la stratégie réglementaire, rédiger les dossiers d'enregistrement et les notifications aux autorités, et encadrer une équipe (offre Statera)."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en agroalimentaire ou master spécialisé en réglementation (PepsiCo) ; master ou doctorat propre aux industries de santé (Statera).",
+        "Une à trois années d'expérience en agroalimentaire dans une fonction réglementaire ou en qualité (PepsiCo) ; huit ans en affaires réglementaires, dont une expertise confirmée en compléments alimentaires (Statera).",
+        "Bonne connaissance des produits alimentaires et de l'étiquetage.",
+        "Maîtrise d'un outil de gestion des données produits (par exemple SAP) et des outils bureautiques.",
+        "Anglais courant, rigueur, esprit de synthèse et sens de la communication."
+      ],
+      "conditions": [
+        "CDI à Colombes (offre PepsiCo) ; poste hybride en Île-de-France chez Statera, sans type de contrat précisé.",
+        "Aucun salaire affiché dans les offres lues ; la date de publication de l'offre PepsiCo n'est pas affichée."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The food regulatory affairs specialist checks that every product, recipe and label complies with regulation before it goes to market: composition, claims, additives, labelling, nutrition. They link R&D, marketing, quality and the authorities. The ads read ask for a master's or engineering degree and one to eight years of experience depending on level.",
+    "week": [
+      "Check a recipe or new product against European and French regulation: ingredients, additives, contaminants, claims.",
+      "Review a draft label or communication before launch and validate the mandatory mentions.",
+      "Answer a regulatory question from R&D, marketing or a foreign subsidiary.",
+      "Follow changes in texts and in authorities' positions, and alert the teams concerned.",
+      "Keep product files and specifications up to date in the company's management tool."
+    ],
+    "skills": [
+      {
+        "text": "Reading and interpreting legal and scientific texts",
+        "phd": true
+      },
+      {
+        "text": "Writing clear analysis notes for non-specialists",
+        "phd": true
+      },
+      {
+        "text": "European food regulation: composition, additives, contaminants, nutrition and health claims",
+        "phd": false
+      },
+      {
+        "text": "Food labelling",
+        "phd": false
+      },
+      {
+        "text": "Food safety and nutrition",
+        "phd": false
+      },
+      {
+        "text": "Product data management tools (for example SAP) and office tools",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Beginner or intermediate post: PepsiCo asks for a food engineering degree or a specialised master's in regulation, with one to three years of experience in food, in a regulatory or quality function, and good knowledge of products and labelling rules.",
+      "Expert post on food supplements: the Statera ad, in the Île-de-France region, asks for a master's or a doctorate specific to health industries and eight years of experience in regulatory affairs, with confirmed expertise in food supplements.",
+      "No ad read targets a PhD; the route is a master's or specialised training in food law and regulation, or an internship at a manufacturer, which lets you show your command of the texts."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"patents and regulatory affairs jobs\", which includes the regulatory affairs officer: median €52k gross per year among private-sector managers; 80% earn between €38k and €75k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post, across sectors (pharma, medical devices, food, industrial property), all ages together: it is the closest family, not a figure specific to food. The ads read show no salary."
+    },
+    "employers": [
+      "Food and beverage groups with a regulatory department, such as PepsiCo in Colombes.",
+      "Company that publishes regulatory posts on food supplements, such as Statera in the Île-de-France region."
+    ],
+    "edge": [
+      "Having already read and analysed regulatory texts or health authority opinions in your field.",
+      "A first experience in quality or regulation, even as an intern, in food.",
+      "Being able to explain a rule in two sentences to a product manager who wants to launch a claim."
+    ],
+    "pitfalls": [
+      "Confusing regulatory compliance with research: most of the work is reading, applying and saying no, not producing data.",
+      "Aiming at an expert post that asks for eight years in the trade when the first post is a beginner or intermediate one.",
+      "Neglecting labelling: it is the daily subject of marketing teams."
+    ],
+    "notForYou": [
+      "You dislike telling a project that is going well no because a text forbids it.",
+      "You want to produce scientific data rather than interpret it for a legal framework."
+    ],
+    "thisWeek": "Read the PepsiCo ad and note the types of texts cited. Then open the European text on food information to consumers and find the mandatory mentions of a label.",
+    "jobAd": {
+      "title": "Food regulatory affairs officer",
+      "employer": "Food group",
+      "context": "The officer or expert joins the regulatory or quality department and reports to its head. They handle composition, nutrition and food safety topics for products sold in France and abroad.",
+      "missions": [
+        "Check products and recipes against the applicable regulation: composition, additives, contaminants, nutrition.",
+        "Validate labels and communication drafts before market launch.",
+        "Advise R&D, marketing and subsidiaries on regulatory requirements and claims.",
+        "Run the regulatory watch and alert teams to changes in the texts.",
+        "Update data and product files in the company's management tool.",
+        "For an expert post: contribute to the regulatory strategy, write registration files and notifications to the authorities, and manage a team (Statera ad)."
+      ],
+      "profile": [
+        "A food engineering degree or specialised master's in regulation (PepsiCo); a master's or doctorate specific to health industries (Statera).",
+        "One to three years of experience in food in a regulatory or quality function (PepsiCo); eight years in regulatory affairs, including confirmed expertise in food supplements (Statera).",
+        "Good knowledge of food products and labelling.",
+        "Command of a product data management tool (for example SAP) and office tools.",
+        "Fluent English, rigour, synthesis skills and communication sense."
+      ],
+      "conditions": [
+        "Permanent contract in Colombes (PepsiCo ad); hybrid post in the Île-de-France region at Statera, with no contract type stated.",
+        "No salary shown in the ads read; the PepsiCo ad's publication date is not shown."
+      ]
+    }
+  }
+}

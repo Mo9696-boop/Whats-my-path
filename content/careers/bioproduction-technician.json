@@ -1,0 +1,230 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "bioproduction-technician",
+  "slug": "technicien-bioproduction",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien de bioproduction",
+    "Technicien USP",
+    "Technicien de production culture cellulaire et purification",
+    "Conducteur d'équipement de bioproduction",
+    "Bioproduction technician"
+  ],
+  "search": "technicien bioproduction",
+  "research": false,
+  "related": [
+    "bioproduction-engineer",
+    "aseptic-fill-finish-lead",
+    "manufacturing-packaging-shift-lead"
+  ],
+  "sources": [
+    {
+      "name": "Leem, référentiel métier Technicien(ne) de bioproduction",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Technicien%28ne%29%20de%20bioproduction.pdf"
+    },
+    {
+      "name": "CIDJ, fiche métier Technicien / technicienne de bioproduction",
+      "year": 2026,
+      "url": "https://www.cidj.com/s-orienter/metiers/technicien-technicienne-de-bioproduction"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien USP (F/H), Merck, Martillac, Connexion-Emploi (offre archivée le 18/09/2025)",
+      "url": "https://www.connexion-emploi.com/fr/o/technicien-usp-f-h-martillac",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Tech. de Production, LFB, Lille, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/lfb/jobs/tech-de-production_lille_LFB_L2XRKNM",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de bioproduction conduit une ou plusieurs étapes de fabrication d'un médicament issu des biotechnologies, de la culture cellulaire à la purification, en salle propre et selon les bonnes pratiques de fabrication. C'est un poste d'exécution rigoureux, souvent en horaires alternés. Il demande un niveau bac à licence professionnelle : aucune des deux offres lues ne mentionne le doctorat.",
+    "week": [
+      "Préparer les milieux de culture et les tampons, puis vérifier la conformité des matières et des consommables avant le lancement d'un lot.",
+      "Conduire l'expansion cellulaire en flacon, puis en poche à agitation et en bioréacteur, en surveillant température, pH, oxygène dissous et agitation.",
+      "Clarifier la récolte, puis mener les opérations de purification par chromatographie et filtration.",
+      "Renseigner le dossier de lot et les documents de nettoyage, et signaler toute dérive ou déviation.",
+      "Nettoyer et désinfecter les équipements, faire la maintenance de premier niveau, les vides de ligne et les changements de lot.",
+      "Passer les consignes à l'équipe suivante : le travail se fait en équipes alternées, avec parfois une astreinte le week-end."
+    ],
+    "skills": [
+      {
+        "text": "Culture cellulaire et technique aseptique sous poste de sécurité",
+        "phd": true
+      },
+      {
+        "text": "Biologie moléculaire et microbiologie, citées par le Leem comme connaissances de base",
+        "phd": true
+      },
+      {
+        "text": "Repérer une dérive, la signaler et proposer un réajustement",
+        "phd": true
+      },
+      {
+        "text": "Bonnes pratiques de fabrication (BPF), documents de lot et traçabilité",
+        "phd": false
+      },
+      {
+        "text": "Conduite de bioréacteurs et suivi des paramètres critiques",
+        "phd": false
+      },
+      {
+        "text": "Chromatographie et filtration à l'échelle de production",
+        "phd": false
+      },
+      {
+        "text": "Travail en zone à atmosphère contrôlée et règles de biosécurité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem décrit un métier accessible en priorité aux personnes qui ont déjà conduit un procédé de fabrication. Les parcours cités vont du bac professionnel à la licence professionnelle (biologie, biotechnologies), avec un CQP de conduite de procédé en biotechnologies.",
+      "L'offre Merck demande au minimum un bac plus deux ou trois en biotechnologie, microbiologie ou chimie, et un à trois ans de pratique de la culture cellulaire. L'offre LFB demande un niveau bac à bac plus deux et une première expérience dans l'industrie pharmaceutique.",
+      "Pour un docteur, ce poste est surtout un moyen de connaître la production de l'intérieur avant de viser un poste d'ingénieur. Le CIDJ cite comme évolutions le contrôle qualité et la recherche et développement."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste. La fiche du CIDJ dit seulement qu'il varie selon la qualification, le secteur et l'entreprise, et les deux offres lues n'affichent aucun salaire. Les études de l'Apec ne concernent que les cadres."
+    },
+    "employers": [
+      "Fabricants de médicaments dérivés du plasma, comme LFB, dont l'offre de technicien de production à Lille a été lue.",
+      "Sites de production de Merck : l'offre de technicien USP (upstream process) à Martillac portait sur la culture cellulaire en bioréacteur.",
+      "Selon le CIDJ, laboratoires certifiés et sites de production d'entreprises pharmaceutiques ou biotechnologiques."
+    ],
+    "edge": [
+      "Avoir déjà cultivé des cellules en conditions aseptiques et pouvoir le prouver, par exemple avec des cultures en bioréacteur de paillasse.",
+      "Montrer que vous respectez une procédure à la lettre : le recruteur cherche la rigueur avant la créativité.",
+      "Accepter d'emblée le travail posté et le week-end, que les deux offres lues mentionnent."
+    ],
+    "pitfalls": [
+      "Se présenter avec un profil de chercheur : un recruteur de production craint qu'un docteur s'ennuie et parte, il faut expliquer pourquoi vous voulez ce poste.",
+      "Ignorer le vocabulaire de l'atelier, par exemple dossier de lot, déviation, vide de ligne, qui revient dans les annonces."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir ou optimiser un procédé plutôt que l'exécuter selon une procédure écrite.",
+      "Vous refusez le travail en équipes alternées ou le week-end."
+    ],
+    "thisWeek": "Lisez la fiche du Leem sur le technicien de bioproduction et soulignez trois opérations de la liste que vous avez déjà faites à la paillasse, puis écrivez pour chacune la phrase que vous diriez en entretien.",
+    "jobAd": {
+      "title": "Technicien(ne) de production en bioproduction (culture cellulaire, upstream)",
+      "employer": "Site de production biopharmaceutique",
+      "context": "Un site qui fabrique des médicaments biologiques recrute un technicien pour conduire les étapes de culture cellulaire d'un procédé de production, en équipes alternées et en zone classée.",
+      "missions": [
+        "Préparer les activités de culture : qualifier les équipements et vérifier les consommables.",
+        "Conduire les cultures en augmentant l'échelle, du flacon à la poche à agitation puis au bioréacteur.",
+        "Clarifier la récolte en fin de culture et constituer des banques de cellules.",
+        "Assurer la traçabilité du lot, ouvrir une déviation en cas d'écart et tenir la zone propre.",
+        "Nettoyer les équipements, passer les commandes et suivre les consommations dans le logiciel de gestion du site.",
+        "Surveiller les paramètres critiques du procédé, relire les dossiers de lot et alerter en cas de problème sur un automate."
+      ],
+      "profile": [
+        "Bac plus deux ou trois en biotechnologie, microbiologie ou chimie, ou formation proche (Merck) ; bac à bac plus deux scientifique, qualité, laboratoire, procédés ou biochimie (LFB).",
+        "Un à trois ans de pratique de la culture cellulaire (Merck) ; première expérience dans l'industrie pharmaceutique (LFB).",
+        "Connaissance des bonnes pratiques de fabrication et technique aseptique sous hotte à flux laminaire.",
+        "Rigueur, esprit d'équipe et compréhension des contraintes de la production pharmaceutique."
+      ],
+      "conditions": [
+        "CDI chez Merck à Martillac, trente-cinq heures par semaine, avec rotation matin et après-midi et astreinte occasionnelle le week-end (offre Technicien USP).",
+        "À Lille, l'offre LFB est en deux huit ; son en-tête annonce un CDI mais la rubrique conditions parle d'un CDD (offre clôturée).",
+        "Aucune des deux offres n'affiche de salaire."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The bioproduction technician carries out one or more manufacturing steps of a biotech-derived medicine, from cell culture to purification, in a cleanroom and under good manufacturing practice. It is a rigorous execution job, often on alternating shifts. It asks for a level between a vocational baccalaureate and a professional bachelor's: neither of the two ads read mentions a doctorate.",
+    "week": [
+      "Prepare culture media and buffers, then check that materials and consumables are compliant before a batch starts.",
+      "Run cell expansion in flasks, then in wave bags and bioreactors, monitoring temperature, pH, dissolved oxygen and agitation.",
+      "Clarify the harvest, then run purification steps by chromatography and filtration.",
+      "Fill in the batch record and cleaning documents, and report any drift or deviation.",
+      "Clean and disinfect equipment, do first-level maintenance, line clearances and batch changeovers.",
+      "Hand over to the next team: work is on alternating shifts, sometimes with weekend on-call duty."
+    ],
+    "skills": [
+      {
+        "text": "Cell culture and aseptic technique under a safety cabinet",
+        "phd": true
+      },
+      {
+        "text": "Molecular biology and microbiology, cited by Leem as basic knowledge",
+        "phd": true
+      },
+      {
+        "text": "Spotting a drift, reporting it and proposing an adjustment",
+        "phd": true
+      },
+      {
+        "text": "Good manufacturing practice (GMP), batch records and traceability",
+        "phd": false
+      },
+      {
+        "text": "Running bioreactors and monitoring critical parameters",
+        "phd": false
+      },
+      {
+        "text": "Chromatography and filtration at production scale",
+        "phd": false
+      },
+      {
+        "text": "Working in controlled-atmosphere areas and biosafety rules",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem describes a job open first to people who have already run a manufacturing process. The routes it cites range from a vocational baccalaureate to a professional bachelor's (biology, biotechnology), with a process-operation qualification certificate in biotechnology.",
+      "The Merck ad asks for at least a two- or three-year degree in biotechnology, microbiology or chemistry, and one to three years of hands-on cell culture. The LFB ad asks for a baccalaureate to two-year degree level and a first experience in the pharmaceutical industry.",
+      "For a doctor, this post is mainly a way to know production from the inside before aiming at an engineer post. CIDJ cites quality control and research and development as next steps."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post. The CIDJ sheet only says that it varies with qualification, sector and company, and the two ads read show no salary. Apec studies only cover managers."
+    },
+    "employers": [
+      "Makers of plasma-derived medicines, such as LFB, whose production technician ad in Lille was read.",
+      "Merck production sites: the USP (upstream process) technician ad in Martillac covered cell culture in bioreactors.",
+      "According to CIDJ, certified laboratories and production sites of pharmaceutical or biotechnology companies."
+    ],
+    "edge": [
+      "Having already grown cells under aseptic conditions and being able to show it, for example with bench-top bioreactor cultures.",
+      "Showing that you follow a procedure to the letter: the recruiter looks for rigour before creativity.",
+      "Accepting shift work and weekends from the start, which both ads mention."
+    ],
+    "pitfalls": [
+      "Presenting yourself as a researcher: a production recruiter fears that a doctor will get bored and leave, so explain why you want this post.",
+      "Ignoring the shop-floor vocabulary, for example batch record, deviation, line clearance, which comes up in the ads."
+    ],
+    "notForYou": [
+      "You want to design or optimise a process rather than run it from a written procedure.",
+      "You refuse alternating shifts or weekend work."
+    ],
+    "thisWeek": "Read the Leem sheet on the bioproduction technician and underline three operations on the list that you have already done at the bench, then write for each the sentence you would say in an interview.",
+    "jobAd": {
+      "title": "Bioproduction technician (cell culture, upstream)",
+      "employer": "Biopharmaceutical production site",
+      "context": "A site that makes biological medicines is hiring a technician to run the cell culture steps of a production process, on alternating shifts and in a classified area.",
+      "missions": [
+        "Prepare culture activities: qualify equipment and check consumables.",
+        "Run cultures while scaling up, from flask to wave bag and then to bioreactor.",
+        "Clarify the harvest at the end of culture and create cell banks.",
+        "Ensure batch traceability, open a deviation when something is off and keep the area clean.",
+        "Clean equipment, place orders and track consumption in the site's management software.",
+        "Monitor the process's critical parameters, review batch records and raise the alarm when a controller has a problem."
+      ],
+      "profile": [
+        "A two- or three-year degree in biotechnology, microbiology or chemistry, or a close field (Merck); a baccalaureate to two-year degree in science, quality, laboratory, process or biochemistry (LFB).",
+        "One to three years of hands-on cell culture (Merck); a first experience in the pharmaceutical industry (LFB).",
+        "Knowledge of good manufacturing practice and aseptic technique under a laminar flow hood.",
+        "Rigour, team spirit and an understanding of the constraints of pharmaceutical production."
+      ],
+      "conditions": [
+        "Permanent contract at Merck in Martillac, thirty-five hours a week, with morning and afternoon rotation and occasional weekend on-call duty (Technicien USP ad).",
+        "In Lille, the LFB ad is on two shifts; its header says permanent contract but the conditions section says fixed-term (closed ad).",
+        "Neither ad shows a salary."
+      ]
+    }
+  }
+}

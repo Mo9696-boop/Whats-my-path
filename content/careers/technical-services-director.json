@@ -1,0 +1,262 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "technical-services-director",
+  "slug": "responsable-sav-services-techniques",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable SAV",
+    "Responsable service après-vente",
+    "Chef de service après-vente",
+    "Responsable maintenance dispositif médical",
+    "Directeur des services techniques",
+    "Service manager"
+  ],
+  "search": "responsable SAV",
+  "research": false,
+  "related": [
+    "customer-service-manager",
+    "technical-sales-specialist",
+    "field-application-scientist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Directeur des services techniques",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/07/Directeur-services-techniques.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Responsable service après-vente (SAV)",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Responsable-SAV.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable SAV Dispositif Médicaux, fabricant de technologies médicales en ventilation et sommeil, Michael Page (date de publication non indiquée)",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-sav-dispositif-m%C3%A9dicaux-hf/ref/jn-072025-6794301",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur SAV Itinérant Région Sud-Est, groupe de sciences de la vie, freehire.me",
+      "url": "https://freehire.me/jobs/ingenieur-sav-itinerant-region-sud-est-h-f-avantor-4pl2awes",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le directeur des services techniques coordonne, après la vente, les services techniques rendus au client sur les équipements installés : installation, maintenance, relation avec les sous-traitants, budget, respect du cahier des charges, des délais, de la sécurité et de la réglementation. C'est un poste de direction : la fiche du Snitem demande de six à huit ans d'expérience, idéalement en fonctions techniques ou en SAV, et un niveau bac plus cinq (ingénieur ou master à dominante scientifique).",
+    "week": [
+      "Définir la stratégie des services techniques et les objectifs d'installation et de maintenance, après une étude de faisabilité technique.",
+      "Piloter les chantiers d'installation et de maintenance chez les clients en tenant le cahier des charges, les coûts, la sécurité et les délais.",
+      "Suivre le budget du service et arbitrer entre intervention interne et sous-traitance.",
+      "Gérer la relation avec les clients importants et avec les sous-traitants et prestataires.",
+      "Manager les responsables SAV et les équipes de techniciens, et développer leurs compétences.",
+      "Anticiper les risques et gérer une situation de crise : panne d'un équipement critique chez un client, retard de pièces."
+    ],
+    "skills": [
+      {
+        "text": "Compétences techniques, électrotechniques et informatiques liées aux produits installés",
+        "phd": true
+      },
+      {
+        "text": "Étude de faisabilité technique et propositions d'amélioration des méthodes d'installation",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant, demandé par la fiche du Snitem",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de cahiers des charges techniques",
+        "phd": true
+      },
+      {
+        "text": "Pilotage et gestion d'un budget, suivi des objectifs et reporting",
+        "phd": false
+      },
+      {
+        "text": "Maîtrise d'au moins un logiciel de GMAO (gestion de la maintenance assistée par ordinateur)",
+        "phd": false
+      },
+      {
+        "text": "Aspects réglementaires et enjeux qualité, hygiène, sécurité et environnement (QHSE) de l'activité",
+        "phd": false
+      },
+      {
+        "text": "Management, coaching et montée en compétences d'équipes, gestion de crise",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem sur le directeur des services techniques demande de six à huit ans d'expérience, idéalement dans les fonctions techniques ou le SAV, et une formation de niveau bac plus cinq : diplôme d'ingénieur ou master à dominante scientifique. Le doctorat n'y est pas cité.",
+      "Le poste est donc une étape de milieu ou de fin de parcours : il vient après un poste d'ingénieur SAV ou d'application, puis de responsable SAV, pour lequel la fiche du Snitem demande cinq ans minimum en SAV.",
+      "Le poste de responsable SAV est l'étape intermédiaire : l'offre consultée, en dispositifs médicaux, fait encadrer neuf personnes, dont six techniciens, et rend compte au directeur technique.",
+      "Un docteur en physique, en chimie ou en instrumentation y accède donc plutôt en entrant par un poste d'ingénieur SAV ou d'application chez un fabricant : c'est une lecture des sources consultées, pas une règle écrite."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de la relation clients » (dont responsable service après-vente) : médiane de 54 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 39 et 91 k€ ; 63 % ont une part variable, de 5 300 € en médiane (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Cette famille regroupe des responsables de la relation clients et des responsables SAV : c'est la plus proche que l'Apec publie, pas une famille de directeurs des services techniques. Elle concerne des cadres déjà en poste, tous âges confondus, et non des salaires d'embauche. L'offre de responsable SAV consultée annonce un montant, repris dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux : la fiche du Snitem décrit ce métier comme le suivi des équipements installés après leur commercialisation.",
+      "Filiales françaises de fabricants de technologies médicales : l'offre de responsable SAV consultée émane d'un fabricant de ventilation, de thérapie respiratoire et de diagnostic du sommeil, à Massy, dont la maison mère est en Allemagne.",
+      "Services d'équipements de laboratoire de groupes de sciences de la vie : l'offre d'ingénieur SAV consultée vient de l'entité de services d'équipements d'Avantor (VWR), qui maintient et qualifie des centrifugeuses, des sorbonnes, des étuves ou des spectrophotomètres chez des clients pharmaceutiques, biotechs et de recherche."
+    ],
+    "edge": [
+      "Six à huit ans en fonctions techniques ou en SAV, première exigence de la fiche du Snitem.",
+      "La maîtrise d'un logiciel de GMAO et des aspects QHSE et réglementaires de l'activité, cités par la fiche du Snitem.",
+      "Une expérience de management d'équipes de techniciens et de responsables, avec un budget à tenir.",
+      "L'anglais courant, pour échanger avec la maison mère ou le fabricant."
+    ],
+    "pitfalls": [
+      "Viser ce poste en sortie de thèse : il vient après six à huit ans d'expérience selon le Snitem.",
+      "Sous-estimer l'aspect managérial et budgétaire : budget, sous-traitants, équipes de techniciens, gestion de crise.",
+      "Négliger les déplacements et la présence chez les clients : l'offre de responsable SAV consultée prévoit quelques nuits d'absence à intervalles réguliers."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la recherche ou développer des produits : le SAV répare et entretient ce qui existe.",
+      "Vous ne voulez pas gérer des techniciens, des stocks de pièces et des clients mécontents."
+    ],
+    "thisWeek": "Lisez les fiches du Snitem sur le directeur des services techniques et sur le responsable SAV, puis une offre d'ingénieur SAV chez un fabricant d'équipements de votre domaine, et notez en deux colonnes ce que vous maîtrisez déjà (diagnostic de panne, instrumentation) et ce qu'il vous faut apprendre (maintenance, qualification, management, GMAO).",
+    "jobAd": {
+      "title": "Responsable SAV (service après-vente) en dispositifs médicaux, étape type avant la direction des services techniques",
+      "employer": "Filiale française d'un fabricant de technologies médicales (ventilation, thérapie respiratoire, sommeil)",
+      "context": "Aucune offre de directeur des services techniques n'a été trouvée : l'offre ci-dessous est celle d'un responsable SAV, étape intermédiaire rattachée au directeur technique. Le directeur des services techniques s'en distingue par un champ plus large selon le Snitem : stratégie, budget, sous-traitants, clients, équipes.",
+      "missions": [
+        "Encadrer l'équipe SAV, piloter sa performance et accompagner la montée en compétences des techniciens.",
+        "Répondre aux demandes techniques et aux réclamations des clients et soutenir la force de vente.",
+        "Piloter la maintenance curative et préventive et suivre les indicateurs de qualité.",
+        "Gérer les stocks de pièces détachées et négocier les achats.",
+        "Définir la tarification du SAV et répondre aux appels d'offres.",
+        "Représenter l'entreprise auprès des fabricants et partenaires et remonter les informations produit à la maison mère."
+      ],
+      "profile": [
+        "Bases solides en électronique, en électricité et en informatique.",
+        "Connaissance des dispositifs médicaux ou intérêt pour le domaine clinique.",
+        "Expérience préalable de SAV ou de maintenance : cinq ans minimum selon la fiche du Snitem pour le poste de responsable, de six à huit ans pour celui de directeur des services techniques.",
+        "Anglais technique et conversationnel.",
+        "Capacités d'organisation et de management."
+      ],
+      "conditions": [
+        "CDI ; déplacements en France d'une fois par mois à une fois tous les deux mois avec deux à trois nuits d'absence dans l'offre du fabricant ; télétravail à titre exceptionnel.",
+        "Salaire de 40 000 à 50 000 € brut annuel sur douze mois pour un responsable SAV encadrant neuf personnes (offre Responsable SAV Dispositif Médicaux, Michael Page, consultée en décembre 2026).",
+        "Salaire non précisé dans l'offre d'ingénieur SAV consultée."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The technical services director coordinates, after the sale, the technical services provided to the customer on installed equipment: installation, maintenance, relations with subcontractors, budget, compliance with the specification, deadlines, safety and regulations. It is a senior post: the Snitem job sheet asks for six to eight years of experience, ideally in technical or after-sales functions, and a five-year university level (engineering degree or science-oriented master's).",
+    "week": [
+      "Define the technical services strategy and the installation and maintenance targets, after a technical feasibility study.",
+      "Steer installation and maintenance work at customer sites while holding to the specification, costs, safety and deadlines.",
+      "Track the service budget and decide between in-house work and subcontracting.",
+      "Manage the relationship with major customers and with subcontractors and service providers.",
+      "Manage the after-sales managers and technician teams, and develop their skills.",
+      "Anticipate risks and handle a crisis: failure of critical equipment at a customer's site, delayed parts."
+    ],
+    "skills": [
+      {
+        "text": "Technical, electrotechnical and IT skills related to the installed products",
+        "phd": true
+      },
+      {
+        "text": "Technical feasibility studies and proposals to improve installation methods",
+        "phd": true
+      },
+      {
+        "text": "Fluent English, asked for by the Snitem job sheet",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and technical specifications",
+        "phd": true
+      },
+      {
+        "text": "Managing a budget, tracking objectives and reporting",
+        "phd": false
+      },
+      {
+        "text": "Command of at least one CMMS (computerised maintenance management system)",
+        "phd": false
+      },
+      {
+        "text": "Regulatory aspects and quality, health, safety and environment (QHSE) issues of the activity",
+        "phd": false
+      },
+      {
+        "text": "Management, coaching and skills development of teams, crisis management",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem job sheet for the technical services director asks for six to eight years of experience, ideally in technical or after-sales functions, and a five-year university level: engineering degree or science-oriented master's. A PhD is not mentioned.",
+      "The post is therefore a mid- or late-career step: it comes after a service or application engineer post, then after-sales manager, for which the Snitem sheet asks for at least five years in after-sales service.",
+      "The after-sales manager post is the intermediate step: the ad consulted, in medical devices, has the manager supervise nine people, six of them technicians, and report to the technical director.",
+      "A PhD in physics, chemistry or instrumentation would therefore enter through a service or application engineer post at a manufacturer: this is a reading of the sources consulted, not a written rule."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"customer relations jobs\" (including after-sales service manager): median of €54k gross per year (fixed plus variable) for private-sector managers; 80% earn between €39k and €91k; 63% have a variable part, median €5,300 (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "This family groups customer relations managers and after-sales managers: it is the closest one Apec publishes, not a family of technical services directors. It covers managers already in post, all ages together, not starting salaries. The after-sales manager ad consulted states an amount, listed in the typical job ad."
+    },
+    "employers": [
+      "Medical device manufacturers: the Snitem job sheet describes this job as following equipment installed after commercialisation.",
+      "French subsidiaries of medical technology manufacturers: the after-sales manager ad consulted comes from a ventilation, respiratory therapy and sleep diagnostics manufacturer, in Massy, whose parent company is in Germany.",
+      "Laboratory equipment services of life sciences groups: the service engineer ad consulted comes from Avantor's (VWR) equipment services entity, which maintains and qualifies centrifuges, fume hoods, ovens or spectrophotometers at pharmaceutical, biotech and research customers."
+    ],
+    "edge": [
+      "Six to eight years in technical or after-sales functions, the Snitem sheet's first requirement.",
+      "Command of a CMMS and of the QHSE and regulatory aspects of the activity, cited by the Snitem sheet.",
+      "Experience managing teams of technicians and managers, with a budget to hold.",
+      "Fluent English, to deal with the parent company or the manufacturer."
+    ],
+    "pitfalls": [
+      "Aiming for this post straight after a PhD: it comes after six to eight years of experience according to Snitem.",
+      "Underestimating the management and budget side: budget, subcontractors, technician teams, crisis management.",
+      "Neglecting travel and time at customer sites: the after-sales manager ad consulted plans a few nights away at regular intervals."
+    ],
+    "notForYou": [
+      "You want to do research or develop products: after-sales service repairs and maintains what exists.",
+      "You do not want to manage technicians, spare-parts stock and unhappy customers."
+    ],
+    "thisWeek": "Read the Snitem job sheets for the technical services director and the after-sales manager, then an ad for a service engineer at an equipment maker in your field, and note in two columns what you already master (fault diagnosis, instrumentation) and what you must learn (maintenance, qualification, management, CMMS).",
+    "jobAd": {
+      "title": "After-sales service manager in medical devices, typical step before technical services director",
+      "employer": "French subsidiary of a medical technology manufacturer (ventilation, respiratory therapy, sleep)",
+      "context": "No technical services director ad was found: the ad below is for an after-sales manager, the intermediate step reporting to the technical director. The technical services director differs by a wider scope according to Snitem: strategy, budget, subcontractors, customers, teams.",
+      "missions": [
+        "Lead the service team, steer its performance and support technicians' skills development.",
+        "Answer customers' technical requests and complaints and support the sales force.",
+        "Steer corrective and preventive maintenance and follow quality indicators.",
+        "Manage spare-parts stock and negotiate purchases.",
+        "Define service pricing and answer tenders.",
+        "Represent the company to manufacturers and partners and relay product information to the parent company."
+      ],
+      "profile": [
+        "Solid grounding in electronics, electrical engineering and computing.",
+        "Knowledge of medical devices or interest in the clinical field.",
+        "Prior after-sales or maintenance experience: at least five years according to the Snitem sheet for the manager post, six to eight years for technical services director.",
+        "Technical and conversational English.",
+        "Organisation and management skills."
+      ],
+      "conditions": [
+        "Permanent contract; travel in France once a month to once every two months with two to three nights away in the manufacturer's ad; remote work only exceptionally.",
+        "Salary of €40,000 to €50,000 gross per year over twelve months for a service manager leading nine people (Responsable SAV Dispositif Médicaux ad, Michael Page, consulted December 2026).",
+        "Salary not stated in the field service engineer ad consulted."
+      ]
+    }
+  }
+}

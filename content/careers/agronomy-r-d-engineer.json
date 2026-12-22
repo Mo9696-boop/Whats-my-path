@@ -1,0 +1,224 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "agronomy-r-d-engineer",
+  "slug": "ingenieur-agronome-recherche-developpement",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur agronome R&D",
+    "Coordinateur essais",
+    "Ingénieur recherche stress biotiques",
+    "Chargé d'expérimentation biocontrôle",
+    "Agronomy R&D engineer"
+  ],
+  "search": "ingénieur agronome R&D essais",
+  "research": false,
+  "related": [
+    "plant-breeding-seed-scientist",
+    "soil-scientist",
+    "r-d-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Coordinateur essais F/H, BCF Life Sciences (Pleucadeuc), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/bcf-life-sciences/jobs/coordinateur-essais-f-h_pleucadeuc",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Recherche Stress Biotiques, Groupe Roullier (Saint-Malo), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/groupe-roullier/job/ingenieur-recherche-stress-biotiques",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable Agronomie - Moyens de Production, FOP (Paris), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/avril-fr/jobs/responsable-etudes-agronomiques_paris",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur agronome en recherche et développement conçoit et conduit les essais qui montrent qu'une solution agricole marche : biostimulant, produit de biocontrôle, variété ou pratique. Il passe de la serre ou de la chambre de culture au champ, analyse les données et conseille les équipes de développement. Un doctorat en biologie ou pathologie végétale est explicitement demandé dans une des offres lues.",
+    "week": [
+      "Concevoir le protocole d'un essai : traitements, répétitions, plan statistique, calendrier.",
+      "Conduire des expériences en serre ou en chambre de culture, en conditions stériles ou non, et suivre le développement et la santé des plantes.",
+      "Analyser les données de l'essai avec des outils statistiques et rédiger un rapport pour les équipes de développement.",
+      "Suivre un essai de plein champ avec un partenaire extérieur ou un projet collaboratif.",
+      "Faire de la veille scientifique et technique et présenter les résultats à des spécialistes et à des non-spécialistes."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'expériences, plans statistiques et biostatistiques de base",
+        "phd": true
+      },
+      {
+        "text": "Biologie ou pathologie végétale : interactions plante-pathogène, maladies du sol et aériennes",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et de synthèses bibliographiques",
+        "phd": true
+      },
+      {
+        "text": "Culture de plantes en conditions contrôlées (serre, chambre de culture, phytotron)",
+        "phd": false
+      },
+      {
+        "text": "Agronomie appliquée : nutrition minérale, protection des plantes, biocontrôle",
+        "phd": false
+      },
+      {
+        "text": "Conduite d'un essai terrain avec des partenaires extérieurs",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Poste explicitement ouvert aux docteurs : l'offre d'ingénieur recherche stress biotiques du Groupe Roullier, à Saint-Malo, demande un doctorat en pathologie végétale ou en biologie ou physiologie végétale, sans durée d'expérience.",
+      "Poste de coordination d'essais : l'offre de BCF Life Sciences demandait un master ou un diplôme d'ingénieur en biologie végétale, avec une solide formation en agronomie et plus de deux ans d'expérience, dont de la gestion de projet.",
+      "Poste d'expertise agronomique dans une interprofession : la FOP, fédération des producteurs d'oléagineux et de protéagineux, cherchait un ingénieur agronome avec plus de deux ans d'expérience pour conseiller les instances et les agriculteurs ; c'est un métier de plaidoyer, plus que de recherche."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un ingénieur agronome en R&D, et les offres lues n'affichent pas de salaire. L'offre de BCF Life Sciences mentionnait seulement un fixe selon le profil, versé sur treize mois, avec intéressement et participation."
+    },
+    "employers": [
+      "PME de biosolutions agricoles, comme BCF Life Sciences à Pleucadeuc, dont le laboratoire des plantes et les phytotrons servent aux essais de biostimulants.",
+      "Groupes de nutrition végétale avec un centre d'innovation, comme le Centre Mondial de l'Innovation du Groupe Roullier à Saint-Malo.",
+      "Organisations agricoles et interprofessions, comme la FOP à Paris, pour des postes de conseil technique."
+    ],
+    "edge": [
+      "Avoir conduit des essais en conditions contrôlées avec un plan statistique rigoureux, pas seulement des expériences exploratoires.",
+      "Une sensibilité pour les méthodes alternatives de protection des plantes, comme le biocontrôle, citée dans l'offre de Roullier.",
+      "Une expérience du terrain, même partielle, avec des partenaires extérieurs : essais en station ou chez des agriculteurs."
+    ],
+    "pitfalls": [
+      "Penser que le poste est de la recherche pure : il est cadré par des produits, des clients et des délais.",
+      "Confondre un poste de R&D et un poste de conseil agronomique en interprofession ou en cabinet, qui demande du plaidoyer et de la connaissance de la politique agricole.",
+      "Sous-estimer le temps passé à rédiger des synthèses et des rapports plutôt qu'à manipuler."
+    ],
+    "notForYou": [
+      "Vous voulez publier des articles sur un mécanisme, sans les contraintes d'un produit à valider.",
+      "Vous ne voulez pas gérer des fournisseurs, des sous-traitants et des essais terrain en plus de vos propres expériences."
+    ],
+    "thisWeek": "Ouvrez l'offre d'ingénieur recherche stress biotiques du Groupe Roullier et celle de coordinateur d'essais de BCF Life Sciences. Notez les termes d'agronomie et de statistiques qui reviennent, puis préparez deux exemples de votre thèse : un essai bien conçu, une analyse statistique.",
+    "jobAd": {
+      "title": "Ingénieur(e) R&D agronomie (essais et protection des plantes)",
+      "employer": "Entreprise de biosolutions ou de nutrition végétale",
+      "context": "L'ingénieur rejoint un pôle de recherche, par exemple stress biotiques ou biostimulants, rattaché à son responsable. Le travail combine projets de recherche, essais en serre et en chambre de culture, et participation à des projets d'innovation.",
+      "missions": [
+        "Réaliser des expériences en serre et en chambre de culture, en conditions stériles ou non, avec suivi du développement des plantes et analyses de laboratoire.",
+        "Conduire un essai de bout en bout : rédaction du protocole, planification, analyse statistique et rapport.",
+        "Évaluer et déployer de nouvelles technologies et équipements pour tester et cribler des substances ou des formulations.",
+        "Soutenir les projets d'innovation : produire et organiser les données scientifiques et agronomiques, faire la veille et les revues de littérature.",
+        "Superviser ou co-encadrer des stagiaires et participer aux projets de R&D menés sur site ou externalisés, dont des essais au champ.",
+        "Rendre compte des résultats par des rapports, des publications ou des présentations orales."
+      ],
+      "profile": [
+        "Doctorat en pathologie ou biologie et physiologie végétales pour le poste de recherche (Groupe Roullier) ; master ou diplôme d'ingénieur en biologie végétale, avec une solide formation en agronomie, pour le poste de coordination d'essais (BCF Life Sciences).",
+        "Plus de deux ans d'expérience dont de la gestion de projet pour le poste de coordination ; aucune durée précisée pour le poste de recherche.",
+        "Connaissances solides en biologie des plantes et en santé des plantes, y compris des interactions plante-pathogène ; intérêt pour le biocontrôle.",
+        "Outils statistiques et biostatistiques de base, pratique des conditions de culture contrôlées.",
+        "Anglais courant, esprit d'équipe, rigueur et sens des délais."
+      ],
+      "conditions": [
+        "CDI en Bretagne (Saint-Malo ou Pleucadeuc), télétravail occasionnel possible.",
+        "Aucun salaire affiché : l'offre de BCF Life Sciences annonçait un fixe sur treize mois avec intéressement et participation."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The agronomy R&D engineer designs and runs the trials that show whether an agricultural solution works: biostimulant, biocontrol product, variety or practice. They move from the greenhouse or growth chamber to the field, analyse the data and advise development teams. A PhD in plant biology or pathology is explicitly requested in one of the ads read.",
+    "week": [
+      "Design a trial protocol: treatments, replicates, statistical plan, schedule.",
+      "Run experiments in greenhouses or growth chambers, under sterile or non-sterile conditions, and follow plant development and health.",
+      "Analyse trial data with statistical tools and write a report for development teams.",
+      "Follow a field trial with an outside partner or a collaborative project.",
+      "Watch the science and technology and present results to specialists and non-specialists."
+    ],
+    "skills": [
+      {
+        "text": "Experimental design, statistical plans and basic biostatistics",
+        "phd": true
+      },
+      {
+        "text": "Plant biology or pathology: plant-pathogen interactions, soil-borne and airborne diseases",
+        "phd": true
+      },
+      {
+        "text": "Writing reports and literature reviews",
+        "phd": true
+      },
+      {
+        "text": "Growing plants under controlled conditions (greenhouse, growth chamber, phytotron)",
+        "phd": false
+      },
+      {
+        "text": "Applied agronomy: mineral nutrition, plant protection, biocontrol",
+        "phd": false
+      },
+      {
+        "text": "Running a field trial with outside partners",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A post explicitly open to PhDs: the biotic stress research engineer ad from Groupe Roullier, in Saint-Malo, asks for a PhD in plant pathology or plant biology or physiology, with no length of experience.",
+      "A trial coordination post: the BCF Life Sciences ad asked for a master's or engineering degree in plant biology, with solid agronomy training and more than two years of experience, including project management.",
+      "An agronomic expertise post in an interprofessional body: the FOP, the oilseed and protein crop producers' federation, sought an agronomy engineer with more than two years of experience to advise its bodies and farmers; it is an advocacy job more than a research one."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the pay of an agronomy R&D engineer, and the ads read show no salary. The BCF Life Sciences ad only mentioned a fixed salary depending on profile, paid over thirteen months, with profit-sharing and incentive bonuses."
+    },
+    "employers": [
+      "Agricultural biosolutions SMEs, such as BCF Life Sciences in Pleucadeuc, whose plant laboratory and phytotrons serve biostimulant trials.",
+      "Plant nutrition groups with an innovation centre, such as Groupe Roullier's Centre Mondial de l'Innovation in Saint-Malo.",
+      "Farming organisations and interprofessional bodies, such as the FOP in Paris, for technical advisory posts."
+    ],
+    "edge": [
+      "Having run trials under controlled conditions with a rigorous statistical plan, not just exploratory experiments.",
+      "A feel for alternative plant protection methods, such as biocontrol, cited in the Roullier ad.",
+      "Some field experience, even partial, with outside partners: station trials or trials on farms."
+    ],
+    "pitfalls": [
+      "Thinking the post is pure research: it is framed by products, clients and deadlines.",
+      "Confusing an R&D post with an agronomic advisory post in an interprofession or consultancy, which calls for advocacy and knowledge of agricultural policy.",
+      "Underestimating the time spent writing syntheses and reports rather than handling plants."
+    ],
+    "notForYou": [
+      "You want to publish papers on a mechanism, without the constraints of a product to validate.",
+      "You do not want to manage suppliers, contractors and field trials on top of your own experiments."
+    ],
+    "thisWeek": "Open the Groupe Roullier biotic stress research engineer ad and the BCF Life Sciences trial coordinator ad. Note the agronomy and statistics terms that recur, then prepare two examples from your thesis: a well-designed trial and a statistical analysis.",
+    "jobAd": {
+      "title": "Agronomy R&D engineer (trials and plant protection)",
+      "employer": "Biosolutions or plant nutrition company",
+      "context": "The engineer joins a research unit, for example biotic stress or biostimulants, reporting to its head. The work combines research projects, greenhouse and growth chamber trials, and participation in innovation projects.",
+      "missions": [
+        "Run experiments in greenhouses and growth chambers, under sterile or non-sterile conditions, with plant development monitoring and laboratory analyses.",
+        "Run a trial end to end: protocol writing, planning, statistical analysis and report.",
+        "Evaluate and deploy new technologies and equipment to test and screen substances or formulations.",
+        "Support innovation projects: generate and organise scientific and agronomic data, run the watch and literature reviews.",
+        "Supervise or co-supervise interns and take part in R&D projects run on site or outsourced, including field trials.",
+        "Report results through reports, publications or oral presentations."
+      ],
+      "profile": [
+        "A PhD in plant pathology or plant biology and physiology for the research post (Groupe Roullier); a master's or engineering degree in plant biology, with solid agronomy training, for the trial coordination post (BCF Life Sciences).",
+        "More than two years of experience including project management for the coordination post; no length stated for the research post.",
+        "Solid knowledge of plant biology and plant health, including plant-pathogen interactions; interest in biocontrol.",
+        "Statistical and basic biostatistical tools, practice of controlled growing conditions.",
+        "Fluent English, team spirit, rigour and a sense of deadlines."
+      ],
+      "conditions": [
+        "Permanent contract in Brittany (Saint-Malo or Pleucadeuc), occasional remote work possible.",
+        "No salary shown: the BCF Life Sciences ad announced a fixed salary over thirteen months with profit-sharing and incentive bonuses."
+      ]
+    }
+  }
+}

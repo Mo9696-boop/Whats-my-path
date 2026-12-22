@@ -1,0 +1,237 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "packaging-development-engineer",
+  "slug": "technicien-developpement-emballage",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien développement emballage",
+    "Technicien packaging",
+    "Ingénieur packaging",
+    "Chef de projet packaging",
+    "Packaging development engineer"
+  ],
+  "search": "ingénieur packaging",
+  "research": false,
+  "related": [
+    "industrial-methods-engineer",
+    "packaging-manager",
+    "formulation-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Leem, référentiel métier Technicien(ne) de développement emballage / conditionnement",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Technicien%20de%20developpement%20emballage%20conditionnement.pdf"
+    },
+    {
+      "name": "Leem, référentiel métier Responsable de conditionnement (développement des emballages)",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Responsable%20de%20conditionnement.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Packaging H/F, Laboratoire Cooper, Mérignac, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/laboratoire-cooper/jobs/ingenieur-packaging-h-f_merignac_LC_lXZlk0K",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Expert Conception Packaging (Technical Design), L'Oréal France, Clichy, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/l-oreal/jobs/expert-conception-packaging-technical-design-l-oreal-france_clichy",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Packaging (H/F), Altizem (conseil en sciences de la vie), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/altizem-1/jobs/ingenieur-packaging-h-f",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien ou ingénieur de développement emballage conçoit et teste les emballages d'un produit de santé ou de cosmétique : choix des matériaux, essais de compatibilité, cahier des charges, validation avec les fournisseurs. Le Leem ouvre le poste de technicien aux débutants, avec un BTS ou un DUT ; les offres d'ingénieur lues demandent un bac plus cinq et cinq ans d'expérience. Un docteur est surqualifié pour le premier et pas encore assez expérimenté pour le second.",
+    "week": [
+      "Réaliser des essais et des tests de compatibilité pour mettre au point un nouvel emballage ou optimiser un existant.",
+      "Vérifier avec le laboratoire que la formule reste stable dans l'article de conditionnement validé.",
+      "Rédiger les comptes rendus d'essais, les spécifications et les fiches techniques des articles.",
+      "Valider les plans techniques avec les fournisseurs, suivre les outillages et les essais en production.",
+      "Traiter une réclamation qualité liée à un article de conditionnement.",
+      "Chercher de nouveaux matériaux et expliquer à l'équipe achats et marketing ce que les normes pharmaceutiques imposent."
+    ],
+    "skills": [
+      {
+        "text": "Interprétation de résultats d'analyse physico-chimique et d'essais de compatibilité",
+        "phd": true
+      },
+      {
+        "text": "Rédaction d'un cahier des charges et de comptes rendus techniques",
+        "phd": true
+      },
+      {
+        "text": "Lecture de documents techniques en anglais",
+        "phd": true
+      },
+      {
+        "text": "Connaissance des matériaux d'emballage : métal, verre, plastique, carton",
+        "phd": false
+      },
+      {
+        "text": "Normes et réglementation applicables aux emballages pharmaceutiques",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projet avec les achats, la production, la qualité et le marketing",
+        "phd": false
+      },
+      {
+        "text": "Conception assistée par ordinateur et simulation, pour les postes de bureau d'études",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem décrit le poste de technicien de développement emballage comme accessible aux débutants, avec un BTS ou un DUT spécialisé en conditionnement et emballage ; c'est un niveau en dessous d'un doctorat.",
+      "L'offre d'ingénieur packaging de Laboratoire Cooper à Mérignac demande un bac plus cinq en ingénierie packaging ou généraliste (matériaux, mécanique) et cinq ans d'expérience au moins dans l'industrie pharmaceutique ou un secteur proche comme la cosmétique.",
+      "L'offre d'expert de conception packaging de L'Oréal demande une licence ou un master en conception mécanique et cinq ans de bureau d'études, hors stages et alternance.",
+      "Le Leem réserve le responsable de conditionnement, qui conçoit les emballages, aux personnes expérimentées : les parcours cités sont le docteur en pharmacie, l'école d'ingénieurs et le master en sciences, technologies, santé."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire d'embauche de ce poste. Une seule offre lue affiche un salaire, celle d'ingénieur packaging de Laboratoire Cooper, citée dans la fiche de poste type. Les études de l'Apec ne portent que sur les cadres et n'ont pas de famille propre au packaging."
+    },
+    "employers": [
+      "Groupes de santé grand public, comme Laboratoire Cooper à Mérignac, dont l'offre cite les équipes marketing, achats, production et qualité.",
+      "Groupes de cosmétique, comme L'Oréal à Clichy, pour la conception d'emballages en plastique, verre ou métal.",
+      "Cabinets de conseil en sciences de la vie, comme Altizem, qui recrute des ingénieurs packaging pour des clients de la pharmacie, de l'agroalimentaire et de la cosmétique."
+    ],
+    "edge": [
+      "Savoir lire une analyse physico-chimique et en tirer un choix de matériau.",
+      "Connaître les contraintes réglementaires propres aux emballages de médicaments.",
+      "Maîtriser un outil de conception assistée par ordinateur si vous visez le bureau d'études."
+    ],
+    "pitfalls": [
+      "Croire que le poste est de la conception créative : l'essentiel est du suivi d'essais, de spécifications et de fournisseurs.",
+      "Viser une offre d'ingénieur sans expérience : les offres lues demandent cinq ans, et le poste de technicien est calibré pour un BTS ou un DUT."
+    ],
+    "notForYou": [
+      "Vous voulez conduire des recherches de fond sur de nouveaux matériaux plutôt que valider des emballages existants.",
+      "Vous n'aimez pas négocier avec des fournisseurs et des services achats."
+    ],
+    "thisWeek": "Lisez la fiche du Leem sur le technicien de développement emballage et listez trois essais de compatibilité entre un contenu et un contenant que votre thèse ou vos stages vous ont fait pratiquer.",
+    "jobAd": {
+      "title": "Ingénieur(e) packaging (pharmacie et cosmétique)",
+      "employer": "Groupe de santé grand public ou de cosmétique",
+      "context": "Un laboratoire recrute un ingénieur pour concevoir de nouveaux emballages et optimiser les existants avec le marketing, les achats, la production et la qualité, dans le respect des exigences pharmaceutiques.",
+      "missions": [
+        "Développer de nouveaux packagings ou optimiser les existants, avec une logique d'efficacité industrielle, de réduction de l'impact et de maîtrise des coûts.",
+        "Valider les plans techniques avec les fournisseurs, suivre les outillages, l'homologation et les essais en production.",
+        "Formaliser les données techniques : cahier des charges et spécifications.",
+        "Suivre les réclamations qualité liées aux articles de conditionnement.",
+        "Réaliser la conception en trois dimensions et la mise en plan, pour le poste de bureau d'études de L'Oréal.",
+        "Conseiller les ingénieurs packaging sur les choix techniques et aider à valider les conceptions."
+      ],
+      "profile": [
+        "Bac plus cinq en ingénierie packaging ou généraliste (matériaux, mécanique) ; bac plus trois ou cinq en conception mécanique pour L'Oréal.",
+        "Cinq ans d'expérience au moins dans l'industrie pharmaceutique ou un secteur proche, ou en bureau d'études.",
+        "Maîtrise de la gestion de projets.",
+        "Anglais courant, et connaissance des procédés de transformation du plastique et du verre appréciée pour L'Oréal.",
+        "Rigueur et goût du travail en équipe projet."
+      ],
+      "conditions": [
+        "CDI à Mérignac avec télétravail occasionnel, et déplacements fréquents à Melun (offre clôturée).",
+        "Salaire annoncé d'environ 50 000 € brut annuels de fixe, plus une part variable de 8 % (offre Ingénieur Packaging, Laboratoire Cooper, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The packaging development technician or engineer designs and tests the packaging of a health or cosmetic product: choice of materials, compatibility tests, specifications, validation with suppliers. Leem opens the technician post to beginners with a two-year vocational degree; the engineer ads read ask for a five-year degree and five years of experience. A doctor is overqualified for the first and not yet experienced enough for the second.",
+    "week": [
+      "Run tests and compatibility checks to fine-tune a new packaging or optimise an existing one.",
+      "Check with the laboratory that the formula stays stable in the validated packaging article.",
+      "Write test reports, specifications and article technical sheets.",
+      "Validate technical drawings with suppliers, follow tooling and production trials.",
+      "Handle a quality complaint linked to a packaging article.",
+      "Look for new materials and explain to the purchasing and marketing team what pharmaceutical standards require."
+    ],
+    "skills": [
+      {
+        "text": "Interpreting physico-chemical analysis results and compatibility tests",
+        "phd": true
+      },
+      {
+        "text": "Writing a specification and technical reports",
+        "phd": true
+      },
+      {
+        "text": "Reading technical documents in English",
+        "phd": true
+      },
+      {
+        "text": "Knowledge of packaging materials: metal, glass, plastic, cardboard",
+        "phd": false
+      },
+      {
+        "text": "Standards and regulations applicable to pharmaceutical packaging",
+        "phd": false
+      },
+      {
+        "text": "Project management with purchasing, production, quality and marketing",
+        "phd": false
+      },
+      {
+        "text": "Computer-aided design and simulation, for design office posts",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem describes the packaging development technician post as open to beginners, with a two-year vocational degree specialised in packaging; it is a level below a doctorate.",
+      "The Laboratoire Cooper packaging engineer ad in Mérignac asks for a five-year degree in packaging or general engineering (materials, mechanics) and at least five years of experience in the pharmaceutical industry or a similar sector such as cosmetics.",
+      "The L'Oréal packaging design expert ad asks for a bachelor's or master's in mechanical design and five years in a design office, excluding internships and work-study.",
+      "Leem reserves the packaging manager, who designs the packaging, for experienced people: the routes cited are doctor of pharmacy, engineering school and a master's in science, technology and health."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the starting salary of this post. Only one ad read shows a salary, the Laboratoire Cooper packaging engineer one, quoted in the typical job ad. Apec studies only cover managers and have no family specific to packaging."
+    },
+    "employers": [
+      "Consumer health groups, such as Laboratoire Cooper in Mérignac, whose ad cites the marketing, purchasing, production and quality teams.",
+      "Cosmetics groups, such as L'Oréal in Clichy, for designing plastic, glass or metal packaging.",
+      "Life science consulting firms, such as Altizem, which hires packaging engineers for pharmaceutical, food and cosmetics clients."
+    ],
+    "edge": [
+      "Knowing how to read a physico-chemical analysis and draw a material choice from it.",
+      "Knowing the regulatory constraints specific to medicine packaging.",
+      "Mastering a computer-aided design tool if you aim for the design office."
+    ],
+    "pitfalls": [
+      "Thinking the job is creative design: most of it is following up tests, specifications and suppliers.",
+      "Targeting an engineer ad without experience: the ads read ask for five years, and the technician post is calibrated for a two-year vocational degree."
+    ],
+    "notForYou": [
+      "You want to do fundamental research on new materials rather than validate existing packaging.",
+      "You do not like negotiating with suppliers and purchasing departments."
+    ],
+    "thisWeek": "Read the Leem sheet on the packaging development technician and list three compatibility tests between a content and a container that your thesis or internships had you perform.",
+    "jobAd": {
+      "title": "Packaging engineer (pharmacy and cosmetics)",
+      "employer": "Consumer health or cosmetics group",
+      "context": "A laboratory is hiring an engineer to design new packaging and optimise existing ones with marketing, purchasing, production and quality, within pharmaceutical requirements.",
+      "missions": [
+        "Develop new packaging or optimise existing ones, with industrial efficiency, impact reduction and cost control in mind.",
+        "Validate technical drawings with suppliers, follow tooling, approval and production trials.",
+        "Formalise the technical data: specification and specifications sheets.",
+        "Follow quality complaints linked to packaging articles.",
+        "Carry out three-dimensional design and drawings, for the L'Oréal design office post.",
+        "Advise packaging engineers on technical choices and help validate designs."
+      ],
+      "profile": [
+        "A five-year degree in packaging or general engineering (materials, mechanics); a three- or five-year degree in mechanical design for L'Oréal.",
+        "At least five years of experience in the pharmaceutical industry or a similar sector, or in a design office.",
+        "Mastery of project management.",
+        "Fluent English, and knowledge of plastic and glass processing appreciated for L'Oréal.",
+        "Rigour and a taste for project team work."
+      ],
+      "conditions": [
+        "Permanent contract in Mérignac with occasional remote work, and frequent trips to Melun (closed ad).",
+        "Salary advertised at about €50,000 gross per year fixed, plus an eight percent variable part (Ingénieur Packaging ad, Laboratoire Cooper, consulted December 2026)."
+      ]
+    }
+  }
+}

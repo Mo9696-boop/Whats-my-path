@@ -1,0 +1,270 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "hospital-pharmaceutical-sales-rep",
+  "slug": "delegue-pharmaceutique-hospitalier",
+  "updated": "2026-12-22",
+  "titles": [
+    "Délégué pharmaceutique",
+    "Délégué hospitalier",
+    "Visiteur médical",
+    "Délégué médical",
+    "Délégué à l'information médicale",
+    "Délégué commercial dispositifs médicaux"
+  ],
+  "search": "délégué pharmaceutique",
+  "research": false,
+  "related": [
+    "medical-science-liaison-msl",
+    "key-account-manager",
+    "regional-sales-director"
+  ],
+  "sources": [
+    {
+      "name": "France compétences, fiche RNCP Visiteur médical (RNCP41977), certificateur Leem",
+      "year": 2026,
+      "url": "https://www.francecompetences.fr/recherche/rncp/41977/"
+    },
+    {
+      "name": "ACTIS, Comment devenir visiteur médical",
+      "year": 2026,
+      "url": "https://www.actis.net/comment-devenir-visiteur-medical/"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Délégué à l'Information Médicale, fabricant de pansements et de produits de soins, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/hartmann/jobs/delegue-a-l-information-medicale-91-h-f_evry-courcouronnes",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Délégué commercial dispositifs médicaux, groupe pharmaceutique et de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/expanscience/jobs/delegue-commercial-dispositifs-medicaux_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Délégué pharmaceutique, laboratoire pharmaceutique italien, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/menarini-france/jobs/delegue-pharmaceutique-depts-93-95_saint-denis",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Délégué pharmaceutique, fabricant de dispositifs médicaux, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/deleguee-pharmaceutique/ref/jn-122026-7162241",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le délégué pharmaceutique ou hospitalier présente des produits de santé à des médecins, des pharmaciens et des équipes hospitalières, informe sur leur bon usage et développe les ventes de son secteur. Pour les médicaments, le titre ou diplôme de visiteur médical est exigé par la loi ; les offres consultées demandent surtout un niveau de formation modeste et plus de deux ans de vente.",
+    "week": [
+      "Visiter des médecins, des infirmiers ou des pharmaciens de votre secteur et leur présenter une gamme de produits.",
+      "Négocier avec une pharmacie, un groupement ou un grossiste les prix, les volumes et les conditions.",
+      "Préparer un plan d'action de secteur et le suivre dans un compte rendu régulier.",
+      "Remonter à l'entreprise un cas de pharmacovigilance ou de matériovigilance rapporté par un praticien.",
+      "Former les utilisateurs au bon usage d'un dispositif et recueillir leurs retours.",
+      "Participer à un congrès, à un salon ou à une réunion de service avec des leaders d'opinion."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension scientifique des produits, des pathologies et de la littérature clinique",
+        "phd": true
+      },
+      {
+        "text": "Communication claire face à des professionnels de santé",
+        "phd": true
+      },
+      {
+        "text": "Respect de la déontologie : information conforme à l'autorisation de mise sur le marché et à la réglementation anti-cadeaux",
+        "phd": false
+      },
+      {
+        "text": "Techniques de vente et de prospection, négociation de prix et de volumes",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des circuits de prescription en ville et à l'hôpital",
+        "phd": false
+      },
+      {
+        "text": "Organisation d'un secteur : planning de visites, suivi des comptes, reporting",
+        "phd": false
+      },
+      {
+        "text": "Autonomie, déplacements réguliers et permis de conduire",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La règle légale : selon la fiche France compétences, un titre ou diplôme de visiteur médical est exigé pour l'information promotionnelle sur les médicaments, au titre du Code de la santé publique ; la carte professionnelle est délivrée par ACTIS aux seuls titulaires du titre ou du diplôme, ou d'une équivalence.",
+      "Trois voies mènent à l'activité d'information promotionnelle sur les médicaments, selon ACTIS : la formation initiale au titre de visiteur médical, certifié par le Leem au niveau six, ouverte aux titulaires d'au moins un bac plus deux et d'une durée de neuf à douze mois ; la validation des acquis de l'expérience, pour qui justifie d'une expérience de promotion de produits de santé ; l'équivalence, par un diplôme figurant sur la liste de l'arrêté du dix-sept septembre mille neuf cent quatre-vingt-dix-sept ou reconnu par la commission pédagogique de la commission paritaire nationale (CPNVM).",
+      "Le doctorat n'est cité ni par ACTIS ni par France compétences : il ne remplace pas le titre. Pour savoir si un diplôme précis figure sur la liste ou doit passer devant la commission pédagogique, il faut transmettre son dossier à un organisme de formation ou à ACTIS.",
+      "Les offres consultées pour des dispositifs médicaux et des produits de santé demandent une formation de niveau bac plus deux à bac plus cinq et plus de deux ans d'expérience, sans mentionner la carte.",
+      "Un doctorat en sciences du vivant sert surtout de crédibilité scientifique face aux prescripteurs ; ce n'est pas la voie de recrutement visée par ces offres."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers commerciaux dans la santé » (dont délégué médical) : médiane de 59 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 44 et 79 k€ ; 82 % ont une part variable, de 10 000 € en médiane (édition 2025).",
+          "source": 2
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une offre consultée annonce un montant, repris dans la fiche de poste type ; les autres n'en publient pas."
+    },
+    "employers": [
+      "Fabricants de produits de soins et de pansements, qui recrutent des délégués à l'information médicale pour la ville et l'hôpital : l'offre de Hartmann France, en Essonne, répartit les visites à environ quatre cinquièmes en ville et un cinquième à l'hôpital.",
+      "Laboratoires pharmaceutiques, dont des filiales françaises de groupes étrangers, qui vendent aux pharmacies et aux groupements (offre consultée).",
+      "Groupes pharmaceutiques, de biotechnologie et de santé qui commercialisent des dispositifs médicaux auprès des professionnels de santé, des magasins de matériel médical, des pharmacies et des grossistes (offre consultée).",
+      "Fabricants de dispositifs médicaux qui recrutent des délégués pharmaceutiques pour les pharmacies et les parapharmacies d'Île-de-France, de l'Eure et de l'Eure-et-Loir (offre passée par un cabinet de recrutement)."
+    ],
+    "edge": [
+      "Le titre de visiteur médical, obligatoire pour promouvoir des médicaments.",
+      "Une expérience de visite ou de vente en santé, demandée à plus de deux ans dans trois des quatre offres consultées, et une première expérience en pharmacie ou parapharmacie dans la quatrième.",
+      "La connaissance des circuits de prescription, en ville ou à l'hôpital.",
+      "Le permis de conduire et la disponibilité pour des déplacements réguliers, avec nuitées possibles."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat tient lieu de titre de visiteur médical : ni ACTIS ni France compétences ne le citent comme voie d'accès.",
+      "Imaginer un poste scientifique : l'essentiel du travail est de la vente, de la négociation et du suivi de secteur.",
+      "Négliger la déontologie : une offre cite la matériovigilance, la réglementation anti-cadeaux et la protection des données parmi les règles à respecter."
+    ],
+    "notForYou": [
+      "Vous voulez un poste à dominante scientifique : voyez plutôt la fiche des chargés de liaison scientifique en médecine.",
+      "Vous ne supportez pas la prospection, les objectifs de vente et les déplacements quotidiens."
+    ],
+    "thisWeek": "Lisez la page d'ACTIS « Comment devenir visiteur médical » et la fiche France compétences du titre, puis écrivez à ACTIS avec l'intitulé exact de votre diplôme pour savoir s'il figure sur la liste ou doit passer devant la commission pédagogique, avant de candidater à un poste de délégué pharmaceutique.",
+    "jobAd": {
+      "title": "Délégué pharmaceutique ou hospitalier, produits de santé",
+      "employer": "Laboratoire pharmaceutique, fabricant de produits de soins ou groupe de santé",
+      "context": "L'entreprise veut développer les prescriptions ou les ventes d'une gamme sur un secteur géographique, en ville et à l'hôpital, auprès de professionnels de santé, de pharmacies et de grossistes.",
+      "missions": [
+        "Promouvoir et vendre les produits auprès des professionnels de santé, des pharmacies et des grossistes.",
+        "Gérer la relation clients, développer le portefeuille et élaborer un plan d'actions de secteur avec reporting.",
+        "Négocier prix, volumes, conditions et contrats, et relayer les accords nationaux auprès des groupements.",
+        "Assurer la formation et le support technique des utilisateurs, et remonter leurs retours.",
+        "Analyser le marché et la concurrence pour adapter la stratégie commerciale.",
+        "Entretenir les relations avec les leaders d'opinion et participer à des congrès et salons.",
+        "Respecter les règles déontologiques et réglementaires du produit."
+      ],
+      "profile": [
+        "Formation de niveau bac plus deux, à dominante commerciale, jusqu'à bac plus cinq selon l'offre ; aucune des offres consultées ne mentionne la carte de visiteur médical.",
+        "Plus de deux ans d'expérience de vente ou de visite, idéalement dans le médical ou le paramédical.",
+        "Expertise des circuits de prescription en ville, selon l'offre.",
+        "Relationnel, écoute, autonomie et sens de l'organisation.",
+        "Permis de conduire valide et déplacements réguliers."
+      ],
+      "conditions": [
+        "CDI dans les quatre offres consultées ; secteur de plusieurs départements ; télétravail fréquent dans une offre, aucun dans une autre ; véhicule de société dans deux offres.",
+        "Salaire de 45 000 à 50 000 € brut par an plus une part variable et un véhicule de société, pour une première expérience de délégué en pharmacie (offre Délégué pharmaceutique, Michael Page, consultée en décembre 2026).",
+        "Salaire non précisé dans les trois autres offres ; l'une mentionne un fixe sur treize mois et des primes variables."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The pharmaceutical or hospital sales rep presents health products to physicians, pharmacists and hospital teams, informs them on proper use and builds sales in their territory. For medicines, the visiteur médical title or diploma is required by law; the ads consulted mainly ask for a modest level of training and more than two years of selling.",
+    "week": [
+      "Visit physicians, nurses or pharmacists in your territory and present a product range to them.",
+      "Negotiate prices, volumes and conditions with a pharmacy, a group or a wholesaler.",
+      "Prepare a territory action plan and follow it in regular reports.",
+      "Report to the company a pharmacovigilance or device vigilance case relayed by a practitioner.",
+      "Train users in the proper use of a device and gather their feedback.",
+      "Attend a congress, a trade show or a department meeting with opinion leaders."
+    ],
+    "skills": [
+      {
+        "text": "Scientific understanding of the products, pathologies and clinical literature",
+        "phd": true
+      },
+      {
+        "text": "Clear communication with healthcare professionals",
+        "phd": true
+      },
+      {
+        "text": "Professional conduct: information consistent with the marketing authorisation and anti-gift regulation",
+        "phd": false
+      },
+      {
+        "text": "Sales and prospecting techniques, price and volume negotiation",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of prescription circuits in community care and hospitals",
+        "phd": false
+      },
+      {
+        "text": "Territory organisation: visit planning, account follow-up, reporting",
+        "phd": false
+      },
+      {
+        "text": "Autonomy, regular travel and a driving licence",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The legal rule: according to the France compétences sheet, a visiteur médical title or diploma is required for promotional information on medicines, under the Code de la santé publique; the professional card is issued by ACTIS only to holders of the title or diploma, or an equivalence.",
+      "Three routes lead to promotional information on medicines, according to ACTIS: initial training for the visiteur médical title, certified by Leem at level six, open to holders of at least a two-year post-baccalaureate degree and lasting nine to twelve months; validation of professional experience, for those who can show experience promoting health products; and equivalence, through a diploma on the list in the order of September seventeenth, nineteen ninety-seven or recognised by the teaching commission of the national joint committee (CPNVM).",
+      "A doctorate is cited neither by ACTIS nor by France compétences: it does not replace the title. To find out whether a specific degree is on the list or must go before the teaching commission, you send your file to a training body or to ACTIS.",
+      "The ads consulted for medical devices and health products ask for training at two- to five-year post-baccalaureate level and more than two years of experience, without mentioning the card.",
+      "A life-science doctorate mainly gives scientific credibility with prescribers; it is not the recruitment route these ads aim at."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"commercial jobs in healthcare\" (including medical sales rep): median of €59k gross per year (fixed plus variable) for private-sector managers; 80% earn between €44k and €79k; 82% have a variable part, median €10,000 (2025 edition).",
+          "source": 2
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. One ad consulted states an amount, listed in the typical job ad; the others publish none."
+    },
+    "employers": [
+      "Care product and dressing manufacturers, which hire medical information representatives for community and hospital care: the Hartmann France ad, in Essonne, splits visits into about four fifths in community care and one fifth in hospital.",
+      "Pharmaceutical laboratories, including French subsidiaries of foreign groups, selling to pharmacies and purchasing groups (ad consulted).",
+      "Pharmaceutical, biotechnology and healthcare groups marketing medical devices to healthcare professionals, medical equipment stores, pharmacies and wholesalers (ad consulted).",
+      "Medical device manufacturers hiring pharmaceutical sales reps for pharmacies and parapharmacies in Île-de-France, Eure and Eure-et-Loir (ad placed through a recruitment firm)."
+    ],
+    "edge": [
+      "The visiteur médical title, mandatory to promote medicines.",
+      "Experience of visiting or selling in healthcare, asked for at more than two years in three of the four ads consulted, and a first experience in pharmacy or parapharmacy in the fourth.",
+      "Knowledge of prescription circuits, in community care or hospitals.",
+      "A driving licence and availability for regular travel, with possible nights away."
+    ],
+    "pitfalls": [
+      "Believing the doctorate replaces the visiteur médical title: neither ACTIS nor France compétences cites it as a route.",
+      "Imagining a scientific post: most of the work is selling, negotiating and territory follow-up.",
+      "Neglecting professional conduct: one ad cites device vigilance, anti-gift regulation and data protection among the rules to respect."
+    ],
+    "notForYou": [
+      "You want a mainly scientific post: see instead the sheet on medical science liaisons.",
+      "You cannot stand prospecting, sales targets and daily travel."
+    ],
+    "thisWeek": "Read ACTIS's page \"Comment devenir visiteur médical\" and the France compétences sheet for the title, then write to ACTIS with the exact name of your degree to learn whether it is on the list or must go before the teaching commission, before applying for a pharmaceutical sales rep post.",
+    "jobAd": {
+      "title": "Pharmaceutical or hospital sales rep, health products",
+      "employer": "Pharmaceutical laboratory, care product manufacturer or healthcare group",
+      "context": "The company wants to grow prescriptions or sales of a range in a geographic territory, in community care and hospitals, with healthcare professionals, pharmacies and wholesalers.",
+      "missions": [
+        "Promote and sell the products to healthcare professionals, pharmacies and wholesalers.",
+        "Manage customer relations, grow the portfolio and draw up a territory action plan with reporting.",
+        "Negotiate prices, volumes, conditions and contracts, and relay national agreements to purchasing groups.",
+        "Provide training and technical support to users, and relay their feedback.",
+        "Analyse the market and competitors to adapt the sales strategy.",
+        "Maintain relations with opinion leaders and attend congresses and trade shows.",
+        "Comply with the product's professional conduct and regulatory rules."
+      ],
+      "profile": [
+        "Training at two-year post-baccalaureate level, business-oriented, up to five-year level depending on the ad; none of the ads consulted mentions the visiteur médical card.",
+        "More than two years of sales or visiting experience, ideally in the medical or paramedical field.",
+        "Expertise in community prescription circuits, depending on the ad.",
+        "Relationship skills, listening, autonomy and sense of organisation.",
+        "Valid driving licence and regular travel."
+      ],
+      "conditions": [
+        "Permanent contract in the four ads consulted; territory of several departments; frequent remote work in one ad, none in another; company car in two ads.",
+        "Salary of €45,000 to €50,000 gross per year plus a variable part and a company car, for a first experience as a pharmacy sales rep (Délégué pharmaceutique ad, Michael Page, consulted December 2026).",
+        "Salary not stated in the other three ads; one mentions a fixed salary over thirteen months and variable bonuses."
+      ]
+    }
+  }
+}

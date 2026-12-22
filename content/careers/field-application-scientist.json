@@ -1,0 +1,243 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "field-application-scientist",
+  "slug": "ingenieur-application-terrain",
+  "updated": "2026-12-22",
+  "titles": [
+    "Field Application Scientist",
+    "Ingénieur d'application",
+    "Ingénieur d'application terrain",
+    "Field Application Specialist",
+    "Spécialiste applications",
+    "Application scientist"
+  ],
+  "search": "field application scientist",
+  "research": false,
+  "related": [
+    "technical-sales-specialist",
+    "application-engineer",
+    "clinical-specialist-medtech"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Junior Field Application Scientist, fabricant d'instruments pour la thérapie cellulaire et génique, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/astraveus-1/jobs/junior-field-application-scientist_le-kremlin-bicetre",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Field Application Scientist Europe, biotech de synthèse enzymatique d'ADN, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/en/companies/dna-script/jobs/field-application-scientist-europe_le-kremlin-bicetre",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Field Application Scientist France, fabricant de séquenceurs d'ADN, Built In (offre retirée)",
+      "url": "https://builtin.com/job/field-application-scientist-france/7707442",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur d'application terrain installe et démontre des instruments ou des réactifs chez les clients, forme les utilisateurs, dépanne leurs manipulations et fait remonter leurs retours aux équipes produit. Les offres consultées acceptent un doctorat, mais l'exigent rarement : elles demandent surtout une technique précise maîtrisée à la paillasse et plusieurs années d'expérience.",
+    "week": [
+      "Faire une démonstration d'un instrument ou d'un kit dans le laboratoire d'un client, puis former ses équipes à l'utiliser.",
+      "Dépanner un client dont la manipulation ne donne pas le résultat attendu : technique, plan d'expérience, logiciel ou instrument.",
+      "Optimiser un protocole avec un client avant ou après la vente, et en rédiger une note d'application.",
+      "Remonter aux équipes produit et développement les défauts et les besoins observés chez les clients, et consigner les opportunités dans le CRM.",
+      "Soutenir les commerciaux en réunion client et représenter l'entreprise en congrès.",
+      "Passer une grande partie de la semaine en déplacement, de laboratoire en laboratoire."
+    ],
+    "skills": [
+      {
+        "text": "Maîtrise approfondie d'une technique de paillasse (séquençage, construction de banques d'ADN, culture cellulaire, biologie moléculaire)",
+        "phd": true
+      },
+      {
+        "text": "Plan d'expérience, analyse et interprétation de résultats, dépannage d'un protocole",
+        "phd": true
+      },
+      {
+        "text": "Pédagogie : former des chercheurs et des techniciens, en présentiel et à distance",
+        "phd": true
+      },
+      {
+        "text": "Rédaction technique : notes d'application, documentation utilisateur, bases de connaissances",
+        "phd": true
+      },
+      {
+        "text": "Anglais et français courants, exigés dans deux des offres consultées",
+        "phd": true
+      },
+      {
+        "text": "Connaissance fine de l'instrument et de ses logiciels, apprise sur le produit de l'employeur",
+        "phd": false
+      },
+      {
+        "text": "Sens du service client : cadrer l'attente, tenir un engagement et rester calme face à un résultat qui échoue",
+        "phd": false
+      },
+      {
+        "text": "Autonomie, disponibilité et déplacements fréquents",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres consultées acceptent un doctorat sans l'imposer : un fabricant de séquenceurs l'admet comme l'une des trois combinaisons possibles, avec une expérience de la construction de banques d'ADN, et une biotech d'ADN synthétique demande « un master ou un doctorat de préférence ».",
+      "Une expérience technique sur la technologie vendue pèse autant que le diplôme : les mêmes offres demandent la culture cellulaire, la préparation de banques, ou plusieurs années en support technique ou en R&D.",
+      "Un poste junior existe : une offre de FAS junior travaillait sous la supervision d'un FAS senior, dans une jeune pousse d'instruments pour la thérapie cellulaire.",
+      "Si votre thèse reposait sur une technique que l'employeur commercialise, mettez-la en tête : c'est le critère que les offres testent en premier."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable donnant le salaire d'un ingénieur d'application terrain : l'Apec ne publie pas de famille propre à ce métier et les offres consultées n'indiquent pas de montant. L'une d'elles précise seulement une rémunération composée d'un fixe, d'options sur actions et d'une commission."
+    },
+    "employers": [
+      "Fabricants d'instruments de séquençage et de génomique, qui recrutent des FAS pour la France (offre d'un fabricant de séquenceurs d'ADN).",
+      "Jeunes pousses et biotechs d'outils : synthèse enzymatique d'ADN, instruments de production de thérapies cellulaires et géniques.",
+      "Fabricants d'instruments de thérapie cellulaire et génique : une offre de FAS junior chez une jeune pousse du secteur, avec des déplacements chez les clients dans le monde entier."
+    ],
+    "edge": [
+      "Une technique pointue maîtrisée et démontrable : séquençage, construction de banques d'ADN, culture cellulaire, microscopie ou automatisation de laboratoire.",
+      "Des preuves de pédagogie : une formation donnée à des collègues, un atelier, un tutoriel écrit.",
+      "Une expérience de relation avec des chercheurs de tous niveaux et de formation ou de présentation orale, que l'offre d'une biotech de synthèse d'ADN demande explicitement.",
+      "Le français et l'anglais courants : deux offres l'exigent, et l'une d'elles demande de se déplacer aussi vers des sites à l'étranger."
+    ],
+    "pitfalls": [
+      "Croire que la thèse suffit : les offres demandent aussi une expérience technique précise et, dans l'une d'elles, plusieurs années de support ou de R&D.",
+      "Sous-estimer les déplacements : jusqu'aux quatre cinquièmes du temps dans l'offre du fabricant de séquenceurs.",
+      "Candidater sans rien savoir de l'instrument : le poste est jugé sur votre capacité à dépanner un résultat qui échoue chez un client."
+    ],
+    "notForYou": [
+      "Vous voulez rester à la paillasse et garder la main sur vos propres expériences : ici, ce sont celles des clients.",
+      "Vous supportez mal les déplacements fréquents et la pression d'un client mécontent dont le résultat ne marche pas."
+    ],
+    "thisWeek": "Choisissez trois fabricants d'instruments ou de réactifs que vous avez utilisés pendant votre thèse, lisez leurs offres de « field application scientist » les plus récentes, puis notez ligne à ligne quelles techniques demandées vous avez déjà pratiquées et lesquelles il vous faut combler.",
+    "jobAd": {
+      "title": "Field application scientist (ingénieur d'application terrain), instruments et réactifs de biologie",
+      "employer": "Fabricant d'instruments ou de réactifs pour les sciences de la vie, jeune pousse ou filiale française d'un groupe",
+      "context": "L'entreprise vend des instruments ou des kits dont l'usage demande un accompagnement technique. Le FAS soutient les équipes commerciales avant la vente et les clients après, et alimente les équipes produit.",
+      "missions": [
+        "Réaliser des démonstrations et des formations sur le site des clients, en présentiel ou à distance.",
+        "Aider les clients à concevoir, mener et interpréter leurs expériences, et à optimiser leurs protocoles.",
+        "Diagnostiquer les problèmes de performance et traiter les réclamations techniques.",
+        "Soutenir les équipes commerciales avant et après la vente, et suivre les opportunités dans le CRM.",
+        "Conduire ou suivre des tests bêta chez des clients.",
+        "Rédiger notes d'application, documentation utilisateur et bases de connaissances.",
+        "Remonter aux équipes produit et développement les retours des clients."
+      ],
+      "profile": [
+        "Master ou doctorat en biologie ou domaine proche, le doctorat étant demandé de préférence ou accepté sans être exigé dans les offres consultées.",
+        "Expérience technique précise : préparation de banques d'ADN, culture cellulaire, ou plusieurs années en support technique ou en R&D selon l'offre.",
+        "Expérience de formation ou de présentation devant des chercheurs.",
+        "Français et anglais courants.",
+        "Autonomie et acceptation de déplacements fréquents."
+      ],
+      "conditions": [
+        "CDI dans les offres consultées ; déplacements d'un quart à la moitié du temps dans l'offre d'un fabricant d'instruments, jusqu'aux quatre cinquièmes dans celle d'un fabricant de séquenceurs.",
+        "Salaire non publié dans les offres consultées ; l'une mentionne un fixe, des options sur actions et une commission.",
+        "Deux postes au Kremlin-Bicêtre (télétravail occasionnel dans l'un), un poste en télétravail à Paris ou dans le nord-ouest de la France."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The field application scientist installs and demonstrates instruments or reagents at customer sites, trains users, troubleshoots their experiments and relays their feedback to product teams. The ads consulted accept a PhD but rarely require one: they mainly ask for one hands-on technique mastered at the bench and several years of experience.",
+    "week": [
+      "Run a demonstration of an instrument or a kit in a customer's lab, then train their team to use it.",
+      "Troubleshoot a customer whose experiment is not giving the expected result: technique, experimental design, software or instrument.",
+      "Optimise a protocol with a customer before or after the sale, and write an application note on it.",
+      "Relay to product and development teams the defects and needs seen at customers, and log opportunities in the CRM.",
+      "Support sales colleagues in customer meetings and represent the company at conferences.",
+      "Spend much of the week travelling, from lab to lab."
+    ],
+    "skills": [
+      {
+        "text": "Deep command of a bench technique (sequencing, PCR, cell culture, molecular biology)",
+        "phd": true
+      },
+      {
+        "text": "Experimental design, analysis and interpretation of results, protocol troubleshooting",
+        "phd": true
+      },
+      {
+        "text": "Teaching: training researchers and technicians, in person and remotely",
+        "phd": true
+      },
+      {
+        "text": "Technical writing: application notes, user documentation, knowledge bases",
+        "phd": true
+      },
+      {
+        "text": "Fluent English and French, required in two of the ads consulted",
+        "phd": true
+      },
+      {
+        "text": "Detailed knowledge of the instrument and its software, learned on the employer's product",
+        "phd": false
+      },
+      {
+        "text": "Customer service: setting expectations, keeping a commitment and staying calm when a result fails",
+        "phd": false
+      },
+      {
+        "text": "Autonomy, availability and frequent travel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads consulted accept a PhD without requiring it: a DNA sequencer maker admits it as one of three possible combinations, alongside experience building DNA libraries, and a synthetic-DNA biotech asks for \"a master's or a PhD, preferably\".",
+      "Hands-on experience with the technology being sold weighs as much as the degree: the same ads ask for cell culture, library preparation, or several years in technical support or R&D.",
+      "A junior post exists: one junior FAS ad worked under a senior FAS, in a young company making cell and gene therapy instruments.",
+      "If your thesis relied on a technique the employer sells, put it first: it is the criterion the ads test first."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source giving a field application scientist salary: Apec publishes no family of its own for this job and the ads consulted state no amount. One of them only specifies pay made of a fixed part, stock options and a commission."
+    },
+    "employers": [
+      "Sequencing and genomics instrument makers, which hire FAS for France (ad from a DNA sequencer maker).",
+      "Start-ups and tool biotechs: enzymatic DNA synthesis, instruments for producing cell and gene therapies.",
+      "Cell and gene therapy instrument makers: a junior FAS ad at a young company in the field, with travel to customers worldwide."
+    ],
+    "edge": [
+      "A sharp technique you can demonstrate: sequencing, DNA library construction, cell culture, microscopy or laboratory automation.",
+      "Evidence of teaching: a training you gave colleagues, a workshop, a written tutorial.",
+      "Experience dealing with researchers at all levels and of training or oral presentations, which a synthetic-DNA biotech's ad explicitly asks for.",
+      "Fluent French and English: two ads require it, and one of them asks for travel to sites abroad too."
+    ],
+    "pitfalls": [
+      "Believing the PhD is enough: the ads also ask for precise hands-on experience and, in one of them, several years of support or R&D.",
+      "Underestimating the travel: up to four fifths of the time in the DNA sequencer maker's ad.",
+      "Applying without knowing the instrument: the job is judged on your ability to troubleshoot a result that fails at a customer's."
+    ],
+    "notForYou": [
+      "You want to stay at the bench and keep hold of your own experiments: here, they are your customers'.",
+      "You dislike frequent travel and the pressure of an unhappy customer whose result does not work."
+    ],
+    "thisWeek": "Pick three instrument or reagent makers you used during your PhD, read their latest \"field application scientist\" ads, then note line by line which techniques asked for you have already practised and which you still need to fill.",
+    "jobAd": {
+      "title": "Field application scientist, life science instruments and reagents",
+      "employer": "Life science instrument or reagent maker, start-up or French subsidiary of a group",
+      "context": "The company sells instruments or kits whose use needs technical support. The FAS backs the sales team before the sale and customers after it, and feeds the product teams.",
+      "missions": [
+        "Run demonstrations and training at customer sites, in person or remotely.",
+        "Help customers design, run and interpret their experiments and optimise their protocols.",
+        "Diagnose performance problems and handle technical complaints.",
+        "Support sales teams before and after the sale, and track opportunities in the CRM.",
+        "Lead or follow beta tests at customers.",
+        "Write application notes, user documentation and knowledge bases.",
+        "Relay customer feedback to the product and development teams."
+      ],
+      "profile": [
+        "Master's or PhD in biology or a related field, the PhD being preferred or accepted without being required in the ads consulted.",
+        "Precise hands-on experience: DNA library preparation, cell culture, or several years in technical support or R&D depending on the ad.",
+        "Experience of training or presenting to researchers.",
+        "Fluent French and English.",
+        "Autonomy and acceptance of frequent travel."
+      ],
+      "conditions": [
+        "Permanent contract in the ads consulted; travel from a quarter to half the time in one instrument maker's ad, up to four fifths in a DNA sequencer maker's.",
+        "Salary not published in the ads consulted; one mentions a fixed part, stock options and a commission.",
+        "Two posts in Le Kremlin-Bicêtre (occasional remote work in one), one remote post in Paris or north-west France."
+      ]
+    }
+  }
+}

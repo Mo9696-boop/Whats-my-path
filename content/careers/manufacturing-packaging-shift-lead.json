@@ -1,0 +1,215 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "manufacturing-packaging-shift-lead",
+  "slug": "animateur-equipe-fabrication-conditionnement",
+  "updated": "2026-12-22",
+  "titles": [
+    "Animateur d'équipe de fabrication",
+    "Chef d'équipe de production",
+    "Chef d'équipe fabrication conditionnement",
+    "Production leader",
+    "Production team leader"
+  ],
+  "search": "chef d'équipe production",
+  "research": false,
+  "related": [
+    "production-sector-manager",
+    "bioproduction-technician",
+    "industrial-methods-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Leem, référentiel métier Animateur(trice) d'équipe de fabrication et/ou de conditionnement",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Animateur%20d%27equipe%20de%20fabrication%20et_ou%20de%20conditionnement.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chef d'Equipe de Production (F/H), Merck, Molsheim, Connexion-Emploi (offre archivée le 22/04/2025)",
+      "url": "https://www.connexion-emploi.com/fr/o/chef-d-equipe-de-production-f-h-molsheim",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Production Leader (F/H/D), Merck, Molsheim, Connexion-Emploi (offre archivée le 24/07/2026)",
+      "url": "https://www.connexion-emploi.com/en/o/production-leader-f-h-d-molsheim",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'animateur d'équipe de fabrication ou de conditionnement organise le travail d'une équipe d'opérateurs sur une ou plusieurs lignes : planning du jour, respect des procédures, traitement des écarts, indicateurs. C'est un premier poste d'encadrement, accessible avec un niveau bac à bac plus cinq et, selon le Leem, deux à cinq ans d'expérience industrielle. Pour un docteur, c'est un chemin possible vers le management de production, mais sans expérience d'atelier il passe d'abord par un poste plus technique.",
+    "week": [
+      "Répartir le travail de l'équipe selon le planning de production, en tenant compte des aléas du jour.",
+      "Intervenir quand un opérateur ou une machine dérive : décider de la mesure à prendre, appeler la maintenance ou la qualité.",
+      "Vérifier que les bonnes pratiques de fabrication et les règles de sécurité sont appliquées, et faire enregistrer chaque déviation.",
+      "Relire un dossier de lot de son secteur et suivre les actions correctives.",
+      "Accueillir et former les nouveaux arrivants et les intérimaires, puis conduire les entretiens et fixer des objectifs.",
+      "Animer un point d'équipe sur les indicateurs de sécurité, de qualité et de productivité et lancer un chantier d'amélioration."
+    ],
+    "skills": [
+      {
+        "text": "Animer une équipe, déléguer et donner du retour au quotidien",
+        "phd": false
+      },
+      {
+        "text": "Analyse des causes d'une non-conformité et de ses actions correctives",
+        "phd": true
+      },
+      {
+        "text": "Rédiger un mode opératoire ou une procédure claire",
+        "phd": true
+      },
+      {
+        "text": "Bonnes pratiques de fabrication, règles de sécurité et d'hygiène du secteur",
+        "phd": false
+      },
+      {
+        "text": "Planification de l'activité d'une équipe selon un programme de production",
+        "phd": false
+      },
+      {
+        "text": "Lecture d'indicateurs de productivité et de qualité, méthodes d'amélioration continue (Lean, six S, résolution de problème)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem décrit un métier accessible aux personnels confirmés ayant deux à cinq ans d'expérience industrielle ; les formations citées sont le bac professionnel, le bac plus deux dans un domaine industriel ou technique, et le CQP animateur d'équipe en production.",
+      "L'offre de chef d'équipe de production de Merck à Molsheim demande une formation technique de bac plus deux à bac plus cinq, de bonnes bases en mécanique et une expérience de management de proximité ; elle ne fixe pas de nombre d'années.",
+      "L'offre de production leader de Merck demande trois ans d'expérience professionnelle au moins et un diplôme de bac plus deux à bac plus cinq, généraliste ou spécialiste : un master ou un doctorat y entre dans la fourchette, à condition de montrer une expérience d'atelier."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable pour le salaire de ce poste. Les deux offres lues n'affichent aucun salaire, et les études de l'Apec ne portent que sur les cadres."
+    },
+    "employers": [
+      "Sites de production pharmaceutiques, dont le Leem décrit ce métier dans son référentiel des métiers du médicament.",
+      "Merck à Molsheim : l'offre de production leader encadre une équipe qui fabrique la gamme Mobius à usage unique en zone à atmosphère contrôlée, et l'offre de chef d'équipe porte sur l'atelier Steritest."
+    ],
+    "edge": [
+      "Montrer que vous avez déjà dirigé des personnes, même en encadrant des stagiaires ou en animant une équipe de laboratoire.",
+      "Connaître les règles de qualité qui encadrent l'atelier (bonnes pratiques de fabrication, ISO, déviations) et savoir les expliquer simplement à une équipe.",
+      "Avoir une idée claire de ce que veulent dire sécurité, qualité, délais et coûts dans un atelier, le vocabulaire des annonces de Merck."
+    ],
+    "pitfalls": [
+      "Arriver sans connaissance de l'atelier : le Leem et les annonces valorisent l'expérience industrielle du terrain avant le diplôme.",
+      "Croire que l'encadrement se résume à de l'organisation : une grande partie du poste est le contact avec des opérateurs et la gestion de conflits."
+    ],
+    "notForYou": [
+      "Vous préférez travailler seul sur un sujet technique plutôt qu'avec une équipe d'opérateurs.",
+      "Vous ne voulez pas gérer un planning, des absences et des priorités changeantes."
+    ],
+    "thisWeek": "Relevez dans la fiche du Leem trois activités d'encadrement que vous avez déjà faites, par exemple former un stagiaire ou répartir des tâches, et préparez une phrase pour chacune.",
+    "jobAd": {
+      "title": "Chef d'équipe de production (fabrication et/ou conditionnement)",
+      "employer": "Site de production pharmaceutique",
+      "context": "Un site de production pharmaceutique recrute un chef d'équipe pour animer une équipe d'opérateurs dans un atelier, avec les services méthodes, qualité et planning.",
+      "missions": [
+        "Animer l'équipe pour atteindre les objectifs de sécurité, de personnel, de qualité, de délais, de coûts et d'innovation.",
+        "Valider et exécuter le plan de production de la semaine et adapter les moyens aux besoins.",
+        "Accueillir, former et suivre les collaborateurs, fixer leurs objectifs et conduire les entretiens d'évaluation.",
+        "Faire appliquer les bonnes pratiques de fabrication, les normes ISO et les règles de sécurité de l'atelier.",
+        "Conduire des projets d'amélioration continue avec les méthodes Lean et soutenir l'autonomie des opérateurs.",
+        "Optimiser les ressources techniques avec la maintenance."
+      ],
+      "profile": [
+        "Formation technique de bac plus deux à bac plus cinq, généraliste ou spécialiste, avec de bonnes bases en mécanique.",
+        "Expérience du fonctionnement d'un atelier de production et du management de proximité ; trois ans d'expérience professionnelle au moins pour le poste de production leader.",
+        "Aisance en communication, animation d'équipe, analyse, prise de décision et gestion de projet.",
+        "Rigueur, autonomie, pragmatisme et sens des résultats.",
+        "Anglais ou allemand apprécié."
+      ],
+      "conditions": [
+        "CDI dans les deux offres de Merck à Molsheim ; les horaires ne sont pas précisés (offres archivées).",
+        "Aucun salaire n'est affiché dans les offres lues."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The manufacturing or packaging team lead organises the work of a team of operators on one or more lines: the day's schedule, compliance with procedures, handling of deviations, indicators. It is a first management post, open with a level between a vocational baccalaureate and a five-year degree and, according to Leem, two to five years of industrial experience. For a doctor, it is one possible path to production management, but without shop-floor experience you start with a more technical post.",
+    "week": [
+      "Distribute the team's work according to the production schedule, allowing for the day's surprises.",
+      "Step in when an operator or a machine drifts: decide the action to take, call maintenance or quality.",
+      "Check that good manufacturing practice and safety rules are applied, and have each deviation recorded.",
+      "Review a batch record from your area and follow the corrective actions.",
+      "Welcome and train newcomers and temporary staff, then hold reviews and set objectives.",
+      "Run a team meeting on safety, quality and productivity indicators and start an improvement project."
+    ],
+    "skills": [
+      {
+        "text": "Leading a team, delegating and giving feedback day to day",
+        "phd": false
+      },
+      {
+        "text": "Analysing the causes of a non-conformity and its corrective actions",
+        "phd": true
+      },
+      {
+        "text": "Writing a clear operating procedure",
+        "phd": true
+      },
+      {
+        "text": "Good manufacturing practice, safety and hygiene rules of the area",
+        "phd": false
+      },
+      {
+        "text": "Planning a team's activity against a production programme",
+        "phd": false
+      },
+      {
+        "text": "Reading productivity and quality indicators, continuous improvement methods (Lean, six S, problem solving)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem describes a job open to experienced staff with two to five years of industrial experience; the training cited is a vocational baccalaureate, a two-year degree in an industrial or technical field, and the production team leader qualification certificate.",
+      "The Merck production team leader ad in Molsheim asks for technical training from a two-year degree to a five-year degree, a good grasp of mechanics and experience in close-up management; it sets no number of years.",
+      "The Merck production leader ad asks for at least three years of professional experience and a degree from a two-year to a five-year level, generalist or specialist: a master's or a doctorate fits the range, provided you show shop-floor experience."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source for the salary of this post. The two ads read show no salary, and Apec studies only cover managers."
+    },
+    "employers": [
+      "Pharmaceutical production sites, for which Leem describes this job in its reference of medicine industry jobs.",
+      "Merck in Molsheim: the production leader ad manages a team that makes the single-use Mobius range in a controlled-atmosphere area, and the team leader ad covers the Steritest workshop."
+    ],
+    "edge": [
+      "Showing that you have already led people, even by supervising trainees or running a laboratory team.",
+      "Knowing the quality rules that frame the workshop (good manufacturing practice, ISO, deviations) and being able to explain them simply to a team.",
+      "Having a clear idea of what safety, quality, delivery and cost mean in a workshop, the vocabulary of the Merck ads."
+    ],
+    "pitfalls": [
+      "Arriving with no knowledge of the workshop: Leem and the ads value hands-on industrial experience before the degree.",
+      "Thinking that management boils down to organisation: a large part of the job is contact with operators and handling conflict."
+    ],
+    "notForYou": [
+      "You prefer working alone on a technical subject rather than with a team of operators.",
+      "You do not want to manage a schedule, absences and changing priorities."
+    ],
+    "thisWeek": "Pick out in the Leem sheet three management activities you have already done, for example training a trainee or allocating tasks, and prepare one sentence for each.",
+    "jobAd": {
+      "title": "Production team leader (manufacturing and/or packaging)",
+      "employer": "Pharmaceutical production site",
+      "context": "A pharmaceutical production site is hiring a team leader to run a team of operators in a workshop, with the methods, quality and planning departments.",
+      "missions": [
+        "Lead the team to meet the objectives of safety, people, quality, delivery, cost and innovation.",
+        "Validate and carry out the week's production plan and adapt resources to needs.",
+        "Welcome, train and follow staff, set their objectives and hold appraisal reviews.",
+        "Have good manufacturing practice, ISO standards and the workshop's safety rules applied.",
+        "Lead continuous improvement projects with Lean methods and support operator autonomy.",
+        "Optimise technical resources with maintenance."
+      ],
+      "profile": [
+        "Technical training from a two-year to a five-year degree, generalist or specialist, with a good grasp of mechanics.",
+        "Experience of how a production workshop runs and of close-up management; at least three years of professional experience for the production leader post.",
+        "Ease in communication, team leadership, analysis, decision making and project management.",
+        "Rigour, autonomy, pragmatism and a sense of results.",
+        "English or German appreciated."
+      ],
+      "conditions": [
+        "Permanent contract in both Merck ads in Molsheim; working hours are not specified (archived ads).",
+        "No salary is shown in the ads read."
+      ]
+    }
+  }
+}

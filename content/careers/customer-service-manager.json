@@ -1,0 +1,270 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "customer-service-manager",
+  "slug": "responsable-service-client",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable service client",
+    "Responsable ADV",
+    "Chargé de clientèle",
+    "Chargé de relation client",
+    "Responsable relation client",
+    "Customer service manager"
+  ],
+  "search": "responsable service client",
+  "research": false,
+  "related": [
+    "technical-services-director",
+    "key-account-manager",
+    "technical-sales-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Responsable service client",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Responsable-service-client.pdf"
+    },
+    {
+      "name": "Snitem, fiche métier Chargé de clientèle",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/10/Charge-de-clientele.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable ADV et ADS, fabricant de dispositifs médicaux, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/responsable-adv-et-ads-fh/ref/jn-102026-7130203",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable Service Clients, laboratoire d'analyses environnementales du groupe Eurofins, SmartRecruiters (offre expirée)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/743999715013883-responsable-service-clients-f-h-laboratoire-d-analyses",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable du service client veille à la satisfaction et à la fidélisation des clients, de la gestion des devis et des commandes jusqu'au traitement des réclamations, et encadre une petite équipe. C'est un métier de gestion plus que de science : la fiche du Snitem demande trois à cinq ans de relation client, et la double compétence scientifique et commerciale y est très appréciée.",
+    "week": [
+      "Suivre le traitement des commandes, des devis et des livraisons, de la réception jusqu'à la facturation.",
+      "Gérer une réclamation ou un litige avec le client et coordonner la réponse avec la logistique, la qualité et l'équipe technique.",
+      "Suivre les indicateurs de service : délais, taux de service, satisfaction des clients.",
+      "Animer et former l'équipe de chargés de clientèle ou de coordinateurs de projets.",
+      "Mettre à jour les procédures de traitement et corriger les données clients dans le système.",
+      "Répondre à un appel d'offres ou suivre un contrat de service avec les commerciaux."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension technique des produits et des services vendus, pour reformuler le besoin du client",
+        "phd": true
+      },
+      {
+        "text": "Analyse de données et suivi d'indicateurs pour adapter l'activité",
+        "phd": true
+      },
+      {
+        "text": "Communication claire à l'écrit et à l'oral",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel et technique, cité par la fiche du Snitem",
+        "phd": true
+      },
+      {
+        "text": "Gestion des commandes, des délais de livraison et de la facturation dans un système de gestion (SAP cité dans une offre)",
+        "phd": false
+      },
+      {
+        "text": "Traitement des réclamations et des litiges, et pilotage de la qualité du service",
+        "phd": false
+      },
+      {
+        "text": "Management et formation d'une équipe",
+        "phd": false
+      },
+      {
+        "text": "Outil CRM et connaissance de la réglementation applicable à l'activité",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem pour le responsable du service client demande trois à cinq ans d'expérience minimum dans la relation ou la gestion client, et un master de commerce ou de marketing, de gestion, ou un diplôme d'ingénieur.",
+      "Pour le chargé de clientèle, la même source cite un niveau bac plus deux à bac plus cinq avec une spécialisation commerciale, scientifique ou d'ingénieur (biologie, biochimie, immunologie, pharmacie) ; une première expérience ou un stage significatif est recommandé et la double compétence scientifique et commerciale est particulièrement appréciée.",
+      "Une offre d'un laboratoire d'analyses demandait un bac plus trois ou cinq en commerce ou en chimie, la connaissance du secteur de l'environnement (analyses de polluants dans l'eau, l'air et l'amiante) étant appréciée sans être obligatoire.",
+      "Aucune source consultée ne cite le doctorat pour ce poste : les profils décrits viennent du commerce, de la chimie ou d'un diplôme scientifique, avec une première expérience du service client."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de la relation clients » (dont responsable de la relation clients et responsable service après-vente) : médiane de 54 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 39 et 91 k€ (édition 2025).",
+          "source": 2
+        },
+        {
+          "text": "Famille Apec « les métiers de l'administration des ventes » : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 66 k€ ; 43 % ont une part variable, de 4 000 € en médiane (édition 2025).",
+          "source": 2
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une offre consultée annonce un montant, repris dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux : la fiche du Snitem décrit ce poste pour le secteur et l'offre consultée émane d'un fabricant de dispositifs médicaux en sciences de la vie, à Roissy-en-France.",
+      "Laboratoires d'analyses, dont le service client suit les analyses, les délais et les réclamations de clients industriels (offre d'un laboratoire d'analyses environnementales)."
+    ],
+    "edge": [
+      "La double compétence scientifique et commerciale, particulièrement appréciée selon la fiche du Snitem pour les chargés de clientèle.",
+      "La connaissance du secteur de l'environnement, appréciée dans l'offre du laboratoire, ou du domaine des produits vendus.",
+      "La maîtrise d'un outil de gestion des commandes et des données clients, citée dans l'offre du fabricant (SAP).",
+      "Une première expérience en service client, en administration des ventes ou en support technique."
+    ],
+    "pitfalls": [
+      "Croire que le service client est un poste d'accueil sans enjeu : l'offre consultée porte sur l'organisation des commandes, les appels d'offres et les contrats de service.",
+      "Viser directement un poste de responsable : la fiche du Snitem demande trois à cinq ans de relation client.",
+      "Sous-estimer le rôle de l'outil : une offre cite SAP et des outils d'intelligence artificielle parmi les compétences."
+    ],
+    "notForYou": [
+      "Vous voulez un poste de recherche ou d'analyse scientifique : ce poste gère des commandes, des délais et des réclamations.",
+      "Vous supportez mal la gestion d'urgences et de clients mécontents au quotidien."
+    ],
+    "thisWeek": "Lisez la fiche du Snitem sur le chargé de clientèle et une offre de responsable service client dans un laboratoire ou chez un fabricant, puis notez ce qui, dans votre parcours, prouve votre rigueur dans le suivi de délais et de données.",
+    "jobAd": {
+      "title": "Responsable service client ou ADV, produits de santé ou de laboratoire",
+      "employer": "Fabricant de dispositifs médicaux ou laboratoire d'analyses",
+      "context": "L'entreprise veut fiabiliser le traitement des commandes et la satisfaction des clients et confie une équipe à un responsable.",
+      "missions": [
+        "Organiser le traitement des commandes, de la réception à la livraison.",
+        "Fiabiliser les données clients, les conditions commerciales et les saisies dans les outils.",
+        "Suivre les demandes clients et les informer de l'avancement de leurs commandes.",
+        "Coordonner les clients, les services internes et les logisticiens, et gérer les anomalies.",
+        "Suivre les indicateurs : appels d'offres, contrats de service, satisfaction.",
+        "Encadrer l'équipe et suivre sa performance.",
+        "Gérer un portefeuille de clients industriels, les fidéliser et développer le chiffre d'affaires."
+      ],
+      "profile": [
+        "Formation de niveau bac plus trois ou bac plus cinq en commerce ou en chimie, selon l'offre du laboratoire.",
+        "Maîtrise de l'administration des ventes et rigueur sur les outils, SAP cité.",
+        "Connaissance du secteur de l'environnement appréciée, non obligatoire (offre du laboratoire).",
+        "Capacité d'analyse et communication claire à l'écrit et à l'oral.",
+        "Aucun doctorat cité dans les offres consultées."
+      ],
+      "conditions": [
+        "CDI dans l'offre du fabricant ; temps complet dans celle du laboratoire ; équipe de cinq personnes dans l'une, de trois coordinateurs dans l'autre ; télétravail possible dans l'offre du fabricant.",
+        "Salaire de 57 000 à 68 000 € brut par an (offre Responsable ADV et ADS, Michael Page, consultée en décembre 2026).",
+        "Salaire non précisé dans l'offre du laboratoire d'analyses."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The customer service manager looks after customer satisfaction and loyalty, from quotes and orders to complaint handling, and leads a small team. It is a management job more than a science one: the Snitem sheet asks for three to five years in customer relations, and a dual scientific and commercial skill set is highly valued there.",
+    "week": [
+      "Follow order, quote and delivery processing, from receipt to invoicing.",
+      "Handle a complaint or dispute with the customer and coordinate the answer with logistics, quality and the technical team.",
+      "Follow service indicators: lead times, service rate, customer satisfaction.",
+      "Lead and train the team of customer officers or project coordinators.",
+      "Update processing procedures and correct customer data in the system.",
+      "Answer a tender or follow a service contract with sales colleagues."
+    ],
+    "skills": [
+      {
+        "text": "Technical understanding of the products and services sold, to reformulate the customer's need",
+        "phd": true
+      },
+      {
+        "text": "Data analysis and indicator tracking to adapt the activity",
+        "phd": true
+      },
+      {
+        "text": "Clear written and spoken communication",
+        "phd": true
+      },
+      {
+        "text": "Professional and technical English, cited by the Snitem sheet",
+        "phd": true
+      },
+      {
+        "text": "Managing orders, delivery lead times and invoicing in a management system (SAP named in one ad)",
+        "phd": false
+      },
+      {
+        "text": "Handling complaints and disputes, and steering service quality",
+        "phd": false
+      },
+      {
+        "text": "Managing and training a team",
+        "phd": false
+      },
+      {
+        "text": "CRM tool and knowledge of the regulation applying to the activity",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem sheet for the customer service manager asks for at least three to five years of experience in customer relations or management, and a master's in business or marketing, in management, or an engineering degree.",
+      "For the customer officer, the same source cites a level from two to five years after the baccalaureate with a commercial, scientific or engineering specialisation (biology, biochemistry, immunology, pharmacy); a first experience or a significant internship is recommended and a dual scientific and commercial skill set is particularly valued.",
+      "One analytical laboratory ad asked for a three- or five-year degree in business or chemistry, knowledge of the environment sector (pollutant analyses in water, air and asbestos) being appreciated but not required.",
+      "No source consulted cites the doctorate for this post: the profiles described come from business, chemistry or a scientific degree, with a first experience of customer service."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"customer relations jobs\" (including customer relations manager and after-sales service manager): median of €54k gross per year (fixed plus variable) for private-sector managers; 80% earn between €39k and €91k (2025 edition).",
+          "source": 2
+        },
+        {
+          "text": "Apec family \"sales administration jobs\": median of €49k gross per year for private-sector managers; 80% earn between €37k and €66k; 43% have a variable part, median €4,000 (2025 edition).",
+          "source": 2
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. One ad consulted states an amount, listed in the typical job ad."
+    },
+    "employers": [
+      "Medical device manufacturers: the Snitem sheet describes this post for the sector and one ad consulted comes from a company making medical devices.",
+      "Analytical laboratories, whose customer service follows analyses, lead times and complaints from industrial customers (ad from an environmental analysis laboratory)."
+    ],
+    "edge": [
+      "A dual scientific and commercial skill set, particularly valued according to the Snitem sheet for customer officers.",
+      "Knowledge of the environment sector, appreciated in the laboratory's ad, or of the field of the products sold.",
+      "Command of an order and customer data management tool, cited in the manufacturer's ad (SAP).",
+      "A first experience in customer service, sales administration or technical support."
+    ],
+    "pitfalls": [
+      "Believing customer service is a front-desk post with no stakes: the ad consulted covers order organisation, tenders and service contracts.",
+      "Aiming directly at a manager post: the Snitem sheet asks for three to five years of customer relations.",
+      "Underestimating the role of the tool: one ad cites SAP and artificial intelligence tools among the skills."
+    ],
+    "notForYou": [
+      "You want a research or scientific analysis post: this post handles orders, lead times and complaints.",
+      "You cannot stand handling emergencies and unhappy customers every day."
+    ],
+    "thisWeek": "Read the Snitem sheet on the customer officer and a customer service manager ad in a laboratory or at a manufacturer, then note what in your background proves your rigour in tracking lead times and data.",
+    "jobAd": {
+      "title": "Customer service or sales administration manager, health or laboratory products",
+      "employer": "Medical device manufacturer or analytical laboratory",
+      "context": "The company wants to make order processing and customer satisfaction more reliable and entrusts a team to a manager.",
+      "missions": [
+        "Organise order processing, from receipt to delivery.",
+        "Make customer data, commercial terms and tool entries reliable.",
+        "Follow customer requests and inform them of the progress of their orders.",
+        "Coordinate customers, internal departments and logistics providers, and handle anomalies.",
+        "Follow indicators: tenders, service contracts, satisfaction.",
+        "Lead the team and follow its performance.",
+        "Manage a portfolio of industrial customers, retain them and grow revenue."
+      ],
+      "profile": [
+        "Training at three- or five-year level in business or chemistry, depending on the laboratory's ad.",
+        "Command of sales administration and rigour with tools, SAP cited.",
+        "Knowledge of the environment sector appreciated, not required (laboratory's ad).",
+        "Analytical ability and clear written and spoken communication.",
+        "No doctorate cited in the ads consulted."
+      ],
+      "conditions": [
+        "Permanent contract in the manufacturer's ad; full time in the laboratory's; a team of five in one, of three coordinators in the other; remote work possible in the manufacturer's ad.",
+        "Salary of €57,000 to €68,000 gross per year (Responsable ADV et ADS ad, Michael Page, consulted December 2026).",
+        "Salary not stated in the analytical laboratory's ad."
+      ]
+    }
+  }
+}

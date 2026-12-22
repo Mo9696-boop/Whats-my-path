@@ -1,0 +1,243 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "agri-food-process-engineer",
+  "slug": "ingenieur-procedes-agroalimentaire",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur R&D agroalimentaire",
+    "Ingénieur procédés agroalimentaire",
+    "Ingénieur développement produits laitiers",
+    "Responsable industrialisation et amélioration continue",
+    "Food process engineer"
+  ],
+  "search": "ingénieur R&D agroalimentaire",
+  "research": false,
+  "related": [
+    "food-quality-safety-specialist",
+    "industrial-methods-engineer",
+    "sensory-analyst"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur R&D Agroalimentaire - Développement de Produits Laitiers, industriel laitier recruté par un cabinet (Archamps), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/valoris-developpement/jobs/ingenieur-r-d-agroalimentaire-developpement-de-produits-laitiers-h-f_archamps",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable industrialisation & amélioration continue, Nutripure (Toulouse), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/nutripure/jobs/ingenieur-e-donnees-techniques-optimisation-industrielle-sport-sante_toulouse",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur en agroalimentaire met au point des recettes et des procédés de fabrication, de l'essai en atelier pilote à l'industrialisation en usine. C'est un métier de passage à l'échelle : il faut que ce qui marche au laboratoire donne un produit sûr, au bon coût, sur des équipements existants. Les offres lues demandent un diplôme d'ingénieur en agroalimentaire ou un niveau ingénieur en industrialisation, pas un doctorat.",
+    "week": [
+      "Concevoir et optimiser des recettes et des formulations par des essais au laboratoire et en atelier pilote.",
+      "Analyser les résultats des essais, ajuster la recette ou le procédé et rédiger la documentation technique.",
+      "Accompagner l'industrialisation d'un nouveau produit avec la production, pour valider la faisabilité en usine.",
+      "Définir un procédé de fabrication et valider sa faisabilité en coût, délai, capacité et qualité avec des partenaires industriels.",
+      "Suivre des indicateurs industriels (coût de revient, taux de non-conformité, performance des fournisseurs) et proposer des améliorations."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'essais et analyse des résultats",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de documentation technique et suivi de projet",
+        "phd": true
+      },
+      {
+        "text": "Procédés de transformation des aliments (par exemple le lait) et contraintes d'industrialisation",
+        "phd": false
+      },
+      {
+        "text": "Formulation et optimisation de recettes",
+        "phd": false
+      },
+      {
+        "text": "Mise à l'échelle du laboratoire au pilote puis à l'usine",
+        "phd": false
+      },
+      {
+        "text": "Amélioration continue : Lean, Six Sigma, Kaizen",
+        "phd": false
+      },
+      {
+        "text": "ERP et données techniques (nomenclatures, gammes), Excel et outils de pilotage",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Poste de R&D chez un industriel : l'offre d'ingénieur R&D produits laitiers, publiée par un cabinet pour un industriel laitier, demandait un diplôme d'ingénieur en agroalimentaire ou équivalent et une expérience en R&D alimentaire, de préférence en laitier, sans durée précisée.",
+      "Poste d'industrialisation : l'offre de Nutripure demandait un diplôme d'ingénieur en génie industriel, supply chain ou méthodes, avec plus de deux ans d'expérience, de préférence en secteur réglementé (alimentaire, pharmaceutique, cosmétique).",
+      "Les deux offres visent un ingénieur et ne citent pas le doctorat : c'est un point d'entrée par un stage ou une première mission de R&D appliquée, la thèse montrant une capacité à conduire un projet d'expérimentation jusqu'au résultat."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique », dont l'ingénieur agroalimentaire : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Cette famille regroupe des cadres déjà en poste (biotechnologies, biomédical, formulation, agroalimentaire), tous âges confondus ; ce ne sont pas des salaires d'embauche. L'offre d'industrialisation de Nutripure annonçait un salaire pour plus de deux ans d'expérience (voir la fiche de poste type)."
+    },
+    "employers": [
+      "Industriels laitiers, comme celui recruté par le cabinet de l'offre d'Archamps, avec un service R&D de la recette à l'industrialisation.",
+      "Marques alimentaires de nutrition et de compléments, comme Nutripure à Toulouse, qui structure son industrialisation avec des fabricants partenaires.",
+      "Cabinets de recrutement spécialisés qui publient les offres sans nommer leur client."
+    ],
+    "edge": [
+      "Avoir déjà changé d'échelle : du laboratoire au pilote, ou d'un petit volume à un volume plus grand.",
+      "Parler coût de revient, capacité de ligne, qualité et délai en plus de la science de la recette.",
+      "Une première familiarité avec l'ERP, les nomenclatures et les indicateurs industriels, citée par l'offre de Nutripure."
+    ],
+    "pitfalls": [
+      "Rester sur la science de l'aliment sans montrer que vous comprenez les contraintes de l'usine.",
+      "Viser un poste de R&D laitier alors que les offres demandent déjà de l'expérience dans le secteur.",
+      "Négliger l'anglais et les outils de données (ERP, Excel, BI) que les offres citent."
+    ],
+    "notForYou": [
+      "Vous préférez élucider un mécanisme plutôt que livrer une recette fabricable à un coût donné.",
+      "Le travail en usine, avec ses équipes de production et ses déplacements chez les sous-traitants, ne vous attire pas."
+    ],
+    "thisWeek": "Lisez l'offre d'ingénieur R&D produits laitiers et celle d'industrialisation de Nutripure. Pour chacune, listez les verbes de mission (concevoir, valider, piloter) et notez un exemple de votre thèse où vous avez fait la même chose.",
+    "jobAd": {
+      "title": "Ingénieur(e) R&D agroalimentaire (développement de produits et industrialisation)",
+      "employer": "Industriel de l'agroalimentaire",
+      "context": "L'ingénieur rejoint le service Recherche & Développement, qui conduit des projets d'innovation de la conception des recettes jusqu'à leur industrialisation. Les offres lues se répartissent entre un poste de R&D produits laitiers et un poste d'industrialisation dans une marque de compléments.",
+      "missions": [
+        "Concevoir et développer de nouvelles recettes, et mener les essais au laboratoire et en atelier pilote.",
+        "Optimiser la formulation et analyser les résultats des essais pour ajuster la recette.",
+        "Améliorer les procédés de fabrication et les produits existants.",
+        "Accompagner l'industrialisation de nouveaux produits avec la production et valider leur faisabilité en coût, délai, capacité et qualité.",
+        "Suivre la performance industrielle : coût de revient, taux de non-conformité, performance des fournisseurs, et piloter l'amélioration continue.",
+        "Rédiger la documentation technique, suivre les projets et assurer la veille sur les innovations et la réglementation."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur en agroalimentaire ou équivalent (R&D produits laitiers) ; diplôme d'ingénieur en génie industriel, supply chain ou méthodes (industrialisation).",
+        "Expérience en R&D alimentaire, de préférence en laitier (durée non précisée) ; plus de deux ans en industrialisation pour le second poste.",
+        "Connaissance des procédés de transformation du lait, de la formulation et des contraintes d'industrialisation.",
+        "ERP, données techniques (nomenclatures, gammes), indicateurs de performance industrielle, méthodes Lean, Six Sigma, Kaizen.",
+        "Curiosité, créativité, rigueur ; anglais professionnel exigé pour le poste d'industrialisation."
+      ],
+      "conditions": [
+        "CDI à Archamps (Haute-Savoie) pour le poste de R&D laitier ; CDI à Toulouse, nouvellement créé, pour le poste d'industrialisation.",
+        "Salaire non précisé pour le poste de R&D ; pour le poste d'industrialisation, 40 000 à 45 000 € par an (offre Responsable industrialisation & amélioration continue, Welcome to the Jungle, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The food process engineer develops recipes and manufacturing processes, from pilot plant trial to factory industrialisation. It is a scale-up job: what works in the laboratory must give a safe product, at the right cost, on existing equipment. The ads read ask for a food engineering degree or an engineer level in industrialisation, not a PhD.",
+    "week": [
+      "Design and optimise recipes and formulations through laboratory and pilot plant trials.",
+      "Analyse trial results, adjust the recipe or process and write the technical documentation.",
+      "Support the industrialisation of a new product with production, to confirm factory feasibility.",
+      "Define a manufacturing process and validate its feasibility in cost, lead time, capacity and quality with industrial partners.",
+      "Follow industrial indicators (cost price, non-conformity rate, supplier performance) and propose improvements."
+    ],
+    "skills": [
+      {
+        "text": "Trial design and analysis of results",
+        "phd": true
+      },
+      {
+        "text": "Writing technical documentation and following a project",
+        "phd": true
+      },
+      {
+        "text": "Food processing (for example milk) and industrialisation constraints",
+        "phd": false
+      },
+      {
+        "text": "Recipe formulation and optimisation",
+        "phd": false
+      },
+      {
+        "text": "Scale-up from laboratory to pilot then factory",
+        "phd": false
+      },
+      {
+        "text": "Continuous improvement: Lean, Six Sigma, Kaizen",
+        "phd": false
+      },
+      {
+        "text": "ERP and technical data (bills of materials, routings), Excel and management tools",
+        "phd": false
+      },
+      {
+        "text": "Professional English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "An R&D post at a manufacturer: the dairy R&D engineer ad, published by an agency for a dairy manufacturer, asked for a food engineering degree or equivalent and food R&D experience, preferably in dairy, with no length stated.",
+      "An industrialisation post: the Nutripure ad asked for an engineering degree in industrial engineering, supply chain or methods, with more than two years of experience, preferably in a regulated sector (food, pharma, cosmetics).",
+      "Both ads target an engineer and do not mention the PhD: this is an entry point through an internship or a first applied R&D assignment, the thesis showing an ability to carry an experimental project through to a result."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\", which includes the food engineer: median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "This family groups managers already in post (biotechnology, biomedical, formulation, food), all ages together; they are not starting salaries. The Nutripure industrialisation ad stated a salary for more than two years of experience (see the typical job ad)."
+    },
+    "employers": [
+      "Dairy manufacturers, such as the one recruited by the agency in the Archamps ad, with an R&D department from recipe to industrialisation.",
+      "Food nutrition and supplement brands, such as Nutripure in Toulouse, which structures its industrialisation with partner manufacturers.",
+      "Specialist recruitment agencies that publish ads without naming their client."
+    ],
+    "edge": [
+      "Having already scaled up: from laboratory to pilot, or from a small volume to a larger one.",
+      "Talking cost price, line capacity, quality and lead time in addition to the science of the recipe.",
+      "A first familiarity with ERP, bills of materials and industrial indicators, cited in the Nutripure ad."
+    ],
+    "pitfalls": [
+      "Staying on food science without showing that you understand factory constraints.",
+      "Aiming at a dairy R&D post when the ads already ask for experience in the sector.",
+      "Neglecting the English and the data tools (ERP, Excel, BI) that the ads cite."
+    ],
+    "notForYou": [
+      "You prefer to elucidate a mechanism rather than deliver a recipe that can be made at a given cost.",
+      "Factory work, with its production teams and visits to subcontractors, does not appeal to you."
+    ],
+    "thisWeek": "Read the dairy R&D engineer ad and the Nutripure industrialisation ad. For each, list the mission verbs (design, validate, run) and note an example from your thesis where you did the same thing.",
+    "jobAd": {
+      "title": "Food R&D engineer (product development and industrialisation)",
+      "employer": "Food manufacturer",
+      "context": "The engineer joins the Research & Development department, which runs innovation projects from recipe design to industrialisation. The ads read split between a dairy R&D post and an industrialisation post at a supplement brand.",
+      "missions": [
+        "Design and develop new recipes, and run laboratory and pilot plant trials.",
+        "Optimise the formulation and analyse trial results to adjust the recipe.",
+        "Improve manufacturing processes and existing products.",
+        "Support the industrialisation of new products with production and validate their feasibility in cost, lead time, capacity and quality.",
+        "Follow industrial performance: cost price, non-conformity rate, supplier performance, and drive continuous improvement.",
+        "Write technical documentation, follow projects and watch innovations and regulation."
+      ],
+      "profile": [
+        "A food engineering degree or equivalent (dairy R&D); an engineering degree in industrial engineering, supply chain or methods (industrialisation).",
+        "Food R&D experience, preferably in dairy (length not stated); more than two years in industrialisation for the second post.",
+        "Knowledge of milk processing, formulation and industrialisation constraints.",
+        "ERP, technical data (bills of materials, routings), industrial performance indicators, Lean, Six Sigma, Kaizen methods.",
+        "Curiosity, creativity, rigour; professional English required for the industrialisation post."
+      ],
+      "conditions": [
+        "Permanent contract in Archamps (Haute-Savoie) for the dairy R&D post; newly created permanent contract in Toulouse for the industrialisation post.",
+        "Salary not stated for the R&D post; for the industrialisation post, €40,000 to €45,000 per year (Responsable industrialisation & amélioration continue ad, Welcome to the Jungle, consulted December 2026)."
+      ]
+    }
+  }
+}

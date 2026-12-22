@@ -1,0 +1,207 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "flavorist",
+  "slug": "aromaticien",
+  "updated": "2026-12-22",
+  "titles": [
+    "Aromaticien",
+    "Aromaticien Formula Management",
+    "Compositeur d'arômes alimentaires",
+    "Chimiste des arômes",
+    "Flavorist"
+  ],
+  "search": "aromaticien arômes alimentaires",
+  "research": false,
+  "related": [
+    "perfumer",
+    "sensory-analyst",
+    "agri-food-process-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Aromaticien H/F, Michael Page (Cannes), michaelpage.fr (mise à jour le 18 décembre 2026)",
+      "url": "https://www.michaelpage.fr/job-detail/aromaticien-hf/ref/jn-122026-7168175",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Aromaticien(ne) Formula Management H/F, Mane (Le Bar-sur-Loup), site recrutement Mane (CDD de huit mois)",
+      "url": "https://hrs.emea.mane.com/offre-de-emploi/emploi-aromaticien-ne-formula-management-h-f_1961.aspx",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'aromaticien compose les arômes qui donnent leur goût aux aliments et aux boissons : il combine des molécules aromatisantes pour obtenir un profil précis, le teste avec les clients et l'adapte aux contraintes du produit final et de la réglementation. Les deux offres lues sont situées dans les Alpes-Maritimes et visent soit un bac plus cinq en sciences alimentaires ou en chimie des arômes avec une première expérience, soit un aromaticien confirmé : aucune ne vise un docteur.",
+    "week": [
+      "Composer et ajuster une formule d'arôme pour un profil demandé par un client, en testant les variantes à l'olfaction et en dégustation.",
+      "Adapter la formule à la matrice du produit (boisson, produit laitier, confiserie) et à son procédé de fabrication.",
+      "Suivre l'ensemble des formules de l'entreprise : mise à jour, cohérence et conformité à la réglementation.",
+      "Présenter un projet ou une proposition d'arôme à un client ou aux équipes commerciales.",
+      "Travailler avec les évaluateurs, les analystes et les équipes réglementaires sur la qualité et l'innocuité des formules."
+    ],
+    "skills": [
+      {
+        "text": "Sens de l'évaluation olfactive et gustative, mémoire des molécules et des matières premières",
+        "phd": false
+      },
+      {
+        "text": "Chimie des arômes : molécules aromatisantes, réactivité, stabilité dans une matrice",
+        "phd": true
+      },
+      {
+        "text": "Analyse chimique des composés volatils (chromatographie gazeuse)",
+        "phd": true
+      },
+      {
+        "text": "Réglementation applicable aux arômes et aux denrées alimentaires",
+        "phd": false
+      },
+      {
+        "text": "Gestion de formules et d'une base de données de composition",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel et relation client",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Poste de formulation junior : l'offre de Mane, un CDD de huit mois au Bar-sur-Loup pour l'équipe de gestion des formules, demandait un niveau bac plus cinq en sciences alimentaires ou chimie des arômes, avec une première expérience d'un à trois ans en aromatique.",
+      "Poste d'aromaticien confirmé : l'offre de Michael Page, à Cannes, visait un aromaticien avec idéalement sept à dix ans d'expérience, un diplôme en chimie ou en sciences alimentaires, et une bonne connaissance des matières premières et de la réglementation.",
+      "Aucune des deux offres lues ne vise un docteur. Un doctorat en chimie organique ou analytique donne la base scientifique, mais il faut ajouter un stage ou un premier poste dans une maison d'arômes, car l'olfaction et la formulation s'apprennent en atelier."
+    ],
+    "salary": {
+      "items": [],
+      "note": "L'offre de Michael Page indique une fourchette de salaire pour un aromaticien confirmé (voir la fiche de poste type). Je n'ai pas trouvé de source publique fiable sur le salaire d'un aromaticien débutant ; l'offre de Mane n'affichait pas de salaire."
+    },
+    "employers": [
+      "Sociétés d'arômes, comme Mane au Bar-sur-Loup (Alpes-Maritimes).",
+      "Cabinets de recrutement qui publient des offres d'aromaticien sans nommer leur client, comme Michael Page pour un poste à Cannes."
+    ],
+    "edge": [
+      "Une forte base en chimie organique et en analyse de composés volatils, qui permet de comprendre pourquoi un arôme se dégrade dans une boisson ou un produit laitier.",
+      "Un stage dans une maison d'arômes, qui montre que votre nez et votre goût sont entraînés.",
+      "Des connaissances solides de la réglementation applicable aux arômes, citée dans l'offre de Michael Page."
+    ],
+    "pitfalls": [
+      "Penser que le doctorat remplace le nez : sans entraînement olfactif, la formulation reste théorique.",
+      "Viser un poste d'aromaticien confirmé de sept à dix ans d'expérience sans passer par un poste junior.",
+      "Sous-estimer la géographie : les deux offres lues sont dans les Alpes-Maritimes."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas travailler dans les Alpes-Maritimes, où se trouvent les deux offres lues.",
+      "Vous préférez la recherche sur un mécanisme à la composition répétée de formules pour des clients."
+    ],
+    "thisWeek": "Lisez l'offre de Mane et celle de Michael Page. Pour chacune, notez les tâches de formulation, puis cherchez la formation en arômes ou en parfumerie la plus proche de chez vous et vérifiez ses conditions d'admission.",
+    "jobAd": {
+      "title": "Aromaticien(ne)",
+      "employer": "Entreprise d'arômes alimentaires (Alpes-Maritimes)",
+      "context": "Une entreprise d'arômes des Alpes-Maritimes recrute un aromaticien pour composer et gérer des formules, en lien avec les équipes commerciales, réglementaires et qualité. Les offres lues vont d'un CDD de huit mois à un CDI confirmé.",
+      "missions": [
+        "Composer et ajuster des formules d'arômes pour répondre aux demandes des clients.",
+        "Gérer et mettre à jour les formules de l'entreprise (gestion de formules) et vérifier leur cohérence.",
+        "Adapter les formules aux contraintes de la matrice alimentaire et du procédé.",
+        "Veiller à la conformité des formules à la réglementation applicable.",
+        "Présenter les propositions d'arômes aux clients et aux équipes commerciales."
+      ],
+      "profile": [
+        "Bac plus cinq en sciences alimentaires ou en chimie des arômes (Mane) ; diplôme en chimie ou en sciences alimentaires (Michael Page).",
+        "Un à trois ans d'expérience en aromatique pour le CDD de Mane ; idéalement sept à dix ans pour le poste confirmé de Michael Page.",
+        "Connaissance des matières premières aromatiques et de la réglementation.",
+        "Sens olfactif et gustatif entraîné, créativité, rigueur.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDD de huit mois au Bar-sur-Loup chez Mane ; CDI à Cannes chez Michael Page.",
+        "Salaire de 42 000 à 50 000 € brut annuel selon l'expérience dans la description, alors que le bandeau de l'annonce affiche 42 000 à 45 000 € (offre Aromaticien H/F, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The flavorist composes the flavourings that give food and drink their taste: combining flavour molecules to hit a precise profile, testing it with clients and adapting it to the final product and regulation. The two ads read are both in the Alpes-Maritimes and target either a master's level (five years of study) in food science or flavour chemistry with first experience, or a confirmed flavorist: neither targets a PhD.",
+    "week": [
+      "Compose and adjust a flavour formula for a profile requested by a client, testing variants by smell and tasting.",
+      "Adapt the formula to the product matrix (drink, dairy product, confectionery) and its manufacturing process.",
+      "Follow all of the company's formulas: updates, consistency and compliance with regulation.",
+      "Present a project or flavour proposal to a client or to the sales teams.",
+      "Work with evaluators, analysts and regulatory teams on formula quality and safety."
+    ],
+    "skills": [
+      {
+        "text": "Smell and taste evaluation, memory of molecules and raw materials",
+        "phd": false
+      },
+      {
+        "text": "Flavour chemistry: flavour molecules, reactivity, stability in a matrix",
+        "phd": true
+      },
+      {
+        "text": "Chemical analysis of volatile compounds (gas chromatography)",
+        "phd": true
+      },
+      {
+        "text": "Regulation applicable to flavourings and foodstuffs",
+        "phd": false
+      },
+      {
+        "text": "Formula management and a composition database",
+        "phd": false
+      },
+      {
+        "text": "Professional English and client relations",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Junior formulation post: the Mane ad, an eight-month fixed-term contract in Le Bar-sur-Loup for the formula management team, asked for a master's level (five years of study) in food science or flavour chemistry, with first experience of one to three years in flavourings.",
+      "Confirmed flavorist post: the Michael Page ad, in Cannes, targeted a flavorist with ideally seven to ten years of experience, a degree in chemistry or food science, and good knowledge of raw materials and regulation.",
+      "Neither of the two ads read targets a PhD. A doctorate in organic or analytical chemistry gives the scientific base, but you need an internship or a first post in a flavour house, because smell and formulation are learned in the workshop."
+    ],
+    "salary": {
+      "items": [],
+      "note": "The Michael Page ad gives a salary range for a confirmed flavorist (see the typical job ad). I have not found a reliable public source on the pay of a beginner flavorist; the Mane ad showed no salary."
+    },
+    "employers": [
+      "Flavour companies, such as Mane in Le Bar-sur-Loup (Alpes-Maritimes).",
+      "Recruitment agencies that publish flavorist ads without naming their client, such as Michael Page for a post in Cannes."
+    ],
+    "edge": [
+      "A strong base in organic chemistry and volatile compound analysis, which lets you understand why a flavour degrades in a drink or dairy product.",
+      "An internship in a flavour house, showing that your nose and palate are trained.",
+      "Solid knowledge of the regulation applicable to flavourings, cited in the Michael Page ad."
+    ],
+    "pitfalls": [
+      "Thinking the PhD replaces the nose: without olfactory training, formulation stays theoretical.",
+      "Aiming at a confirmed flavorist post of seven to ten years without going through a junior post.",
+      "Underestimating geography: both ads read are in the Alpes-Maritimes."
+    ],
+    "notForYou": [
+      "You do not want to work in the Alpes-Maritimes, where both ads read are located.",
+      "You prefer research on a mechanism to the repeated composition of formulas for clients."
+    ],
+    "thisWeek": "Read the Mane ad and the Michael Page one. For each, note the formulation tasks, then find the flavour or perfumery training nearest you and check its admission conditions.",
+    "jobAd": {
+      "title": "Flavorist",
+      "employer": "Food flavour company (Alpes-Maritimes)",
+      "context": "A flavour company in the Alpes-Maritimes recruits a flavorist to compose and manage formulas, with the sales, regulatory and quality teams. The ads read range from an eight-month fixed-term contract to a confirmed permanent post.",
+      "missions": [
+        "Compose and adjust flavour formulas to meet client requests.",
+        "Manage and update the company's formulas (formula management) and check their consistency.",
+        "Adapt formulas to the constraints of the food matrix and process.",
+        "Ensure formulas comply with the applicable regulation.",
+        "Present flavour proposals to clients and sales teams."
+      ],
+      "profile": [
+        "A master's level (five years of study) in food science or flavour chemistry (Mane); a degree in chemistry or food science (Michael Page).",
+        "One to three years of flavour experience for the Mane fixed-term post; ideally seven to ten years for the confirmed Michael Page post.",
+        "Knowledge of flavour raw materials and regulation.",
+        "Trained smell and taste, creativity, rigour.",
+        "Professional English."
+      ],
+      "conditions": [
+        "Eight-month fixed-term contract in Le Bar-sur-Loup at Mane; permanent contract in Cannes at Michael Page.",
+        "Salary of €42,000 to €50,000 gross per year depending on experience in the description, while the ad's header shows €42,000 to €45,000 (Aromaticien H/F ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

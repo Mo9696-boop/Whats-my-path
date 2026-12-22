@@ -1,0 +1,251 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "industrial-development-lead-bioproduction",
+  "slug": "responsable-developpement-industriel-bioproduction",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable développement industriel",
+    "Responsable produits et procédés",
+    "Responsable industrialisation",
+    "Responsable transfert de technologie",
+    "Industrial development manager (bioproduction)"
+  ],
+  "search": "responsable développement industriel",
+  "research": false,
+  "related": [
+    "process-development-scientist",
+    "bioproduction-engineer",
+    "industrial-methods-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Leem, référentiel métier Responsable de développement industriel",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Responsable%20de%20developpement%20industriel.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Responsable Produits et procédés H/F, LFB, Bailleul-Sir-Berthoult, Welcome to the Jungle (offre ouverte à la consultation)",
+      "url": "https://welcometothejungle.com/en/companies/lfb/jobs/responsable-produits-et-procedes-h-f_bailleul",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Director of Process and Applications Development, Astraveus (biotech de thérapie cellulaire), Le Kremlin-Bicêtre, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/astraveus-1/jobs/director-of-process-and-applications-development_le-kremlin-bicetre",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Expert Support Technique Biotech, ATV Technologies (groupe Avril), Venette, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/avril-fr/jobs/expert-experte-support-technique-biotech_venette",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable de développement industriel en bioproduction pilote le passage d'un procédé biologique du laboratoire à l'échelle industrielle : montée en échelle, transfert de technologie, qualification et validation, projets d'équipement. Ce n'est pas un poste d'entrée : les annonces lues demandent cinq à dix ans d'expérience, souvent avec de l'encadrement. Un doctorat y est accepté, mais comme un diplôme parmi d'autres.",
+    "week": [
+      "Suivre un projet de montée en échelle avec la production, la qualité et les équipes de développement du procédé.",
+      "Piloter la stratégie de validation du site : plan directeur de validation, revalidation d'un procédé ou du nettoyage.",
+      "Traiter une déviation ou une action corrective liée au procédé, et préparer la réponse à un audit ou à une inspection.",
+      "Chiffrer et défendre un projet d'équipement ou de modernisation, par exemple un changement de source de matière première.",
+      "Encadrer des ingénieurs et des chargés de validation, et fixer leurs priorités.",
+      "Préparer la feuille de route de digitalisation du site avec les équipes."
+    ],
+    "skills": [
+      {
+        "text": "Pilotage de projets complexes avec des équipes de développement, de production et de qualité",
+        "phd": false
+      },
+      {
+        "text": "Montée en échelle et transfert de technologie d'un procédé biologique",
+        "phd": false
+      },
+      {
+        "text": "Stratégie de validation et de qualification, protocoles, déviations et actions correctives",
+        "phd": false
+      },
+      {
+        "text": "Gestion de budget et de projet d'investissement",
+        "phd": false
+      },
+      {
+        "text": "Management d'une équipe d'ingénieurs",
+        "phd": false
+      },
+      {
+        "text": "Capacité à comprendre et à discuter les données scientifiques d'un procédé",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel pour les équipes et les clients internationaux",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Le Leem décrit un métier ouvert aux profils expérimentés comme ingénieur process et méthodes, qualité ou bureau d'études. Les parcours cités sont docteur en pharmacie, docteur vétérinaire, diplôme d'école d'ingénieurs et master universitaire scientifique ; il ne cite pas le doctorat d'université.",
+      "L'offre de LFB, un responsable produits et procédés pour une usine de médicaments dérivés du plasma, demande un master scientifique ou un diplôme de pharmacien, avec cinq à sept ans d'expérience pharmaceutique similaire, dont du management.",
+      "L'offre d'Astraveus, pour diriger le développement de procédés d'une plateforme de thérapie cellulaire, accepte un master ou un doctorat, mais demande plus de dix ans d'expérience en bioprocédés, en sciences de la production ou domaine proche, avec de l'encadrement.",
+      "Pour un docteur, le chemin réaliste passe d'abord par un poste d'ingénieur ou de scientist de développement de procédés, puis par la responsabilité de projets de transfert."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers en process, méthodes et industrialisation » (elle inclut le responsable méthodes et industrialisation) : médiane de 54 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 77 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre au responsable de développement industriel en bioproduction. Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Les trois offres lues n'affichent aucun salaire."
+    },
+    "employers": [
+      "Fabricants de médicaments biologiques, comme LFB, qui recrute à Bailleul-Sir-Berthoult un responsable produits et procédés.",
+      "Biotechs en développement industriel, comme Astraveus au Kremlin-Bicêtre, qui industrialise une plateforme de fabrication de thérapies cellulaires.",
+      "Sociétés de montée en échelle comme ATV Technologies, filiale du groupe Avril, dont l'offre d'expert couvre le transfert du laboratoire au pilote."
+    ],
+    "edge": [
+      "Avoir mené un transfert de procédé du laboratoire vers un site de production, avec ce qui a changé et ce que vous avez appris.",
+      "Savoir parler de qualification et de validation sans les confondre avec la recherche.",
+      "Montrer que vous savez décider avec des données imparfaites, un budget et un calendrier."
+    ],
+    "pitfalls": [
+      "Se présenter pour ce poste sans expérience de production : il suppose déjà plusieurs années d'industrie.",
+      "Rester sur la science du procédé et oublier le coût, le calendrier et la documentation exigés par la qualité."
+    ],
+    "notForYou": [
+      "Vous voulez rester à la paillasse et expérimenter vous-même.",
+      "Vous n'avez aucune envie d'encadrer des équipes ni de gérer un budget."
+    ],
+    "thisWeek": "Lisez la fiche du Leem sur le responsable de développement industriel et listez les trois activités où votre thèse vous a déjà fait gérer un projet avec des échéances, un budget ou des collaborateurs.",
+    "jobAd": {
+      "title": "Responsable de développement industriel en bioproduction",
+      "employer": "Fabricant de médicaments biologiques ou biotech en industrialisation",
+      "context": "Un site de production de médicaments biologiques ou une biotech qui industrialise son procédé cherche un responsable pour piloter les projets de montée en échelle, de transfert et de validation.",
+      "missions": [
+        "Maîtriser la connaissance des produits et des procédés, et suivre les opérations de production.",
+        "Piloter les projets du site : montée en échelle, changement de source de matière première, cycle de vie des matières, amélioration du rendement.",
+        "Définir la stratégie de validation du site et tenir à jour le plan directeur de validation.",
+        "Superviser la revalidation des procédés et du nettoyage et rédiger les protocoles, déviations et actions correctives.",
+        "Servir d'interlocuteur lors des audits et des inspections.",
+        "Construire la feuille de route de digitalisation et développer l'équipe de qualification et de validation.",
+        "Définir et exécuter la stratégie et la feuille de route de développement de procédés, avec une équipe pluridisciplinaire."
+      ],
+      "profile": [
+        "Master scientifique ou diplôme de pharmacien (LFB) ; master, doctorat ou équivalent en biotechnologie, bio-ingénierie ou sciences de la vie (Astraveus).",
+        "Cinq à sept ans d'expérience pharmaceutique similaire, dont du management (LFB) ; plus de dix ans en bioprocédés ou sciences de la production (Astraveus).",
+        "Expérience de la montée en échelle d'un procédé jusqu'aux essais cliniques et à la commercialisation, et connaissance des environnements BPF et du transfert de technologie (Astraveus).",
+        "Capacité à manager une équipe pluridisciplinaire et à représenter l'entreprise auprès de partenaires.",
+        "Anglais professionnel."
+      ],
+      "conditions": [
+        "CDI cadre au forfait jours chez LFB, de jour, sans télétravail (offre ouverte à la consultation).",
+        "L'offre d'Astraveus est un CDI rattaché au directeur technique, avec télétravail occasionnel (offre clôturée).",
+        "Aucun salaire n'est affiché dans les offres lues."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The industrial development lead in bioproduction steers the move of a biological process from the laboratory to industrial scale: scale-up, technology transfer, qualification and validation, equipment projects. It is not an entry post: the ads read ask for five to ten years of experience, often with management. A doctorate is accepted, but as one degree among others.",
+    "week": [
+      "Follow a scale-up project with production, quality and process development teams.",
+      "Steer the site's validation strategy: validation master plan, revalidation of a process or of cleaning.",
+      "Handle a deviation or corrective action linked to the process, and prepare the answer to an audit or inspection.",
+      "Cost and defend an equipment or modernisation project, for example a change of raw material source.",
+      "Manage engineers and validation officers, and set their priorities.",
+      "Prepare the site's digitalisation roadmap with the teams."
+    ],
+    "skills": [
+      {
+        "text": "Running complex projects with development, production and quality teams",
+        "phd": false
+      },
+      {
+        "text": "Scale-up and technology transfer of a biological process",
+        "phd": false
+      },
+      {
+        "text": "Validation and qualification strategy, protocols, deviations and corrective actions",
+        "phd": false
+      },
+      {
+        "text": "Budget and investment project management",
+        "phd": false
+      },
+      {
+        "text": "Managing a team of engineers",
+        "phd": false
+      },
+      {
+        "text": "Ability to understand and discuss the scientific data of a process",
+        "phd": true
+      },
+      {
+        "text": "Working English for international teams and customers",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Leem describes a job open to people experienced as process and methods engineers, quality engineers or design office engineers. The routes it cites are doctor of pharmacy, doctor of veterinary medicine, engineering school degree and scientific university master's; it does not cite the university doctorate.",
+      "The LFB ad, a products and processes manager for a plasma-derived medicines plant, asks for a scientific master's or a pharmacist degree, with five to seven years of similar pharmaceutical experience, including management.",
+      "The Astraveus ad, to lead process development of a cell therapy platform, accepts a master's or a doctorate, but asks for more than ten years of experience in bioprocessing, manufacturing sciences or a related field, with leadership.",
+      "For a doctor, the realistic path first goes through an engineer or scientist post in process development, then through responsibility for transfer projects."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"process, methods and industrialisation jobs\" (it includes the methods and industrialisation manager): median €54k gross per year among private-sector managers; 80% earn between €40k and €77k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the industrial development lead in bioproduction. This family groups managers already in post, all ages together; they are not starting salaries. The three ads read show no salary."
+    },
+    "employers": [
+      "Makers of biological medicines, such as LFB, which is hiring a products and processes manager in Bailleul-Sir-Berthoult.",
+      "Biotechs in industrial development, such as Astraveus in Le Kremlin-Bicêtre, which is industrialising a cell therapy manufacturing platform.",
+      "Scale-up companies such as ATV Technologies, a subsidiary of the Avril group, whose expert ad covers transfer from laboratory to pilot."
+    ],
+    "edge": [
+      "Having led a process transfer from the laboratory to a production site, with what changed and what you learned.",
+      "Knowing how to talk about qualification and validation without confusing them with research.",
+      "Showing that you can decide with imperfect data, a budget and a deadline."
+    ],
+    "pitfalls": [
+      "Applying for this post with no production experience: it already assumes several years in industry.",
+      "Staying on the science of the process and forgetting the cost, schedule and documentation that quality requires."
+    ],
+    "notForYou": [
+      "You want to stay at the bench and experiment yourself.",
+      "You have no wish to manage teams or a budget."
+    ],
+    "thisWeek": "Read the Leem sheet on the industrial development manager and list the three activities where your thesis already had you run a project with deadlines, a budget or collaborators.",
+    "jobAd": {
+      "title": "Industrial development lead in bioproduction",
+      "employer": "Maker of biological medicines or biotech in industrialisation",
+      "context": "A biological medicines production site or a biotech industrialising its process is looking for a lead to steer scale-up, transfer and validation projects.",
+      "missions": [
+        "Master product and process knowledge, and follow production operations.",
+        "Steer site projects: scale-up, change of raw material source, material lifecycle, yield improvement.",
+        "Define the site's validation strategy and keep the validation master plan up to date.",
+        "Oversee process and cleaning revalidation and write protocols, deviations and corrective actions.",
+        "Act as the contact during audits and inspections.",
+        "Build the digitalisation roadmap and develop the qualification and validation team.",
+        "Define and run the process development strategy and roadmap, with a multidisciplinary team."
+      ],
+      "profile": [
+        "A scientific master's or a pharmacist degree (LFB); a master's, doctorate or equivalent in biotechnology, bioengineering or life sciences (Astraveus).",
+        "Five to seven years of similar pharmaceutical experience, including management (LFB); more than ten years in bioprocessing or manufacturing sciences (Astraveus).",
+        "Experience scaling a process through clinical trials and commercialisation, and knowledge of GMP environments and technology transfer (Astraveus).",
+        "Ability to manage a multidisciplinary team and represent the company with partners.",
+        "Working English."
+      ],
+      "conditions": [
+        "Permanent managerial contract on a day-based annual package at LFB, daytime, no remote work (ad open when consulted).",
+        "The Astraveus ad is a permanent contract reporting to the chief technology officer, with occasional remote work (closed ad).",
+        "No salary is shown in the ads read."
+      ]
+    }
+  }
+}

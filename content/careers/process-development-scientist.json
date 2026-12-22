@@ -1,0 +1,250 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "process-development-scientist",
+  "slug": "ingenieur-procedes-bioproduction",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur procédés bioproduction",
+    "Ingénieur développement de procédés biotechnologiques",
+    "Scientist développement des procédés (USP ou DSP)",
+    "Ingénieur système bioprocédés",
+    "Process development scientist",
+    "Bioprocess engineer"
+  ],
+  "search": "ingénieur procédés bioproduction",
+  "research": false,
+  "related": [
+    "bioproduction-engineer",
+    "industrial-development-lead-bioproduction",
+    "biotechnology-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Leem, référentiel métier Technicien(ne) de bioproduction (étapes upstream et downstream)",
+      "year": 2024,
+      "url": "https://www.leem.org/sites/default/files/2024-07/Technicien%28ne%29%20de%20bioproduction.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur Système Bioprocédés (F/H), Merck, Molsheim, Connexion-Emploi (offre archivée le 16/02/2026)",
+      "url": "https://www.connexion-emploi.com/fr/o/ingenieur-systeme-bioprocedes-f-h-molsheim",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Bioprocess Engineer, Phagos (biotech de phages), Suresnes, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/phagos-1/jobs/bioprocess-engineer_suresnes",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Product Development Scientist, Stem Cell, Takara Bio, Évry-Courcouronnes, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/takara-bio/jobs/function-title-product-development-scientist-stem-cell_saint-germain-en-laye",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur procédés bioproduction développe et optimise les étapes de culture (amont, ou upstream) ou de purification (aval, ou downstream) d'un produit biologique, puis prépare leur transfert vers la production. C'est le poste de bioproduction où un doctorat en biologie ou en biotechnologie est le plus clairement accepté, mais les annonces lues exigent aussi une pratique de paillasse en industrie ou une expérience des procédés.",
+    "week": [
+      "Planifier et lancer des essais de culture ou de purification pour comparer des conditions (milieu, paramètres du bioréacteur, résine, étape de filtration).",
+      "Analyser les résultats avec des outils statistiques et rédiger un rapport qui justifie le choix d'une condition.",
+      "Préparer la montée en échelle d'un procédé et le transfert vers la production ou vers un façonnier.",
+      "Répondre à un problème de procédé remonté par la production, ou à une question technique d'un client.",
+      "Présenter l'avancement à une équipe qui mêle développement, qualité et production, et écrire les documents de transfert.",
+      "Se tenir au courant des technologies de bioproduction, par exemple l'usage unique, la filtration tangentielle ou la chromatographie."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'expériences et analyse statistique de résultats",
+        "phd": true
+      },
+      {
+        "text": "Culture cellulaire de mammifère ou fermentation microbienne, selon le produit",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports techniques et présentation de résultats",
+        "phd": true
+      },
+      {
+        "text": "Chromatographie, filtration tangentielle et filtration frontale à l'échelle procédé",
+        "phd": false
+      },
+      {
+        "text": "Montée en échelle et transfert de technologie vers la production",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des bonnes pratiques de fabrication et de la documentation de lot",
+        "phd": false
+      },
+      {
+        "text": "Anglais professionnel, souvent exigé pour les équipes internationales",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre d'ingénieur système bioprocédés de Merck accepte un master, un doctorat ou un diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie ; elle attend une pratique de la filtration et de la chromatographie, et cite plus de quatre ans d'expérience comme un atout.",
+      "L'offre de développement de produit de Takara Bio accepte un master ou un doctorat en sciences de la vie, avec au moins deux ans de paillasse en entreprise de biotechnologie, de pharmacie ou de sciences de la vie : un doctorat seul ne suffit pas, il faut montrer une expérience hors du laboratoire académique.",
+      "L'offre de Phagos demande un master et une expérience avérée de montée en échelle, sans doctorat exigé.",
+      "Une thèse en génie des procédés, en biochimie ou en biologie cellulaire qui comporte de la culture en bioréacteur ou de la purification est donc le meilleur argument ; elle doit être expliquée avec le vocabulaire du procédé (paramètres critiques, rendement, reproductibilité)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique » (elle inclut l'ingénieur en biotechnologies) : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre à ce poste. Cette famille regroupe des cadres déjà en poste, tous âges confondus ; ce ne sont pas des salaires d'embauche. Aucune des trois offres lues n'affiche de salaire."
+    },
+    "employers": [
+      "Fournisseurs de technologies de bioproduction, comme Merck à Molsheim, dont l'équipe MSAT accompagne des clients biopharmaceutiques (anticorps, vaccins, thérapies avancées, protéines recombinantes) d'après l'annonce.",
+      "Biotechs de production, comme Phagos à Suresnes, qui passe à l'échelle sa fermentation de bactériophages.",
+      "Entreprises de produits pour la culture cellulaire, comme Takara Bio à Évry-Courcouronnes, qui développe des milieux de culture pour les cellules souches et les thérapies avancées."
+    ],
+    "edge": [
+      "Montrer des essais de culture ou de purification menés à plusieurs échelles, avec un plan d'expériences et des critères de décision.",
+      "Maîtriser un équipement précis (bioréacteur, système de chromatographie, filtration tangentielle) et pouvoir en parler.",
+      "Expliquer en quoi votre travail de thèse a produit un procédé reproductible, pas seulement un résultat."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat suffit : les trois offres lues demandent une pratique concrète de procédé ou de paillasse industrielle.",
+      "Se positionner sur la découverte alors que le poste vise la robustesse et la reproductibilité d'un procédé."
+    ],
+    "notForYou": [
+      "Vous voulez choisir vous-même vos questions de recherche sur plusieurs années.",
+      "Vous refusez les déplacements, qui peuvent atteindre la moitié du temps dans le poste de support aux clients de Merck."
+    ],
+    "thisWeek": "Dans votre thèse, relevez un essai où vous avez changé d'échelle ou de condition de culture et écrivez-le en cinq lignes : objectif, paramètres, résultat, décision, limite. C'est la base de votre pitch.",
+    "jobAd": {
+      "title": "Ingénieur(e) ou scientist en développement de procédés bioproduction",
+      "employer": "Biotech, fournisseur de technologies de bioproduction ou entreprise de produits pour la culture cellulaire",
+      "context": "Une équipe de développement de procédés cherche une personne pour optimiser les étapes de culture ou de purification d'un produit biologique et préparer leur transfert vers la production.",
+      "missions": [
+        "Développer et optimiser les procédés de culture ou de fermentation, et définir les étapes de purification en aval.",
+        "Participer à la montée en échelle et au transfert de technologie du laboratoire vers la production commerciale.",
+        "Concevoir et réaliser des essais, analyser les résultats avec des méthodes statistiques et rédiger les rapports.",
+        "Répondre aux problèmes de procédé et proposer des solutions à des interlocuteurs de décision.",
+        "Soutenir le transfert des procédés et des milieux vers l'équipe d'exploitation, avec les volets qualité et réglementaire.",
+        "Contribuer aux formations, aux salons et aux lancements de produits quand le poste est tourné vers les clients."
+      ],
+      "profile": [
+        "Master, doctorat ou diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie.",
+        "Pratique concrète de procédés biotechnologiques : filtration et chromatographie, ou culture de cellules de mammifère ; deux ans de paillasse en industrie pour le poste de développement de produit.",
+        "Bases solides en fermentation et en techniques analytiques, ou connaissance de la production de protéines recombinantes.",
+        "Anglais écrit et oral excellent pour les postes internationaux.",
+        "Autonomie, organisation et goût du travail entre développement, qualité et production."
+      ],
+      "conditions": [
+        "CDI dans les trois offres lues (Molsheim, Suresnes, Évry-Courcouronnes).",
+        "Aucun salaire n'est affiché ; le poste de Merck prévoit jusqu'à la moitié du temps en déplacement (offres archivées ou clôturées).",
+        "Télétravail occasionnel chez Phagos et chez Takara Bio."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The bioproduction process engineer develops and optimises the culture steps (upstream) or purification steps (downstream) of a biological product, then prepares their transfer to production. It is the bioproduction post where a doctorate in biology or biotechnology is most clearly accepted, but the ads read also require bench practice in industry or process experience.",
+    "week": [
+      "Plan and run culture or purification experiments to compare conditions (medium, bioreactor settings, resin, filtration step).",
+      "Analyse the results with statistical tools and write a report that justifies the choice of a condition.",
+      "Prepare the scale-up of a process and its transfer to production or to a contract manufacturer.",
+      "Answer a process problem raised by production, or a technical question from a customer.",
+      "Present progress to a team that mixes development, quality and production, and write the transfer documents.",
+      "Keep up with bioproduction technologies, for example single use, tangential flow filtration or chromatography."
+    ],
+    "skills": [
+      {
+        "text": "Experimental design and statistical analysis of results",
+        "phd": true
+      },
+      {
+        "text": "Mammalian cell culture or microbial fermentation, depending on the product",
+        "phd": true
+      },
+      {
+        "text": "Writing technical reports and presenting results",
+        "phd": true
+      },
+      {
+        "text": "Chromatography, tangential flow and normal flow filtration at process scale",
+        "phd": false
+      },
+      {
+        "text": "Scale-up and technology transfer to production",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of good manufacturing practice and batch documentation",
+        "phd": false
+      },
+      {
+        "text": "Working English, often required for international teams",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Merck bioprocess systems engineer ad accepts a master's, a doctorate or an engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry; it expects hands-on filtration and chromatography, and cites more than four years of experience as an asset.",
+      "The Takara Bio product development ad accepts a master's or a doctorate in life sciences, with at least two years of bench work in a biotech, pharma or life science company: a doctorate alone is not enough, you must show experience outside the academic lab.",
+      "The Phagos ad asks for a master's and proven scale-up experience, with no doctorate required.",
+      "A thesis in process engineering, biochemistry or cell biology that includes bioreactor culture or purification is therefore the best argument; it must be explained in process vocabulary (critical parameters, yield, reproducibility)."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\" (it includes the biotechnology engineer): median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to this post. This family groups managers already in post, all ages together; they are not starting salaries. None of the three ads read shows a salary."
+    },
+    "employers": [
+      "Bioproduction technology suppliers, such as Merck in Molsheim, whose MSAT team supports biopharmaceutical customers (antibodies, vaccines, advanced therapies, recombinant proteins) according to the ad.",
+      "Production biotechs, such as Phagos in Suresnes, which is scaling up its bacteriophage fermentation.",
+      "Cell culture product companies, such as Takara Bio in Évry-Courcouronnes, which develops culture media for stem cells and advanced therapies."
+    ],
+    "edge": [
+      "Showing culture or purification experiments run at several scales, with an experimental plan and decision criteria.",
+      "Mastering a specific piece of equipment (bioreactor, chromatography system, tangential flow filtration) and being able to talk about it.",
+      "Explaining how your thesis work produced a reproducible process, not just a result."
+    ],
+    "pitfalls": [
+      "Believing the doctorate is enough: all three ads read ask for hands-on process or industrial bench experience.",
+      "Positioning yourself on discovery when the post aims at the robustness and reproducibility of a process."
+    ],
+    "notForYou": [
+      "You want to choose your own research questions over several years.",
+      "You refuse travel, which can reach half the time in the Merck customer support post."
+    ],
+    "thisWeek": "In your thesis, find an experiment where you changed scale or culture condition and write it in five lines: aim, parameters, result, decision, limit. It is the basis of your pitch.",
+    "jobAd": {
+      "title": "Bioproduction process development engineer or scientist",
+      "employer": "Biotech, bioproduction technology supplier or cell culture product company",
+      "context": "A process development team is looking for someone to optimise the culture or purification steps of a biological product and prepare their transfer to production.",
+      "missions": [
+        "Develop and optimise culture or fermentation processes, and define the downstream purification steps.",
+        "Take part in scale-up and technology transfer from the laboratory to commercial production.",
+        "Design and run experiments, analyse results with statistical methods and write the reports.",
+        "Answer process problems and propose solutions to decision makers.",
+        "Support the transfer of processes and media to the operations team, with the quality and regulatory aspects.",
+        "Contribute to training, trade shows and product launches when the post faces customers."
+      ],
+      "profile": [
+        "A master's, doctorate or engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry.",
+        "Hands-on practice of biotech processes: filtration and chromatography, or mammalian cell culture; two years of bench work in industry for the product development post.",
+        "Solid grounding in fermentation and analytical techniques, or knowledge of recombinant protein production.",
+        "Excellent written and spoken English for international posts.",
+        "Autonomy, organisation and a taste for working between development, quality and production."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads read (Molsheim, Suresnes, Évry-Courcouronnes).",
+        "No salary is shown; the Merck post involves up to half the time travelling (archived or closed ads).",
+        "Occasional remote work at Phagos and at Takara Bio."
+      ]
+    }
+  }
+}

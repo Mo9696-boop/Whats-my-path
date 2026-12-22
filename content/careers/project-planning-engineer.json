@@ -1,0 +1,266 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "project-planning-engineer",
+  "slug": "ingenieur-planning-projet",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur planning",
+    "Planificateur de projets",
+    "Ingénieur planification",
+    "Planificateur projet nucléaire",
+    "Ingénieur PMO",
+    "Project planner"
+  ],
+  "search": "ingénieur planning projet",
+  "research": false,
+  "related": [
+    "business-engineer",
+    "technical-services-director",
+    "design-office-director"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Planificateur(rice) Projets Nucléaires Travaux Neufs, Framatome, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/companies/framatome-1/jobs/planificateur-rice-projets-nucleaires-travaux-neufs-f-h-f-h_chalon-sur-saone",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur Planning, Orano, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/orano/jobs/ingenieur-planning-f-h_montigny-le-bretonneux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Planificateur de projets complexes, Groupe Orlade, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/pmo/jobs/planificateur-planificatrice-de-projets-complexes-h-f_puteaux",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Planificateur P6 MSP nucléaire EPR2, Capgemini, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/planificateur-p6-msp-nucleaire-epr2_cormelles-le-royal_CAPGE_doR1bZx",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur planning construit et met à jour le planning détaillé d'un grand projet industriel, suit l'avancement réel, repère le chemin critique et propose des actions correctives. Les offres consultées, presque toutes dans le nucléaire, demandent un bac plus cinq et des outils précis (Primavera, MS Project, Planisware) ; l'expérience exigée va de moins de six mois à plus de cinq ans.",
+    "week": [
+      "Mettre à jour le planning détaillé du projet à partir des informations des équipes et des fournisseurs.",
+      "Analyser les écarts entre le prévisionnel et le réel et repérer le chemin critique.",
+      "Proposer des mesures correctives et un plan de rattrapage au chef de projet.",
+      "Mesurer l'avancement physique et suivre les jalons et les indicateurs de valeur acquise.",
+      "Animer ou co-animer une réunion de coordination avec les contributeurs internes et externes.",
+      "Produire le reporting d'avancement pour la direction et pour le client."
+    ],
+    "skills": [
+      {
+        "text": "Modélisation d'un projet complexe : tâches, dépendances, marges et scénarios",
+        "phd": true
+      },
+      {
+        "text": "Analyse de données d'avancement et d'écarts, notions de Python citées dans une offre",
+        "phd": true
+      },
+      {
+        "text": "Synthèse et rédaction pour un chef de projet ou une direction",
+        "phd": true
+      },
+      {
+        "text": "Anglais maîtrisé, demandé dans l'offre d'Orano",
+        "phd": true
+      },
+      {
+        "text": "Outils de planification : Primavera, MS Project, Planisware",
+        "phd": false
+      },
+      {
+        "text": "Analyse du chemin critique et des risques sur les délais",
+        "phd": false
+      },
+      {
+        "text": "Suivi d'avancement et de valeur acquise (EVM)",
+        "phd": false
+      },
+      {
+        "text": "Coordination d'interfaces multimétiers et animation de réunions",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Une offre d'ingénieur planning chez Orano demandait un bac plus cinq, ingénieur ou universitaire généraliste (génie chimique, mécanique, procédés), sans expérience précisée ; MS Project et Primavera y étaient appréciés, une option de gestion de projet aussi.",
+      "Une offre d'un groupe de conseil en pilotage de projets complexes, présentée comme sans diplôme ni expérience exigés, couvrait les plannings, le chemin critique et les risques, avec Primavera, MS Project et Planisware.",
+      "Une offre de Capgemini pour le projet EPR demandait un bac plus cinq et plus de deux ans de planification de projets complexes, idéalement dans le nucléaire ; une offre de Framatome ouverte en demandait plusieurs années, plus de cinq dans l'en-tête.",
+      "Le doctorat n'est cité dans aucune offre : le poste s'ouvre par un bac plus cinq, et les offres d'entrée existent mais sont rares dans les résultats consultés."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ordonnancement et de la planification » (dont ingénieur planification) : médiane de 54 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 39 et 77 k€ ; 47 % ont une part variable, de 4 000 € en médiane (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une offre consultée annonce un montant, repris dans la fiche de poste type."
+    },
+    "employers": [
+      "Framatome, filiale d'EDF, pour les projets nucléaires de travaux neufs de type EPR à Chalon-sur-Saône (offre consultée).",
+      "Orano, à Montigny-le-Bretonneux, pour des plannings multimétiers (offre consultée).",
+      "Capgemini, pour le planning détaillé du projet EPR (offre consultée).",
+      "Un groupe de conseil en pilotage de projets complexes, intégré à Accenture selon la page de l'offre."
+    ],
+    "edge": [
+      "La maîtrise de Primavera et de MS Project, voire de Planisware, citée dans presque toutes les offres.",
+      "Une formation en génie chimique, mécanique ou procédés, ou une option de gestion de projet, appréciée chez Orano.",
+      "L'expérience de projets complexes, du nucléaire en particulier pour Capgemini et Framatome.",
+      "Un anglais maîtrisé et des notions de Python."
+    ],
+    "pitfalls": [
+      "Confondre planification et gestion de projet : l'offre demande de construire et de mettre à jour le planning, pas de gérer le projet.",
+      "Viser le nucléaire sans en connaître le contexte : plusieurs offres le préfèrent, et le poste peut toucher à des activités importantes pour la sûreté.",
+      "Ne pas maîtriser l'outil : les offres citent Primavera comme prérequis ou comme atout."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la science ou de la conception : ce poste suit des échéances, des dépendances et des écarts.",
+      "Vous n'aimez pas relancer les gens et défendre un planning devant plusieurs équipes."
+    ],
+    "thisWeek": "Téléchargez une version d'essai de MS Project ou un outil libre de planification, modélisez la dernière grande expérience de votre thèse comme un projet (tâches, dépendances, chemin critique) et notez où votre planning réel a dérapé par rapport au prévu.",
+    "jobAd": {
+      "title": "Ingénieur planning, grand projet industriel",
+      "employer": "Groupe nucléaire ou énergétique, ou cabinet de conseil en pilotage de projets",
+      "context": "Aucune offre de planificateur en pharmacie, en biotechnologie, en dispositifs médicaux ou en chimie n'a pu être ouverte : les offres consultées viennent du nucléaire et du conseil en projets complexes. Le projet comporte plusieurs lots de travaux et de nombreux intervenants, et l'entreprise confie le planning à un ingénieur.",
+      "missions": [
+        "Établir, adapter et mettre à jour le planning détaillé du projet, en intégrant les contraintes du client.",
+        "Planifier et coordonner tous les lots de travaux.",
+        "Analyser le chemin critique et les écarts, et proposer des actions correctives.",
+        "Mesurer l'avancement physique, suivre les jalons et participer au plan de rattrapage.",
+        "Mettre en place les indicateurs de valeur acquise et le management visuel.",
+        "Assurer l'interface avec les contributeurs internes et externes et animer des réunions de coordination.",
+        "Fournir le reporting interne et client."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou équivalent de niveau bac plus cinq ; génie chimique, mécanique ou procédés appréciés ; option de gestion de projet appréciée.",
+        "Expérience de planification de projets industriels : non précisée dans l'offre d'Orano, plus de deux ans pour Capgemini, plus de cinq ans dans l'en-tête de Framatome.",
+        "Maîtrise de Primavera, de MS Project, voire de Planisware.",
+        "Anglais maîtrisé.",
+        "Autonomie, réactivité, esprit d'initiative et bon sens de la communication."
+      ],
+      "conditions": [
+        "CDI dans toutes les offres consultées ; télétravail indiqué comme absent dans l'en-tête de l'offre de Framatome, avec un ou deux jours dans ses avantages.",
+        "Salaire de 40 000 à 55 000 € brut par an (offre Planificateur(rice) Projets Nucléaires Travaux Neufs, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire non précisé dans les offres d'Orano, d'Orlade et de Capgemini."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The project planning engineer builds and updates the detailed schedule of a large industrial project, follows actual progress, identifies the critical path and proposes corrective actions. The ads consulted, almost all in nuclear, ask for a five-year degree and specific tools (Primavera, MS Project, Planisware); the experience required ranges from under six months to more than five years.",
+    "week": [
+      "Update the project's detailed schedule from team and supplier information.",
+      "Analyse the gaps between forecast and actual and identify the critical path.",
+      "Propose corrective measures and a catch-up plan to the project manager.",
+      "Measure physical progress and track milestones and earned-value indicators.",
+      "Lead or co-lead a coordination meeting with internal and external contributors.",
+      "Produce the progress reporting for management and the customer."
+    ],
+    "skills": [
+      {
+        "text": "Modelling a complex project: tasks, dependencies, margins and scenarios",
+        "phd": true
+      },
+      {
+        "text": "Analysing progress and variance data, Python basics cited in one ad",
+        "phd": true
+      },
+      {
+        "text": "Summarising and writing for a project manager or management",
+        "phd": true
+      },
+      {
+        "text": "Mastered English, asked for in the Orano ad",
+        "phd": true
+      },
+      {
+        "text": "Scheduling tools: Primavera, MS Project, Planisware",
+        "phd": false
+      },
+      {
+        "text": "Critical path and schedule risk analysis",
+        "phd": false
+      },
+      {
+        "text": "Progress and earned-value tracking (EVM)",
+        "phd": false
+      },
+      {
+        "text": "Coordinating multi-trade interfaces and running meetings",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "One Orano planning engineer ad asked for a five-year degree, engineer or general university graduate (chemical, mechanical, process engineering), with no experience stated; MS Project and Primavera were appreciated there, as was a project management option.",
+      "One ad from a consulting group for complex project management, presented as requiring no degree or experience, covered schedules, critical path and risks, with Primavera, MS Project and Planisware.",
+      "One Capgemini ad for the EPR project asked for a five-year degree and more than two years of complex project planning, ideally in nuclear; one open Framatome ad asked for several years, more than five in its header.",
+      "The doctorate is cited in no ad: the post opens through a five-year degree, and entry-level ads exist but are rare in the results consulted."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"scheduling and planning jobs\" (including planning engineer): median of €54k gross per year (fixed plus variable) for private-sector managers; 80% earn between €39k and €77k; 47% have a variable part, median €4,000 (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. One ad consulted states an amount, listed in the typical job ad."
+    },
+    "employers": [
+      "Framatome, an EDF subsidiary, for new-build nuclear projects of the EPR type at Chalon-sur-Saône (ad consulted).",
+      "Orano, at Montigny-le-Bretonneux, for multi-trade schedules (ad consulted).",
+      "Capgemini, for the detailed schedule of the EPR project (ad consulted).",
+      "A consulting group for complex project management, merged into Accenture according to the ad page."
+    ],
+    "edge": [
+      "Command of Primavera and MS Project, even Planisware, cited in almost all the ads.",
+      "Training in chemical, mechanical or process engineering, or a project management option, appreciated at Orano.",
+      "Experience of complex projects, of nuclear in particular for Capgemini and Framatome.",
+      "Mastered English and Python basics."
+    ],
+    "pitfalls": [
+      "Confusing planning with project management: the ad asks to build and update the schedule, not to run the project.",
+      "Aiming at nuclear without knowing the context: several ads prefer it, and the post may touch activities important for safety.",
+      "Not mastering the tool: the ads cite Primavera as a prerequisite or an asset."
+    ],
+    "notForYou": [
+      "You want to do science or design: this post tracks deadlines, dependencies and variances.",
+      "You do not like chasing people and defending a schedule in front of several teams."
+    ],
+    "thisWeek": "Download a trial of MS Project or a free scheduling tool, model the last big experiment of your thesis as a project (tasks, dependencies, critical path) and note where your actual schedule slipped against the plan.",
+    "jobAd": {
+      "title": "Planning engineer, large industrial project",
+      "employer": "Nuclear or energy group, or project management consulting firm",
+      "context": "No planner ad in pharmaceuticals, biotechnology, medical devices or chemistry could be opened: the ads consulted come from nuclear and complex-project consulting. The industrial project has several work packages and many contributors, and the company entrusts its schedule to an engineer.",
+      "missions": [
+        "Build, adapt and update the project's detailed schedule, integrating customer constraints.",
+        "Plan and coordinate all work packages.",
+        "Analyse the critical path and variances, and propose corrective actions.",
+        "Measure physical progress, track milestones and take part in the catch-up plan.",
+        "Set up earned-value indicators and visual management.",
+        "Handle the interface with internal and external contributors and run coordination meetings.",
+        "Provide internal and customer reporting."
+      ],
+      "profile": [
+        "Engineering degree or equivalent at five-year level; chemical, mechanical or process engineering appreciated; project management option appreciated.",
+        "Industrial project planning experience: not stated in the Orano ad, more than two years for Capgemini, more than five years in the Framatome header.",
+        "Command of Primavera, MS Project, even Planisware.",
+        "Mastered English.",
+        "Autonomy, reactivity, initiative and good communication."
+      ],
+      "conditions": [
+        "Permanent contract in all the ads consulted; remote work shown as absent in the Framatome ad's header, with one or two days in its benefits.",
+        "Salary of €40,000 to €55,000 gross per year (Planificateur(rice) Projets Nucléaires Travaux Neufs ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary not stated in the Orano, Orlade and Capgemini ads."
+      ]
+    }
+  }
+}

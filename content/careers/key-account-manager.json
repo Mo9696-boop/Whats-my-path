@@ -1,0 +1,264 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "key-account-manager",
+  "slug": "responsable-grands-comptes",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable grands comptes",
+    "Key Account Manager",
+    "Responsable comptes clés",
+    "Account Manager",
+    "Partnership Manager santé",
+    "Directeur grands comptes"
+  ],
+  "search": "key account manager santé",
+  "research": false,
+  "related": [
+    "business-development-manager-life-sciences",
+    "regional-sales-director",
+    "technical-sales-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Responsable grands comptes",
+      "year": 2021,
+      "url": "https://www.snitem.fr/wp-content/uploads/2021/03/Responsable-grands-comptes.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Partnership Manager IDF, société de suivi à distance de patients en cancérologie, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/key-account-manager-h-f-healthtech-sante_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Key Account Manager Data Lab, éditeur de logiciels de santé, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/lifen/jobs/key-account-manager-data-lab-f-h-x-cdi_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Key Account Manager, entreprise de conseil en dispositifs médicaux numériques, Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/fr/companies/theodohealthtech/jobs/key-account-manager-cdi-paris-theodo-healthtech_paris",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable grands comptes entretient une relation de long terme avec quelques clients stratégiques : il suit le compte de l'appel d'offres à la facturation, négocie les conditions annuelles et coordonne les équipes internes. C'est un poste d'expérience : la fiche du Snitem demande de cinq à huit ans, et les offres consultées exigent une expérience du secteur de la santé.",
+    "week": [
+      "Faire le point avec un grand compte sur ses volumes, ses besoins et la satisfaction de ses équipes.",
+      "Répondre à un appel d'offres d'une centrale d'achats ou d'un établissement et préparer la négociation prix et volume.",
+      "Construire un plan d'action pour le compte avec les équipes marketing, qualité, logistique et technique.",
+      "Suivre l'indicateur de performance du compte par site et par groupe.",
+      "Faire remonter les retours des clients aux équipes produit.",
+      "Informer les équipes internes sur la politique de négociation commerciale et veiller à la conformité."
+    ],
+    "skills": [
+      {
+        "text": "Analyse de données de marché et de concurrence, évaluation du potentiel d'un compte",
+        "phd": true
+      },
+      {
+        "text": "Expertise des produits, des pathologies et des marchés",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant, mentionné par la fiche du Snitem",
+        "phd": true
+      },
+      {
+        "text": "Présentation et argumentation devant des décideurs",
+        "phd": true
+      },
+      {
+        "text": "Procédures d'appels d'offres et achats hospitaliers ou de centrales d'achats",
+        "phd": false
+      },
+      {
+        "text": "Environnement réglementaire et remboursement des dispositifs médicaux, selon la fiche du Snitem",
+        "phd": false
+      },
+      {
+        "text": "Négociation prix et volume avec des acheteurs",
+        "phd": false
+      },
+      {
+        "text": "Gestion de projets complexes et de cycles de vente longs",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "La fiche du Snitem décrit le profil attendu : cinq à huit ans d'expérience en sciences ou en commerce dans le secteur du dispositif médical, avec une formation de bac plus quatre ou cinq en école de commerce ou un diplôme universitaire, ou bac plus six comme médecin, pharmacien ou PhD.",
+      "Le doctorat est donc cité comme voie d'entrée, mais toujours après plusieurs années dans le secteur : ce n'est pas un poste de première embauche.",
+      "Les offres consultées exigent une expérience du secteur de la santé : obligatoire, idéalement en établissement, dans deux d'entre elles ; de trois à huit ans de vente complexe dans la troisième.",
+      "Une expérience de terrain côté fabricant, en ingénierie d'application, en vente technique ou en développement commercial, est la marche la plus proche : c'est une lecture des offres, pas une règle écrite."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers du commerce grands comptes » : médiane de 65 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 46 et 100 k€ ; 80 % ont une part variable, de 10 000 € en médiane (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche : le poste demande plusieurs années d'expérience. Une offre consultée annonce un montant, repris dans la fiche de poste type."
+    },
+    "employers": [
+      "Fabricants de dispositifs médicaux : la fiche du Snitem les cite pour ce métier, avec des interlocuteurs comme les centrales d'achats.",
+      "Sociétés de santé numérique et de suivi à distance de patients, qui vendent à des hôpitaux et à des centres de cancérologie (offre consultée).",
+      "Éditeurs de logiciels de santé et sociétés de conseil en dispositifs médicaux numériques (offres consultées)."
+    ],
+    "edge": [
+      "Plusieurs années dans le secteur de la santé, idéalement en établissement de soins : c'est l'exigence la plus répétée des offres.",
+      "La connaissance de l'environnement réglementaire et du remboursement des dispositifs médicaux, citée par la fiche du Snitem.",
+      "Une expérience de conduite de projets complexes avec des équipes pluridisciplinaires.",
+      "Une expérience de contact avec les décideurs : directions de la recherche clinique, directions d'établissements, acheteurs."
+    ],
+    "pitfalls": [
+      "Viser ce poste en sortie de thèse : il vient après plusieurs années dans le secteur.",
+      "Mal lire l'intitulé : certaines offres de « key account manager » portent sur un logiciel et non sur un produit de laboratoire ou de santé.",
+      "Négliger la conformité : la fiche du Snitem cite la déontologie, la traçabilité et l'éthique parmi les missions."
+    ],
+    "notForYou": [
+      "Vous voulez un poste technique où l'on vous laisse travailler seul sur un sujet pendant des semaines.",
+      "Vous ne voulez pas négocier avec des acheteurs ni répondre à des appels d'offres."
+    ],
+    "thisWeek": "Lisez la fiche métier du Snitem et deux offres de responsable grands comptes en santé, puis notez en deux colonnes ce que vous avez déjà (analyse, présentation, projets complexes) et le secteur ou la fonction d'entrée qui vous apporterait l'expérience commerciale demandée.",
+    "jobAd": {
+      "title": "Responsable grands comptes (key account manager), secteur de la santé",
+      "employer": "Entreprise de santé numérique, de dispositifs médicaux ou de suivi à distance de patients",
+      "context": "L'entreprise veut développer un portefeuille d'établissements de santé et de comptes stratégiques, avec des cycles de vente longs et des projets complexes à piloter.",
+      "missions": [
+        "Prospecter et qualifier des établissements de santé ou des industriels, et conduire des cycles de vente longs.",
+        "Contractualiser avec de nouveaux établissements et être le point de contact de leurs directions.",
+        "Piloter un portefeuille de comptes et de projets multicentriques.",
+        "Assurer la démonstration, le déploiement, la formation des utilisateurs et le suivi de l'adoption.",
+        "Tenir le reporting mensuel du pipeline dans le CRM.",
+        "Co-construire les propositions avec les équipes techniques et négocier périmètre et prix.",
+        "Faire remonter les retours des clients aux équipes produit."
+      ],
+      "profile": [
+        "Diplôme de niveau master dans les deux offres qui en précisent un.",
+        "Expérience obligatoire du secteur hospitalier ou de la santé dans deux des offres consultées.",
+        "Plus de trois ans d'expérience, jusqu'à huit ans de vente complexe selon l'offre.",
+        "Permis de conduire dans une offre de poste terrain.",
+        "Qualités relationnelles, capacité à monter en compétences sur des sujets réglementaires, contractuels, techniques et de données."
+      ],
+      "conditions": [
+        "CDI dans les offres consultées ; télétravail partiel ou occasionnel selon l'offre ; poste de terrain en Île-de-France dans l'une d'elles.",
+        "Salaire de 50 000 à 70 000 € par an pour plus de trois ans d'expérience dans le secteur hospitalier ou de la santé (offre Partnership Manager IDF, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire non précisé dans les deux autres offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The key account manager maintains a long-term relationship with a few strategic customers: they follow the account from tender to invoicing, negotiate the annual terms and coordinate internal teams. It is an experienced post: the Snitem sheet asks for five to eight years, and the ads consulted require healthcare-sector experience.",
+    "week": [
+      "Review with a key account its volumes, needs and the satisfaction of its teams.",
+      "Answer a tender from a purchasing group or an institution and prepare the price and volume negotiation.",
+      "Build an account action plan with marketing, quality, logistics and technical teams.",
+      "Track the account's performance indicator by site and by group.",
+      "Relay customer feedback to the product teams.",
+      "Brief internal teams on the commercial negotiation policy and ensure compliance."
+    ],
+    "skills": [
+      {
+        "text": "Analysing market and competitor data, assessing an account's potential",
+        "phd": true
+      },
+      {
+        "text": "Expertise in the products, pathologies and markets",
+        "phd": true
+      },
+      {
+        "text": "Fluent English, mentioned by the Snitem sheet",
+        "phd": true
+      },
+      {
+        "text": "Presenting and arguing in front of decision-makers",
+        "phd": true
+      },
+      {
+        "text": "Tender procedures and hospital or purchasing-group buying",
+        "phd": false
+      },
+      {
+        "text": "Regulatory environment and reimbursement of medical devices, per the Snitem sheet",
+        "phd": false
+      },
+      {
+        "text": "Price and volume negotiation with buyers",
+        "phd": false
+      },
+      {
+        "text": "Managing complex projects and long sales cycles",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The Snitem sheet describes the expected profile: five to eight years of experience in science or sales in the medical device sector, with a four- or five-year degree from a business school or a university degree, or a six-year degree as physician, pharmacist or PhD.",
+      "The doctorate is therefore cited as an entry route, but always after several years in the sector: this is not a first-hire post.",
+      "The ads consulted require healthcare-sector experience: mandatory, ideally in a care institution, in two of them; three to eight years of complex selling in the third.",
+      "Field experience on the manufacturer's side, in application engineering, technical sales or business development, is the nearest step: this is a reading of the ads, not a written rule."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"key account jobs\": median of €65k gross per year (fixed plus variable) for private-sector managers; 80% earn between €46k and €100k; 80% have a variable part, median €10,000 (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries: the post asks for several years of experience. One ad consulted states an amount, listed in the typical job ad."
+    },
+    "employers": [
+      "Medical device manufacturers: the Snitem sheet names them for this job, with counterparts such as purchasing groups.",
+      "Digital health and remote patient monitoring companies, selling to hospitals and cancer centres (ad consulted).",
+      "Health software publishers and consultancies in digital medical devices (ads consulted)."
+    ],
+    "edge": [
+      "Several years in the healthcare sector, ideally in a care institution: the most repeated requirement in the ads.",
+      "Knowledge of the regulatory environment and reimbursement of medical devices, cited by the Snitem sheet.",
+      "Experience of running complex projects with multidisciplinary teams.",
+      "Experience dealing with decision-makers: clinical research directorates, institution management, buyers."
+    ],
+    "pitfalls": [
+      "Aiming at this post straight after the thesis: it comes after several years in the sector.",
+      "Misreading the title: some \"key account manager\" ads are about software, not a laboratory or health product.",
+      "Neglecting compliance: the Snitem sheet lists ethics, traceability and professional conduct among the duties."
+    ],
+    "notForYou": [
+      "You want a technical post where you are left to work alone on one subject for weeks.",
+      "You do not want to negotiate with buyers or answer tenders."
+    ],
+    "thisWeek": "Read the Snitem job sheet and two key account manager ads in healthcare, then note in two columns what you already have (analysis, presenting, complex projects) and the sector or entry function that would give you the commercial experience asked for.",
+    "jobAd": {
+      "title": "Key account manager, healthcare sector",
+      "employer": "Digital health, medical device or remote patient monitoring company",
+      "context": "The company wants to grow a portfolio of healthcare institutions and strategic accounts, with long sales cycles and complex projects to run.",
+      "missions": [
+        "Prospect and qualify healthcare institutions or industrial firms, and run long sales cycles.",
+        "Contract with new institutions and be the contact point for their management.",
+        "Run a portfolio of accounts and multicentre projects.",
+        "Handle demonstration, deployment, user training and adoption follow-up.",
+        "Keep the monthly pipeline reporting in the CRM.",
+        "Co-build proposals with technical teams and negotiate scope and price.",
+        "Relay customer feedback to the product teams."
+      ],
+      "profile": [
+        "Master's-level degree in the two ads that state one.",
+        "Mandatory hospital or healthcare-sector experience in two of the ads consulted.",
+        "More than three years of experience, up to eight years of complex selling depending on the ad.",
+        "Driving licence in one field-post ad.",
+        "Relationship skills, ability to learn regulatory, contractual, technical and data topics."
+      ],
+      "conditions": [
+        "Permanent contract in the ads consulted; partial or occasional remote work depending on the ad; field post in the Paris region in one of them.",
+        "Salary of €50,000 to €70,000 per year for more than three years of hospital or healthcare experience (Partnership Manager IDF ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary not stated in the two other ads consulted."
+      ]
+    }
+  }
+}

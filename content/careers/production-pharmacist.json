@@ -1,0 +1,240 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "production-pharmacist",
+  "slug": "pharmacien-de-production",
+  "updated": "2026-12-22",
+  "titles": [
+    "Pharmacien de production",
+    "Pharmacien support production",
+    "Pharmacien adjoint de production",
+    "Pharmacien industriel",
+    "Production pharmacist"
+  ],
+  "search": "pharmacien de production",
+  "research": false,
+  "related": [
+    "aseptic-fill-finish-lead",
+    "responsible-pharmacist",
+    "production-sector-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Pharmacien(ne) Support Production (F/H), Michael Page, Idron (site de remplissage aseptique)",
+      "url": "https://www.michaelpage.fr/job-detail/pharmacien%C2%B7ne-support-production-fh/ref/jn-102026-7122593",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Responsable d'unité de Production H/F, LFB, Lille, Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/en/companies/lfb-biomedicaments/jobs/responsable-d-unite-de-production-h-f_lille_LFB_0R0rJQx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Page de résultats Michael Page « pharmacien de production » (une seule offre correspondante)",
+      "url": "https://www.michaelpage.fr/jobs/pharmacien-de-production",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le pharmacien de production garantit la conformité pharmaceutique des opérations de fabrication : revue de dossiers de lot, traitement des déviations avec l'assurance qualité, soutien aux lignes de remplissage aseptique, investigations qualité et analyses de cause racine, suivi des actions correctives et préventives, coaching des équipes aux bonnes pratiques aseptiques. L'offre lue réserve le poste aux titulaires du diplôme de docteur en pharmacie. Un docteur en sciences qui n'est pas pharmacien ne remplit pas cette condition, mais peut viser les postes d'ingénieur de production voisins.",
+    "week": [
+      "Soutenir au quotidien les équipes de production, de maintenance, de lyophilisation et d'autoclave sur des lignes de remplissage aseptique.",
+      "Conduire une investigation sur un écart : cause racine, rapport rédigé en grande partie en anglais, suivi des actions correctives et préventives.",
+      "Veiller à la conformité des opérations aux bonnes pratiques de fabrication, à l'annexe européenne sur les produits stériles et aux attentes réglementaires internationales.",
+      "Traiter un changement : évaluer son effet sur le procédé, mettre à jour les procédures et la documentation qualité.",
+      "Coacher les équipes sur les pratiques aseptiques et entretenir la culture qualité en zone classée.",
+      "Participer à un projet d'amélioration continue ou d'évolution des installations."
+    ],
+    "skills": [
+      {
+        "text": "Analyse rigoureuse d'une cause racine et rédaction d'un rapport d'investigation",
+        "phd": true
+      },
+      {
+        "text": "Rédaction scientifique en anglais",
+        "phd": true
+      },
+      {
+        "text": "Bonnes pratiques de fabrication, zones classées et procédés aseptiques",
+        "phd": false
+      },
+      {
+        "text": "Technologie des barrières (RABS et isolateurs) appréciée",
+        "phd": false
+      },
+      {
+        "text": "Méthodes de résolution de problème : cinq pourquoi, six M, huit disciplines",
+        "phd": false
+      },
+      {
+        "text": "Actions correctives et préventives et gestion des changements",
+        "phd": false
+      },
+      {
+        "text": "Encadrement et pédagogie auprès des opérateurs",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "L'offre de pharmacien support production lue chez Michael Page, pour un site de remplissage aseptique, exige le diplôme de docteur en pharmacie et une expérience significative en environnement stérile, sans nombre d'années précis.",
+      "L'offre de responsable d'unité de production de LFB à Lille accepte un diplôme d'ingénieur ou de pharmacien de niveau bac plus cinq, avec une expérience avérée de management de production pharmaceutique et un passage en zone stérile.",
+      "Comme les annonces exigent déjà une expérience du stérile, aucune des sources lues ne décrit comment un jeune pharmacien l'acquiert : renseignez-vous auprès des sites sur les postes d'adjoint ou de support."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de la pharmacie et de la biologie médicale » (elle inclut le pharmacien de production) : médiane de 48 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 34 et 70 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre au pharmacien de production. Cette famille regroupe aussi les biologistes et les pharmaciens d'autres secteurs, tous âges confondus ; ce ne sont pas des salaires d'embauche. L'unique offre lue qui affiche un salaire est citée dans la fiche de poste type."
+    },
+    "employers": [
+      "Sociétés pharmaceutiques internationales qui développent et fabriquent des médicaments, comme celle qui recrute à Idron, d'après l'annonce Michael Page.",
+      "Fabricants de médicaments biologiques, comme LFB à Lille, dont l'offre de responsable d'unité de production accepte un pharmacien.",
+      "Cabinets de recrutement comme Michael Page, qui publient ces postes sans nommer leur client."
+    ],
+    "edge": [
+      "Être pharmacien diplômé, ce qui est la condition d'entrée : l'offre lue exige le diplôme de docteur en pharmacie.",
+      "Une pratique du stérile : zones classées, procédés aseptiques et méthodes d'investigation qualité, que l'offre cite.",
+      "L'anglais écrit : une grande part des investigations est rédigée en anglais."
+    ],
+    "pitfalls": [
+      "Croire que le diplôme suffit : l'offre lue attend déjà une expérience significative en environnement stérile.",
+      "Sous-estimer la présence quotidienne en zone classée, que l'offre place parmi les missions."
+    ],
+    "notForYou": [
+      "Vous n'êtes pas titulaire du diplôme de pharmacien : ce poste vous est fermé, regardez plutôt l'ingénieur de production ou le référent aseptique.",
+      "Vous ne voulez pas travailler en zone classée ni coacher des équipes de production."
+    ],
+    "thisWeek": "Si vous êtes pharmacien, repérez trois mots de l'offre (RABS, isolateur, CAPA) que vous ne maîtrisez pas et cherchez chacun. Sinon, passez à la fiche du référent aseptique ou de l'ingénieur de production.",
+    "jobAd": {
+      "title": "Pharmacien(ne) support production (remplissage aseptique)",
+      "employer": "Société pharmaceutique internationale, site de remplissage aseptique",
+      "context": "Un site qui fabrique des médicaments injectables cherche un pharmacien pour soutenir les équipes de production sur des lignes de remplissage aseptique et garantir leur conformité aux bonnes pratiques.",
+      "missions": [
+        "Apporter un soutien opérationnel sur les lignes de remplissage aseptique sous RABS ou isolateur.",
+        "Soutenir les équipes de production, de maintenance et de lyophilisation et d'autoclave.",
+        "Assurer la conformité aux bonnes pratiques de fabrication, à l'annexe européenne sur les produits stériles et aux attentes réglementaires internationales.",
+        "Participer aux investigations qualité, mener les analyses de cause racine et en rédiger une grande partie en anglais.",
+        "Suivre les actions correctives et préventives et les changements, et mettre à jour la documentation et les procédures.",
+        "Coacher les équipes sur les pratiques aseptiques et participer à l'amélioration continue."
+      ],
+      "profile": [
+        "Diplôme de docteur en pharmacie.",
+        "Expérience significative en environnement stérile dans l'industrie pharmaceutique, sans nombre d'années précis.",
+        "Connaissance des bonnes pratiques de fabrication, des zones classées, des procédés aseptiques et des méthodes d'investigation qualité.",
+        "Connaissance des RABS ou des isolateurs appréciée.",
+        "Anglais professionnel, rigueur, autonomie et pédagogie."
+      ],
+      "conditions": [
+        "CDI cadre en forfait jours à Idron, avec jours de RTT et congés payés (offre ouverte à la consultation).",
+        "Salaire annoncé de 41 000 à 55 000 € brut annuels fixes, versés sur treize mois (offre Pharmacien(ne) Support Production, Michael Page, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The production pharmacist guarantees the pharmaceutical compliance of manufacturing operations: support to aseptic filling lines, quality investigations and root cause analyses, follow-up of corrective and preventive actions, coaching teams on aseptic practice. The ad read reserves the post for holders of the doctor of pharmacy degree. A doctor of science who is not a pharmacist does not meet that condition, but can aim at the neighbouring production engineer posts.",
+    "week": [
+      "Support production, maintenance, freeze-drying and autoclave teams day to day on aseptic filling lines.",
+      "Run an investigation into a deviation: root cause, report largely written in English, follow-up of corrective and preventive actions.",
+      "Ensure that operations comply with good manufacturing practice, the European annex on sterile products and international regulatory expectations.",
+      "Handle a change: assess its effect on the process, update procedures and quality documentation.",
+      "Coach teams on aseptic practice and maintain a quality culture in the classified area.",
+      "Take part in a continuous improvement project or a facility evolution."
+    ],
+    "skills": [
+      {
+        "text": "Rigorous root cause analysis and writing an investigation report",
+        "phd": true
+      },
+      {
+        "text": "Scientific writing in English",
+        "phd": true
+      },
+      {
+        "text": "Good manufacturing practice, classified areas and aseptic processes",
+        "phd": false
+      },
+      {
+        "text": "Barrier technology (RABS and isolators) appreciated",
+        "phd": false
+      },
+      {
+        "text": "Problem-solving methods: five whys, six M, eight disciplines",
+        "phd": false
+      },
+      {
+        "text": "Corrective and preventive actions and change control",
+        "phd": false
+      },
+      {
+        "text": "Supervising and teaching operators",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The production support pharmacist ad read at Michael Page, for an aseptic filling site, requires the doctor of pharmacy degree and significant experience in a sterile environment, with no precise number of years.",
+      "The LFB production unit manager ad in Lille accepts an engineering or pharmacist degree at five-year level, with proven pharmaceutical production management experience and time in a sterile area.",
+      "As the ads already require sterile experience, none of the sources read describes how a young pharmacist gains it: ask the sites about deputy or support posts."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"pharmacy and medical biology jobs\" (it includes the production pharmacist): median €48k gross per year among private-sector managers; 80% earn between €34k and €70k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the production pharmacist. This family also groups biologists and pharmacists from other sectors, all ages together; they are not starting salaries. The only ad read that shows a salary is quoted in the typical job ad."
+    },
+    "employers": [
+      "International pharmaceutical companies that develop and manufacture medicines, like the one hiring in Idron, according to the Michael Page ad.",
+      "Makers of biological medicines, such as LFB in Lille, whose production unit manager ad accepts a pharmacist.",
+      "Recruitment firms such as Michael Page, which publish these posts without naming their client."
+    ],
+    "edge": [
+      "Holding the pharmacist degree, which is the entry condition: the ad read requires the doctor of pharmacy degree.",
+      "Hands-on sterile practice: classified areas, aseptic processes and quality investigation methods, which the ad cites.",
+      "Written English: a large share of investigations is written in English."
+    ],
+    "pitfalls": [
+      "Thinking the degree is enough: the ad read already expects significant experience in a sterile environment.",
+      "Underestimating the daily presence in a classified area, which the ad lists among the duties."
+    ],
+    "notForYou": [
+      "You do not hold the pharmacist degree: this post is closed to you, look instead at the production engineer or the aseptic lead.",
+      "You do not want to work in a classified area or coach production teams."
+    ],
+    "thisWeek": "If you are a pharmacist, pick three words from the ad (RABS, isolator, CAPA) that you do not master and look each one up. Otherwise, move on to the aseptic lead or production engineer sheet.",
+    "jobAd": {
+      "title": "Production support pharmacist (aseptic filling)",
+      "employer": "International pharmaceutical company, aseptic filling site",
+      "context": "A site that makes injectable medicines is looking for a pharmacist to support production teams on aseptic filling lines and guarantee their compliance with good practice.",
+      "missions": [
+        "Provide operational support on aseptic filling lines under RABS or isolator.",
+        "Support production, maintenance and freeze-drying and autoclave teams.",
+        "Ensure compliance with good manufacturing practice, the European annex on sterile products and international regulatory expectations.",
+        "Take part in quality investigations, run root cause analyses and write a large part of them in English.",
+        "Follow corrective and preventive actions and changes, and update documentation and procedures.",
+        "Coach teams on aseptic practice and take part in continuous improvement."
+      ],
+      "profile": [
+        "Doctor of pharmacy degree.",
+        "Significant experience in a sterile environment in the pharmaceutical industry, with no precise number of years.",
+        "Knowledge of good manufacturing practice, classified areas, aseptic processes and quality investigation methods.",
+        "Knowledge of RABS or isolators appreciated.",
+        "Professional English, rigour, autonomy and teaching skills."
+      ],
+      "conditions": [
+        "Permanent managerial contract on a day-based annual package in Idron, with days off in lieu and paid leave (ad open when consulted).",
+        "Salary advertised at €41,000 to €55,000 gross per year, fixed, paid over thirteen months (Pharmacien(ne) Support Production ad, Michael Page, consulted December 2026)."
+      ]
+    }
+  }
+}

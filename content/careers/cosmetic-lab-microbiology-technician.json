@@ -1,0 +1,214 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "cosmetic-lab-microbiology-technician",
+  "slug": "technicien-laboratoire-microbiologie-cosmetique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Technicien microbiologie cosmétique",
+    "Technicien laboratoire de contrôle cosmétique",
+    "Technicien laboratoire R&D formulation",
+    "Technicien contrôle qualité parfums et beauté",
+    "Cosmetic microbiology technician"
+  ],
+  "search": "technicien microbiologie cosmétique",
+  "research": false,
+  "related": [
+    "microbiologist",
+    "quality-control-technician",
+    "cosmetic-formulator"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Technicien.ne Microbiologie, L'Oréal Recherche & Innovation (Chevilly-Larue), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/l-oreal/job/technicien-ne-microbiologie-l-oreal-recherche-innovation-cdi",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien Laboratoire de Contrôle, Chanel (Compiègne), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/chanel-fr/job/technicien-laboratoire-de-controle-h-f",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Formulateur / Technicien Laboratoire R&D, Biologique Recherche (Suresnes), Welcome to the Jungle (non clôturée à la consultation)",
+      "url": "https://www.welcometothejungle.com/fr/companies/biologique-recherche-fr/jobs/technicien-laboratoire-r-d-h-f_suresnes_BR_7WyAK9d",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le technicien de laboratoire cosmétique réalise les analyses qui garantissent la qualité et l'innocuité d'un produit : contrôles microbiologiques, tests d'efficacité des conservateurs, analyses physico-chimiques, études de stabilité. Les offres lues visent un niveau bac plus deux ou trois : un master ou un doctorat y est surqualifié, et l'intérêt est surtout de connaître le métier de l'intérieur avant de viser un poste d'ingénieur.",
+    "week": [
+      "Réaliser des analyses microbiologiques sur matières premières, produits semi-finis et finis : tests de croissance bactérienne, tests d'efficacité de conservation, contrôles de propreté et identifications.",
+      "Réaliser des contrôles physico-chimiques et, selon le laboratoire, microbiologiques selon le référentiel qualité défini.",
+      "Saisir les résultats dans le système informatique du laboratoire en respectant la traçabilité.",
+      "Rechercher la cause d'une anomalie avec une méthode structurée et proposer des actions d'amélioration.",
+      "Entretenir le poste de travail et le matériel : maintenance, métrologie, stocks et commandes de réactifs."
+    ],
+    "skills": [
+      {
+        "text": "Rigueur dans l'exécution de protocoles et la traçabilité",
+        "phd": true
+      },
+      {
+        "text": "Analyse et interprétation des résultats d'essais",
+        "phd": true
+      },
+      {
+        "text": "Techniques aseptiques, dénombrement de colonies, identification de micro-organismes",
+        "phd": false
+      },
+      {
+        "text": "Manipulation de micro-organismes de classe de risque deux ou inférieure",
+        "phd": false
+      },
+      {
+        "text": "Connaissance des produits cosmétiques et des règles de qualité, d'hygiène et de sécurité",
+        "phd": false
+      },
+      {
+        "text": "Outils de laboratoire : LIMS, SAP, techniques alternatives (cytométrie en flux)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les offres lues demandent un bac plus deux ou trois en microbiologie ou en chimie, avec une première expérience en laboratoire de contrôle en pharmacie, cosmétique ou agroalimentaire (L'Oréal et Chanel). Aucune ne vise un master ou un doctorat.",
+      "Avec un master en microbiologie ou en biologie appliquée, ce poste est un point d'entrée possible dans un grand groupe pour connaître les procédures ; il se discute avec le recruteur, car le niveau demandé est plus bas.",
+      "Un poste de formulateur ou de technicien R&D, comme celui de Biologique Recherche, ajoute aux contrôles des essais de formulation et de stabilité : plus proche d'un profil de chimiste."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un technicien de laboratoire de microbiologie cosmétique, et les offres lues n'affichent pas de salaire."
+    },
+    "employers": [
+      "Laboratoires de recherche et d'innovation de groupes de cosmétiques, comme celui de microbiologie de L'Oréal à Chevilly-Larue.",
+      "Laboratoires de contrôle de maisons de parfums et beauté, comme celui de Chanel à Compiègne, qui contrôle les produits de soin à chaque étape de fabrication.",
+      "Marques de soin avec un laboratoire interne, comme Biologique Recherche à Suresnes."
+    ],
+    "edge": [
+      "Une première expérience de laboratoire de contrôle, même en stage, en pharmacie, cosmétique ou agroalimentaire.",
+      "La pratique des gestes aseptiques et du dénombrement, avec un cahier de laboratoire rigoureux.",
+      "Savoir raisonner une anomalie avec une méthode structurée plutôt que par intuition."
+    ],
+    "pitfalls": [
+      "Postuler avec un doctorat à un poste où le recruteur attend un bac plus deux ou trois : mieux vaut viser les postes d'ingénieur ou de responsable de laboratoire.",
+      "Sous-estimer le caractère routinier : contrôles répétés, horaires de production et tâches d'entretien font partie du poste."
+    ],
+    "notForYou": [
+      "Vous voulez concevoir des études ou des produits plutôt qu'exécuter des contrôles selon un référentiel.",
+      "Vous ne supportez pas la répétition des protocoles et la saisie rigoureuse des résultats."
+    ],
+    "thisWeek": "Lisez l'offre de technicien en microbiologie de L'Oréal et notez les gestes techniques cités. Si vous visez un poste d'ingénieur, cherchez ensuite deux offres de responsable de laboratoire de microbiologie cosmétique pour comparer l'expérience demandée.",
+    "jobAd": {
+      "title": "Technicien(ne) de laboratoire de microbiologie cosmétique",
+      "employer": "Groupe de cosmétiques (laboratoire de microbiologie)",
+      "context": "Le laboratoire de microbiologie, une équipe d'environ vingt personnes, soutient le développement de nouveaux produits cosmétiques et garantit leur qualité et la sécurité des consommateurs, avec des méthodes classiques et alternatives comme la cytométrie en flux.",
+      "missions": [
+        "Réaliser des analyses microbiologiques : tests de croissance bactérienne et d'efficacité de conservation (challenge tests), contrôles de propreté, identifications, selon les procédures et les règles de qualité et de traçabilité.",
+        "Manipuler des micro-organismes de classe de risque deux ou inférieure dans le respect de la réglementation.",
+        "Saisir les résultats d'analyses dans le système informatique du laboratoire.",
+        "Mener des études techniques internes : développer et optimiser des protocoles, analyser les résultats, rédiger des rapports.",
+        "Contribuer au système d'assurance qualité du laboratoire et former les nouveaux techniciens.",
+        "Assurer la vie du laboratoire : entretien des postes et du matériel, suivi de la maintenance, de la métrologie, des stocks et des commandes de réactifs."
+      ],
+      "profile": [
+        "Bac plus deux ou trois en microbiologie, analyses biologiques ou équivalent.",
+        "Expérience avérée en microbiologie dans la pharmacie, la cosmétique ou l'agroalimentaire (durée non précisée).",
+        "Techniques aseptiques, contrôles de propreté, dénombrement et identification ; techniques alternatives (cytométrie en flux) appréciées.",
+        "Capacité d'apprentissage des outils informatiques de laboratoire (LIMS), rigueur et sens de la qualité et de la sécurité.",
+        "Anglais intermédiaire, esprit d'équipe, autonomie."
+      ],
+      "conditions": [
+        "CDI en région parisienne (Val-de-Marne), dans un laboratoire de recherche et d'innovation.",
+        "Aucun salaire affiché ; date de publication non affichée sur la page consultée."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The cosmetic laboratory technician carries out the analyses that guarantee a product's quality and safety: microbiological checks, preservative efficacy tests, physico-chemical analyses, stability studies. The ads read target a two- or three-year post-baccalaureate level: a master's or a PhD is over-qualified there, and the value is mainly in learning the trade from inside before aiming for an engineer post.",
+    "week": [
+      "Run microbiological analyses on raw materials, semi-finished and finished products: bacterial growth tests, preservative efficacy tests, cleanliness checks and identifications.",
+      "Run physico-chemical checks and, depending on the laboratory, microbiological ones against the defined quality reference.",
+      "Enter the results in the laboratory's computer system while keeping traceability.",
+      "Investigate the cause of an anomaly with a structured method and propose improvement actions.",
+      "Keep the workstation and equipment in order: maintenance, metrology, stocks and reagent orders."
+    ],
+    "skills": [
+      {
+        "text": "Rigour in running protocols and keeping traceability",
+        "phd": true
+      },
+      {
+        "text": "Analysis and interpretation of test results",
+        "phd": true
+      },
+      {
+        "text": "Aseptic techniques, colony counting, identification of micro-organisms",
+        "phd": false
+      },
+      {
+        "text": "Handling micro-organisms of risk class two or lower",
+        "phd": false
+      },
+      {
+        "text": "Knowledge of cosmetic products and of quality, hygiene and safety rules",
+        "phd": false
+      },
+      {
+        "text": "Laboratory tools: LIMS, SAP, alternative techniques (flow cytometry)",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "The ads read ask for two or three years of post-baccalaureate study in microbiology or chemistry, with a first experience in a control laboratory in pharma, cosmetics or food (L'Oréal and Chanel). None targets a master's or a PhD.",
+      "With a master's in microbiology or applied biology, this post is a possible entry point in a large group to learn the procedures; it is worth discussing with the recruiter, since the level asked is lower.",
+      "A formulator or R&D technician post, like the Biologique Recherche one, adds formulation and stability trials to the checks: closer to a chemist's profile."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the pay of a cosmetic microbiology laboratory technician, and the ads read show no salary."
+    },
+    "employers": [
+      "Research and innovation laboratories of cosmetics groups, such as L'Oréal's microbiology laboratory in Chevilly-Larue.",
+      "Control laboratories of perfume and beauty houses, such as Chanel's in Compiègne, which checks skincare products at every stage of manufacture.",
+      "Skincare brands with an in-house laboratory, such as Biologique Recherche in Suresnes."
+    ],
+    "edge": [
+      "A first experience in a control laboratory, even as an intern, in pharma, cosmetics or food.",
+      "Practice of aseptic gestures and counting, with a rigorous lab notebook.",
+      "Knowing how to reason through an anomaly with a structured method rather than by intuition."
+    ],
+    "pitfalls": [
+      "Applying with a PhD to a post where the recruiter expects a two- or three-year post-baccalaureate level: better to aim for engineer or laboratory manager posts.",
+      "Underestimating the routine side: repeated checks, production hours and upkeep tasks are part of the job."
+    ],
+    "notForYou": [
+      "You want to design studies or products rather than run checks against a reference.",
+      "You cannot stand repeated protocols and rigorous result entry."
+    ],
+    "thisWeek": "Read the L'Oréal microbiology technician ad and note the technical gestures cited. If you aim for an engineer post, then find two cosmetic microbiology laboratory manager ads to compare the experience asked.",
+    "jobAd": {
+      "title": "Cosmetic microbiology laboratory technician",
+      "employer": "Cosmetics group (microbiology laboratory)",
+      "context": "The microbiology laboratory, a team of about twenty people, supports the development of new cosmetic products and guarantees their quality and consumer safety, with classic and alternative methods such as flow cytometry.",
+      "missions": [
+        "Run microbiological analyses: bacterial growth and preservative efficacy tests (challenge tests), cleanliness checks, identifications, following the procedures and the quality and traceability rules.",
+        "Handle micro-organisms of risk class two or lower in line with regulation.",
+        "Enter analysis results in the laboratory's computer system.",
+        "Carry out internal technical studies: develop and optimise protocols, analyse results, write reports.",
+        "Contribute to the laboratory's quality assurance system and train new technicians.",
+        "Keep the laboratory running: upkeep of workstations and equipment, follow-up of maintenance, metrology, stocks and reagent orders."
+      ],
+      "profile": [
+        "Two or three years of post-baccalaureate study in microbiology, biological analysis or equivalent.",
+        "Proven microbiology experience in pharma, cosmetics or food (length not stated).",
+        "Aseptic techniques, cleanliness checks, counting and identification; alternative techniques (flow cytometry) appreciated.",
+        "Ability to learn laboratory IT tools (LIMS), rigour and a sense of quality and safety.",
+        "Intermediate English, team spirit, autonomy."
+      ],
+      "conditions": [
+        "Permanent contract in the Paris area (Val-de-Marne), in a research and innovation laboratory.",
+        "No salary shown; publication date not shown on the page consulted."
+      ]
+    }
+  }
+}

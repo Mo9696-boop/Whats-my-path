@@ -1,0 +1,248 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "ivd-assay-development-scientist",
+  "slug": "ingenieur-rd-diagnostic-in-vitro",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur R&D diagnostic in vitro",
+    "Ingénieur R&D immunoessais",
+    "Scientist R&D Assay",
+    "Ingénieur développement d'essais et de réactifs",
+    "Assay development scientist"
+  ],
+  "search": "ingénieur R&D diagnostic in vitro",
+  "research": false,
+  "related": [
+    "medical-device-rd-engineer",
+    "analytical-development-scientist",
+    "qara-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Scientist (R&D Assay), Bio-Rad (Marnes-la-Coquette), site carrières Bio-Rad (réf. 2026-39468, date de publication non affichée)",
+      "url": "https://careers.bio-rad.com/fr/jobs/scientist-marnes-la-coquette-france-c7ab9b1b-fec7-46ce-8b00-e0d1c09750a2",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre System Verification & Assay development R&D Scientist / Engineer, Stilla Technologies (Villejuif), Welcome to the Jungle (offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/stilla-technologies/jobs/system-verification-assay-development-r-d-scientist-engineer-h-f_villejuif",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Engineer R&D - Digital PCR Assay Development, Stilla Technologies (Villejuif), Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/fr/companies/stilla-technologies/jobs/engineer-r-d-digital-pcr-assay-development-h-f_villejuif",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur R&D diagnostic in vitro met au point les tests qui détectent une molécule, un anticorps ou un génome dans un échantillon de patient : choix des réactifs, optimisation du protocole, mesure des performances, puis transfert vers la production. C'est un travail de paillasse très proche de la thèse en biologie, mais encadré par des exigences de traçabilité et de réglementation que le monde académique ne connaît pas.",
+    "week": [
+      "Concevoir et conduire des expériences de développement d'un test (immunoessai, PCR ou PCR digitale) et en ajuster les réactifs.",
+      "Analyser les données, décider de la suite du projet et la présenter à l'équipe pluridisciplinaire (production, qualité, réglementaire, marketing).",
+      "Participer à la vérification et à la validation du produit, à l'analyse de risques et au transfert vers la production.",
+      "Résoudre un problème technique en cours de développement ou une réclamation client avec les autres équipes R&D.",
+      "Tenir un cahier de laboratoire rigoureux et rédiger rapports techniques et protocoles, de façon à ce que chaque résultat reste traçable."
+    ],
+    "skills": [
+      {
+        "text": "Conception d'expériences et analyse de données",
+        "phd": true
+      },
+      {
+        "text": "Résolution de problèmes techniques en autonomie",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports et cahier de laboratoire rigoureux",
+        "phd": true
+      },
+      {
+        "text": "Principes des immunoessais (ELISA, CLIA, multiplex) ou techniques de PCR, qPCR et PCR digitale",
+        "phd": false
+      },
+      {
+        "text": "Plans d'expériences et outils statistiques",
+        "phd": false
+      },
+      {
+        "text": "Vérification, validation et transfert de production d'un produit",
+        "phd": false
+      },
+      {
+        "text": "Cadre réglementaire du diagnostic in vitro (marquage CE, règlement IVDR) et norme qualité des dispositifs médicaux",
+        "phd": false
+      },
+      {
+        "text": "Anglais de travail et français courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Entrée directe : l'offre de Scientist de Bio-Rad à Marnes-la-Coquette demande un master ou un doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, avec de zéro à cinq ans d'expérience en industrie.",
+      "Premier poste dans une entreprise d'instruments ou de réactifs de recherche : l'offre de vérification et développement d'essais de Stilla Technologies acceptait un master ou un doctorat avec deux à cinq ans d'expérience, de préférence en dispositifs médicaux ou en diagnostic.",
+      "Autre point d'entrée : l'offre d'ingénieur R&D en développement d'essais de PCR digitale de Stilla, désormais clôturée, demandait un master en biologie moléculaire ou en biotechnologie et au moins deux ans d'expérience en développement d'essais ou de réactifs ; elle ne mentionnait pas le doctorat."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique » : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Je n'ai pas de chiffre propre au poste de développement de tests. Cette famille regroupe des cadres déjà en poste (biotechnologies, biomédical, formulation, agroalimentaire), tous âges confondus ; ce ne sont pas des salaires d'embauche. Les offres de Bio-Rad et de Stilla lues n'affichent aucun salaire."
+    },
+    "employers": [
+      "Fabricants de diagnostic in vitro, par exemple le groupe R&D Assay de Bio-Rad à Marnes-la-Coquette, qui développe des tests CLIA, ELISA et sur plateforme multiplex.",
+      "Entreprises d'instruments et de réactifs de biologie moléculaire qui préparent leur passage au diagnostic, comme Stilla Technologies (PCR digitale) à Villejuif, dont les offres citaient la norme qualité des dispositifs médicaux et le règlement IVDR.",
+      "Start-up de la santé, où le même poste couvre souvent le développement, la vérification et une partie de la qualité."
+    ],
+    "edge": [
+      "Avoir utilisé une plateforme d'immunoessais ou de PCR de bout en bout, des réactifs jusqu'aux performances analytiques mesurées.",
+      "Montrer que vous avez déjà travaillé avec des plans d'expériences et des statistiques, pas seulement répété une expérience.",
+      "Une première familiarité avec un développement réglementé (vérification, validation, transfert de production) : Bio-Rad la cite parmi les atouts."
+    ],
+    "pitfalls": [
+      "Croire que le poste laisse la liberté exploratoire de la thèse : les objectifs de performance, les délais et la traçabilité cadrent chaque expérience.",
+      "Négliger l'expérience industrielle : même l'offre de Bio-Rad ouverte aux débutants parle de zéro à cinq ans en industrie, et celle de Stilla en demandait deux à cinq.",
+      "Ignorer la différence entre un test de recherche et un test de diagnostic : seul le second doit répondre au cadre réglementaire IVDR."
+    ],
+    "notForYou": [
+      "Vous voulez publier et choisir librement vos questions de recherche.",
+      "La rédaction de documents de traçabilité et de validation vous paraît une corvée plutôt qu'une partie du métier."
+    ],
+    "thisWeek": "Ouvrez l'offre de Scientist de Bio-Rad (lien dans la fiche de poste type) et reprenez la liste des atouts souhaités. Pour chaque terme que vous ne pouvez pas encore illustrer par un exemple de votre thèse, notez une phrase honnête sur ce que vous avez fait de plus proche.",
+    "jobAd": {
+      "title": "Scientist R&D Assay (diagnostic in vitro)",
+      "employer": "Fabricant de diagnostic in vitro",
+      "context": "Le groupe R&D Assay développe des tests de diagnostic in vitro sur plusieurs plateformes (immunoessais automatisés, ELISA, tests rapides). Le poste est un CDI à temps plein, en télétravail partiel.",
+      "missions": [
+        "Concevoir, réaliser et documenter les études de laboratoire pour de nouveaux tests, y compris des tests multiplex.",
+        "Développer, optimiser, caractériser et dépanner les tests pour atteindre les objectifs du produit.",
+        "Analyser les données expérimentales et recommander la suite aux décideurs du projet.",
+        "Participer à la vérification et à la validation du produit, à l'analyse de risques et au transfert technologique vers la production.",
+        "Travailler avec la production, la qualité, les affaires réglementaires, le marketing et la gestion de programme.",
+        "Tenir un cahier de laboratoire rigoureux et rédiger rapports techniques, présentations et documents de développement."
+      ],
+      "profile": [
+        "Master ou doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, biotechnologie ou bio-ingénierie.",
+        "De zéro à cinq ans d'expérience en industrie (diagnostic, biotechnologie, sciences de la vie ou dispositifs médicaux).",
+        "Connaissance des principes des immunoessais, des méthodes de développement de tests et des techniques analytiques.",
+        "Conception d'expériences, analyse de données et résolution de problèmes scientifiques.",
+        "Atouts : immunoessais (ELISA, CLIA, multiplex), anticorps et antigènes, plans d'expériences, développement réglementé (IVDR, marquage CE), vérification, validation et transfert."
+      ],
+      "conditions": [
+        "CDI à temps plein en région parisienne, avec télétravail partiel, à pourvoir dès que possible.",
+        "Rémunération non affichée dans cette offre ni dans les offres de Stilla lues."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The in vitro diagnostic R&D engineer develops the tests that detect a molecule, an antibody or a genome in a patient sample: choosing reagents, optimising the protocol, measuring performance, then transferring to production. It is bench work very close to a biology thesis, but framed by traceability and regulatory requirements that academia does not know.",
+    "week": [
+      "Design and run development experiments for a test (immunoassay, PCR or digital PCR) and adjust its reagents.",
+      "Analyse the data, decide the next step of the project and present it to the cross-functional team (production, quality, regulatory, marketing).",
+      "Take part in product verification and validation, risk analysis and transfer to production.",
+      "Solve a technical problem during development or a customer complaint with the other R&D teams.",
+      "Keep a rigorous lab notebook and write technical reports and protocols so that every result stays traceable."
+    ],
+    "skills": [
+      {
+        "text": "Experimental design and data analysis",
+        "phd": true
+      },
+      {
+        "text": "Solving technical problems independently",
+        "phd": true
+      },
+      {
+        "text": "Report writing and a rigorous lab notebook",
+        "phd": true
+      },
+      {
+        "text": "Immunoassay principles (ELISA, CLIA, multiplex) or PCR, qPCR and digital PCR techniques",
+        "phd": false
+      },
+      {
+        "text": "Design of experiments and statistical tools",
+        "phd": false
+      },
+      {
+        "text": "Verification, validation and production transfer of a product",
+        "phd": false
+      },
+      {
+        "text": "The diagnostic regulatory framework (CE marking, IVDR) and the medical device quality standard",
+        "phd": false
+      },
+      {
+        "text": "Working English and fluent French",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Direct entry: the Bio-Rad Scientist ad in Marnes-la-Coquette asks for a master's or a PhD in biochemistry, immunology, molecular or cell biology, with zero to five years of industry experience.",
+      "First post in a research instruments or reagents company: the Stilla Technologies verification and assay development ad accepted a master's or a PhD with two to five years of experience, preferably in medical devices or diagnostics.",
+      "Another entry point: the Stilla R&D engineer ad for digital PCR assay development, now closed, asked for a master's in molecular biology or biotechnology and at least two years of experience in assay or reagent development; it did not mention the PhD."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\": median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "I have no figure specific to the test development post. This family groups managers already in post (biotechnology, biomedical, formulation, food), all ages together; they are not starting salaries. The Bio-Rad and Stilla ads read show no salary."
+    },
+    "employers": [
+      "In vitro diagnostic manufacturers, for example the R&D Assay group of Bio-Rad in Marnes-la-Coquette, which develops CLIA and ELISA tests and a multiplex platform.",
+      "Molecular biology instrument and reagent companies preparing a move into diagnostics, such as Stilla Technologies (digital PCR) in Villejuif, whose ads cited the medical device quality standard and the IVDR regulation.",
+      "Health start-ups, where the same post often covers development, verification and part of quality."
+    ],
+    "edge": [
+      "Having used an immunoassay or PCR platform end to end, from reagents to measured analytical performance.",
+      "Showing that you have already worked with designs of experiments and statistics, not just repeated an experiment.",
+      "A first familiarity with regulated development (verification, validation, production transfer): Bio-Rad lists it among its assets."
+    ],
+    "pitfalls": [
+      "Believing the post leaves the exploratory freedom of a thesis: performance targets, deadlines and traceability frame every experiment.",
+      "Neglecting industry experience: even the Bio-Rad ad open to beginners speaks of zero to five years in industry, and the Stilla one asked for two to five.",
+      "Ignoring the difference between a research test and a diagnostic test: only the second must meet the IVDR framework."
+    ],
+    "notForYou": [
+      "You want to publish and freely choose your research questions.",
+      "Writing traceability and validation documents feels like a chore rather than part of the job."
+    ],
+    "thisWeek": "Open the Bio-Rad Scientist ad (link in the typical job ad) and go through its list of desired assets. For each term you cannot yet illustrate with an example from your thesis, write one honest sentence about the closest thing you have done.",
+    "jobAd": {
+      "title": "Scientist R&D Assay (in vitro diagnostics)",
+      "employer": "In vitro diagnostic manufacturer",
+      "context": "The R&D Assay group develops in vitro diagnostic tests on several platforms (automated immunoassays, ELISA, rapid tests). The post is a full-time permanent contract with partial remote work.",
+      "missions": [
+        "Design, run and document the laboratory studies for new tests, including multiplex tests.",
+        "Develop, optimise, characterise and troubleshoot the tests to reach the product goals.",
+        "Analyse experimental data and recommend next steps to the project decision makers.",
+        "Take part in product verification and validation, risk analysis and technology transfer to production.",
+        "Work with production, quality, regulatory affairs, marketing and programme management.",
+        "Keep a rigorous lab notebook and write technical reports, presentations and development documents."
+      ],
+      "profile": [
+        "A master's or PhD in biochemistry, immunology, molecular or cell biology, biotechnology or bioengineering.",
+        "Zero to five years of industry experience (diagnostics, biotechnology, life sciences or medical devices).",
+        "Knowledge of immunoassay principles, test development methods and analytical techniques.",
+        "Experimental design, data analysis and scientific problem solving.",
+        "Assets: immunoassays (ELISA, CLIA, multiplex), antibodies and antigens, designs of experiments, regulated development (IVDR, CE marking), verification, validation and transfer."
+      ],
+      "conditions": [
+        "Full-time permanent contract in the Paris area, with partial remote work, to start as soon as possible.",
+        "Pay not shown in this ad nor in the Stilla ads read."
+      ]
+    }
+  }
+}

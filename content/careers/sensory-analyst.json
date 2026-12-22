@@ -1,0 +1,222 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "sensory-analyst",
+  "slug": "analyste-sensoriel",
+  "updated": "2026-12-22",
+  "titles": [
+    "Analyste sensoriel",
+    "Chargé d'études sensorielles et consommateurs",
+    "Chargé d'analyse sensorielle",
+    "Chargé d'études quantitatives",
+    "Sensory analyst"
+  ],
+  "search": "analyste sensoriel chargé d'études sensorielles",
+  "research": false,
+  "related": [
+    "flavorist",
+    "cosmetic-formulator",
+    "agri-food-process-engineer"
+  ],
+  "sources": [],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé(e) d'Études Sensoriel et Consommateur, Groupe Bel (Vendôme), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/groupe-bel/job/charge-e-d-etude-sensoriel-et-consommateur",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre R&I Chargé d'études quantitatives, L'Oréal (Chevilly-Larue), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/l-oreal1430866038/job/loa-fr-r-i-charge-d-etudes-quantitatives",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Technicien de laboratoire en analyse sensorielle, CSTB (Nantes), Wizbii (date de publication non affichée)",
+      "url": "https://www.wizbii.com/company/cstb/job/technicien-de-laboratoire-en-analyse-sensorielle-f-h",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'analyste sensoriel mesure ce que perçoivent les consommateurs ou un jury entraîné : goût, odeur, texture, sensation d'un produit. Il conçoit les tests, recrute et pilote les panels, analyse les résultats avec des statistiques et transforme les données en recommandations pour la R&D et le marketing. C'est un métier de données et de méthode, bien adapté à un docteur qui sait concevoir un plan d'expérience, mais les offres lues demandent surtout de l'expérience dans l'agroalimentaire ou la cosmétique.",
+    "week": [
+      "Concevoir un plan de test sensoriel : questions, produits, panel, nombre de sujets, conditions de dégustation.",
+      "Animer une séance avec un jury entraîné ou des consommateurs et recueillir les données.",
+      "Analyser les données avec des statistiques (cartographie des préférences, analyses multivariées) et préparer un rapport.",
+      "Présenter les résultats à la R&D, au marketing et à la qualité et conseiller sur les choix de formulation.",
+      "Maintenir le panel et les procédures : entraînement, suivi des performances, conformité aux normes."
+    ],
+    "skills": [
+      {
+        "text": "Plans d'expériences et statistiques appliquées aux données de perception",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports de synthèse et présentation de résultats à des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Méthodes d'analyse sensorielle : tests discriminants, profils descriptifs, tests consommateurs",
+        "phd": false
+      },
+      {
+        "text": "Logiciels de saisie et d'analyse de données sensorielles",
+        "phd": false
+      },
+      {
+        "text": "Cartographie des préférences et analyses multivariées",
+        "phd": false
+      },
+      {
+        "text": "Animation d'un panel et recrutement de sujets",
+        "phd": false
+      },
+      {
+        "text": "Anglais courant",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Poste d'études sensorielles et consommateurs : l'offre du Groupe Bel, à Vendôme, demandait une expérience significative en études sensorielles ou consommateurs, la connaissance de la cartographie des préférences et un anglais courant.",
+      "Poste d'études quantitatives en cosmétique : l'offre de L'Oréal, à Chevilly-Larue, recherchait un chargé d'études quantitatives en CDI pour la recherche et l'innovation : il demandait d'avoir travaillé dans un institut d'études ou un service d'analyse sensorielle et consommateurs, avec les statistiques de base appliquées aux études consommateurs.",
+      "Poste de technicien de laboratoire en analyse sensorielle : le CSTB, à Nantes, recrutait en CDI pour des études sensorielles dans le bâtiment. C'est un niveau technicien, un point d'entrée possible mais pas un poste d'analyste."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un analyste sensoriel en France, et les offres lues n'affichent pas de salaire."
+    },
+    "employers": [
+      "Groupes laitiers et agroalimentaires avec un centre de recherche, comme le Groupe Bel à Vendôme.",
+      "Groupes de cosmétiques avec un laboratoire de recherche et d'innovation, comme L'Oréal à Chevilly-Larue.",
+      "Instituts techniques et centres d'expertise, comme le CSTB à Nantes, qui mène des études sensorielles sur les matériaux et les ambiances."
+    ],
+    "edge": [
+      "Une solide pratique des statistiques multivariées, qui est le cœur de la cartographie des préférences.",
+      "Avoir conçu des plans d'expériences avec des sujets humains ou des questionnaires et traité leurs biais.",
+      "La pratique d'un logiciel d'analyse sensorielle, même en stage."
+    ],
+    "pitfalls": [
+      "Penser que le métier consiste à goûter : la dégustation est la moindre part, l'essentiel est le plan de test et les statistiques.",
+      "Viser un poste confirmé du Groupe Bel sans expérience en études consommateurs, alors que l'offre demande une expérience significative.",
+      "Confondre analyse sensorielle et étude de marché qualitative, qui n'ont ni les mêmes méthodes ni les mêmes employeurs."
+    ],
+    "notForYou": [
+      "Vous n'aimez pas les statistiques appliquées ni les protocoles répétés de test.",
+      "Vous voulez créer des produits plutôt que mesurer comment ils sont perçus."
+    ],
+    "thisWeek": "Lisez l'offre du Groupe Bel et notez les méthodes citées. Choisissez un jeu de données de votre thèse et refaites-en une analyse multivariée simple pour pouvoir l'expliquer en deux minutes à un non-spécialiste.",
+    "jobAd": {
+      "title": "Chargé(e) d'études sensorielles et consommateurs",
+      "employer": "Groupe agroalimentaire ou cosmétique (recherche et innovation)",
+      "context": "Le chargé d'études rejoint l'équipe d'études sensorielles et consommateurs d'un centre de recherche, rattachée à la R&D. Il travaille avec les équipes de développement, de marketing et de qualité sur la perception de nouveaux produits.",
+      "missions": [
+        "Concevoir et planifier des études sensorielles et consommateurs en lien avec les équipes de développement.",
+        "Piloter les tests avec des jurys entraînés ou des consommateurs et recueillir les données.",
+        "Analyser les résultats avec des outils statistiques, dont la cartographie des préférences, et rédiger les rapports.",
+        "Présenter les conclusions et recommander des évolutions de produits.",
+        "Contribuer à la méthodologie et au suivi des performances du panel."
+      ],
+      "profile": [
+        "Expérience significative en études sensorielles ou consommateurs (Groupe Bel) ; durée non précisée.",
+        "Connaissance de la cartographie des préférences (Groupe Bel).",
+        "Capacité de synthèse et de présentation à des équipes non spécialistes.",
+        "Pour le poste du CSTB, un niveau technicien de laboratoire ; pour L'Oréal, un poste en CDI à la recherche et à l'innovation.",
+        "Anglais courant."
+      ],
+      "conditions": [
+        "CDI dans un centre de recherche (Vendôme, Chevilly-Larue) dans les offres lues.",
+        "Aucun salaire affiché ; dates de publication non affichées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The sensory analyst measures what consumers or a trained panel perceive: taste, smell, texture, the feel of a product. They design the tests, recruit and run panels, analyse results with statistics and turn the data into recommendations for R&D and marketing. It is a data and method job, well suited to a PhD who knows how to design an experiment, but the ads read mostly ask for experience in food or cosmetics.",
+    "week": [
+      "Design a sensory test plan: questions, products, panel, number of subjects, tasting conditions.",
+      "Run a session with a trained panel or consumers and collect the data.",
+      "Analyse the data with statistics (preference mapping, multivariate analyses) and prepare a report.",
+      "Present results to R&D, marketing and quality and advise on formulation choices.",
+      "Maintain the panel and procedures: training, performance monitoring, compliance with standards."
+    ],
+    "skills": [
+      {
+        "text": "Experimental design and statistics applied to perception data",
+        "phd": true
+      },
+      {
+        "text": "Writing summary reports and presenting results to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Sensory analysis methods: discrimination tests, descriptive profiles, consumer tests",
+        "phd": false
+      },
+      {
+        "text": "Sensory data entry and analysis software",
+        "phd": false
+      },
+      {
+        "text": "Preference mapping and multivariate analyses",
+        "phd": false
+      },
+      {
+        "text": "Running a panel and recruiting subjects",
+        "phd": false
+      },
+      {
+        "text": "Fluent English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A sensory and consumer studies post: the Groupe Bel ad, in Vendôme, asked for significant experience in sensory or consumer studies, knowledge of preference mapping and fluent English.",
+      "A quantitative studies post in cosmetics: the L'Oréal ad, in Chevilly-Larue, sought a quantitative studies officer on a permanent contract for research and innovation: it asked for experience in a research institute or a sensory and consumer department, with basic statistics applied to consumer studies.",
+      "A sensory analysis laboratory technician post: the CSTB, in Nantes, recruited on a permanent contract for sensory studies in the building sector. It is a technician level, a possible entry point but not an analyst post."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the pay of a sensory analyst in France, and the ads read show no salary."
+    },
+    "employers": [
+      "Dairy and food groups with a research centre, such as Groupe Bel in Vendôme.",
+      "Cosmetics groups with a research and innovation laboratory, such as L'Oréal in Chevilly-Larue.",
+      "Technical institutes and expertise centres, such as the CSTB in Nantes, which runs sensory studies on materials and environments."
+    ],
+    "edge": [
+      "Solid practice of multivariate statistics, the core of preference mapping.",
+      "Having designed experiments with human subjects or questionnaires and dealt with their biases.",
+      "Practice with sensory analysis software, even as an intern."
+    ],
+    "pitfalls": [
+      "Thinking the job is tasting: tasting is the smallest part, the bulk is the test plan and the statistics.",
+      "Aiming at a confirmed Groupe Bel post without consumer studies experience, when the ad asks for significant experience.",
+      "Confusing sensory analysis with qualitative market research, which share neither methods nor employers."
+    ],
+    "notForYou": [
+      "You dislike applied statistics and repeated test protocols.",
+      "You want to create products rather than measure how they are perceived."
+    ],
+    "thisWeek": "Read the Groupe Bel ad and note the methods cited. Take a dataset from your thesis and redo a simple multivariate analysis of it so you can explain it in two minutes to a non-specialist.",
+    "jobAd": {
+      "title": "Sensory and consumer studies officer",
+      "employer": "Food or cosmetics group (research and innovation)",
+      "context": "The studies officer joins the sensory and consumer studies team of a research centre, attached to R&D. They work with the development, marketing and quality teams on how new products are perceived.",
+      "missions": [
+        "Design and plan sensory and consumer studies with the development teams.",
+        "Run tests with trained panels or consumers and collect the data.",
+        "Analyse results with statistical tools, including preference mapping, and write the reports.",
+        "Present conclusions and recommend product changes.",
+        "Contribute to methodology and to monitoring panel performance."
+      ],
+      "profile": [
+        "Significant experience in sensory or consumer studies (Groupe Bel); length not stated.",
+        "Knowledge of preference mapping (Groupe Bel).",
+        "Ability to synthesise and present to non-specialist teams.",
+        "For the CSTB post, a laboratory technician level; for L'Oréal, a permanent post in research and innovation.",
+        "Fluent English."
+      ],
+      "conditions": [
+        "Permanent contracts in a research centre (Vendôme, Chevilly-Larue) in the ads read.",
+        "No salary shown; publication dates not shown."
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "perfumer",
+  "slug": "parfumeur-compositeur",
+  "updated": "2026-12-22",
+  "titles": [
+    "Parfumeur",
+    "Compositeur parfumeur",
+    "Assistant parfumeur",
+    "Évaluateur parfumerie",
+    "Nez"
+  ],
+  "search": "assistant parfumeur",
+  "research": false,
+  "related": [
+    "flavorist",
+    "cosmetic-formulator",
+    "sensory-analyst"
+  ],
+  "sources": [
+    {
+      "name": "Welcome to the Jungle, Les métiers de l'univers très confidentiel du parfum (entretiens avec deux professionnels du parfum)",
+      "year": 2026,
+      "url": "https://www.welcometothejungle.com/fr/articles/parfum-metiers-nez-evaluateur"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Assistant(e) de pesée Parfumerie H/F, Mane (Le Bar-sur-Loup), site carrières Mane (réf. 2026-XOY-1990, date de publication non affichée)",
+      "url": "https://hrs.emea.mane.com/offre-de-emploi/emploi-assistant-e-de-pesee-parfumerie-h-f_1990.aspx",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Page de résultats Mane, famille Création Développement (deux offres : pesée parfumerie et aromaticien, pas d'offre de parfumeur)",
+      "url": "https://hrs.emea.mane.com/offre-de-emploi/liste-toutes-offres.aspx?lcid=1036&facet_JobFamily=2497&showSearchUrl=1&mode=list",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le parfumeur, ou « nez », compose des parfums à partir d'un brief de marque, en associant matières naturelles et de synthèse dans une maison de composition. C'est un métier d'accès très étroit, qui passe par une école spécialisée et plusieurs années auprès d'un parfumeur confirmé : un doctorat en chimie ne remplace pas ce parcours, il ne donne qu'un point d'appui scientifique.",
+    "week": [
+      "Recevoir un brief de la marque et le traduire en idées, ambiances et choix de matières premières.",
+      "Faire préparer les essais successifs à partir de ses formules (pesées, dilutions, essais olfactifs) et les évaluer.",
+      "Ajuster une formule avec l'évaluateur, qui fait le lien entre la marque et le parfumeur, avant de la présenter.",
+      "Adapter la formule aux contraintes du produit, du coût et de la réglementation.",
+      "Entretenir sa culture olfactive : sentir les références, les matières nouvelles et les lancements du marché."
+    ],
+    "skills": [
+      {
+        "text": "Connaissance chimique des matières premières naturelles et de synthèse",
+        "phd": true
+      },
+      {
+        "text": "Rigueur expérimentale dans la répétition des essais",
+        "phd": true
+      },
+      {
+        "text": "Mémoire olfactive et vocabulaire professionnel pour décrire une odeur",
+        "phd": false
+      },
+      {
+        "text": "Sens esthétique et créativité par rapport à un brief",
+        "phd": false
+      },
+      {
+        "text": "Formulation en parfumerie : pesées, dilutions, bases, outils de formulation et ERP",
+        "phd": false
+      },
+      {
+        "text": "Anglais technique",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Formation spécialisée : l'article de Welcome to the Jungle cite l'ISIPCA à Versailles et l'École Supérieure du Parfum à Paris. Les deux personnes interrogées venaient de la science (médecine, chimie) et l'un d'eux est entré à l'ISIPCA après une épreuve d'admission sélective.",
+      "Apprentissage auprès d'un parfumeur confirmé : l'un d'eux a préparé un master en alternance, avec deux ans aux côtés d'un parfumeur senior chez Robertet. L'article insiste sur la durée de l'apprentissage et sur le petit nombre d'élus.",
+      "Postes d'assistance dans une maison de composition : l'offre d'assistant de pesée de Mane demande un bac plus deux ou trois en chimie, cosmétique ou parfumerie et un à trois ans d'expérience, et il aide les parfumeurs à créer, évaluer et mettre au point les formules."
+    ],
+    "salary": {
+      "items": [],
+      "note": "Je n'ai pas trouvé de source publique fiable sur la rémunération d'un parfumeur ou d'un assistant parfumeur en France, et l'offre lue n'affiche pas de salaire."
+    },
+    "employers": [
+      "Sociétés de composition de parfums et d'arômes, comme Mane au Bar-sur-Loup (offre lue) ou Robertet (cité dans l'article).",
+      "Maisons de parfum disposant de leur propre parfumeur, comme Sabé Masson, citée dans l'article de Welcome to the Jungle.",
+      "Cabinets de conseil olfactif qui accompagnent une maison, comme Bon Sens Paris, cité dans le même article."
+    ],
+    "edge": [
+      "Avoir déjà suivi ou postulé à une école de parfumerie : c'est la porte d'entrée citée par les professionnels interrogés.",
+      "Montrer une vraie culture olfactive, avec la capacité de décrire une odeur avec des mots précis.",
+      "Un point d'appui en chimie des matières premières, utile pour discuter composition et réglementation."
+    ],
+    "pitfalls": [
+      "Imaginer que le titre de docteur raccourcit le parcours : les professionnels décrivent un apprentissage long et sélectif, indépendant du diplôme scientifique.",
+      "Chercher une offre de « nez » : les offres lues sont des postes d'assistance (pesée, essais) ou d'aromaticien, pas de parfumeur junior."
+    ],
+    "notForYou": [
+      "Vous cherchez un métier de recherche aux perspectives rapides : l'accès est long, étroit et peu prévisible.",
+      "Vous ne voulez pas faire de pesées, de dilutions et d'essais répétitifs pendant des années au service d'un parfumeur."
+    ],
+    "thisWeek": "Lisez l'article de Welcome to the Jungle sur les métiers de nez et d'évaluateur, puis regardez la présentation des formations de l'ISIPCA et de l'École Supérieure du Parfum sur leurs sites. Notez les conditions d'admission pour savoir si ce parcours est compatible avec votre situation.",
+    "jobAd": {
+      "title": "Assistant(e) parfumeur (pesée et essais)",
+      "employer": "Société de composition de parfums",
+      "context": "Dans la société de composition, l'assistant soutient les parfumeurs dans la création, l'évaluation et la mise au point des formules, en veillant à ce que les préparations restent exactes et conformes. C'est la seule offre de la famille parfumerie lue : aucune offre de parfumeur junior n'était publiée.",
+      "missions": [
+        "Peser et associer les matières premières selon les formules du parfumeur, en respectant les règles de sécurité et les bonnes pratiques de laboratoire.",
+        "Vérifier la disponibilité et la conformité des ingrédients, et tenir la traçabilité et les stocks à jour.",
+        "Préparer les dilutions, les bases et les essais olfactifs, et participer aux évaluations internes et aux ajustements de formule.",
+        "Enregistrer les formules dans l'ERP et le logiciel de formulation, et préparer étiquettes et documents d'échantillons.",
+        "Travailler avec les parfumeurs, le laboratoire, les équipes de développement, la qualité et le réglementaire."
+      ],
+      "profile": [
+        "Bac plus deux ou trois en chimie, cosmétique, parfumerie ou équivalent.",
+        "Un à trois ans d'expérience ; une première expérience en laboratoire de parfumerie est un plus.",
+        "Connaissance des matières premières de parfumerie naturelles et de synthèse, des techniques de pesée et des outils de formulation.",
+        "Organisation, rigueur, précision, bonne communication et capacité à travailler en équipe dans un environnement exigeant et réactif.",
+        "Français, avec un anglais technique souhaité."
+      ],
+      "conditions": [
+        "CDI sur le site du siège, dans les Alpes-Maritimes.",
+        "Horaires décalés mentionnés dans l'offre, avec des pics d'activité selon les projets.",
+        "Aucun salaire affiché."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The perfumer, or \"nose\", composes fragrances from a brand brief, blending natural and synthetic materials in a fragrance house. Access to the job is very narrow and goes through a specialised school and several years beside a confirmed perfumer: a PhD in chemistry does not replace this path, it only gives a scientific footing.",
+    "week": [
+      "Receive a brand brief and turn it into ideas, moods and raw material choices.",
+      "Have successive trials prepared from your formulas (weighing, dilutions, olfactory tests) and assess them.",
+      "Adjust a formula with the evaluator, who links the brand and the perfumer, before presenting it.",
+      "Adapt the formula to product, cost and regulatory constraints.",
+      "Keep up your olfactory culture: smell the references, new materials and market launches."
+    ],
+    "skills": [
+      {
+        "text": "Chemical knowledge of natural and synthetic raw materials",
+        "phd": true
+      },
+      {
+        "text": "Experimental rigour in repeating trials",
+        "phd": true
+      },
+      {
+        "text": "Olfactory memory and professional vocabulary to describe a smell",
+        "phd": false
+      },
+      {
+        "text": "Aesthetic sense and creativity against a brief",
+        "phd": false
+      },
+      {
+        "text": "Perfumery formulation: weighing, dilutions, bases, formulation tools and ERP",
+        "phd": false
+      },
+      {
+        "text": "Technical English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Specialised training: the Welcome to the Jungle article names ISIPCA in Versailles and the École Supérieure du Parfum in Paris. Both interviewees came from science (medicine, chemistry) and one entered ISIPCA after a selective entrance test.",
+      "Apprenticeship beside a confirmed perfumer: one of them prepared a master's by work-study, with two years beside a senior perfumer at Robertet. The article stresses the length of the apprenticeship and the small number of people chosen.",
+      "Assistant posts in a fragrance house: the Mane weighing assistant ad asks for two or three years of post-baccalaureate study in chemistry, cosmetics or perfumery and one to three years of experience, and the person helps perfumers create, assess and fine-tune formulas."
+    ],
+    "salary": {
+      "items": [],
+      "note": "I have not found a reliable public source on the pay of a perfumer or assistant perfumer in France, and the ad read shows no salary."
+    },
+    "employers": [
+      "Fragrance and flavour composition houses, such as Mane in Le Bar-sur-Loup (ad read) or Robertet (cited in the article).",
+      "Perfume houses with their own perfumer, such as Sabé Masson, cited in the Welcome to the Jungle article.",
+      "Olfactory consultancies that support a house, such as Bon Sens Paris, cited in the same article."
+    ],
+    "edge": [
+      "Having already followed or applied to a perfumery school: it is the entry door cited by the professionals interviewed.",
+      "Showing a real olfactory culture, with the ability to describe a smell in precise words.",
+      "A footing in raw material chemistry, useful to discuss composition and regulation."
+    ],
+    "pitfalls": [
+      "Imagining that the title of doctor shortens the path: the professionals describe a long, selective apprenticeship, independent of a scientific degree.",
+      "Looking for a \"nose\" ad: the ads read are assistant posts (weighing, trials) or flavourist posts, not junior perfumer ones."
+    ],
+    "notForYou": [
+      "You want a research career with quick prospects: access is long, narrow and hard to predict.",
+      "You do not want to do weighing, dilutions and repeated trials for years in the service of a perfumer."
+    ],
+    "thisWeek": "Read the Welcome to the Jungle article on nose and evaluator jobs, then look at the presentations of the ISIPCA and École Supérieure du Parfum courses on their websites. Note the admission conditions to see whether this path fits your situation.",
+    "jobAd": {
+      "title": "Assistant perfumer (weighing and trials)",
+      "employer": "Fragrance composition house",
+      "context": "In the composition house, the assistant supports perfumers in creating, assessing and fine-tuning formulas, making sure preparations stay accurate and compliant. It is the only perfumery-family ad read: no junior perfumer ad was published.",
+      "missions": [
+        "Weigh and combine raw materials according to the perfumer's formulas, following safety rules and good laboratory practice.",
+        "Check the availability and compliance of ingredients, and keep traceability and stock up to date.",
+        "Prepare dilutions, bases and olfactory trials, and take part in internal evaluations and formula adjustments.",
+        "Record formulas in the ERP and the formulation software, and prepare sample labels and documents.",
+        "Work with perfumers, the laboratory, development teams, quality and regulatory."
+      ],
+      "profile": [
+        "Two or three years of post-baccalaureate study in chemistry, cosmetics, perfumery or equivalent.",
+        "One to three years of experience; a first perfumery laboratory experience is a plus.",
+        "Knowledge of natural and synthetic perfumery raw materials, weighing techniques and formulation tools.",
+        "Organisation, rigour, precision, good communication and the ability to work in a team in a demanding, responsive environment.",
+        "French, with technical English preferred."
+      ],
+      "conditions": [
+        "Permanent contract at the head office site, in the Alpes-Maritimes.",
+        "Shifted hours mentioned in the ad, with activity peaks depending on projects.",
+        "No salary shown."
+      ]
+    }
+  }
+}

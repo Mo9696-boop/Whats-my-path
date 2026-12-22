@@ -1,0 +1,264 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "digital-scientific-marketing-manager",
+  "slug": "responsable-marketing-digital-scientifique",
+  "updated": "2026-12-22",
+  "titles": [
+    "Responsable marketing digital",
+    "Marketing manager life sciences",
+    "Responsable marketing et communication",
+    "Product marketing manager",
+    "Chargé de marketing digital",
+    "Marketing manager EMEA"
+  ],
+  "search": "marketing digital life sciences",
+  "research": false,
+  "related": [
+    "product-manager-biotech-medtech",
+    "medical-communications-lead",
+    "technical-sales-specialist"
+  ],
+  "sources": [
+    {
+      "name": "Snitem, fiche métier Chargé de marketing digital",
+      "year": 2022,
+      "url": "https://www.snitem.fr/wp-content/uploads/2022/02/Charge-de-marketing-digital.pdf"
+    },
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Marketing manager Life Sciences, éditeur de logiciels pour la R&D en sciences de la vie, Welcome to the Jungle (offre clôturée)",
+      "url": "https://welcometothejungle.com/en/companies/discngine/jobs/marketing-manager-life-sciences-manager-marketing-sciences-de-la-vie_paris",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Senior Product Marketing Manager, fabricant de PCR numérique, Welcome to the Jungle (offre clôturée, publiée il y a environ deux ans)",
+      "url": "https://welcometothejungle.com/fr/companies/stilla-technologies/jobs/senior-product-marketing-manager-h-f_villejuif",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Marketing Manager EMEA, fournisseur d'enzymes et de technologies de séquençage, Welcome to the Jungle (offre clôturée, publiée il y a environ deux ans)",
+      "url": "https://welcometothejungle.com/fr/companies/takara-bio/jobs/marketing-manager-emea_saint-germain-en-laye",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "Le responsable marketing digital ou scientifique conçoit et pilote les campagnes en ligne d'une entreprise de sciences de la vie : site, référencement, courriels, réseaux sociaux, webinaires, congrès, contenus techniques, avec des indicateurs de résultat. Les offres consultées demandent un master scientifique et plusieurs années de marketing, un doctorat étant admis pour les postes de marketing produit.",
+    "week": [
+      "Préparer et lancer une campagne multicanale : courriels, réseaux sociaux (LinkedIn surtout), publicité payante.",
+      "Mettre à jour le site et son référencement, et améliorer le parcours des visiteurs.",
+      "Organiser un webinaire ou un stand de congrès et suivre les prospects qui en sortent dans le CRM.",
+      "Rédiger ou faire écrire une note technique, un cas client ou un argumentaire de lancement avec la R&D et le produit.",
+      "Suivre les indicateurs de campagne et présenter un tableau de bord aux équipes commerciales.",
+      "Piloter les prestataires : agence web, graphisme, vidéo."
+    ],
+    "skills": [
+      {
+        "text": "Vulgariser un concept scientifique ou technique pour des chercheurs, des ingénieurs ou des cliniciens",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de contenus : article, note technique, cas client, présentation",
+        "phd": true
+      },
+      {
+        "text": "Anglais courant à l'écrit et à l'oral, exigé dans les trois offres consultées",
+        "phd": true
+      },
+      {
+        "text": "Étude de marché, analyse de la concurrence et segmentation",
+        "phd": true
+      },
+      {
+        "text": "Outils de CRM et d'automatisation du marketing (HubSpot, Salesforce, Marketo cités dans les offres)",
+        "phd": false
+      },
+      {
+        "text": "Référencement (SEO), gestion de site web, mesure de trafic et analyse web",
+        "phd": false
+      },
+      {
+        "text": "Pilotage de campagnes multicanales et de prestataires, suivi d'indicateurs",
+        "phd": false
+      },
+      {
+        "text": "Organisation d'événements : salons, congrès, webinaires",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Une offre d'éditeur de logiciels pour les sciences de la vie demande un master en biologie, en chimie ou en biotechnologie et de deux à cinq ans de marketing digital, idéalement en entreprise de sciences de la vie : le doctorat n'est pas cité.",
+      "Une offre de fabricant de PCR numérique pour un poste de marketing produit senior demande un master ou un doctorat en biologie moléculaire, avec plus de cinq ans de product marketing, idéalement en sciences de la vie.",
+      "Une offre d'un fournisseur d'enzymes et de technologies de séquençage demande plus de cinq ans de marketing digital et une expérience en biotech ou en pharma, ou une formation en sciences de la vie.",
+      "La fiche du Snitem décrit un poste ouvert aux jeunes diplômés, avec un bac plus quatre ou cinq en marketing ou en communication, la connaissance du secteur étant un plus : le chemin le plus direct pour un docteur passe donc par un premier poste de contenus ou de communication scientifique en entreprise."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers du marketing digital » : médiane de 52 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 37 et 74 k€ ; 52 % ont une part variable, de 4 200 € en médiane (édition 2025).",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une offre consultée annonce un montant pour un poste senior de marketing produit, repris dans la fiche de poste type ; elle date d'environ deux ans."
+    },
+    "employers": [
+      "Éditeurs de logiciels pour la R&D en sciences de la vie, qui recrutent des managers marketing à profil scientifique (offre consultée).",
+      "Fabricants d'instruments et de PCR numérique, jeunes entreprises de biotechnologie et d'instrumentation pour la recherche et le diagnostic (offre consultée).",
+      "Filiales européennes de biotechs d'enzymes et de séquençage, comme Takara Bio Europe à Saint-Germain-en-Laye, où le poste dirige une équipe de communication marketing de trois personnes (offre consultée)."
+    ],
+    "edge": [
+      "Un master ou un doctorat en biologie moléculaire, en biologie, en chimie ou en biotechnologie : demandé par deux des trois offres, avec le doctorat admis dans l'une.",
+      "Une expérience de marketing digital ou de product marketing en environnement de sciences de la vie, demandée de deux à plus de cinq ans.",
+      "La pratique d'outils de CRM, de campagnes et de site web, et de LinkedIn.",
+      "Un anglais courant, exigé dans les trois offres."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat suffit : les offres demandent plusieurs années de marketing, et aucune ne cite le doctorat comme obligatoire.",
+      "Viser un poste de marketing produit senior sans expérience : l'offre consultée demande plus de cinq ans.",
+      "Négliger la mesure : les offres parlent d'indicateurs, de tableaux de bord et de suivi de campagnes."
+    ],
+    "notForYou": [
+      "Vous voulez faire de la science et non en parler : ce poste communique, mesure et vend.",
+      "Vous n'aimez ni les chiffres de campagne ni les délais de lancement serrés."
+    ],
+    "thisWeek": "Choisissez une technique que vous maîtrisez, écrivez en une page, pour un chercheur d'une autre discipline, ce qu'elle apporte, puis mettez-la en ligne sur votre profil professionnel et mesurez les réactions : c'est le premier échantillon d'un portfolio de contenus scientifiques.",
+    "jobAd": {
+      "title": "Marketing manager sciences de la vie, digital et produit",
+      "employer": "Éditeur de logiciels, fabricant d'instruments ou fournisseur d'enzymes pour les sciences de la vie",
+      "context": "L'entreprise veut faire connaître ses produits à des chercheurs, des ingénieurs ou des cliniciens et alimenter ses équipes commerciales en prospects.",
+      "missions": [
+        "Concevoir, planifier et piloter des campagnes marketing multicanales : courriels, réseaux sociaux, publicité payante.",
+        "Gérer le site web : référencement, ergonomie, mises à jour de contenu.",
+        "Utiliser et améliorer le CRM et l'automatisation du marketing.",
+        "Organiser des événements : salons, conférences, webinaires.",
+        "Définir la stratégie de lancement des produits avec la R&D, les ventes et le product management.",
+        "Réaliser des études de marché, une analyse concurrentielle et une segmentation du marché.",
+        "Suivre les indicateurs de campagne et piloter les prestataires."
+      ],
+      "profile": [
+        "Master en biologie, en chimie, en biotechnologie ou en biologie moléculaire ; doctorat admis dans l'offre de marketing produit.",
+        "Expérience de deux à cinq ans de marketing digital, plus de cinq ans pour les postes seniors, idéalement en sciences de la vie.",
+        "Anglais courant, à l'écrit et à l'oral.",
+        "Outils de CRM, de gestion de site web et de réseaux sociaux.",
+        "Rigueur, curiosité et sens du détail ; communication claire de concepts scientifiques."
+      ],
+      "conditions": [
+        "CDI dans les trois offres consultées ; télétravail fréquent, partiel ou total selon l'offre ; déplacements internationaux dans l'offre de marketing produit senior.",
+        "Salaire de 60 000 à 70 000 € brut par an pour un poste de marketing produit senior, annonce publiée il y a environ deux ans (offre Senior Product Marketing Manager, Welcome to the Jungle, consultée en décembre 2026).",
+        "Salaire non précisé dans les deux autres offres consultées."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The digital or scientific marketing manager designs and runs the online campaigns of a life science company: website, search ranking, emails, social media, webinars, congresses, technical content, with results indicators. The ads consulted ask for a science master's and several years of marketing, with a PhD accepted for product marketing posts.",
+    "week": [
+      "Prepare and launch a multichannel campaign: emails, social media (LinkedIn above all), paid advertising.",
+      "Update the website and its search ranking, and improve the visitor journey.",
+      "Organise a webinar or a congress stand and follow up the leads in the CRM.",
+      "Write, or have written, a technical note, a case study or a launch pitch with R&D and the product team.",
+      "Follow campaign indicators and present a dashboard to sales teams.",
+      "Manage providers: web agency, graphic design, video."
+    ],
+    "skills": [
+      {
+        "text": "Explaining a scientific or technical concept to researchers, engineers or clinicians",
+        "phd": true
+      },
+      {
+        "text": "Writing content: article, technical note, case study, presentation",
+        "phd": true
+      },
+      {
+        "text": "Fluent written and spoken English, required in the three ads consulted",
+        "phd": true
+      },
+      {
+        "text": "Market study, competitor analysis and segmentation",
+        "phd": true
+      },
+      {
+        "text": "CRM and marketing automation tools (HubSpot, Salesforce, Marketo named in the ads)",
+        "phd": false
+      },
+      {
+        "text": "Search engine optimisation (SEO), website management, traffic measurement and web analytics",
+        "phd": false
+      },
+      {
+        "text": "Running multichannel campaigns and providers, tracking indicators",
+        "phd": false
+      },
+      {
+        "text": "Organising events: trade shows, congresses, webinars",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "One ad from a life science software publisher asks for a master's in biology, chemistry or biotechnology and two to five years of digital marketing, ideally in a life science company: the doctorate is not cited.",
+      "One ad from a digital PCR manufacturer for a senior product marketing post asks for a master's or a doctorate in molecular biology, with more than five years of product marketing, ideally in life sciences.",
+      "One ad from a supplier of enzymes and sequencing technologies asks for more than five years of digital marketing and experience in biotech or pharma, or training in life sciences.",
+      "The Snitem sheet describes a post open to recent graduates, with a four- or five-year degree in marketing or communication, knowledge of the sector being a plus: the most direct route for a PhD holder therefore goes through a first content or scientific communication post in a company."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"digital marketing jobs\": median of €52k gross per year (fixed plus variable) for private-sector managers; 80% earn between €37k and €74k; 52% have a variable part, median €4,200 (2025 edition).",
+          "source": 1
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. One ad consulted states an amount for a senior product marketing post, listed in the typical job ad; it is about two years old."
+    },
+    "employers": [
+      "Software publishers for life science R&D, which hire marketing managers with a scientific profile (ad consulted).",
+      "Instrument and digital PCR makers, young biotechnology and instrumentation companies for research and diagnostics (ad consulted).",
+      "European subsidiaries of enzyme and sequencing biotechs, such as Takara Bio Europe in Saint-Germain-en-Laye, where the post leads a marketing communications team of three (ad consulted)."
+    ],
+    "edge": [
+      "A master's or doctorate in molecular biology, biology, chemistry or biotechnology: asked for by two of the three ads, with the doctorate accepted in one.",
+      "Digital marketing or product marketing experience in a life science environment, asked for at two to more than five years.",
+      "Practice with CRM, campaign and website tools, and with LinkedIn.",
+      "Fluent English, required in all three ads."
+    ],
+    "pitfalls": [
+      "Believing the PhD is enough: the ads ask for several years of marketing, and none cites the doctorate as mandatory.",
+      "Aiming at a senior product marketing post without experience: the ad consulted asks for more than five years.",
+      "Neglecting measurement: the ads talk about indicators, dashboards and campaign tracking."
+    ],
+    "notForYou": [
+      "You want to do science, not talk about it: this post communicates, measures and sells.",
+      "You like neither campaign figures nor tight launch deadlines."
+    ],
+    "thisWeek": "Choose a technique you master, write on one page, for a researcher in another discipline, what it brings, then post it on your professional profile and measure the reactions: it is the first sample of a portfolio of scientific content.",
+    "jobAd": {
+      "title": "Life science marketing manager, digital and product",
+      "employer": "Software publisher, instrument maker or enzyme supplier for life sciences",
+      "context": "The company wants to make its products known to researchers, engineers or clinicians and supply its sales teams with leads.",
+      "missions": [
+        "Design, plan and run multichannel marketing campaigns: emails, social media, paid advertising.",
+        "Manage the website: search ranking, usability, content updates.",
+        "Use and improve the CRM and marketing automation.",
+        "Organise events: trade shows, conferences, webinars.",
+        "Define the product launch strategy with R&D, sales and product management.",
+        "Carry out market studies, competitor analysis and market segmentation.",
+        "Follow campaign indicators and manage providers."
+      ],
+      "profile": [
+        "Master's in biology, chemistry, biotechnology or molecular biology; doctorate accepted in the product marketing ad.",
+        "Two to five years of digital marketing, more than five years for senior posts, ideally in life sciences.",
+        "Fluent English, written and spoken.",
+        "CRM, website management and social media tools.",
+        "Rigour, curiosity and attention to detail; clear communication of scientific concepts."
+      ],
+      "conditions": [
+        "Permanent contract in the three ads consulted; frequent remote work, partial or full depending on the ad; international travel in the senior product marketing ad.",
+        "Salary of €60,000 to €70,000 gross per year for a senior product marketing post, ad published about two years ago (Senior Product Marketing Manager ad, Welcome to the Jungle, consulted December 2026).",
+        "Salary not stated in the two other ads consulted."
+      ]
+    }
+  }
+}

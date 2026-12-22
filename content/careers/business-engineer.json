@@ -1,0 +1,259 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "business-engineer",
+  "slug": "ingenieur-d-affaires",
+  "updated": "2026-12-22",
+  "titles": [
+    "Ingénieur d'affaires",
+    "Ingénieure d'affaires",
+    "Chargé d'affaires",
+    "Responsable d'affaires",
+    "Ingénieur commercial projets",
+    "Business engineer"
+  ],
+  "search": "ingénieur d'affaires",
+  "research": false,
+  "related": [
+    "technical-sales-specialist",
+    "key-account-manager",
+    "project-planning-engineer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
+      "year": 2025,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+    },
+    {
+      "name": "Vocaneo, d'après le référentiel ROME de France Travail : Responsable d'affaires en industrie pharmaceutique (H1103)",
+      "year": 2026,
+      "url": "https://vocaneo.com/metiers/responsable-d-affaires-en-industrie-pharmaceutique"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Ingénieur d'affaires solutions électriques industrielles, entreprise du secteur de l'énergie, Michael Page",
+      "url": "https://www.michaelpage.fr/job-detail/ingenieur-daffaires-solutions-electriques-industrielles-hf/ref/jn-112026-7148894",
+      "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Ingénieur d'Affaires, Eiffage Énergie Systèmes, engagement-jeunes.com (publiée le 4 novembre 2026)",
+      "url": "https://www.engagement-jeunes.com/fr/detail-offre/39803980/cdi-eiffage-energie-systemes-ingenieur-d-affaires-f-h.html",
+      "consulted": "2026-12-22"
+    }
+  ],
+  "fr": {
+    "summary": "L'ingénieur d'affaires analyse un cahier des charges, construit l'offre technique et financière, la défend en soutenance et négocie le contrat, puis suit l'affaire gagnée. Les deux offres consultées, dans l'énergie et l'électricité industrielle, demandent un diplôme d'ingénieur en génie électrique et une expérience du chiffrage ou des projets techniques : pour un docteur, c'est un poste d'entrée par la technique plus que par le doctorat.",
+    "week": [
+      "Analyser un appel d'offres public ou privé et décider d'y répondre ou non.",
+      "Réaliser l'étude de faisabilité technique et financière et le chiffrage.",
+      "Consulter des fournisseurs et des sous-traitants et vérifier leurs offres.",
+      "Rédiger le mémoire technique, le planning et les annexes de l'offre.",
+      "Analyser les clauses contractuelles et les risques associés avant de s'engager.",
+      "Préparer la soutenance orale et la négociation technique, financière et contractuelle."
+    ],
+    "skills": [
+      {
+        "text": "Lecture d'un cahier des charges, de plans et de spécifications techniques",
+        "phd": true
+      },
+      {
+        "text": "Études de faisabilité et dimensionnement d'une installation",
+        "phd": true
+      },
+      {
+        "text": "Rédaction d'un mémoire technique clair, destiné à un acheteur",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel, cité dans l'offre du secteur de l'énergie",
+        "phd": true
+      },
+      {
+        "text": "Chiffrage et devis : coûts, marges, consultation de fournisseurs",
+        "phd": false
+      },
+      {
+        "text": "Analyse des clauses contractuelles et des risques",
+        "phd": false
+      },
+      {
+        "text": "Négociation commerciale et soutenance orale devant le client",
+        "phd": false
+      },
+      {
+        "text": "Gestion d'un portefeuille de clients et suivi de la satisfaction",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Une offre d'ingénieur d'affaires en solutions électriques industrielles demande un diplôme d'ingénieur à dominante électrique, électrotechnique ou électromécanique, avec une expérience de gestion de projets techniques, d'ingénierie d'affaires ou de support technico-commercial, sans durée précisée.",
+      "Une offre d'ingénieur d'affaires chez Eiffage Énergie Systèmes (groupe Eiffage) demande un diplôme d'ingénieur en génie électrique ou en automatismes et environ dix ans d'expérience en chiffrage, commerce ou gestion de projets techniques.",
+      "Le doctorat n'est cité dans aucune des deux offres : un docteur en physique ou en génie électrique peut s'y présenter par le contenu technique, en montrant sa maîtrise des installations, du chiffrage ou de la gestion de projet.",
+      "Dans l'industrie pharmaceutique, le référentiel ROME de France Travail (fiche de responsable d'affaires, d'après Vocaneo) décrit un métier de coordination de projets industriels et de suivi client, accessible à bac plus cinq en génie industriel ou en ingénierie, à un niveau junior de zéro à deux ans d'expérience.",
+      "Selon la source, l'expérience demandée varie de non précisée à dix ans : les postes d'ingénieur d'affaires se visent plus facilement après un premier poste de technico-commercial, de chargé de projet ou d'ingénieur d'études."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers de l'ingénierie d'affaires » : médiane de 55 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 41 et 80 k€ ; 67 % ont une part variable, de 6 600 € en médiane (édition 2025).",
+          "source": 0
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Une offre consultée annonce un montant, repris dans la fiche de poste type ; l'autre dit seulement « selon expérience »."
+    },
+    "employers": [
+      "Entreprises du secteur de l'énergie à dimension internationale, qui recrutent des ingénieurs d'affaires en solutions électriques industrielles (offre consultée).",
+      "Eiffage Énergie Systèmes, direction régionale process industriel et ingénierie, agence du Mans (offre consultée)."
+    ],
+    "edge": [
+      "Un diplôme d'ingénieur à dominante électrique, électrotechnique ou en automatismes, demandé dans les deux offres.",
+      "Une expérience de chiffrage, de gestion de projets techniques ou de support technico-commercial en milieu industriel.",
+      "La lecture de plans électriques et de cahiers des charges, citée dans l'offre du secteur de l'énergie.",
+      "L'anglais professionnel."
+    ],
+    "pitfalls": [
+      "Croire que le doctorat remplace le diplôme d'ingénieur et l'expérience de chiffrage : les offres consultées demandent l'un et l'autre.",
+      "Négliger la partie contractuelle et financière : l'offre d'Eiffage demande d'analyser les clauses et les risques et de défendre l'offre en soutenance.",
+      "Postuler hors du domaine technique : les deux offres exigent des compétences en installations électriques et en automatismes."
+    ],
+    "notForYou": [
+      "Vous ne voulez pas répondre à des appels d'offres, chiffrer et négocier : c'est le cœur du poste.",
+      "Votre spécialité est éloignée de l'énergie, de l'électricité et des équipements industriels, faute de quoi les offres consultées vous écartent."
+    ],
+    "thisWeek": "Lisez deux offres d'ingénieur d'affaires dans votre domaine technique, puis faites la liste des compétences demandées que vous pouvez prouver (étude de faisabilité, lecture de plans, rédaction technique, gestion de budget) et de celles qui manquent (chiffrage, négociation de contrat).",
+    "jobAd": {
+      "title": "Ingénieur d'affaires, énergie et solutions électriques industrielles",
+      "employer": "Entreprise du secteur de l'énergie ou Eiffage Énergie Systèmes (offres consultées, hors sciences de la vie)",
+      "context": "Aucune offre d'ingénieur d'affaires en pharmacie, en biotechnologie, en dispositifs médicaux ou en chimie n'a pu être ouverte : les deux offres consultées viennent de l'énergie et de l'électricité industrielle. Elles illustrent la fonction (appels d'offres, chiffrage, négociation), non son contexte en sciences de la vie. L'entreprise répond à des appels d'offres et à des demandes de clients industriels et confie à un ingénieur d'affaires la préparation des offres et la négociation.",
+      "missions": [
+        "Analyser les appels d'offres publics et privés, les besoins des clients et les cahiers des charges.",
+        "Réaliser les études de faisabilité technique et financière et les chiffrages.",
+        "Participer au dimensionnement d'installations et conseiller sur les architectures électriques.",
+        "Consulter les fournisseurs et les sous-traitants et vérifier leurs offres.",
+        "Rédiger les mémoires techniques, les plannings et les annexes, et élaborer les devis.",
+        "Analyser les clauses contractuelles et les risques associés.",
+        "Participer aux soutenances orales et aux négociations techniques, financières et contractuelles, et développer le portefeuille de clients."
+      ],
+      "profile": [
+        "Diplôme d'ingénieur ou équivalent à dominante électrique, électrotechnique, électromécanique ou en automatismes.",
+        "Expérience en chiffrage, en commerce, en ingénierie d'affaires ou en gestion de projets techniques en milieu industriel, de durée non précisée dans une offre et d'environ dix ans dans l'autre.",
+        "Solides compétences en installations électriques et en automatismes.",
+        "Anglais professionnel.",
+        "Capacité d'analyse, sens relationnel et autonomie."
+      ],
+      "conditions": [
+        "CDI ; télétravail possible et déplacements ponctuels à l'international dans l'offre de l'entreprise de l'énergie.",
+        "Fixe de 50 000 à 60 000 € sur treize mois, variable de 15 000 à 30 000 € et véhicule de fonction (offre Ingénieur d'affaires solutions électriques industrielles, Michael Page, consultée en décembre 2026).",
+        "Salaire non précisé dans l'offre d'Eiffage Énergie Systèmes, qui indique seulement un treizième mois, une prime de participation, une prime d'intéressement et l'actionnariat salarié."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The business engineer analyses a specification, builds the technical and financial bid, defends it at an oral presentation and negotiates the contract, then follows the project won. Both ads consulted, in energy and industrial electrical engineering, ask for an electrical engineering degree and experience in costing or technical projects: for a PhD holder, this is an entry through technical content rather than through the doctorate.",
+    "week": [
+      "Analyse a public or private tender and decide whether to bid.",
+      "Carry out the technical and financial feasibility study and the costing.",
+      "Consult suppliers and subcontractors and check their offers.",
+      "Write the technical memorandum, schedule and appendices of the bid.",
+      "Analyse the contract clauses and associated risks before committing.",
+      "Prepare the oral defence and the technical, financial and contractual negotiation."
+    ],
+    "skills": [
+      {
+        "text": "Reading a specification, drawings and technical specifications",
+        "phd": true
+      },
+      {
+        "text": "Feasibility studies and sizing an installation",
+        "phd": true
+      },
+      {
+        "text": "Writing a clear technical memorandum for a buyer",
+        "phd": true
+      },
+      {
+        "text": "Professional English, cited in the energy-sector ad",
+        "phd": true
+      },
+      {
+        "text": "Costing and quotes: costs, margins, supplier consultation",
+        "phd": false
+      },
+      {
+        "text": "Analysing contract clauses and risks",
+        "phd": false
+      },
+      {
+        "text": "Commercial negotiation and oral defence in front of the customer",
+        "phd": false
+      },
+      {
+        "text": "Managing a customer portfolio and following satisfaction",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "One ad for an industrial electrical solutions business engineer asks for an engineering degree with an electrical, electrotechnical or electromechanical major, with experience in technical project management, business engineering or technical-sales support, duration not stated.",
+      "One ad for a business engineer at Eiffage Énergie Systèmes (Eiffage group) asks for an engineering degree in electrical engineering or automation and about ten years of experience in costing, sales or technical project management.",
+      "The doctorate is cited in neither ad: a PhD holder in physics or electrical engineering can apply through technical content, by showing mastery of installations, costing or project management.",
+      "In the pharmaceutical industry, the France Travail ROME reference (business manager sheet, via Vocaneo) describes a job of coordinating industrial projects and following customers, open at five-year university level in industrial management or engineering, at junior level with zero to two years of experience.",
+      "The experience asked for ranges from unstated to ten years: business engineer posts are easier to reach after a first post as technical sales, project officer or design engineer."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"business engineering jobs\": median of €55k gross per year (fixed plus variable) for private-sector managers; 80% earn between €41k and €80k; 67% have a variable part, median €6,600 (2025 edition).",
+          "source": 0
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, not starting salaries. One ad consulted states an amount, listed in the typical job ad; the other says only \"depending on experience\"."
+    },
+    "employers": [
+      "International energy sector companies, which hire business engineers in industrial electrical solutions (ad consulted).",
+      "Eiffage Énergie Systèmes, regional process industry and engineering division, Le Mans branch (ad consulted)."
+    ],
+    "edge": [
+      "An engineering degree with an electrical, electrotechnical or automation major, asked for in both ads.",
+      "Experience in costing, technical project management or technical-sales support in an industrial setting.",
+      "Reading electrical drawings and specifications, cited in the energy-sector ad.",
+      "Professional English."
+    ],
+    "pitfalls": [
+      "Believing the doctorate replaces the engineering degree and costing experience: the ads consulted ask for both.",
+      "Neglecting the contractual and financial side: the Eiffage ad asks to analyse clauses and risks and to defend the bid orally.",
+      "Applying outside the technical field: both ads require skills in electrical installations and automation."
+    ],
+    "notForYou": [
+      "You do not want to answer tenders, cost and negotiate: this is the core of the post.",
+      "Your specialty is far from energy, electricity and industrial equipment, in which case the ads consulted rule you out."
+    ],
+    "thisWeek": "Read two business engineer ads in your technical field, then list the skills asked for that you can prove (feasibility study, reading drawings, technical writing, budget management) and those missing (costing, contract negotiation).",
+    "jobAd": {
+      "title": "Business engineer, energy and industrial electrical solutions",
+      "employer": "Energy sector company or Eiffage Énergie Systèmes (ads consulted, outside life sciences)",
+      "context": "No business engineer ad in pharmaceuticals, biotechnology, medical devices or chemistry could be opened: both ads consulted come from energy and industrial electrical engineering. They illustrate the function (tenders, costing, negotiation), not its life sciences context. The company answers tenders and requests from industrial customers and entrusts a business engineer with preparing bids and negotiating.",
+      "missions": [
+        "Analyse public and private tenders, customer needs and specifications.",
+        "Carry out technical and financial feasibility studies and costings.",
+        "Take part in sizing installations and advise on electrical architectures.",
+        "Consult suppliers and subcontractors and check their offers.",
+        "Write technical memoranda, schedules and appendices, and prepare quotes.",
+        "Analyse contract clauses and associated risks.",
+        "Take part in oral presentations and in technical, financial and contractual negotiations, and grow the customer portfolio."
+      ],
+      "profile": [
+        "Engineering degree or equivalent with an electrical, electrotechnical, electromechanical or automation major.",
+        "Experience in costing, sales, business engineering or technical project management in an industrial setting, duration not stated in one ad and about ten years in the other.",
+        "Solid skills in electrical installations and automation.",
+        "Professional English.",
+        "Analytical ability, people skills and autonomy."
+      ],
+      "conditions": [
+        "Permanent contract; remote work possible and occasional international travel in the energy company's ad.",
+        "Fixed salary of €50,000 to €60,000 over thirteen months, variable up to €15,000 to €30,000 and company car (Ingénieur d'affaires solutions électriques industrielles ad, Michael Page, consulted December 2026).",
+        "Salary not stated in the Eiffage Énergie Systèmes ad, which mentions only a thirteenth-month payment, profit-sharing bonus, incentive bonus and employee share ownership."
+      ]
+    }
+  }
+}
