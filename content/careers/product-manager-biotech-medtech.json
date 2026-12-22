@@ -25,9 +25,9 @@
       "url": "https://www.snitem.fr/wp-content/uploads/2021/02/Chef-de-produit-DM.pdf"
     },
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     }
   ],
   "jobAdSources": [
@@ -100,7 +100,7 @@
     "salary": {
       "items": [
         {
-          "text": "Famille Apec « les métiers de la gestion de produit (chef de produit, etc.) » : médiane de 57 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 41 et 85 k€ ; 63 % ont une part variable, de 4 900 € en médiane (édition 2025).",
+          "text": "Famille Apec « les métiers de la gestion de produit (chef de produit, etc.) » : médiane de 57 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 41 et 89 k€ ; 61 % ont une part variable, de 5 000 € en médiane (édition 2026).",
           "source": 1
         }
       ],
@@ -207,7 +207,7 @@
     "salary": {
       "items": [
         {
-          "text": "Apec family \"product management jobs (product manager, etc.)\": median of €57k gross per year (fixed plus variable) for private-sector managers; 80% earn between €41k and €85k; 63% have a variable part, median €4,900 (2025 edition).",
+          "text": "Apec family \"product management jobs (product manager, etc.)\": median of €57k gross per year (fixed plus variable) for private-sector managers; 80% earn between €41k and €89k; 61% have a variable part, median €5,000 (2026 edition).",
           "source": 1
         }
       ],

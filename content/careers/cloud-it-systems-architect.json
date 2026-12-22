@@ -19,9 +19,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     }
   ],
   "jobAdSources": [
@@ -98,7 +98,7 @@
     "salary": {
       "items": [
         {
-          "text": "Famille «  infrastructures et systèmes informatiques » (dont architecte infrastructures, architecte système, administrateur système, ingénieur système) chez les cadres du privé : médiane de 55 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 41 et 85 k€ (Apec, édition 2025).",
+          "text": "Famille «  infrastructures et systèmes informatiques » (dont architecte infrastructures, architecte système, administrateur système, ingénieur système) chez les cadres du privé : médiane de 55 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 41 et 85 k€ (Apec, édition 2026).",
           "source": 0
         }
       ],
@@ -202,7 +202,7 @@
     "salary": {
       "items": [
         {
-          "text": "The \"IT infrastructure and systems\" family (including infrastructure architect, system architect, system administrator, system engineer) among private-sector managers: median €55k gross per year (fixed and variable); 80% earn between €41k and €85k (Apec, 2025 edition).",
+          "text": "The \"IT infrastructure and systems\" family (including infrastructure architect, system architect, system administrator, system engineer) among private-sector managers: median €55k gross per year (fixed and variable); 80% earn between €41k and €85k (Apec, 2026 edition).",
           "source": 0
         }
       ],

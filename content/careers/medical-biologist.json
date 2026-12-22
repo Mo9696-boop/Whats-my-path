@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "medical-biologist",
   "slug": "biologiste-medical",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "titles": [
     "Biologiste médical",
     "Médecin biologiste",
@@ -19,9 +19,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     },
     {
       "name": "ARS Île-de-France, Conditions d'exercice des biologistes médicaux et du personnel technique",
@@ -94,7 +94,7 @@
     "salary": {
       "items": [
         {
-          "text": "Pas de chiffre propre au biologiste médical. La famille Apec « métiers de la pharmacie et de la biologie médicale », qui inclut le médecin pharmacien biologiste : médiane de 48 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 34 et 70 k€ ; 33 % ont une part variable (édition 2025).",
+          "text": "Pas de chiffre propre au biologiste médical. La famille Apec « métiers de la pharmacie et de la biologie médicale », qui inclut le médecin pharmacien biologiste : médiane de 49 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 34 et 73 k€ ; 31 % ont une part variable (édition 2026).",
           "source": 0
         }
       ],
@@ -189,7 +189,7 @@
     "salary": {
       "items": [
         {
-          "text": "No figure specific to the medical biologist. The Apec family \"pharmacy and medical biology professions\", which includes the physician-pharmacist biologist: median €48k gross per year (fixed and variable) among private-sector managers; 80% earn between €34k and €70k; 33% have a variable part (2025 edition).",
+          "text": "No figure specific to the medical biologist. The Apec family \"pharmacy and medical biology professions\", which includes the physician-pharmacist biologist: median €49k gross per year (fixed and variable) among private-sector managers; 80% earn between €34k and €73k; 31% have a variable part (2026 edition).",
           "source": 0
         }
       ],

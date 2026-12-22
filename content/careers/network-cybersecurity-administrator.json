@@ -19,9 +19,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     }
   ],
   "jobAdSources": [
@@ -85,7 +85,7 @@
     "salary": {
       "items": [
         {
-          "text": "Famille «    réseaux informatiques et télécoms » (dont administrateur réseaux, architecte réseaux, ingénieur réseaux, ingénieur télécoms) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 76 k€ (Apec, édition 2025).",
+          "text": "Famille «    réseaux informatiques et télécoms » (dont administrateur réseaux, architecte réseaux, ingénieur réseaux, ingénieur télécoms) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 38 et 77 k€ (Apec, édition 2026).",
           "source": 0
         }
       ],
@@ -180,7 +180,7 @@
     "salary": {
       "items": [
         {
-          "text": "The \"IT networks and telecoms\" family (including network administrator, network architect, network engineer, telecoms engineer) among private-sector managers: median €51k gross per year (fixed and variable); 80% earn between €38k and €76k (Apec, 2025 edition).",
+          "text": "The \"IT networks and telecoms\" family (including network administrator, network architect, network engineer, telecoms engineer) among private-sector managers: median €51k gross per year (fixed and variable); 80% earn between €38k and €77k (Apec, 2026 edition).",
           "source": 0
         }
       ],

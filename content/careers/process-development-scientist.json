@@ -20,9 +20,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     },
     {
       "name": "Leem, référentiel métier Technicien(ne) de bioproduction (étapes upstream et downstream)",
@@ -96,7 +96,7 @@
     "salary": {
       "items": [
         {
-          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique » (elle inclut l'ingénieur en biotechnologies) : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 68 k€ (édition 2025).",
+          "text": "Famille Apec « les métiers de l'ingénierie chimique, biologique et clinique » (elle inclut l'ingénieur en biotechnologies) : médiane de 49 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 37 et 71 k€ (édition 2026).",
           "source": 0
         }
       ],
@@ -196,7 +196,7 @@
     "salary": {
       "items": [
         {
-          "text": "Apec family \"chemical, biological and clinical engineering jobs\" (it includes the biotechnology engineer): median €49k gross per year among private-sector managers; 80% earn between €37k and €68k (2025 edition).",
+          "text": "Apec family \"chemical, biological and clinical engineering jobs\" (it includes the biotechnology engineer): median €49k gross per year among private-sector managers; 80% earn between €37k and €71k (2026 edition).",
           "source": 0
         }
       ],

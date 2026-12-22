@@ -19,9 +19,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     },
     {
       "name": "Snitem, fiche métier Chef de projet R&D",
@@ -95,7 +95,7 @@
     "salary": {
       "items": [
         {
-          "text": "Famille Apec « ingénierie R&D » : médiane de 46 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 36 et 63 k€ (édition 2025).",
+          "text": "Famille Apec « ingénierie R&D » : médiane de 47 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 36 et 65 k€ (édition 2026).",
           "source": 0
         }
       ],
@@ -187,7 +187,7 @@
     "salary": {
       "items": [
         {
-          "text": "Apec family \"R&D engineering\": median €46k gross per year among private-sector managers; 80% earn between €36k and €63k (2025 edition).",
+          "text": "Apec family \"R&D engineering\": median €47k gross per year among private-sector managers; 80% earn between €36k and €65k (2026 edition).",
           "source": 0
         }
       ],

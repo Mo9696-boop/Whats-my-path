@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "capa-quality-risk-specialist",
   "slug": "specialiste-capa-risque-qualite",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "titles": [
     "Spécialiste CAPA",
     "Responsable déviations et actions correctives",
@@ -19,9 +19,9 @@
   ],
   "sources": [
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     }
   ],
   "jobAdSources": [
@@ -89,7 +89,7 @@
     "salary": {
       "items": [
         {
-          "text": "Pas de chiffre propre à ce métier. Famille Apec « les métiers de la qualité », qui inclut chargé de la qualité, ingénieur qualité, responsable qualité et pharmacien assurance qualité : médiane de 51 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 38 et 76 k€ (édition 2025).",
+          "text": "Pas de chiffre propre à ce métier. Famille Apec « les métiers de la qualité », qui inclut chargé de la qualité, ingénieur qualité, responsable qualité et pharmacien assurance qualité : médiane de 51 k€ brut annuel (fixe et variable) chez les cadres du privé ; 80 % gagnent entre 38 et 79 k€ (édition 2026).",
           "source": 0
         }
       ],
@@ -178,7 +178,7 @@
     "salary": {
       "items": [
         {
-          "text": "No figure specific to this career. The closest Apec family, \"quality jobs\", which includes quality officer, quality engineer, quality manager and quality assurance pharmacist: median €51k gross per year (fixed and variable) among private-sector managers; 80% earn between €38k and €76k (2025 edition).",
+          "text": "No figure specific to this career. The closest Apec family, \"quality jobs\", which includes quality officer, quality engineer, quality manager and quality assurance pharmacist: median €51k gross per year (fixed and variable) among private-sector managers; 80% earn between €38k and €79k (2026 edition).",
           "source": 0
         }
       ],

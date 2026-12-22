@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "data-analyst",
   "slug": "data-analyst",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "titles": [
     "Data analyst",
     "Analyste de données",
@@ -24,9 +24,9 @@
       "url": "https://www.cidj.com/s-orienter/metiers/data-analyst-data-scientist"
     },
     {
-      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2025",
-      "year": 2025,
-      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf"
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
     }
   ],
   "jobAdSources": [
@@ -93,7 +93,7 @@
           "source": 0
         },
         {
-          "text": "Famille « big data » (qui inclut les data analysts) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 98 k€ (Apec, édition 2025).",
+          "text": "Famille « big data » (qui inclut les data analysts) chez les cadres du privé : médiane de 54 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 99 k€ (Apec, édition 2026).",
           "source": 1
         }
       ],
@@ -194,7 +194,7 @@
           "source": 0
         },
         {
-          "text": "The \"big data\" family (which includes data analysts) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €98k (Apec, 2025 edition).",
+          "text": "The \"big data\" family (which includes data analysts) among private-sector managers: median €54k gross per year (fixed and variable); 80% earn between €40k and €99k (Apec, 2026 edition).",
           "source": 1
         }
       ],
