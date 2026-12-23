@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "embedded-firmware-engineer",
   "slug": "ingenieur-firmware",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Ingénieur firmware",
     "Ingénieur logiciel embarqué",
@@ -26,29 +26,34 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Ingénieur Logiciel embarqué senior à Paris, Kickmaker (conception de produits pour ses clients), Lever (annonce publiée en janvier 2025, toujours affichée)",
-      "url": "https://jobs.lever.co/kickmaker/c2efd6a7-9a41-43e2-97b5-28788a8cc9e5",
-      "consulted": "2026-12-22"
-    },
-    {
-      "name": "Offre Ingénieur Logiciel embarqué à Lyon, Kickmaker (conception de produits pour ses clients), Lever (annonce publiée en juillet 2023, toujours affichée)",
-      "url": "https://jobs.lever.co/kickmaker/9172db4d-a43f-4b03-b442-54063206991b",
-      "consulted": "2026-12-22"
-    },
-    {
-      "name": "Offre Ingénieur système embarqué, Primal (objets connectés), Welcome to the Jungle (annonce ouverte, publiée il y a dix-huit jours)",
+      "name": "Offre Ingénieur système embarqué, Primal (objets connectés), Welcome to the Jungle (annonce publiée en décembre 2026)",
       "url": "https://www.welcometothejungle.com/en/companies/primal/jobs/ingenieur-systeme-embarque-h-f_clapiers_PRIMA_NRVKb5W",
-      "consulted": "2026-12-22"
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Développeur logiciel embarqué, Hager (Saverne), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86652882.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Ingénieur firmware Zephyr RTOS, ELSYS Design (Lyon), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86565179.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Ingénieur logiciel embarqué firmware radio, Kaizen Solutions (Grenoble), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86675381.html",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "L'ingénieur firmware écrit le logiciel embarqué qui fait fonctionner une carte électronique : microcontrôleur, capteurs, liaisons sans fil, souvent en C et C++ et au plus près du matériel. Les trois annonces consultées sont des postes confirmés, qui demandent au moins cinq ans d'expérience : c'est un métier où il faut d'abord se construire un portfolio.",
+    "summary": "L'ingénieur firmware écrit le logiciel embarqué qui fait fonctionner une carte électronique : microcontrôleur, capteurs, liaisons sans fil, souvent en C et C++ et au plus près du matériel. Les quatre annonces lues visent des profils expérimentés ou confirmés (au moins cinq ans chez Primal et Hager) : c'est un métier où il faut d'abord acquérir une vraie pratique. Aucune ne cite le doctorat.",
     "week": [
-      "Définir les exigences avec le client ou l'équipe produit, puis concevoir et développer le firmware.",
-      "Mettre au point le logiciel sur la carte avec l'oscilloscope et l'analyseur logique, en lisant les schémas électroniques.",
-      "Écrire des tests unitaires et fonctionnels et la documentation technique.",
-      "Faire tourner l'intégration et le déploiement continus sur le code embarqué.",
-      "Travailler en sprints, en intégrant les retours du client ou des équipes de test et d'industrialisation."
+      "Concevoir l'architecture logicielle, puis développer pilotes, couches basses et middleware sur microcontrôleur.",
+      "Mettre au point le logiciel sur la carte cible avec les sondes de débogage et les appareils de mesure.",
+      "Écrire des tests, valider le code sur la cible et tenir à jour la documentation technique.",
+      "Faire tourner l'intégration continue et participer aux revues de code.",
+      "Travailler avec les équipes matériel, validation et industrialisation."
     ],
     "skills": [
       {
@@ -56,11 +61,11 @@
         "phd": false
       },
       {
-        "text": "Linux embarqué : Yocto et Qt",
+        "text": "Systèmes temps réel (RTOS) : Zephyr, FreeRTOS",
         "phd": false
       },
       {
-        "text": "Bus et protocoles : CAN, liaisons série, UART, SPI, et sans fil comme BLE, LoRa ou LTE",
+        "text": "Bus et protocoles : CAN, UART, SPI, et sans fil comme BLE, LoRa, LTE, Thread ou Zigbee",
         "phd": false
       },
       {
@@ -68,44 +73,44 @@
         "phd": false
       },
       {
-        "text": "Tests unitaires et fonctionnels, outils de test en Python, intégration continue",
+        "text": "Tests et validation sur cible, scripts de test en Python, intégration continue",
         "phd": false
       },
       {
-        "text": "Rédiger des spécifications et une documentation technique",
+        "text": "Rédiger et tenir à jour une documentation technique",
         "phd": true
       },
       {
-        "text": "Anglais, exigé dans les annonces de la société de développement de produits",
+        "text": "Anglais professionnel, demandé par Hager",
         "phd": true
       }
     ],
     "routes": [
-      "Les annonces consultées demandent un diplôme d'ingénieur ou un master en informatique embarquée, ou un bac plus cinq en électronique embarquée.",
-      "Les trois annonces demandent au moins cinq ans de développement firmware ou de rôle similaire : aucune n'est un premier poste. Visez d'abord les stages, thèses CIFRE ou postes de développeur embarqué chez un fabricant pour construire cette expérience.",
+      "Les annonces lues demandent un diplôme d'ingénieur ou un bac plus cinq en informatique, en systèmes embarqués ou en électronique.",
+      "Primal et Hager demandent au moins cinq ans d'expérience, ELSYS Design une expérience significative (deux à cinq ans selon la fiche Hellowork) et Kaizen un profil confirmé à senior : aucune de ces annonces n'est un premier poste. Pour construire cette expérience, visez en master des stages ou une thèse CIFRE en entreprise, puis un poste de développeur embarqué.",
       "Une thèse qui a demandé de programmer des instruments, des cartes ou des capteurs peut servir de preuve de pratique : montrez le code, les cartes utilisées et les mesures."
     ],
     "salary": {
       "items": [
         {
-          "text": "Famille «   informatique industrielle et technique » (dont ingénieur informatique embarquée, ingénieur informatique industrielle, chef de projet informatique industrielle) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 71 k€ (Apec, édition 2026).",
+          "text": "Famille « informatique industrielle et technique » (dont ingénieur informatique embarquée, ingénieur informatique industrielle, chef de projet informatique industrielle) chez les cadres du privé : médiane de 51 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 40 et 71 k€ (Apec, édition 2026).",
           "source": 0
         }
       ],
-      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Aucune des annonces consultées ne publie de montant ; l'une indique un salaire fixe selon l'expérience, avec une prime collective d'environ un à deux mois de salaire."
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche. Deux annonces lues affichent une fourchette, rapportée dans la fiche de poste type ; il s'agit de postes pour profils expérimentés."
     },
     "employers": [
-      "Fabricants d'objets connectés, comme Primal (solutions connectées pour la santé, l'environnement et la piscine), d'après son annonce.",
-      "Société de développement de produits travaillant pour des clients, comme Kickmaker (robotique, médical, mobilité, électronique grand public, objets connectés), qui recrute à Paris et à Lyon d'après ses annonces."
+      "Des fabricants, comme Primal (objets connectés pour la santé, l'environnement et la piscine, à Clapiers près de Montpellier) et Hager (bornes de recharge et gestion de l'énergie, à Saverne).",
+      "Des sociétés d'ingénierie et de conseil qui développent pour des clients, comme ELSYS Design à Lyon et Kaizen Solutions à Grenoble."
     ],
     "edge": [
       "Un projet public de firmware complet sur microcontrôleur : pilotes de capteurs, protocole de communication, tests et documentation.",
-      "Savoir lire un schéma et mesurer un signal à l'oscilloscope : les annonces le demandent.",
+      "Savoir lire un schéma et mesurer un signal à l'oscilloscope : l'annonce de Primal le demande.",
       "Connaître la chaîne complète jusqu'à la production : certification, tests de production, documentation, que l'annonce d'un fabricant demande d'accompagner."
     ],
     "pitfalls": [
       "Ne maîtriser que le C sur PC : les annonces demandent le temps réel sur microcontrôleur, les bus de terrain et le sans-fil.",
-      "Postuler à un poste confirmé en comptant sur la thèse seule : les annonces consultées demandent cinq ans de firmware.",
+      "Postuler à un poste confirmé en comptant sur la thèse seule : les annonces lues demandent une vraie pratique du firmware, chiffrée à cinq ans chez Primal et Hager.",
       "Négliger les tests et l'intégration continue, que les annonces placent dans les missions."
     ],
     "notForYou": [
@@ -115,38 +120,40 @@
     "thisWeek": "Prenez une carte de développement à microcontrôleur, écrivez un pilote pour un capteur, mesurez le signal à l'oscilloscope si vous le pouvez, et publiez le code avec le schéma de câblage.",
     "jobAd": {
       "title": "Ingénieur logiciel embarqué",
-      "employer": "Fabricant d'objets connectés ou société de développement de produits pour ses clients",
-      "context": "L'équipe développe le logiciel embarqué de produits électroniques connectés : microcontrôleurs, capteurs, liaisons sans fil, parfois Linux embarqué. Le poste travaille avec les équipes logicielles, les tests et l'industrialisation, ou directement avec le client.",
+      "employer": "Fabricant de produits électroniques ou société d'ingénierie travaillant pour des clients",
+      "context": "L'équipe développe le logiciel embarqué de produits électroniques : objets connectés, bornes de recharge, solutions de communication sans fil. Le poste travaille avec les équipes matériel, validation et industrialisation.",
       "missions": [
-        "Définir les exigences avec le client, puis concevoir et développer le firmware et le logiciel.",
-        "Concevoir l'architecture matérielle et logicielle d'un équipement, réaliser des prototypes et les tester.",
-        "Développer des protocoles de communication avec les équipes logicielles.",
-        "Écrire des tests unitaires et fonctionnels ainsi que la documentation.",
-        "Assurer l'intégration et le déploiement continus, en sprints itératifs intégrant les retours du client.",
-        "Accompagner la préindustrialisation (dossiers de certification, d'homologation et de brevet, tests de production) ou, chez la société de développement, la qualité, l'hygiène et la sécurité, l'écoconception et la relocalisation industrielle."
+        "Concevoir l'architecture logicielle, et chez Primal aussi l'architecture matérielle d'un équipement.",
+        "Écrire les couches basses, les pilotes et le middleware en respectant les contraintes de temps réel.",
+        "Développer les protocoles de communication ou les piles radio.",
+        "Écrire et tenir à jour les tests, l'intégration continue et la documentation.",
+        "Assurer la qualité, la cybersécurité et la conformité du logiciel.",
+        "Accompagner la préindustrialisation chez un fabricant (certification, homologation, tests de production)."
       ],
       "profile": [
-        "Un diplôme d'ingénieur ou un master en informatique embarquée, ou un bac plus cinq en électronique embarquée.",
-        "Au moins cinq ans de développement firmware pour un produit embarqué, ou dans un rôle similaire.",
-        "C et C++ sur microcontrôleurs (familles STM et ESP, Nordic), Linux embarqué avec Yocto et Qt selon l'annonce.",
-        "CAN, liaisons série, UART, SPI ; BLE, LoRa, LTE ; lecture de schémas, oscilloscope, analyseur logique.",
-        "Anglais exigé ; contrôle de moteurs et algorithmes d'asservissement appréciés."
+        "Diplôme d'ingénieur ou bac plus cinq en informatique, systèmes embarqués ou électronique.",
+        "Au moins cinq ans (Primal, Hager), une expérience significative (ELSYS Design) ou un profil confirmé à senior (Kaizen Solutions).",
+        "C et C++ sur microcontrôleurs (familles STM et ESP, Nordic selon l'annonce) ; RTOS comme Zephyr ou FreeRTOS.",
+        "CAN, UART, SPI ; BLE, LoRa, LTE, Thread, Zigbee ; lecture de schémas, oscilloscope, analyseur logique.",
+        "Git, intégration continue, Python pour les tests ; anglais professionnel chez Hager."
       ],
       "conditions": [
-        "CDI, avec statut cadre dans l'une des annonces.",
-        "Sur site à Paris et à Lyon pour deux annonces ; télétravail occasionnel dans la troisième, près de Montpellier.",
-        "Salaire non précisé : l'annonce de Primal cite un salaire fixe selon l'expérience et une prime collective d'environ un à deux mois de salaire."
+        "CDI dans les quatre annonces lues, avec statut cadre chez Primal.",
+        "Postes à Clapiers (près de Montpellier), Saverne, Villeurbanne (Lyon) et Grenoble ; télétravail ponctuel chez Primal.",
+        "Salaire affiché de 35 000 à 50 000 € brut annuel (offre Ingénieur firmware Zephyr RTOS, Hellowork, consultée en décembre 2026).",
+        "Salaire affiché de 45 000 à 55 000 € brut annuel (offre Ingénieur logiciel embarqué firmware radio, Hellowork, consultée en décembre 2026).",
+        "Primal annonce un salaire fixe selon l'expérience et une prime collective équivalant à un à deux mois de salaire."
       ]
     }
   },
   "en": {
-    "summary": "A firmware engineer writes the embedded software that makes an electronic board work: microcontroller, sensors, wireless links, often in C and C++ and close to the hardware. The three ads consulted are experienced posts asking for at least five years of experience: this is a field where you must first build a portfolio.",
+    "summary": "A firmware engineer writes the embedded software that makes an electronic board work: microcontroller, sensors, wireless links, often in C and C++ and close to the hardware. The four ads read target experienced or confirmed profiles (at least five years at Primal and Hager): this is a field where you must first gain real practice. None mentions the doctorate.",
     "week": [
-      "Define requirements with the client or product team, then design and develop the firmware.",
-      "Bring up the software on the board with the oscilloscope and the logic analyser, reading the electronic schematics.",
-      "Write unit and functional tests and the technical documentation.",
-      "Run continuous integration and deployment on the embedded code.",
-      "Work in sprints, incorporating feedback from the client or from the test and industrialisation teams."
+      "Design the software architecture, then develop drivers, low-level layers and middleware on microcontrollers.",
+      "Bring up the software on the target board with debug probes and measuring instruments.",
+      "Write tests, validate the code on the target and keep the technical documentation up to date.",
+      "Run continuous integration and take part in code reviews.",
+      "Work with the hardware, validation and industrialisation teams."
     ],
     "skills": [
       {
@@ -154,11 +161,11 @@
         "phd": false
       },
       {
-        "text": "Embedded Linux: Yocto and Qt",
+        "text": "Real-time operating systems (RTOS): Zephyr, FreeRTOS",
         "phd": false
       },
       {
-        "text": "Buses and protocols: CAN, serial links, UART, SPI, and wireless such as BLE, LoRa or LTE",
+        "text": "Buses and protocols: CAN, UART, SPI, and wireless such as BLE, LoRa, LTE, Thread or Zigbee",
         "phd": false
       },
       {
@@ -166,21 +173,21 @@
         "phd": false
       },
       {
-        "text": "Unit and functional tests, Python test tools, continuous integration",
+        "text": "Testing and validation on target, Python test scripts, continuous integration",
         "phd": false
       },
       {
-        "text": "Writing specifications and technical documentation",
+        "text": "Writing and maintaining technical documentation",
         "phd": true
       },
       {
-        "text": "English, required in the product-development firm's ads",
+        "text": "Professional English, asked for by Hager",
         "phd": true
       }
     ],
     "routes": [
-      "The ads consulted ask for an engineering degree or a master's in embedded computing, or a bac plus five in embedded electronics.",
-      "All three ads ask for at least five years of firmware development or a similar role: none is a first post. Aim first for internships, CIFRE PhDs or embedded developer posts at a manufacturer to build that experience.",
+      "The ads read ask for an engineering degree or a master's level in computing, embedded systems or electronics.",
+      "Primal and Hager ask for at least five years of experience, ELSYS Design for significant experience (two to five years according to the Hellowork listing) and Kaizen for a confirmed to senior profile: none of these ads is a first post. To build that experience, aim for internships or a CIFRE industrial PhD during a master's, then an embedded developer post.",
       "A PhD that required programming instruments, boards or sensors can serve as proof of practice: show the code, the boards used and the measurements."
     ],
     "salary": {
@@ -190,20 +197,20 @@
           "source": 0
         }
       ],
-      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. None of the ads consulted states an amount; one mentions a fixed salary depending on experience, with a collective bonus of about one to two months' salary."
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. Two of the ads read show a range, reported in the typical job ad; these are posts for experienced profiles."
     },
     "employers": [
-      "Manufacturers of connected objects, such as Primal (connected solutions for health, the environment and swimming pools), according to its ad.",
-      "A product-development firm working for clients, such as Kickmaker (robotics, medical, mobility, consumer electronics, connected objects), which recruits in Paris and Lyon according to its ads."
+      "Manufacturers, such as Primal (connected objects for health, the environment and swimming pools, in Clapiers near Montpellier) and Hager (charging stations and energy management, in Saverne).",
+      "Engineering and consulting firms that develop for clients, such as ELSYS Design in Lyon and Kaizen Solutions in Grenoble."
     ],
     "edge": [
       "A public, complete firmware project on a microcontroller: sensor drivers, a communication protocol, tests and documentation.",
-      "Being able to read a schematic and measure a signal with an oscilloscope: the ads ask for it.",
+      "Being able to read a schematic and measure a signal with an oscilloscope: Primal's ad asks for it.",
       "Knowing the whole chain up to production: certification, production tests, documentation, which a manufacturer's ad asks you to support."
     ],
     "pitfalls": [
       "Mastering only C on a PC: the ads ask for real-time work on microcontrollers, fieldbuses and wireless.",
-      "Applying to an experienced post counting on the thesis alone: the ads consulted ask for five years of firmware.",
+      "Applying to an experienced post counting on the thesis alone: the ads read ask for real firmware practice, put at five years by Primal and Hager.",
       "Neglecting tests and continuous integration, which the ads place in the missions."
     ],
     "notForYou": [
@@ -213,27 +220,29 @@
     "thisWeek": "Take a microcontroller development board, write a driver for a sensor, measure the signal with an oscilloscope if you can, and publish the code with the wiring diagram.",
     "jobAd": {
       "title": "Embedded software engineer",
-      "employer": "Manufacturer of connected objects or product-development firm working for clients",
-      "context": "The team develops the embedded software of connected electronic products: microcontrollers, sensors, wireless links, sometimes embedded Linux. The post works with the software, test and industrialisation teams, or directly with the client.",
+      "employer": "Electronics product manufacturer or engineering firm working for clients",
+      "context": "The team develops the embedded software of electronic products: connected objects, charging stations, wireless communication solutions. The post works with the hardware, validation and industrialisation teams.",
       "missions": [
-        "Define requirements with the client, then design and develop the firmware and software.",
-        "Design the hardware and software architecture of equipment, build prototypes and test them.",
-        "Develop communication protocols with the software teams.",
-        "Write unit and functional tests as well as the documentation.",
-        "Run continuous integration and deployment, in iterative sprints that incorporate client feedback.",
-        "Support pre-industrialisation (certification, homologation and patent files, production tests) or, at the product-development firm, quality, health and safety, eco-design and industrial relocalisation."
+        "Design the software architecture, and at Primal also the hardware architecture of equipment.",
+        "Write the low-level layers, drivers and middleware while meeting real-time constraints.",
+        "Develop communication protocols or radio stacks.",
+        "Write and maintain the tests, continuous integration and documentation.",
+        "Ensure software quality, cybersecurity and compliance.",
+        "Support pre-industrialisation at a manufacturer (certification, homologation, production tests)."
       ],
       "profile": [
-        "An engineering degree or a master's in embedded computing, or a bac plus five in embedded electronics.",
-        "At least five years of firmware development for an embedded product, or in a similar role.",
-        "C and C++ on microcontrollers (STM and ESP families, Nordic), embedded Linux with Yocto and Qt depending on the ad.",
-        "CAN, serial links, UART, SPI; BLE, LoRa, LTE; schematic reading, oscilloscope, logic analyser.",
-        "English required; motor control and servo-control algorithms appreciated."
+        "Engineering degree or master's level in computing, embedded systems or electronics.",
+        "At least five years (Primal, Hager), significant experience (ELSYS Design) or a confirmed to senior profile (Kaizen Solutions).",
+        "C and C++ on microcontrollers (STM and ESP families, Nordic depending on the ad); RTOS such as Zephyr or FreeRTOS.",
+        "CAN, UART, SPI; BLE, LoRa, LTE, Thread, Zigbee; schematic reading, oscilloscope, logic analyser.",
+        "Git, continuous integration, Python for tests; professional English at Hager."
       ],
       "conditions": [
-        "Permanent contract, with managerial (cadre) status in one ad.",
-        "On site in Paris and Lyon for two ads; occasional remote work in the third, near Montpellier.",
-        "Salary not stated: the Primal ad cites a fixed salary depending on experience and a collective bonus of about one to two months' salary."
+        "Permanent contract in the four ads read, with managerial (cadre) status at Primal.",
+        "Posts in Clapiers (near Montpellier), Saverne, Villeurbanne (Lyon) and Grenoble; occasional remote work at Primal.",
+        "Salary shown of €35,000 to €50,000 gross per year (Ingénieur firmware Zephyr RTOS ad, Hellowork, consulted December 2026).",
+        "Salary shown of €45,000 to €55,000 gross per year (Ingénieur logiciel embarqué firmware radio ad, Hellowork, consulted December 2026).",
+        "Primal states a fixed salary depending on experience and a collective bonus equivalent to one to two months' salary."
       ]
     }
   }

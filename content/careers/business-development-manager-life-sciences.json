@@ -2,14 +2,13 @@
   "$schema": "./career.schema.json",
   "id": "business-development-manager-life-sciences",
   "slug": "business-developer-sciences-du-vivant",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Business Developer",
     "Business Development Manager",
     "Chargé de développement commercial",
     "Responsable du développement commercial",
-    "Business developer sciences du vivant",
-    "Business Developer Immunology"
+    "Business developer sciences du vivant"
   ],
   "search": "business developer biotech",
   "research": false,
@@ -27,34 +26,39 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Business Developer Immunology, biotech de modèles génétiquement modifiés pour la recherche, Taleez (annonce publiée en avril 2025, offre clôturée)",
-      "url": "https://taleez.com/apply/business-developer-immunology-w-m-lyon-genoway-cdi",
-      "consulted": "2026-12-22"
+      "name": "Offre Business Developer Lifescience, cabinet Wise RH (Toulouse), Apec (annonce publiée en décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179923948W",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Business Development Manager Product & Services, biotech d'immuno-oncologie et de modèles animaux, Built In (offre retirée)",
-      "url": "https://builtin.com/job/business-development-manager-product-services/9631300",
-      "consulted": "2026-12-22"
-    },
-    {
-      "name": "Offre Senior Business Developer B2B, start-up de services de santé aux industries de santé, Welcome to the Jungle (offre clôturée)",
+      "name": "Offre Senior Business Developer B2B, Libheros (Paris), Welcome to the Jungle (annonce publiée en décembre 2026, offre clôturée)",
       "url": "https://www.welcometothejungle.com/fr/companies/libheros/jobs/business-developer-sante-sales-cdi-paris_paris",
-      "consulted": "2026-12-22"
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Business Developer Life Sciences, MultiHealth (Vélizy-Villacoublay), Apec (annonce publiée en novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179903088W",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Business Development Manager Product & Services, Biocytogen, Built In (annonce publiée en juin 2026, offre retirée)",
+      "url": "https://builtin.com/job/business-development-manager-product-services/9631300",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "Le business developer prospecte de nouveaux clients et partenaires, présente la technologie ou l'offre de services de l'entreprise, monte les propositions et négocie les contrats. Les offres consultées pour des biotechs de recherche demandent un doctorat en sciences du vivant, mais d'autres, plus commerciales, exigent d'abord plusieurs années de vente à de grands comptes.",
+    "summary": "Le business developer prospecte de nouveaux clients et partenaires, présente les services ou la technologie de l'entreprise, monte les propositions et négocie les contrats. Sur les quatre offres lues, une seule, dans une biotech de recherche, exige un doctorat en sciences du vivant ; les autres demandent d'abord une expérience du développement commercial.",
     "week": [
       "Prospecter des laboratoires, des biotechs et des industriels et qualifier leurs projets.",
-      "Présenter la plateforme technologique de l'entreprise et conseiller le client sur son projet scientifique.",
-      "Préparer avec les équipes techniques la proposition et le devis, puis négocier jusqu'à la signature du contrat.",
-      "Entretenir la relation avec les clients clés et avec les leaders d'opinion du domaine.",
-      "Préparer et tenir un stand ou une présentation en congrès scientifique ou en salon.",
-      "Suivre ses pistes dans un CRM et contribuer au marketing de la marque."
+      "Comprendre les besoins scientifiques ou réglementaires du client et identifier la prestation adaptée.",
+      "Préparer la proposition avec les experts techniques, puis négocier jusqu'à la signature.",
+      "Entretenir et développer le portefeuille de clients.",
+      "Participer à des congrès, des salons et des événements professionnels.",
+      "Suivre ses pistes dans un CRM et travailler avec le marketing."
     ],
     "skills": [
       {
-        "text": "Maîtrise scientifique du domaine de l'offre (immunologie, immuno-oncologie, modèles animaux, pharmacologie)",
+        "text": "Maîtrise scientifique du domaine de l'offre",
         "phd": true
       },
       {
@@ -62,7 +66,7 @@
         "phd": true
       },
       {
-        "text": "Anglais courant à l'oral et à l'écrit, indispensable dans une offre",
+        "text": "Anglais professionnel, à l'oral et à l'écrit",
         "phd": true
       },
       {
@@ -82,15 +86,15 @@
         "phd": false
       },
       {
-        "text": "Déplacements fréquents, en Europe et en Amérique du Nord selon l'offre",
+        "text": "Déplacements pour rencontrer les clients et participer à des salons",
         "phd": false
       }
     ],
     "routes": [
-      "Deux offres de biotechs de recherche consultées exigent explicitement un doctorat en sciences du vivant, l'une en immunobiologie.",
-      "Ces mêmes offres demandent peu d'expérience de vente : une expérience commerciale est un atout, sans durée minimale, dans l'offre d'immunologie ; une expérience de génération de chiffre d'affaires est « appréciée » dans l'autre.",
-      "Les offres tournées vers l'industrie de santé en général sont plus exigeantes : une offre demande plus de cinq ans de gestion de grands comptes dans les industries de santé, avec un diplôme de niveau master idéalement d'une école de commerce.",
-      "La voie la plus directe pour un docteur est donc une biotech ou un prestataire dont le domaine est le vôtre, où votre thèse sert de crédibilité face au client."
+      "Avec un doctorat : Biocytogen, biotech de modèles animaux et de pharmacologie préclinique, exigeait un doctorat en biosciences, l'expérience de génération de chiffre d'affaires étant seulement un atout (offre retirée).",
+      "Avec une expérience commerciale dans les sciences de la vie : le cabinet Wise RH recherche, pour une société de conseil, au moins trois ans de développement commercial avec une composante de services, et une formation de niveau master scientifique, commerciale, d'ingénieur ou d'école de commerce ; MultiHealth demande au moins deux ans de développement commercial, idéalement en santé.",
+      "Sur un poste confirmé : Libheros demandait au moins cinq ans de gestion de grands comptes dans les industries de santé et un diplôme d'une grande école de commerce (offre clôturée).",
+      "Pour un docteur sans expérience de la vente, la voie la plus directe est un employeur dont la science est la vôtre, où la thèse sert de crédibilité face au client."
     ],
     "salary": {
       "items": [
@@ -99,23 +103,24 @@
           "source": 0
         }
       ],
-      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche ; l'écart entre le bas et le haut de la fourchette est très large. Les offres consultées donnent peu de montants, repris dans la fiche de poste type."
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d'embauche ; l'écart entre le bas et le haut de la fourchette est très large. Les montants annoncés par deux offres précises figurent dans la fiche de poste type."
     },
     "employers": [
-      "Biotechs qui vendent des modèles ou des services de recherche : une offre consultée émane d'un fabricant de modèles de souris, de rats et de lignées cellulaires génétiquement modifiés.",
-      "Entreprises de biotechnologie et de pharmacologie préclinique qui recrutent à distance depuis la France (immuno-oncologie, modèles animaux).",
-      "Start-up de services de santé qui prospecte les laboratoires pharmaceutiques, les biotechs et les medtechs (offre de Libheros, mission de business developer senior pour la vente interentreprises, à Paris)."
+      "Des biotechs qui vendent des modèles ou des services de recherche, comme Biocytogen, qui recrutait en télétravail depuis la France.",
+      "Des groupes de services à la recherche clinique, comme MultiHealth, qui réunit opérations cliniques, biostatistique et solutions numériques.",
+      "Des sociétés de conseil auprès de la pharma, des biotechs et du dispositif médical, comme celle pour laquelle recrute le cabinet Wise RH, à Toulouse.",
+      "Des start-up de services de santé, comme Libheros, qui prospecte les laboratoires pharmaceutiques, les biotechs et les medtechs."
     ],
     "edge": [
-      "Un doctorat dans le domaine exact de l'employeur, par exemple l'immunobiologie : c'est le critère affiché de l'offre d'immunologie.",
-      "Un anglais courant, indispensable dans l'offre d'immunologie.",
-      "Un réseau et une présence dans la communauté scientifique du domaine : congrès, publications, collaborations avec l'industrie.",
+      "Un doctorat en biosciences : c'est le critère affiché de l'offre de Biocytogen.",
+      "Un anglais professionnel, demandé notamment pour le poste à dimension européenne proposé par Wise RH.",
+      "Un réseau dans la communauté scientifique du domaine : congrès, publications, collaborations avec l'industrie.",
       "Des preuves d'un goût pour le commerce : un projet où vous avez vendu une idée, trouvé un financement ou signé une collaboration."
     ],
     "pitfalls": [
-      "Croire que le doctorat suffit partout : les offres qui visent la pharma en général demandent plusieurs années de vente.",
-      "Confondre avec un poste de chercheur : l'essentiel du temps se passe en prospection, négociation et congrès, pas en expérimentation.",
-      "Ignorer le variable : une offre ne précise pas le fixe et indique seulement une prime d'incitation."
+      "Croire que le doctorat suffit partout : trois des quatre offres lues demandent de l'expérience commerciale.",
+      "Confondre avec un poste de chercheur : l'essentiel du temps se passe à prospecter, qualifier, proposer et négocier.",
+      "Ignorer le variable : la rémunération peut mêler fixe et part liée aux objectifs."
     ],
     "notForYou": [
       "Vous voulez faire de la science vous-même et non la vendre.",
@@ -123,45 +128,43 @@
     ],
     "thisWeek": "Choisissez trois biotechs qui vendent des services ou des outils dans votre domaine de thèse, repérez leur équipe commerciale sur leur site ou sur LinkedIn, et notez quel parcours ces personnes ont eu avant de vendre.",
     "jobAd": {
-      "title": "Business developer (business development manager), biotech de services ou de modèles pour la recherche",
-      "employer": "Biotech qui vend des modèles, des services ou une technologie à des laboratoires et à l'industrie pharmaceutique",
-      "context": "L'entreprise veut développer son chiffre d'affaires auprès de clients académiques et industriels et recherche une personne qui comprend la science de son offre et sait la vendre.",
+      "title": "Business developer (business development manager), services aux industries des sciences de la vie",
+      "employer": "Biotech, groupe de services à la recherche clinique, société de conseil ou start-up de santé",
+      "context": "L'entreprise veut développer son chiffre d'affaires auprès des industries de santé et des laboratoires, et cherche une personne qui comprend les besoins de ces clients et sait leur vendre une expertise.",
       "missions": [
-        "Présenter la plateforme technologique, ses performances scientifiques et ses applications.",
-        "Conseiller les clients sur leurs projets scientifiques.",
-        "Prospecter activement de nouveaux clients et établir des relations commerciales.",
-        "Élaborer les propositions techniques avec les équipes et négocier jusqu'à la signature des contrats.",
-        "Entretenir la relation avec les clients clés et les leaders d'opinion.",
-        "Préparer et participer à des congrès scientifiques et des salons professionnels.",
-        "Contribuer à des projets internes de marketing et de communication."
+        "Identifier les entreprises et les interlocuteurs à potentiel et les prospecter.",
+        "Comprendre les projets des clients et proposer des solutions adaptées.",
+        "Construire les propositions avec les experts et négocier jusqu'à la signature.",
+        "Développer et fidéliser le portefeuille de clients.",
+        "Représenter l'entreprise dans les congrès, salons et événements.",
+        "Suivre les opportunités tout au long du cycle de vente."
       ],
       "profile": [
-        "Doctorat en sciences du vivant, dans le domaine de l'offre, exigé dans deux des trois offres consultées.",
-        "Expérience commerciale ou de génération de chiffre d'affaires : un atout, sans durée minimale, dans les offres qui visent un docteur.",
-        "Anglais courant à l'oral et à l'écrit.",
-        "Négociation, écoute des besoins du client, autonomie et travail en équipe.",
-        "Intérêt marqué pour les avancées scientifiques et commerciales du secteur, goût du réseautage."
+        "Doctorat en biosciences exigé par Biocytogen ; niveau master chez Wise RH ; école de commerce chez Libheros.",
+        "Expérience commerciale : un atout chez Biocytogen ; au moins deux ans chez MultiHealth, trois ans chez Wise RH et cinq ans chez Libheros.",
+        "Anglais bon à courant.",
+        "Qualités d'écoute, de relation, d'autonomie et de négociation."
       ],
       "conditions": [
-        "CDI à temps plein dans l'offre d'immunologie ; poste en télétravail depuis la France dans l'offre d'immuno-oncologie ; déplacements internationaux (Europe, Amérique du Nord) selon l'offre.",
-        "Prime d'incitation d'environ 3 000 à 4 000 €, fixe non précisé, télétravail hybride possible après trois mois (offre Business Developer Immunology, Taleez, consultée en décembre 2026).",
-        "Fixe et variable de 60 000 à 90 000 € brut par an selon l'atteinte des objectifs, pour plus de cinq ans d'expérience en grands comptes (offre Senior Business Developer B2B, Welcome to the Jungle, consultée en décembre 2026)."
+        "CDI chez MultiHealth (Vélizy-Villacoublay), Wise RH (Toulouse) et Libheros (Paris) ; télétravail depuis la France chez Biocytogen.",
+        "Salaire annoncé de 40 000 à 55 000 € brut par an, pour au moins trois ans d'expérience (offre Business Developer Lifescience, Apec, consultée en décembre 2026).",
+        "Fixe et variable de 60 000 à 90 000 € par an, pour au moins cinq ans en grands comptes (offre Senior Business Developer B2B, Welcome to the Jungle, consultée en décembre 2026)."
       ]
     }
   },
   "en": {
-    "summary": "The business developer prospects for new customers and partners, presents the company's technology or services, builds proposals and negotiates contracts. The ads consulted for research biotechs ask for a life-science PhD, but others, more commercial, first require several years of selling to key accounts.",
+    "summary": "The business developer prospects for new customers and partners, presents the company's services or technology, builds proposals and negotiates contracts. Of the four ads read, only one, at a research biotech, requires a life-science PhD; the others first ask for business development experience.",
     "week": [
       "Prospect laboratories, biotechs and industrial firms and qualify their projects.",
-      "Present the company's technology platform and advise the customer on their scientific project.",
-      "Prepare the proposal and quote with the technical teams, then negotiate through to the signed contract.",
-      "Maintain the relationship with key customers and with opinion leaders in the field.",
-      "Prepare and run a stand or a presentation at a scientific congress or trade show.",
-      "Track leads in a CRM and contribute to the brand's marketing."
+      "Understand the customer's scientific or regulatory needs and identify the right service.",
+      "Prepare the proposal with the technical experts, then negotiate through to signature.",
+      "Maintain and grow the customer portfolio.",
+      "Attend congresses, trade shows and professional events.",
+      "Track leads in a CRM and work with marketing."
     ],
     "skills": [
       {
-        "text": "Scientific command of the offer's field (immunology, immuno-oncology, animal models, pharmacology)",
+        "text": "Scientific command of the offer's field",
         "phd": true
       },
       {
@@ -169,7 +172,7 @@
         "phd": true
       },
       {
-        "text": "Fluent English, spoken and written, essential in one ad",
+        "text": "Professional English, spoken and written",
         "phd": true
       },
       {
@@ -189,15 +192,15 @@
         "phd": false
       },
       {
-        "text": "Frequent travel, in Europe and North America depending on the ad",
+        "text": "Travel to meet customers and attend trade shows",
         "phd": false
       }
     ],
     "routes": [
-      "Two research-biotech ads consulted explicitly require a life-science PhD, one in immunobiology.",
-      "The same ads ask for little sales experience: commercial experience is an asset, without a minimum length, in the immunology ad; revenue-generation experience is \"appreciated\" in the other.",
-      "Ads aimed at the health industry in general are more demanding: one asks for more than five years of key-account management in health industries, with a master's-level degree ideally from a business school.",
-      "The most direct route for a PhD holder is therefore a biotech or service provider in your own field, where your thesis gives you credibility with the customer."
+      "With a PhD: Biocytogen, a biotech working on animal models and preclinical pharmacology, required a PhD in biosciences, with a revenue-generation record only a plus (ad removed).",
+      "With commercial experience in life sciences: the recruiter Wise RH is looking, for a consultancy, for at least three years of business development including services, and a master's-level scientific, business, engineering or business-school degree; MultiHealth asks for at least two years of business development, ideally in health.",
+      "In a senior post: Libheros asked for at least five years of key-account management in health industries and a degree from a leading business school (ad closed).",
+      "For a PhD holder without sales experience, the most direct route is an employer whose science is yours, where the thesis gives you credibility with the customer."
     ],
     "salary": {
       "items": [
@@ -206,23 +209,24 @@
           "source": 0
         }
       ],
-      "note": "These figures cover managers already in post, all ages together, not starting salaries; the gap between the low and high ends is very wide. The ads consulted give few amounts, listed in the typical job ad."
+      "note": "These figures cover managers already in post, all ages together, not starting salaries; the gap between the low and high ends is very wide. The amounts advertised by two specific ads appear in the typical job ad."
     },
     "employers": [
-      "Biotechs that sell research models or services: one ad consulted comes from a maker of genetically modified mouse, rat and cell-line models.",
-      "Biotechnology and preclinical pharmacology companies recruiting remotely from France (immuno-oncology, animal models).",
-      "Health services start-up prospecting pharmaceutical companies, biotechs and medtech companies (Libheros ad, senior business developer for business-to-business sales, in Paris)."
+      "Biotechs that sell research models or services, such as Biocytogen, which hired for remote work from France.",
+      "Clinical research service groups, such as MultiHealth, which brings together clinical operations, biostatistics and digital tools.",
+      "Consultancies serving pharma, biotech and medical devices, such as the one the recruiter Wise RH is hiring for in Toulouse.",
+      "Health service start-ups, such as Libheros, which prospects pharmaceutical companies, biotechs and medtech firms."
     ],
     "edge": [
-      "A PhD in the employer's exact field, for example immunobiology: it is the stated criterion of the immunology ad.",
-      "Fluent English, essential in the immunology ad.",
-      "A network and presence in the field's scientific community: congresses, publications, collaborations with industry.",
+      "A PhD in biosciences: it is the stated criterion of the Biocytogen ad.",
+      "Professional English, asked for notably in the European-facing post offered through Wise RH.",
+      "A network in the field's scientific community: congresses, publications, collaborations with industry.",
       "Evidence of a taste for business: a project where you sold an idea, found funding or signed a collaboration."
     ],
     "pitfalls": [
-      "Believing the PhD is enough everywhere: ads aimed at pharma in general ask for several years of selling.",
-      "Mistaking it for a research post: most of the time goes on prospecting, negotiating and congresses, not experiments.",
-      "Ignoring the variable: one ad does not state the fixed salary and only mentions an incentive bonus."
+      "Believing the PhD is enough everywhere: three of the four ads read ask for commercial experience.",
+      "Mistaking it for a research post: most of the time goes on prospecting, qualifying, proposing and negotiating.",
+      "Ignoring the variable: pay may combine a fixed salary and a target-related part."
     ],
     "notForYou": [
       "You want to do science yourself, not sell it.",
@@ -230,29 +234,27 @@
     ],
     "thisWeek": "Pick three biotechs that sell services or tools in your thesis field, find their sales team on their website or on LinkedIn, and note what path those people had before they started selling.",
     "jobAd": {
-      "title": "Business developer (business development manager), research services or models biotech",
-      "employer": "Biotech selling models, services or a technology to laboratories and the pharmaceutical industry",
-      "context": "The company wants to grow revenue with academic and industrial customers and looks for someone who understands the science of its offer and can sell it.",
+      "title": "Business developer (business development manager), services to life-science industries",
+      "employer": "Biotech, clinical research service group, consultancy or health start-up",
+      "context": "The company wants to grow revenue with health industries and laboratories, and looks for someone who understands these customers' needs and can sell them expertise.",
       "missions": [
-        "Present the technology platform, its scientific performance and its applications.",
-        "Advise customers on their scientific projects.",
-        "Actively prospect new customers and build commercial relationships.",
-        "Draw up technical proposals with the teams and negotiate through to signed contracts.",
-        "Maintain the relationship with key customers and opinion leaders.",
-        "Prepare and attend scientific congresses and trade shows.",
-        "Contribute to internal marketing and communication projects."
+        "Identify and prospect companies and contacts with potential.",
+        "Understand customers' projects and propose suitable solutions.",
+        "Build proposals with the experts and negotiate through to signature.",
+        "Grow and retain the customer portfolio.",
+        "Represent the company at congresses, trade shows and events.",
+        "Follow opportunities throughout the sales cycle."
       ],
       "profile": [
-        "Life-science PhD in the offer's field, required in two of the three ads consulted.",
-        "Commercial or revenue-generation experience: an asset, without a minimum length, in the ads aimed at a PhD holder.",
-        "Fluent English, spoken and written.",
-        "Negotiation, listening to customer needs, autonomy and teamwork.",
-        "Marked interest in the sector's scientific and business advances, taste for networking."
+        "PhD in biosciences required by Biocytogen; master's level at Wise RH; business school at Libheros.",
+        "Commercial experience: a plus at Biocytogen; at least two years at MultiHealth, three at Wise RH and five at Libheros.",
+        "Good to fluent English.",
+        "Listening, relationship, autonomy and negotiation skills."
       ],
       "conditions": [
-        "Permanent full-time contract in the immunology ad; remote post from France in the immuno-oncology ad; international travel (Europe, North America) depending on the ad.",
-        "Incentive bonus of about €3,000 to €4,000, fixed salary not stated, hybrid remote work possible after three months (Business Developer Immunology ad, Taleez, consulted December 2026).",
-        "Fixed plus variable of €60,000 to €90,000 gross per year depending on targets, for more than five years of key-account experience (Senior Business Developer B2B ad, Welcome to the Jungle, consulted December 2026)."
+        "Permanent contract at MultiHealth (Vélizy-Villacoublay), Wise RH (Toulouse) and Libheros (Paris); remote work from France at Biocytogen.",
+        "Advertised salary of €40,000 to €55,000 gross per year, for at least three years of experience (Business Developer Lifescience ad, Apec, consulted December 2026).",
+        "Fixed plus variable of €60,000 to €90,000 per year, for at least five years in key accounts (Senior Business Developer B2B ad, Welcome to the Jungle, consulted December 2026)."
       ]
     }
   }

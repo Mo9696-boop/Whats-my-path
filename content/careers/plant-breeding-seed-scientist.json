@@ -2,11 +2,11 @@
   "$schema": "./career.schema.json",
   "id": "plant-breeding-seed-scientist",
   "slug": "ingenieur-selection-varietale",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Sélectionneur",
-    "Chargé de sélection",
-    "Assistant sélectionneur",
+    "Sélectionneur tournesol",
+    "Product Development Scientist maïs",
     "Ingénieur sélection variétale",
     "Plant breeder"
   ],
@@ -20,202 +20,197 @@
   "sources": [],
   "jobAdSources": [
     {
-      "name": "Offre Sélectionneur Maïs H/F, Limagrain (Longué-Jumelles), Wizbii (annonce publiée en mai 2019)",
-      "url": "https://www.wizbii.com/company/limagrain1430866211/job/selectionneur-mais-h-f-2",
-      "consulted": "2026-12-22"
+      "name": "Offre Product Development Scientist semences Maïs F/H, Bayer Crop Science (Toury ou Rennes), Apec (publiée le 21 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180034138W",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Chargé de sélection blé responsable pépinière H/F, Limagrain (Verneuil-l'Étang), Wizbii (annonce publiée en avril 2020)",
-      "url": "https://www.wizbii.com/company/limagrain/job/charge-de-selection-responsable-pepiniere-h-f",
-      "consulted": "2026-12-22"
-    },
-    {
-      "name": "Offre Assistant sélectionneur H/F, Euralis (Mondonville), Wizbii (annonce publiée en septembre 2019)",
-      "url": "https://www.wizbii.com/company/groupe-euralis/job/assistant-selectionneur-h-f",
-      "consulted": "2026-12-22"
+      "name": "Offre Sélectionneur Tournesol H/F, RAGT 2n (Rivières), diffusée par Apecita sur Hellowork (publiée le 1er décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86069179.html",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "Le sélectionneur crée les variétés de demain : il choisit les parents, conduit les croisements et les pépinières, évalue des milliers de lignées sur le terrain et décide lesquelles avancer vers l'inscription au catalogue. Les semenciers français (maïs, blé, tournesol) recrutent des ingénieurs agronomes et des docteurs en génétique des plantes, avec une part de travail de terrain plus grande que ne le laissent penser les intitulés.",
+    "summary": "Le sélectionneur crée les variétés de demain : il planifie les croisements, suit les pépinières et les essais au champ, exploite les données génétiques et agronomiques et contribue à décider quelles variétés avancer. Les deux offres lues, publiées en décembre pour des semenciers (maïs et tournesol), demandent une expérience en sélection ; aucune ne cite le doctorat.",
     "week": [
-      "Choisir des parents et planifier les croisements d'une saison, puis suivre les semis et les pépinières.",
-      "Observer et noter les lignées au champ : vigueur, maladies, floraison, rendement.",
-      "Analyser les données de plusieurs sites avec des outils statistiques et génomiques pour décider quelles lignées avancer.",
-      "Coordonner une équipe de techniciens et des essais en France ou à l'étranger.",
-      "Vérifier la liberté d'exploitation et la propriété intellectuelle des matériels utilisés avant un croisement ou un échange."
+      "Élaborer les plans de croisements d'une saison, y compris en contre-saison.",
+      "Mettre en place et suivre les pépinières et les notations.",
+      "Concevoir et coordonner les essais de rendement et les expérimentations dans plusieurs environnements.",
+      "Analyser les données phénotypiques, génotypiques et agronomiques pour décider quelles variétés avancer.",
+      "Travailler avec les laboratoires de biotechnologie, de phytopathologie et de bio-informatique."
     ],
     "skills": [
       {
-        "text": "Génétique quantitative, génétique des populations et sélection assistée par des marqueurs ou la génomique",
+        "text": "Génétique quantitative et sélection assistée par marqueurs ou par la génomique",
         "phd": true
       },
       {
-        "text": "Biostatistiques appliquées aux essais multi-sites",
+        "text": "Analyse statistique des données, avec R par exemple",
         "phd": true
       },
       {
-        "text": "Rédaction de synthèses et décisions argumentées de sélection",
+        "text": "Phytopathologie et évaluation des maladies des cultures",
         "phd": true
       },
       {
-        "text": "Connaissance agronomique de la culture : maïs, blé ou tournesol",
+        "text": "Conduite d'une pépinière, croisements et notations",
         "phd": false
       },
       {
-        "text": "Conduite d'une pépinière et de croisements, notations au champ",
+        "text": "Essais au champ dans plusieurs environnements",
         "phd": false
       },
       {
-        "text": "Management d'une équipe de techniciens et de saisonniers",
+        "text": "Management d'une équipe permanente et saisonnière",
         "phd": false
       },
       {
-        "text": "Propriété intellectuelle et liberté d'exploitation sur le matériel végétal",
+        "text": "Anglais courant",
         "phd": false
       }
     ],
     "routes": [
-      "Poste ouvert aux docteurs : l'offre de Limagrain pour un chargé de sélection blé responsable de pépinière, à Verneuil-l'Étang, demande un ingénieur agronome ou un docteur en génétique végétale, avec une première expérience.",
-      "Poste de sélectionneur : l'offre de sélectionneur maïs de Limagrain à Longué-Jumelles demandait un bac plus cinq, un diplôme d'ingénieur ou un doctorat, deux à trois ans d'expérience, avec la gestion d'une équipe de trois personnes et la prise en compte de la liberté d'exploitation et de la propriété intellectuelle.",
-      "Poste d'assistant : l'offre d'Euralis à Mondonville visait un ingénieur agronome pour un poste dont environ quatre-vingt-cinq pour cent du temps était consacré à la pépinière et le reste aux analyses génomiques. C'est un point d'entrée plus terrain que bureau."
+      "Sélectionneur : l'offre de la filiale de recherche de RAGT Semences demande une formation supérieure spécialisée en amélioration des plantes avec une première expérience en sélection, pour travailler sous la responsabilité d'un sélectionneur senior sur le tournesol.",
+      "Développement produit en sélection : l'offre de Bayer pour le maïs demande un diplôme en agronomie, amélioration des plantes, phytopathologie ou domaine voisin, de niveau licence ou supérieur, et une expérience en sélection ou en recherche agronomique ; elle affiche au moins quatre ans."
     ],
     "salary": {
       "items": [],
-      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un sélectionneur ou d'un chargé de sélection, et les offres lues n'affichent pas de salaire."
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un sélectionneur. La seule offre lue qui affiche un salaire est celle de Bayer (voir la fiche de poste type), pour un poste qui demande au moins quatre ans d'expérience."
     },
     "employers": [
-      "Semenciers de grandes cultures, comme Limagrain à Longué-Jumelles (maïs) et à Verneuil-l'Étang (blé).",
-      "Coopératives et groupes agricoles intégrés, comme Euralis à Mondonville (tournesol)."
+      "Semenciers de grandes cultures, comme RAGT, dont la filiale de recherche recrute à Rivières (tournesol).",
+      "Groupes internationaux de semences et de protection des cultures, comme Bayer Crop Science (sélection du maïs, à Toury ou à Rennes)."
     ],
     "edge": [
-      "Une thèse en génétique ou génomique des plantes avec des données de terrain, qui permet de parler à la fois de statistiques et de plantes.",
-      "Avoir déjà géré des essais en plein champ, même modestes, ou une pépinière.",
-      "La capacité à décider sur des données incomplètes : l'offre de maïs parle de décisions de sélection argumentées."
+      "Une thèse en génétique ou génomique des plantes avec des données de terrain : les deux offres demandent la sélection assistée par marqueurs.",
+      "Avoir déjà conduit des essais au champ ou une pépinière, même à petite échelle.",
+      "Un bon anglais : Bayer le dit indispensable et RAGT le demande courant."
     ],
     "pitfalls": [
-      "Sous-estimer la part de terrain : les offres lues parlent de pépinières, de semis et de notations au champ, et le poste d'Euralis y consacre la plus grande part du temps.",
-      "Croire que la génomique remplace l'œil du sélectionneur : elle l'oriente, mais ne dispense pas de voir les plantes.",
-      "Ignorer la propriété intellectuelle et la liberté d'exploitation : elles conditionnent les croisements et sont citées dans l'offre."
+      "Sous-estimer la part de terrain : les deux offres parlent de pépinières, et RAGT de déplacements en France et à l'étranger.",
+      "Croire que la génomique remplace le travail au champ : elle s'ajoute aux notations et aux essais.",
+      "Compter sur le doctorat seul : les deux offres demandent une expérience en sélection, et aucune ne cite ce diplôme."
     ],
     "notForYou": [
-      "Vous voulez travailler uniquement à l'ordinateur et ne pas passer de longues semaines en pépinière.",
-      "Vous n'aimez pas manager des équipes de terrain ni décider sur des données imparfaites."
+      "Vous voulez travailler uniquement à l'ordinateur, sans pépinière ni essais au champ.",
+      "Vous ne voulez pas vous déplacer ni organiser votre année autour des saisons de culture."
     ],
-    "thisWeek": "Lisez l'offre de Limagrain pour la sélection du blé et celle d'Euralis pour le tournesol. Notez la part de terrain et de génomique de chacune, puis choisissez l'espèce qui correspond le mieux à votre sujet de thèse.",
+    "thisWeek": "Lisez les offres de RAGT et de Bayer. Notez la part de terrain, de génomique et de données de chacune, puis choisissez l'espèce qui correspond le mieux à votre sujet de thèse.",
     "jobAd": {
-      "title": "Sélectionneur / chargé de sélection",
-      "employer": "Semencier de grandes cultures",
-      "context": "Le poste est rattaché à un programme de sélection d'une espèce (maïs, blé ou tournesol) sur une station de recherche. Le sélectionneur travaille avec une équipe de techniciens et des collègues de génomique, de phytopathologie et de développement.",
+      "title": "Sélectionneur",
+      "employer": "Entreprise semencière",
+      "context": "Le poste est rattaché à un programme de sélection d'une espèce (maïs ou tournesol). La personne recrutée travaille avec des équipes de sélection, de laboratoire et de développement.",
       "missions": [
-        "Définir les croisements et planifier la saison de sélection sur la station.",
-        "Conduire la pépinière : semis, croisements, observations et notations au champ.",
-        "Évaluer les lignées dans des essais multi-sites et analyser les données avec les outils de statistique et de génomique.",
-        "Prendre les décisions de sélection argumentées : quelles lignées avancer, lesquelles abandonner.",
-        "Manager une petite équipe de techniciens et organiser le travail de terrain.",
-        "Prendre en compte la liberté d'exploitation et la propriété intellectuelle des matériels utilisés."
+        "Participer à la définition et à la mise en œuvre du programme de création variétale.",
+        "Établir les plans de croisements et suivre les pépinières.",
+        "Concevoir et suivre les essais au champ.",
+        "Analyser les données et contribuer aux décisions d'avancement des variétés.",
+        "Intégrer la sélection assistée par marqueurs et la génétique quantitative.",
+        "Selon le poste, manager une équipe permanente et saisonnière."
       ],
       "profile": [
-        "Bac plus cinq, diplôme d'ingénieur ou doctorat (maïs) ; ingénieur agronome ou docteur en génétique végétale (blé) ; ingénieur agronome (assistant tournesol).",
-        "Deux à trois ans d'expérience pour le poste de sélectionneur maïs ; première expérience pour le poste de blé ; poste d'assistant pour le tournesol.",
-        "Connaissances en génétique, en statistiques et en agronomie de la culture.",
-        "Aptitude à manager une petite équipe et à travailler en pépinière.",
-        "Capacité de décision, rigueur et intérêt pour le terrain."
+        "Formation supérieure spécialisée en amélioration des plantes (poste de sélectionneur) ; diplôme en agronomie, amélioration des plantes ou phytopathologie, niveau licence ou plus (poste de développement produit).",
+        "Une première expérience en sélection (poste de sélectionneur) ; au moins quatre ans (poste de développement produit).",
+        "Maîtrise des outils de sélection génomique et de l'analyse de données.",
+        "Anglais courant.",
+        "Rigueur, esprit critique et esprit d'équipe."
       ],
       "conditions": [
-        "CDI en Maine-et-Loire (Longué-Jumelles), en Seine-et-Marne (Verneuil-l'Étang) ou en Occitanie (Mondonville), sur station de sélection.",
-        "Aucun salaire affiché ; dates de publication non affichées."
+        "CDI dans les deux offres lues : Rivières (Tarn) et Toury ou Rennes.",
+        "Salaire à partir de 48 k€ brut annuel pour le poste sur le maïs (offre Product Development Scientist semences Maïs F/H, Apec, consultée en décembre 2026).",
+        "L'offre de RAGT n'affiche pas de salaire."
       ]
     }
   },
   "en": {
-    "summary": "The plant breeder creates tomorrow's varieties: choosing parents, running crosses and nurseries, evaluating thousands of lines in the field and deciding which advance towards registration in the catalogue. French seed companies (maize, wheat, sunflower) recruit agronomy engineers and PhDs in plant genetics, with more field work than the job titles suggest.",
+    "summary": "The plant breeder creates tomorrow's varieties: planning crosses, following nurseries and field trials, using genetic and agronomic data and helping decide which varieties advance. The two ads read, published in December for seed companies (maize and sunflower), ask for experience in breeding; neither mentions a PhD.",
     "week": [
-      "Choose parents and plan a season's crosses, then follow sowing and nurseries.",
-      "Observe and score lines in the field: vigour, diseases, flowering, yield.",
-      "Analyse multi-site data with statistical and genomic tools to decide which lines advance.",
-      "Coordinate a team of technicians and trials in France or abroad.",
-      "Check freedom to operate and intellectual property of the materials used before a cross or an exchange."
+      "Draw up the crossing plans for a season, including off-season nurseries.",
+      "Set up and follow nurseries and scoring.",
+      "Design and coordinate yield trials and multi-environment experiments.",
+      "Analyse phenotypic, genotypic and agronomic data to decide which varieties advance.",
+      "Work with the biotechnology, plant pathology and bioinformatics laboratories."
     ],
     "skills": [
       {
-        "text": "Quantitative genetics, population genetics and marker-assisted or genomic selection",
+        "text": "Quantitative genetics and marker-assisted or genomic selection",
         "phd": true
       },
       {
-        "text": "Biostatistics applied to multi-site trials",
+        "text": "Statistical data analysis, with R for example",
         "phd": true
       },
       {
-        "text": "Writing syntheses and reasoned selection decisions",
+        "text": "Plant pathology and crop disease evaluation",
         "phd": true
       },
       {
-        "text": "Agronomic knowledge of the crop: maize, wheat or sunflower",
+        "text": "Running a nursery, crosses and scoring",
         "phd": false
       },
       {
-        "text": "Running a nursery and crosses, field scoring",
+        "text": "Field trials in several environments",
         "phd": false
       },
       {
-        "text": "Managing a team of technicians and seasonal workers",
+        "text": "Managing a permanent and seasonal team",
         "phd": false
       },
       {
-        "text": "Intellectual property and freedom to operate on plant material",
+        "text": "Fluent English",
         "phd": false
       }
     ],
     "routes": [
-      "A post open to PhDs: the Limagrain ad for a wheat breeding officer in charge of the nursery, in Verneuil-l'Étang, asks for an agronomy engineer or a PhD in plant genetics, with a first experience.",
-      "A breeder post: the Limagrain maize breeder ad in Longué-Jumelles asked for a master's level, an engineering degree or a PhD, two to three years of experience, with management of a team of three and attention to freedom to operate and intellectual property.",
-      "An assistant post: the Euralis ad in Mondonville targeted an agronomy engineer for a post where about eighty-five per cent of the time went to the nursery and the rest to genomic analyses. It is an entry point more field than desk."
+      "Breeder: the ad from the research subsidiary of RAGT Semences asks for specialised higher education in plant breeding with a first experience in selection, to work under a senior breeder on sunflower.",
+      "Product development in breeding: the Bayer maize ad asks for a degree in agronomy, plant breeding, plant pathology or a related field, at bachelor's level or above, and experience in breeding or agronomic research; it shows at least four years."
     ],
     "salary": {
       "items": [],
-      "note": "I have not found a reliable public source on the pay of a plant breeder or breeding officer, and the ads read show no salary."
+      "note": "I have not found a reliable public source on the pay of a plant breeder. The only ad read that shows a salary is the Bayer one (see the typical job ad), for a post that asks for at least four years of experience."
     },
     "employers": [
-      "Field crop seed companies, such as Limagrain in Longué-Jumelles (maize) and Verneuil-l'Étang (wheat).",
-      "Cooperatives and integrated farming groups, such as Euralis in Mondonville (sunflower)."
+      "Field crop seed companies, such as RAGT, whose research subsidiary recruits in Rivières (sunflower).",
+      "International seed and crop protection groups, such as Bayer Crop Science (maize breeding, in Toury or Rennes)."
     ],
     "edge": [
-      "A thesis in plant genetics or genomics with field data, which lets you talk about both statistics and plants.",
-      "Having already managed field trials, even modest ones, or a nursery.",
-      "The ability to decide on incomplete data: the maize ad speaks of reasoned selection decisions."
+      "A PhD in plant genetics or genomics with field data: both ads ask for marker-assisted selection.",
+      "Having already run field trials or a nursery, even on a small scale.",
+      "Good English: Bayer calls it essential and RAGT asks for fluency."
     ],
     "pitfalls": [
-      "Underestimating the field share: the ads read speak of nurseries, sowing and field scoring, and the Euralis post devotes most of its time to them.",
-      "Believing genomics replaces the breeder's eye: it guides it, but does not excuse looking at plants.",
-      "Ignoring intellectual property and freedom to operate: they condition crosses and are cited in the ad."
+      "Underestimating the field share: both ads speak of nurseries, and RAGT of travel in France and abroad.",
+      "Believing genomics replaces field work: it comes on top of scoring and trials.",
+      "Relying on the PhD alone: both ads ask for breeding experience, and neither mentions this degree."
     ],
     "notForYou": [
-      "You want to work only at a computer and not spend long weeks in a nursery.",
-      "You dislike managing field teams or deciding on imperfect data."
+      "You want to work only at a computer, with no nursery or field trials.",
+      "You do not want to travel or organise your year around growing seasons."
     ],
-    "thisWeek": "Read the Limagrain wheat ad and the Euralis sunflower one. Note the field and genomic share of each, then choose the species that best matches your thesis subject.",
+    "thisWeek": "Read the RAGT and Bayer ads. Note the field, genomic and data share of each, then choose the species that best matches your thesis subject.",
     "jobAd": {
-      "title": "Plant breeder / breeding officer",
-      "employer": "Field crop seed company",
-      "context": "The post is attached to a breeding programme for one species (maize, wheat or sunflower) on a research station. The breeder works with a team of technicians and colleagues in genomics, plant pathology and development.",
+      "title": "Plant breeder",
+      "employer": "Seed company",
+      "context": "The post is attached to a breeding programme for one species (maize or sunflower). The recruit works with breeding, laboratory and development teams.",
       "missions": [
-        "Define the crosses and plan the breeding season on the station.",
-        "Run the nursery: sowing, crosses, observations and field scoring.",
-        "Evaluate lines in multi-site trials and analyse data with statistical and genomic tools.",
-        "Take reasoned selection decisions: which lines to advance, which to drop.",
-        "Manage a small team of technicians and organise field work.",
-        "Take into account freedom to operate and intellectual property of the materials used."
+        "Help define and run the variety creation programme.",
+        "Draw up crossing plans and follow nurseries.",
+        "Design and follow field trials.",
+        "Analyse data and contribute to variety advancement decisions.",
+        "Integrate marker-assisted selection and quantitative genetics.",
+        "Depending on the post, manage a permanent and seasonal team."
       ],
       "profile": [
-        "A master's level, engineering degree or PhD (maize); an agronomy engineer or PhD in plant genetics (wheat); an agronomy engineer (sunflower assistant).",
-        "Two to three years of experience for the maize breeder post; first experience for the wheat post; an assistant post for sunflower.",
-        "Knowledge of genetics, statistics and crop agronomy.",
-        "Ability to manage a small team and to work in a nursery.",
-        "Decision-making ability, rigour and interest in field work."
+        "Specialised higher education in plant breeding (breeder post); a degree in agronomy, plant breeding or plant pathology, bachelor's level or above (product development post).",
+        "A first experience in breeding (breeder post); at least four years (product development post).",
+        "Command of genomic selection tools and data analysis.",
+        "Fluent English.",
+        "Rigour, critical mind and team spirit."
       ],
       "conditions": [
-        "Permanent contracts in Maine-et-Loire (Longué-Jumelles), in Seine-et-Marne (Verneuil-l'Étang) or in Occitanie (Mondonville), on a breeding station.",
-        "No salary shown; publication dates not shown."
+        "Permanent contract in both ads read: Rivières (Tarn) and Toury or Rennes.",
+        "Salary from €48k gross per year for the maize post (Product Development Scientist semences Maïs F/H ad, Apec, consulted December 2026).",
+        "The RAGT ad does not show a salary."
       ]
     }
   }

@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "data-architect",
   "slug": "architecte-donnees",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Architecte data",
     "Architecte de la donnée",
@@ -26,18 +26,28 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Architecte Solution Data, grand groupe d'assurance, Michael Page",
+      "name": "Offre Architecte Solution Data, grand groupe d'assurance, Michael Page (annonce publiée en septembre 2026)",
       "url": "https://www.michaelpage.fr/job-detail/architecte-solution-data-hf/ref/jn-092026-7110208",
-      "consulted": "2026-12-21"
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Architecte Data, cabinet de conseil Ippon Technologies, page recrutement Lever (annonce publiée en octobre 2022)",
-      "url": "https://jobs.lever.co/ippon/d03aaf30-1b6c-4bae-bf8f-47248e7f0d61",
-      "consulted": "2026-12-21"
+      "name": "Offre Architecte Solution Data et IA, AXA France (Nanterre), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86685719.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Architecte Data, Coexya by Talan (Lyon), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86721770.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Architecte Data chez JEMS (Lyon), Hellowork (annonce publiée en décembre 2026, agrégateur)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86729754.html",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. C'est un poste d'expérience.",
+    "summary": "L'architecte data conçoit la manière dont les données d'une organisation sont stockées, organisées et mises à disposition : plateformes, modèles de données, flux, règles de gouvernance. C'est un poste d'expérience : quand les annonces lues chiffrent l'expérience, elles demandent de cinq à huit ans au moins. Aucune ne cite le doctorat.",
     "week": [
       "Recueillir les besoins des équipes métier et les confronter aux possibilités techniques.",
       "Concevoir ou faire évoluer l'architecture d'une plateforme de données.",
@@ -59,7 +69,7 @@
         "phd": true
       },
       {
-        "text": "Plateformes de données dans le cloud (AWS, Snowflake, Databricks) et outils de traitement (Kafka, Spark, Scala)",
+        "text": "Plateformes de données dans le cloud (Microsoft Azure et Fabric, Snowflake, Databricks) et outils de traitement (Kafka, Spark, Python, SQL)",
         "phd": false
       },
       {
@@ -67,14 +77,14 @@
         "phd": false
       },
       {
-        "text": "Avant-vente : démonstrations, preuves de concept, chiffrage, partenariats avec des éditeurs de technologies",
+        "text": "Avant-vente dans le conseil : preuves de concept, chiffrage, réponses aux appels d'offres",
         "phd": false
       }
     ],
     "routes": [
-      "L'annonce du groupe d'assurance demande une expérience significative en architecture de données, d'aide à la décision ou de big data : aucune source consultée ne décrit une porte d'entrée directe depuis la thèse.",
+      "Aucune annonce lue ne décrit une porte d'entrée directe depuis la thèse : AXA demande au moins cinq ans en architecture de solutions data et IA, avec un diplôme d'ingénieur ou un master en informatique, data science ou équivalent.",
       "Partez d'un poste de data engineer ou de data scientist qui touche aux plateformes, puis montez en responsabilité d'architecture.",
-      "Les sociétés de conseil et de services numériques ont des équipes data qui recrutent des architectes ayant déjà mis en place une plateforme de données dans le cloud, comme l'annonce d'Ippon consultée."
+      "Les sociétés de conseil demandent elles aussi de l'ancienneté : au moins huit ans dans la data chez Coexya, et chez JEMS huit ans dans la data ou le digital, dont trois comme architecte confirmé."
     ],
     "salary": {
       "items": [
@@ -83,12 +93,12 @@
           "source": 0
         }
       ],
-      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et sur toute une famille de métiers, pas sur des salaires d'embauche. Une annonce consultée indique un salaire, rapporté dans la fiche de poste type ; il concerne un poste confirmé."
+      "note": "Les chiffres de l'Apec portent sur des cadres déjà en poste, tous âges confondus, et sur toute une famille de métiers, pas sur des salaires d'embauche. Deux annonces lues affichent un salaire, rapporté dans la fiche de poste type ; il concerne des postes confirmés."
     },
     "employers": [
-      "Assureurs et grandes entreprises en transformation numérique, comme le groupe d'assurance de l'annonce Michael Page consultée.",
-      "Cabinets de conseil et sociétés de services numériques, comme Ippon Technologies, dont l'annonce a été consultée.",
-      "Entreprises de tous secteurs qui construisent ou modernisent leur plateforme de données."
+      "Des assureurs : AXA France à Nanterre, ou encore le client assureur, non nommé, d'une annonce publiée par Michael Page.",
+      "Des sociétés de conseil et de services numériques, comme Coexya (groupe Talan) et JEMS, qui recrutent des architectes à Lyon.",
+      "Ces architectes interviennent chez des clients (JEMS mentionne aussi des projets internes) : précisez dans votre candidature les secteurs que vous connaissez."
     ],
     "edge": [
       "Une compréhension complète du cycle de vie de la donnée, de la source à la décision.",
@@ -96,44 +106,45 @@
       "Une expertise sectorielle, par exemple en santé : les données y obéissent à des règles précises, comme le RGPD pour les données de santé."
     ],
     "pitfalls": [
-      "Viser ce poste directement après la thèse : les annonces demandent une expérience significative.",
+      "Viser ce poste directement après la thèse : les annonces demandent une expérience significative, souvent chiffrée à cinq ou huit ans.",
       "Se concentrer sur les outils au détriment de la modélisation et de la gouvernance.",
       "Sous-estimer la part de communication et de conviction dans le poste."
     ],
     "notForYou": [
       "Vous voulez écrire du code tous les jours plutôt que concevoir, chiffrer et arbitrer.",
-      "Vous n'aimez pas expliquer et défendre des choix devant des équipes variées, ni préparer des démonstrations pour des clients."
+      "Vous n'aimez pas expliquer et défendre des choix devant des équipes variées, ni convaincre des clients."
     ],
     "thisWeek": "Dessinez l'architecture de données d'un projet de votre thèse avec draw.io ou Excalidraw : sources, stockage, transformations, accès. Ajoutez les compromis que vous avez faits (coût, volume, qualité), et gardez ce schéma pour un entretien.",
     "jobAd": {
       "title": "Architecte Solution Data",
-      "employer": "Grand groupe d'assurance en transformation numérique, recruté par un cabinet de recrutement",
-      "context": "Le poste se situe dans un département data en pleine transformation, qui couvre le cloud, la gouvernance des données et l'industrialisation de l'analyse. Dans l'annonce du cabinet de conseil, le rôle comprend aussi l'avant-vente (démonstrations, preuves de concept) et le recrutement.",
+      "employer": "Assureur ou société de conseil en données",
+      "context": "Le poste se situe dans une direction data d'entreprise ou chez un prestataire qui transforme les plateformes de données de ses clients : cloud, gouvernance, IA. Dans les sociétés de conseil, le rôle comprend aussi l'avant-vente.",
       "missions": [
         "Concevoir des architectures de données, d'aide à la décision et de big data capables de passer à l'échelle.",
-        "Recueillir et challenger les besoins des responsables métier.",
+        "Analyser les besoins des métiers et les remettre en question quand il le faut.",
         "Réaliser des études de faisabilité, de cadrage et d'estimation de coûts.",
-        "Définir l'évolution des solutions et de la plateforme de données.",
+        "Planifier la trajectoire de la plateforme de données et de ses solutions.",
         "Travailler avec les responsables de projet, les équipes de développement et d'architecture.",
         "Veiller à la cohérence avec l'architecture du système d'information.",
         "Accompagner le déploiement et contribuer à la gouvernance du cloud et des données."
       ],
       "profile": [
-        "Une expérience significative en architecture de données, d'aide à la décision ou de big data.",
+        "Une expérience significative en architecture de données : au moins cinq ans (AXA), huit ans dans la data (Coexya), huit ans dans la data ou le digital (JEMS).",
+        "Diplôme d'ingénieur ou master en informatique, data science ou équivalent (AXA) ; diplôme d'ingénieur ou parcours universitaire technique (JEMS).",
         "De solides compétences en modélisation des données et en architecture d'aide à la décision.",
-        "Une bonne connaissance de Kafka, Spark, Scala ou d'outils équivalents.",
-        "Une bonne compréhension de la transformation des plateformes de données et du cloud.",
+        "Selon l'annonce : Kafka, Spark, Scala (Michael Page) ; Microsoft Azure, Fabric ou Snowflake (Coexya) ; IA générative et agentique (AXA).",
         "De la clarté dans la présentation de solutions à des publics variés."
       ],
       "conditions": [
-        "CDI à Nanterre.",
-        "Télétravail possible deux jours par semaine.",
-        "Salaire annoncé de 70 000 à 75 000 € brut annuel (offre Architecte Solution Data, Michael Page, consultée en décembre 2026)."
+        "CDI, à Nanterre ou à Lyon.",
+        "Télétravail : deux jours par semaine dans l'annonce Michael Page, jusqu'à trois jours selon le poste chez AXA.",
+        "Salaire annoncé de 70 000 à 75 000 € brut annuel (offre Architecte Solution Data, Michael Page, consultée en décembre 2026).",
+        "Salaire annoncé de 75 000 à 90 000 € brut annuel (offre Architecte Data chez JEMS, Hellowork, consultée en décembre 2026)."
       ]
     }
   },
   "en": {
-    "summary": "A data architect designs how an organisation's data is stored, organised and made available: platforms, data models, flows, governance rules. It is an experienced post.",
+    "summary": "A data architect designs how an organisation's data is stored, organised and made available: platforms, data models, flows, governance rules. It is an experienced post: where the ads read give a figure, they ask for at least five to eight years. None mentions the doctorate.",
     "week": [
       "Gather business teams' needs and confront them with technical possibilities.",
       "Design or evolve the architecture of a data platform.",
@@ -155,7 +166,7 @@
         "phd": true
       },
       {
-        "text": "Cloud data platforms (AWS, Snowflake, Databricks) and processing tools (Kafka, Spark, Scala)",
+        "text": "Cloud data platforms (Microsoft Azure and Fabric, Snowflake, Databricks) and processing tools (Kafka, Spark, Python, SQL)",
         "phd": false
       },
       {
@@ -163,14 +174,14 @@
         "phd": false
       },
       {
-        "text": "Pre-sales: demos, proofs of concept, estimating, partnerships with technology vendors",
+        "text": "Pre-sales in consulting: proofs of concept, estimating, answering tenders",
         "phd": false
       }
     ],
     "routes": [
-      "The insurance group's ad asks for significant experience in data, decision-support or big data architecture: no source consulted describes a direct way in from a PhD.",
+      "None of the ads read describes a direct way in from a PhD: AXA asks for at least five years in data and AI solution architecture, with an engineering degree or a master's in computer science, data science or equivalent.",
       "Start from a data engineer or data scientist post that touches platforms, then take on architecture responsibility.",
-      "Consulting and digital services companies have data practices that hire architects who have already implemented a cloud data platform, like the Ippon ad consulted."
+      "Consulting firms also ask for seniority: at least eight years in data at Coexya, and at JEMS eight years in data or digital, including three as a confirmed architect."
     ],
     "salary": {
       "items": [
@@ -179,12 +190,12 @@
           "source": 0
         }
       ],
-      "note": "The Apec figures cover managers already in post, all ages together, and a whole family of jobs, not starting salaries. One ad consulted states a salary, reported in the typical job ad; it is for an experienced post."
+      "note": "The Apec figures cover managers already in post, all ages together, and a whole family of jobs, not starting salaries. Two of the ads read state a salary, reported in the typical job ad; these are experienced posts."
     },
     "employers": [
-      "Insurers and large companies going through digital transformation, like the insurance group in the Michael Page ad consulted.",
-      "Consulting firms and digital services companies, such as Ippon Technologies, whose ad was consulted.",
-      "Companies in all sectors building or modernising their data platform."
+      "Insurers: AXA France in Nanterre, or the unnamed insurance client in an ad published by Michael Page.",
+      "Consulting and digital services companies, such as Coexya (Talan group) and JEMS, which are hiring architects in Lyon.",
+      "These architects work for clients (JEMS also mentions in-house projects): say in your application which sectors you know."
     ],
     "edge": [
       "A full understanding of the data life cycle, from source to decision.",
@@ -192,39 +203,40 @@
       "Sector expertise, for example in health: the data there follows precise rules, such as the GDPR for health data."
     ],
     "pitfalls": [
-      "Aiming for this post straight after the PhD: ads ask for significant experience.",
+      "Aiming for this post straight after the PhD: ads ask for significant experience, often put at five or eight years.",
       "Focusing on tools at the expense of modelling and governance.",
       "Underestimating the share of communication and persuasion in the post."
     ],
     "notForYou": [
       "You want to write code every day rather than design, estimate and arbitrate.",
-      "You do not like explaining and defending choices in front of varied teams, or preparing demos for clients."
+      "You do not like explaining and defending choices in front of varied teams, or convincing clients."
     ],
     "thisWeek": "Draw the data architecture of one of your PhD projects with draw.io or Excalidraw: sources, storage, transformations, access. Add the trade-offs you made (cost, volume, quality), and keep the diagram for an interview.",
     "jobAd": {
       "title": "Data Solution Architect",
-      "employer": "Large insurance group going through digital transformation, hired through a recruitment firm",
-      "context": "The post sits in a data department going through a major transformation covering cloud, data governance and analytics industrialisation. In the consulting firm's ad, the role also includes pre-sales (demos, proofs of concept) and recruitment.",
+      "employer": "Insurer or data consulting firm",
+      "context": "The post sits in a company's data department or at a service firm transforming its clients' data platforms: cloud, governance, AI. In consulting firms, the role also includes pre-sales.",
       "missions": [
         "Design scalable data, decision-support and big data architectures.",
-        "Gather and challenge the needs of business owners.",
+        "Analyse business needs and question them where necessary.",
         "Carry out feasibility, scoping and cost estimation studies.",
-        "Define how the solutions and the data platform will evolve.",
+        "Plan the roadmap of the data platform and its solutions.",
         "Work with project managers, development teams and architecture teams.",
         "Ensure consistency with the information system architecture.",
         "Support deployment and contribute to cloud and data governance."
       ],
       "profile": [
-        "Significant experience in data, decision-support or big data architecture.",
+        "Significant experience in data architecture: at least five years (AXA), eight years in data (Coexya), eight years in data or digital (JEMS).",
+        "Engineering degree or master's in computer science, data science or equivalent (AXA); engineering degree or technical university course (JEMS).",
         "Strong skills in data modelling and decision-support architecture.",
-        "Good knowledge of Kafka, Spark, Scala or equivalent tools.",
-        "A good understanding of data platform transformation and the cloud.",
+        "Depending on the ad: Kafka, Spark, Scala (Michael Page); Microsoft Azure, Fabric or Snowflake (Coexya); generative and agentic AI (AXA).",
         "Clarity in presenting solutions to varied audiences."
       ],
       "conditions": [
-        "Permanent contract in Nanterre.",
-        "Remote work possible two days a week.",
-        "Salary advertised at €70,000 to €75,000 gross per year (Architecte Solution Data ad, Michael Page, consulted December 2026)."
+        "Permanent contract, in Nanterre or Lyon.",
+        "Remote work: two days a week in the Michael Page ad, up to three days depending on the post at AXA.",
+        "Salary advertised at €70,000 to €75,000 gross per year (Architecte Solution Data ad, Michael Page, consulted December 2026).",
+        "Salary advertised at €75,000 to €90,000 gross per year (Architecte Data chez JEMS ad, Hellowork, consulted December 2026)."
       ]
     }
   }

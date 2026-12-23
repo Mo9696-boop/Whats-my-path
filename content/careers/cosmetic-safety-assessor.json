@@ -2,12 +2,11 @@
   "$schema": "./career.schema.json",
   "id": "cosmetic-safety-assessor",
   "slug": "evaluateur-securite-produits-cosmetiques",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Évaluateur de la sécurité des produits cosmétiques",
     "Toxicologue évaluateur de la sécurité",
     "Toxicologue produits finis",
-    "Évaluateur sécurité parfums",
     "Cosmetic safety assessor"
   ],
   "search": "évaluateur sécurité cosmétique",
@@ -19,9 +18,9 @@
   ],
   "sources": [
     {
-      "name": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, article 10 (texte consulté sur legislation.gov.uk)",
+      "name": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, article 10, version d'origine adoptée par l'UE (consultée sur legislation.gov.uk)",
       "year": 2009,
-      "url": "https://legislation.gov.uk/eur/2009/1223/article/10"
+      "url": "https://legislation.gov.uk/eur/2009/1223/article/10/adopted"
     },
     {
       "name": "Université Paris Cité, DU Évaluateur de la sécurité toxicologique pour les produits chimiques et cosmétiques",
@@ -31,29 +30,24 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre Safety Assessor, L'Oréal Groupe (Clichy), Welcome to the Jungle (date de publication non affichée)",
+      "name": "Offre Safety Assessor, L'Oréal Groupe (Clichy), Welcome to the Jungle (annonce publiée en novembre 2026)",
       "url": "https://www.welcometothejungle.com/fr/companies/maquette-l-oreal-beauty-tech/jobs/safety-assessor_clichy",
-      "consulted": "2026-12-22"
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre LVMH - Toxicologue, département sécurité du produit de LVMH Recherche (Paris), Wizbii (annonce publiée en juin 2015)",
-      "url": "https://www.wizbii.com/company/lvmh/job/lvmh-toxicologue",
-      "consulted": "2026-12-22"
-    },
-    {
-      "name": "Offre Évaluateur Sécurité Parfums, Chanel (Neuilly-sur-Seine), Wizbii (annonce publiée en juillet 2019)",
-      "url": "https://www.wizbii.com/company/chanel-fr/job/evaluateur-securite-parfums-h-f",
-      "consulted": "2026-12-22"
+      "name": "Offre Toxicologue CDD, Chanel Parfums Beauté (Pantin), Hellowork (annonce publiée en décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86521202.html",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "L'évaluateur de la sécurité signe, pour chaque produit cosmétique, le rapport qui autorise sa mise sur le marché européen : il rassemble la toxicologie des ingrédients, estime l'exposition du consommateur et conclut sur la sécurité. Le poste est réglementé : le règlement européen exige un diplôme universitaire en pharmacie, toxicologie, médecine ou discipline voisine. Un doctorat en toxicologie est un très bon point de départ, mais les offres lues demandent soit un diplôme d'évaluateur, soit beaucoup d'années d'expérience.",
+    "summary": "L'évaluateur de la sécurité établit et signe, pour chaque produit cosmétique, l'évaluation exigée avant sa mise sur le marché européen : il rassemble la toxicologie des ingrédients, estime l'exposition du consommateur et conclut sur la sécurité. Le poste est réglementé : le règlement européen exige un diplôme universitaire en pharmacie, toxicologie, médecine ou discipline voisine. Un doctorat en toxicologie est un bon point de départ, mais les offres lues demandent aussi de l'expérience dans l'évaluation de la sécurité.",
     "week": [
-      "Rassembler les données toxicologiques, analytiques et réglementaires sur un ingrédient et rédiger son profil toxicologique.",
-      "Estimer l'exposition du consommateur à une formule et conclure sur la sécurité du produit fini dans un rapport signé.",
-      "Repérer les lacunes de données et définir le programme d'essais : in vitro, méthodes alternatives à l'expérimentation animale, tests cliniques.",
+      "Rassembler les données toxicologiques et réglementaires sur un ingrédient et rédiger ou renforcer son profil toxicologique.",
+      "Estimer l'exposition du consommateur à une formule et conclure sur la sécurité du produit fini.",
+      "Repérer les lacunes de données et définir les essais nécessaires, avec des méthodes alternatives à l'expérimentation animale.",
       "Suivre la littérature scientifique et les évolutions de la réglementation.",
-      "Défendre un ingrédient ou une position devant l'équipe produit ou des instances externes de la profession."
+      "Défendre un ingrédient ou répondre aux demandes d'autorités étrangères, par exemple chinoises."
     ],
     "skills": [
       {
@@ -86,66 +80,67 @@
       }
     ],
     "routes": [
-      "Diplôme universitaire d'évaluateur : l'offre de LVMH Recherche, ouverte à un profil débutant, demande un master en chimie, biologie ou pharmacie plus un diplôme universitaire de toxicologie qualifiant comme évaluateur de la sécurité. Le DU de l'Université Paris Cité accepte les docteurs en pharmacie ou en médecine et les titulaires d'un équivalent de niveau bac plus quatre en chimie-biologie, représente cent vingt heures et exige un mémoire de toxicologie.",
-      "Poste d'évaluateur confirmé : L'Oréal demande un doctorat ou un master en toxicologie, pharmacologie, médecine vétérinaire, chimie ou biologie avec au moins huit ans d'expérience en toxicologie ; Chanel plus de sept ans en évaluation en parfumerie ou cosmétique.",
-      "Le règlement européen précise que l'évaluation doit être faite par une personne titulaire d'un diplôme obtenu après un cursus universitaire en pharmacie, toxicologie, médecine ou discipline voisine : c'est la règle de fond, que le poste soit en marque ou chez un prestataire."
+      "Poste avec quelques années d'expérience : une offre de Chanel pour un toxicologue en CDD demande un niveau master et au moins trois ans comme toxicologue ou évaluateur de la sécurité, avec une connaissance approfondie de la réglementation chinoise des cosmétiques (CSAR).",
+      "Poste d'évaluateur confirmé : L'Oréal demande un doctorat et/ou un master en toxicologie, pharmacologie, médecine vétérinaire, chimie ou biologie, avec au moins huit ans d'expérience en toxicologie, dont un parcours d'évaluateur de la sécurité dans l'industrie ou en agence.",
+      "Se former : le DU d'évaluateur de l'Université Paris Cité accepte les collaborateurs de l'industrie cosmétique ou chimique, les docteurs en pharmacie ou en médecine et les titulaires d'un équivalent de niveau licence et une année de master en chimie-biologie ; il représente cent vingt heures et exige un mémoire de toxicologie.",
+      "Le règlement européen précise que l'évaluation doit être faite par une personne titulaire d'un diplôme obtenu après un cursus universitaire en pharmacie, toxicologie, médecine ou discipline voisine, ou après un cursus reconnu équivalent par un État membre : c'est la règle de fond."
     ],
     "salary": {
       "items": [],
       "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un évaluateur de la sécurité cosmétique en France, et les offres lues n'affichent pas de salaire."
     },
     "employers": [
-      "Grands groupes de cosmétiques avec une équipe de sécurité du produit : le service d'évaluation mondial de L'Oréal à Clichy, le département sécurité du produit de LVMH Recherche à Paris.",
-      "Maisons de parfums avec un laboratoire de toxicologie, comme Chanel à Neuilly-sur-Seine, qui rédige les rapports de sécurité des concentrés et des parfums finis."
+      "Grands groupes de cosmétiques avec une équipe de sécurité, comme l'équipe mondiale d'évaluation de la sécurité de L'Oréal à Clichy.",
+      "Maisons de parfums et de beauté, comme Chanel Parfums Beauté, à Pantin."
     ],
     "edge": [
-      "Un doctorat en toxicologie, avec des données in vitro et une approche d'évaluation du risque sans animal (L'Oréal cite explicitement les nouvelles méthodes).",
-      "Le diplôme d'évaluateur déjà obtenu ou engagé : c'est le filtre des offres pour débutants.",
+      "Un doctorat en toxicologie et la pratique des nouvelles méthodes sans animal (in vitro, in silico), que L'Oréal cite explicitement.",
+      "Une expérience de l'évaluation de la sécurité dans un autre secteur réglementé : L'Oréal accepte la chimie, la pharmacie, l'alimentaire ou les dispositifs médicaux.",
       "Pouvoir exposer l'exposition d'un consommateur et les marges de sécurité d'un ingrédient en quelques minutes à des non-spécialistes."
     ],
     "pitfalls": [
-      "Croire que le doctorat dispense du diplôme d'évaluateur : l'offre de LVMH Recherche demande les deux.",
-      "Viser un poste confirmé de L'Oréal ou de Chanel, qui demandent plusieurs années d'évaluation de sécurité, au lieu d'un premier poste chez un prestataire ou un poste débutant.",
+      "Croire que le doctorat remplace l'expérience : les deux offres lues demandent des années d'évaluation de la sécurité.",
+      "Négliger la Chine : le poste de Chanel porte sur les produits destinés au marché chinois.",
       "Sous-estimer le poids de la signature : l'évaluateur engage sa responsabilité sur chaque rapport."
     ],
     "notForYou": [
       "Vous voulez rester dans la recherche mécanistique sans conclure sur un produit précis.",
       "La signature d'un avis de sécurité sous délai et la responsabilité qui l'accompagne vous pèsent."
     ],
-    "thisWeek": "Lisez l'offre de LVMH Recherche et la page du DU d'évaluateur de l'Université Paris Cité. Vérifiez si votre diplôme ouvre l'accès au DU : la candidature de la session de janvier était close début décembre, donc notez les dates de la session suivante.",
+    "thisWeek": "Lisez l'offre de L'Oréal et la page du DU d'évaluateur de l'Université Paris Cité. Vérifiez si votre diplôme ouvre l'accès au DU : la candidature de la session de janvier était close début décembre, donc notez les dates de la session suivante.",
     "jobAd": {
       "title": "Toxicologue évaluateur(trice) de la sécurité des produits cosmétiques",
-      "employer": "Groupe de cosmétiques (département sécurité du produit)",
-      "context": "Le département évalue la sécurité des matières premières et des formules (maquillage, soin, dérivés parfumants) pour l'ensemble des marques du groupe, selon les exigences européennes et chinoises. Les offres lues vont d'un poste débutant à un poste confirmé.",
+      "employer": "Groupe de cosmétiques (équipe d'évaluation de la sécurité)",
+      "context": "L'équipe évalue la sécurité des ingrédients et des formules avec des experts en France, aux États-Unis et en Chine, en lien avec la réglementation et la recherche.",
       "missions": [
-        "Évaluer les risques toxicologiques des ingrédients cosmétiques, notamment par lecture croisée (read-across) et nouvelles méthodes sans expérimentation animale.",
-        "Repérer les lacunes de données et définir les programmes d'essais pour les matières premières et les formules.",
-        "Piloter et coordonner les essais cliniques nécessaires aux projets.",
-        "Recueillir auprès des fournisseurs les informations de sécurité pour les dossiers et tenir à jour les bases de données internes (teneur en impuretés).",
-        "Rédiger les rapports d'évaluation de la sécurité des produits finis et accompagner les actions de post-commercialisation et les lancements innovants.",
-        "Suivre les évolutions scientifiques et réglementaires et représenter l'entreprise auprès d'instances scientifiques et professionnelles."
+        "Identifier et caractériser les risques toxicologiques des ingrédients, notamment par lecture croisée (read-across).",
+        "Repérer les données manquantes et définir les essais nécessaires.",
+        "Développer les nouvelles méthodes d'évaluation, in silico et in vitro.",
+        "Constituer les dossiers de sécurité et de défense des ingrédients et accompagner les lancements et le suivi après commercialisation.",
+        "Mesurer l'effet des nouvelles règles, notamment chinoises, et préparer les réponses aux autorités.",
+        "Représenter l'entreprise auprès d'instances scientifiques et professionnelles."
       ],
       "profile": [
-        "Niveau master en chimie, biologie ou pharmacie, plus un diplôme universitaire de toxicologie qualifiant comme évaluateur de la sécurité (offre LVMH Recherche, poste débutant) ; doctorat ou master en toxicologie, pharmacologie, médecine vétérinaire, chimie ou biologie pour l'offre de L'Oréal.",
-        "Expérience : poste débutant chez LVMH Recherche ; au moins huit ans en toxicologie chez L'Oréal ; plus de sept ans d'évaluation en parfumerie ou cosmétique chez Chanel.",
-        "Expertise dans la détermination des niveaux d'exposition sûrs et des profils toxicologiques, toxicocinétique, toxicodynamique et méthodes alternatives.",
-        "Atouts : chimie analytique, méthodes d'investigation toxicologique, réglementation cosmétique.",
-        "Anglais courant, rigueur, esprit critique et de synthèse."
+        "Niveau master (offre de Chanel) ; doctorat et/ou master en toxicologie, pharmacologie, médecine vétérinaire, chimie ou biologie (offre de L'Oréal).",
+        "Expérience : au moins trois ans comme toxicologue ou évaluateur de la sécurité chez Chanel ; au moins huit ans en toxicologie chez L'Oréal.",
+        "Maîtrise des niveaux d'exposition sûrs, des profils toxicologiques et des méthodes alternatives.",
+        "Connaissance de la réglementation chinoise des cosmétiques (CSAR) pour le poste de Chanel.",
+        "Anglais professionnel, à l'écrit comme à l'oral, rigueur et autonomie."
       ],
       "conditions": [
-        "CDI dans les offres lues, en région parisienne, avec télétravail fréquent chez L'Oréal.",
-        "Aucun salaire affiché dans les offres lues ; dates de publication non affichées."
+        "CDD à Pantin chez Chanel ; CDI à Clichy chez L'Oréal, avec télétravail fréquent.",
+        "Aucun salaire affiché dans les deux offres lues."
       ]
     }
   },
   "en": {
-    "summary": "The safety assessor signs, for each cosmetic product, the report that allows its placing on the European market: gathering ingredient toxicology, estimating consumer exposure and concluding on safety. The post is regulated: the European regulation requires a university degree in pharmacy, toxicology, medicine or a similar discipline. A PhD in toxicology is a very good starting point, but the ads read ask either for an assessor diploma or for many years of experience.",
+    "summary": "The safety assessor produces and signs, for each cosmetic product, the assessment required before it goes on the European market: gathering ingredient toxicology, estimating consumer exposure and concluding on safety. The post is regulated: the European regulation requires a university degree in pharmacy, toxicology, medicine or a similar discipline. A PhD in toxicology is a good starting point, but the ads read also ask for experience in safety assessment.",
     "week": [
-      "Gather toxicological, analytical and regulatory data on an ingredient and write its toxicological profile.",
-      "Estimate consumer exposure to a formula and conclude on the safety of the finished product in a signed report.",
-      "Spot data gaps and define the testing programme: in vitro, alternatives to animal testing, clinical tests.",
+      "Gather toxicological and regulatory data on an ingredient and write or strengthen its toxicological profile.",
+      "Estimate consumer exposure to a formula and conclude on the safety of the finished product.",
+      "Spot data gaps and define the tests needed, using alternatives to animal testing.",
       "Follow the scientific literature and regulatory changes.",
-      "Defend an ingredient or a position before the product team or external professional bodies."
+      "Defend an ingredient or answer requests from foreign authorities, for example Chinese ones."
     ],
     "skills": [
       {
@@ -178,55 +173,56 @@
       }
     ],
     "routes": [
-      "Assessor university diploma: the LVMH Recherche ad, open to a beginner profile, asks for a master's in chemistry, biology or pharmacy plus a university toxicology diploma that qualifies as a safety assessor. The Université Paris Cité diploma accepts doctors of pharmacy or medicine and holders of a four-year (bac plus four) equivalent in chemistry-biology, runs a hundred and twenty hours and requires a toxicology thesis.",
-      "Confirmed assessor post: L'Oréal asks for a PhD or master's in toxicology, pharmacology, veterinary science, chemistry or biology with at least eight years of experience in toxicology; Chanel more than seven years of safety assessment in perfumery or cosmetics.",
-      "The European regulation states that the assessment must be done by a person holding a diploma obtained after a university course in pharmacy, toxicology, medicine or a similar discipline: this is the rule of substance, whether the post is at a brand or a service provider."
+      "A post with a few years of experience: a Chanel ad for a fixed-term toxicologist asks for a master's level and at least three years as a toxicologist or safety assessor, with in-depth knowledge of the Chinese cosmetics regulation (CSAR).",
+      "A confirmed assessor post: L'Oréal asks for a PhD and/or a master's in toxicology, pharmacology, veterinary science, chemistry or biology, with at least eight years of experience in toxicology, including a track record as a safety assessor in industry or an agency.",
+      "Training: the Université Paris Cité assessor diploma accepts staff of the cosmetics or chemical industry, doctors of pharmacy or medicine and holders of an equivalent of a bachelor's plus one master's year in chemistry-biology; it runs a hundred and twenty hours and requires a toxicology thesis.",
+      "The European regulation states that the assessment must be done by a person holding a diploma obtained after a university course in pharmacy, toxicology, medicine or a similar discipline, or a course recognised as equivalent by a Member State: this is the rule of substance."
     ],
     "salary": {
       "items": [],
       "note": "I have not found a reliable public source on the pay of a cosmetic safety assessor in France, and the ads read show no salary."
     },
     "employers": [
-      "Large cosmetics groups with a product safety team: L'Oréal's worldwide safety evaluation team in Clichy, the product safety department of LVMH Recherche in Paris.",
-      "Perfume houses with a toxicology laboratory, such as Chanel in Neuilly-sur-Seine, which writes safety reports for concentrates and finished perfumes."
+      "Large cosmetics groups with a safety team, such as L'Oréal's Worldwide Safety Evaluation team in Clichy.",
+      "Perfume and beauty houses, such as Chanel Parfums Beauté in Pantin."
     ],
     "edge": [
-      "A PhD in toxicology, with in vitro data and an animal-free risk assessment approach (L'Oréal explicitly cites new methods).",
-      "The assessor diploma already obtained or under way: it is the filter of beginner ads.",
+      "A PhD in toxicology and practice of new non-animal methods (in vitro, in silico), which L'Oréal explicitly cites.",
+      "Safety assessment experience in another regulated sector: L'Oréal accepts chemicals, pharma, food or medical devices.",
       "Being able to explain a consumer's exposure and an ingredient's safety margins in a few minutes to non-specialists."
     ],
     "pitfalls": [
-      "Believing the PhD exempts you from the assessor diploma: the LVMH Recherche ad asks for both.",
-      "Aiming at a confirmed L'Oréal or Chanel post, which ask for years of safety assessment, instead of a first post at a service provider or a beginner post.",
+      "Believing the PhD replaces experience: both ads read ask for years of safety assessment.",
+      "Neglecting China: the Chanel post is about products intended for the Chinese market.",
       "Underestimating the weight of the signature: the assessor takes responsibility for every report."
     ],
     "notForYou": [
       "You want to stay in mechanistic research without concluding on a specific product.",
       "Signing a safety opinion under deadline and the responsibility that goes with it weigh on you."
     ],
-    "thisWeek": "Read the LVMH Recherche ad and the Université Paris Cité assessor diploma page. Check whether your degree gives access to the diploma: applications for the January session closed in early December, so note the dates of the following session.",
+    "thisWeek": "Read the L'Oréal ad and the Université Paris Cité assessor diploma page. Check whether your degree gives access to the diploma: applications for the January session closed in early December, so note the dates of the following session.",
     "jobAd": {
       "title": "Toxicologist and cosmetic safety assessor",
-      "employer": "Cosmetics group (product safety department)",
-      "context": "The department assesses the safety of raw materials and formulas (make-up, skincare, fragrance derivatives) for all the group's brands, under European and Chinese requirements. The ads read range from a beginner post to a confirmed one.",
+      "employer": "Cosmetics group (safety assessment team)",
+      "context": "The team assesses the safety of ingredients and formulas with experts in France, the United States and China, working with regulatory and research colleagues.",
       "missions": [
-        "Assess the toxicological risks of cosmetic ingredients, notably by read-across and new non-animal methods.",
-        "Spot data gaps and define testing programmes for raw materials and formulas.",
-        "Run and coordinate the clinical tests needed for projects.",
-        "Collect the safety information needed from suppliers for the files and keep internal databases up to date (impurity levels).",
-        "Write safety assessment reports for finished products and support post-market activities and innovative launches.",
-        "Follow scientific and regulatory developments and represent the company with scientific and industry bodies."
+        "Identify and characterise the toxicological risks of ingredients, notably by read-across.",
+        "Spot missing data and define the tests needed.",
+        "Develop new assessment methods, in silico and in vitro.",
+        "Build safety and ingredient defence files and support launches and post-market follow-up.",
+        "Measure the effect of new rules, notably Chinese ones, and prepare answers to the authorities.",
+        "Represent the company with scientific and industry bodies."
       ],
       "profile": [
-        "Master's level in chemistry, biology or pharmacy, plus a university toxicology diploma that qualifies as a safety assessor (LVMH Recherche ad, beginner post); PhD or master's in toxicology, pharmacology, veterinary science, chemistry or biology for the L'Oréal ad.",
-        "Experience: beginner post at LVMH Recherche; at least eight years in toxicology at L'Oréal; more than seven years of assessment in perfumery or cosmetics at Chanel.",
-        "Expertise in deriving safe exposure levels and toxicological profiles, toxicokinetics, toxicodynamics and alternative methods.",
-        "Assets: analytical chemistry, toxicology investigation methods, cosmetic regulation.",
-        "Fluent English, rigour, critical and synthesising mind."
+        "Master's level (Chanel ad); PhD and/or master's in toxicology, pharmacology, veterinary science, chemistry or biology (L'Oréal ad).",
+        "Experience: at least three years as a toxicologist or safety assessor at Chanel; at least eight years in toxicology at L'Oréal.",
+        "Command of safe exposure levels, toxicological profiles and alternative methods.",
+        "Knowledge of the Chinese cosmetics regulation (CSAR) for the Chanel post.",
+        "Professional English, written and spoken, rigour and autonomy."
       ],
       "conditions": [
-        "Permanent contracts in the ads read, in the Paris area, with frequent remote work at L'Oréal.",
-        "No salary shown in the ads read; publication dates not shown."
+        "Fixed-term contract in Pantin at Chanel; permanent contract in Clichy at L'Oréal, with frequent remote work.",
+        "No salary shown in the two ads read."
       ]
     }
   }

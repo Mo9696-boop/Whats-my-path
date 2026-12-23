@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "animal-nutrition-specialist",
   "slug": "ingenieur-nutrition-animale",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Ingénieur nutrition animale",
     "Chercheur ruminants",
@@ -20,195 +20,195 @@
   "sources": [],
   "jobAdSources": [
     {
-      "name": "Offre Chercheur Ruminants H/F, Avril (Bruz), Welcome to the Jungle (offre clôturée)",
-      "url": "https://www.welcometothejungle.com/en/companies/avril-fr/jobs/chercheur-chercheuse-ruminants_bruz",
-      "consulted": "2026-12-22"
+      "name": "Offre Responsable Technique nutrition animale - Ruminants F/H, Horea Conseil (Yffiniac), Apec (publiée le 9 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179958496W",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Responsable Technique en Nutrition Animale H/F, Groupe Roullier (TIMAB, Dinard), Wizbii (annonce publiée en juin 2017)",
-      "url": "https://www.wizbii.com/company/groupe-roullier/job/responsable-technique-en-nutrition-animale-h-f",
-      "consulted": "2026-12-22"
+      "name": "Offre Chercheur/Chercheuse Ruminants F/H, Mixscience (Bruz), Apec (publiée le 4 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179931868W",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "L'ingénieur en nutrition animale conçoit et valide les rations, les additifs et les aliments qui nourrissent les élevages de ruminants, de porcs ou de volailles. Selon le poste, il fait de la recherche sur des essais zootechniques ou du conseil technique auprès de clients et de commerciaux. Les offres lues sont rares mais explicites : un doctorat est accepté pour la recherche, et un diplôme d'ingénieur agri-agro suffit pour le poste technique.",
+    "summary": "L'ingénieur en nutrition animale conçoit et valide les solutions alimentaires des élevages. Selon le poste, il construit des programmes de recherche et des essais zootechniques ou fait du conseil technique et commercial auprès d'éleveurs. Les deux offres lues, publiées en décembre et consacrées aux ruminants, sont des postes confirmés : l'offre de recherche cite le doctorat parmi les formations admises, avec au moins huit ans d'expérience.",
     "week": [
-      "Concevoir un essai zootechnique : lots, ration, mesures de performance, durée, statistiques.",
-      "Analyser les résultats d'un essai (consommation, croissance, lait, santé) et rédiger les conclusions.",
-      "Formuler ou ajuster une ration ou un complément pour répondre à un besoin d'élevage ou à un client.",
-      "Appuyer l'équipe commerciale : visites chez des clients, réponse à des questions techniques, formation.",
-      "Suivre la littérature scientifique et la réglementation des additifs pour l'alimentation animale."
+      "Concevoir un protocole d'essai zootechnique et le suivre en station de recherche ou en élevage.",
+      "Analyser les données d'un essai et en tirer des conclusions et des recommandations.",
+      "Faire le diagnostic des résultats d'un élevage et recommander un programme d'alimentation.",
+      "Appuyer les équipes commerciales et les clients, parfois lors de visites en élevage.",
+      "Assurer la veille scientifique et technique."
     ],
     "skills": [
       {
-        "text": "Physiologie digestive et nutrition des animaux d'élevage, ruminants en particulier",
+        "text": "Nutrition des ruminants et des animaux d'élevage",
         "phd": true
       },
       {
-        "text": "Conception d'essais et statistiques appliquées aux données zootechniques",
+        "text": "Conception et conduite d'essais zootechniques",
         "phd": true
       },
       {
-        "text": "Rédaction de rapports et synthèses scientifiques",
+        "text": "Analyse statistique des données",
         "phd": true
       },
       {
-        "text": "Formulation de rations et d'aliments",
+        "text": "Connaissance des systèmes d'élevage",
         "phd": false
       },
       {
-        "text": "Conseil technique et appui à la vente auprès d'éleveurs et de distributeurs",
+        "text": "Diagnostic en élevage et conseil technico-économique",
         "phd": false
       },
       {
-        "text": "Réglementation des additifs et des aliments pour animaux",
+        "text": "Développement et fidélisation d'un portefeuille d'éleveurs",
         "phd": false
       },
       {
-        "text": "Anglais courant",
+        "text": "Anglais professionnel courant",
         "phd": false
       }
     ],
     "routes": [
-      "Poste de recherche : l'offre d'Avril pour un chercheur ruminants, à Bruz, demandait un doctorat ou un diplôme d'agronome ou de vétérinaire, avec au moins huit ans d'expérience dans la nutrition des ruminants. Elle n'est pas un poste de débutant.",
-      "Poste technique : l'offre du Groupe Roullier, pour sa filiale TIMAB à Dinard, demandait un diplôme d'ingénieur agri-agro avec au moins trois ans d'expérience pour un poste de responsable technique en nutrition animale avec appui aux ventes.",
-      "Pour un docteur sans expérience industrielle, les deux voies sont un stage ou un contrat en R&D chez un fabricant de compléments, ou un poste technique avec déplacements chez les clients, dont on peut évoluer vers la recherche."
+      "Poste de recherche : l'offre de Mixscience, filiale d'Avril, à Bruz, demande un doctorat ou un diplôme d'ingénieur agronome ou agricole ou de vétérinaire, avec une spécialisation forte en nutrition des ruminants et au moins huit ans d'expérience. Ce n'est pas un poste de débutant.",
+      "Poste technique et commercial : l'offre diffusée par Horea Conseil, à Yffiniac, attend une solide expérience de terrain en nutrition bovine ou en conseil en élevage laitier, idéalement de cinq à sept ans ou davantage. Une formation supérieure en agriculture, productions animales ou agronomie y est appréciée, sans être le critère déterminant."
     ],
     "salary": {
       "items": [],
-      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un ingénieur en nutrition animale en France. La seule fourchette lue est celle de l'offre de chercheur ruminants (voir la fiche de poste type), pour un poste qui demande plus de huit ans d'expérience."
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un ingénieur en nutrition animale en France. La seule fourchette lue est celle de l'offre de chercheur ruminants (voir la fiche de poste type), pour un poste qui demande au moins huit ans d'expérience."
     },
     "employers": [
-      "Groupes agroalimentaires et agricoles avec une branche de nutrition animale, comme Avril (MiXscience) à Bruz.",
-      "Groupes de nutrition animale et végétale, comme le Groupe Roullier avec sa filiale TIMAB à Dinard."
+      "Entreprises de nutrition animale, comme Mixscience, filiale d'Avril, à Bruz.",
+      "PME d'aliments et d'accompagnement des élevages, comme la PME bretonne, cliente de Horea Conseil, spécialisée dans les élevages bovins laitiers."
     ],
     "edge": [
-      "Une thèse en nutrition, physiologie digestive ou microbiote des animaux d'élevage, avec des essais sur animaux ou des données zootechniques.",
-      "Avoir déjà rédigé un protocole d'essai et analysé des données de production.",
-      "Savoir parler à un éleveur ou à un commercial : le poste technique de Roullier a un volet d'appui aux ventes."
+      "Une thèse en nutrition ou en physiologie digestive des ruminants, avec des essais zootechniques.",
+      "Avoir déjà rédigé un protocole d'essai et fait l'analyse statistique des données.",
+      "Une expérience de terrain en élevage laitier, pour le poste technique."
     ],
     "pitfalls": [
       "Viser le poste de chercheur ruminants sans huit ans d'expérience : il est ouvert aux docteurs mais pas aux débutants.",
-      "Négliger la dimension commerciale : le poste technique implique des visites chez les clients et un appui aux ventes.",
-      "Ne pas connaître le secteur d'élevage ciblé : ruminants, porcs et volailles n'ont ni les mêmes rations ni les mêmes marchés."
+      "Négliger la dimension commerciale : dans l'offre de responsable technique, le développement commercial représente environ la moitié du poste.",
+      "Croire que le diplôme suffit sur le terrain : cette offre juge l'expertise métier et la connaissance des élevages déterminantes."
     ],
     "notForYou": [
-      "Vous ne voulez pas de déplacements dans les élevages ni de contact avec des clients et des commerciaux.",
+      "Vous ne voulez pas de déplacements dans les élevages ni de contact avec des clients.",
       "Vous refusez de travailler sur des essais avec des animaux d'élevage."
     ],
-    "thisWeek": "Lisez l'offre d'Avril pour les ruminants et celle de TIMAB. Notez ce qui est demandé en nutrition et en appui commercial, puis préparez un exemple de votre thèse où vous avez conçu ou analysé un essai.",
+    "thisWeek": "Lisez les offres de Mixscience et de Horea Conseil. Notez ce qui est demandé en essais, en terrain et en commercial, puis préparez un exemple de votre parcours où vous avez conçu ou analysé un essai.",
     "jobAd": {
       "title": "Chercheur(se) en nutrition des ruminants / responsable technique en nutrition animale",
-      "employer": "Groupe de nutrition animale",
-      "context": "Le poste est rattaché à l'activité de nutrition animale d'un groupe agricole et agroalimentaire. Selon l'offre, il est centré sur la recherche pour les ruminants ou sur le conseil technique avec appui aux ventes.",
+      "employer": "Entreprise de nutrition animale",
+      "context": "Une entreprise de nutrition animale recrute en CDI, en Bretagne. Selon l'offre, le poste est centré sur la recherche et l'innovation pour les ruminants ou sur l'expertise technique et le développement commercial auprès d'éleveurs.",
       "missions": [
-        "Concevoir et conduire des programmes de recherche et des essais en nutrition des ruminants.",
-        "Analyser les résultats des essais et en tirer des recommandations pour de nouveaux produits ou de nouvelles rations.",
-        "Appuyer les équipes commerciales et techniques avec des arguments scientifiques et des formations.",
-        "Assurer la veille scientifique et réglementaire sur la nutrition animale et les additifs.",
-        "Représenter l'entreprise auprès de partenaires de recherche et de clients."
+        "Construire des axes de recherche et piloter des programmes d'innovation (poste de recherche).",
+        "Concevoir les protocoles, suivre les essais en station et sur le terrain et analyser les données.",
+        "Développer et suivre un portefeuille d'élevages laitiers (poste technique).",
+        "Apporter une expertise aux clients et accompagner les équipes commerciales.",
+        "Assurer la veille et transformer les résultats en recommandations."
       ],
       "profile": [
-        "Doctorat ou diplôme d'agronome ou de vétérinaire (poste de recherche) ; diplôme d'ingénieur agri-agro (poste technique).",
-        "Au moins huit ans d'expérience dans la nutrition des ruminants pour le poste de recherche ; au moins trois ans pour le poste technique.",
-        "Connaissances approfondies en nutrition animale et en physiologie digestive.",
-        "Capacité à communiquer auprès de clients, de commerciaux et de partenaires scientifiques.",
-        "Anglais courant."
+        "Doctorat ou diplôme d'ingénieur agronome ou agricole ou de vétérinaire (poste de recherche) ; formation en agriculture, productions animales ou agronomie appréciée (poste technique).",
+        "Au moins huit ans d'expérience en nutrition des ruminants (poste de recherche) ; idéalement cinq à sept ans ou davantage sur le terrain (poste technique).",
+        "Maîtrise des essais zootechniques et de l'analyse statistique (poste de recherche).",
+        "Anglais professionnel courant (poste de recherche).",
+        "Autonomie et goût pour le travail en équipe (poste technique)."
       ],
       "conditions": [
-        "CDI en Bretagne (Bruz pour la recherche, Dinard pour le poste technique).",
-        "Salaire de 50 000 à 70 000 € par an pour le poste de recherche (offre Chercheur Ruminants, Welcome to the Jungle, consultée en décembre 2026)."
+        "CDI à Bruz et à Yffiniac ; déplacements à prévoir.",
+        "Salaire de 50 à 70 k€ brut annuel et télétravail partiel pour le poste de recherche (offre Chercheur/Chercheuse Ruminants F/H, Apec, consultée en décembre 2026).",
+        "L'offre du poste technique n'affiche pas de salaire."
       ]
     }
   },
   "en": {
-    "summary": "The animal nutrition engineer designs and validates the rations, additives and feeds that nourish ruminant, pig or poultry herds. Depending on the post, they do research on zootechnical trials or technical advice for customers and sales staff. The ads read are few but explicit: a PhD is accepted for research, and an agri-food engineering degree is enough for the technical post.",
+    "summary": "The animal nutrition engineer designs and validates feeding solutions for livestock farms. Depending on the post, they build research programmes and zootechnical trials or give technical and sales advice to farmers. The two ads read, published in December and both on ruminants, are experienced posts: the research ad lists the PhD among the accepted degrees, with at least eight years of experience.",
     "week": [
-      "Design a zootechnical trial: groups, ration, performance measures, duration, statistics.",
-      "Analyse trial results (intake, growth, milk, health) and write the conclusions.",
-      "Formulate or adjust a ration or supplement to meet a farm need or a customer.",
-      "Support the sales team: customer visits, answers to technical questions, training.",
-      "Follow the scientific literature and the regulation on feed additives."
+      "Design a zootechnical trial protocol and follow it at a research station or on farms.",
+      "Analyse trial data and draw conclusions and recommendations.",
+      "Diagnose a farm's results and recommend a feeding programme.",
+      "Support sales teams and customers, sometimes on farm visits.",
+      "Keep a scientific and technical watch."
     ],
     "skills": [
       {
-        "text": "Digestive physiology and nutrition of farm animals, ruminants in particular",
+        "text": "Nutrition of ruminants and farm animals",
         "phd": true
       },
       {
-        "text": "Trial design and statistics applied to zootechnical data",
+        "text": "Design and running of zootechnical trials",
         "phd": true
       },
       {
-        "text": "Writing scientific reports and syntheses",
+        "text": "Statistical analysis of data",
         "phd": true
       },
       {
-        "text": "Ration and feed formulation",
+        "text": "Knowledge of livestock systems",
         "phd": false
       },
       {
-        "text": "Technical advice and sales support with farmers and distributors",
+        "text": "On-farm diagnosis and technical and economic advice",
         "phd": false
       },
       {
-        "text": "Regulation on feed additives and animal feeds",
+        "text": "Building and keeping a portfolio of farmer customers",
         "phd": false
       },
       {
-        "text": "Fluent English",
+        "text": "Fluent professional English",
         "phd": false
       }
     ],
     "routes": [
-      "A research post: the Avril ad for a ruminant researcher, in Bruz, asked for a PhD or an agronomy or veterinary degree, with at least eight years of experience in ruminant nutrition. It is not a beginner post.",
-      "A technical post: the Groupe Roullier ad, for its subsidiary TIMAB in Dinard, asked for an agri-food engineering degree with at least three years of experience for an animal nutrition technical manager post with sales support.",
-      "For a PhD without industry experience, the two routes are an internship or a contract in R&D at a supplement manufacturer, or a technical post with customer visits, from which you can move towards research."
+      "A research post: the ad from Mixscience, an Avril subsidiary, in Bruz, asks for a PhD or an agronomy, agricultural engineering or veterinary degree, with a strong specialisation in ruminant nutrition and at least eight years of experience. It is not a beginner post.",
+      "A technical and sales post: the ad posted by Horea Conseil, in Yffiniac, expects solid field experience in cattle nutrition or dairy farm advice, ideally five to seven years or more. Higher education in agriculture, animal production or agronomy is appreciated there, without being the deciding criterion."
     ],
     "salary": {
       "items": [],
-      "note": "I have not found a reliable public source on the pay of an animal nutrition engineer in France. The only range read is that of the ruminant researcher ad (see the typical job ad), for a post that asks for more than eight years of experience."
+      "note": "I have not found a reliable public source on the pay of an animal nutrition engineer in France. The only range read is that of the ruminant researcher ad (see the typical job ad), for a post that asks for at least eight years of experience."
     },
     "employers": [
-      "Agri-food and farming groups with an animal nutrition branch, such as Avril (MiXscience) in Bruz.",
-      "Animal and plant nutrition groups, such as Groupe Roullier with its subsidiary TIMAB in Dinard."
+      "Animal nutrition companies, such as Mixscience, an Avril subsidiary, in Bruz.",
+      "Feed and farm support SMEs, such as the Breton SME, a Horea Conseil client, specialised in dairy cattle farms."
     ],
     "edge": [
-      "A thesis in nutrition, digestive physiology or the microbiota of farm animals, with animal trials or zootechnical data.",
-      "Having already written a trial protocol and analysed production data.",
-      "Knowing how to talk to a farmer or a salesperson: the Roullier technical post has a sales support side."
+      "A PhD in ruminant nutrition or digestive physiology, with zootechnical trials.",
+      "Having already written a trial protocol and run the statistical analysis of the data.",
+      "Field experience on dairy farms, for the technical post."
     ],
     "pitfalls": [
       "Aiming at the ruminant researcher post without eight years of experience: it is open to PhDs but not to beginners.",
-      "Neglecting the commercial side: the technical post involves customer visits and sales support.",
-      "Not knowing the targeted livestock sector: ruminants, pigs and poultry do not share rations or markets."
+      "Neglecting the commercial side: in the technical manager ad, sales development is about half of the job.",
+      "Believing the degree is enough in the field: that ad considers job expertise and knowledge of farms decisive."
     ],
     "notForYou": [
-      "You do not want trips to farms or contact with customers and salespeople.",
+      "You do not want trips to farms or contact with customers.",
       "You refuse to work on trials with farm animals."
     ],
-    "thisWeek": "Read the Avril ruminant ad and the TIMAB one. Note what is asked in nutrition and in sales support, then prepare an example from your thesis where you designed or analysed a trial.",
+    "thisWeek": "Read the Mixscience and Horea Conseil ads. Note what is asked in trials, field work and sales, then prepare an example from your background where you designed or analysed a trial.",
     "jobAd": {
       "title": "Ruminant nutrition researcher / animal nutrition technical manager",
-      "employer": "Animal nutrition group",
-      "context": "The post is attached to the animal nutrition business of a farming and food group. Depending on the ad, it focuses on ruminant research or on technical advice with sales support.",
+      "employer": "Animal nutrition company",
+      "context": "An animal nutrition company recruits on a permanent contract, in Brittany. Depending on the ad, the post focuses on ruminant research and innovation or on technical expertise and sales development with farmers.",
       "missions": [
-        "Design and run research programmes and trials in ruminant nutrition.",
-        "Analyse trial results and draw recommendations for new products or rations.",
-        "Support sales and technical teams with scientific arguments and training.",
-        "Run the scientific and regulatory watch on animal nutrition and additives.",
-        "Represent the company with research partners and customers."
+        "Build research directions and lead innovation programmes (research post).",
+        "Design protocols, follow trials at stations and on farms and analyse data.",
+        "Develop and follow a portfolio of dairy farms (technical post).",
+        "Bring expertise to customers and support sales teams.",
+        "Keep watch and turn results into recommendations."
       ],
       "profile": [
-        "A PhD or an agronomy or veterinary degree (research post); an agri-food engineering degree (technical post).",
-        "At least eight years of experience in ruminant nutrition for the research post; at least three years for the technical post.",
-        "In-depth knowledge of animal nutrition and digestive physiology.",
-        "Ability to communicate with customers, salespeople and scientific partners.",
-        "Fluent English."
+        "A PhD or an agronomy, agricultural engineering or veterinary degree (research post); training in agriculture, animal production or agronomy appreciated (technical post).",
+        "At least eight years of experience in ruminant nutrition (research post); ideally five to seven years or more in the field (technical post).",
+        "Command of zootechnical trials and statistical analysis (research post).",
+        "Fluent professional English (research post).",
+        "Autonomy and a liking for teamwork (technical post)."
       ],
       "conditions": [
-        "Permanent contracts in Brittany (Bruz for research, Dinard for the technical post).",
-        "Salary of €50,000 to €70,000 per year for the research post (Chercheur Ruminants ad, Welcome to the Jungle, consulted December 2026)."
+        "Permanent contracts in Bruz and Yffiniac; travel expected.",
+        "Salary of €50k to €70k gross per year and partial remote work for the research post (Chercheur/Chercheuse Ruminants F/H ad, Apec, consulted December 2026).",
+        "The technical post ad does not show a salary."
       ]
     }
   }

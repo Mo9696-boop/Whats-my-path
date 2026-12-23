@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "pharmaceutical-studies-manager",
   "slug": "charge-etudes-pharmaceutiques",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "titles": [
     "Chargé d'études cliniques",
     "Chef de projet recherche clinique",
@@ -20,210 +20,208 @@
   "sources": [],
   "jobAdSources": [
     {
-      "name": "Offre Chargé d'études cliniques, bioMérieux, Wizbii (annonce publiée en janvier 2020)",
-      "url": "https://www.wizbii.com/company/biomerieux/job/cdi-charge-d-etudes-cliniques-f-h",
-      "consulted": "2026-12-21"
+      "name": "Offre Chef de Projet Recherche Clinique, Fondation Saint-Hélier (Rennes), Hellowork (annonce publiée en décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86102180.html",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Chargé d'Etudes Cliniques, Roche Diabetes Care France (Isère), Wizbii (annonce publiée en octobre 2016)",
-      "url": "https://www.wizbii.com/company/roche/job/charg-d-etudes-cliniques-h-f-1",
-      "consulted": "2026-12-21"
+      "name": "Offre Coordinateur d'Études Cliniques, Ceva Santé Animale (Libourne), Hellowork (annonce publiée en décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86212542.html",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre Chef de Projet Recherche Clinique, Alcon (annonce publiée sous le nom Sandoz), Wizbii (annonce publiée en septembre 2018)",
-      "url": "https://www.wizbii.com/company/sandoz/job/chef-de-projet-recherche-clinique-h-f",
-      "consulted": "2026-12-21"
+      "name": "Offre Chef de Projet Clinique Global, Pharmacos (groupe House of Aby), Hellowork (annonce publiée en décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86720356.html",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "Le chargé d'études conçoit, organise et suit des études sur un produit de santé, de la méthode jusqu'au rapport final, pour une entreprise du médicament, du diagnostic ou du dispositif médical. L'intitulé « chargé d'études pharmaceutiques » est rare dans les offres : les plus proches sont celles de chargé d'études cliniques et de chef de projet de recherche clinique.",
+    "summary": "Le chargé d'études conçoit, organise et suit des études cliniques sur un produit de santé ou une prise en charge, du protocole jusqu'au rapport. Les trois offres lues ne s'intitulent pas « chargé d'études pharmaceutiques » mais chef de projet ou coordinateur d'études cliniques, et l'une d'elles exige un doctorat.",
     "week": [
-      "Concevoir la méthodologie et le protocole d'une étude avec la R&D, la biostatistique et les affaires médicales.",
-      "Préparer les dossiers destinés au comité d'éthique et à la CNIL.",
-      "Choisir et qualifier les sites hospitaliers et les investigateurs, puis les former.",
-      "Évaluer une demande d'étude à initiative d'investigateur : résumé critique en anglais, budget, contrat et suivi des paiements.",
-      "Analyser les résultats et rédiger le rapport d'étude, le dossier d'évaluation des performances ou un projet de publication."
+      "Concevoir la méthodologie d'une étude et rédiger le protocole ou une réponse à un appel à projets.",
+      "Choisir les investigateurs et les centres, puis les accompagner pendant l'étude.",
+      "Piloter les prestataires, dont les cabinets de recherche sous contrat (CRO).",
+      "Suivre le calendrier, le budget, les indicateurs et les risques, et en rendre compte.",
+      "Coordonner les cliniciens, la gestion des données, la biostatistique, les affaires réglementaires et la qualité.",
+      "Produire des rapports d'analyse avec le biostatisticien et valoriser les résultats par des publications."
     ],
     "skills": [
       {
-        "text": "Conception de la méthodologie d'une étude",
+        "text": "Conception de la méthodologie d'une étude et rédaction du protocole",
         "phd": true
       },
       {
-        "text": "Lecture critique des données et de la littérature",
+        "text": "Biostatistiques appliquées à la recherche clinique",
         "phd": true
       },
       {
-        "text": "Rédaction scientifique : rapports, publications, évaluations en anglais",
+        "text": "Rédaction scientifique : rapports d'analyse et publications",
         "phd": true
       },
       {
-        "text": "Anglais courant",
+        "text": "Anglais courant, à l'écrit comme à l'oral",
         "phd": true
       },
       {
-        "text": "Connaissance de la réglementation et des bonnes pratiques cliniques",
+        "text": "Réglementation des essais et bonnes pratiques cliniques",
         "phd": false
       },
       {
-        "text": "Gestion de projet : calendrier, budget, contrats avec les sites",
+        "text": "Gestion de projet : calendrier, budget, risques, prestataires",
         "phd": false
       },
       {
-        "text": "Relation avec les investigateurs et les équipes hospitalières",
+        "text": "Coordination d'interlocuteurs variés, internes et externes",
         "phd": false
       }
     ],
     "routes": [
-      "Une offre demande un doctorat, un diplôme de médecin ou de pharmacien : c'est le seul cas où le doctorat est cité, et il y figure comme l'un des diplômes acceptés (poste de formation médicale chez Roche).",
-      "Les autres offres demandent un master de recherche clinique ou un diplôme de pharmacien, ou un niveau master scientifique, avec plusieurs années d'expérience en recherche clinique dans un cabinet de recherche sous contrat, un laboratoire ou une entreprise de dispositifs médicaux.",
-      "Une première expérience en cabinet de recherche sous contrat sert de marchepied : une offre le cite comme expérience attendue."
+      "Avec un doctorat : la Fondation Saint-Hélier, à Rennes, exige un doctorat dans un domaine médical ou scientifique (hors sciences humaines et sociales) et au moins un an d'expérience dans une équipe de recherche, avec une expérience confirmée de la rédaction de protocoles et de la publication.",
+      "Avec une formation supérieure scientifique et une première expérience en coordination d'études cliniques : c'est ce que demande Ceva Santé Animale, qui accepte une expérience en santé animale, en santé humaine ou en recherche appliquée.",
+      "Sur un poste de chef de projet clinique global, proposé par Pharmacos (groupe House of Aby) : formation en pharmacie, médecine ou sciences de la vie et au moins cinq ans de gestion de projets cliniques."
     ],
     "salary": {
       "items": [],
-      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire de chargé d'études cliniques ou pharmaceutiques, et les trois offres consultées n'annoncent aucun montant."
+      "note": "Je n'ai pas trouvé de source publique fiable donnant un salaire de chargé d'études cliniques ou pharmaceutiques. Les montants disponibles viennent de deux offres précises, dans la fiche de poste type ; ce ne sont pas des statistiques."
     },
     "employers": [
-      "Entreprises de diagnostic in vitro, comme bioMérieux (offre consultée).",
-      "Grands groupes pharmaceutiques, comme Roche (offre consultée).",
-      "Entreprises spécialisées par domaine, comme Alcon en ophtalmologie (offre consultée).",
-      "Cabinets de recherche sous contrat, cités comme expérience attendue dans une offre."
+      "Des établissements de santé qui mènent leur propre recherche, comme la Fondation Saint-Hélier en Bretagne.",
+      "Des laboratoires de santé animale, comme Ceva Santé Animale à Libourne.",
+      "Des cabinets de conseil pour l'industrie de santé, comme Pharmacos (groupe House of Aby), qui accompagne des laboratoires pharmaceutiques, des biotechs, la cosmétique et les dispositifs médicaux."
     ],
     "edge": [
-      "Le doctorat est accepté par une offre sur trois, au même titre que médecine ou pharmacie : un point d'entrée possible, sur un poste de formation médicale.",
-      "Une aisance à rédiger en anglais des évaluations critiques d'études, qu'une offre demande.",
-      "Des publications ou une expérience de lecture de protocoles, utiles pour le suivi scientifique et la communication médicale."
+      "Le doctorat : une offre sur les trois l'exige.",
+      "Une expérience de la rédaction de protocoles et d'articles dans des revues internationales, demandée par la Fondation Saint-Hélier.",
+      "La maîtrise des biostatistiques appliquées à la recherche clinique, demandée par la même offre."
     ],
     "pitfalls": [
-      "Chercher uniquement « chargé d'études pharmaceutiques » : l'intitulé est rare, cherchez aussi « chargé d'études cliniques » et « chef de projet recherche clinique ».",
-      "Sous-estimer l'expérience demandée : les offres lues réclament plusieurs années en recherche clinique.",
-      "Ignorer la dimension administrative : éthique, contrats, budgets et calendriers font partie du poste."
+      "Chercher uniquement « chargé d'études pharmaceutiques » : cherchez aussi « chef de projet recherche clinique » et « coordinateur d'études cliniques ».",
+      "Confondre les niveaux : un poste de chef de projet global demande plusieurs années de gestion de projets cliniques.",
+      "Ignorer la dimension administrative : réglementation, budgets, prestataires et calendriers font partie du poste."
     ],
     "notForYou": [
-      "Vous voulez produire vous-même les données au laboratoire plutôt que suivre des études menées par d'autres.",
-      "Les procédures réglementaires, les contrats et le suivi de budget vous rebutent."
+      "Vous voulez produire vous-même les données au laboratoire plutôt que piloter des études.",
+      "Les démarches réglementaires, les prestataires et le suivi de budget vous rebutent."
     ],
-    "thisWeek": "Lisez trois offres de chargé d'études cliniques, surlignez les compétences de gestion de projet, d'éthique et de réglementation que vous n'avez pas encore, puis cherchez une formation courte ou une mission qui vous les ferait acquérir.",
+    "thisWeek": "Lisez les offres de la Fondation Saint-Hélier et de Ceva Santé Animale citées dans les sources, surlignez les compétences d'éthique, de réglementation et de gestion de projet que vous n'avez pas encore, puis cherchez une formation courte ou une mission qui vous les ferait acquérir.",
     "jobAd": {
-      "title": "Chargé d'études cliniques (études sur un produit de santé)",
-      "employer": "Entreprise de santé : diagnostic, médicament ou dispositif médical",
-      "context": "Les trois offres consultées viennent d'entreprises de santé qui doivent mener des études pour démontrer la performance de leurs produits ou soutenir leur usage.",
+      "title": "Chef de projet ou coordinateur d'études cliniques",
+      "employer": "Établissement de santé, laboratoire de santé animale ou cabinet de conseil pour l'industrie de santé",
+      "context": "L'employeur mène des études cliniques et confie à une personne leur pilotage scientifique, réglementaire, financier et logistique.",
       "missions": [
-        "Concevoir la méthodologie et les protocoles avec l'équipe projet.",
-        "Gérer les démarches réglementaires : comité d'éthique, protection des données (CNIL).",
-        "Sélectionner, qualifier et former les sites et les investigateurs.",
-        "Suivre la mise en place de l'étude, le budget, les contrats et les délais.",
-        "Interpréter les résultats et rédiger les rapports et les dossiers de performance.",
-        "Assurer la communication médicale : publications, veille scientifique, réunions d'experts.",
-        "Coordonner les interlocuteurs internes et externes de l'étude."
+        "Participer à la conception méthodologique et à la rédaction des protocoles.",
+        "Planifier, coordonner et suivre les études dans le respect des délais, de la réglementation et des bonnes pratiques cliniques.",
+        "Sélectionner les investigateurs et les centres, puis les accompagner.",
+        "Sélectionner et piloter les prestataires et les CRO.",
+        "Suivre le budget, les tableaux de bord et les risques, et proposer des actions correctives.",
+        "Contribuer aux rapports d'analyse et aux publications."
       ],
       "profile": [
-        "Master de recherche clinique, diplôme de pharmacien, de médecin ou doctorat, selon l'offre.",
-        "Quelques années d'expérience en recherche clinique, souvent entre deux et cinq, en cabinet de recherche sous contrat ou en entreprise.",
-        "Anglais courant, à l'oral comme à l'écrit.",
-        "Rigueur, esprit d'équipe et aisance en mode projet.",
-        "Capacité à évaluer le plan et la méthode d'une étude et à écrire une évaluation critique."
+        "Doctorat médical ou scientifique exigé par l'offre de la Fondation Saint-Hélier ; formation supérieure scientifique pour les deux autres.",
+        "Expérience : d'au moins un an dans une équipe de recherche (Fondation Saint-Hélier) à au moins cinq ans de gestion de projets cliniques (Pharmacos).",
+        "Connaissance des exigences réglementaires et des bonnes pratiques cliniques.",
+        "Anglais courant dans les offres de Ceva Santé Animale et de Pharmacos.",
+        "Organisation, aisance relationnelle et capacité à mener plusieurs projets."
       ],
       "conditions": [
-        "CDI à temps plein dans les trois offres lues.",
-        "Aucun salaire annoncé dans les offres lues.",
-        "Postes en Auvergne-Rhône-Alpes et en Île-de-France."
+        "CDI dans les trois offres lues : à Libourne chez Ceva Santé Animale, à Paris pour Pharmacos et à Rennes pour la Fondation Saint-Hélier.",
+        "Salaire annoncé de 47 000 à 57 000 € par an (offre Coordinateur d'Études Cliniques, Hellowork, consultée en décembre 2026).",
+        "Salaire annoncé de 60 000 € par an, pour au moins cinq ans d'expérience (offre Chef de Projet Clinique Global, Hellowork, consultée en décembre 2026)."
       ]
     }
   },
   "en": {
-    "summary": "The studies manager designs, organises and follows studies on a health product, from method to final report, for a drug, diagnostics or medical device company. The title \"pharmaceutical studies manager\" is rare in ads: the closest are the clinical studies officer and clinical research project manager ads.",
+    "summary": "The studies manager designs, organises and follows clinical studies on a health product or a type of care, from protocol to report. The three ads read are not titled \"pharmaceutical studies manager\" but clinical study project manager or coordinator, and one of them requires a PhD.",
     "week": [
-      "Design the method and protocol of a study with R&D, biostatistics and medical affairs.",
-      "Prepare the files for the ethics committee and the CNIL.",
-      "Choose and qualify hospital sites and investigators, then train them.",
-      "Assess an investigator-initiated study request: critical summary in English, budget, contract and payment follow-up.",
-      "Analyse the results and write the study report, the performance evaluation file or a draft publication."
+      "Design a study's methodology and write the protocol or a response to a call for projects.",
+      "Choose investigators and sites, then support them during the study.",
+      "Manage service providers, including contract research organisations (CROs).",
+      "Track schedule, budget, indicators and risks, and report on them.",
+      "Coordinate clinicians, data management, biostatistics, regulatory affairs and quality.",
+      "Produce analysis reports with the biostatistician and publish the results."
     ],
     "skills": [
       {
-        "text": "Designing a study's methodology",
+        "text": "Designing a study's methodology and writing the protocol",
         "phd": true
       },
       {
-        "text": "Critical reading of data and the literature",
+        "text": "Biostatistics applied to clinical research",
         "phd": true
       },
       {
-        "text": "Scientific writing: reports, publications, critical evaluations in English",
+        "text": "Scientific writing: analysis reports and publications",
         "phd": true
       },
       {
-        "text": "Fluent English",
+        "text": "Fluent English, written and spoken",
         "phd": true
       },
       {
-        "text": "Knowledge of regulations and good clinical practice",
+        "text": "Trial regulation and good clinical practice",
         "phd": false
       },
       {
-        "text": "Project management: schedule, budget, contracts with sites",
+        "text": "Project management: schedule, budget, risks, providers",
         "phd": false
       },
       {
-        "text": "Working with investigators and hospital teams",
+        "text": "Coordinating varied internal and external contacts",
         "phd": false
       }
     ],
     "routes": [
-      "One ad asks for a doctorate, a medical degree or a pharmacy degree: it is the only case where the doctorate is named, and it appears as one of the accepted degrees (a medical education post at Roche).",
-      "The other ads ask for a master's in clinical research or a pharmacy degree, or a science master's level, with several years of clinical research experience in a contract research organisation, a drug company or a medical device company.",
-      "A first stint in a contract research organisation is a stepping stone: one ad lists it as expected experience."
+      "With a PhD: the Fondation Saint-Hélier in Rennes requires a doctorate in a medical or scientific field (humanities and social sciences excluded) and at least one year in a research team, with solid experience of protocol writing and publishing.",
+      "With a higher scientific education and a first experience coordinating clinical studies: this is what Ceva Santé Animale asks for, accepting experience in animal health, human health or applied research.",
+      "In a global clinical project manager post offered by Pharmacos (House of Aby group): a background in pharmacy, medicine or life sciences and at least five years of managing clinical projects."
     ],
     "salary": {
       "items": [],
-      "note": "I have not found a reliable public source giving a clinical or pharmaceutical studies manager salary, and the three ads consulted state no amount."
+      "note": "I have not found a reliable public source giving a clinical or pharmaceutical studies manager salary. The amounts available come from two specific ads, in the typical job ad; they are not statistics."
     },
     "employers": [
-      "In vitro diagnostics companies, such as bioMérieux (ad consulted).",
-      "Large pharmaceutical groups, such as Roche (ad consulted).",
-      "Companies specialised by field, such as Alcon in ophthalmology (ad consulted).",
-      "Contract research organisations, cited as expected experience in one ad."
+      "Healthcare institutions running their own research, such as the Fondation Saint-Hélier in Brittany.",
+      "Animal health companies, such as Ceva Santé Animale in Libourne.",
+      "Consultancies serving the health industry, such as Pharmacos (House of Aby group), which works with pharmaceutical companies, biotechs, cosmetics and medical device firms."
     ],
     "edge": [
-      "The doctorate is accepted by one ad in three, alongside medicine or pharmacy: a possible way in, on a medical education post.",
-      "Comfort writing critical evaluations of studies in English, which one ad requires.",
-      "Publications or experience reading protocols, useful for scientific monitoring and medical communication."
+      "The PhD: one ad out of the three requires it.",
+      "Experience of writing protocols and articles in international journals, asked for by the Fondation Saint-Hélier.",
+      "Command of biostatistics applied to clinical research, asked for in the same ad."
     ],
     "pitfalls": [
-      "Searching only \"pharmaceutical studies manager\": the title is rare, also search \"clinical studies officer\" and \"clinical research project manager\".",
-      "Underestimating the experience asked: the ads read demand several years in clinical research.",
-      "Ignoring the administrative side: ethics, contracts, budgets and schedules are part of the job."
+      "Searching only \"pharmaceutical studies manager\": also search \"clinical research project manager\" and \"clinical study coordinator\".",
+      "Confusing levels: a global project manager post asks for several years of managing clinical projects.",
+      "Ignoring the administrative side: regulation, budgets, providers and schedules are part of the job."
     ],
     "notForYou": [
-      "You want to produce the data yourself in the lab rather than follow studies run by others.",
-      "Regulatory procedures, contracts and budget tracking put you off."
+      "You want to produce the data yourself in the lab rather than run studies.",
+      "Regulatory procedures, service providers and budget tracking put you off."
     ],
-    "thisWeek": "Read three clinical studies officer ads, highlight the project management, ethics and regulatory skills you do not yet have, then look for a short course or an assignment that would give them to you.",
+    "thisWeek": "Read the Fondation Saint-Hélier and Ceva Santé Animale ads cited in the sources, highlight the ethics, regulatory and project management skills you do not yet have, then look for a short course or an assignment that would give them to you.",
     "jobAd": {
-      "title": "Clinical studies officer (studies on a health product)",
-      "employer": "Health company: diagnostics, drugs or medical devices",
-      "context": "The three ads consulted come from health companies that must run studies to demonstrate the performance of their products or support their use.",
+      "title": "Clinical study project manager or coordinator",
+      "employer": "Healthcare institution, animal health company or consultancy serving the health industry",
+      "context": "The employer runs clinical studies and entrusts one person with their scientific, regulatory, financial and logistical steering.",
       "missions": [
-        "Design the methodology and protocols with the project team.",
-        "Handle the regulatory steps: ethics committee, data protection (CNIL).",
-        "Select, qualify and train sites and investigators.",
-        "Follow study set-up, budget, contracts and deadlines.",
-        "Interpret results and write reports and performance files.",
-        "Handle medical communication: publications, scientific monitoring, expert meetings.",
-        "Coordinate the study's internal and external contacts."
+        "Contribute to study design and protocol writing.",
+        "Plan, coordinate and follow studies within deadlines, regulation and good clinical practice.",
+        "Select investigators and sites, then support them.",
+        "Select and manage service providers and CROs.",
+        "Track budget, dashboards and risks, and propose corrective actions.",
+        "Contribute to analysis reports and publications."
       ],
       "profile": [
-        "Master's in clinical research, pharmacy degree, medical degree or doctorate, depending on the ad.",
-        "A few years of clinical research experience, often between two and five, in a contract research organisation or a company.",
-        "Fluent English, spoken and written.",
-        "Rigour, team spirit and comfort working in project mode.",
-        "Ability to assess a study's design and method and to write a critical evaluation."
+        "Medical or scientific doctorate required by the Fondation Saint-Hélier ad; higher scientific education for the other two.",
+        "Experience: from at least one year in a research team (Fondation Saint-Hélier) to at least five years of managing clinical projects (Pharmacos).",
+        "Knowledge of regulatory requirements and good clinical practice.",
+        "Fluent English in the Ceva Santé Animale and Pharmacos ads.",
+        "Organisation, ease with people and ability to run several projects."
       ],
       "conditions": [
-        "Full-time permanent contract in the three ads read.",
-        "No salary advertised in the ads read.",
-        "Posts in Auvergne-Rhône-Alpes and in the Paris region."
+        "Permanent contract in the three ads read: in Libourne at Ceva Santé Animale, in Paris for Pharmacos and in Rennes for the Fondation Saint-Hélier.",
+        "Advertised salary of €47,000 to €57,000 per year (Coordinateur d'Études Cliniques ad, Hellowork, consulted December 2026).",
+        "Advertised salary of €60,000 per year, for at least five years of experience (Chef de Projet Clinique Global ad, Hellowork, consulted December 2026)."
       ]
     }
   }

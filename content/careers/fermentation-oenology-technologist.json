@@ -2,12 +2,12 @@
   "$schema": "./career.schema.json",
   "id": "fermentation-oenology-technologist",
   "slug": "oenologue-ingenieur-fermentation",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "titles": [
     "Œnologue",
-    "Œnologue communicant et chef de projet R&D",
-    "Responsable méthodes opérations œnologie",
-    "Technologue en fermentation",
+    "Maître de chai / Œnologue",
+    "Ingénieur process fermentation",
+    "Ingénieur R&D biotechnologies et ferments",
     "Oenologist"
   ],
   "search": "œnologue",
@@ -26,212 +26,233 @@
   ],
   "jobAdSources": [
     {
-      "name": "Offre LVMH Œnologue H/F (Krug, CDD de douze mois), Wizbii (annonce publiée en août 2015)",
-      "url": "https://www.wizbii.com/company/lvmh/job/lvmh-oenologue-f-h",
-      "consulted": "2026-12-22"
+      "name": "Offre Œnologue F/H, Sup Intérim (Dambach-la-Ville), Apec (publiée le 21 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180023595W",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre LVMH Œnologue communicant et chef de projet R&D (Ruinart), Wizbii (annonce publiée en novembre 2015)",
-      "url": "https://www.wizbii.com/company/lvmh/job/lvmh-oenologue-communicant-chef-de-projet-r-d",
-      "consulted": "2026-12-22"
+      "name": "Offre Maître de chai / Œnologue F/H, PMEJob (Montpellier), Apec (publiée le 30 novembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179900028W",
+      "consulted": "2026-12-23"
     },
     {
-      "name": "Offre LVMH Responsable méthodes et opérations œnologie (Moët et Chandon), Wizbii (annonce publiée en octobre 2015)",
-      "url": "https://www.wizbii.com/company/lvmh/job/lvmh-responsable-mthodes-oprations-oenologie",
-      "consulted": "2026-12-22"
+      "name": "Offre Ingénieur(e) R&D Biotechnologies et ferments F/H, Eurial (Pélussin), Apec (publiée le 2 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179919160W",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Ingénieur Process Fermentation F/H, Kali Group (Marcq-en-Barœul), Apec (publiée le 17 décembre 2026)",
+      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180007874W",
+      "consulted": "2026-12-23"
     }
   ],
   "fr": {
-    "summary": "L'œnologue suit le vin de la vigne à la bouteille : vendanges, fermentations, assemblages, stabilité, analyses et conformité. Selon le CIDJ, le diplôme national d'œnologue (niveau bac plus cinq) est requis : un doctorat en microbiologie ou en biotechnologie ne le remplace pas. Les offres lues sont celles de grandes maisons de champagne, avec un poste de laboratoire, un poste de communication et de R&D et un poste de méthodes.",
+    "summary": "Ce métier a deux branches : l'œnologue suit le vin de la vigne à la bouteille, l'ingénieur fermentation développe ou fiabilise des procédés avec des ferments, en industrie laitière par exemple. Selon le CIDJ, devenir œnologue exige le diplôme national d'œnologue (niveau bac plus cinq), qu'un doctorat ne remplace pas ; les offres de fermentation lues demandent une formation d'ingénieur ou équivalente. Les quatre offres lues ont été publiées en novembre et décembre ; aucune ne cite le doctorat.",
     "week": [
-      "Suivre les fermentations et la maturation des vins : analyses de laboratoire, dégustations, ajustements.",
-      "Participer aux assemblages et aux décisions de vinification de la maison.",
-      "Mettre en œuvre le système qualité et les normes applicables au site de production.",
-      "Animer des projets de recherche et développement avec des partenaires extérieurs et rendre compte de leurs résultats.",
-      "Présenter la maison et ses vins à des visiteurs, des clients et des journalistes."
+      "Vin : organiser et suivre les vinifications, les assemblages et l'élevage, et déguster à chaque étape.",
+      "Vin : tenir la traçabilité de la cave (registres, déclarations) et encadrer l'équipe.",
+      "Ferments : conduire des études expérimentales et développer des procédés microbiologiques, du laboratoire à l'échelle industrielle.",
+      "Procédés : suivre la performance des fermentations en production, analyser les dérives et définir des actions correctives.",
+      "Travailler avec la production, la qualité, la maintenance ou les apporteurs de raisins, selon le poste."
     ],
     "skills": [
       {
-        "text": "Microbiologie des fermentations : levures, bactéries lactiques, contaminations",
+        "text": "Microbiologie des fermentations et culture de micro-organismes",
         "phd": true
       },
       {
-        "text": "Conduite de projets de recherche et développement avec des partenaires externes",
+        "text": "Conduite d'études expérimentales et analyse des résultats",
         "phd": true
       },
       {
-        "text": "Rédaction de synthèses et présentation de résultats",
+        "text": "Veille scientifique et vulgarisation auprès d'équipes non spécialistes",
         "phd": true
       },
       {
-        "text": "Œnologie : vinification, assemblage, stabilisation, analyses du vin",
+        "text": "Anglais professionnel",
+        "phd": true
+      },
+      {
+        "text": "Œnologie : vinification, élevage, assemblage, mise en bouteille et dégustation",
         "phd": false
       },
       {
-        "text": "Dégustation technique et description des vins",
+        "text": "Procédés de fermentation industrielle et résolution de dérives sur le terrain",
         "phd": false
       },
       {
-        "text": "Systèmes qualité et normes de l'industrie (par exemple ISO)",
-        "phd": false
-      },
-      {
-        "text": "Communication avec des clients et des journalistes, en français et en anglais",
+        "text": "Encadrement d'une équipe de cave",
         "phd": false
       }
     ],
     "routes": [
-      "Le diplôme national d'œnologue (DNO) est le diplôme requis selon le CIDJ : il se prépare en deux ans après une licence scientifique, soit un niveau bac plus cinq. Les offres de Krug et de Ruinart le demandent ; celle de Moët et Chandon cite une formation d'œnologue, d'ingénieur œnologue ou d'ingénieur généraliste agroalimentaire.",
-      "Poste de laboratoire et de vinification : l'offre de Krug était un CDD de douze mois pour un œnologue avec le DNO et au moins trois ans d'expérience.",
-      "Poste de recherche et développement ou de méthodes : l'offre de Ruinart demandait un ingénieur agronome avec le DNO et trois à quatre ans d'expérience ; celle de Moët et Chandon, pour un responsable des méthodes, au moins cinq ans d'expérience."
+      "Œnologue : le diplôme national d'œnologue (DNO) est le diplôme requis selon le CIDJ ; il se prépare en deux ans après une licence scientifique. L'offre de Sup Intérim, en Alsace, le dit obligatoire et demande au moins deux ans d'expérience.",
+      "Maître de chai : l'offre de PMEJob, en Languedoc, demande un profil ingénieur agronome / DNO ou équivalent et au moins cinq ans sur un poste similaire.",
+      "R&D ferments : l'offre d'Eurial, à Pélussin, demande un diplôme d'ingénieur ou un bac plus cinq en microbiologie, biotechnologies ou bio-industries et une expérience significative en microbiologie industrielle.",
+      "Procédés : l'offre de Kali Group, à Marcq-en-Barœul, demande une formation d'ingénieur ou équivalente (génie des procédés, biotechnologies, génie chimique) et impérativement une expérience en fermentation industrielle."
     ],
     "salary": {
       "items": [
         {
-          "text": "CIDJ : environ 2 000 € brut par mois en début de carrière, de 2 500 à 3 000 € brut par mois avec de l'expérience (fiche métier publiée en novembre 2026, sans année de données précisée).",
+          "text": "CIDJ : environ 2 000 € brut par mois en début de carrière, de 2 500 à 3 000 € brut par mois avec de l'expérience (fiche métier publiée en novembre, sans année de données précisée).",
           "source": 0
         }
       ],
-      "note": "Je n'ai pas trouvé d'autre source publique fiable, et les offres lues n'affichent pas de salaire. La fourchette du CIDJ est indicative et le CIDJ n'indique pas l'année de ses données."
+      "note": "Je n'ai pas trouvé de source publique fiable sur le salaire d'un ingénieur fermentation, ni d'autre source que le CIDJ pour l'œnologue. La fourchette du CIDJ vaut pour l'œnologue, elle est indicative et sans année de données. Les salaires affichés par les offres lues figurent dans la fiche de poste type."
     },
     "employers": [
-      "Grandes maisons de champagne, comme Krug, Ruinart et Moët et Chandon (groupe LVMH), qui recrutent des œnologues et des responsables de méthodes.",
-      "Domaines viticoles, coopératives et négociants, cités par le CIDJ comme employeurs d'œnologues.",
-      "Laboratoires d'œnologie et d'analyses, cités par le CIDJ."
+      "Domaines viticoles, comme le domaine du Languedoc adossé à une activité de négoce (offre de PMEJob).",
+      "Coopératives et négociants, cités par le CIDJ comme employeurs d'œnologues.",
+      "Laboratoires d'œnologie et d'analyses, cités par le CIDJ.",
+      "Industriels laitiers, comme Eurial, branche lait du groupe coopératif Agrial.",
+      "Cabinets qui recrutent pour des sites industriels, comme Kali Group (poste d'ingénieur process en fermentation)."
     ],
     "edge": [
-      "Le DNO, lorsque votre doctorat est en microbiologie, biochimie ou biotechnologie : c'est lui qui ouvre le poste, la thèse apporte la profondeur scientifique.",
-      "Une expérience de vendanges ou de cave, qui montre que vous connaissez le rythme du métier.",
-      "La capacité à communiquer sur un vin : l'offre de Ruinart l'inscrit au cœur du poste."
+      "Pour le vin, le DNO ajouté à un doctorat en microbiologie, biochimie ou biotechnologie : le DNO ouvre le poste, la thèse apporte la profondeur scientifique.",
+      "Une thèse avec culture de micro-organismes et fermentation, pour les postes de R&D ferments.",
+      "La connaissance du milieu laitier, des ferments ou des cultures fongiques (atout cité par Eurial).",
+      "Une expérience concrète au chai ou sur un site de production : les offres lues cherchent des profils proches du terrain."
     ],
     "pitfalls": [
-      "Croire que le doctorat remplace le DNO : les offres de Krug et de Ruinart exigent ce diplôme.",
-      "Ignorer le temps nécessaire : deux ans après une licence scientifique selon le CIDJ, avant l'expérience de trois ans demandée par certains postes.",
-      "Sous-estimer la place de la communication et de l'accueil dans les postes des grandes maisons."
+      "Croire que le doctorat remplace le DNO : l'offre de Sup Intérim exige ce diplôme.",
+      "Compter sur la seule paillasse : l'offre de Kali Group exige une expérience en fermentation industrielle et celle d'Eurial en microbiologie industrielle.",
+      "Imaginer un poste de laboratoire en cave : les offres viticoles lues demandent aussi du travail au chai, de l'encadrement et du suivi administratif."
     ],
     "notForYou": [
-      "Vous ne voulez pas repasser par un cursus de deux ans pour un diplôme national.",
-      "La saisonnalité (vendanges) et la dimension de représentation de la maison ne vous conviennent pas."
+      "Pour la voie du vin : vous ne voulez pas repasser par un cursus de deux ans, ni travailler au rythme des vendanges.",
+      "Pour les procédés : vous ne voulez pas intervenir sur le terrain, au plus près de la production et de la maintenance."
     ],
-    "thisWeek": "Lisez la fiche métier du CIDJ sur l'œnologue et l'offre de Ruinart. Le CIDJ cite pour le préparer les centres universitaires de Bordeaux, Dijon, Toulouse, Reims et Montpellier, ainsi que Supagro Montpellier et l'École nationale supérieure d'agronomie de Toulouse : vérifiez leurs conditions d'admission pour un titulaire d'un doctorat.",
+    "thisWeek": "Choisissez votre branche. Pour le vin, lisez la fiche du CIDJ et vérifiez les conditions d'admission au DNO pour un titulaire d'un doctorat, à Bordeaux, Dijon, Toulouse, Reims ou Montpellier. Pour les ferments, lisez les offres d'Eurial et de Kali Group et notez ce que votre thèse prouve en culture de micro-organismes et en changement d'échelle.",
     "jobAd": {
-      "title": "Œnologue (maison de champagne)",
-      "employer": "Maison de champagne",
-      "context": "Une maison de champagne du groupe LVMH recrute un œnologue au sein de son équipe de vinification ou de recherche et développement. Les offres lues vont d'un CDD de douze mois à des CDI de chef de projet et de responsable des méthodes.",
+      "title": "Œnologue ou ingénieur(e) fermentation",
+      "employer": "Domaine viticole ou industriel utilisant la fermentation",
+      "context": "Selon le poste, la personne recrutée conduit un chai et la qualité des vins, ou développe et fiabilise des procédés de fermentation dans un cadre industriel.",
       "missions": [
-        "Suivre les vins et les fermentations avec les analyses de laboratoire et la dégustation.",
-        "Participer aux décisions de vinification et d'assemblage de la maison.",
-        "Mettre en œuvre le système qualité et les normes applicables.",
-        "Piloter des projets de recherche et développement avec des partenaires extérieurs.",
-        "Communiquer sur les vins auprès de visiteurs, de clients et de journalistes."
+        "Vin : superviser les vinifications, les assemblages, l'élevage et la mise en bouteille.",
+        "Vin : garantir la qualité par la dégustation et tenir la traçabilité et les déclarations.",
+        "Vin : définir les protocoles et encadrer l'équipe de cave.",
+        "R&D : piloter des projets de développement et d'optimisation de procédés microbiologiques, jusqu'au déploiement industriel.",
+        "R&D : apporter une expertise en microbiologie et assurer la veille.",
+        "Procédés : suivre la performance des fermentations, analyser les dérives et dépanner sur le terrain.",
+        "Procédés : définir et suivre les actions correctives avec la production et la maintenance."
       ],
       "profile": [
-        "Diplôme national d'œnologue (Krug et Ruinart) ; formation d'œnologue, d'ingénieur œnologue ou d'ingénieur généraliste agroalimentaire (Moët et Chandon).",
-        "Ingénieur agronome et DNO pour le poste de recherche et développement (Ruinart).",
-        "Au moins trois ans d'expérience pour le poste de vinification (Krug) ; trois à quatre ans pour le poste de chef de projet (Ruinart) ; au moins cinq ans pour le poste de méthodes (Moët et Chandon).",
-        "Aisance à la communication, en français et en anglais.",
-        "Rigueur, sens de la qualité, esprit d'équipe."
+        "DNO obligatoire pour le poste d'œnologue ; ingénieur agronome / DNO ou équivalent pour le poste de maître de chai.",
+        "Diplôme d'ingénieur ou équivalent en microbiologie, biotechnologies, bio-industries ou génie des procédés pour les postes de fermentation.",
+        "Expérience demandée : au moins deux ans (œnologue), au moins cinq ans (maître de chai), expérience industrielle pour les deux postes de fermentation.",
+        "Anglais professionnel indispensable pour le poste de R&D ferments.",
+        "Autonomie, rigueur et proximité du terrain."
       ],
       "conditions": [
-        "CDD de douze mois pour le poste de vinification de Krug ; CDI pour les deux autres postes, en Champagne.",
-        "Aucun salaire affiché ; dates de publication non affichées."
+        "CDI dans les quatre offres lues ; salaire de 50 à 55 k€ brut annuel pour le maître de chai (offre Maître de chai / Œnologue F/H, Apec, consultée en décembre 2026).",
+        "Salaire de 37 à 40 k€ brut annuel pour le poste de R&D ferments (offre Ingénieur(e) R&D Biotechnologies et ferments F/H, Apec, consultée en décembre 2026).",
+        "Salaire à partir de 35 k€ brut annuel pour le poste d'ingénieur process (offre Ingénieur Process Fermentation F/H, Apec, consultée en décembre 2026).",
+        "L'offre d'œnologue de Sup Intérim n'affiche pas de salaire."
       ]
     }
   },
   "en": {
-    "summary": "The oenologist follows wine from vine to bottle: harvest, fermentations, blending, stability, analyses and compliance. According to the CIDJ, the national oenologist diploma (master's level) is required: a PhD in microbiology or biotechnology does not replace it. The ads read are from large champagne houses, with a laboratory post, a communication and R&D post and a methods post.",
+    "summary": "This career has two branches: the oenologist follows wine from vine to bottle, the fermentation engineer develops or secures processes that use ferments, in the dairy industry for instance. According to the CIDJ, becoming an oenologist requires the national oenologist diploma (master's level), which a PhD does not replace; the fermentation ads read ask for an engineering or equivalent degree. The four ads read were published in November and December; none mentions a PhD.",
     "week": [
-      "Follow fermentations and maturation of wines: laboratory analyses, tastings, adjustments.",
-      "Take part in blending and winemaking decisions of the house.",
-      "Implement the quality system and the standards that apply to the production site.",
-      "Lead research and development projects with outside partners and report their results.",
-      "Present the house and its wines to visitors, customers and journalists."
+      "Wine: organise and follow winemaking, blending and ageing, and taste at each stage.",
+      "Wine: keep cellar traceability (registers, declarations) and manage the team.",
+      "Ferments: run experimental studies and develop microbiological processes, from laboratory to industrial scale.",
+      "Processes: follow fermentation performance in production, analyse drifts and define corrective actions.",
+      "Work with production, quality, maintenance or grape suppliers, depending on the post."
     ],
     "skills": [
       {
-        "text": "Microbiology of fermentations: yeasts, lactic bacteria, contaminations",
+        "text": "Fermentation microbiology and microorganism culture",
         "phd": true
       },
       {
-        "text": "Running research and development projects with external partners",
+        "text": "Running experimental studies and analysing results",
         "phd": true
       },
       {
-        "text": "Writing syntheses and presenting results",
+        "text": "Scientific watch and explaining science to non-specialist teams",
         "phd": true
       },
       {
-        "text": "Oenology: winemaking, blending, stabilisation, wine analyses",
+        "text": "Professional English",
+        "phd": true
+      },
+      {
+        "text": "Oenology: winemaking, ageing, blending, bottling and tasting",
         "phd": false
       },
       {
-        "text": "Technical tasting and describing wines",
+        "text": "Industrial fermentation processes and on-site troubleshooting",
         "phd": false
       },
       {
-        "text": "Quality systems and industry standards (for example ISO)",
-        "phd": false
-      },
-      {
-        "text": "Communication with customers and journalists, in French and English",
+        "text": "Managing a cellar team",
         "phd": false
       }
     ],
     "routes": [
-      "The national oenologist diploma (DNO) is the diploma required according to the CIDJ: it is prepared in two years after a scientific bachelor's degree, a master's level. The Krug and Ruinart ads ask for it; the Moët et Chandon one cites a training as oenologist, oenology engineer or general food engineer.",
-      "A laboratory and winemaking post: the Krug ad was a twelve-month fixed-term contract for an oenologist with the DNO and at least three years of experience.",
-      "A research and development or methods post: the Ruinart ad asked for an agronomy engineer with the DNO and three to four years of experience; the Moët et Chandon ad, for a methods manager, at least five years of experience."
+      "Oenologist: the national oenologist diploma (DNO) is the diploma required according to the CIDJ; it is prepared in two years after a scientific bachelor's degree. The Sup Intérim ad, in Alsace, says it is mandatory and asks for at least two years of experience.",
+      "Cellar master: the PMEJob ad, in Languedoc, asks for an agronomy engineer / DNO profile or equivalent and at least five years in a similar post.",
+      "Ferments R&D: the Eurial ad, in Pélussin, asks for an engineering degree or a master's level degree in microbiology, biotechnology or bio-industries and significant experience in industrial microbiology.",
+      "Processes: the Kali Group ad, in Marcq-en-Barœul, asks for an engineering or equivalent degree (process engineering, biotechnology, chemical engineering) and requires experience in industrial fermentation."
     ],
     "salary": {
       "items": [
         {
-          "text": "CIDJ: about €2,000 gross per month at the start of a career, €2,500 to €3,000 gross per month with experience (job profile published in November 2026, no data year stated).",
+          "text": "CIDJ: about €2,000 gross per month at the start of a career, €2,500 to €3,000 gross per month with experience (job profile published in November, no data year stated).",
           "source": 0
         }
       ],
-      "note": "I have not found another reliable public source, and the ads read show no salary. The CIDJ range is indicative and the CIDJ does not state the year of its data."
+      "note": "I have not found a reliable public source on the pay of a fermentation engineer, nor any source other than the CIDJ for the oenologist. The CIDJ range is for the oenologist, it is indicative and states no data year. The salaries shown by the ads read are in the typical job ad."
     },
     "employers": [
-      "Large champagne houses, such as Krug, Ruinart and Moët et Chandon (LVMH group), which recruit oenologists and methods managers.",
-      "Wine estates, cooperatives and négociants, cited by the CIDJ as employers of oenologists.",
-      "Oenology and analysis laboratories, cited by the CIDJ."
+      "Wine estates, such as the Languedoc estate with a wine trading business (PMEJob ad).",
+      "Cooperatives and négociants, cited by the CIDJ as employers of oenologists.",
+      "Oenology and analysis laboratories, cited by the CIDJ.",
+      "Dairy manufacturers, such as Eurial, the dairy branch of the Agrial cooperative group.",
+      "Firms recruiting for industrial sites, such as Kali Group (fermentation process engineer post)."
     ],
     "edge": [
-      "The DNO, when your PhD is in microbiology, biochemistry or biotechnology: it opens the post, the thesis brings the scientific depth.",
-      "Harvest or cellar experience, showing that you know the rhythm of the trade.",
-      "The ability to talk about a wine: the Ruinart ad puts it at the heart of the post."
+      "For wine, the DNO on top of a PhD in microbiology, biochemistry or biotechnology: the DNO opens the post, the thesis brings scientific depth.",
+      "A thesis with microorganism culture and fermentation, for ferments R&D posts.",
+      "Knowledge of the dairy sector, ferments or fungal cultures (a plus cited by Eurial).",
+      "Hands-on experience in a cellar or on a production site: the ads read look for people close to the field."
     ],
     "pitfalls": [
-      "Believing the PhD replaces the DNO: the Krug and Ruinart ads require this diploma.",
-      "Ignoring the time needed: two years after a scientific bachelor's degree according to the CIDJ, before the three years of experience some posts ask for.",
-      "Underestimating the place of communication and hosting in the posts of the large houses."
+      "Believing the PhD replaces the DNO: the Sup Intérim ad requires that diploma.",
+      "Relying on bench work alone: the Kali Group ad requires experience in industrial fermentation and the Eurial one in industrial microbiology.",
+      "Imagining a laboratory post in a winery: the wine ads read also ask for cellar work, team management and paperwork."
     ],
     "notForYou": [
-      "You do not want to go back to a two-year course for a national diploma.",
-      "Seasonality (harvest) and the house's representation side do not suit you."
+      "For the wine route: you do not want to go back to a two-year course, or to work to the rhythm of the harvest.",
+      "For processes: you do not want to work on site, close to production and maintenance."
     ],
-    "thisWeek": "Read the CIDJ oenologist job profile and the Ruinart ad. The CIDJ names the university centres of Bordeaux, Dijon, Toulouse, Reims and Montpellier, plus Supagro Montpellier and the École nationale supérieure d'agronomie de Toulouse as places to prepare it: check their admission conditions for a PhD holder.",
+    "thisWeek": "Choose your branch. For wine, read the CIDJ profile and check the DNO admission conditions for a PhD holder, in Bordeaux, Dijon, Toulouse, Reims or Montpellier. For ferments, read the Eurial and Kali Group ads and note what your thesis proves in microorganism culture and scale-up.",
     "jobAd": {
-      "title": "Oenologist (champagne house)",
-      "employer": "Champagne house",
-      "context": "A champagne house of the LVMH group recruits an oenologist in its winemaking or research and development team. The ads read range from a twelve-month fixed-term contract to permanent posts as project manager and methods manager.",
+      "title": "Oenologist or fermentation engineer",
+      "employer": "Wine estate or manufacturer using fermentation",
+      "context": "Depending on the post, the recruit runs a cellar and wine quality, or develops and secures fermentation processes in an industrial setting.",
       "missions": [
-        "Follow wines and fermentations with laboratory analyses and tasting.",
-        "Take part in the house's winemaking and blending decisions.",
-        "Implement the quality system and the applicable standards.",
-        "Lead research and development projects with outside partners.",
-        "Communicate on the wines to visitors, customers and journalists."
+        "Wine: supervise winemaking, blending, ageing and bottling.",
+        "Wine: guarantee quality through tasting and keep traceability and declarations.",
+        "Wine: define protocols and manage the cellar team.",
+        "R&D: lead projects to develop and optimise microbiological processes, through to industrial deployment.",
+        "R&D: bring microbiology expertise and keep a scientific watch.",
+        "Processes: follow fermentation performance, analyse drifts and troubleshoot on site.",
+        "Processes: define and follow corrective actions with production and maintenance."
       ],
       "profile": [
-        "National oenologist diploma (Krug and Ruinart); training as oenologist, oenology engineer or general food engineer (Moët et Chandon).",
-        "An agronomy engineer and the DNO for the research and development post (Ruinart).",
-        "At least three years of experience for the winemaking post (Krug); three to four years for the project manager post (Ruinart); at least five years for the methods post (Moët et Chandon).",
-        "Ease with communication, in French and English.",
-        "Rigour, sense of quality, team spirit."
+        "DNO mandatory for the oenologist post; agronomy engineer / DNO or equivalent for the cellar master post.",
+        "Engineering or equivalent degree in microbiology, biotechnology, bio-industries or process engineering for the fermentation posts.",
+        "Experience asked: at least two years (oenologist), at least five years (cellar master), industrial experience for both fermentation posts.",
+        "Professional English essential for the ferments R&D post.",
+        "Autonomy, rigour and closeness to the field."
       ],
       "conditions": [
-        "Twelve-month fixed-term contract for the Krug winemaking post; permanent contracts for the other two posts, in Champagne.",
-        "No salary shown; publication dates not shown."
+        "Permanent contract in the four ads read; salary of €50k to €55k gross per year for the cellar master (Maître de chai / Œnologue F/H ad, Apec, consulted December 2026).",
+        "Salary of €37k to €40k gross per year for the ferments R&D post (Ingénieur(e) R&D Biotechnologies et ferments F/H ad, Apec, consulted December 2026).",
+        "Salary from €35k gross per year for the process engineer post (Ingénieur Process Fermentation F/H ad, Apec, consulted December 2026).",
+        "The Sup Intérim oenologist ad shows no salary."
       ]
     }
   }
