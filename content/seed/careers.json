@@ -961,34 +961,6 @@
     "published": true
   },
   {
-    "id": "pharmaceutical-studies-manager",
-    "sector": "clinical",
-    "categories": [
-      "synthesis",
-      "writing",
-      "design"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "medicine",
-      "chemistry",
-      "life_sci"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Pharmaceutical Studies Manager",
-      "fr": "Chargé(e) d'études pharmaceutiques"
-    },
-    "description": {
-      "en": "Run clinical studies from protocol design to report: sites and service providers, regulation, budget and follow-up. You work in a healthcare institution, a health company or a consultancy serving the health industry.",
-      "fr": "Pilotez des études cliniques, de la conception du protocole au rapport : choix des centres et des prestataires, réglementation, budget et suivi. Vous travaillez dans un établissement de santé, un laboratoire ou un cabinet de conseil pour l'industrie de santé."
-    },
-    "published": true
-  },
-  {
     "id": "patient-engagement-manager",
     "sector": "clinical",
     "categories": [
@@ -5509,6 +5481,34 @@
       "fr": "Analysez la culture, les usages et les tendances de société pour orienter une marque : veille, études, insights, recommandations. Vous travaillez dans une agence média, une agence événementielle ou une agence spécialisée dans les réseaux sociaux."
     },
     "published": true
+  },
+  {
+    "id": "pharmaceutical-studies-manager",
+    "sector": "clinical",
+    "categories": [
+      "synthesis",
+      "writing",
+      "design"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "medicine",
+      "chemistry",
+      "life_sci"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Pharmaceutical Studies Manager",
+      "fr": "Chargé(e) d'études pharmaceutiques"
+    },
+    "description": {
+      "en": "Run clinical studies from protocol design to report: sites and service providers, regulation, budget and follow-up. You work in a healthcare institution, a health company or a consultancy serving the health industry.",
+      "fr": "Pilotez des études cliniques, de la conception du protocole au rapport : choix des centres et des prestataires, réglementation, budget et suivi. Vous travaillez dans un établissement de santé, un laboratoire ou un cabinet de conseil pour l'industrie de santé."
+    },
+    "published": false
   },
   {
     "id": "social-impact-evaluation-officer",
