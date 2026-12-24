@@ -168,8 +168,8 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .dots i.on{width:22px;background:var(--route)}
 
 /* loading */
-.loading{display:flex;flex-direction:column;align-items:center;text-align:center;padding:72px 0 40px}
-.pl{display:block;width:min(420px,84vw);height:auto;overflow:visible;margin:0 auto 22px}
+.loading{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 0 40px}
+.pl{display:block;width:min(320px,70vw);height:auto;overflow:visible;margin:0 auto 14px}
 .pl .pl-beam{transform-box:view-box;transform-origin:162px 596px;animation:plBeam 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
 .pl .pl-spark{transform-box:view-box;transform-origin:162px 596px;animation:plSpark 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
 .pl .pl-flash{transform-box:fill-box;transform-origin:center;animation:plFlash 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
@@ -192,6 +192,11 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .spinner{width:52px;height:52px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--route);animation:spin .9s linear infinite;margin-bottom:26px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .load-title{font-family:var(--serif);font-size:26px;font-weight:560;letter-spacing:-.4px}
+.ld{list-style:none;margin:22px 0 0;padding:0;width:min(460px,100%);text-align:left}
+.ld li{display:flex;gap:16px;justify-content:space-between;padding:11px 2px;border-top:1px solid var(--line);font-size:15.5px;font-weight:600;color:var(--ink);text-align:right;animation:ldIn .35s ease-out both;animation-delay:calc(.25s + var(--i,0)*.5s)}
+.ld li span{font-weight:400;color:var(--ink2);text-align:left;flex:none;max-width:48%}
+@keyframes ldIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ld li{animation:none}}
 .load-msg{font-size:15px;color:var(--ink2);margin-top:10px;min-height:24px}
 
 /* results */
@@ -591,6 +596,7 @@ fr:{
   freePh:"Par exemple : j'étudie la réponse des microbes du sol à la sécheresse, par des prélèvements sur le terrain et du séquençage.",
   aiNotice:"Ce texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse ou, en secours, à Groq puis à Cloudflare. Google peut utiliser ce texte pour améliorer ses produits. N'écrivez ni nom, ni résultat non publié, ni information confidentielle.",
   skip:'Passer',build:'Construire ma carte des carrières',
+  ld:{all:'Catalogue',careers:n=>`${n} métiers à comparer`,field:'Domaine',edu:'Niveau',know:'Compétences',ticked:n=>n===1?'1 cochée':`${n} cochées`,exp:'Expérience hors recherche',goals:'Directions',kept:n=>`${n} métiers retenus, dont 3 à regarder d'abord`},
   loadTitle:'Construction de votre carte des carrières…',
   opening:'Ouverture de votre résultat…',missing:"Ce résultat n'existe plus",missingSub:'Il a peut-être été supprimé. Vous pouvez refaire le diagnostic.',
   loadError:'Impossible de charger ce résultat',loadErrorSub:'Vérifiez votre connexion et rechargez la page, ou commencez un nouveau diagnostic.',
@@ -693,6 +699,7 @@ en:{
   freePh:'For example: I study how soil microbes respond to drought, using field sampling and sequencing.',
   aiNotice:'This text is saved with your result and may be sent to Google (Gemini) to write your analysis or, as a backup, to Groq and then Cloudflare. Google may use this text to improve its products. Leave out names, unpublished results and confidential details.',
   skip:'Skip',build:'Build my career map',
+  ld:{all:'Catalogue',careers:n=>`${n} careers to compare`,field:'Field',edu:'Level',know:'Skills',ticked:n=>`${n} ticked`,exp:'Experience outside research',goals:'Directions',kept:n=>`${n} careers kept, 3 to look at first`},
   loadTitle:'Building your career map…',
   opening:'Opening your result…',missing:'This result no longer exists',missingSub:'It may have been deleted. You can take the assessment again.',
   loadError:'Could not load this result',loadErrorSub:'Please check your connection and reload the page, or start a new assessment.',
@@ -1040,16 +1047,38 @@ function loadVisual(){return LOAD_PRISM;}
 function loadingHTML(){return`<div class="loading" role="status">
   ${loadVisual()}
   <h1 class="load-title" id="qh" tabindex="-1">${tt('loadTitle')}</h1>
+  <ul class="ld">${loadFacts().map(([k,v],i)=>`<li style="--i:${i}"><span>${k}</span> ${esc(v)}</li>`).join('')}</ul>
 </div>`;}
+// What the ranking compares, in the person's own answers: only what they gave, nothing invented.
+function loadFacts(){
+  const L=UI[LANG].ld,names=(set,ids,fb)=>[...ids].map(id=>optLabel(set,id,fb)).join(', '),n=content?.careers?.length;
+  return[
+    n?[L.all,L.careers(n)]:null,
+    state.field?[L.field,optLabel('field',state.field)]:null,
+    state.edu?[L.edu,optLabel('edu',state.edu,EDU)]:null,
+    state.know.size?[L.know,L.ticked(state.know.size)]:null,
+    state.exp?[L.exp,optLabel('exp',state.exp)]:null,
+    state.goals.size?[L.goals,names('goals',state.goals)]:null,
+  ].filter(Boolean);
+}
+// Time to read those lines before the result replaces them; a failed save is shown at once.
+const LOAD_READ_MS=4000,LOAD_KEPT_MS=1000;
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+async function readLoading(since){
+  await pause(Math.max(0,LOAD_READ_MS-(Date.now()-since)));
+  const el=document.querySelector('.loading .load-title'),n=state.result?.careers?.length;
+  if(el&&n>3){el.textContent=UI[LANG].ld.kept(n);await pause(LOAD_KEPT_MS);}
+}
 
 let loadingRun=false;
-// Saves the answers (POST /api/submissions) while the animation runs; the animation lasts until the response.
+// Saves the answers (POST /api/submissions) while the animation runs; the animation lasts until the response, and long enough to read what is compared.
 async function startLoading(){
-  if(loadingRun)return;loadingRun=true;
+  if(loadingRun)return;loadingRun=true;const since=Date.now();
   const[saved]=await Promise.all([submitResult(),loadContent()]);
   if(saved){
     state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;takeResult(saved);rememberResult();
     const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_short':min<=10?'done_medium':'done_long');
+    await readLoading(since);
   }else{state.result=null;state.saveError=true;}
   loadingRun=false;state.loading=false;render();
 }

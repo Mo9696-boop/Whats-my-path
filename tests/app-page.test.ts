@@ -331,8 +331,22 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect([...at].sort((a, b) => a - b)).toEqual(at);
   });
 
-  it('never makes the reader wait on purpose', () => {
-    for (const f of ['startLoading', 'loadingHTML']) expect(fnSource(page, f)).not.toMatch(/setTimeout|setInterval/);
+  it('leaves five seconds at most to read what is compared, and none after a failed save', () => {
+    const ms = [...page.matchAll(/LOAD_(?:READ|KEPT)_MS=(\d+)/g)].map((m) => Number(m[1]));
+    expect(ms).toHaveLength(2);
+    expect(ms[0] + ms[1]).toBeLessThanOrEqual(5000);
+    const src = fnSource(page, 'startLoading');
+    expect(src.indexOf('readLoading(since)')).toBeGreaterThan(src.indexOf('if(saved)'));
+    expect(src.indexOf('readLoading(since)')).toBeLessThan(src.indexOf('}else{'));
+  });
+
+  it('lists only the answers given while loading', () => {
+    const run = (state: object) => vm.runInNewContext(`(${fnSource(page, 'loadFacts')})()`, { LANG: 'fr', UI: ui, EDU: [], state, content: { careers: Array(208).fill({}) }, optLabel: (_: string, id: string) => id });
+    expect(run({ field: 'law', edu: 'mg', know: new Set(), exp: null, goals: new Set(['rd']) }).map((x: string[]) => x[1])).toEqual(['208 métiers à comparer', 'law', 'mg', 'rd']);
+    expect(run({ field: 'law', edu: 'mg', know: new Set(['a', 'b']), exp: 'none', goals: new Set(['rd']) })).toHaveLength(6);
+  });
+
+  it('has no trace of the former plan generator', () => {
     expect(page).not.toContain('generateRoadmap');
   });
 
