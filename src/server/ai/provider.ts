@@ -1,7 +1,8 @@
 import type { AnalysisSections, Lang, ResultSnapshot } from '../../engine/types';
 import type { Env } from '../env';
 import { makeGeminiProvider } from './gemini';
-import { makeFakeProvider } from './fake';
+import { makeFakeProvider, makeFakeRunner } from './fake';
+import { chainRunners, type TaskRunner } from './task';
 import { makeGroqProvider, makeMistralProvider } from './mistral';
 import { makeWorkersAiProvider, type AiBinding } from './workers-ai';
 
@@ -83,4 +84,25 @@ export function makeAiProvider(env: Env, binding?: AiBinding): AiProvider | null
   }
   if (primary && backup) return makeChainProvider(primary, backup);
   return primary ?? backup;
+}
+
+const TOOLS_GROQ_TIMEOUT_MS = 30_000;
+const TOOLS_WORKERS_TIMEOUT_MS = 40_000;
+/** The model Groq serves too. The llama used as last resort for the analysis returns empty lists on these tasks. */
+const TOOLS_WORKERS_MODEL = '@cf/openai/gpt-oss-120b';
+
+/**
+ * The AI behind the application tools (job ad, CV line, interview): Groq, then Workers AI. Never Google, which may
+ * reuse what it receives: people paste CV lines here. Reads the same settings as the backup steps of the analysis.
+ */
+export function makeToolsRunner(env: Env, binding?: AiBinding): TaskRunner | null {
+  if (env.AI_ENABLED !== 'true') return null;
+  if (env.AI_PROVIDER === 'fake') return env.DEV === 'true' ? makeFakeRunner() : null;
+  const groq =
+    env.AI_FALLBACK_PROVIDER === 'groq' && env.AI_FALLBACK_API_KEY && env.AI_FALLBACK_MODEL
+      ? makeGroqProvider(env.AI_FALLBACK_API_KEY, env.AI_FALLBACK_MODEL, TOOLS_GROQ_TIMEOUT_MS)
+      : null;
+  const workers = binding ? makeWorkersAiProvider(binding, TOOLS_WORKERS_MODEL, TOOLS_WORKERS_TIMEOUT_MS) : null;
+  if (groq && workers) return chainRunners(groq, workers, (e) => console.error('[ai.tools] groq failed, using workers-ai:', safeReason(e)));
+  return groq ?? workers;
 }

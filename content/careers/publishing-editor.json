@@ -1,0 +1,284 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "publishing-editor",
+  "slug": "editeur-charge-d-edition",
+  "updated": "2026-12-23",
+  "titles": [
+    "Éditeur",
+    "Éditrice",
+    "Éditeur scolaire",
+    "Éditeur audio",
+    "Assistant d’édition"
+  ],
+  "search": "éditeur maison d’édition",
+  "research": false,
+  "related": [
+    "instructional-designer",
+    "medical-writer",
+    "competitive-intelligence-analyst"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Offre Editeur, Hachette Livre International, site carrières Hachette (publiée en septembre 2026)",
+      "year": 2026,
+      "url": "https://carrieres.hachette.com/jobs/8365499-hachette-livre-editeur-cdi-h-f"
+    },
+    {
+      "name": "Offre Editeur/Editrice, Hachette Éducation, site carrières Hachette (publiée en septembre 2026)",
+      "year": 2026,
+      "url": "https://carrieres.hachette.com/jobs/8309044-hachette-livre-editeur-editrice-cdi-h-f"
+    },
+    {
+      "name": "Offre Editeur Espagnol, Pika, site carrières Hachette (publiée en décembre 2026)",
+      "year": 2026,
+      "url": "https://carrieres.hachette.com/jobs/8824452-pika-editeur-espagnol-cdi-h-f"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Editeur, Hachette Livre, manuels scolaires pour l’Afrique francophone, site carrières Hachette (publiée en septembre 2026)",
+      "url": "https://carrieres.hachette.com/jobs/8365499-hachette-livre-editeur-cdi-h-f",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Editeur/Editrice, Hachette Éducation, primaire, site carrières Hachette (publiée en septembre 2026)",
+      "url": "https://carrieres.hachette.com/jobs/8309044-hachette-livre-editeur-editrice-cdi-h-f",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Editeur, Hazan, livre d’art, site carrières Hachette (publiée en décembre 2026)",
+      "url": "https://carrieres.hachette.com/jobs/8847743-hachette-livre-editeur-cdi-h-f",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Editeur/Editrice Audio, Gallimard Jeunesse, LivrEmploi (publiée en décembre 2026)",
+      "url": "https://www.livremploi.fr/offre/3198/editeureditrice-audio-hf",
+      "consulted": "2026-12-23"
+    }
+  ],
+  "fr": {
+    "summary": "L’éditeur fait d’un projet ou d’un manuscrit un livre : il travaille avec les auteurs, prépare le texte, coordonne illustrateurs, maquettistes et correcteurs, et tient le budget et le planning jusqu’au bon à tirer. Les offres consultées viennent de maisons privées, en scolaire, livre d’art, manga et livre audio.",
+    "week": [
+      "Lire et annoter des manuscrits, puis retravailler le texte avec les auteurs.",
+      "Préparer la copie et suivre les épreuves jusqu’au bon à tirer.",
+      "Briefer et suivre illustrateurs, graphistes, maquettistes, correcteurs et traducteurs.",
+      "Tenir les plannings et les budgets de plusieurs ouvrages menés en parallèle.",
+      "Proposer de nouveaux projets et suivre le marché.",
+      "Préparer les argumentaires et travailler avec la fabrication et le marketing."
+    ],
+    "skills": [
+      {
+        "text": "Lire de façon critique et retravailler un texte long",
+        "phd": true
+      },
+      {
+        "text": "Rechercher, vérifier et structurer un contenu savant",
+        "phd": true
+      },
+      {
+        "text": "Préparer la copie et corriger des épreuves",
+        "phd": false
+      },
+      {
+        "text": "Chaîne graphique et InDesign",
+        "phd": false
+      },
+      {
+        "text": "Mener plusieurs ouvrages avec leurs plannings et budgets",
+        "phd": false
+      },
+      {
+        "text": "Relations avec les auteurs, les ayants droit et les prestataires",
+        "phd": false
+      },
+      {
+        "text": "Photoshop et notions de prépresse",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Les deux offres scolaires consultées demandent environ cinq ans d’expérience dans l’édition scolaire, avec un master en édition ou un parcours comparable (Hachette Éducation cite aussi une grande école de commerce).",
+      "En livre illustré (Hazan, Pika), il faut au moins cinq ans d’expérience ; le poste audio de Gallimard Jeunesse, en CDD, en demande trois au minimum, alternance et stages compris.",
+      "Les offres retenues ne sont donc pas des postes de débutant : construisez d’abord une expérience éditoriale, par des stages, une alternance ou un poste d’assistant d’édition.",
+      "Aucune des offres consultées ne cite le doctorat : une thèse ne remplace pas l’expérience en édition que les annonces exigent."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille « rédaction, édition, traduction » (dont éditeur, journaliste, rédacteur et traducteur) chez les cadres du privé : médiane de 48 k€ brut annuel (fixe et variable) ; 80 % gagnent entre 32 et 73 k€ (Apec, édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Éditeur scolaire pour l’Afrique francophone chez Hachette Livre International (au moins cinq ans d’expérience) : de 45 000 à 50 000 € brut annuel, selon l’offre publiée en septembre 2026.",
+          "source": 1
+        },
+        {
+          "text": "Éditeur chez Hachette Éducation, département primaire (cinq ans d’expérience) : de 35 000 à 43 000 € brut annuel, selon l’offre publiée en septembre 2026.",
+          "source": 2
+        }
+      ],
+      "note": "Les chiffres de l’Apec portent sur des cadres déjà en poste, tous âges confondus, et non sur des salaires d’embauche. Les montants des annonces concernent des éditeurs expérimentés."
+    },
+    "employers": [
+      "Grands groupes d’édition et leurs maisons, comme Hachette Livre (offres consultées).",
+      "Éditeurs scolaires, comme Hachette Éducation, ou Hachette Livre International pour des manuels destinés à l’Afrique francophone.",
+      "Maisons de livres illustrés, comme Hazan pour le livre d’art et Pika pour le manga.",
+      "Éditeurs jeunesse et de livres audio, comme Gallimard Jeunesse."
+    ],
+    "edge": [
+      "Un master en édition ou une vraie expérience éditoriale, stages et alternance compris.",
+      "InDesign pratiqué sur un ouvrage réel.",
+      "Une spécialité qui correspond à un catalogue : histoire de l’art, langues ou disciplines scolaires."
+    ],
+    "pitfalls": [
+      "Prendre le métier pour de la lecture : le budget, le planning et les prestataires y tiennent une grande place.",
+      "Envoyer la même candidature à un éditeur scolaire et à un éditeur de livres d’art : les catalogues et les attentes diffèrent.",
+      "Présenter la thèse comme une expérience éditoriale sans montrer un livre ou un support mené jusqu’à la publication."
+    ],
+    "notForYou": [
+      "Vous voulez surtout écrire vos propres textes.",
+      "Les dates de parution et les échanges serrés avec de nombreux intervenants vous pèsent."
+    ],
+    "thisWeek": "Choisissez un livre paru dans la maison visée et rédigez en une page un projet voisin : public, sommaire, calendrier jusqu’au bon à tirer, intervenants nécessaires et argumentaire pour les libraires.",
+    "jobAd": {
+      "title": "Éditeur",
+      "employer": "Maison d’édition privée, grand public ou scolaire",
+      "context": "Au sein d’une équipe éditoriale, vous menez plusieurs ouvrages, du projet à la publication.",
+      "missions": [
+        "Proposer et développer des projets éditoriaux avec la direction.",
+        "Suivre les auteurs et mettre au point les manuscrits.",
+        "Préparer la copie et contrôler les épreuves jusqu’au bon à tirer.",
+        "Coordonner illustrateurs, maquettistes, correcteurs et traducteurs.",
+        "Tenir les plannings et les budgets.",
+        "Préparer les argumentaires et collaborer à la promotion."
+      ],
+      "profile": [
+        "Master en édition ou formation supérieure comparable.",
+        "De trois à cinq ans au moins d’expérience éditoriale, selon la maison.",
+        "Maîtrise d’InDesign et bonne connaissance de la chaîne du livre.",
+        "Orthographe irréprochable et aisance rédactionnelle.",
+        "Organisation et bon relationnel avec les auteurs et les prestataires."
+      ],
+      "conditions": [
+        "CDI le plus souvent ; CDD possible, comme en livre audio.",
+        "Salaire affiché : 35 000 à 43 000 € brut annuel (offre Editeur/Editrice, Hachette Éducation, consultée en décembre 2026).",
+        "Salaire affiché : 45 000 à 50 000 € brut annuel (offre Editeur, Hachette Livre, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The editor turns a project or a manuscript into a book: working with authors, preparing the text, coordinating illustrators, layout artists and proofreaders, and keeping budget and schedule until the pass for press. The ads consulted come from private publishers, in school books, art books, manga and audiobooks.",
+    "week": [
+      "Read and annotate manuscripts, then rework the text with authors.",
+      "Copy-edit and follow proofs until the pass for press.",
+      "Brief and follow illustrators, designers, layout artists, proofreaders and translators.",
+      "Keep the schedules and budgets of several books run in parallel.",
+      "Propose new projects and watch the market.",
+      "Prepare sales notes and work with production and marketing."
+    ],
+    "skills": [
+      {
+        "text": "Critical reading and reworking of a long text",
+        "phd": true
+      },
+      {
+        "text": "Researching, checking and structuring scholarly content",
+        "phd": true
+      },
+      {
+        "text": "Copy-editing and proof correction",
+        "phd": false
+      },
+      {
+        "text": "Book production chain and InDesign",
+        "phd": false
+      },
+      {
+        "text": "Running several books with their schedules and budgets",
+        "phd": false
+      },
+      {
+        "text": "Relations with authors, rights holders and suppliers",
+        "phd": false
+      },
+      {
+        "text": "Photoshop and pre-press basics",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Both school publishing ads consulted ask for about five years of experience in school publishing, with a master’s in publishing or a comparable background (Hachette Éducation also names a top business school).",
+      "Illustrated books (Hazan, Pika) require at least five years of experience; the audiobook post at Gallimard Jeunesse, fixed-term, asks for at least three, work-study and internships included.",
+      "The ads kept here are therefore not beginner posts: build editorial experience first, through internships, work-study or an editorial assistant post.",
+      "None of the ads consulted mentions a doctorate: a thesis does not replace the publishing experience the ads require."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "The “writing, publishing, translation” family (including editor, journalist, writer and translator) among private-sector managers: median €48k gross per year (fixed and variable); 80% earn between €32k and €73k (Apec, 2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "School book editor for French-speaking Africa at Hachette Livre International (at least five years of experience): €45,000 to €50,000 gross per year, according to the ad published in September 2026.",
+          "source": 1
+        },
+        {
+          "text": "Editor at Hachette Éducation, primary school department (five years of experience): €35,000 to €43,000 gross per year, according to the ad published in September 2026.",
+          "source": 2
+        }
+      ],
+      "note": "The Apec figures cover managers already in post, all ages together, not starting salaries. The amounts from ads are for experienced editors."
+    },
+    "employers": [
+      "Large publishing groups and their imprints, such as Hachette Livre (ads consulted).",
+      "School publishers, such as Hachette Éducation, or Hachette Livre International for textbooks for French-speaking Africa.",
+      "Illustrated book publishers, such as Hazan for art books and Pika for manga.",
+      "Children’s and audiobook publishers, such as Gallimard Jeunesse."
+    ],
+    "edge": [
+      "A master’s in publishing or real editorial experience, internships and work-study included.",
+      "InDesign used on a real book.",
+      "A speciality that matches a list: art history, languages or school subjects."
+    ],
+    "pitfalls": [
+      "Thinking the job is reading: budget, schedule and suppliers take up a large place.",
+      "Sending the same application to a school publisher and an art book publisher: lists and expectations differ.",
+      "Presenting the thesis as editorial experience without showing a book or material taken through to publication."
+    ],
+    "notForYou": [
+      "You mainly want to write your own texts.",
+      "Publication dates and tight exchanges with many contributors weigh on you."
+    ],
+    "thisWeek": "Choose a book from the publisher you target and write a one-page related project: readership, contents, schedule to pass for press, contributors needed and a pitch for booksellers.",
+    "jobAd": {
+      "title": "Publishing editor",
+      "employer": "Private publishing house, trade or school",
+      "context": "Within an editorial team, you run several books from project to publication.",
+      "missions": [
+        "Propose and develop publishing projects with management.",
+        "Follow authors and finalise manuscripts.",
+        "Copy-edit and check proofs until the pass for press.",
+        "Coordinate illustrators, layout artists, proofreaders and translators.",
+        "Keep schedules and budgets.",
+        "Prepare sales notes and help with promotion."
+      ],
+      "profile": [
+        "Master’s in publishing or comparable higher education.",
+        "At least three to five years of editorial experience, depending on the house.",
+        "Command of InDesign and good knowledge of the book production chain.",
+        "Faultless spelling and ease in writing.",
+        "Organisation and good relations with authors and suppliers."
+      ],
+      "conditions": [
+        "Mostly permanent contracts; fixed-term possible, as in audiobooks.",
+        "Advertised salary: €35,000 to €43,000 gross per year (Editeur/Editrice ad, Hachette Éducation, consulted December 2026).",
+        "Advertised salary: €45,000 to €50,000 gross per year (Editeur ad, Hachette Livre, consulted December 2026)."
+      ]
+    }
+  }
+}

@@ -1,7 +1,6 @@
 import roadmapEn from '../../content/text/en/roadmap.json';
 import roadmapFr from '../../content/text/fr/roadmap.json';
 import profileTypesSeed from '../../content/seed/profile_types.json';
-import { t } from './i18n';
 import { timelineOf } from './timeline';
 import { activeGoals } from './goals';
 import type { Answers, Lang, ProfileType, Roadmap, RoadmapSection, Timeline } from './types';
@@ -25,6 +24,10 @@ type When = {
   profiles?: string[];
   /** true: only for people located in France; false: only for everyone else. */
   fr?: boolean;
+  /** true: only when the result names a career and skills the person lacks. */
+  gaps?: boolean;
+  /** direct: the plan aims at a career to apply for; longer: the career needs a step first, and the plan aims at that step. */
+  target?: 'direct' | 'longer';
   rhythms?: RhythmId[];
   timeline?: Timeline[];
 };
@@ -39,22 +42,15 @@ type Week = {
   hours: Item[][];
   micro_prompts: boolean;
   triggers: Item[];
-  outcome: string;
 };
 type ByKey<T> = Record<string, T>;
 
 interface RhythmText {
   name: string;
   pace: string;
-  intro: string;
   edu_notes: ByKey<string>;
   month_titles: string[];
-  month_intros: string[];
   session_labels: string[];
-  non_negotiables: Item[];
-  pillars: string[][];
-  kpi_dashboard: string[][];
-  kpi_tracker: { header: string[]; row: string[] };
   weeks: Week[];
 }
 
@@ -65,19 +61,8 @@ interface RoadmapText {
   edu_name_default: string;
   target_roles: GoalRule[];
   target_roles_default: string;
-  target_sectors: GoalRule[];
-  target_sectors_default: string;
+  careers_default: string;
   rhythm_why: Record<Timeline, string>;
-  exec_summary: ByKey<string>;
-  exec_summary_default: string;
-  mindset_shifts: ByKey<string[]>;
-  mindset_shifts_default: string[];
-  delusions: ByKey<string[]>;
-  delusions_default: string[];
-  review_questions: ByKey<string[]>;
-  review_questions_default: string[];
-  final_note: ByKey<string>;
-  final_note_default: string;
   linkedin_items: Item[];
   resume_items: Item[];
   tracker_items: Item[];
@@ -85,7 +70,7 @@ interface RoadmapText {
   templates: { cold: string; followup: string; referral: string; thank_you: string };
   sections: { eyebrow: string; title: string }[];
   headings: ByKey<string>;
-  markers: { check: string; warn: string };
+  markers: { check: string };
   focus: { interview: Chain; portfolio: Chain; referral: Chain };
   micro_prompts: { labels: string[]; a: Chain; b: string; c: string };
   template_labels: string[];
@@ -111,7 +96,16 @@ export function rhythmOf(a: Pick<Answers, 'timeline'>): RhythmId {
 const slug = (s: string) =>
   s.replace(/^\d+\s*—\s*/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap {
+/** What the result adds to the plan: career titles, best first, and the skills the first one asks for that the person lacks. */
+export interface RoadmapContext {
+  careers: string[];
+  gaps: string[];
+  /** The first career is a longer-term one: the easier career to go through first. */
+  step?: string;
+}
+const NAMED_CAREERS = 3;
+
+export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: RoadmapContext = { careers: [], gaps: [] }): Roadmap {
   const R = TEXT[lang];
   const rhythm = rhythmOf(a);
   const tl = timelineOf(a);
@@ -120,6 +114,8 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   const goals = activeGoals(a.goals);
 
   const matches = (w: When) => {
+    if (w.gaps && !(ctx.careers.length && ctx.gaps.length)) return false;
+    if (w.target && (!ctx.careers.length || w.target !== (ctx.step ? 'longer' : 'direct'))) return false;
     if (w.fr !== undefined && w.fr !== inFrance) return false;
     if (w.rhythms && !w.rhythms.includes(rhythm)) return false;
     if (w.timeline && !w.timeline.includes(tl)) return false;
@@ -146,13 +142,16 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
       throw new Error(`roadmap: unknown placeholder {${k}}`);
     });
 
-  const type = PROFILE_TYPES.find((p) => p.id === profileId);
-  if (!type) throw new Error(`roadmap: unknown profile ${profileId}`);
-  vars.typeName = t(type.name, lang);
+  if (!PROFILE_TYPES.some((p) => p.id === profileId)) throw new Error(`roadmap: unknown profile ${profileId}`);
   vars.fieldName = fill(R.field_labels[a.field] ?? R.field_name_default);
   vars.eduName = fill(R.edu_names[a.edu] ?? R.edu_name_default);
-  vars.targetRoles = fill(byGoal(R.target_roles, R.target_roles_default));
-  vars.targetSectors = fill(byGoal(R.target_sectors, R.target_sectors_default));
+  const quoted = (s: string) => (lang === 'fr' ? `«\u00a0${s}\u00a0»` : `“${s}”`);
+  const aim = ctx.step ?? ctx.careers[0];
+  vars.targetRoles = aim ? quoted(aim) : fill(byGoal(R.target_roles, R.target_roles_default));
+  vars.careers = [...new Set([...(ctx.step ? [ctx.step] : []), ...ctx.careers])].slice(0, NAMED_CAREERS).map(quoted).join(', ') || fill(R.careers_default);
+  vars.career1 = ctx.careers[0] ?? '';
+  vars.step = ctx.step ?? '';
+  vars.gaps = ctx.gaps.join(', ');
   vars.interviewFocus = fill(choose(R.focus.interview));
   vars.portfolioFocus = fill(choose(R.focus.portfolio));
   vars.referralFocus = fill(choose(R.focus.referral));
@@ -164,7 +163,6 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   const sections: RoadmapSection[] = [];
   const add = (id: string, title: string, paragraphs: string[] = [], items: string[] = []) =>
     sections.push({ id, title: fill(title), paragraphs: paragraphs.map((p) => fill(p)), items: items.map((i) => fill(i)) });
-  const row = (cells: string[]) => cells.join('\t');
   // Numbered section: eyebrow as title, the h2 as a bold first paragraph.
   const part = (n: number, paragraphs: string[] = [], items: string[] = []) => {
     const s = R.sections[n];
@@ -172,11 +170,9 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   };
   const marked = (marker: string, items: string[]) => items.map((i) => `${marker} ${i}`);
 
-  // 01 — Executive Summary: the rhythm and why, then the profile.
+  // 01 — The rhythm and why
   const eduNote = RH.edu_notes[a.edu];
-  part(0, [R.rhythm_why[tl], RH.intro, ...(eduNote ? [eduNote] : []), R.exec_summary[profileId] ?? R.exec_summary_default]);
-  add('mindset-shifts', H.mindset_shifts, [], R.mindset_shifts[profileId] ?? R.mindset_shifts_default);
-  add('delusions', H.delusions, [], R.delusions[a.edu] ?? R.delusions_default);
+  part(0, [R.rhythm_why[tl], ...(eduNote ? [eduNote] : [])]);
 
   // 02 — Before Week 1
   part(1);
@@ -184,14 +180,10 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
   add('resume', H.resume, [], marked(R.markers.check, pick(R.resume_items)));
   add('tracker', H.tracker, [], marked(R.markers.check, pick(R.tracker_items)));
   add('resources', inFrance ? H.resources_fr : H.resources_other, [], pick(R.resources));
-  add('non-negotiables', H.non_negotiables, [], marked(R.markers.warn, pick(RH.non_negotiables)));
 
-  // 03 — Six Pillars
-  part(2, [], RH.pillars.map(row));
-
-  // 04–06 — Months 1–3, four weeks each
+  // 03–05 — Months 1–3, four weeks each
   for (let m = 0; m < 3; m++) {
-    part(3 + m, [RH.month_intros[m]]);
+    part(2 + m);
     for (const w of RH.weeks.slice(m * 4, m * 4 + 4)) addWeek(w);
   }
 
@@ -218,27 +210,14 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang): Roadmap
     }
     const triggers = pick(w.triggers);
     if (triggers.length) add(`${id}-triggers`, H.triggers, [], triggers);
-    add(`${id}-outcome`, H.outcome, [w.outcome]);
   }
 
-  // 07 — Templates
-  part(6);
+  // 06 — Templates
+  part(5);
   const T = R.templates;
   [T.cold, T.followup, T.referral, T.thank_you].forEach((msg, i) =>
     add(`template-${i + 1}`, R.template_labels[i], msg.split('\n\n')),
   );
-  const tracker = Array.from({ length: 12 }, (_, i) => row(RH.kpi_tracker.row.map((c) => fill(c, { w: i + 1 }))));
-  add('kpi-tracker', H.kpi_tracker, [], [row(RH.kpi_tracker.header), ...tracker]);
-
-  // 08 — KPI Dashboard
-  part(7, [], RH.kpi_dashboard.map(row));
-
-  // 09 — Weekly Review
-  const questions = R.review_questions[profileId] ?? R.review_questions_default;
-  part(8, [], questions.map((q, i) => `${i + 1} ${q}`));
-
-  // 10 — Final Coaching Note
-  part(9, [R.final_note[profileId] ?? R.final_note_default]);
 
   return { sections };
 }

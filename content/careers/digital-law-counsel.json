@@ -1,0 +1,279 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "digital-law-counsel",
+  "slug": "juriste-droit-numerique",
+  "updated": "2026-12-23",
+  "titles": [
+    "Juriste droit du numérique",
+    "Juriste contrats IT",
+    "Juriste protection des données, conformité et numérique",
+    "Juriste NTIC",
+    "Digital law counsel"
+  ],
+  "search": "juriste droit du numérique",
+  "research": false,
+  "related": [
+    "data-protection-officer-health",
+    "public-affairs-consultant",
+    "medical-ethics-compliance-officer"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Offre Juriste contrats - RPGD, FED Legal (publiée le 2 décembre 2026)",
+      "year": 2026,
+      "url": "https://www.fed-group.fr/fed-legal/offres/juriste-it-data-min-7ans-h-f"
+    },
+    {
+      "name": "Onisep, fiche métier Juriste nouvelles technologies",
+      "year": 2026,
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/juriste-nouvelles-technologies"
+    },
+    {
+      "name": "Conseil national des barreaux, Toutes les conditions d'accès à la profession d'avocat",
+      "year": 2026,
+      "url": "https://cnb.avocat.fr/fr/toutes-les-conditions-dacces-la-profession"
+    },
+    {
+      "name": "Conseil national des barreaux, Vademecum de l'exercice du droit, édition d'octobre 2026 (titre d'avocat, juriste d'entreprise)",
+      "year": 2026,
+      "url": "https://cnb.avocat.fr/medias/file/vademecum---l-exercice-du-droit---2026-6ad648b13fc736.93807795.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Juriste contrats - RPGD, FED Legal (publiée le 2 décembre 2026)",
+      "url": "https://www.fed-group.fr/fed-legal/offres/juriste-it-data-min-7ans-h-f",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste Senior Contrats IT, CGI (publiée le 23 septembre 2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/cgi/jobs/juriste-senior-contrats-it-secteurs-public-et-prive-f-h_paris",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste protection des données, conformité et numérique, Citeo via Emploi-Environnement (publiée le 4 septembre 2026, offre clôturée)",
+      "url": "https://www.emploi-environnement.com/offre/citeo-juriste-protection-donnees-conformite-numerique-cdi-h-f-345281.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste Contrats IT / Droit privé, ChapsVision (publiée le 14 avril 2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/chapsvision/jobs/juriste-contrats-ntic-confirme-droit-prive-h-f_suresnes",
+      "consulted": "2026-12-23"
+    }
+  ],
+  "fr": {
+    "summary": "Le juriste en droit du numérique encadre les logiciels, les données, l'intelligence artificielle et les plateformes d'une entreprise : contrats informatiques, protection des données personnelles, cybersécurité. Il travaille en direction juridique, chez un éditeur, une société de services, ou dans toute organisation qui mène des projets numériques. Aucune des offres consultées ne demande de doctorat, et un diplôme de droit est indispensable.",
+    "week": [
+      "Rédiger et négocier des contrats informatiques : prestations, licences, logiciel en ligne, infogérance, sous-traitance.",
+      "Encadrer un traitement de données personnelles et, si nécessaire, une analyse d'impact.",
+      "Conseiller une équipe produit sur un outil d'intelligence artificielle.",
+      "Négocier les clauses de protection des données avec un prestataire.",
+      "Suivre un incident de sécurité ou une demande d'exercice de droits.",
+      "Assurer la veille sur les données, l'intelligence artificielle et la cybersécurité, et sensibiliser les équipes."
+    ],
+    "skills": [
+      {
+        "text": "Veille et analyse de textes nouveaux",
+        "phd": true
+      },
+      {
+        "text": "Explication d'un sujet technique à des non-spécialistes",
+        "phd": true
+      },
+      {
+        "text": "Culture technique : données, logiciels, systèmes d'information",
+        "phd": true
+      },
+      {
+        "text": "Droit des contrats informatiques",
+        "phd": false
+      },
+      {
+        "text": "Protection des données personnelles (RGPD)",
+        "phd": false
+      },
+      {
+        "text": "Réglementations du numérique : intelligence artificielle, cybersécurité, résilience numérique",
+        "phd": false
+      },
+      {
+        "text": "Négociation en anglais",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Il faut un diplôme de droit : l'Onisep indique un master en droit, et toutes les offres consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. Les offres citent un master deux en droit du numérique, protection des données, nouvelles technologies, droit des affaires, des contrats ou droit public des affaires.",
+      "Aucune des offres consultées n'est ouverte aux débutants : sur les contrats informatiques ou les données, ChapsVision demande au moins trois ans d'expérience, CGI au moins quatre, Citeo au moins cinq et FED Legal au moins sept. L'offre de ChapsVision apprécie aussi le CAPA ou un double cursus.",
+      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un master en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni.",
+      "Docteur en droit et tenté par le barreau : si la thèse a été soutenue dans une université française au plus tard le trente et un décembre deux mille vingt-quatre, vous entrez à l'école d'avocats sans passer l'examen d'entrée. Pour une thèse soutenue ensuite, la dispense suppose en plus une compétence en droit français, prouvée par deux années d'enseignement du droit dans le supérieur public (au moins soixante heures par an), deux années comme juriste assistant ou assistant de justice, ou deux années d'activité de juriste (au moins sept cents heures par an). Dans les deux cas, il reste à suivre la formation et à obtenir le CAPA."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers juridiques », où figure le métier de juriste : médiane de 52 k€ brut annuel (fixe et variable) chez les cadres ; 80 % gagnent entre 40 et 80 k€ (édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Offre FED Legal de juriste contrats et données : de 55 à 70 k€ par an, pour au moins sept ans d'expérience.",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur l'ensemble des métiers juridiques, avocats et notaires compris ; ce ne sont pas des salaires d'embauche. L'offre citée vise un profil confirmé, pas un début de carrière."
+    },
+    "employers": [
+      "Sociétés de services numériques, comme CGI.",
+      "Éditeurs de logiciels et d'intelligence artificielle, comme ChapsVision.",
+      "Éco-organismes et autres entreprises hors secteur numérique, comme Citeo, pour leurs données et projets numériques.",
+      "Entreprises du web et du commerce en ligne, par exemple le client d'une offre de FED Legal."
+    ],
+    "edge": [
+      "Une thèse sur les données, l'intelligence artificielle ou les plateformes : vous lisez un texte nouveau avant qu'il existe une pratique établie.",
+      "Une certification ou une spécialisation en protection des données, que Citeo présente comme un plus.",
+      "Une connaissance concrète du logiciel en ligne et de l'hébergement, qui change la négociation."
+    ],
+    "pitfalls": [
+      "Réduire le métier au RGPD : les offres demandent aussi des contrats, de la cybersécurité et de l'intelligence artificielle.",
+      "Bloquer un projet au lieu de proposer la condition qui le rend possible.",
+      "Confondre la casquette de juriste, qui conseille l'entreprise, avec celle de délégué à la protection des données, dont le contrôle s'exerce en toute indépendance : l'offre de FED Legal réunit les deux, ce qui demande de savoir dans quel rôle vous parlez."
+    ],
+    "notForYou": [
+      "La technique vous rebute et vous ne voulez pas comprendre comment fonctionne le produit.",
+      "Vous préférez un droit stable à des textes qui changent sans cesse."
+    ],
+    "thisWeek": "Cette semaine, prenez les conditions d'utilisation d'un logiciel en ligne que vous utilisez, repérez les clauses sur les données, la réversibilité et la responsabilité, et écrivez en une page ce que vous renégocieriez.",
+    "jobAd": {
+      "title": "Juriste en droit du numérique",
+      "employer": "Direction juridique d'une entreprise",
+      "context": "Vous accompagnez les équipes produit, techniques et commerciales sur les contrats informatiques, les données et l'intelligence artificielle.",
+      "missions": [
+        "Analyser, rédiger et négocier les contrats informatiques et commerciaux.",
+        "Accompagner la conformité à la réglementation sur les données personnelles.",
+        "Conseiller sur les projets numériques, l'intelligence artificielle et la cybersécurité.",
+        "Négocier les clauses et accords avec les prestataires et sous-traitants.",
+        "Gérer les précontentieux avec les directions opérationnelles et les conseils externes.",
+        "Assurer la veille et sensibiliser les équipes."
+      ],
+      "profile": [
+        "Master deux en droit du numérique, des données, des affaires ou des contrats.",
+        "Expérience confirmée en entreprise, en cabinet ou en administration.",
+        "Maîtrise des contrats informatiques et du RGPD.",
+        "Anglais professionnel ou courant.",
+        "Pédagogie auprès de non-juristes."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée.",
+        "De 55 à 70 k€ par an (offre Juriste contrats - RPGD, FED Legal, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "A digital law counsel frames a company's software, data, artificial intelligence and platforms: IT contracts, personal data protection, cybersecurity. You work in a legal department, at a software publisher, an IT services firm, or any organisation running digital projects. None of the ads consulted asks for a doctorate, and a law degree is essential.",
+    "week": [
+      "Draft and negotiate IT contracts: services, licences, online software, outsourcing, subcontracting.",
+      "Frame a processing of personal data and, if needed, an impact assessment.",
+      "Advise a product team on an artificial intelligence tool.",
+      "Negotiate data protection clauses with a provider.",
+      "Follow a security incident or a data subject request.",
+      "Monitor data, artificial intelligence and cybersecurity law, and raise team awareness."
+    ],
+    "skills": [
+      {
+        "text": "Monitoring and analysing new texts",
+        "phd": true
+      },
+      {
+        "text": "Explaining a technical subject to non-specialists",
+        "phd": true
+      },
+      {
+        "text": "Technical literacy: data, software, information systems",
+        "phd": true
+      },
+      {
+        "text": "IT contract law",
+        "phd": false
+      },
+      {
+        "text": "Personal data protection (GDPR)",
+        "phd": false
+      },
+      {
+        "text": "Digital regulation: artificial intelligence, cybersecurity, digital resilience",
+        "phd": false
+      },
+      {
+        "text": "Negotiating in English",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A law degree is required: Onisep states a master's in law, and every ad consulted asks for legal training. A doctorate in another discipline is not enough. The ads cite a second-year master's in digital law, data protection, new technologies, business, contract or public business law.",
+      "None of the ads consulted is open to beginners: in IT contracts or data, ChapsVision asks for at least three years' experience, CGI at least four, Citeo at least five and FED Legal at least seven. The ChapsVision ad also welcomes the CAPA or a double degree.",
+      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a master's in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished.",
+      "If you hold a law doctorate and are drawn to the bar: with a thesis defended at a French university no later than the thirty-first of December two thousand and twenty-four, you enter bar school without sitting the entrance exam. For a later thesis, the exemption also requires proof of competence in French law: two years of law teaching in public higher education (at least sixty hours a year), two years as a judicial assistant (juriste assistant or assistant de justice), or two years of legal work (at least seven hundred hours a year). In both cases you still have to complete the training and pass the CAPA."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"legal jobs\", which lists the job of juriste (in-house or legal counsel): median €52k gross per year (fixed and variable) among managers; 80% earn between €40k and €80k (2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "FED Legal ad for a contracts and data counsel: €55k to €70k a year, for at least seven years' experience.",
+          "source": 1
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and all legal jobs, lawyers and notaries included; they are not starting salaries. The ad quoted targets an experienced profile, not an entry post."
+    },
+    "employers": [
+      "IT services firms, such as CGI.",
+      "Software and artificial intelligence publishers, such as ChapsVision.",
+      "Producer responsibility organisations and other non-digital companies, such as Citeo, for their data and digital projects.",
+      "Web and e-commerce companies, for example the client of a FED Legal ad."
+    ],
+    "edge": [
+      "A doctorate on data, artificial intelligence or platforms: you can read a new text before any established practice exists.",
+      "A data protection certification or specialisation, which Citeo presents as a plus.",
+      "Concrete knowledge of online software and hosting, which changes a negotiation."
+    ],
+    "pitfalls": [
+      "Reducing the job to the GDPR: the ads also ask for contracts, cybersecurity and artificial intelligence.",
+      "Blocking a project instead of proposing the condition that makes it possible.",
+      "Mixing up the counsel's hat, advising the company, with the data protection officer's, whose checking role is independent: the FED Legal ad combines both, so you need to know which role you are speaking in."
+    ],
+    "notForYou": [
+      "Technology puts you off and you do not want to understand how the product works.",
+      "You prefer stable law to texts that keep changing."
+    ],
+    "thisWeek": "This week, take the terms of use of an online software you use, find the clauses on data, reversibility and liability, and write one page on what you would renegotiate.",
+    "jobAd": {
+      "title": "Digital law counsel",
+      "employer": "Company legal department",
+      "context": "You support product, technical and sales teams on IT contracts, data and artificial intelligence.",
+      "missions": [
+        "Analyse, draft and negotiate IT and commercial contracts.",
+        "Support compliance with personal data regulation.",
+        "Advise on digital projects, artificial intelligence and cybersecurity.",
+        "Negotiate clauses and agreements with providers and processors.",
+        "Handle pre-litigation with operational departments and outside counsel.",
+        "Monitor the law and raise team awareness."
+      ],
+      "profile": [
+        "Second-year master's in digital, data, business or contract law.",
+        "Solid experience in a company, a law firm or an administration.",
+        "Command of IT contracts and the GDPR.",
+        "Professional or fluent English.",
+        "Ability to explain to non-lawyers."
+      ],
+      "conditions": [
+        "Permanent contract.",
+        "€55k to €70k a year (Juriste contrats - RPGD ad, FED Legal, consulted December 2026)."
+      ]
+    }
+  }
+}

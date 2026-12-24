@@ -139,12 +139,23 @@
     {
       "id": "physics",
       "label": {
-        "en": "Physics & Engineering",
-        "fr": "Physique et ingénierie"
+        "en": "Physics",
+        "fr": "Physique"
       },
       "desc": {
-        "en": "Physics, mechanical, electrical, or biomedical engineering",
-        "fr": "Physique, ingénierie mécanique, électrique ou biomédicale"
+        "en": "Fundamental or applied physics, optics, astrophysics, nuclear physics",
+        "fr": "Physique fondamentale ou appliquée, optique, astrophysique, physique nucléaire"
+      }
+    },
+    {
+      "id": "eng",
+      "label": {
+        "en": "Engineering",
+        "fr": "Sciences de l'ingénieur"
+      },
+      "desc": {
+        "en": "Mechanical, electrical, energy, civil and process engineering",
+        "fr": "Mécanique, électronique, énergie, génie civil, génie des procédés"
       }
     },
     {
@@ -159,6 +170,17 @@
       }
     },
     {
+      "id": "math",
+      "label": {
+        "en": "Mathematics & Statistics",
+        "fr": "Mathématiques et statistiques"
+      },
+      "desc": {
+        "en": "Mathematics, statistics, applied mathematics",
+        "fr": "Mathématiques, statistiques, mathématiques appliquées"
+      }
+    },
+    {
       "id": "env_sci",
       "label": {
         "en": "Environmental Sciences",
@@ -170,25 +192,58 @@
       }
     },
     {
-      "id": "social",
+      "id": "econ",
       "label": {
-        "en": "Social Sciences & Humanities",
-        "fr": "Sciences humaines et sociales"
+        "en": "Economics and management",
+        "fr": "Économie et gestion"
       },
       "desc": {
-        "en": "Psychology, economics, sociology, public health policy",
-        "fr": "Psychologie, économie, sociologie, politiques de santé publique"
+        "en": "Economics, management, finance, marketing",
+        "fr": "Économie, gestion, finance, marketing"
       }
     },
     {
-      "id": "math",
+      "id": "psy",
       "label": {
-        "en": "Mathematics & Statistics",
-        "fr": "Mathématiques et statistiques"
+        "en": "Psychology and cognitive science",
+        "fr": "Psychologie et sciences cognitives"
       },
       "desc": {
-        "en": "Mathematics, statistics, applied mathematics",
-        "fr": "Mathématiques, statistiques, mathématiques appliquées"
+        "en": "Psychology, ergonomics, cognitive science, education science",
+        "fr": "Psychologie, ergonomie, sciences cognitives, sciences de l'éducation"
+      }
+    },
+    {
+      "id": "socio",
+      "label": {
+        "en": "Sociology, political science, geography",
+        "fr": "Sociologie, science politique, géographie"
+      },
+      "desc": {
+        "en": "Sociology, anthropology, political science, geography, urban planning",
+        "fr": "Sociologie, anthropologie, science politique, géographie, urbanisme"
+      }
+    },
+    {
+      "id": "law",
+      "label": {
+        "en": "Law",
+        "fr": "Droit"
+      },
+      "desc": {
+        "en": "Public law, private law, intellectual property",
+        "fr": "Droit public, droit privé, propriété intellectuelle"
+      }
+    },
+    {
+      "id": "hum",
+      "label": {
+        "en": "Literature, languages, history, arts",
+        "fr": "Lettres, langues, histoire, arts"
+      },
+      "desc": {
+        "en": "Literature, linguistics, history, archaeology, philosophy, arts",
+        "fr": "Littérature, linguistique, histoire, archéologie, philosophie, arts"
       }
     },
     {
@@ -529,6 +584,820 @@
       "desc": {
         "en": "High risk, high reward - the only mode I find interesting",
         "fr": "Risque élevé, gain élevé : le seul mode qui m'intéresse"
+      }
+    }
+  ],
+  "know": [
+    {
+      "id": "lab-bio",
+      "label": {
+        "en": "Molecular and cell biology",
+        "fr": "Biologie moléculaire et cellulaire"
+      }
+    },
+    {
+      "id": "lab-chem",
+      "label": {
+        "en": "Chemical synthesis and formulation",
+        "fr": "Synthèse et formulation chimiques"
+      }
+    },
+    {
+      "id": "lab-analytic",
+      "label": {
+        "en": "Analytical techniques (chromatography, spectrometry)",
+        "fr": "Techniques analytiques (chromatographie, spectrométrie)"
+      }
+    },
+    {
+      "id": "lab-imaging",
+      "label": {
+        "en": "Microscopy and imaging",
+        "fr": "Microscopie et imagerie"
+      }
+    },
+    {
+      "id": "lab-materials",
+      "label": {
+        "en": "Materials characterisation",
+        "fr": "Caractérisation des matériaux"
+      }
+    },
+    {
+      "id": "lab-instr",
+      "label": {
+        "en": "Bench measurements and tests, sensors",
+        "fr": "Mesures et essais sur banc, capteurs"
+      }
+    },
+    {
+      "id": "lab-field",
+      "label": {
+        "en": "Field sampling and measurements",
+        "fr": "Prélèvements et mesures de terrain"
+      }
+    },
+    {
+      "id": "lab-process",
+      "label": {
+        "en": "Processes and production",
+        "fr": "Procédés et production"
+      }
+    },
+    {
+      "id": "eng-cad",
+      "label": {
+        "en": "Computer-aided design (CAD)",
+        "fr": "Conception assistée par ordinateur (CAO)"
+      }
+    },
+    {
+      "id": "eng-simulation",
+      "label": {
+        "en": "Numerical modelling and simulation",
+        "fr": "Modélisation et simulation numérique"
+      }
+    },
+    {
+      "id": "eng-electronics",
+      "label": {
+        "en": "Electronics and embedded systems",
+        "fr": "Électronique et systèmes embarqués"
+      }
+    },
+    {
+      "id": "data-stats",
+      "label": {
+        "en": "Statistics (R, SAS)",
+        "fr": "Statistiques (R, SAS)"
+      }
+    },
+    {
+      "id": "data-python",
+      "label": {
+        "en": "Python programming",
+        "fr": "Programmation en Python"
+      }
+    },
+    {
+      "id": "data-sql",
+      "label": {
+        "en": "Databases, SQL",
+        "fr": "Bases de données, SQL"
+      }
+    },
+    {
+      "id": "data-ml",
+      "label": {
+        "en": "Machine learning",
+        "fr": "Apprentissage automatique (machine learning)"
+      }
+    },
+    {
+      "id": "data-dev",
+      "label": {
+        "en": "Software development (Git, C++, Java)",
+        "fr": "Développement logiciel (Git, C++, Java)"
+      }
+    },
+    {
+      "id": "data-gis",
+      "label": {
+        "en": "Mapping and spatial data (GIS)",
+        "fr": "Cartographie et données spatiales (SIG)"
+      }
+    },
+    {
+      "id": "data-viz",
+      "label": {
+        "en": "Dashboards (Excel, Power BI)",
+        "fr": "Tableaux de bord (Excel, Power BI)"
+      }
+    },
+    {
+      "id": "study-interviews",
+      "label": {
+        "en": "Interviews and qualitative methods",
+        "fr": "Entretiens et méthodes qualitatives"
+      }
+    },
+    {
+      "id": "study-survey",
+      "label": {
+        "en": "Questionnaire surveys",
+        "fr": "Enquêtes par questionnaire"
+      }
+    },
+    {
+      "id": "study-lit",
+      "label": {
+        "en": "Literature search and monitoring",
+        "fr": "Recherche documentaire et veille"
+      }
+    },
+    {
+      "id": "study-law",
+      "label": {
+        "en": "Reading legal and regulatory texts",
+        "fr": "Lecture de textes juridiques et réglementaires"
+      }
+    },
+    {
+      "id": "study-finance",
+      "label": {
+        "en": "Economic or financial analysis",
+        "fr": "Analyse économique ou financière"
+      }
+    },
+    {
+      "id": "q-gxp",
+      "label": {
+        "en": "Quality standards (GLP, GMP, GCP, ISO)",
+        "fr": "Démarche qualité (BPL, BPF, BPC, ISO)"
+      }
+    },
+    {
+      "id": "q-clinical",
+      "label": {
+        "en": "Clinical trials and patient data",
+        "fr": "Essais cliniques et données de patients"
+      }
+    },
+    {
+      "id": "q-safety",
+      "label": {
+        "en": "Risk, safety and environmental assessment",
+        "fr": "Évaluation des risques, sécurité, environnement"
+      }
+    },
+    {
+      "id": "com-writing",
+      "label": {
+        "en": "Technical or scientific writing",
+        "fr": "Rédaction technique ou scientifique"
+      }
+    },
+    {
+      "id": "com-outreach",
+      "label": {
+        "en": "Outreach, content creation",
+        "fr": "Vulgarisation, création de contenus"
+      }
+    },
+    {
+      "id": "com-present",
+      "label": {
+        "en": "Presenting to an audience",
+        "fr": "Présentation devant un public"
+      }
+    },
+    {
+      "id": "com-teach",
+      "label": {
+        "en": "Teaching and training",
+        "fr": "Enseignement et formation"
+      }
+    },
+    {
+      "id": "com-funding",
+      "label": {
+        "en": "Funding applications, calls for proposals",
+        "fr": "Dossiers de financement, appels à projets"
+      }
+    },
+    {
+      "id": "org-project",
+      "label": {
+        "en": "Project management",
+        "fr": "Gestion de projet"
+      }
+    },
+    {
+      "id": "org-team",
+      "label": {
+        "en": "Team supervision",
+        "fr": "Encadrement d'équipe"
+      }
+    },
+    {
+      "id": "org-budget",
+      "label": {
+        "en": "Budget management",
+        "fr": "Gestion de budget"
+      }
+    },
+    {
+      "id": "org-partners",
+      "label": {
+        "en": "Partner or client relations",
+        "fr": "Relations avec des partenaires ou des clients"
+      }
+    },
+    {
+      "id": "lang-en",
+      "label": {
+        "en": "Professional English",
+        "fr": "Anglais professionnel"
+      }
+    },
+    {
+      "id": "lang-other",
+      "label": {
+        "en": "Another foreign language",
+        "fr": "Une autre langue étrangère"
+      }
+    }
+  ],
+  "exp": [
+    {
+      "id": "none",
+      "label": {
+        "en": "None",
+        "fr": "Aucune"
+      },
+      "desc": {
+        "en": "Your whole path is academic",
+        "fr": "Tout votre parcours est académique"
+      }
+    },
+    {
+      "id": "lt2",
+      "label": {
+        "en": "Less than 2 years",
+        "fr": "Moins de 2 ans"
+      },
+      "desc": {
+        "en": "Long internship, apprenticeship, industrial PhD or first job",
+        "fr": "Stage long, alternance, thèse CIFRE ou premier emploi"
+      }
+    },
+    {
+      "id": "y2_5",
+      "label": {
+        "en": "2 to 5 years",
+        "fr": "De 2 à 5 ans"
+      },
+      "desc": {
+        "en": "One or two posts outside academic research",
+        "fr": "Un ou deux postes hors recherche académique"
+      }
+    },
+    {
+      "id": "gt5",
+      "label": {
+        "en": "More than 5 years",
+        "fr": "Plus de 5 ans"
+      },
+      "desc": {
+        "en": "A real career before or after research",
+        "fr": "Une vraie carrière avant ou après la recherche"
+      }
+    }
+  ],
+  "lead": [
+    {
+      "id": "team",
+      "label": {
+        "en": "Yes",
+        "fr": "Oui"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "none",
+      "label": {
+        "en": "No",
+        "fr": "Non"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "creds": [
+    {
+      "id": "engineer",
+      "label": {
+        "en": "Engineering degree",
+        "fr": "Diplôme d'ingénieur"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "pharmacist",
+      "label": {
+        "en": "Pharmacist",
+        "fr": "Pharmacien"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "physician",
+      "label": {
+        "en": "Physician",
+        "fr": "Médecin"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "vet",
+      "label": {
+        "en": "Veterinarian",
+        "fr": "Vétérinaire"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "law-degree",
+      "label": {
+        "en": "Law degree",
+        "fr": "Diplôme de droit"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "psychologist",
+      "label": {
+        "en": "Psychologist title",
+        "fr": "Titre de psychologue"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "none",
+      "label": {
+        "en": "None of these",
+        "fr": "Aucun de ceux-là"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "spec": [
+    {
+      "id": "geophysics",
+      "label": {
+        "en": "Geophysics",
+        "fr": "Géophysique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "geology",
+      "label": {
+        "en": "Geology",
+        "fr": "Géologie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "hydro",
+      "label": {
+        "en": "Hydrology or hydrogeology",
+        "fr": "Hydrologie ou hydrogéologie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "geotech",
+      "label": {
+        "en": "Geotechnical or civil engineering",
+        "fr": "Géotechnique ou génie civil"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "fluids",
+      "label": {
+        "en": "Fluid mechanics or heat transfer",
+        "fr": "Mécanique des fluides ou thermique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "mechanics",
+      "label": {
+        "en": "Mechanics or structures",
+        "fr": "Mécanique ou structures"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "aero",
+      "label": {
+        "en": "Aeronautics or space",
+        "fr": "Aéronautique ou spatial"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "electrical",
+      "label": {
+        "en": "Electrical engineering",
+        "fr": "Génie électrique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "electronics",
+      "label": {
+        "en": "Electronics or embedded systems",
+        "fr": "Électronique ou systèmes embarqués"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "automation",
+      "label": {
+        "en": "Automation or robotics",
+        "fr": "Automatique ou robotique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "optics",
+      "label": {
+        "en": "Optics or photonics",
+        "fr": "Optique ou photonique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "acoustics",
+      "label": {
+        "en": "Acoustics",
+        "fr": "Acoustique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "nuclear",
+      "label": {
+        "en": "Nuclear engineering",
+        "fr": "Nucléaire"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "materials",
+      "label": {
+        "en": "Materials science",
+        "fr": "Science des matériaux"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "electrochem",
+      "label": {
+        "en": "Electrochemistry",
+        "fr": "Électrochimie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "orgchem",
+      "label": {
+        "en": "Organic chemistry",
+        "fr": "Chimie organique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "tox",
+      "label": {
+        "en": "Toxicology",
+        "fr": "Toxicologie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "agronomy",
+      "label": {
+        "en": "Agronomy",
+        "fr": "Agronomie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "gis",
+      "label": {
+        "en": "Geomatics or remote sensing",
+        "fr": "Géomatique ou télédétection"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "planning",
+      "label": {
+        "en": "Transport, planning or geography",
+        "fr": "Transport, aménagement ou géographie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "education",
+      "label": {
+        "en": "Education or instructional design",
+        "fr": "Sciences de l'éducation ou ingénierie pédagogique"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "linguistics",
+      "label": {
+        "en": "Linguistics or language processing",
+        "fr": "Linguistique ou traitement du langage"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "translation",
+      "label": {
+        "en": "Translation",
+        "fr": "Traduction"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "archaeology",
+      "label": {
+        "en": "Archaeology",
+        "fr": "Archéologie"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "ergonomics",
+      "label": {
+        "en": "Ergonomics or human factors",
+        "fr": "Ergonomie ou facteurs humains"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "publishing",
+      "label": {
+        "en": "Publishing",
+        "fr": "Métiers de l'édition"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "none",
+      "label": {
+        "en": "None of these",
+        "fr": "Aucune de celles-là"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "prep": [
+    {
+      "id": "now",
+      "label": {
+        "en": "None: I need a job now",
+        "fr": "Aucun : il me faut un emploi maintenant"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "m3",
+      "label": {
+        "en": "Up to 3 months",
+        "fr": "Jusqu'à 3 mois"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "m12",
+      "label": {
+        "en": "Up to a year",
+        "fr": "Jusqu'à un an"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "french": [
+    {
+      "id": "pro",
+      "label": {
+        "en": "I can work in French",
+        "fr": "Je travaille en français"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "basic",
+      "label": {
+        "en": "Not yet",
+        "fr": "Pas encore"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "mobility": [
+    {
+      "id": "local",
+      "label": {
+        "en": "In my region only",
+        "fr": "Dans ma région seulement"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "country",
+      "label": {
+        "en": "Anywhere in my country",
+        "fr": "Partout dans mon pays"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "abroad",
+      "label": {
+        "en": "Abroad too",
+        "fr": "À l'étranger aussi"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "remote",
+      "label": {
+        "en": "Mostly remote",
+        "fr": "À distance surtout"
+      },
+      "desc": {
+        "en": "",
+        "fr": ""
       }
     }
   ]

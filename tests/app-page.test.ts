@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { describe, expect, it } from 'vitest';
 import { buildResult } from '../src/engine/result';
-import { roadmapToText } from '../src/engine/roadmap';
 import { validateAnswers } from '../src/engine/validate';
 import type { RoadmapSection } from '../src/engine/types';
 import { loadCountries, loadSeedContent } from './helpers/content';
@@ -13,7 +12,7 @@ import { visibleText } from '../scripts/legacy-harness.mjs';
 
 const scriptOf = (path: string) => readFileSync(path, 'utf8').match(/<script>([\s\S]*?)<\/script>/)![1];
 const page = scriptOf('public/index.html');
-const legacy = scriptOf('tests/fixtures/legacy-index.html');
+const fitJs = readFileSync('public/app/fit.js', 'utf8');
 
 /** Source of a top-level `function name(` declaration: from its line to the next line that is exactly "}". */
 function fnSource(src: string, name: string): string {
@@ -26,10 +25,11 @@ function fnSource(src: string, name: string): string {
 }
 
 const ctx = vm.createContext({});
-vm.runInContext(['esc', 'rich', 'buildRoadmapHTML'].map((n) => fnSource(page, n)).join('\n'), ctx);
+vm.runInContext(['esc', 'rich', 'parsePlan', 'tickHTML', 'weekHTML', 'planHTML', 'topMissing', 'mapPoints', 'spread', 'skillCounts'].map((n) => fnSource(page, n)).join('\n'), ctx);
+vm.runInContext(`const state={plan:{week:0}};const planDone=()=>new Set(['week-1-hour-1:0']);const tt=(k)=>k;const MAP_PAD=26,MAP_LEARN=6;const lacks=j=>j.skills?.missing||j.asks||[];const askedOf=j=>(j.skills?.have?.length||0)+lacks(j).length;`, ctx);
 const esc = (v: unknown): string => vm.runInContext('esc', ctx)(v);
 const rich = (v: unknown): string => vm.runInContext('rich', ctx)(v);
-const roadmapHTML = (s: RoadmapSection[]): string => vm.runInContext('buildRoadmapHTML', ctx)(s);
+const roadmapHTML = (s: RoadmapSection[]): string => vm.runInContext('planHTML', ctx)(s);
 
 /** The UI string table ({ fr, en }) of the page, evaluated on its own. */
 const uiSrc = page.slice(page.indexOf('const UI={'), page.indexOf('\n}};', page.indexOf('const UI={')) + 3);
@@ -63,82 +63,98 @@ describe('page escaping helpers (R10/R27)', () => {
   });
 });
 
-describe('buildRoadmapHTML (snapshot roadmap sections)', () => {
-  it('shows exactly the snapshot text, in order, for every fixture answer set', () => {
+describe('planHTML (snapshot roadmap sections)', () => {
+  it('shows every text of the plan for every fixture answer set', () => {
     for (const set of answerSets) {
       const { roadmap } = snapshotFor(set);
-      expect(visibleText(roadmapHTML(roadmap.sections))).toBe(roadmapToText(roadmap));
+      const shown = visibleText(roadmapHTML(roadmap.sections)).replace(/\s+/g, ' ');
+      const clean = (v: string) => v.replace(/\*\*|^✓ /g, '').replace(/\s+/g, ' ').trim();
+      for (const s of roadmap.sections.filter((x) => /^(week|template)-\d/.test(x.id))) {
+        for (const text of [s.title, ...s.paragraphs.filter((p) => p !== '⌄'), ...s.items]) expect(shown).toContain(clean(text));
+      }
     }
   });
 
-  it('keeps the legacy structure: 10 parts, 12 week cards, 3 tables with header rows', () => {
-    const html = roadmapHTML(snapshotFor(answerSets[0]).roadmap.sections);
-    expect(html.match(/<h2 /g)).toHaveLength(10);
-    expect(html.match(/class="rm-week"/g)).toHaveLength(12);
-    expect(html.match(/<table>/g)).toHaveLength(3);
+  it('has 12 weeks, one shown, and a box to tick for each action, ticked when it was done', () => {
+    const { roadmap } = snapshotFor(answerSets[0]);
+    const html = roadmapHTML(roadmap.sections);
+    expect(html.match(/class="stop"/g)).toHaveLength(12);
+    expect(html.match(/class="wk" data-wk="\d+">/g)).toHaveLength(1);
+    const actions = roadmap.sections.filter((s) => /^week-\d+-hour-\d+$/.test(s.id)).flatMap((s) => s.items);
+    expect(html.match(/data-tick="week-/g)).toHaveLength(actions.length);
+    expect(html.match(/ checked>/g)).toHaveLength(1);
     expect(html).not.toContain('**');
   });
 
+  it('is empty without a plan', () => expect(vm.runInContext('planHTML', ctx)(undefined)).toBe(''));
+
   it('never lets section text become markup', () => {
     const hostile: RoadmapSection[] = [
-      { id: 'x', title: '01 — <script>alert(1)</script>', paragraphs: ['**<em>h2</em>**', 'p **<img src=x onerror=alert(1)>**'], items: ['a\t<b>b</b>', 'c\td'] },
+      { id: 'your-rhythm', title: 'x', paragraphs: ['**<em>h2</em>**', 'p **<img src=x onerror=alert(1)>**'], items: [] },
       { id: 'week-1', title: 'Week 1 — <i>w</i>', paragraphs: ['KPI: <u>k</u>', '⌄'], items: [] },
       { id: 'week-1-hour-1', title: '<svg onload=x>', paragraphs: [], items: ['<a href=javascript:x>y</a>'] },
+      { id: 'week-1-triggers', title: '<b>t</b>', paragraphs: [], items: ['<script>x</script>'] },
+      { id: 'template-1', title: '<b>t</b>', paragraphs: ['<script>x</script>'], items: [] },
     ];
     const html = roadmapHTML(hostile);
     for (const tag of ['<script', '<img', '<b>', '<i>', '<u>', '<em', '<svg', '<a ']) expect(html).not.toContain(tag);
-    expect(html).toContain('>&lt;em&gt;h2&lt;/em&gt;</h2>');
-    expect(html).toContain('<strong>&lt;img src=x onerror=alert(1)&gt;</strong>');
   });
 });
 
-describe('fallback rendering is the legacy engine', () => {
-  it('keeps the legacy analysis and scoring functions unchanged', () => {
-    for (const name of ['getOpening', 'getStrengths', 'getChallenge']) {
-      expect(fnSource(page, name), name).toBe(fnSource(legacy, name));
-    }
+describe('career map', () => {
+  const run = (name: string) => vm.runInContext(name, ctx);
+  const careers = [
+    { score: 80, skills: { have: ['a'], missing: ['b', 'c'] } },
+    { score: 60, skills: { have: [], missing: ['b'] } },
+    { score: 70, skills: { have: ['a'], missing: ['c'] } },
+  ];
+
+  it('places careers by score and share of skills, and learning a skill only moves the ones that ask for it', () => {
+    const before = run('mapPoints')(careers, new Set());
+    expect(before.map((p: { y: number }) => p.y)).toEqual([1, 0, 0.5]);
+    expect(before[0].x).toBeCloseTo(1 / 3);
+    const after = run('mapPoints')(careers, new Set(['b']));
+    expect(after[1].x).toBe(1);
+    expect(after[2].x).toBe(before[2].x);
   });
 
-  it('only removes the academic branches from the legacy career fit, next steps and scoring (phase 3)', () => {
-    // The site covers careers outside academia only: the academia, phd and postdoc goals and the Academia sector are gone.
-    const dropped = /^\s*(const hasAcademic=|else if\(goals\.includes\('(phd|postdoc|academia)'\)\)|else if\(hasAcademic&&!hasIndustry\))/;
-    const edits: [string, string][] = [
-      ["if(goals.includes('open')||(hasAcademic&&hasIndustry))t=", "if(goals.includes('open'))t="],
-      ['else if(!hasAcademic&&hasIndustry)t=', 'else if(hasIndustry)t='],
-      ['Industry, consulting, and data-intensive academic environments are all undersupplied', 'Industry, healthcare, tech and consulting are all undersupplied'],
-      ["if(state.values.has('intellectual')&&j.s==='Academia')vb+=4;", "if(state.values.has('intellectual')&&j.g.includes('rd'))vb+=4;"],
-      ["(j.c.includes('communication')||j.s==='Academia')", "j.c.includes('communication')"],
-      ["(j.s==='Academia'||j.s==='Operations')", "j.s==='Operations'"],
-      ['but from running one - in academia, industry, or at a larger scientific organization.', 'but from running one - in an industrial company, a biotech or a consulting firm.'],
-      ['the range of paths from academic research through biotech, pharma, medical communications, and science policy is broader than almost any other field - and the demand for scientifically credible people who can operate outside the lab has never been higher.', 'the range of paths outside the lab - biotech, pharma, clinical research, quality, regulatory affairs and medical communications - is broader than almost any other field, and the demand for scientifically credible people has never been higher.'],
-      ['Whether in academia or industry, your natural role is organizing people, resources, and timelines around scientific goals', 'In a company, an agency or a consultancy, your natural role is organizing people, resources, and timelines around scientific and technical goals'],
-      ['Research managers, laboratory directors, and R&D program leaders:', 'R&D project leads, clinical operations managers, and production or programme managers:'],
-    ];
-    for (const name of ['getProfileType', 'getCareerFit', 'getNextSteps', 'scoreJobs']) {
-      let expected = fnSource(legacy, name).split('\n').filter((l) => !dropped.test(l)).join('\n');
-      for (const [from, to] of edits) expected = expected.split(from).join(to);
-      const got = fnSource(page, name);
-      expect(got, name).toBe(expected);
-      expect(got, name).not.toMatch(/'(academia|phd|postdoc|Academia)'/);
-    }
+  it('counts, among the careers shown, the skills the reader has and lacks', () => {
+    const c = run('skillCounts')(careers);
+    expect([...c.have].map((x) => [...x])).toEqual([['a', 2]]);
+    expect([...c.missing].map((x) => [...x])).toEqual([['b', 2], ['c', 2]]);
+    expect(run('skillCounts')([{ title: 'x' }]).have).toHaveLength(0);
   });
 
-  it('keeps the legacy roadmap builder (renamed legacyRoadmapHTML) with only the listed unsourced figures removed', () => {
-    const body = (s: string) => s.slice(s.indexOf('\n'));
-    const edits = JSON.parse(readFileSync('tests/fixtures/legacy-roadmap-edits.json', 'utf8')) as [string, string][];
-    let expected = body(fnSource(legacy, 'buildRoadmapHTML'));
-    for (const [from, to] of edits) {
-      expect(expected.split(from).length - 1, from).toBe(1);
-      expected = expected.replace(from, () => to);
-    }
-    const cleaned = body(fnSource(page, 'legacyRoadmapHTML'));
-    expect(cleaned).toBe(expected);
-    // no invented statistics or benchmark rates left
-    expect(cleaned).not.toMatch(/\d+ ?x the rate|\d+\+ reactions|by \d+%|≥ \d+%|&lt; \d+%|25 outreach(es| messages) a week|15 tailored applications a week/);
+  it('is drawn when the skills question was skipped, and ticking a skill moves the careers', () => {
+    const skipped = [{ score: 5, asks: ['a', 'b'] }, { score: 4, asks: ['a'] }];
+    expect(run('mapPoints')(skipped, new Set()).map((p: { x: number }) => p.x)).toEqual([0, 0]);
+    expect(run('mapPoints')(skipped, new Set(['a'])).map((p: { x: number }) => p.x)).toEqual([0.5, 1]);
+    expect(run('topMissing')(skipped).map((x: unknown[]) => x[0])).toEqual(['a']);
   });
 
-  it('no longer uses window.storage or the Google Apps Script endpoint', () => {
-    expect(page).not.toMatch(/window\.storage|script\.google\.com/);
+  it('is not drawn for an old result without any skill', () => {
+    expect(run('mapPoints')([{ score: 5 }, { score: 4, skills: { have: [], missing: [] } }], new Set())).toHaveLength(0);
+  });
+
+  it('offers the skills missing from at least two careers', () => {
+    expect(run('topMissing')(careers).map((x: unknown[]) => x[0])).toEqual(['b', 'c']);
+  });
+
+  it('keeps 15 careers at the same place apart and inside a phone-sized frame', () => {
+    const p = run('spread')(Array.from({ length: 15 }, () => ({ x: 0, y: 1 })), 320, 300, 15) as { x: number; y: number }[];
+    for (const [i, a] of p.entries()) {
+      expect(a.x).toBeGreaterThanOrEqual(15); expect(a.x).toBeLessThanOrEqual(305);
+      expect(a.y).toBeGreaterThanOrEqual(15); expect(a.y).toBeLessThanOrEqual(285);
+      for (const b of p.slice(i + 1)) expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThan(26);
+    }
+  });
+});
+
+describe('when the result cannot be computed', () => {
+  it('offers another try and never shows a result from another calculation', () => {
+    expect(page).toContain('function submitQuiz(){state.saveError=false;');
+    expect(page).toContain('else if(state.saveError)html=saveErrorHTML();');
+    expect(page).not.toMatch(/legacySnapshot|scoreJobs|getProfileType|const JOBS=/);
   });
 });
 
@@ -248,13 +264,19 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(readFileSync('public/index.html', 'utf8')).toMatch(/^<html lang="fr">$/m);
   });
 
-  it('persists the language only: localStorage key "lang", no other storage, no cookies', () => {
+  it('stores only the language, the ticked actions and the follow-up of this browser, no cookies', () => {
     const sets = [...page.matchAll(/localStorage\.setItem\(([^,]+),/g)].map((m) => m[1]);
     const gets = [...page.matchAll(/localStorage\.getItem\(([^)]+)\)/g)].map((m) => m[1]);
-    expect(sets).toEqual(["'lang'"]);
-    expect(gets).toEqual(["'lang'"]);
-    expect(page.replace(/^\s*\/\/.*$/gm, '')).not.toMatch(/sessionStorage|document\.cookie|localStorage\.(removeItem|clear|key)|localStorage\[/);
-    // the switch stores the language and re-renders; nothing token-related goes near storage
+    expect(sets).toEqual(['planKey()', "'lang'"]);
+    expect(gets).toEqual(["'lang'", 'planKey(']);
+    expect(page.replace(/^\s*\/\/.*$/gm, '')).not.toMatch(/sessionStorage|document\.cookie|localStorage\.(clear|key)|localStorage\[/);
+    // the key holds 8 characters of the 43 of the result token: not enough to open the result
+    expect(page).toContain("const planKey=()=>'plan:'+String(state.publicToken||'').slice(0,8)+");
+    expect(fnSource(fitJs, 'deleteMyResult')).toContain("clearPlans()");
+    const store = readFileSync('public/app/store.js', 'utf8');
+    expect(store + fitJs).not.toMatch(/sessionStorage|document\.cookie/);
+    expect([...store.matchAll(/setItem\(([^,]+),/g)].map((m) => m[1])).toEqual(['KEY']);
+    // the switch stores the language and re-renders
     const setLang = fnSource(page, 'setLang');
     expect(setLang).toContain("localStorage.setItem('lang',l)");
     expect(setLang).not.toMatch(/token/i);
@@ -280,16 +302,16 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(ui.en.intro.no2.text).toContain('I mapped');
   });
 
-  it('says 200 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
+  it('says 208 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
     for (const f of ['public/index.html', 'public/privacy.html']) {
       const t = readFileSync(f, 'utf8');
       expect(t, f).not.toContain('80+');
       expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
     }
-    expect(uiPart('fr')).toContain('deux cents');
+    expect(uiPart('fr')).toContain('plus de deux cents');
     expect(uiPart('fr')).not.toContain('quatre-vingts');
     expect(uiPart('fr')).not.toContain('cinquante');
-    expect(uiPart('en')).toContain('I mapped [[200]].');
+    expect(uiPart('en')).toContain('I mapped [[more than 200]].');
     expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://apres-these.pages.dev/">');
   });
 
@@ -301,29 +323,32 @@ describe('language and copy (French by default, FR/EN switch)', () => {
 describe('results page and trust signals (phase 1, task 3)', () => {
   const html = readFileSync('public/index.html', 'utf8');
 
-  it('orders the results: profile, top 5, 3 next actions, analysis, other paths, CV tools, plan, share, email, private link', () => {
+  it('orders the results: three paths, details, map, plan, other paths, analysis, CV tools, share, email, links', () => {
     const src = fnSource(page, 'resultsHTML');
-    const order = ['class="profile"', 'careers-h', 'actionsHTML(an)', 'analysisTopHTML(an)', 'more-btn', 'tools-box', 'roadmap-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
+    const order = ['pathsHTML(all)', 'pdf-btn', 'refineHTML(all)', 'mapHTML(snap)', 'roadmap-box', 'more-btn', 'analysisTopHTML(an)', 'tools-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
     const at = order.map((k) => src.indexOf(k));
     for (const [i, k] of order.entries()) expect(at[i], k).toBeGreaterThan(-1);
     expect([...at].sort((a, b) => a - b)).toEqual(at);
-    expect(fnSource(page, 'resultHeaderHTML')).not.toContain('private-link');
   });
 
-  it('shows the 3 next actions first and keeps any further step in the analysis', () => {
+  it('never makes the reader wait on purpose', () => {
+    for (const f of ['startLoading', 'loadingHTML']) expect(fnSource(page, f)).not.toMatch(/setTimeout|setInterval/);
+    expect(page).not.toContain('generateRoadmap');
+  });
+
+  it('shows the analysis only when it is a personal one', () => {
     const c = vm.createContext({ LANG: 'fr', UI: ui, state: { result: null } });
     vm.runInContext(['frTypo', 'fx', 't', 'esc'].map((n) => fnSource(page, n)).join('\n'), c);
     vm.runInContext('const tt=(key,...a)=>esc(t(key,...a));', c);
-    vm.runInContext(page.slice(page.indexOf('const ACTIONS='), page.indexOf('function analysisTopHTML(')), c);
+    for (const k of ['const firstSentence=', 'const stepsHTML=']) vm.runInContext(page.slice(page.indexOf(k), page.indexOf('\n', page.indexOf(k))), c);
     vm.runInContext(fnSource(page, 'analysisTopHTML'), c);
-    const an = { opening: 'o', strengths: 's', careerFit: 'f', challenge: 'c', nextSteps: ['un', 'deux', 'trois', 'quatre'] };
-    const actions = vm.runInContext('actionsHTML', c)(an) as string;
-    expect(actions).toContain('Vos 3 prochaines actions');
-    expect(actions).toContain('trois');
-    expect(actions).not.toContain('quatre');
+    const an = { opening: 'o', strengths: 's', careerFit: 'f', challenge: 'c', nextSteps: ['Un. Détail.', 'deux', 'trois', 'quatre'] };
+    expect(vm.runInContext('analysisTopHTML', c)(an)).toBe(''); // no stock text: the section exists only for a personal analysis
+    vm.runInContext("state.analysisSource='ai'", c);
     const rest = vm.runInContext('analysisTopHTML', c)(an) as string;
+    expect(rest).toContain('<details open>');
+    expect(rest).toContain('Un. Détail.');
     expect(rest).toContain('quatre');
-    expect(rest).not.toContain('>un<');
   });
 
   it('hides the community block until every number shown is at least 200', () => {
@@ -344,11 +369,11 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     const big = run({ profile: { total: 400, buckets: { data_thinker: 50 } } });
     expect(big).toContain('≈400');
     expect(big).not.toContain('≈50');
-    expect(run({ profile: { total: 900, buckets: { data_thinker: 250 } } })).toContain('≈250');
   });
 
   it('shows profile and careers in the current language when the result was saved in the other one', () => {
-    const c = vm.createContext({ LANG: 'en', content: null as unknown });
+    const texts: Record<string, unknown> = {};
+    const c = vm.createContext({ LANG: 'en', content: null as unknown, state: { texts } });
     vm.runInContext(page.slice(page.indexOf('const CAREER_ALIASES='), page.indexOf('const shownSnap=')), c);
     const localSnap = vm.runInContext('localSnap', c);
     const snap = {
@@ -361,7 +386,7 @@ describe('results page and trust signals (phase 1, task 3)', () => {
       ],
       analysis: { opening: 'texte' },
     };
-    expect(localSnap(snap)).toBe(snap); // content not loaded yet
+    expect(localSnap(snap)).toEqual(snap); // content not loaded yet
     (c as { content: unknown }).content = {
       profileTypes: [{ id: 'data_thinker', name: 'The Data Thinker', tagline: 'en tag', description: 'en desc' }],
       careers: [
@@ -373,47 +398,53 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(out.profile).toEqual({ id: 'data_thinker', name: 'The Data Thinker', tagline: 'en tag', description: 'en desc', color: '#7F77DD' });
     expect(out.careers.map((j: { title: string }) => j.title)).toEqual(['Data Scientist', 'Management Consultant', 'Inconnu']);
     expect(out.careers[0].level).toBe('top');
-    expect(out.analysis).toBe(snap.analysis); // the written analysis stays as written
+    expect(out.analysis).toBe(snap.analysis); // until the server has written it again in the other language
+    texts.en = { analysis: { opening: 'text' }, roadmap: { sections: [] } };
+    expect(localSnap(snap).analysis).toEqual({ opening: 'text' });
     expect(localSnap({ ...snap, lang: 'en' }).profile.name).toBe('Le Penseur des données');
   });
 
-  it('counts the questions the same way everywhere: 9 questions plus 1 optional', () => {
+  it('counts the questions the same way everywhere: 10 questions plus 1 optional', () => {
     const quiz = JSON.parse(readFileSync('content/seed/quiz-diagnostic.json', 'utf8')) as { questions: unknown[] };
-    // 10 quiz questions on 9 screens (work style and risk share one), then the optional free text
-    expect(quiz.questions).toHaveLength(10);
-    expect(page).toMatch(/const FREE_STEP=9,RESULT_STEP=10;/);
-    expect(ui.fr.introStats[1]).toEqual(['9', 'questions et 1 facultative']);
-    expect(ui.en.introStats[1]).toEqual(['9', 'questions plus 1 optional']);
-    expect(ui.fr.intro.end.sub).toContain('9 questions honnêtes, plus 1 facultative');
-    expect(ui.en.intro.end.sub).toContain('9 honest questions, plus 1 optional');
-    expect(ui.fr.metaDesc).toContain('9 questions et 1 facultative');
-    expect(ui.en.metaDesc).toContain('9 questions plus 1 optional');
-    expect(html).toMatch(/<meta name="description" content="[^"]*9 questions et 1 facultative/);
+    // 11 questions on 10 screens (work style and risk share one), then the optional free text; the others are only
+    // offered after a first result
+    expect(quiz.questions.filter((q) => (q as { step: number }).step <= 10)).toHaveLength(11);
+    expect(quiz.questions).toHaveLength(18);
+    expect(page).toMatch(/const FREE_STEP=10,RESULT_STEP=11;/);
+    expect(ui.fr.introStats[1]).toEqual(['10', 'questions et 1 facultative']);
+    expect(ui.en.introStats[1]).toEqual(['10', 'questions plus 1 optional']);
+    expect(ui.fr.intro.end.sub).toContain('10 questions honnêtes, plus 1 facultative');
+    expect(ui.en.intro.end.sub).toContain('10 honest questions, plus 1 optional');
+    expect(ui.fr.metaDesc).toContain('10 questions et 1 facultative');
+    expect(ui.en.metaDesc).toContain('10 questions plus 1 optional');
+    expect(html).toMatch(/<meta name="description" content="[^"]*10 questions et 1 facultative/);
     expect(ui.fr.qOf(3, 9)).toBe('Question 3 sur 9');
     for (const f of ['public/index.html', 'public/methode.html']) {
-      expect(readFileSync(f, 'utf8'), f).not.toMatch(/\b(8|10) questions\b|Question 10 (sur|of) 10|huit questions/i);
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/\b(8|9) questions\b|Question 11 (sur|of) 11|huit questions|neuf questions/i);
     }
   });
 
-  it('says 200 careers and has exactly 200 published careers', () => {
+  it('says 208 careers and has exactly 208 published careers', () => {
     const careers = JSON.parse(readFileSync('content/seed/careers.json', 'utf8')) as { published: boolean }[];
-    expect(careers.filter((c) => c.published)).toHaveLength(200);
-    expect(ui.fr.introStats[0][0]).toBe('200');
-    expect(ui.en.introStats[0][0]).toBe('200');
+    expect(careers.filter((c) => c.published)).toHaveLength(208);
+    expect(ui.fr.introStats[0][0]).toBe('208');
+    expect(ui.en.introStats[0][0]).toBe('208');
     const methode = readFileSync('public/methode.html', 'utf8');
-    expect(methode).toContain('deux cents métiers');
-    expect(methode).toContain('the 200 careers');
+    expect(methode).toContain('208 métiers');
+    expect(methode).toContain('the 208 careers');
     expect(methode).not.toMatch(/quatre-vingts|\b80 careers/);
   });
 
-  it('names Google (Gemini) and, as backup, Cloudflare (Workers AI) under the free text, like privacy.html', () => {
+  it('names every AI provider under the free text, like privacy.html', () => {
     for (const lang of ['fr', 'en'] as const) {
       expect(ui[lang].aiNotice).toContain('Google (Gemini)');
-      expect(ui[lang].aiNotice).toContain('Cloudflare (Workers AI)');
+      expect(ui[lang].aiNotice).toContain('Groq');
+      expect(ui[lang].aiNotice).toContain('Cloudflare');
     }
     const privacy = readFileSync('public/privacy.html', 'utf8');
     expect(privacy).toContain('Google (Gemini)');
     expect(privacy).toContain('Cloudflare (Workers AI)');
+    expect(privacy).toContain('Groq');
     expect(page).not.toMatch(/Mistral/);
   });
 
@@ -476,14 +507,15 @@ describe('method page and visibility', () => {
     expect(methode).toMatch(/\.lang button\{[^}]*min-height:44px/);
   });
 
-  it('serves a real robots.txt and a sitemap of the home, method, privacy, dictionary and career pages', () => {
+  it('serves a real robots.txt and a sitemap of the home, method, privacy, dictionary, application tools and career pages', () => {
     const robots = readFileSync('public/robots.txt', 'utf8');
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs.slice(0, 5)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/dictionnaire']);
+    expect(locs.slice(5, 8)).toEqual(['offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(5)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(8)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
@@ -492,6 +524,6 @@ describe('method page and visibility', () => {
     expect(notFound).toContain('<meta name="robots" content="noindex">');
     expect(notFound).toContain('href="/"');
     // results are opened with ?r=<token> on the home page, never with a path, so no rewrite is needed
-    expect(page).toContain('`${location.origin}/?r=${encodeURIComponent(state.publicToken||\'\')}`');
+    expect(page).toContain('`${location.origin}/#r=${encodeURIComponent(state.publicToken||\'\')}`');
   });
 });

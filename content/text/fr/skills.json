@@ -156,7 +156,7 @@
       ]
     },
     "exp-physics": {
-      "name": "Expertise en physique et ingénierie",
+      "name": "Expertise en physique",
       "proof": "Vous savez modéliser un système, monter ou régler un dispositif expérimental et confronter la mesure à la théorie.",
       "cv": "Conception et mise au point d'un banc de mesure pour [phénomène], de la modélisation à la validation expérimentale.",
       "keywords": [
@@ -185,14 +185,64 @@
         "Analyse d'impact"
       ]
     },
-    "exp-social": {
-      "name": "Expertise en sciences humaines et sociales",
-      "proof": "Vous savez enquêter auprès de personnes, comprendre leurs pratiques et tirer des conclusions solides de matériaux qualitatifs.",
-      "cv": "Conduite d'une étude qualitative auprès de [nombre] personnes (entretiens, observation, analyse thématique) sur [sujet].",
+    "exp-eng": {
+      "name": "Expertise en sciences de l'ingénieur",
+      "proof": "Vous savez concevoir un système, le dimensionner par le calcul et vérifier par des essais qu'il tient ses exigences.",
+      "cv": "Conception et dimensionnement de [système], de la modélisation aux essais de validation.",
       "keywords": [
-        "Études qualitatives",
+        "Conception et dimensionnement",
+        "Simulation numérique",
+        "Essais et validation"
+      ]
+    },
+    "exp-econ": {
+      "name": "Expertise en économie et gestion",
+      "proof": "Vous savez construire un raisonnement économique, le tester sur des données et en tirer une conclusion utile à une décision.",
+      "cv": "Analyse économique de [sujet] à partir de [source de données], avec [méthode], et présentation des résultats.",
+      "keywords": [
+        "Analyse économique",
+        "Économétrie",
+        "Aide à la décision"
+      ]
+    },
+    "exp-psy": {
+      "name": "Expertise en psychologie et sciences cognitives",
+      "proof": "Vous savez bâtir un protocole avec des participants, mesurer un comportement et interpréter les résultats sans les surestimer.",
+      "cv": "Étude auprès de [nombre] participants sur [sujet] : protocole, passation, analyse et restitution.",
+      "keywords": [
+        "Protocoles avec participants",
+        "Analyse des comportements",
+        "Facteurs humains"
+      ]
+    },
+    "exp-socio": {
+      "name": "Expertise en sociologie, science politique ou géographie",
+      "proof": "Vous savez enquêter sur un terrain, croiser entretiens, observations et données, et en tirer une analyse solide.",
+      "cv": "Enquête de terrain sur [sujet] : [nombre] entretiens, observation et analyse, avec restitution aux acteurs concernés.",
+      "keywords": [
+        "Enquête de terrain",
         "Entretiens",
-        "Analyse des usages"
+        "Analyse des politiques publiques"
+      ]
+    },
+    "exp-law": {
+      "name": "Expertise juridique",
+      "proof": "Vous savez trouver les textes applicables, les interpréter et expliquer leurs conséquences à des personnes qui ne sont pas juristes.",
+      "cv": "Analyse du cadre juridique de [sujet] et rédaction de [notes, avis ou recommandations].",
+      "keywords": [
+        "Veille juridique",
+        "Analyse de textes",
+        "Rédaction de notes juridiques"
+      ]
+    },
+    "exp-hum": {
+      "name": "Expertise en lettres, langues, histoire ou arts",
+      "proof": "Vous savez rassembler des sources, en évaluer la fiabilité et en tirer un texte clair et argumenté.",
+      "cv": "Constitution et analyse d'un corpus de [nombre] documents sur [sujet], puis rédaction de [type de texte].",
+      "keywords": [
+        "Analyse de sources",
+        "Constitution de corpus",
+        "Rédaction argumentée"
       ]
     },
     "exp-math": {

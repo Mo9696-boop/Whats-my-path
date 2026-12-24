@@ -1,16 +1,20 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
-  FIELD_BONUS,
+  FIELD_CORE,
+  FIELD_OPEN,
   FIELD_PENALTY,
+  FIELD_POSSIBLE,
   LEVEL_GOOD_MIN,
   LEVEL_TOP_MIN,
   OVERQUALIFIED_PENALTY,
-  TOP_SECTOR_CAP,
+  SKILL_POINTS,
+  VARIETY_GAP,
   careerLevel,
   diversifyTop,
   fieldTerm,
   scoreCareers,
+  skillTerm,
 } from '../../src/engine/score';
 import { buildResult } from '../../src/engine/result';
 import { loadSeedContent } from '../helpers/content';
@@ -60,20 +64,26 @@ const capped = (s: Answers & { id: string }): Answers => {
 };
 
 describe('field affinity', () => {
-  it('gives the bonus when the field is listed or the career is open to every field', () => {
-    expect(fieldTerm('physics', ['physics', 'math'])).toBe(FIELD_BONUS);
-    expect(fieldTerm('social', ['any'])).toBe(FIELD_BONUS);
-    expect(fieldTerm('social', undefined)).toBe(FIELD_BONUS);
+  it('ranks the natural background above a credible one, and an open career in between', () => {
+    expect(fieldTerm('physics', { physics: 2, math: 1 })).toBe(FIELD_CORE);
+    expect(fieldTerm('math', { physics: 2, math: 1 })).toBe(FIELD_POSSIBLE);
+    expect(fieldTerm('math', { physics: 1, math: 1 })).toBe(FIELD_OPEN);
+    expect(fieldTerm('law', { any: 2 })).toBe(FIELD_CORE);
+  });
+
+  it('still reads the broad fields of older answers', () => {
+    expect(fieldTerm('social', { psy: 2 })).toBe(FIELD_CORE);
+    expect(fieldTerm('psy', { social: 2 })).toBe(FIELD_CORE);
   });
 
   it('penalises a field-specific career for another field, never for "other"', () => {
-    expect(fieldTerm('social', ['life_sci', 'chemistry'])).toBe(FIELD_PENALTY);
-    expect(fieldTerm('other', ['life_sci', 'chemistry'])).toBe(0);
+    expect(fieldTerm('law', { life_sci: 2, chemistry: 1 })).toBe(FIELD_PENALTY);
+    expect(fieldTerm('other', { life_sci: 2, chemistry: 1 })).toBe(0);
   });
 
-  it('moves the score by bonus minus penalty between a matching and a foreign field', () => {
+  it('costs at least the field bonus and penalty to come from a foreign field', () => {
     const lab = career({ fields: ['life_sci'] });
-    expect(scoreOf(base, lab)! - scoreOf({ ...base, field: 'social' }, lab)!).toBe(FIELD_BONUS - FIELD_PENALTY);
+    expect(scoreOf(base, lab)! - scoreOf({ ...base, field: 'socio' }, lab)!).toBeGreaterThanOrEqual(FIELD_CORE - FIELD_PENALTY);
   });
 
   it('every career lists known field ids, or exactly ["any"]', () => {
@@ -87,24 +97,23 @@ describe('field affinity', () => {
   });
 
   it('a social sciences profile gets no lab-only career in its top 5', () => {
-    const social: Answers = { ...base, edu: 'pg', field: 'social', cats: ['bench', 'design', 'data'], goals: ['industry', 'consulting', 'open'] };
+    const social: Answers = { ...base, edu: 'pg', field: 'socio', cats: ['bench', 'design', 'data'], goals: ['industry', 'consulting', 'open'] };
     const top = scoreCareers(social, content.careers).slice(0, 5);
     const byId = new Map(content.careers.map((c) => [c.id, c]));
     for (const s of top) {
       const f = byId.get(s.id)!.fields!;
-      expect(f.includes('any') || f.includes('social'), s.id).toBe(true);
+      expect(f.includes('any') || f.includes('socio'), s.id).toBe(true);
     }
   });
 });
 
 describe('category term', () => {
-  it('is 60 × matches / sqrt(career categories × user categories): no bias toward few-category careers', () => {
+  it('has no bias toward few-category careers', () => {
     const one = career({ categories: ['data'] });
     const three = career({ categories: ['data', 'synthesis', 'strategy'] });
     const a = { ...base, cats: ['data', 'synthesis', 'strategy'] };
     // same goal, stage and field terms: the difference is the category term alone
-    expect(scoreOf(a, three)! - scoreOf(a, one)!).toBe(Math.round(60 - 60 / Math.sqrt(3)));
-    expect(scoreOf(a, three)!).toBeGreaterThan(scoreOf(a, one)!);
+    expect(scoreOf(a, three)! - scoreOf(a, one)!).toBeCloseTo(45 - 45 / Math.sqrt(3), 0);
   });
 
   it('still excludes careers with no category in common', () => {
@@ -113,35 +122,13 @@ describe('category term', () => {
 });
 
 describe('ordering', () => {
-  it('puts a career of the user’s field before an off-field one at equal score', () => {
-    // off-field: 2 of 2 categories and the goal; in-field: 1 category and no goal, tuned to the same score
-    const a = { ...base, field: 'social', cats: ['data', 'bench'], goals: ['rd'] };
-    const off = career({ categories: ['data', 'bench'], goals: ['rd'], fields: ['physics'] });
-    const own = career({ categories: ['data', 'bench'], goals: ['policy'], fields: ['social'], max_stage: 2 });
-    expect(scoreOf(a, off)).toBe(scoreOf(a, own));
-    expect(scoreCareers(a, [off, own]).map((s) => s.id)).toEqual([own.id, off.id]);
-  });
-
-  it('breaks ties by goal match first', () => {
+  it('puts a career that matches a direction before one kept by « open » alone', () => {
     const noGoal = career({ goals: ['policy'] });
     const goal = career({ goals: ['rd'] });
-    const a = { ...base, goals: ['rd', 'open'] }; // "open" gives both the 25 goal points
-    const got = scoreCareers(a, [noGoal, goal]);
-    expect(got[0].score).toBe(got[1].score);
-    expect(got.map((c) => c.id)).toEqual([goal.id, noGoal.id]);
+    expect(scoreCareers({ ...base, goals: ['rd', 'open'] }, [noGoal, goal]).map((c) => c.id)).toEqual([goal.id, noGoal.id]);
   });
 
-  it('then by value bonus', () => {
-    // 3 of 4 categories for 4 picks (45) and 2 of 2 categories plus the teaching bonus (42.43 + 3) both round to 45
-    const a = { ...base, cats: ['data', 'design', 'synthesis', 'communication'], values: ['teaching'] };
-    const noBonus = career({ sector: 'pharma-rd', categories: ['data', 'design', 'synthesis', 'ops'] });
-    const bonus = career({ sector: 'commercial-science', categories: ['data', 'communication'] });
-    const got = scoreCareers(a, [noBonus, bonus]);
-    expect(got[0].score).toBe(got[1].score);
-    expect(got.map((c) => c.id)).toEqual([bonus.id, noBonus.id]);
-  });
-
-  it('then by catalogue order', () => {
+  it('keeps the catalogue order at equal score', () => {
     const first = career();
     const second = career();
     expect(scoreCareers(base, [first, second]).map((c) => c.id)).toEqual([first.id, second.id]);
@@ -210,19 +197,25 @@ describe('overqualification (max_stage)', () => {
 });
 
 describe('top 5 diversity', () => {
-  it(`keeps at most ${TOP_SECTOR_CAP} careers of one sector in the top 5, the rest just after`, () => {
-    const items = ['a1', 'a2', 'a3', 'b1', 'a4', 'c1', 'd1', 'a5'].map((id) => ({ id }));
+  it('puts other sectors first beyond two careers of one sector, the rest just after', () => {
+    const items = ['a1', 'a2', 'a3', 'b1', 'a4', 'c1', 'd1', 'a5'].map((id) => ({ id, score: 80 }));
     const got = diversifyTop(items, (id) => id[0]).map((x) => x.id);
     expect(got).toEqual(['a1', 'a2', 'b1', 'c1', 'd1', 'a3', 'a4', 'a5']);
   });
 
-  it('applies to the real catalogue for every fixture profile', () => {
-    const sectorOf = new Map(content.careers.map((c) => [c.id, c.sector]));
-    for (const s of sets) {
-      const top = scoreCareers(capped(s), content.careers).slice(0, 5);
-      const count = new Map<string, number>();
-      for (const c of top) count.set(sectorOf.get(c.id)!, (count.get(sectorOf.get(c.id)!) ?? 0) + 1);
-      for (const [sec, n] of count) expect(n, `${s.id} ${sec}`).toBeLessThanOrEqual(TOP_SECTOR_CAP);
-    }
+  it('never puts a clearly weaker career first for the sake of variety', () => {
+    const items = [['a1', 90], ['a2', 88], ['a3', 86], ['a4', 85], ['b1', 85 - VARIETY_GAP], ['c1', 60]].map(([id, score]) => ({ id: String(id), score: Number(score) }));
+    expect(diversifyTop(items, (id) => id[0]).map((x) => x.id)).toEqual(['a1', 'a2', 'a3', 'b1', 'a4', 'c1']);
+  });
+});
+
+describe('skills', () => {
+  const skills = [{ id: 'lab-bio', k: 'core' as const }, { id: 'q-gxp', k: 'plus' as const }];
+  it('counts a required skill twice, and stays neutral when the question was skipped', () => {
+    expect(skillTerm(['lab-bio'], skills)).toBeCloseTo((SKILL_POINTS * 2) / 3);
+    expect(skillTerm(['q-gxp'], skills)).toBeCloseTo(SKILL_POINTS / 3);
+    expect(skillTerm(['data-ml'], skills)).toBe(0);
+    expect(skillTerm(undefined, skills)).toBe(SKILL_POINTS / 2);
+    expect(skillTerm([], skills)).toBe(SKILL_POINTS / 2);
   });
 });

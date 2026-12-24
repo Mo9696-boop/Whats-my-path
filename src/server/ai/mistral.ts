@@ -1,7 +1,9 @@
 import { z } from 'zod';
+import type { AnalysisSections } from '../../engine/types';
 import type { AiInput, AiProvider } from './provider';
 import { buildPrompt } from './prompt';
 import { sectionsSchema } from './gemini';
+import type { AiTask, AiTaskResult, TaskRunner } from './task';
 
 export const MISTRAL_TIMEOUT_MS = 25_000;
 const URL = 'https://api.mistral.ai/v1/chat/completions';
@@ -20,6 +22,12 @@ export const MISTRAL_SCHEMA = {
   required: ['opening', 'strengths', 'careerFit', 'challenge', 'nextSteps'],
   additionalProperties: false,
 } as const;
+
+/** The personal analysis as a generic structured task. */
+export function analysisTask(input: AiInput): AiTask<AnalysisSections> {
+  const { system, user } = buildPrompt(input);
+  return { name: 'analysis', system, user, schema: MISTRAL_SCHEMA, parse: sectionsSchema, temperature: 0.7, maxTokens: 4096 };
+}
 
 const envelopeSchema = z.object({
   choices: z
@@ -48,7 +56,7 @@ export function makeMistralProvider(apiKey: string, model: string, timeoutMs = M
 }
 
 /** Groq (OpenAI-compatible). gpt-oss models reason; 'low' keeps the answer fast. */
-export function makeGroqProvider(apiKey: string, model: string, timeoutMs = GROQ_TIMEOUT_MS): AiProvider {
+export function makeGroqProvider(apiKey: string, model: string, timeoutMs = GROQ_TIMEOUT_MS): AiProvider & TaskRunner {
   return makeChatCompletionsProvider('groq', GROQ_URL, apiKey, model, timeoutMs, model.includes('gpt-oss') ? { reasoning_effort: 'low' } : {});
 }
 
@@ -60,75 +68,80 @@ function makeChatCompletionsProvider(
   model: string,
   timeoutMs: number,
   extra: Record<string, unknown>,
-): AiProvider {
+): AiProvider & TaskRunner {
   // Error messages are fixed strings: never the API key, never the response body.
   const fail = (what: string): never => {
     throw new Error(`${name}: ${what}`);
   };
+  async function run<T>(task: AiTask<T>): Promise<AiTaskResult<T>> {
+    const body = JSON.stringify({
+      model,
+      messages: [
+        { role: 'system', content: task.system },
+        { role: 'user', content: task.user },
+      ],
+      response_format: { type: 'json_schema', json_schema: { name: task.name, schema: task.schema, strict: true } },
+      temperature: task.temperature,
+      max_tokens: task.maxTokens,
+      ...extra,
+      ...(task.effort && 'reasoning_effort' in extra ? { reasoning_effort: task.effort } : {}),
+    });
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    let status: number;
+    let raw: string;
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
+        body,
+        signal: controller.signal,
+      });
+      status = res.status;
+      raw = await res.text();
+    } catch {
+      return fail(controller.signal.aborted ? 'timeout' : 'request failed');
+    } finally {
+      clearTimeout(timer);
+    }
+    if (status < 200 || status >= 300) return fail(`http ${status}`);
+
+    let envelope: unknown;
+    try {
+      envelope = JSON.parse(raw);
+    } catch {
+      return fail('response is not JSON');
+    }
+    const env = envelopeSchema.safeParse(envelope);
+    if (!env.success) return fail('unexpected response shape');
+
+    const reason = env.data.choices[0].finish_reason;
+    if (reason !== 'stop') return fail(`finish ${reason && FINISH_REASONS.has(reason) ? reason : 'unknown'}`);
+
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(env.data.choices[0].message.content);
+    } catch {
+      return fail('model output is not JSON');
+    }
+    const value = task.parse.safeParse(parsed);
+    if (!value.success) return fail(`model output does not match the ${task.name} schema`);
+
+    return {
+      value: value.data,
+      inputTokens: env.data.usage?.prompt_tokens ?? 0,
+      outputTokens: env.data.usage?.completion_tokens ?? 0,
+      model,
+    };
+  }
   return {
     name,
     model,
+    run,
     async generate(input: AiInput) {
-      const { system, user } = buildPrompt(input);
-      const body = JSON.stringify({
-        model,
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: user },
-        ],
-        response_format: { type: 'json_schema', json_schema: { name: 'analysis', schema: MISTRAL_SCHEMA, strict: true } },
-        temperature: 0.7,
-        max_tokens: 4096,
-        ...extra,
-      });
-
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
-      let status: number;
-      let raw: string;
-      try {
-        const res = await fetch(url, {
-          method: 'POST',
-          headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
-          body,
-          signal: controller.signal,
-        });
-        status = res.status;
-        raw = await res.text();
-      } catch {
-        return fail(controller.signal.aborted ? 'timeout' : 'request failed');
-      } finally {
-        clearTimeout(timer);
-      }
-      if (status < 200 || status >= 300) return fail(`http ${status}`);
-
-      let envelope: unknown;
-      try {
-        envelope = JSON.parse(raw);
-      } catch {
-        return fail('response is not JSON');
-      }
-      const env = envelopeSchema.safeParse(envelope);
-      if (!env.success) return fail('unexpected response shape');
-
-      const reason = env.data.choices[0].finish_reason;
-      if (reason !== 'stop') return fail(`finish ${reason && FINISH_REASONS.has(reason) ? reason : 'unknown'}`);
-
-      let parsed: unknown;
-      try {
-        parsed = JSON.parse(env.data.choices[0].message.content);
-      } catch {
-        return fail('model output is not JSON');
-      }
-      const sections = sectionsSchema.safeParse(parsed);
-      if (!sections.success) return fail('model output does not match the analysis schema');
-
-      return {
-        sections: sections.data,
-        inputTokens: env.data.usage?.prompt_tokens ?? 0,
-        outputTokens: env.data.usage?.completion_tokens ?? 0,
-        model,
-      };
+      const { value, ...rest } = await run(analysisTask(input));
+      return { sections: value, ...rest };
     },
   };
 }

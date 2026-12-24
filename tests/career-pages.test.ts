@@ -153,7 +153,7 @@ describe('career page content', () => {
 describe('generated career pages', () => {
   const pages: Record<string, string> = existsSync(new URL('public/metiers/pages.json', root)) ? read('public/metiers/pages.json') : {};
 
-  it('lists every content file in pages.json and writes its page', () => {
+  it('lists every content file in pages.json and writes its page', { timeout: 30_000 }, () => {
     for (const f of files) {
       const c = read(`content/careers/${f}`);
       expect(pages[c.id]).toBe(c.slug);

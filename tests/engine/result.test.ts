@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { buildResult } from '../../src/engine/result';
+import { buildResult, roadmapContext } from '../../src/engine/result';
 import { buildTemplateAnalysis } from '../../src/engine/analysis';
 import { buildRoadmap } from '../../src/engine/roadmap';
 import { careerLevel } from '../../src/engine/score';
@@ -37,7 +37,7 @@ describe('buildResult', () => {
         if (i > 0) expect(c.score).toBeLessThanOrEqual(snapshot.careers[i - 1].score);
       }
       expect(snapshot.analysis).toEqual(buildTemplateAnalysis(answers, profileId, lang));
-      expect(snapshot.roadmap).toEqual(buildRoadmap(answers, profileId, lang));
+      expect(snapshot.roadmap).toEqual(buildRoadmap(answers, profileId, lang, roadmapContext(snapshot.careers, content, lang)));
     });
   }
 

@@ -32,6 +32,8 @@ h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;backgrou
 h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
 p,li{color:var(--ink2);margin-bottom:.6rem}
 ul{padding-left:1.25rem;margin-bottom:.6rem}
+summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700;color:var(--ink)}
+summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
 a{color:var(--route);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
 strong{color:var(--ink);font-weight:700}
@@ -70,23 +72,41 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 <p>Je m'appelle <strong>Mohamad AL HAJJ</strong>, je suis docteur en oncologie. J'ai conçu et développé cet outil seul, pour celles et ceux qui se posent les mêmes questions que moi à l'époque. Il est gratuit, sans compte et sans publicité.</p>
 
 <h2>Comment votre résultat est calculé</h2>
-<p>Le calcul est simple et déterministe : les mêmes réponses donnent toujours le même résultat. Aucune IA n'intervient dans le classement des métiers. Pour chacun des deux cents métiers du catalogue, tous hors du monde académique, j'additionne des points :</p>
+<p>Les mêmes réponses donnent toujours le même résultat, et aucune IA n'intervient dans le classement. J'ai décrit chacun des 208 métiers à partir de sa fiche et des offres d'emploi qu'elle cite. Le résultat sépare trois choses, parce qu'un métier peut vous plaire sans vous être ouvert aujourd'hui.</p>
 <ul>
-<li><strong>Ce qui vous donne de l'énergie</strong> (3 choix au plus) : c'est le poids le plus lourd. Plus vos choix recoupent les activités principales d'un métier, plus il monte. Le calcul ne favorise pas les métiers qui n'ont qu'une seule activité.</li>
-<li><strong>Votre domaine de recherche</strong> : chaque métier indique les disciplines d'où l'on y accède habituellement, ou qu'il est ouvert à toutes. Un métier qui correspond à votre domaine gagne des points ; un métier propre à d'autres disciplines en perd beaucoup. Si vous avez choisi « Autre / interdisciplinaire », aucun métier n'est pénalisé.</li>
-<li><strong>Vos directions</strong> (3 choix au plus) : un métier qui correspond à l'une des directions qui vous intéressent reçoit un bonus net.</li>
-<li><strong>Votre étape</strong> (master, doctorat, docteur, postdoc) : un métier qui demande plus d'expérience que vous n'en avez perd quelques points, sans être exclu. À l'inverse, un poste prévu pour un niveau d'études inférieur au vôtre perd des points, parce que vous y seriez surqualifié. À score égal, un métier ouvert à votre domaine passe devant.</li>
-<li><strong>Vos valeurs</strong> (3 choix au plus) : elles ajoutent un petit bonus aux métiers qui y répondent le mieux, par exemple la R&amp;D en entreprise pour la liberté intellectuelle.</li>
+<li><strong>Votre envie</strong> : activités, directions, valeurs, façon de travailler, rapport au risque. Rien d'autre.</li>
+<li><strong>Votre accès aujourd'hui</strong> : expérience, diplômes, discipline, compétences clés, comparés à ce que demandent les annonces lues.
+<ul>
+<li>« Accessible dès maintenant » : au moins une annonce lue s'ouvre à un profil comme le vôtre.</li>
+<li>« Accessible après une préparation ciblée » : ce qui manque peut se préparer.</li>
+<li>« Piste à plus long terme » : un doctorat ou un postdoc ne suffit pas. Je propose alors un métier par lequel passer.</li>
+<li>« À préciser » : il me manque une réponse, ou les annonces ne tranchent pas.</li>
+</ul></li>
+<li><strong>L'effort</strong> : quelques semaines, quelques mois, un an ou plus. C'est mon estimation à partir de ce qui manque, pas une donnée mesurée.</li>
 </ul>
-<p>Les métiers sont ensuite classés. Je vous montre les 5 premiers, avec au plus deux métiers d'un même secteur pour que les pistes restent variées, puis jusqu'à 10 autres pistes. Plutôt qu'un pourcentage, qui donnerait une fausse impression de précision, chaque métier reçoit un niveau : « Très bon choix », « Bon choix » ou « À explorer ». En cas d'égalité, le métier qui correspond à vos directions passe devant, puis celui qui répond à vos valeurs.</p>
-<p>Votre <strong>type de profil</strong> vient de ce qui vous donne de l'énergie, de vos valeurs, de votre façon de travailler et de votre rapport au risque. Votre <strong>échéance</strong> (fin de thèse ou de contrat) fixe le rythme du plan sur 90 jours : exploration, préparation ou recherche active. Votre <strong>pays</strong> sert à proposer des ressources françaises quand vous êtes en France.</p>
-<p>Le texte libre, si vous le remplissez, ne change pas le classement. Il sert seulement, si vous le demandez, à rédiger une analyse personnelle par IA (voir la page <a href="/privacy">Confidentialité</a>).</p>
+<details><summary>Les points, en détail</summary>
+<ul>
+<li><strong>Activités</strong> : jusqu'à 45 points. <strong>Directions</strong> : jusqu'à 22. <strong>Façon de travailler</strong> : jusqu'à 10. <strong>Risque</strong> : jusqu'à 7. <strong>Valeurs</strong> : quelques points.</li>
+<li><strong>Compétences</strong> : jusqu'à 16 points ; une compétence clé compte double. Sans réponse, chaque métier reçoit la moitié.</li>
+<li><strong>Discipline</strong> : 14 points si c'est la voie naturelle, 6 si elle est crédible, 8 si le métier est ouvert à tous. Un métier réservé à d'autres disciplines perd 30 points.</li>
+<li><strong>Accès</strong> : 8 points si le métier est accessible, 3 après préparation, 4 s'il manque une réponse, 12 de moins pour une piste à long terme. Une spécialité exigée compte aussi, et l'effort pèse plus si vous êtes pressé.</li>
+<li>Un poste prévu pour un niveau d'études inférieur au vôtre perd 15 points par niveau.</li>
+<li>La première piste est toujours un métier que vous pouvez atteindre, dès qu'il en existe un assez proche de vos réponses. Une seule des trois premières peut être à long terme. Les secteurs sont variés tant que l'écart reste sous 5 points.</li>
+</ul></details>
+<p>Je n'affiche pas de pourcentage : il donnerait une fausse impression de précision. Votre pays ne change pas le classement, et je n'ai pas de données par région. Le texte libre non plus : il sert seulement, si vous le demandez, à rédiger une analyse par IA (voir <a href="/privacy">Confidentialité</a>).</p>
+<p>Le profil (par exemple « Penseur des données ») résume vos préférences déclarées. Ce n'est pas une mesure psychologique, et il ne change pas le classement.</p>
+
+<h2>Ce que j'ai vérifié, et ce qui reste à prouver</h2>
+<ul>
+<li>Le classement est testé sur 30 profils inventés, avec les métiers attendus et à éviter décidés à part. Dans presque tous les cas, la première piste convient.</li>
+<li>Ces profils ont été écrits avec l'aide d'une IA. Aucun recruteur n'a validé ces résultats : ils restent provisoires.</li>
+<li>Chaque exigence vient de quelques annonces, pas de tout le marché. Vérifiez toujours avec les offres du moment.</li>
+</ul>
 
 <h2>Ce que cet outil n'est pas</h2>
 <ul>
 <li>Ce n'est <strong>pas un test psychométrique validé</strong>. Les questions et les pondérations viennent de mon expérience et de ma connaissance des métiers, pas d'une étude scientifique.</li>
 <li>Ce n'est ni un conseil d'orientation individuel, ni une promesse d'embauche. C'est une carte pour savoir où regarder en premier.</li>
-<li>« À explorer » ne veut pas dire « non » : c'est une piste qui demande plus de vérifications de votre part.</li>
 </ul>
 
 <h2>Sources et chiffres</h2>
@@ -108,23 +128,41 @@ footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 <p>My name is <strong>Mohamad AL HAJJ</strong> and I hold a PhD in oncology. I designed and built this tool on my own, for people asking the questions I was asking back then. It is free, with no account and no ads.</p>
 
 <h2>How your result is computed</h2>
-<p>The calculation is simple and deterministic: the same answers always give the same result. No AI is involved in ranking the careers. For each of the 200 careers in the catalogue, all outside academia, I add up points:</p>
+<p>The same answers always give the same result, and no AI is involved in the ranking. I described each of the 208 careers from its page and the job ads it cites. The result separates three things, because a career can appeal to you without being open to you today.</p>
 <ul>
-<li><strong>What energizes you</strong> (3 choices at most): this weighs the most. The more your choices overlap with a career's main activities, the higher it ranks. The calculation does not favour careers that have a single activity.</li>
-<li><strong>Your research field</strong>: each career lists the disciplines people usually come from, or says it is open to all. A career that matches your field gains points; a career specific to other disciplines loses many. If you chose "Other / Interdisciplinary", no career is penalised.</li>
-<li><strong>Your directions</strong> (3 choices at most): a career that matches one of the directions you picked gets a clear bonus.</li>
-<li><strong>Your stage</strong> (Master's, PhD, PhD graduate, postdoc): a career that asks for more experience than you have loses a few points, without being excluded. Conversely, a post meant for a lower level of study than yours loses points, because you would be overqualified. At equal scores, a career open to your field comes first.</li>
-<li><strong>Your values</strong> (3 choices at most): they add a small bonus to the careers that fit them best, for example industry R&amp;D for intellectual freedom.</li>
+<li><strong>Your interest</strong>: activities, directions, values, way of working, attitude to risk. Nothing else.</li>
+<li><strong>Your access today</strong>: experience, degrees, field and key skills, compared with what the ads I read ask for.
+<ul>
+<li>"Ready to apply": at least one ad I read is open to a profile like yours.</li>
+<li>"Ready after targeted preparation": what is missing can be prepared.</li>
+<li>"Longer-term possibility": a doctorate or a postdoc is not enough. I then suggest a career to go through first.</li>
+<li>"One answer missing": I lack an answer, or the ads do not settle it.</li>
+</ul></li>
+<li><strong>The effort</strong>: a few weeks, a few months, a year or more. It is my estimate from what is missing, not measured data.</li>
 </ul>
-<p>The careers are then ranked. I show you the top 5, with at most two careers from the same sector so the paths stay varied, then up to 10 more paths. Instead of a percentage, which would suggest a precision that is not there, each career gets a level: "Very good fit", "Good fit" or "Worth exploring". On a tie, the career that matches your directions comes first, then the one that fits your values.</p>
-<p>Your <strong>profile type</strong> comes from what energizes you, your values, how you work and how you relate to risk. Your <strong>timeline</strong> (end of your PhD or contract) sets the pace of the 90-day plan: exploration, preparation or active search. Your <strong>country</strong> is used to suggest French resources when you are in France.</p>
-<p>The free text, if you fill it in, does not change the ranking. It is only used, if you ask for it, to write a personal analysis with AI (see the <a href="/privacy">Privacy</a> page).</p>
+<details><summary>The points, in detail</summary>
+<ul>
+<li><strong>Activities</strong>: up to 45 points. <strong>Directions</strong>: up to 22. <strong>Way of working</strong>: up to 10. <strong>Risk</strong>: up to 7. <strong>Values</strong>: a few points.</li>
+<li><strong>Skills</strong>: up to 16 points; a key skill counts double. Without an answer, every career gets half.</li>
+<li><strong>Field</strong>: 14 points if it is the natural route, 6 if it is a credible one, 8 if the career is open to all. A career reserved for other fields loses 30 points.</li>
+<li><strong>Access</strong>: 8 points if the career is within reach, 3 after preparation, 4 if an answer is missing, 12 less for a longer-term path. A required speciality counts too, and the effort weighs more if you are in a hurry.</li>
+<li>A post meant for a lower level of study than yours loses 15 points per level.</li>
+<li>The first path is always a career you can reach, as soon as one is close enough to your answers. Only one of the first three can be longer-term. Sectors are varied as long as the gap stays under 5 points.</li>
+</ul></details>
+<p>I show no percentage: it would suggest a precision that is not there. Your country does not change the ranking, and I have no regional data. Nor does the free text: it is only used, if you ask for it, to write an AI analysis (see <a href="/privacy">Privacy</a>).</p>
+<p>The profile (for example "Data Thinker") sums up the preferences you stated. It is not a psychological measure, and it does not change the ranking.</p>
+
+<h2>What I have checked, and what remains to be proved</h2>
+<ul>
+<li>The ranking is tested on 30 invented profiles, with the careers to expect and to avoid decided separately. In nearly every case, the first path is suitable.</li>
+<li>These profiles were written with the help of an AI. No recruiter has validated these results: they remain provisional.</li>
+<li>Each requirement comes from a few ads, not from the whole market. Always check against current openings.</li>
+</ul>
 
 <h2>What this tool is not</h2>
 <ul>
 <li>It is <strong>not a validated psychometric test</strong>. The questions and weights come from my experience and my knowledge of these careers, not from a scientific study.</li>
 <li>It is neither individual career counselling nor a promise of a job. It is a map of where to look first.</li>
-<li>"Worth exploring" does not mean "no": it is a path that needs more checking on your side.</li>
 </ul>
 
 <h2>Sources and figures</h2>

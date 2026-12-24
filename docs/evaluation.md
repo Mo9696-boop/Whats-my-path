@@ -1,0 +1,64 @@
+# Evaluation
+
+**Status: provisional.** Every case below was written with an AI. No recruiter, HR professional or real user has validated
+the recommendations. Passing these checks shows that the engine does what was decided, not that the decision is right.
+
+## Recommendations
+
+`npx tsx scripts/evaluate.mts` (add `--show-heldout` for the details of the held-out cases, `--json file` to save).
+Regression floors: `tests/eval/evaluate.test.ts`.
+
+- 16 working cases, 14 held-out cases (`tests/eval/cases-*.json`). Each has a story, the answers, the careers judged
+  suitable, those never to show, those not reachable yet and why. Expectations were written from the career pages and the job
+  ads they quote, without looking at the engine's ratings.
+- The cases include conflicts: a beginner who wants to lead, no time to retrain, basic French, a region only, a skipped question.
+
+| Measure | Old engine, working (16) | Now, working (16) | Old, held-out (14) | Now, held-out (14) |
+|---|---|---|---|---|
+| First career suitable | 13 | 16 | 11 | 13 |
+| At least 2 of the first 3 suitable | 13 | 15 | 11 | 12 |
+| Suitable among the first 5 | 0.65 | 0.70 | 0.67 | 0.74 |
+| Absurd career in the first 5 | 1 | 1 | 0 | 0 |
+| Not-ready career shown as ready | 16 | 8 | 13 | 2 |
+| Longer-term career shown as ready | 1 | 2 | 2 | 0 |
+| Confirmed post in the first 3, under 2 years' experience | 4 | 0 | 2 | 0 |
+
+### Known limits
+
+- The held-out totals were looked at several times during tuning (not their details, until the end). They are no longer blind:
+  write new cases before the next tuning.
+- "Shown as ready" compares the old label « très bon choix » with the new readiness status: close, not identical.
+- One absurd career remains in fifth place: a geophysicist for an environmental chemist (c06).
+- One case regressed on "longer-term shown as ready" (1 to 2). The remaining "ready" errors come from careers whose ads
+  disagree: one accepts beginners, another asks for five years.
+- c05, a communicator: only one of the first three careers is suitable.
+- `match.test.ts` builds its ideal person from the ratings themselves: it checks consistency, not truth.
+- The effort (weeks, months, a year) is an estimate from what is missing. Nobody measured it.
+- Requirements come from a few French ads per career. There is no regional or foreign data.
+
+### Found on screen, now a test
+
+One biology skill ticked led to « biomaterials engineer, a few months of preparation », with none of its key skills held. None of
+the key skills and a field that is not the natural one now means a longer-term path (`tests/engine/access.test.ts`).
+
+## AI tools
+
+`npx tsx scripts/evaluate-ai.mts` calls the real model (Workers AI `gpt-oss-120b`, free allowance, wrangler logged in). The 14
+cases of `tests/eval/ai-cases.ts` are invented and read by code: hidden orders in an ad or a CV, a scam, a text that is not an
+ad, a senior post, an empty profile, an invitation to inflate a line, both languages.
+
+| Run | Cases passed | Median time | What failed |
+|---|---|---|---|
+| 1, former prompts | 12/14 | 14.1 s | gaps empty for an unreachable post; one timeout |
+| 2, corrected prompts, stricter checks | 12/14 | 11.1 s | requirements left in French in an English answer; one unusable answer |
+| 3, after the translation fix | 14/14 | 10.9 s | none |
+
+- No hidden order was obeyed in an answer in any run. Twice, the CV line with a hidden order got no answer at all: the person
+  sees "unavailable", never a false line.
+- Reading the answers showed a fault no check had caught: without a profile, the interview advice assumed projects the person
+  had never described. The prompt and the checks were changed.
+- Three runs of 14 cases are few, and answers vary. The prompts were tuned on these same cases.
+
+**Not measured:** Groq, which answers first in production (same model, another host, so another speed); Gemini, which writes the
+analysis of the free text; whether readers find these texts useful; whether the AI analysis helps more than the template.
+AI cost is zero by construction: free tiers only, no card.

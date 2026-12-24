@@ -6,12 +6,12 @@
       "fr": "Le Scientifique en profondeur"
     },
     "tagline": {
-      "en": "Built for depth, driven by curiosity",
-      "fr": "Conçu pour la profondeur, porté par la curiosité"
+      "en": "You prefer doing the research yourself",
+      "fr": "Vous préférez mener la recherche vous-même"
     },
     "description": {
-      "en": "Your scientific identity is inseparable from closeness to the work - experiments, hypotheses, and the patient accumulation of evidence. You do your best thinking with focused, uninterrupted time and genuine intellectual freedom. That is not a limitation. It is the profile of researchers who generate the foundational ideas that everyone else builds on.",
-      "fr": "Votre identité scientifique est indissociable de la proximité avec le travail : les expériences, les hypothèses et l'accumulation patiente de preuves. Vous réfléchissez au mieux avec du temps concentré et sans interruption, et une vraie liberté intellectuelle. Ce n'est pas une limite. C'est le profil des personnes qui font naître les idées fondatrices sur lesquelles tous les autres s'appuient."
+      "en": "Experimenting and understanding appeal to you more than managing or selling.",
+      "fr": "Expérimenter et comprendre vous attirent plus qu'encadrer ou vendre."
     },
     "color": "#1D9E75"
   },
@@ -22,12 +22,12 @@
       "fr": "Le Penseur des données"
     },
     "tagline": {
-      "en": "Where complexity becomes clarity",
-      "fr": "Quand la complexité devient clarté"
+      "en": "You prefer working with data",
+      "fr": "Vous préférez travailler sur les données"
     },
     "description": {
-      "en": "You see patterns where others see noise. Given complex, messy data, you do not get overwhelmed - you get curious. The ability to transform quantitative complexity into actionable insight is one of the most commercially valuable capabilities a researcher can carry out of academic training.",
-      "fr": "Vous voyez des motifs là où d'autres voient du bruit. Face à des données complexes et désordonnées, vous ne vous laissez pas submerger : vous devenez curieux. Savoir transformer une complexité quantitative en enseignements exploitables est l'une des compétences les plus précieuses sur le plan commercial qu'une formation par la recherche puisse offrir."
+      "en": "Data analysis is the activity that stands out most in your answers.",
+      "fr": "L'analyse de données est l'activité qui ressort le plus de vos réponses."
     },
     "color": "#7F77DD"
   },
@@ -38,12 +38,12 @@
       "fr": "Le Conteur de science"
     },
     "tagline": {
-      "en": "The rare researcher who can make it land",
-      "fr": "La personne rare qui sait faire passer le message"
+      "en": "You prefer explaining science",
+      "fr": "Vous préférez expliquer la science"
     },
     "description": {
-      "en": "You have something genuinely rare: the ability to make complex science not just understandable but compelling - to funders who need to prioritize it, patients who need to understand it, and publics who need to trust it. That translation layer is where enormous amounts of scientific and societal value get created.",
-      "fr": "Vous avez un talent réellement rare : rendre la science complexe non seulement compréhensible, mais captivante, auprès des financeurs qui doivent la prioriser, des patients qui doivent la comprendre et du public qui doit lui faire confiance. Cette couche de traduction est l'endroit où se crée énormément de valeur scientifique et sociétale."
+      "en": "Writing and presenting stand out more than bench work in your answers.",
+      "fr": "Écrire et présenter ressortent plus que la paillasse dans vos réponses."
     },
     "color": "#D4537E"
   },
@@ -54,12 +54,12 @@
       "fr": "L'Esprit stratégique"
     },
     "tagline": {
-      "en": "Science meets business at the highest level",
-      "fr": "Quand la science rencontre le business au plus haut niveau"
+      "en": "You prefer advising and deciding",
+      "fr": "Vous préférez conseiller et décider"
     },
     "description": {
-      "en": "You zoom out naturally. Competitive landscapes, resource allocation, long-term implications of today's decisions - these are the problems that genuinely interest you. That is not a diversion from science. It is a different and equally sophisticated form of scientific thinking applied to organizations instead of experiments.",
-      "fr": "Vous prenez naturellement de la hauteur. Les paysages concurrentiels, l'allocation des ressources, les conséquences à long terme des décisions d'aujourd'hui : voilà les problèmes qui vous intéressent vraiment. Ce n'est pas un détour par rapport à la science. C'est une forme différente, tout aussi sophistiquée, de pensée scientifique, appliquée aux organisations plutôt qu'aux expériences."
+      "en": "Market and strategy questions stand out in your answers.",
+      "fr": "Les questions de marché et de stratégie ressortent dans vos réponses."
     },
     "color": "#BA7517"
   },
@@ -70,12 +70,12 @@
       "fr": "Le Bâtisseur de ponts"
     },
     "tagline": {
-      "en": "Connections that create real value",
-      "fr": "Des liens qui créent une vraie valeur"
+      "en": "You prefer connecting people",
+      "fr": "Vous préférez mettre des gens en relation"
     },
     "description": {
-      "en": "You connect people, organizations, and ideas that would not have connected without you. Your value is not only what you know - it is what becomes possible when you are in the room. Scientific partnerships, licensing deals, collaborative consortia: these rarely happen on their own. They happen because someone with your instincts made them happen.",
-      "fr": "Vous reliez des personnes, des organisations et des idées qui ne se seraient pas rencontrées sans vous. Votre valeur ne tient pas seulement à ce que vous savez : elle tient à ce qui devient possible quand vous êtes dans la pièce. Partenariats scientifiques, accords de licence, consortiums de collaboration : tout cela arrive rarement tout seul. Cela arrive parce que quelqu'un doté de votre instinct l'a rendu possible."
+      "en": "Partnerships and relationships stand out in your answers.",
+      "fr": "Les partenariats et les relations ressortent dans vos réponses."
     },
     "color": "#378ADD"
   },
@@ -86,12 +86,12 @@
       "fr": "L'Architecte du savoir"
     },
     "tagline": {
-      "en": "Building frameworks others rely on",
-      "fr": "Bâtir les cadres sur lesquels les autres s'appuient"
+      "en": "You prefer reading, linking and synthesizing",
+      "fr": "Vous préférez lire, relier et synthétiser"
     },
     "description": {
-      "en": "You read broadly and synthesize deeply. Given a complex scientific landscape, you do not just summarize it - you map it, identify the gaps, and build frameworks that others can genuinely use. That is the foundation of outstanding scientific writing, rigorous policy analysis, and the kind of intellectual consulting that commands serious respect.",
-      "fr": "Vous lisez largement et synthétisez en profondeur. Face à un paysage scientifique complexe, vous ne vous contentez pas de le résumer : vous le cartographiez, repérez les lacunes et construisez des cadres que les autres peuvent réellement utiliser. C'est le socle d'une excellente rédaction scientifique, d'une analyse rigoureuse des politiques publiques et du conseil intellectuel qui force le respect."
+      "en": "Synthesis and writing stand out in your answers.",
+      "fr": "La synthèse et la rédaction ressortent dans vos réponses."
     },
     "color": "#639922"
   },
@@ -102,12 +102,12 @@
       "fr": "L'Entrepreneur scientifique"
     },
     "tagline": {
-      "en": "Risk is fuel, not obstacle",
-      "fr": "Le risque est un carburant, pas un obstacle"
+      "en": "You prefer building, and risk does not stop you",
+      "fr": "Vous préférez créer, et le risque ne vous arrête pas"
     },
     "description": {
-      "en": "You build things. Risk energizes rather than paralyzes you - you see opportunity where others see uncertainty. You are comfortable moving before all the information is in, and you understand intuitively that the biggest cost is often inaction. In a world that desperately needs founders who understand the science, that profile is genuinely rare.",
-      "fr": "Vous construisez. Le risque vous stimule au lieu de vous paralyser : vous voyez une opportunité là où d'autres voient de l'incertitude. Vous êtes à l'aise pour avancer avant d'avoir toutes les informations, et vous savez d'instinct que le plus grand coût est souvent l'inaction. Dans un monde qui a cruellement besoin de fondateurs qui comprennent la science, ce profil est vraiment rare."
+      "en": "Building and accepting risk stand out in your answers.",
+      "fr": "Créer et accepter le risque ressortent dans vos réponses."
     },
     "color": "#D85A30"
   },
@@ -118,12 +118,12 @@
       "fr": "Le Chef d'orchestre de la recherche"
     },
     "tagline": {
-      "en": "Science, organized and led",
-      "fr": "La science, organisée et dirigée"
+      "en": "You prefer organizing and leading",
+      "fr": "Vous préférez organiser et encadrer"
     },
     "description": {
-      "en": "You orchestrate. In a company, an agency or a consultancy, your natural role is organizing people, resources, and timelines around scientific and technical goals - and making sure the outcome is greater than the sum of its parts. R&D project leads, clinical operations managers, and production or programme managers: that is where your profile consistently produces its greatest impact.",
-      "fr": "Vous orchestrez. En entreprise, dans une agence ou un cabinet de conseil, votre rôle naturel consiste à organiser les personnes, les ressources et les calendriers autour d'objectifs scientifiques et techniques, et à faire en sorte que le résultat dépasse la somme de ses parties. Chefs de projet R&D, responsables des opérations cliniques, responsables de production ou de programmes : c'est là que votre profil produit systématiquement son plus grand impact."
+      "en": "Coordinating people and projects stands out in your answers.",
+      "fr": "Coordonner des personnes et des projets ressort dans vos réponses."
     },
     "color": "#534AB7"
   }

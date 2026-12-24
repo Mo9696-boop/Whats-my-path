@@ -1,0 +1,2796 @@
+{
+ "r-d-scientist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "l'une des offres consultées demandait un an d'expérience, les deux autres plus de trois ans",
+  "mixed": true,
+  "bridge": [
+   "phd-research-scientist-industry",
+   "process-development-scientist",
+   "r-d-project-manager"
+  ]
+ },
+ "r-d-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "de deux à cinq ans dans l'offre de référence",
+  "mixed": true,
+  "bridge": [
+   "applied-research-engineer",
+   "r-d-project-manager",
+   "biotechnology-engineer"
+  ]
+ },
+ "applied-research-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "l'offre de référence acceptait un niveau licence ou BTS, avec deux à cinq ans d'expérience en laboratoire de recherche et développement, d'analyse ou de microfluidique",
+  "bridge": [
+   "r-d-engineer",
+   "biotechnology-engineer",
+   "r-d-project-manager"
+  ]
+ },
+ "phd-research-scientist-industry": {
+  "entry": "some",
+  "years": 2,
+  "degree": "phd",
+  "quote": "Une expérience en découverte précoce de médicaments, de plus de deux ans à plus de dix ans selon les offres.",
+  "mixed": true,
+  "bridge": [
+   "in-vitro-pharmacologist",
+   "immunology-oncology-scientist"
+  ]
+ },
+ "r-d-department-director": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "les offres consultées demandent une expérience d'encadrement et plusieurs années en entreprise",
+  "mixed": true,
+  "manages": true,
+  "bridge": [
+   "phd-research-scientist-industry",
+   "r-d-project-manager",
+   "in-vitro-pharmacologist"
+  ]
+ },
+ "biotechnology-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Au moins deux ans de laboratoire en entreprise, en recherche ou en développement de procédés.",
+  "mixed": true,
+  "bridge": [
+   "r-d-engineer",
+   "molecular-cell-biologist",
+   "applied-research-engineer"
+  ]
+ },
+ "r-d-project-manager": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "au moins un an pour le poste junior, au moins cinq ans pour le poste senior",
+  "mixed": true,
+  "bridge": [
+   "r-d-engineer",
+   "phd-research-scientist-industry"
+  ]
+ },
+ "formulation-galenical-scientist": {
+  "entry": "senior",
+  "years": 8,
+  "degree": "master",
+  "quote": "Les offres consultées sont des postes confirmés, qui demandent huit à dix ans d'expérience en formulation",
+  "bridge": [
+   "formulation-engineer",
+   "analytical-development-scientist",
+   "process-development-scientist"
+  ]
+ },
+ "formulation-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Deux ans d'expérience minimum en formulation dans l'offre cosmétique",
+  "mixed": true,
+  "bridge": [
+   "cosmetic-formulator",
+   "analytical-development-scientist"
+  ]
+ },
+ "analytical-development-scientist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "avec plusieurs années d'expérience, plus de trois ans",
+  "mixed": true,
+  "bridge": [
+   "medicinal-chemist",
+   "formulation-engineer"
+  ]
+ },
+ "in-vitro-pharmacologist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "phd",
+  "quote": "Une expérience en découverte de médicaments, de plus de deux ans à huit ans selon le niveau du poste",
+  "mixed": true,
+  "bridge": [
+   "immunology-oncology-scientist",
+   "molecular-cell-biologist",
+   "phd-research-scientist-industry"
+  ]
+ },
+ "study-director-glp": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Directement avec un doctorat en toxicologie ou en science proche : une offre de directeur d'études en toxicologie d'un groupe pharmaceutique consultée l'accepte à la place de sept ans d'expérience.",
+  "mixed": true,
+  "bridge": [
+   "non-clinical-toxicologist",
+   "in-vitro-pharmacologist",
+   "immunology-oncology-scientist"
+  ]
+ },
+ "non-clinical-toxicologist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "plus au moins trois ans d'expérience en développement préclinique",
+  "mixed": true,
+  "bridge": [
+   "study-director-glp",
+   "regulatory-toxicologist",
+   "immunology-oncology-scientist"
+  ],
+  "specialty": [
+   "tox"
+  ]
+ },
+ "medicinal-chemist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "phd",
+  "quote": "Avec un doctorat en chimie organique, suivi d'une première expérience de recherche",
+  "mixed": true,
+  "bridge": [
+   "analytical-development-scientist",
+   "phd-research-scientist-industry"
+  ],
+  "specialty": [
+   "orgchem"
+  ]
+ },
+ "molecular-cell-biologist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Au moins deux ans de laboratoire en entreprise, dont le développement de tests.",
+  "mixed": true,
+  "bridge": [
+   "biotechnology-engineer",
+   "in-vitro-pharmacologist",
+   "r-d-scientist"
+  ]
+ },
+ "immunology-oncology-scientist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Avec un bac plus cinq ou un doctorat en biologie, pharmacologie ou immunologie et plus de deux ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "in-vitro-pharmacologist",
+   "phd-research-scientist-industry",
+   "molecular-cell-biologist"
+  ]
+ },
+ "microbiologist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "avec un niveau bac plus deux ou bac plus trois et au moins un an d'expérience",
+  "mixed": true,
+  "bridge": [
+   "analytical-development-scientist"
+  ]
+ },
+ "competitive-intelligence-analyst": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Une première expérience en écoute des réseaux sociaux, en veille stratégique ou en analyse de marché, ou de cinq à huit ans pour les postes plus confirmés.",
+  "mixed": true,
+  "bridge": [
+   "business-development-manager-life-sciences",
+   "market-access-manager",
+   "innovation-manager"
+  ]
+ },
+ "clinical-research-associate": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "certaines offres acceptent un profil débutant avec un stage solide",
+  "mixed": true,
+  "bridge": [
+   "clinical-research-coordinator",
+   "clinical-data-manager",
+   "clinical-project-manager"
+  ]
+ },
+ "clinical-research-coordinator": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Plusieurs années en recherche clinique, comme ARC, gestionnaire de centre ou chef de projet junior : deux ans dans l'offre la plus accessible, trois ans pour le Snitem.",
+  "bridge": [
+   "clinical-research-associate",
+   "clinical-project-manager",
+   "clinical-data-manager"
+  ]
+ },
+ "clinical-project-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "les offres demandent au moins deux ans de recherche clinique pour gérer des études",
+  "mixed": true,
+  "bridge": [
+   "clinical-research-coordinator",
+   "r-d-project-manager"
+  ]
+ },
+ "clinical-development-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "les offres et les fiches parlent d'au moins cinq ans de développement clinique côté promoteur",
+  "credential": {
+   "id": "physician",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Docteur en médecine",
+    "en": "Medical degree"
+   }
+  },
+  "bridge": [
+   "clinical-project-manager",
+   "biostatistician"
+  ]
+ },
+ "clinical-studies-project-lead": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "au moins un an d'expérience dans une équipe de recherche",
+  "mixed": true,
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "clinical-project-manager",
+   "clinical-specialist-medtech"
+  ]
+ },
+ "medical-writer": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "les deux offres consultées demandent quatre à cinq ans (cinq ans minimum chez Afcros)",
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "medical-communications-lead",
+   "clinical-studies-project-lead"
+  ]
+ },
+ "medical-affairs-director": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "phd",
+  "quote": "Plus de cinq ans d'expérience, avec une expérience préalable dans le domaine thérapeutique",
+  "manages": true,
+  "bridge": [
+   "medical-science-liaison-msl",
+   "regulatory-affairs-specialist"
+  ]
+ },
+ "medical-science-liaison-msl": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "Il parle de profils débutants ou expérimentés, avec une expérience dans le domaine thérapeutique.",
+  "mixed": true,
+  "bridge": [
+   "patient-engagement-manager"
+  ]
+ },
+ "medical-information-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "la fiche Leem vise des profils confirmés, avec plus de huit ans dans les entreprises du médicament",
+  "manages": true,
+  "credential": {
+   "id": "pharmacist",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Diplôme de pharmacien",
+    "en": "Pharmacist degree"
+   }
+  },
+  "bridge": [
+   "pharmacovigilance-specialist",
+   "medical-science-liaison-msl"
+  ]
+ },
+ "pharmacovigilance-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "décrit le métier comme accessible aux jeunes diplômés",
+  "mixed": true,
+  "credential": {
+   "id": "pharmacist",
+   "legal": true,
+   "always": false,
+   "label": {
+    "fr": "Pharmacien ou médecin (personne de référence RPV)",
+    "en": "Pharmacist or physician (reference person for pharmacovigilance)"
+   }
+  },
+  "bridge": [
+   "regulatory-affairs-specialist"
+  ]
+ },
+ "materiovigilance-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "qui présente le métier comme accessible aux jeunes diplômés",
+  "mixed": true,
+  "credential": {
+   "id": "pharmacist",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Diplôme de pharmacien",
+    "en": "Pharmacist degree"
+   }
+  },
+  "bridge": [
+   "pharmacovigilance-specialist"
+  ]
+ },
+ "cosmetovigilance-specialist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Deux ans d'expérience pour un poste de chargé, dix ans pour un poste de responsable qui encadre une équipe.",
+  "mixed": true,
+  "credential": {
+   "id": "pharmacist",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Pharmacien ou médecin",
+    "en": "Pharmacist or physician"
+   }
+  },
+  "bridge": [
+   "pharmacovigilance-specialist",
+   "regulatory-affairs-specialist",
+   "regulatory-toxicologist"
+  ]
+ },
+ "clinical-specialist-medtech": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Expérience : de six mois de pratique de l'imagerie ultrasonore (Philips) à cinq ans dans la vente de dispositifs médicaux ou à l'hôpital (Ambu).",
+  "mixed": true,
+  "bridge": [
+   "medical-science-liaison-msl",
+   "application-engineer",
+   "field-application-scientist"
+  ]
+ },
+ "medical-ethics-compliance-officer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "affiche environ trois ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "data-protection-officer-health",
+   "regulatory-affairs-specialist"
+  ]
+ },
+ "pharmacoepidemiology-rwe-lead": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "et plus d'un an d'expérience en industrie, en rédaction médicale, en recherche ou en conseil",
+  "mixed": true,
+  "bridge": [
+   "biostatistician",
+   "data-scientist"
+  ]
+ },
+ "medical-communications-lead": {
+  "entry": "some",
+  "years": 3,
+  "degree": "phd",
+  "quote": "l'offre Ad Scientiam demande au moins trois ans dans des fonctions similaires",
+  "bridge": [
+   "digital-scientific-marketing-manager"
+  ]
+ },
+ "health-outcomes-researcher": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "au moins cinq ans chez Servier pour le poste de biostatisticien",
+  "bridge": [
+   "market-access-manager",
+   "pharmacoepidemiology-rwe-lead",
+   "biostatistician"
+  ]
+ },
+ "patient-engagement-manager": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Une alternance ou un premier poste d'appui dans une équipe d'affaires patients, ouvert aux masters scientifiques (pharmacie, sciences) ou en affaires publiques et politiques publiques.",
+  "mixed": true,
+  "bridge": [
+   "medical-science-liaison-msl",
+   "medical-ethics-compliance-officer"
+  ]
+ },
+ "bioproduction-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Les annonces lues demandent un master ou un diplôme d'ingénieur, pas un doctorat, et une expérience industrielle.",
+  "mixed": true,
+  "bridge": [
+   "process-development-scientist"
+  ]
+ },
+ "industrial-development-lead-bioproduction": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Ce n'est pas un poste d'entrée : les annonces lues demandent cinq à dix ans d'expérience, souvent avec de l'encadrement.",
+  "mixed": true,
+  "bridge": [
+   "industrial-methods-engineer",
+   "process-development-scientist",
+   "bioproduction-engineer"
+  ]
+ },
+ "process-development-scientist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec au moins deux ans de paillasse en entreprise de biotechnologie, de pharmacie ou de sciences de la vie",
+  "mixed": true,
+  "bridge": [
+   "bioproduction-engineer",
+   "biotechnology-engineer"
+  ]
+ },
+ "production-sector-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Le Leem décrit un métier accessible aux confirmés ayant plus de cinq ans d'expérience",
+  "manages": true,
+  "bridge": [
+   "industrial-methods-engineer",
+   "aseptic-fill-finish-lead"
+  ]
+ },
+ "industrial-methods-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "Le Leem décrit un métier accessible aux jeunes diplômés ayant fait des stages professionnalisants",
+  "mixed": true,
+  "bridge": [
+   "industrialization-methods-engineer"
+  ]
+ },
+ "aseptic-fill-finish-lead": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "expérience significative en environnement stérile pour le poste de support production",
+  "mixed": true,
+  "bridge": [
+   "bioproduction-engineer",
+   "gmp-quality-auditor"
+  ]
+ },
+ "quality-assurance-specialist-gmp": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "le Leem indique un métier accessible aux jeunes diplômés et aux profils scientifiques avec une expérience en qualité ou en production",
+  "mixed": true,
+  "credential": {
+   "id": "pharmacist",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Pharmacien inscrit à l'Ordre",
+    "en": "Registered pharmacist"
+   }
+  },
+  "bridge": [
+   "qualification-validation-officer",
+   "gmp-quality-auditor"
+  ]
+ },
+ "quality-control-scientist": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Le Leem demande plus de cinq ans d'expérience en contrôle qualité ou en assurance qualité dans le domaine pharmaceutique",
+  "manages": true,
+  "bridge": [
+   "qualification-validation-officer",
+   "analytical-development-scientist"
+  ]
+ },
+ "qualification-validation-officer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Les postes d'entrée existent côté technicien",
+  "mixed": true,
+  "bridge": [
+   "quality-assurance-specialist-gmp",
+   "industrial-it-validation-engineer"
+  ]
+ },
+ "quality-systems-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "demande environ cinq ans d'expérience dans le secteur",
+  "mixed": true,
+  "bridge": [
+   "quality-assurance-specialist-gmp",
+   "qara-engineer",
+   "gmp-quality-auditor"
+  ]
+ },
+ "regulatory-affairs-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "Le même document présente le métier comme accessible aux débutants qui ont au moins fait un stage ou une alternance dans l'environnement réglementaire.",
+  "mixed": true,
+  "bridge": [
+   "qara-engineer"
+  ]
+ },
+ "cmc-regulatory-affairs-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Au moins cinq ans d'expérience en CMC et bonne connaissance de l'environnement réglementaire.",
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "quality-assurance-specialist-gmp",
+   "market-access-manager"
+  ]
+ },
+ "regulatory-compliance-officer-prrc": {
+  "entry": "senior",
+  "years": 8,
+  "degree": "unstated",
+  "quote": "Huit à dix ans d'expérience en affaires réglementaires de dispositifs médicaux, dont au moins cinq ans en management.",
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "qara-engineer"
+  ]
+ },
+ "qara-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "convient aux profils juniors ou en première expérience dans les dispositifs médicaux",
+  "mixed": true,
+  "bridge": [
+   "regulatory-affairs-specialist"
+  ]
+ },
+ "data-protection-officer-health": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Le Snitem présente le métier comme accessible aux jeunes diplômés, avec un master orienté droit ou informatique",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Formation juridique ou certification DPO",
+    "en": "Legal training or DPO certification"
+   }
+  },
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "medical-ethics-compliance-officer"
+  ]
+ },
+ "market-access-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "avec au moins trois ans d'expérience en market access dans l'industrie pharmaceutique ou une fonction similaire",
+  "mixed": true,
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "pricing-reimbursement-manager"
+  ]
+ },
+ "pricing-reimbursement-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Au moins trois ans d'expérience en accès au marché dans l'industrie pharmaceutique ou dans une fonction proche.",
+  "mixed": true,
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "market-access-manager"
+  ]
+ },
+ "gmp-quality-auditor": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "La fiche Leem demande au moins trois ans d'expérience",
+  "bridge": [
+   "quality-assurance-specialist-gmp"
+  ]
+ },
+ "capa-quality-risk-specialist": {
+  "entry": "senior",
+  "years": 7,
+  "degree": "master",
+  "quote": "Une expérience en environnement réglementé est demandée : au moins sept ans dans l'offre d'assurance qualité opérationnelle",
+  "credential": {
+   "id": "pharmacist",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Inscription à l'Ordre des pharmaciens",
+    "en": "Registration as a pharmacist"
+   }
+  },
+  "bridge": [
+   "quality-assurance-specialist-gmp",
+   "gmp-quality-auditor"
+  ]
+ },
+ "industrial-analysis-lab-director": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "avec environ cinq à sept ans d'expérience de laboratoire et une expérience de management",
+  "manages": true,
+  "bridge": [
+   "quality-assurance-specialist-gmp",
+   "analytical-development-scientist"
+  ]
+ },
+ "ivd-assay-development-scientist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "avec de zéro à cinq ans d'expérience en industrie",
+  "mixed": true,
+  "bridge": [
+   "qara-engineer",
+   "medical-device-rd-engineer",
+   "analytical-development-scientist"
+  ]
+ },
+ "cosmetic-formulator": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "avec un à deux ans de formulation en cosmétique",
+  "mixed": true,
+  "bridge": [
+   "formulation-engineer",
+   "sensory-analyst",
+   "cosmetic-safety-assessor"
+  ]
+ },
+ "cosmetic-packaging-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "Au moins deux ans d'expérience, de préférence en cosmétique sur un poste similaire.",
+  "mixed": true,
+  "bridge": [
+   "composites-polymers-engineer",
+   "industrial-methods-engineer",
+   "cosmetic-formulator"
+  ]
+ },
+ "cosmetic-safety-assessor": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "au moins trois ans comme toxicologue ou évaluateur de la sécurité chez Chanel",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": true,
+   "always": true,
+   "label": {
+    "fr": "Diplôme exigé par le règlement cosmétique européen",
+    "en": "Degree required by the EU cosmetics regulation"
+   }
+  },
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "cosmetovigilance-specialist",
+   "regulatory-toxicologist"
+  ]
+ },
+ "agronomy-r-d-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "une expérience en arboriculture est un atout",
+  "mixed": true,
+  "bridge": [
+   "plant-breeding-seed-scientist",
+   "r-d-engineer"
+  ],
+  "specialty": [
+   "agronomy"
+  ]
+ },
+ "agri-food-process-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "plus de deux ans en industrialisation pour le second poste",
+  "mixed": true,
+  "credential": {
+   "id": "engineer",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme d'ingénieur",
+    "en": "Engineering degree"
+   }
+  },
+  "bridge": [
+   "food-quality-safety-specialist",
+   "industrial-methods-engineer",
+   "sensory-analyst"
+  ]
+ },
+ "food-quality-safety-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "jeunes diplômés acceptés pour Prosol",
+  "mixed": true,
+  "bridge": [
+   "food-regulatory-affairs-specialist",
+   "agri-food-process-engineer"
+  ]
+ },
+ "food-regulatory-affairs-specialist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "l'offre de Lactalis, à Laval, affiche au moins trois ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "food-quality-safety-specialist",
+   "regulatory-toxicologist"
+  ]
+ },
+ "flavorist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "avec une première expérience d'un à trois ans en aromatique",
+  "mixed": true,
+  "bridge": [
+   "cosmetic-formulator",
+   "sensory-analyst",
+   "agri-food-process-engineer"
+  ]
+ },
+ "sensory-analyst": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "Expérience : au moins un an chez L'Oréal",
+  "mixed": true,
+  "bridge": [
+   "flavorist",
+   "cosmetic-formulator",
+   "agri-food-process-engineer"
+  ]
+ },
+ "plant-breeding-seed-scientist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Une première expérience en sélection (poste de sélectionneur) ; au moins quatre ans (poste de développement produit).",
+  "mixed": true,
+  "bridge": [
+   "agronomy-r-d-engineer",
+   "bioinformatician",
+   "biostatistician"
+  ],
+  "specialty": [
+   "agronomy"
+  ]
+ },
+ "animal-nutrition-specialist": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "idéalement de cinq à sept ans ou davantage",
+  "bridge": [
+   "agronomy-r-d-engineer",
+   "food-quality-safety-specialist",
+   "formulation-engineer"
+  ],
+  "specialty": [
+   "agronomy"
+  ]
+ },
+ "fermentation-oenology-technologist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "L'offre de Sup Intérim, en Alsace, le dit obligatoire et demande au moins deux ans d'expérience.",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Diplôme national d'œnologue (DNO)",
+    "en": "French national oenologist diploma (DNO)"
+   }
+  },
+  "bridge": [
+   "food-quality-safety-specialist",
+   "biotechnology-engineer",
+   "microbiologist"
+  ]
+ },
+ "bioinformatician": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "l'annonce d'une start-up de thérapie génique accepte un doctorat récent ou un master pour un poste de biologie computationnelle d'entrée",
+  "mixed": true,
+  "bridge": [
+   "computational-biologist-chemoinformatician",
+   "biostatistician",
+   "data-scientist"
+  ]
+ },
+ "computational-biologist-chemoinformatician": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "avec une à quatre années d'expérience en analyse de données biologiques",
+  "mixed": true,
+  "bridge": [
+   "bioinformatician",
+   "machine-learning-scientist",
+   "data-scientist"
+  ]
+ },
+ "biostatistician": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "De deux à quatre ans d'expérience en biostatistique ou en études en vie réelle",
+  "bridge": [
+   "bioinformatician",
+   "clinical-data-manager",
+   "data-scientist"
+  ]
+ },
+ "clinical-data-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Plusieurs années de gestion de données cliniques, avec supervision de prestataires, sont attendues",
+  "mixed": true,
+  "bridge": [
+   "biostatistician",
+   "data-analyst",
+   "data-scientist"
+  ]
+ },
+ "data-scientist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Les annonces consultées demandent de trois à plus de sept ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "data-analyst",
+   "machine-learning-engineer",
+   "biostatistician"
+  ]
+ },
+ "data-analyst": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Plus de deux ans d'expérience pour les annonces de Lyon, même celle intitulée junior",
+  "mixed": true,
+  "bridge": [
+   "data-scientist",
+   "data-engineer",
+   "clinical-data-manager"
+  ]
+ },
+ "data-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "les annonces consultées demandent trois à cinq ans de pratique en ingénierie des données",
+  "mixed": true,
+  "bridge": [
+   "mlops-engineer",
+   "data-analyst"
+  ]
+ },
+ "data-architect": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "quand les annonces lues chiffrent l'expérience, elles demandent de cinq à huit ans au moins",
+  "bridge": [
+   "data-engineer",
+   "mlops-engineer"
+  ]
+ },
+ "head-of-data": {
+  "entry": "senior",
+  "years": 10,
+  "degree": "master",
+  "quote": "les annonces consultées demandent de dix à douze ans en données, dont quatre à cinq en management",
+  "manages": true,
+  "bridge": [
+   "data-scientist",
+   "data-engineer"
+  ]
+ },
+ "ai-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "une annonce junior accepte jusqu'à deux ans",
+  "mixed": true,
+  "bridge": [
+   "machine-learning-engineer",
+   "mlops-engineer"
+  ]
+ },
+ "machine-learning-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Les annonces consultées demandent de deux à trois ans d'expérience pour la plus accessible, cinq ans ou plus pour les postes seniors",
+  "mixed": true,
+  "bridge": [
+   "ai-engineer",
+   "mlops-engineer",
+   "data-scientist"
+  ]
+ },
+ "deep-learning-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "L'annonce junior consultée (clôturée) acceptait un master ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
+  "mixed": true,
+  "bridge": [
+   "ai-engineer",
+   "computer-vision-engineer",
+   "machine-learning-engineer"
+  ]
+ },
+ "generative-ai-llm-engineer": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Les trois annonces consultées demandent cinq ans d'expérience ou plus",
+  "bridge": [
+   "ai-engineer",
+   "machine-learning-engineer",
+   "mlops-engineer"
+  ]
+ },
+ "mlops-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Les annonces consultées demandent de trois à cinq ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "ai-engineer",
+   "machine-learning-engineer",
+   "data-engineer"
+  ]
+ },
+ "computer-vision-engineer": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "Les annonces consultées demandent d'un an à trois ans d'expérience (Inbolt)",
+  "mixed": true,
+  "bridge": [
+   "deep-learning-engineer",
+   "ai-engineer",
+   "machine-learning-engineer"
+  ]
+ },
+ "machine-learning-scientist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Directement après une thèse en informatique, mathématiques ou physique avec une part importante d'apprentissage automatique.",
+  "mixed": true,
+  "bridge": [
+   "machine-learning-engineer",
+   "data-scientist",
+   "computational-biologist-chemoinformatician"
+  ]
+ },
+ "applied-mathematics-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec au moins deux ans d'expérience dans l'annonce d'un groupe aérospatial",
+  "mixed": true,
+  "credential": {
+   "id": "security-clearance",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Habilitation de défense",
+    "en": "Defence security clearance"
+   }
+  },
+  "bridge": [
+   "machine-learning-scientist",
+   "quantitative-analyst",
+   "data-scientist"
+  ]
+ },
+ "quantitative-analyst": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "au moins trois ans en modélisation du risque",
+  "credential": {
+   "id": "other",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Formation reconnue par l'Institut des actuaires",
+    "en": "Training recognised by the French Institute of Actuaries"
+   }
+  },
+  "bridge": [
+   "applied-mathematics-engineer",
+   "data-scientist"
+  ]
+ },
+ "quantum-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "l'annonce de Quandela demande un doctorat en optique quantique, en optique ou en photonique, un master avec des réalisations remarquables pouvant être considéré",
+  "mixed": true,
+  "bridge": [
+   "applied-mathematics-engineer",
+   "quantitative-analyst",
+   "machine-learning-engineer"
+  ],
+  "specialty": [
+   "optics"
+  ]
+ },
+ "software-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "une première expérience du développement pour l'une, trois ans comme ingénieur logiciel ou data scientist",
+  "mixed": true,
+  "bridge": [
+   "devops-engineer",
+   "data-engineer",
+   "machine-learning-engineer"
+  ]
+ },
+ "embedded-firmware-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "ELSYS Design une expérience significative (deux à cinq ans selon la fiche Hellowork)",
+  "mixed": true,
+  "bridge": [
+   "industrial-it-engineer",
+   "medical-electronics-engineer"
+  ],
+  "specialty": [
+   "electronics"
+  ]
+ },
+ "industrial-it-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Une première expérience en bureau d'études pour une annonce, au moins deux ans d'automatisme pour une autre",
+  "mixed": true,
+  "bridge": [
+   "automation-controls-engineer",
+   "erp-mes-cmms-engineer",
+   "embedded-firmware-engineer"
+  ]
+ },
+ "devops-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "plus de trois ans de cloud, de DevOps, de plateforme ou de fiabilité pour une autre",
+  "mixed": true,
+  "bridge": [
+   "software-engineer",
+   "mlops-engineer"
+  ]
+ },
+ "cloud-it-systems-architect": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Les quatre annonces consultées demandent de cinq à plus de dix ans d'expérience",
+  "credential": {
+   "id": "other",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Certification Google Cloud Professional Cloud Architect",
+    "en": "Google Cloud Professional Cloud Architect certification"
+   }
+  },
+  "bridge": [
+   "devops-engineer",
+   "cybersecurity-engineer"
+  ]
+ },
+ "cybersecurity-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "au moins trois ans avec des outils SIEM, EDR, SOAR dans une annonce",
+  "mixed": true,
+  "bridge": [
+   "software-engineer",
+   "devops-engineer"
+  ]
+ },
+ "application-integrator": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "de deux à plus de cinq ans pour une deuxième",
+  "mixed": true,
+  "bridge": [
+   "software-engineer",
+   "erp-mes-cmms-engineer",
+   "devops-engineer"
+  ]
+ },
+ "product-owner": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Les annonces consultées demandent plus de deux ans d'expérience produit pour deux d'entre elles",
+  "bridge": [
+   "digital-health-solutions-manager",
+   "product-manager-biotech-medtech",
+   "application-integrator"
+  ]
+ },
+ "connected-medical-applications-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "l'annonce de chef de produit en santé demande de deux à cinq ans",
+  "mixed": true,
+  "bridge": [
+   "digital-health-solutions-manager",
+   "clinical-specialist-medtech"
+  ]
+ },
+ "digital-health-solutions-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Au moins trois ans de gestion de projets e-santé pour le laboratoire",
+  "mixed": true,
+  "bridge": [
+   "patient-engagement-manager",
+   "connected-medical-applications-manager",
+   "product-owner"
+  ]
+ },
+ "iot-architect": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "Toutes demandent de l'ancienneté : au moins quatre ans en architecture cloud ou IoT (Up Technologies)",
+  "bridge": [
+   "embedded-firmware-engineer",
+   "industrial-it-engineer"
+  ]
+ },
+ "erp-mes-cmms-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Pour le poste d'entrée, une expérience de la GMAO, de la maintenance industrielle ou de la gestion de données techniques, sans durée chiffrée",
+  "mixed": true,
+  "bridge": [
+   "industrial-methods-engineer",
+   "industrial-it-engineer",
+   "application-integrator"
+  ]
+ },
+ "industrial-it-validation-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "de deux à cinq ans pour l'annonce de Lyon",
+  "mixed": true,
+  "bridge": [
+   "qualification-validation-officer",
+   "quality-assurance-specialist-gmp",
+   "industrial-it-engineer"
+  ]
+ },
+ "cto-vp-engineering": {
+  "entry": "senior",
+  "years": 7,
+  "degree": "unstated",
+  "quote": "Les quatre annonces demandent de sept à plus de dix ans d'expérience",
+  "manages": true,
+  "bridge": [
+   "software-engineer",
+   "product-owner"
+  ]
+ },
+ "medical-device-rd-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Une première expérience dans les dispositifs médicaux ; de trois à cinq ans pour un poste de chef de projet.",
+  "mixed": true,
+  "bridge": [
+   "qara-engineer",
+   "medical-electronics-engineer",
+   "verification-validation-engineer"
+  ]
+ },
+ "medical-electronics-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "demande plus de trois ans de conception de systèmes électroniques en milieu industriel",
+  "mixed": true,
+  "bridge": [
+   "medical-device-rd-engineer",
+   "verification-validation-engineer"
+  ],
+  "specialty": [
+   "electronics"
+  ]
+ },
+ "verification-validation-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "demande au moins deux ans de V&V en dispositifs médicaux",
+  "mixed": true,
+  "bridge": [
+   "qara-engineer",
+   "medical-device-rd-engineer",
+   "medical-electronics-engineer"
+  ]
+ },
+ "systems-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "demande trois à cinq ans minimum en R&D de dispositifs médicaux",
+  "mixed": true,
+  "bridge": [
+   "verification-validation-engineer",
+   "medical-device-rd-engineer",
+   "medical-electronics-engineer"
+  ]
+ },
+ "biomaterials-implants-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Une première expérience en dispositifs médicaux pour un poste de laboratoire d'essais ; au moins quatre ans de gestion de projets pour un poste de chef de projet.",
+  "mixed": true,
+  "bridge": [
+   "materials-metallurgy-engineer",
+   "medical-device-rd-engineer",
+   "verification-validation-engineer"
+  ]
+ },
+ "application-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "La fiche métier du Snitem décrit un poste accessible aux débutants de niveau master",
+  "mixed": true,
+  "bridge": [
+   "field-application-scientist",
+   "clinical-specialist-medtech",
+   "technical-sales-specialist"
+  ]
+ },
+ "photonics-optics-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec idéalement une première expérience des composants optoélectroniques",
+  "mixed": true,
+  "bridge": [
+   "optronics-engineer",
+   "device-characterization-engineer"
+  ],
+  "specialty": [
+   "optics"
+  ]
+ },
+ "optronics-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Trois ans (ARIAL), quatre à cinq ans (Thales), cinq ans (YellowScan)",
+  "mixed": true,
+  "credential": {
+   "id": "security-clearance",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Habilitation de défense",
+    "en": "Defence security clearance"
+   }
+  },
+  "bridge": [
+   "rf-microwave-engineer",
+   "photonics-optics-engineer",
+   "systems-engineer"
+  ],
+  "specialty": [
+   "optics"
+  ]
+ },
+ "semiconductor-process-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "Une première expérience réussie de gravure plasma dans l'industrie pour le poste de R&D de Crolles",
+  "mixed": true,
+  "bridge": [
+   "semiconductor-integration-engineer",
+   "device-characterization-engineer"
+  ]
+ },
+ "semiconductor-integration-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "demande un niveau master ou ingénieur et de deux à cinq ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "semiconductor-process-engineer",
+   "device-characterization-engineer",
+   "ic-design-engineer"
+  ]
+ },
+ "device-characterization-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec une expérience confirmée pour le poste de STMicroelectronics à Marcoussis",
+  "mixed": true,
+  "bridge": [
+   "photonics-optics-engineer",
+   "semiconductor-process-engineer"
+  ]
+ },
+ "analog-electronics-engineer": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "de quatre à cinq ans d'expérience, plus de cinq ans chez Safran et dix ans pour un poste d'expert",
+  "bridge": [
+   "rf-microwave-engineer",
+   "medical-electronics-engineer",
+   "ic-design-engineer"
+  ],
+  "specialty": [
+   "electronics"
+  ]
+ },
+ "ic-design-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "demande de deux à trois ans de conception ASIC ou FPGA : un point d'entrée accessible",
+  "mixed": true,
+  "bridge": [
+   "semiconductor-integration-engineer",
+   "embedded-firmware-engineer"
+  ],
+  "specialty": [
+   "electronics"
+  ]
+ },
+ "rf-microwave-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "vise un jeune ingénieur RF avec une première expérience (stage long, alternance ou projet de fin d'études)",
+  "mixed": true,
+  "credential": {
+   "id": "security-clearance",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Habilitation de défense",
+    "en": "Defence security clearance"
+   }
+  },
+  "bridge": [
+   "optronics-engineer",
+   "ic-design-engineer"
+  ],
+  "specialty": [
+   "electronics"
+  ]
+ },
+ "sensors-mems-engineer": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "demandent une expérience confirmée, de plus de cinq à plus de dix ans pour trois d'entre elles",
+  "bridge": [
+   "photonics-optics-engineer",
+   "device-characterization-engineer"
+  ]
+ },
+ "mechatronics-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "demande une formation d'ingénieur et de deux à cinq ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "systems-engineer",
+   "medical-device-rd-engineer"
+  ],
+  "specialty": [
+   "automation"
+  ]
+ },
+ "acoustics-rd-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "au moins deux ans d'acoustique industrielle, alternance comprise",
+  "mixed": true,
+  "bridge": [
+   "mechanical-design-engineer",
+   "structural-analysis-engineer",
+   "test-trials-engineer"
+  ],
+  "specialty": [
+   "acoustics"
+  ]
+ },
+ "mechanical-design-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "une offre est ouverte aux jeunes diplômés",
+  "mixed": true,
+  "bridge": [
+   "structural-analysis-engineer",
+   "mechatronics-engineer",
+   "industrialization-methods-engineer"
+  ],
+  "specialty": [
+   "mechanics"
+  ]
+ },
+ "computational-scientist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "avec au moins six mois de développement logiciel appliqué à la simulation de systèmes physiques",
+  "mixed": true,
+  "bridge": [
+   "fluid-dynamics-engineer",
+   "structural-analysis-engineer",
+   "thermal-engineer"
+  ]
+ },
+ "structural-analysis-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Les quatre offres lues demandent de trois à cinq ans de calcul",
+  "mixed": true,
+  "bridge": [
+   "mechanical-design-engineer",
+   "composites-polymers-engineer",
+   "computational-scientist"
+  ],
+  "specialty": [
+   "mechanics"
+  ]
+ },
+ "thermal-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "plus de trois ans pour l'offre aéronautique, cinq ans minimum pour l'offre lanceurs",
+  "mixed": true,
+  "bridge": [
+   "fluid-dynamics-engineer",
+   "computational-scientist",
+   "structural-analysis-engineer"
+  ],
+  "specialty": [
+   "fluids"
+  ]
+ },
+ "fluid-dynamics-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "demande une école d'ingénieurs avec une spécialisation en mécanique des fluides, en combustion ou en aérodynamique et une première expérience, stage compris",
+  "mixed": true,
+  "bridge": [
+   "aerospace-propulsion-engineer",
+   "computational-scientist",
+   "thermal-engineer"
+  ],
+  "specialty": [
+   "fluids"
+  ]
+ },
+ "aerospace-propulsion-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "est affichée ouverte à tous niveaux d'expérience",
+  "mixed": true,
+  "bridge": [
+   "thermal-engineer",
+   "space-systems-engineer",
+   "test-trials-engineer"
+  ],
+  "specialty": [
+   "fluids",
+   "aero"
+  ]
+ },
+ "space-systems-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "une première expérience pour l'AIT et pour ArianeGroup",
+  "mixed": true,
+  "bridge": [
+   "aerospace-propulsion-engineer",
+   "test-trials-engineer",
+   "thermal-engineer"
+  ],
+  "specialty": [
+   "aero"
+  ]
+ },
+ "automation-controls-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "trois ans d'expérience minimum et une expérience indispensable de la programmation de robots FANUC",
+  "mixed": true,
+  "bridge": [
+   "robotics-engineer",
+   "electromechanical-engineer",
+   "industrialization-methods-engineer"
+  ],
+  "specialty": [
+   "automation"
+  ]
+ },
+ "robotics-engineer": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "Aucune n'est ouverte sans expérience : de un à quatre ans au minimum à l'en-tête.",
+  "mixed": true,
+  "bridge": [
+   "mechanical-design-engineer",
+   "automation-controls-engineer",
+   "electromechanical-engineer"
+  ],
+  "specialty": [
+   "automation"
+  ]
+ },
+ "electromechanical-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "les quatre annonces lues sur l'Apec en décembre demandent de trois à cinq ans d'expérience dans leur texte",
+  "mixed": true,
+  "bridge": [
+   "mechanical-design-engineer",
+   "automation-controls-engineer",
+   "robotics-engineer"
+  ],
+  "specialty": [
+   "electrical"
+  ]
+ },
+ "industrialization-methods-engineer": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "De un à plus de cinq ans d'expérience en industrialisation ou en méthodes, selon l'offre.",
+  "mixed": true,
+  "bridge": [
+   "mechanical-design-engineer",
+   "industrial-methods-engineer",
+   "materials-metallurgy-engineer"
+  ]
+ },
+ "materials-metallurgy-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "tous niveaux acceptés dans une offre (House of Aby)",
+  "mixed": true,
+  "bridge": [
+   "composites-polymers-engineer",
+   "test-trials-engineer",
+   "structural-analysis-engineer"
+  ],
+  "specialty": [
+   "materials"
+  ]
+ },
+ "composites-polymers-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "accepte tous les niveaux d'expérience (en-tête de l'Apec)",
+  "mixed": true,
+  "bridge": [
+   "materials-metallurgy-engineer",
+   "structural-analysis-engineer",
+   "industrialization-methods-engineer"
+  ],
+  "specialty": [
+   "mechanics",
+   "materials"
+  ]
+ },
+ "test-trials-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Trois ans d'expérience en essais dans les trois annonces",
+  "bridge": [
+   "aerospace-propulsion-engineer",
+   "mechanical-design-engineer",
+   "structural-analysis-engineer"
+  ]
+ },
+ "industrial-chemical-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "formation d'ingénieur ou doctorat en chimie, sans durée d'expérience chiffrée",
+  "mixed": true,
+  "bridge": [
+   "industrial-methods-engineer",
+   "analytical-development-chemist",
+   "process-development-scientist"
+  ]
+ },
+ "analytical-development-chemist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "Un an d'expérience minimum en contrôle qualité ou en développement analytique pour le poste de technicien",
+  "mixed": true,
+  "bridge": [
+   "analytical-development-scientist"
+  ]
+ },
+ "regulatory-toxicologist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec au moins deux ans d'expérience en évaluation de la sécurité de produits cosmétiques",
+  "bridge": [
+   "regulatory-affairs-specialist",
+   "non-clinical-toxicologist",
+   "ecotoxicologist"
+  ],
+  "specialty": [
+   "tox"
+  ]
+ },
+ "ecotoxicologist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "demande un bac plus cinq spécialisé en écotoxicologie et trois à cinq ans d'expérience sur un poste similaire",
+  "bridge": [
+   "study-director-glp",
+   "regulatory-toxicologist",
+   "non-clinical-toxicologist"
+  ],
+  "specialty": [
+   "tox"
+  ]
+ },
+ "polymers-coatings-formulation-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "une première expérience en R&D lubrifiants est un plus",
+  "mixed": true,
+  "bridge": [
+   "composites-polymers-engineer",
+   "formulation-engineer",
+   "r-d-engineer"
+  ]
+ },
+ "electrochemistry-surface-treatment-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "Première expérience dans une fonction technique en environnement industriel, idéalement en lien avec les traitements de surface.",
+  "bridge": [
+   "materials-metallurgy-engineer",
+   "industrial-methods-engineer",
+   "glass-ceramics-engineer"
+  ]
+ },
+ "glass-ceramics-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Première expérience réussie en milieu industriel ou de développement",
+  "bridge": [
+   "polymers-coatings-formulation-engineer",
+   "materials-metallurgy-engineer",
+   "electrochemistry-surface-treatment-engineer"
+  ]
+ },
+ "nuclear-safety-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "les débutants sont acceptés en bureau d'études",
+  "mixed": true,
+  "credential": {
+   "id": "security-clearance",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Enquête administrative",
+    "en": "Background check"
+   }
+  },
+  "bridge": [
+   "radiation-protection-specialist",
+   "nuclear-decommissioning-manager"
+  ],
+  "specialty": [
+   "nuclear"
+  ]
+ },
+ "radiation-protection-specialist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "bachelor",
+  "quote": "demande un diplôme de technicien en radioprotection de niveau bac plus deux et plus d'un an d'expérience",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": true,
+   "always": false,
+   "label": {
+    "fr": "Certificat de conseiller en radioprotection",
+    "en": "Radiation protection adviser certificate"
+   }
+  },
+  "bridge": [
+   "nuclear-safety-engineer",
+   "nuclear-decommissioning-manager"
+  ]
+ },
+ "nuclear-installation-operations-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "la fiche métier EDF indique « débutant ou première expérience »",
+  "bridge": [
+   "nuclear-safety-engineer",
+   "naval-nuclear-propulsion-specialist",
+   "radiation-protection-specialist"
+  ],
+  "specialty": [
+   "nuclear"
+  ]
+ },
+ "naval-nuclear-propulsion-specialist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "accepte un jeune diplômé ou une première expérience d'ingénieur calcul",
+  "mixed": true,
+  "credential": {
+   "id": "security-clearance",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Enquête administrative d'accès au site",
+    "en": "Background check for site access"
+   }
+  },
+  "bridge": [
+   "nuclear-safety-engineer",
+   "nuclear-installation-operations-specialist",
+   "radiation-protection-specialist"
+  ],
+  "specialty": [
+   "mechanics"
+  ]
+ },
+ "nuclear-decommissioning-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "au moins deux ans dans le nucléaire ou en gestion de projet technique, une alternance étant acceptée",
+  "mixed": true,
+  "bridge": [
+   "nuclear-safety-engineer",
+   "polluted-sites-soils-project-manager",
+   "radiation-protection-specialist"
+  ]
+ },
+ "wind-solar-project-lead": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Les trois offres lues demandent de trois à plus de cinq ans d'expérience",
+  "mixed": true,
+  "bridge": [
+   "electrical-grid-engineer",
+   "environment-climate-consultant"
+  ]
+ },
+ "hydrogen-fuel-cell-engineer": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "de cinq à dix ans selon deux des annonces, « significative » dans la troisième",
+  "bridge": [
+   "electrical-grid-engineer",
+   "electrochemistry-surface-treatment-engineer",
+   "systems-engineer"
+  ],
+  "specialty": [
+   "electrochem"
+  ]
+ },
+ "electrical-grid-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "acceptent des débutants",
+  "bridge": [
+   "wind-solar-project-lead",
+   "smart-building-digitalization-expert"
+  ],
+  "specialty": [
+   "electrical"
+  ]
+ },
+ "smart-building-digitalization-expert": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "de deux à sept ans sur des projets de GTB",
+  "mixed": true,
+  "bridge": [
+   "bim-manager",
+   "decarbonization-climate-transition-manager",
+   "industrial-it-engineer"
+  ],
+  "specialty": [
+   "electrical",
+   "automation"
+  ]
+ },
+ "decarbonization-climate-transition-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "avec trois ans en conduite de projets de transition écologique souhaités",
+  "mixed": true,
+  "bridge": [
+   "environment-climate-consultant",
+   "csr-esg-manager"
+  ]
+ },
+ "environment-climate-consultant": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "D'une première expérience à plus de cinq ans selon l'offre",
+  "mixed": true,
+  "bridge": [
+   "air-quality-emissions-engineer",
+   "decarbonization-climate-transition-manager",
+   "csr-esg-manager"
+  ]
+ },
+ "csr-esg-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "plus de trois ans d'expérience, idéalement en milieu industriel",
+  "mixed": true,
+  "bridge": [
+   "decarbonization-climate-transition-manager"
+  ]
+ },
+ "polluted-sites-soils-project-manager": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "l'Apec précise que le poste peut être accessible aux débutants en bureau d'études",
+  "mixed": true,
+  "bridge": [
+   "hydrologist-water-resources-engineer",
+   "ecotoxicologist"
+  ]
+ },
+ "industrial-risk-hse-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "elles demandent cinq ans et plus sur un site classé",
+  "bridge": [
+   "nuclear-safety-engineer",
+   "air-quality-emissions-engineer"
+  ]
+ },
+ "air-quality-emissions-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "tous niveaux d'expérience acceptés par l'association",
+  "mixed": true,
+  "bridge": [
+   "hydrologist-water-resources-engineer",
+   "environment-climate-consultant"
+  ]
+ },
+ "hydrologist-water-resources-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "l'Apec indique que le poste d'hydraulicien est accessible en début de carrière en bureau d'études",
+  "mixed": true,
+  "bridge": [
+   "polluted-sites-soils-project-manager",
+   "air-quality-emissions-engineer",
+   "environment-climate-consultant"
+  ],
+  "specialty": [
+   "hydro"
+  ]
+ },
+ "bim-manager": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "L'Apec attend de deux à cinq ans d'expérience dans le bâtiment, le génie civil ou les infrastructures",
+  "mixed": true,
+  "bridge": [
+   "project-planning-engineer",
+   "smart-building-digitalization-expert"
+  ],
+  "specialty": [
+   "geotech"
+  ]
+ },
+ "geologist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "L'expérience demandée va d'un à dix ans.",
+  "mixed": true,
+  "bridge": [
+   "geotechnical-engineer",
+   "hydrogeologist",
+   "mining-exploration-geologist"
+  ],
+  "specialty": [
+   "geology",
+   "geotech"
+  ]
+ },
+ "mining-exploration-geologist": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "le poste d'ingénieur d'optimisation du domaine minier accepte un à deux ans",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Inscription à un organisme professionnel (P.Geo, MAusIMM…)",
+    "en": "Registration with a professional body (P.Geo, MAusIMM…)"
+   }
+  },
+  "bridge": [
+   "geophysicist-seismic-interpreter",
+   "geologist",
+   "hydrogeologist"
+  ],
+  "specialty": [
+   "geology"
+  ]
+ },
+ "hydrogeologist": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "l'offre géothermie d'EDF demande une première expérience en hydrogéologie ou en géologie appliquées à la géothermie, sans nombre d'années",
+  "mixed": true,
+  "bridge": [
+   "geotechnical-engineer",
+   "hydrologist-water-resources-engineer",
+   "geologist"
+  ],
+  "specialty": [
+   "geology",
+   "hydro"
+  ]
+ },
+ "geotechnical-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "les candidatures de jeunes diplômés étant bienvenues",
+  "mixed": true,
+  "bridge": [
+   "geologist",
+   "hydrogeologist",
+   "gis-manager-geomatician"
+  ],
+  "specialty": [
+   "geotech"
+  ]
+ },
+ "geophysicist-seismic-interpreter": {
+  "entry": "open",
+  "years": 0,
+  "degree": "phd",
+  "quote": "expérience significative en recherche appliquée ou scientifique (plus de deux ans dans l'en-tête de l'annonce)",
+  "mixed": true,
+  "bridge": [
+   "geotechnical-engineer",
+   "geologist",
+   "mining-exploration-geologist"
+  ],
+  "specialty": [
+   "geophysics"
+  ]
+ },
+ "gis-manager-geomatician": {
+  "entry": "some",
+  "years": 3,
+  "degree": "bachelor",
+  "quote": "Expérience confirmée : fonction similaire, plus de trois ans.",
+  "bridge": [
+   "cartographer-remote-sensing-analyst",
+   "geologist",
+   "hydrogeologist"
+  ],
+  "specialty": [
+   "gis"
+  ]
+ },
+ "cartographer-remote-sensing-analyst": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "une expérience de production et de travail en équipe pour le poste d'analyse",
+  "mixed": true,
+  "bridge": [
+   "geophysicist-seismic-interpreter",
+   "gis-manager-geomatician",
+   "computer-vision-engineer"
+  ],
+  "specialty": [
+   "gis"
+  ]
+ },
+ "technology-transfer-officer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "avec une première expérience réussie en entreprise privée",
+  "mixed": true,
+  "bridge": [
+   "innovation-manager",
+   "patent-engineer"
+  ]
+ },
+ "industrial-property-attorney": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "au moins trois ans en cabinet ou en industrie (offre parisienne)",
+  "mixed": true,
+  "credential": {
+   "id": "patent-exam",
+   "legal": true,
+   "always": true,
+   "label": {
+    "fr": "Examen de qualification de CPI",
+    "en": "Qualifying exam for patent attorneys (CPI)"
+   }
+  },
+  "bridge": [
+   "patent-engineer",
+   "technology-transfer-officer"
+  ]
+ },
+ "patent-engineer": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Deux à trois ans en cabinet, en structure de valorisation ou en industrie sont appréciés",
+  "mixed": true,
+  "credential": {
+   "id": "patent-exam",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Diplôme du CEIPI",
+    "en": "CEIPI diploma"
+   }
+  },
+  "bridge": [
+   "industrial-property-attorney",
+   "technology-transfer-officer"
+  ]
+ },
+ "patent-advisory-manager": {
+  "entry": "senior",
+  "years": 7,
+  "degree": "master",
+  "quote": "les deux offres de responsable relevées demandent plus de sept ans et dix ans minimum d'expérience",
+  "manages": true,
+  "credential": {
+   "id": "patent-exam",
+   "legal": false,
+   "always": false,
+   "label": {
+    "fr": "Conseil en PI / mandataire européen",
+    "en": "Patent attorney / European patent attorney"
+   }
+  },
+  "bridge": [
+   "patent-engineer",
+   "industrial-property-attorney",
+   "technology-transfer-officer"
+  ]
+ },
+ "eu-research-project-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "toutes demandent plusieurs années d'expérience",
+  "bridge": [
+   "innovation-funding-consultant",
+   "innovation-manager",
+   "technology-transfer-officer"
+  ]
+ },
+ "innovation-funding-consultant": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "l'offre relevée accepte un profil débutant",
+  "mixed": true,
+  "bridge": [
+   "innovation-manager",
+   "technology-transfer-officer"
+  ]
+ },
+ "innovation-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "l'Apec affiche deux ans d'expérience minimum",
+  "mixed": true,
+  "bridge": [
+   "innovation-funding-consultant",
+   "technology-transfer-officer"
+  ]
+ },
+ "field-application-scientist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Un poste junior existe : une offre de FAS junior travaillait sous la supervision d'un FAS senior",
+  "mixed": true,
+  "bridge": [
+   "application-engineer",
+   "technical-sales-specialist",
+   "clinical-specialist-medtech"
+  ]
+ },
+ "technical-sales-specialist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Les offres consultées acceptent un docteur, mais demandent d'abord une première expérience de vente technique.",
+  "bridge": [
+   "field-application-scientist",
+   "business-development-manager-life-sciences"
+  ]
+ },
+ "business-development-manager-life-sciences": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "exigeait un doctorat en biosciences, l'expérience de génération de chiffre d'affaires étant seulement un atout",
+  "mixed": true,
+  "bridge": [
+   "field-application-scientist",
+   "technical-sales-specialist"
+  ]
+ },
+ "key-account-manager": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "ce n'est pas un poste de première embauche",
+  "mixed": true,
+  "bridge": [
+   "business-development-manager-life-sciences",
+   "technical-sales-specialist"
+  ]
+ },
+ "product-manager-biotech-medtech": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "La fiche du Snitem recommande une à trois années d'expérience",
+  "mixed": true,
+  "bridge": [
+   "digital-scientific-marketing-manager",
+   "clinical-specialist-medtech"
+  ]
+ },
+ "regional-sales-director": {
+  "entry": "senior",
+  "years": 10,
+  "degree": "master",
+  "quote": "Au moins dix ans de vente dans la santé, dont au moins cinq de management de managers",
+  "manages": true,
+  "bridge": [
+   "business-development-manager-life-sciences",
+   "hospital-pharmaceutical-sales-rep"
+  ]
+ },
+ "hospital-pharmaceutical-sales-rep": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Plus de deux ans d'expérience de vente ou de visite, idéalement dans le médical ou le paramédical.",
+  "credential": {
+   "id": "other",
+   "legal": true,
+   "always": false,
+   "label": {
+    "fr": "Titre de visiteur médical",
+    "en": "Medical sales representative qualification"
+   }
+  },
+  "bridge": [
+   "medical-science-liaison-msl"
+  ]
+ },
+ "technical-services-director": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "la fiche du Snitem demande de six à huit ans d'expérience, idéalement en fonctions techniques ou en SAV",
+  "manages": true,
+  "bridge": [
+   "application-engineer",
+   "field-application-scientist",
+   "technical-sales-specialist"
+  ]
+ },
+ "digital-scientific-marketing-manager": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "La fiche du Snitem décrit un poste ouvert aux jeunes diplômés",
+  "mixed": true,
+  "bridge": [
+   "product-manager-biotech-medtech",
+   "medical-communications-lead",
+   "technical-sales-specialist"
+  ]
+ },
+ "business-engineer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "les postes d'ingénieur d'affaires se visent plus facilement après un premier poste de technico-commercial, de chargé de projet ou d'ingénieur d'études",
+  "mixed": true,
+  "bridge": [
+   "project-planning-engineer",
+   "technical-sales-specialist"
+  ],
+  "specialty": [
+   "electrical",
+   "automation"
+  ]
+ },
+ "project-planning-engineer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "présentée comme sans diplôme ni expérience exigés",
+  "mixed": true,
+  "bridge": [
+   "business-engineer"
+  ]
+ },
+ "design-office-director": {
+  "entry": "senior",
+  "years": 5,
+  "degree": "master",
+  "quote": "C'est un poste de management senior : la fiche du Snitem demande douze ans d'expérience minimum, et les offres consultées au moins cinq ans en bureau d'études.",
+  "manages": true,
+  "bridge": [
+   "project-planning-engineer",
+   "business-engineer"
+  ]
+ },
+ "ux-researcher": {
+  "entry": "open",
+  "years": 0,
+  "degree": "unstated",
+  "quote": "L'offre d'analyste chez Wavestone n'exige aucune expérience",
+  "mixed": true,
+  "bridge": [
+   "survey-research-analyst",
+   "human-factors-ergonomics-specialist",
+   "product-owner"
+  ]
+ },
+ "survey-research-analyst": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "sans exiger d'expérience, même si une première expérience dans les études est un plus",
+  "mixed": true,
+  "bridge": [
+   "ux-researcher",
+   "public-policy-evaluation-consultant",
+   "consumer-insights-manager"
+  ]
+ },
+ "consumer-insights-manager": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "le poste d'expérience client chez Flunch demande au moins un an et une première expérience en études ou en connaissance client",
+  "mixed": true,
+  "bridge": [
+   "survey-research-analyst",
+   "ux-researcher",
+   "data-analyst"
+  ]
+ },
+ "human-factors-ergonomics-specialist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "D'une première expérience industrielle à une dizaine d'années d'expérience, selon le poste.",
+  "mixed": true,
+  "credential": {
+   "id": "other",
+   "legal": true,
+   "always": false,
+   "label": {
+    "fr": "Enregistrement IPRP (DREETS) pour exercer en indépendant",
+    "en": "IPRP registration (DREETS) to work as a freelancer"
+   }
+  },
+  "bridge": [
+   "ux-researcher",
+   "working-conditions-consultant"
+  ],
+  "specialty": [
+   "ergonomics"
+  ]
+ },
+ "computational-linguist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "Le poste junior consulté, chez ELDA, demande un master en TAL ou en linguistique",
+  "mixed": true,
+  "bridge": [
+   "machine-learning-engineer",
+   "data-analyst"
+  ],
+  "specialty": [
+   "linguistics"
+  ]
+ },
+ "instructional-designer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "L'expérience demandée va d'aucune",
+  "mixed": true,
+  "bridge": [
+   "ux-researcher",
+   "human-factors-ergonomics-specialist"
+  ],
+  "specialty": [
+   "education"
+  ]
+ },
+ "public-policy-evaluation-consultant": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "une première expérience, stage compris, est appréciée, et aucune expérience salariée n'est exigée",
+  "mixed": true,
+  "bridge": [
+   "economist-consultant",
+   "survey-research-analyst",
+   "public-affairs-consultant"
+  ]
+ },
+ "economist-consultant": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "L'offre destinée aux docteurs demande un doctorat en économie en cours d'achèvement",
+  "bridge": [
+   "public-policy-evaluation-consultant",
+   "quantitative-analyst",
+   "data-scientist"
+  ]
+ },
+ "ngo-meal-officer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "Le niveau assistant demande un diplôme en gestion de projet, suivi-évaluation ou statistiques et au moins deux ans dans un poste similaire.",
+  "mixed": true,
+  "bridge": [
+   "survey-research-analyst",
+   "public-policy-evaluation-consultant",
+   "geopolitical-risk-analyst"
+  ]
+ },
+ "public-affairs-consultant": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Les postes consultés les plus accessibles demandent une expérience sur un poste similaire ou quelques années dans les affaires européennes",
+  "mixed": true,
+  "bridge": [
+   "public-policy-evaluation-consultant",
+   "geopolitical-risk-analyst",
+   "foresight-strategic-planner"
+  ]
+ },
+ "geopolitical-risk-analyst": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "L'offre de Sahar demande une expérience en OSINT d'une à trois années",
+  "mixed": true,
+  "bridge": [
+   "competitive-intelligence-analyst",
+   "foresight-strategic-planner",
+   "public-affairs-consultant"
+  ]
+ },
+ "working-conditions-consultant": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "un cabinet d'expertise indique recruter des consultants juniors comme seniors",
+  "mixed": true,
+  "credential": {
+   "id": "psychologist",
+   "legal": true,
+   "always": false,
+   "label": {
+    "fr": "Titre de psychologue",
+    "en": "Psychologist title"
+   }
+  },
+  "bridge": [
+   "human-factors-ergonomics-specialist",
+   "hr-studies-people-analytics-officer"
+  ]
+ },
+ "hr-studies-people-analytics-officer": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Les offres consultées demandent de l'expérience et ne citent pas le doctorat.",
+  "mixed": true,
+  "bridge": [
+   "survey-research-analyst",
+   "working-conditions-consultant",
+   "data-analyst"
+  ]
+ },
+ "urban-planning-studies-officer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "unstated",
+  "quote": "débutant accepté dans une annonce",
+  "bridge": [
+   "mobility-studies-officer",
+   "public-policy-evaluation-consultant",
+   "gis-manager-geomatician"
+  ]
+ },
+ "mobility-studies-officer": {
+  "entry": "open",
+  "years": 0,
+  "degree": "master",
+  "quote": "rendait le doctorat obligatoire pour un poste d'études et de modélisation, avec du développement en Python ; une expérience en bureau d'études y était un atout",
+  "mixed": true,
+  "bridge": [
+   "urban-planning-studies-officer",
+   "data-analyst",
+   "gis-manager-geomatician"
+  ],
+  "specialty": [
+   "planning"
+  ]
+ },
+ "preventive-archaeologist": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "toutes les annonces consultées demandent une expérience en préventif",
+  "bridge": [
+   "geologist",
+   "gis-manager-geomatician",
+   "cartographer-remote-sensing-analyst"
+  ],
+  "specialty": [
+   "archaeology"
+  ]
+ },
+ "foresight-strategic-planner": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "Même le poste junior demande une première expérience en agence ou en cabinet de conseil",
+  "mixed": true,
+  "bridge": [
+   "ux-researcher",
+   "consumer-insights-manager",
+   "competitive-intelligence-analyst"
+  ]
+ },
+ "ip-legal-counsel": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "L'offre de Safran parle idéalement d'une première expérience en entreprise ou en cabinet d'avocats.",
+  "mixed": true,
+  "credential": {
+   "id": "law-degree",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme de droit",
+    "en": "Law degree"
+   }
+  },
+  "bridge": [
+   "industrial-property-attorney",
+   "patent-engineer",
+   "technology-transfer-officer"
+  ]
+ },
+ "innovation-contracts-legal-counsel": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "Le poste de Safran, tourné vers la recherche, parle idéalement d'une première expérience en entreprise ou en cabinet.",
+  "mixed": true,
+  "credential": {
+   "id": "law-degree",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme de droit",
+    "en": "Law degree"
+   }
+  },
+  "bridge": [
+   "innovation-funding-consultant",
+   "technology-transfer-officer"
+  ]
+ },
+ "digital-law-counsel": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "sur les contrats informatiques ou les données, ChapsVision demande au moins trois ans d'expérience",
+  "mixed": true,
+  "credential": {
+   "id": "law-degree",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme de droit",
+    "en": "Law degree"
+   }
+  },
+  "bridge": [
+   "data-protection-officer-health",
+   "public-affairs-consultant",
+   "medical-ethics-compliance-officer"
+  ]
+ },
+ "environmental-legal-counsel": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "Apave de trois à cinq ans",
+  "mixed": true,
+  "credential": {
+   "id": "law-degree",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme de droit",
+    "en": "Law degree"
+   }
+  },
+  "bridge": [
+   "environment-climate-consultant",
+   "csr-esg-manager"
+  ]
+ },
+ "localization-project-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "bachelor",
+  "quote": "Raptrad souhaite deux à trois ans d’expérience",
+  "bridge": [
+   "computational-linguist",
+   "instructional-designer"
+  ],
+  "specialty": [
+   "translation"
+  ]
+ },
+ "publishing-editor": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "le poste audio de Gallimard Jeunesse, en CDD, en demande trois au minimum, alternance et stages compris",
+  "mixed": true,
+  "bridge": [
+   "instructional-designer",
+   "competitive-intelligence-analyst"
+  ],
+  "specialty": [
+   "publishing"
+  ]
+ },
+ "records-manager-archivist": {
+  "entry": "open",
+  "years": 0,
+  "degree": "bachelor",
+  "quote": "recrute un chef de projet titulaire d’un master en archivistique et accepte les débutants",
+  "mixed": true,
+  "bridge": [
+   "data-protection-officer-health",
+   "competitive-intelligence-analyst",
+   "preventive-archaeologist"
+  ],
+  "credential": {
+   "id": "archives-degree",
+   "legal": false,
+   "always": true,
+   "label": {
+    "fr": "Diplôme en archivistique ou en gestion de l'information",
+    "en": "Degree in archives or information management"
+   }
+  }
+ },
+ "exhibition-cultural-project-manager": {
+  "entry": "some",
+  "years": 2,
+  "degree": "unstated",
+  "quote": "La Fondation Cartier demande, pour son poste technique, au moins quatre ans d’expérience en régie d’exposition.",
+  "mixed": true,
+  "bridge": [
+   "instructional-designer",
+   "preventive-archaeologist",
+   "public-affairs-consultant"
+  ]
+ }
+}

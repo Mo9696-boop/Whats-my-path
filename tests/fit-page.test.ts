@@ -1,0 +1,65 @@
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import { describe, expect, it } from 'vitest';
+import { buildResult } from '../src/engine/result';
+import type { Answers } from '../src/engine/types';
+import { loadSeedContent } from './helpers/content';
+
+// Runs public/app/{texts,fit}.js with the few helpers of index.html they lean on: every code the engine can send must
+// become a sentence, in both languages, and nothing from the data may reach the page unescaped.
+const content = loadSeedContent();
+const pages = JSON.parse(readFileSync('public/metiers/pages.json', 'utf8')) as Record<string, string>;
+const src = (f: string) => readFileSync(`public/app/${f}`, 'utf8');
+
+function pageFor(lang: 'fr' | 'en', snapshot: unknown, kept: Record<string, { s: string }> = {}) {
+  const store = { careers: kept };
+  const c = vm.createContext({
+    LANG: lang, content: { ...content, careers: content.careers.map((x) => ({ id: x.id, title: x.title[lang] })) }, careerPages: pages, Store: { read: () => store, write: (p: object) => Object.assign(store, p) },
+    ev: () => {}, document: { addEventListener() {}, getElementById: () => null }, render() {}, resultSnap: () => snapshot, shownSnap: () => snapshot,
+    state: { deleteToken: 'k', answers: { location: 'FR' }, fbMsg: '', target: null },
+  });
+  vm.runInContext(`${src('texts.js')}
+    const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+    const tx=s=>String(s??''),t=(k,...a)=>{const v=UI_RESULT[LANG][k]??'['+k+']';return typeof v==='function'?v(...a):v;},tt=(k,...a)=>esc(t(k,...a));
+    const optLabel=(set,id)=>{const o=content.options[set].find(x=>x.id===id);if(!o)throw new Error(set+' '+id);return o.label[LANG];};
+    const opts=set=>content.options[set].map(o=>({id:o.id,l:o.label[LANG]})),qText=id=>content.quiz.questions.find(q=>q.id===id).prompt[LANG];
+    const catInfo=id=>({label:content.categories.find(x=>x.id===id).label[LANG]}),knowName=id=>esc(optLabel('know',id)),sectorLabel=s=>s;
+    ${src('fit.js')}`, c);
+  return c;
+}
+const people = (JSON.parse(readFileSync('tests/eval/cases-working.json', 'utf8')) as { answers: Record<string, unknown> }[]).map(
+  (x) => ({ ...x.answers, lead: Array.isArray(x.answers.lead) ? (x.answers.lead.includes('team') ? 'team' : 'none') : x.answers.lead }) as unknown as Answers,
+);
+
+describe.each(['fr', 'en'] as const)('result cards (%s)', (lang) => {
+  it('puts every reason, limit, requirement and next step into words', () => {
+    for (const [i, a] of [...people, { ...people[0], know: undefined, exp: undefined, spec: undefined }].entries()) {
+      const snap = buildResult(a, content, lang).snapshot;
+      const c = pageFor(lang, snap);
+      const html = (vm.runInContext('pathsHTML', c)(snap.careers) as string) + snap.careers.map((j, k) => vm.runInContext('fitRowHTML', c)(j, k)).join('') + vm.runInContext('refineHTML', c)(snap.careers);
+      expect(html.match(/<article class="fit /g), `case ${i}`).toHaveLength(3);
+      // [key] marks a text that does not exist in the table; skHave, skMiss and seePage live in index.html
+      expect(html.replace(/\[(skHave|skMiss|seePage)\]/g, ''), `case ${i}`).not.toMatch(/undefined|null|NaN|\[[a-zA-Z]+\]|=>/);
+      expect(html).not.toMatch(/\d\s?%/); // no probability
+    }
+  });
+
+  it('escapes what comes from the data and leaves out the careers set aside', () => {
+    const snap = buildResult(people[0], content, lang).snapshot;
+    const first = snap.careers[0];
+    const bad = { ...snap, careers: [{ ...first, title: '<img src=x onerror=1>' }, ...snap.careers.slice(1)] };
+    const c = pageFor(lang, bad);
+    expect(vm.runInContext('pathsHTML', c)(bad.careers)).not.toContain('<img');
+    const c2 = pageFor(lang, snap, { [first.id]: { s: 'rejected' } });
+    const { first: three, aside } = vm.runInContext('splitCareers', c2)(snap.careers) as { first: { id: string }[]; aside: { id: string }[] };
+    expect(three.map((x) => x.id)).toEqual(snap.careers.slice(1, 4).map((x) => x.id));
+    expect(aside.map((x) => x.id)).toEqual([first.id]);
+  });
+});
+
+it('has the same texts in both languages, in the first person singular', () => {
+  const T = vm.runInContext(`${src('texts.js')};UI_RESULT`, vm.createContext({})) as Record<string, Record<string, unknown>>;
+  const keys = (o: object): string[] => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? [k, ...keys(v).map((x) => `${k}.${x}`)] : [k])).sort();
+  expect(keys(T.fr)).toEqual(keys(T.en));
+  expect(src('texts.js')).not.toMatch(/\b(nous|notre|nos)\b|\b(we|our|us)\b|—|·/i);
+});

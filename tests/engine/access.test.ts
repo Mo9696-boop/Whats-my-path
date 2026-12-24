@@ -1,0 +1,111 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import accessSeed from '../../content/seed/career-access.json';
+import { accessOf, readinessOf, type CareerAccess } from '../../src/engine/access';
+import { buildResult } from '../../src/engine/result';
+import type { Answers } from '../../src/engine/types';
+import { loadSeedContent } from '../helpers/content';
+
+const content = loadSeedContent();
+const careers = content.careers.filter((c) => c.published);
+const seed = accessSeed as unknown as Record<string, CareerAccess>;
+const flat = (s: string) => s.replace(/[’]/g, "'").replace(/[\u00a0\u202f]/g, ' ').replace(/\s+/g, ' ');
+const strings = (x: unknown): string => (typeof x === 'string' ? x : Array.isArray(x) ? x.map(strings).join('\n') : x && typeof x === 'object' ? Object.values(x).map(strings).join('\n') : '');
+
+const base: Answers = {
+  location: 'FR', edu: 'pd', timeline: 'lt6', field: 'life_sci', know: ['lab-bio', 'data-stats'], exp: 'none', goals: ['rd', 'consulting'], cats: ['bench', 'data', 'design'],
+  values: ['impact'], workstyle: 'flexible', risk: 'moderate',
+};
+const run = (a: Partial<Answers>) => buildResult({ ...base, ...a }, content, 'fr').snapshot.careers;
+
+describe('career-access.json', () => {
+  it('covers every published career and nothing else', () => {
+    expect(Object.keys(seed).sort()).toEqual(careers.map((c) => c.id).sort());
+  });
+  it('rests each rating on a sentence of the career page', () => {
+    for (const [id, x] of Object.entries(seed)) {
+      const f = `content/careers/${id}.json`;
+      expect(existsSync(f), f).toBe(true);
+      expect(x.quote.length, id).toBeGreaterThan(10);
+      expect(flat(strings(JSON.parse(readFileSync(f, 'utf8')))), id).toContain(flat(x.quote));
+    }
+  });
+  it('uses known specialities, and bridges that are easier to enter', () => {
+    const spec = new Set(content.options.spec.map((o) => o.id));
+    for (const [id, x] of Object.entries(seed)) {
+      for (const s of x.specialty ?? []) expect(spec.has(s) && s !== 'none', `${id} ${s}`).toBe(true);
+      expect(x.bridge.length, id).toBeGreaterThan(0);
+      for (const b of x.bridge) {
+        expect(b).not.toBe(id);
+        expect(seed[b]?.entry, `${id} -> ${b}`).toMatch(/open|some/);
+      }
+      expect({ open: x.years === 0, some: x.years >= 1 && x.years <= 3, senior: x.years >= 5 }[x.entry], `${id} ${x.entry} ${x.years}`).toBe(true);
+    }
+  });
+});
+
+describe('readiness', () => {
+  const senior = careers.filter((c) => accessOf(c).entry === 'senior');
+  it('never calls a confirmed post ready, or merely to prepare, because of a doctorate or a postdoc', () => {
+    expect(senior.length).toBeGreaterThan(0);
+    for (const c of senior) for (const edu of ['pg', 'pd'] as const) expect(readinessOf({ ...base, edu, exp: 'none' }, c).status, c.id).toBe('longer');
+  });
+  it('says what is unknown instead of guessing', () => {
+    for (const c of senior) expect(['unknown', 'longer']).toContain(readinessOf({ ...base, exp: undefined }, c).status);
+    const skipped = careers.map((c) => readinessOf({ ...base, know: undefined }, c));
+    for (const r of skipped) expect(r.status).not.toBe('ready');
+  });
+  it('does not depend on what the person likes', () => {
+    for (const c of careers) expect(readinessOf({ ...base, goals: ['policy'], cats: ['writing'], values: ['teaching'], risk: 'bigswings', workstyle: 'leading' }, c)).toEqual(readinessOf(base, c));
+  });
+  it('asks for the title the law requires', () => {
+    const legal = careers.filter((c) => accessOf(c).credential?.always && accessOf(c).credential?.legal);
+    for (const c of legal) expect(readinessOf({ ...base, creds: ['none'], exp: 'gt5' }, c).status, c.id).not.toBe('ready');
+  });
+});
+
+describe('the first three careers', () => {
+  it('start with one that is not a longer-term one, and hold at most one of those', () => {
+    for (const field of ['life_sci', 'physics', 'math', 'law', 'psy'])
+      for (const edu of ['mg', 'pg', 'pd'] as const) {
+        const first = run({ field, edu }).slice(0, 3).map((c) => c.fit!.status);
+        expect(first[0], `${field} ${edu}`).not.toBe('longer');
+        expect(first.filter((s) => s === 'longer').length, `${field} ${edu}`).toBeLessThanOrEqual(1);
+      }
+  });
+  it('stay the same when an answer that changes nothing changes', () => {
+    const ids = (a: Partial<Answers>) => run(a).map((c) => c.id);
+    for (const a of [{ satisfaction: 'excited' }, { timeline: 'done' as const }, { location: 'BE' }]) expect(ids(a)).toEqual(ids({}));
+  });
+  it('move little when one more skill is ticked', () => {
+    const before = run({}).slice(0, 5).map((c) => c.id);
+    for (const k of ['data-python', 'human-writing', 'project-lead'].filter((k) => content.options.know.some((o) => o.id === k))) {
+      const after = run({ know: [...base.know!, k] }).slice(0, 5).map((c) => c.id);
+      expect(after.filter((x) => before.includes(x)).length, k).toBeGreaterThanOrEqual(3);
+    }
+  });
+  it('are explained: reasons, one limit, one next step, and why the others rank lower', () => {
+    const all = run({});
+    for (const [i, c] of all.entries()) {
+      expect(c.fit!.why.length, c.id).toBeGreaterThan(0);
+      expect(c.fit!.limit, c.id).toBeTruthy();
+      expect(c.fit!.next, c.id).toMatch(/^(offer|answer|firstjob|check|skill:.+|career:.+)$/);
+      if (i === 0) expect(c.fit!.lower).toBeUndefined();
+    }
+  });
+});
+
+describe('a change of trade', () => {
+  // seen on screen: one biology skill ticked, and « biomaterials engineer » (none of its key skills) announced in a few months
+  const a: Partial<Answers> = { edu: 'mg', timeline: 'm6_18', field: 'medicine', know: ['lab-bio'], exp: 'lt2', goals: ['industry'], cats: ['bench'], workstyle: 'small_team' };
+  it('is a longer-term path when none of the key skills are held outside one’s discipline', () => {
+    const c = careers.find((x) => x.id === 'biomaterials-implants-engineer')!;
+    expect(readinessOf({ ...base, ...a }, c)).toMatchObject({ status: 'longer', effort: 'high' });
+    // one key skill held, or the core discipline, keeps it a matter of preparation
+    const core = (readinessOf({ ...base, ...a }, c).requirements.find((r) => r.kind === 'skills') as { missing: string[] }).missing;
+    expect(readinessOf({ ...base, ...a, know: ['lab-bio', core[0]] }, c).status).not.toBe('longer');
+  });
+  it('never comes first', () => {
+    expect(run(a)[0].fit!.status).not.toBe('longer');
+  });
+});

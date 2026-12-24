@@ -1,0 +1,229 @@
+// Builds the application tools (public/offre.html, public/cv.html, public/entretien.html) and the follow-up page (public/suivi.html).
+// Behaviour: public/outils/postuler.js. Common interview questions: content/text/{fr,en}/interview.json.
+// Usage: node scripts/build-apply.mjs (after scripts/build-career-pages.mjs, which writes the career data they load).
+import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { SITE, esc, head, topBar, footer, langScript } from './page-chrome.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+/** French typography: no-break space before ; : ! ? » and after «. */
+export const nb = (s) => String(s).replace(/ ([;:!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+
+/** One text in both languages; CSS shows the current one. */
+const both = (fr, en) => `<span data-l="fr" lang="fr">${esc(nb(fr))}</span><span data-l="en" lang="en">${esc(en)}</span>`;
+
+const CSS = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
+html:not(.js) [data-l="en"]::before{content:' / '}
+.field{margin:1.25rem 0}
+.field label{display:block;font-weight:700;color:var(--ink);margin-bottom:.2rem}
+.field .hint{margin:0 0 .4rem}
+.field textarea,.field input,.field select{display:block;width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid #8A9A8C;border-radius:10px;padding:10px 12px;min-height:48px}
+.field textarea{line-height:1.55;resize:vertical}
+.field textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.field [aria-invalid="true"]{border-color:#A32D2D}
+.meter{font-size:13.5px;margin:.25rem 0 0;text-align:right;font-variant-numeric:tabular-nums}
+.go{font:600 16px/1.2 'DM Sans',system-ui,sans-serif;min-height:48px;padding:12px 22px;border:0;border-radius:12px;background:var(--route);color:#fff;cursor:pointer}
+.go:hover{background:#06603C}
+.go[aria-disabled="true"]{opacity:.65;cursor:progress}
+.small{font:600 14.5px/1 'DM Sans',system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.small:hover{border-color:var(--route)}
+.priv{font-size:14px;margin:.9rem 0}
+.status{min-height:1.7em;margin:.75rem 0 0;color:var(--ink);font-weight:600}
+.status.bad{color:#8E2323}
+.out:focus{outline:none}
+.out h2:first-child{margin-top:1rem}
+.verdict{border-left:6px solid var(--route);padding:4px 0 4px 16px;margin:1rem 0}
+.verdict.possible{border-color:#C99700}.verdict.stretch{border-color:#A35A2D}
+.verdict h2{margin:0 0 .25rem}
+.verdict p{color:var(--ink);margin:0}
+.rows{list-style:none;padding:0;margin:0}
+.rows>li{padding:12px 0;border-top:1px solid var(--line);margin:0}
+.rows p{margin:.2rem 0 0}
+.rows .t{color:var(--ink);font-weight:700;margin:0}
+.rows q{color:var(--ink);font-style:italic}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:999px;border:1px solid #E2C46A;background:#FFF8DC;color:#5A4300;margin-left:6px}
+.tag.must{border-color:#E3B7A6;background:#FAECE7;color:#6B260F}
+.line{font-size:17px;color:var(--ink);margin:.2rem 0 .5rem!important}
+.next{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--line)}
+.next a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+details.q{border-top:1px solid var(--line)}
+details.q summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:700;color:var(--ink)}
+details.q summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+details.q p{margin-bottom:.7rem}
+@media print{.top,footer,form,.next,.small,.cta{display:none}}`;
+
+const PRIVACY = both(
+  "Rien de ce que vous écrivez ici n'est enregistré. Votre texte est traité par une IA hébergée par Groq ou, en secours, par Cloudflare ; jamais par Google. Les adresses e-mail, numéros de téléphone et liens sont retirés avant l'envoi. Ne mettez ni nom ni information confidentielle.",
+  'Nothing you write here is stored. Your text is processed by an AI hosted by Groq or, as a backup, by Cloudflare; never by Google. Email addresses, phone numbers and links are removed before it is sent. Leave out names and confidential details.',
+);
+const LINKS = {
+  offre: ['/offre', "Vérifier une offre d'emploi", 'Check a job ad'],
+  cv: ['/cv', 'Traduire une ligne de CV', 'Translate a CV line'],
+  entretien: ['/entretien', 'Préparer un entretien', 'Prepare an interview'],
+};
+const next = (me) =>
+  `<nav class="next" aria-label="Outils / Tools">${Object.entries(LINKS)
+    .filter(([k]) => k !== me)
+    .map(([, [href, fr, en]]) => `<a href="${href}">${both(fr, en)}</a>`)
+    .join('')}<a href="/dictionnaire">${both('Dictionnaire CV', 'CV dictionary')}</a><a href="/">${both('Faire le diagnostic', 'Take the assessment')}</a></nav>`;
+
+function area({ id, name, rows, max, fr, en, hintFr, hintEn, optional }) {
+  return `<div class="field">
+<label for="${id}">${both(fr, en)}</label>
+<p class="hint" id="${id}-h">${both(hintFr, hintEn)}</p>
+<textarea id="${id}" name="${name}" rows="${rows}" maxlength="${max}" aria-describedby="${id}-h ${id}-n"${optional ? '' : ' required'}></textarea>
+<p class="meter" id="${id}-n"></p>
+</div>`;
+}
+
+function page({ key, title, description, body, scripts = ['/outils/postuler.js'] }) {
+  const version = (f) => createHash('sha256').update(readFileSync(join(ROOT, 'public', f))).digest('hex').slice(0, 8);
+  const titles = { fr: nb(title.fr), en: title.en };
+  return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: CSS })}
+<body>
+<main>
+${topBar()}
+${body}
+${next(key)}
+</main>
+${footer}
+${scripts.map((f) => `<script src="${f}?v=${version(f)}"></script>`).join('\n')}
+${langScript(titles)}
+</body>
+</html>
+`;
+}
+
+const submit = (fr, en) => `<p class="priv">${PRIVACY}</p>
+<button type="submit" class="go">${both(fr, en)}</button>
+<p class="status" id="status" role="status"></p>`;
+const OUT = `<div class="out" id="out" tabindex="-1" hidden></div>`;
+
+export function offerPage() {
+  return page({
+    key: 'offre',
+    title: { fr: "Vérifier une offre d'emploi avec mon profil · L'Après-Thèse", en: "Check a job ad against my profile · L'Après-Thèse" },
+    description: "Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour les docteurs et doctorants.",
+    body: `<h1>${both('Cette offre est-elle pour vous ?', 'Is this job for you?')}</h1>
+<p class="lead">${both(
+      "Collez l'annonce et décrivez votre expérience. Vous verrez ce que vous couvrez déjà, ce qui manque et les mots de l'annonce à reprendre dans votre CV.",
+      'Paste the ad and describe your experience. You will see what you already cover, what is missing and which words of the ad to use in your CV.',
+    )}</p>
+<form id="tool" data-tool="offre" novalidate>
+${area({ id: 'ad', name: 'ad', rows: 9, max: 6000, fr: "Le texte de l'annonce", en: 'The job ad', hintFr: "Copiez les missions et le profil recherché. L'adresse de la page ne suffit pas.", hintEn: 'Copy the responsibilities and the profile wanted. The page address is not enough.' })}
+${area({ id: 'profile', name: 'profile', rows: 7, max: 2000, fr: 'Votre expérience', en: 'Your experience', hintFr: 'Quelques lignes de votre CV : sujet de recherche, méthodes, outils, encadrement, projets, langues. Plus vous êtes précis, plus la réponse est utile.', hintEn: 'A few lines from your CV: research topic, methods, tools, supervision, projects, languages. The more precise you are, the more useful the answer.' })}
+${submit("Comparer l'offre et mon profil", 'Compare the ad with my profile')}
+</form>
+${OUT}`,
+  });
+}
+
+export function cvPage() {
+  return page({
+    key: 'cv',
+    title: { fr: "Traduire une ligne de CV académique pour l'entreprise · L'Après-Thèse", en: "Translate an academic CV line for industry · L'Après-Thèse" },
+    description: "Collez une ligne de votre CV de chercheur et recevez plusieurs versions lisibles par un recruteur d'entreprise, sans fait ni chiffre inventé. Gratuit et sans compte.",
+    body: `<h1>${both("Votre ligne de CV, dite pour l'entreprise", 'Your CV line, written for industry')}</h1>
+<p class="lead">${both(
+      "Collez une ligne de votre CV telle qu'elle est. Vous recevez deux ou trois versions qu'un recruteur hors recherche comprend. Les chiffres absents de votre texte restent entre [crochets] : à vous de les compléter.",
+      'Paste a line of your CV as it is. You get two or three versions a recruiter outside research will understand. Figures missing from your text stay in [brackets] for you to fill in.',
+    )}</p>
+<form id="tool" data-tool="cv" novalidate>
+${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant de master ».", hintEn: "For example: 'Two-year postdoc on antibiotic resistance, supervision of one master's student'." })}
+<div class="field"><label for="target">${both('Le poste visé (facultatif)', 'The job you are aiming for (optional)')}</label>
+<input type="text" id="target" name="target" maxlength="120" autocomplete="off"></div>
+${submit('Traduire cette ligne', 'Translate this line')}
+</form>
+${OUT}`,
+  });
+}
+
+export function interviewPage() {
+  const slugs = readJson('public/metiers/pages.json');
+  const careers = readJson('content/seed/careers.json').filter((c) => c.published && slugs[c.id]);
+  const sectors = readJson('content/seed/sectors.json');
+  const groups = sectors
+    .map((s) => [s, careers.filter((c) => c.sector === s.id).sort((a, b) => a.title.fr.localeCompare(b.title.fr, 'fr'))])
+    .filter(([, list]) => list.length)
+    .map(([s, list]) => `<optgroup label="${esc(s.label.fr)}" data-lfr="${esc(s.label.fr)}" data-len="${esc(s.label.en)}">${list.map((c) => `<option value="${c.id}" data-fr="${esc(c.title.fr)}" data-en="${esc(c.title.en)}">${esc(c.title.fr)}</option>`).join('')}</optgroup>`)
+    .join('\n');
+  const fr = readJson('content/text/fr/interview.json');
+  const en = readJson('content/text/en/interview.json');
+  const common = fr
+    .map((x, i) => `<details class="q"><summary>${both(x.q, en[i].q)}</summary>
+<p><strong>${both('Ce qui est vérifié :', 'What they check:')}</strong> ${both(x.why, en[i].why)}</p>
+<p><strong>${both('Comment répondre :', 'How to answer:')}</strong> ${both(x.how, en[i].how)}</p>
+<p><strong>${both('À éviter :', 'Avoid:')}</strong> ${both(x.avoid, en[i].avoid)}</p></details>`)
+    .join('\n');
+  return page({
+    key: 'entretien',
+    title: { fr: "Préparer un entretien d'embauche après une thèse · L'Après-Thèse", en: "Prepare a job interview after a PhD · L'Après-Thèse" },
+    description: `Préparez votre entretien hors recherche : les questions posées aux docteurs, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
+    body: `<h1>${both("Préparer l'entretien", 'Prepare the interview')}</h1>
+<p class="lead">${both(
+      'Choisissez le métier : la préparation part de ce que demandent de vraies offres. Les questions posées à presque tous les docteurs sont plus bas.',
+      'Choose the career: the preparation starts from what real job ads ask for. The questions nearly every PhD gets are further down.',
+    )}</p>
+<div class="field"><label for="career">${both('Le métier', 'The career')}</label>
+<select id="career" name="career"><option value="" data-fr="Choisir un métier" data-en="Choose a career">Choisir un métier</option>
+${groups}</select></div>
+<div id="sheet" aria-live="polite"></div>
+<form id="tool" data-tool="entretien" novalidate hidden>
+<h2>${both("S'entraîner sur des questions précises", 'Practise with specific questions')}</h2>
+${area({ id: 'profile', name: 'profile', rows: 5, max: 2000, optional: true, fr: 'Votre expérience (facultatif)', en: 'Your experience (optional)', hintFr: 'Avec quelques lignes de votre CV, les conseils partent de ce que vous avez vraiment fait.', hintEn: 'With a few lines from your CV, the advice starts from what you have really done.' })}
+${submit('Proposer des questions pour ce métier', 'Suggest questions for this career')}
+</form>
+${OUT}
+<h2>${both('Les questions posées aux docteurs', 'Questions PhDs get asked')}</h2>
+${common}`,
+  });
+}
+
+/** « Mon suivi »: everything on it is read from the browser by public/app/suivi.js. */
+export function trackerPage() {
+  const know = Object.fromEntries(readJson('content/seed/options.json').know.map((o) => [o.id, o.label]));
+  const input = (id, max, fr, en, type = 'text') => `<div class="field"><label for="${id}">${both(fr, en)}</label><input type="${type}" id="${id}" maxlength="${max}" autocomplete="off"></div>`;
+  return page({
+    key: 'suivi',
+    scripts: ['/app/store.js', '/app/suivi.js'],
+    title: { fr: "Mon suivi · L'Après-Thèse", en: "My tracker · L'Après-Thèse" },
+    description: 'Vos pistes gardées, les compétences acquises et vos candidatures, dans votre navigateur.',
+    body: `<style>.rows>li{padding:10px 0}.app{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.app select{font:inherit;min-height:44px;border:1px solid #8A9A8C;border-radius:10px;padding:0 10px;background:#fff;color:var(--ink)}.chk{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--ink)}.chk input{width:20px;height:20px;accent-color:var(--route)}progress{width:100%;height:12px;accent-color:var(--route)}.small:disabled,.go:disabled{opacity:.55}</style>
+<h1>${both('Mon suivi', 'My tracker')}</h1>
+<h2>${both('Mon résultat', 'My result')}</h2><div id="s-result"></div>
+<h2>${both('Mes pistes', 'My paths')}</h2><div id="s-careers"></div>
+<section id="sec-skills" hidden><h2>${both('Compétences acquises depuis', 'Skills gained since')}</h2>
+<p>${both('Cochez ce que vous savez faire maintenant, puis recalculez votre résultat.', 'Tick what you can do now, then recalculate your result.')}</p>
+<div id="s-skills"></div><button type="button" class="go" id="s-update"></button></section>
+<p class="status" id="s-msg" role="status"></p>
+<h2>${both('Mes candidatures', 'My applications')}</h2><div id="s-apps"></div>
+<details class="q"><summary>${both('Ajouter une candidature', 'Add an application')}</summary>
+<form id="app-form" novalidate>
+${input('app-t', 120, 'Le poste', 'The job')}
+${input('app-c', 120, "L'entreprise", 'The company')}
+${input('app-u', 500, "L'adresse de l'annonce", 'The address of the ad', 'url')}
+<button type="submit" class="go">${both('Ajouter', 'Add')}</button></form></details>
+<p class="status" id="app-msg" role="status"></p>
+<h2>${both('Où sont ces données', 'Where this data is')}</h2>
+<p>${both(
+      "Les pistes, compétences, candidatures et actions cochées restent dans ce navigateur : je ne les reçois pas. Elles disparaissent si vous effacez les données du navigateur, et ne suivent pas sur un autre appareil. Seul votre résultat est sur le serveur, avec vos réponses.",
+      'Paths, skills, applications and ticked actions stay in this browser: I do not receive them. They are lost if you clear the browser data, and do not follow you to another device. Only your result is on the server, with your answers.',
+    )} <a href="/privacy">${both('Confidentialité', 'Privacy')}</a></p>
+<button type="button" class="small" id="s-clear">${both('Tout effacer sur ce navigateur', 'Erase everything on this browser')}</button>
+<p class="status" id="s-cleared" role="status"></p>
+<noscript><p>Cette page a besoin de JavaScript. / This page needs JavaScript.</p></noscript>
+<script type="application/json" id="titles">${JSON.stringify(Object.fromEntries(readJson('content/seed/careers.json').filter((c) => c.published).map((c) => [c.id, [c.title.fr, c.title.en]]))).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="know">${JSON.stringify(know).replace(/</g, '\\u003c')}</script>`,
+  });
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  writeFileSync(join(ROOT, 'public/offre.html'), offerPage());
+  writeFileSync(join(ROOT, 'public/cv.html'), cvPage());
+  writeFileSync(join(ROOT, 'public/entretien.html'), interviewPage());
+  writeFileSync(join(ROOT, 'public/suivi.html'), trackerPage());
+  console.log('offre.html, cv.html, entretien.html, suivi.html');
+}

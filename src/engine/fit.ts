@@ -1,0 +1,84 @@
+import type { Answers, Career, CareerFit, Parts } from './types';
+import type { Requirement } from './access';
+import { accessOf, readinessOf } from './access';
+import { activeGoals } from './goals';
+import { matchOf } from './match';
+import { RISK_RANK, type RankedCareer } from './score';
+
+/** Interest is judged on the wishes alone: activities, directions, values, way of working. Out of about 90 points. */
+export const INTEREST_HIGH = 62;
+export const INTEREST_MID = 45;
+const WHY_MAX = 3;
+
+const interestOf = (p: Parts) => p.cats + p.goals + p.way;
+
+/** Reasons that come from the answers, the most telling first: two activities at most, then direction, background, the rest. */
+function whyOf(a: Answers, c: Career): string[] {
+  const m = matchOf(c);
+  const out = a.cats
+    .filter((k) => (m.cats[k] ?? 0) >= 2)
+    .sort((x, y) => m.cats[y] - m.cats[x])
+    .slice(0, 2)
+    .map((k) => `cat:${k}`);
+  const goal = activeGoals(a.goals).find((g) => g !== 'open' && c.goals.includes(g));
+  if (goal) out.push(`goal:${goal}`);
+  if (m.fields[a.field] === 2) out.push('field:core');
+  if ((m.style[a.workstyle] ?? 0) >= 2) out.push(`style:${a.workstyle}`);
+  if (RISK_RANK[a.risk] === m.risk) out.push(`risk:${a.risk}`);
+  if (!out.length) out.push(...a.cats.filter((k) => m.cats[k]).slice(0, 1).map((k) => `cat:${k}`));
+  return out.slice(0, WHY_MAX);
+}
+
+const FIRST_LIMITS: Requirement['kind'][] = ['credential', 'field', 'specialty', 'degree', 'team', 'exp', 'french', 'skills'];
+
+function limitOf(a: Answers, c: Career, req: Requirement[]): string {
+  // what is known to be missing first, then what the answers leave open, then what the person may not like
+  for (const ok of [false, null]) {
+    const hit = FIRST_LIMITS.find((k) => req.some((r) => r.kind === k && r.ok === ok && !(r.kind === 'credential' && !r.always)));
+    if (hit) return hit;
+  }
+  const m = matchOf(c);
+  if (a.mobility === 'remote' && ((m.cats.bench ?? 0) >= 2 || (m.cats.ops ?? 0) >= 3)) return 'remote';
+  if ((RISK_RANK[a.risk] ?? 2) + 2 <= m.risk) return 'risk';
+  if (a.workstyle !== 'flexible' && Object.values(m.style).includes(2) && !m.style[a.workstyle]) return 'style';
+  if (req.some((r) => r.kind === 'credential')) return 'credential';
+  if (req.some((r) => r.kind === 'field')) return 'field';
+  if (a.mobility === 'local') return 'region';
+  if (req.some((r) => r.kind === 'skills' && r.missing.length)) return 'skills';
+  return accessOf(c).mixed ? 'mixed' : 'ads';
+}
+
+function nextOf(a: Answers, c: Career, status: CareerFit['status'], req: Requirement[], byId: Map<string, Career>): string {
+  if (status === 'unknown') {
+    const asked: Partial<Record<Requirement['kind'], unknown>> = { exp: a.exp, team: a.lead, credential: a.creds, specialty: a.spec, skills: a.know?.length };
+    return req.some((r) => r.ok === null && r.kind in asked && !asked[r.kind]) ? 'answer' : 'check';
+  }
+  if (status === 'ready') return 'offer';
+  if (status === 'longer') {
+    const step = accessOf(c)
+      .bridge.map((id) => byId.get(id))
+      .find((x) => x && readinessOf(a, x).status !== 'longer');
+    if (step) return `career:${step.id}`;
+  }
+  const skills = req.find((r) => r.kind === 'skills');
+  if (skills && skills.kind === 'skills' && skills.ok === false) return `skill:${skills.missing[0]}`;
+  if (req.some((r) => r.kind === 'exp' && r.ok === false)) return 'firstjob';
+  return 'check';
+}
+
+export function fitOf(a: Answers, c: Career, s: RankedCareer, ranked: RankedCareer[], byId: Map<string, Career>): CareerFit {
+  const { status, effort, requirements } = s.readiness;
+  const i = interestOf(s.parts);
+  const first = ranked[0];
+  const gaps = (Object.keys(s.parts) as (keyof Parts)[]).map((k) => ({ k, d: first.parts[k] - s.parts[k] })).sort((x, y) => y.d - x.d);
+  return {
+    interest: i >= INTEREST_HIGH ? 'high' : i >= INTEREST_MID ? 'mid' : 'low',
+    status,
+    effort,
+    requirements,
+    why: whyOf(a, c),
+    limit: limitOf(a, c, requirements),
+    next: nextOf(a, c, status, requirements, byId),
+    ...(s !== first && gaps[0].d >= 1 ? { lower: gaps[0].k } : {}),
+  };
+}

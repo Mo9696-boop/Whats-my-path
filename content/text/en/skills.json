@@ -19,247 +19,462 @@
       "name": "Project management",
       "proof": "You ran {work} as a project in its own right: one goal, a series of steps, surprises along the way and a deliverable due on a set date.",
       "cv": "Led an R&D project over [duration]: scoped the objectives, planned the stages, tracked progress and delivered the results on time.",
-      "keywords": ["Project management", "Deliverable tracking", "On-time delivery"]
+      "keywords": [
+        "Project management",
+        "Deliverable tracking",
+        "On-time delivery"
+      ]
     },
     "planification": {
       "name": "Organisation and prioritisation",
       "proof": "Juggling experiments, analyses, writing and meetings taught you to break work down and decide what comes first.",
       "cv": "Organised [number] parallel workstreams (experiments, analyses, writing) against a backward plan held until the final deadline.",
-      "keywords": ["Planning", "Backward scheduling", "Prioritisation"]
+      "keywords": [
+        "Planning",
+        "Backward scheduling",
+        "Prioritisation"
+      ]
     },
     "budget": {
       "name": "Budget and resource management",
       "proof": "Ordering consumables, sharing expensive equipment and staying within a grant's envelope is already resource management.",
       "cv": "Managed an operating budget of [amount]: purchasing, supplier relations and trade-offs between spending lines.",
-      "keywords": ["Budget tracking", "Purchasing", "Cost optimisation"]
+      "keywords": [
+        "Budget tracking",
+        "Purchasing",
+        "Cost optimisation"
+      ]
     },
     "risques": {
       "name": "Risk anticipation",
       "proof": "You know a test can fail, so you build in controls, fallback options and a schedule with some slack.",
       "cv": "Identified a project's technical risks and set up fallback plans that kept the schedule on track despite [setback].",
-      "keywords": ["Risk management", "Contingency planning", "Risk analysis"]
+      "keywords": [
+        "Risk management",
+        "Contingency planning",
+        "Risk analysis"
+      ]
     },
     "tracabilite": {
       "name": "Documentation and traceability",
       "proof": "Lab notebook, protocol versions, where each sample or dataset came from: you can tell who did what, when and how.",
       "cv": "Kept complete, traceable records (protocols, raw data, versions) so that a third party could pick up the work.",
-      "keywords": ["Traceability", "Documentation", "Good practice (GLP, GMP)"]
+      "keywords": [
+        "Traceability",
+        "Documentation",
+        "Good practice (GLP, GMP)"
+      ]
     },
     "analyse-donnees": {
       "name": "Data analysis and interpretation",
       "proof": "You produced, cleaned and analysed your own data, then defended your conclusions in front of readers who questioned them.",
       "cv": "Analysed [volume or type] of data with [tool]: processing, statistical testing and interpretation that led to [decision or result].",
-      "keywords": ["Data analysis", "Statistics", "Interpreting results"]
+      "keywords": [
+        "Data analysis",
+        "Statistics",
+        "Interpreting results"
+      ]
     },
     "conception-etudes": {
       "name": "Study and experiment design",
       "proof": "Turning a vague question into a precise protocol, with the right controls and enough measurements, is what {work} is built on.",
       "cv": "Designed [number] study protocols: chose the methods, controls and evaluation criteria, approved by [team or partner].",
-      "keywords": ["Design of experiments", "Methodology", "Protocol design"]
+      "keywords": [
+        "Design of experiments",
+        "Methodology",
+        "Protocol design"
+      ]
     },
     "esprit-critique": {
       "name": "Critical thinking and a sense of evidence",
       "proof": "You learned to tell a solid result from an impression, to spot a bias and to ask where a number comes from.",
       "cv": "Critically assessed conflicting sources and results to give [recipient] a reasoned recommendation.",
-      "keywords": ["Analytical mindset", "Critical thinking", "Data-driven decisions"]
+      "keywords": [
+        "Analytical mindset",
+        "Critical thinking",
+        "Data-driven decisions"
+      ]
     },
     "resolution-problemes": {
       "name": "Complex problem solving",
       "proof": "When a method does not work, you look for the cause, test the leads one by one and end up finding what is blocking.",
       "cv": "Diagnosed and solved a technical roadblock ([problem]) with a structured approach, which unlocked [step or result].",
-      "keywords": ["Problem solving", "Structured approach", "Root cause analysis"]
+      "keywords": [
+        "Problem solving",
+        "Structured approach",
+        "Root cause analysis"
+      ]
     },
     "visualisation": {
       "name": "Visual presentation of data",
       "proof": "A figure has to make sense in a few seconds: you know how to pick the right chart and strip out the clutter.",
       "cv": "Built dashboards and summary figures to present [results] to non-specialist audiences.",
-      "keywords": ["Data visualisation", "Dashboards", "Reporting"]
+      "keywords": [
+        "Data visualisation",
+        "Dashboards",
+        "Reporting"
+      ]
     },
     "veille": {
       "name": "Monitoring and summarising information",
       "proof": "Reading fast, sorting a lot and boiling a field down to a few pages: you did it for {work}.",
       "cv": "Monitored [field] and wrote regular briefs for [team], used to steer [choices].",
-      "keywords": ["Scientific watch", "Synthesis", "Benchmarking"]
+      "keywords": [
+        "Scientific watch",
+        "Synthesis",
+        "Benchmarking"
+      ]
     },
     "exp-life_sci": {
       "name": "Life sciences expertise",
       "proof": "You master laboratory techniques and a biological way of reasoning that health, diagnostics and food companies look for.",
       "cv": "Skilled in [techniques, for example cell culture, molecular biology, flow cytometry] applied to [topic], with [result].",
-      "keywords": ["Molecular biology", "Cell culture", "Laboratory techniques"]
+      "keywords": [
+        "Molecular biology",
+        "Cell culture",
+        "Laboratory techniques"
+      ]
     },
     "exp-medicine": {
       "name": "Biomedical and clinical expertise",
       "proof": "You know how clinical studies work, speak the medical vocabulary and understand the rules around health data.",
       "cv": "Expertise in [therapeutic area]: [type of studies, for example cohorts, trials, health data], from design to analysis.",
-      "keywords": ["Clinical research", "Therapeutic area", "Health data"]
+      "keywords": [
+        "Clinical research",
+        "Therapeutic area",
+        "Health data"
+      ]
     },
     "exp-chemistry": {
       "name": "Chemistry and materials expertise",
       "proof": "Synthesis, characterisation, formulation: you can link the structure of a compound or a material to its properties.",
       "cv": "Synthesised and characterised [compounds or materials] using [methods, for example NMR, HPLC, XRD], with [result].",
-      "keywords": ["Synthesis", "Analytical characterisation", "Formulation"]
+      "keywords": [
+        "Synthesis",
+        "Analytical characterisation",
+        "Formulation"
+      ]
     },
     "exp-physics": {
-      "name": "Physics and engineering expertise",
+      "name": "Physics expertise",
       "proof": "You can model a system, build or tune an experimental setup and test the measurement against the theory.",
       "cv": "Designed and commissioned a test bench for [phenomenon], from modelling to experimental validation.",
-      "keywords": ["Physical modelling", "Instrumentation", "Measurement and metrology"]
+      "keywords": [
+        "Physical modelling",
+        "Instrumentation",
+        "Measurement and metrology"
+      ]
     },
     "exp-cs_data": {
       "name": "Computing and data expertise",
       "proof": "You write code that has to run on real data, and you know a model is only as good as its validation.",
       "cv": "Developed [tool or model] in [language] for [use], tested on [data] and used by [users].",
-      "keywords": ["Software development", "Machine learning", "Data processing"]
+      "keywords": [
+        "Software development",
+        "Machine learning",
+        "Data processing"
+      ]
     },
     "exp-env_sci": {
       "name": "Environmental science expertise",
       "proof": "Field campaigns, measurements in harsh conditions, spatial or time series: you know the real world in all its variability.",
       "cv": "Ran measurement campaigns on [environment or site] and analysed [spatial or time-series] data to assess [impact].",
-      "keywords": ["Environmental studies", "Field campaigns", "Impact assessment"]
+      "keywords": [
+        "Environmental studies",
+        "Field campaigns",
+        "Impact assessment"
+      ]
     },
-    "exp-social": {
-      "name": "Humanities and social science expertise",
-      "proof": "You know how to study people, understand their practices and draw sound conclusions from qualitative material.",
-      "cv": "Ran a qualitative study with [number] people (interviews, observation, thematic analysis) on [topic].",
-      "keywords": ["Qualitative research", "Interviews", "User practices"]
+    "exp-eng": {
+      "name": "Engineering expertise",
+      "proof": "You can design a system, size it by calculation and run tests to check that it meets its requirements.",
+      "cv": "Designed and sized [system], from modelling to validation tests.",
+      "keywords": [
+        "Design and sizing",
+        "Numerical simulation",
+        "Testing and validation"
+      ]
+    },
+    "exp-econ": {
+      "name": "Economics and management expertise",
+      "proof": "You can build an economic argument, test it on data and draw a conclusion that helps a decision.",
+      "cv": "Economic analysis of [topic] based on [data source], using [method], and presentation of the results.",
+      "keywords": [
+        "Economic analysis",
+        "Econometrics",
+        "Decision support"
+      ]
+    },
+    "exp-psy": {
+      "name": "Psychology and cognitive science expertise",
+      "proof": "You can build a protocol with participants, measure a behaviour and interpret the results without overstating them.",
+      "cv": "Study with [number] participants on [topic]: protocol, sessions, analysis and debrief.",
+      "keywords": [
+        "Protocols with participants",
+        "Behaviour analysis",
+        "Human factors"
+      ]
+    },
+    "exp-socio": {
+      "name": "Sociology, political science or geography expertise",
+      "proof": "You can investigate in the field, combine interviews, observation and data, and draw a sound analysis from them.",
+      "cv": "Field study on [topic]: [number] interviews, observation and analysis, with a debrief to the people involved.",
+      "keywords": [
+        "Field research",
+        "Interviews",
+        "Public policy analysis"
+      ]
+    },
+    "exp-law": {
+      "name": "Legal expertise",
+      "proof": "You can find the rules that apply, interpret them and explain their consequences to people who are not lawyers.",
+      "cv": "Analysed the legal framework for [topic] and wrote [notes, opinions or recommendations].",
+      "keywords": [
+        "Legal monitoring",
+        "Analysis of legal texts",
+        "Legal writing"
+      ]
+    },
+    "exp-hum": {
+      "name": "Literature, language, history or arts expertise",
+      "proof": "You can gather sources, assess how reliable they are and turn them into a clear, well-argued text.",
+      "cv": "Built and analysed a corpus of [number] documents on [topic], then wrote [type of text].",
+      "keywords": [
+        "Source analysis",
+        "Corpus building",
+        "Well-argued writing"
+      ]
     },
     "exp-math": {
       "name": "Mathematics and statistics expertise",
       "proof": "Modelling, proving, estimating uncertainty: you bring a quantitative rigour few profiles can offer.",
       "cv": "Developed [model or statistical method] for [problem], validated on [data or real cases].",
-      "keywords": ["Mathematical modelling", "Statistics", "Scientific computing"]
+      "keywords": [
+        "Mathematical modelling",
+        "Statistics",
+        "Scientific computing"
+      ]
     },
     "exp-generic": {
       "name": "In-depth scientific expertise",
       "proof": "You know a field inside out, with its methods and its players: that is often what a company is paying for when it hires a profile like yours.",
       "cv": "Expertise in [field]: [main methods or tools], applied to [topic], with [result or use].",
-      "keywords": ["Technical expertise", "Methods", "Field-specific tools"]
+      "keywords": [
+        "Technical expertise",
+        "Methods",
+        "Field-specific tools"
+      ]
     },
     "outils-numeriques": {
       "name": "Digital tools and programming",
       "proof": "Automating a pipeline, writing a script or getting to grips with unfamiliar software is already part of your routine.",
       "cv": "Automated the processing of [data type] in [Python, R or other], cutting analysis time from [duration] to [duration].",
-      "keywords": ["Python", "R", "SQL", "Automation"]
+      "keywords": [
+        "Python",
+        "R",
+        "SQL",
+        "Automation"
+      ]
     },
     "cadre-reglementaire": {
       "name": "Knowledge of regulatory and ethical frameworks",
       "proof": "Ethics approvals, consent, data protection or safety rules: you have already worked where every step must be justified.",
       "cv": "Prepared [ethics or regulatory file] and applied the requirements of [standard, for example GDPR or good practice guidelines].",
-      "keywords": ["Compliance", "GDPR", "Good clinical practice"]
+      "keywords": [
+        "Compliance",
+        "GDPR",
+        "Good clinical practice"
+      ]
     },
     "ecriture-technique": {
       "name": "Technical writing",
       "proof": "Papers, reports and your thesis or dissertation taught you to write precise, structured text that demanding readers review.",
       "cv": "Wrote [number] technical documents (reports, papers, briefs) for [audience].",
-      "keywords": ["Technical writing", "Reports", "Written synthesis"]
+      "keywords": [
+        "Technical writing",
+        "Reports",
+        "Written synthesis"
+      ]
     },
     "vulgarisation": {
       "name": "Explaining science to non-specialists",
       "proof": "Explaining your topic to relatives, students or the public forces you to get to the point without distorting it.",
       "cv": "Created outreach content ([format]) on [topic] for [audience].",
-      "keywords": ["Science communication", "Teaching skills", "Public engagement"]
+      "keywords": [
+        "Science communication",
+        "Teaching skills",
+        "Public engagement"
+      ]
     },
     "presentation-orale": {
       "name": "Public speaking",
       "proof": "Conferences, seminars, your defence: you can present complex work in limited time and handle tough questions.",
       "cv": "Presented results to [number] people, in French and English, at [events].",
-      "keywords": ["Public speaking", "Presentations", "Communication"]
+      "keywords": [
+        "Public speaking",
+        "Presentations",
+        "Communication"
+      ]
     },
     "argumentation": {
       "name": "Writing persuasive proposals",
       "proof": "A grant or fellowship application is a pitch: a need, a solution, a budget, and a reader to win over.",
       "cv": "Co-wrote a funding application for [amount] to [funder]: case for support, budget and timeline.",
-      "keywords": ["Proposal writing", "Fundraising", "Persuasion"]
+      "keywords": [
+        "Proposal writing",
+        "Fundraising",
+        "Persuasion"
+      ]
     },
     "formation": {
       "name": "Training and knowledge transfer",
       "proof": "Training an intern, running tutorials or showing a newcomer how an instrument works: you know how to help someone progress.",
       "cv": "Trained [number] people on [technique or tool]: materials, demonstrations and follow-up until they worked on their own.",
-      "keywords": ["Training", "Knowledge transfer", "Session facilitation"]
+      "keywords": [
+        "Training",
+        "Knowledge transfer",
+        "Session facilitation"
+      ]
     },
     "collaboration": {
       "name": "Cross-disciplinary teamwork",
       "proof": "You worked with colleagues from other disciplines, other teams and sometimes other countries towards a shared goal.",
       "cv": "Worked with [number] teams ([disciplines or countries]) on [project], as [role].",
-      "keywords": ["Teamwork", "Cross-functional work", "Cooperation"]
+      "keywords": [
+        "Teamwork",
+        "Cross-functional work",
+        "Cooperation"
+      ]
     },
     "encadrement": {
       "name": "Supervision and coaching",
       "proof": "Supervising interns or junior colleagues means setting goals, following progress and giving honest feedback: hands-on management.",
       "cv": "Supervised [number] interns: set objectives, trained them, held weekly follow-ups and assessed their work.",
-      "keywords": ["Management", "Supervision", "Coaching"]
+      "keywords": [
+        "Management",
+        "Supervision",
+        "Coaching"
+      ]
     },
     "parties-prenantes": {
       "name": "Partner and client relations",
       "proof": "Funders, partners, core facilities or outside teams: you have already balanced different expectations and reported back.",
       "cv": "Acted as the interface with [number] partners ([types]): gathered needs, ran progress meetings and presented the results.",
-      "keywords": ["Stakeholder management", "Client relations", "Reporting"]
+      "keywords": [
+        "Stakeholder management",
+        "Client relations",
+        "Reporting"
+      ]
     },
     "negociation": {
       "name": "Negotiation and consensus building",
       "proof": "Getting a slot on shared equipment, sharing a project's data or settling the author order takes tact and compromise.",
       "cv": "Negotiated with [counterparts] over [subject, for example access to equipment or data sharing], reaching [agreement].",
-      "keywords": ["Negotiation", "Diplomacy", "Consensus building"]
+      "keywords": [
+        "Negotiation",
+        "Diplomacy",
+        "Consensus building"
+      ]
     },
     "international": {
       "name": "Ease in an international setting",
       "proof": "You read, write and present in English, and you may already have worked with teams abroad.",
       "cv": "Worked daily in English: writing, presentations and exchanges with partners in [countries].",
-      "keywords": ["Professional English", "International environment", "Cross-cultural"]
+      "keywords": [
+        "Professional English",
+        "International environment",
+        "Cross-cultural"
+      ]
     },
     "innovation": {
       "name": "Innovation and creativity",
       "proof": "Your job was to produce something that did not exist yet: a method, a result, sometimes a tool.",
       "cv": "Developed a new [method or approach] for [problem], which delivered [gain or result].",
-      "keywords": ["Innovation", "Creativity", "Continuous improvement"]
+      "keywords": [
+        "Innovation",
+        "Creativity",
+        "Continuous improvement"
+      ]
     },
     "vision-strategique": {
       "name": "Strategic vision",
       "proof": "Choosing a research question already means betting on what will matter tomorrow and letting go of the rest.",
       "cv": "Analysed [market, field or technology] and proposed prioritised directions to [recipient].",
-      "keywords": ["Strategy", "Prioritisation", "Market analysis"]
+      "keywords": [
+        "Strategy",
+        "Prioritisation",
+        "Market analysis"
+      ]
     },
     "sens-business": {
       "name": "Understanding the economics",
       "proof": "You know work has to be useful to someone and that it has a cost: that is where reasoning in a company starts.",
       "cv": "Assessed the [economic or practical] value of [project] with [partner, user or market].",
-      "keywords": ["Business acumen", "Needs analysis", "Value creation"]
+      "keywords": [
+        "Business acumen",
+        "Needs analysis",
+        "Value creation"
+      ]
     },
     "oriente-usage": {
       "name": "End-user focus",
       "proof": "You want your work to help patients, users or citizens: in a company, that is called customer focus.",
       "cv": "Built the needs of [patients, users or clients] into [project] through [method, for example interviews or tests].",
-      "keywords": ["Customer focus", "User experience", "Impact"]
+      "keywords": [
+        "Customer focus",
+        "User experience",
+        "Impact"
+      ]
     },
     "autonomie": {
       "name": "Autonomy and initiative",
       "proof": "During {work}, nobody told you what to do each morning: you set your own goals and moved forward.",
       "cv": "Ran a [duration] project autonomously, from setting the objectives to presenting the results.",
-      "keywords": ["Autonomy", "Initiative", "Proactivity"]
+      "keywords": [
+        "Autonomy",
+        "Initiative",
+        "Proactivity"
+      ]
     },
     "perseverance": {
       "name": "Perseverance under pressure",
       "proof": "A result that will not replicate, a harsh review, funding that is late: you held on until the end.",
       "cv": "Completed a [duration] project despite [obstacle], thanks to [new direction or solution].",
-      "keywords": ["Resilience", "Working under pressure", "Tenacity"]
+      "keywords": [
+        "Resilience",
+        "Working under pressure",
+        "Tenacity"
+      ]
     },
     "apprentissage": {
       "name": "Learning fast",
       "proof": "A new technique, new software, a new field: you often had to learn by yourself, and quickly.",
       "cv": "Got up to speed on [technique, tool or field] in [duration], to the point of [result or autonomy].",
-      "keywords": ["Upskilling", "Curiosity", "Fast learning"]
+      "keywords": [
+        "Upskilling",
+        "Curiosity",
+        "Fast learning"
+      ]
     },
     "adaptabilite": {
       "name": "Adaptability",
       "proof": "One unexpected result can change everything: you can rework a plan without losing sight of the goal.",
       "cv": "Redirected a project after [event], with a new plan approved within [duration].",
-      "keywords": ["Adaptability", "Flexibility", "Change management"]
+      "keywords": [
+        "Adaptability",
+        "Flexibility",
+        "Change management"
+      ]
     },
     "integrite": {
       "name": "Integrity and ethical rigour",
       "proof": "You report results as they are, even when they disappoint, and you follow the rules even when nobody is checking.",
       "cv": "Applied the rules of [standard or field] strictly and reported deviations transparently.",
-      "keywords": ["Ethics", "Integrity", "Compliance"]
+      "keywords": [
+        "Ethics",
+        "Integrity",
+        "Compliance"
+      ]
     }
   }
 }

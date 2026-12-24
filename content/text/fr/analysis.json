@@ -26,7 +26,7 @@
     "pd_uncertain": "L'incertitude en postdoc vient souvent du fait d'avoir vu de près toute la machine académique, et d'avoir réagi honnêtement à ce que vous y avez trouvé. Si la suite que l'on vous présente comme naturelle ne vous enthousiasme plus, c'est une donnée. Cette analyse est là pour vous aider à l'interpréter et à regarder ce qui existe hors du laboratoire.",
     "pd_clear": "Avoir les idées claires en postdoc est le fruit d'années d'observation attentive et rapprochée. L'analyse qui suit vous aidera à vous appuyer sur cette clarté pour préparer votre passage vers l'entreprise, plutôt qu'à la remettre en question."
   },
-  "opening_default": "Vous êtes à un moment charnière de votre carrière de recherche, et les décisions que vous prenez maintenant façonneront largement la décennie à venir.",
+  "opening_default": "Voici ce que vos réponses disent de ce que vous cherchez, et des métiers qui s'en approchent.",
   "strengths": {
     "intro": "Votre profil scientifique repose sur ",
     "categories": {
@@ -75,12 +75,18 @@
       "life_sci": "En sciences de la vie en particulier, l'éventail des parcours hors du laboratoire, des biotechs à l'industrie pharmaceutique, en passant par la recherche clinique, la qualité, le réglementaire et la communication médicale, est plus large que dans presque tout autre domaine, et la demande de profils scientifiquement crédibles n'a jamais été aussi forte.",
       "medicine": "Les parcours en recherche clinique comptent parmi les plus directement transférables vers l'industrie pharmaceutique et les CRO (sociétés de recherche sous contrat). Votre compréhension des populations de patients, de la conception des essais et de la logique réglementaire est exactement ce que ces organisations recherchent activement.",
       "chemistry": "Les parcours en chimie sont remarquablement polyvalents : des start-up en science des matériaux à la R&D pharmaceutique, en passant par les affaires réglementaires et le conseil technique. La solide formation quantitative et expérimentale se transpose bien plus loin que ne l'imaginent la plupart des personnes titulaires d'un doctorat en chimie.",
-      "physics": "Les parcours en physique et en ingénierie apportent une rigueur quantitative très prisée en science des données, en modélisation financière, en conseil technique et dans les start-up deep tech, souvent davantage qu'une formation spécialisée en biologie.",
+      "physics": "Les parcours en physique apportent une rigueur quantitative très prisée en science des données, en optique, en modélisation et en sûreté nucléaire.",
       "cs_data": "Les parcours en informatique et en données vous donnent quelque chose de plus en plus rare en recherche : la capacité à créer les outils qu'utilisent les autres scientifiques. Cela vous positionne bien en bio-informatique, en e-santé, dans la découverte de médicaments pilotée par l'IA et dans le logiciel scientifique.",
       "env_sci": "Les parcours en sciences de l'environnement mènent naturellement aux politiques scientifiques, au conseil en développement durable, au travail en ONG et aux organisations à impact, des domaines où la crédibilité scientifique et une réelle adhésion aux valeurs sont toutes deux indispensables.",
       "social": "Les parcours en sciences sociales ont une valeur particulière en économie de la santé, en conseil en sciences comportementales, en recherche centrée sur les patients et en communication scientifique, des domaines qui ont besoin de personnes comprenant à la fois la science et la dimension humaine.",
       "math": "Les parcours en mathématiques et en statistiques comptent parmi les plus polyvalents de la recherche. La demande de pensée quantitative rigoureuse couvre la R&D industrielle, la modélisation financière, la science des données, le conseil et l'analyse des politiques publiques.",
-      "other": "Les parcours interdisciplinaires ont un avantage particulier : la capacité à relier des communautés qui ne se parlent pas d'habitude. C'est la compétence centrale de la communication scientifique, du travail sur les politiques publiques, du transfert de technologie et du conseil."
+      "other": "Les parcours interdisciplinaires ont un avantage particulier : la capacité à relier des communautés qui ne se parlent pas d'habitude. C'est la compétence centrale de la communication scientifique, du travail sur les politiques publiques, du transfert de technologie et du conseil.",
+      "eng": "Les parcours en sciences de l'ingénieur mènent directement aux bureaux d'études, aux essais, à l'industrialisation et à la sûreté. Les recruteurs y cherchent des personnes capables de passer d'un modèle à un système qui fonctionne.",
+      "econ": "Les parcours en économie et en gestion sont recherchés en conseil économique, en accès au marché, en évaluation de politiques publiques et en études de marché, partout où une décision doit s'appuyer sur des chiffres bien construits.",
+      "psy": "Les parcours en psychologie et en sciences cognitives servent en recherche utilisateur, en ergonomie, en analyse sensorielle, en études de consommation et en conseil sur les conditions de travail, des métiers fondés sur l'observation rigoureuse des personnes.",
+      "socio": "Les parcours en sociologie, en science politique et en géographie servent en évaluation de politiques publiques, en études d'urbanisme et de mobilité, en enquêtes et en affaires publiques, des métiers qui demandent de comprendre un terrain et de le rendre lisible à ceux qui décident.",
+      "law": "Les parcours en droit servent en protection des données, en éthique et conformité, en propriété intellectuelle, en affaires publiques et en urbanisme, des métiers où il faut traduire un texte en décisions applicables.",
+      "hum": "Les parcours en lettres, langues, histoire et arts servent en conception de formations, en linguistique informatique, en archéologie préventive, en analyse géopolitique et en communication scientifique, des métiers qui demandent d'analyser des sources et d'écrire clairement."
     },
     "workstyle": {
       "independent": "Puisque vous donnez le meilleur de vous-même avec du temps de concentration ininterrompu, cette préférence doit être un vrai critère de choix quand vous évaluez des postes, et non une considération secondaire.",
@@ -104,29 +110,29 @@
   },
   "nextSteps": {
     "edu": {
-      "ms": "Repérez les 3 à 5 métiers qui vous intriguent le plus et trouvez, pour chacun, une personne issue de la recherche qui l'exerce. Demandez-lui 20 minutes d'échange : non pas pour obtenir des conseils, mais pour comprendre à quoi ressemble réellement ce parcours de l'intérieur.",
-      "mg": "Consacrez 90 minutes à réécrire votre expérience dans le langage du secteur que vous visez : pas votre CV académique, mais une version qui traduit ce que vous avez fait dans les termes que ce secteur utilise vraiment.",
-      "ps": "Échangez avec au moins 3 personnes ayant fait une thèse dans des domaines proches et parties dans la direction que vous envisagez : non pas pour leur demander ce que vous devriez faire, mais pour comprendre à quoi a vraiment ressemblé leur transition et ce qui les a surprises.",
-      "pg": "Identifiez 5 organisations précises dont le travail vous intéresse vraiment. Étudiez chacune en détail : leurs projets en cours, leurs recrutements récents, leur programme scientifique. Les candidatures ciblées, venant de personnes qui comprennent ce qu'une organisation est en train de construire, passent des filtres que les candidatures génériques ne franchissent pas.",
-      "pd": "Votre tâche la plus urgente n'est probablement pas de postuler à davantage d'offres : c'est de traduire votre expérience de recherche dans un langage que les personnes qui recrutent hors du monde académique peuvent évaluer. Rédigez une synthèse d'une page, en langage simple, sur ce que vous avez fait et ce que cela vous permet de faire."
+      "ms": "Choisissez 3 métiers qui vous intriguent et trouvez, pour chacun, une personne issue de la recherche à interroger 20 minutes.",
+      "mg": "Réécrivez votre expérience avec les mots du secteur que vous visez, à partir de 3 offres réelles.",
+      "ps": "Parlez à 3 docteurs de votre domaine qui ont pris la direction que vous envisagez : demandez-leur ce qui les a surpris.",
+      "pg": "Choisissez 5 organisations dont le travail vous intéresse et notez leurs projets en cours et leurs recrutements récents.",
+      "pd": "Résumez en une page, sans jargon, ce que vous avez fait et ce que cela vous permet de faire."
     },
-    "edu_default": "Identifiez les postes que vous visez et commencez à avoir de vraies conversations avec des personnes qui les occupent déjà.",
-    "goal_startup": "Avant de lever des fonds ou de créer quoi que ce soit : rédigez un énoncé de problème de 300 mots sur le défi scientifique que vous voulez relever. Pas une solution, pas un business plan : un problème. Si vous n'arrivez pas à l'écrire clairement, l'idée n'est pas encore mûre. Si vous y arrivez, vous tenez le début d'un pitch crédible.",
-    "goal_consulting": "Pour entrer dans le conseil en sciences de la vie avec un parcours de recherche, le plus efficace est de cibler les cabinets qui ont une activité dans votre domaine scientifique. Étudiez les domaines d'expertise de 5 ou 6 cabinets et faites le lien de façon explicite dans votre candidature.",
-    "goal_policy": "Les politiques scientifiques ont des portes d'entrée spécifiques qui varient selon les pays : fellowships scientifiques auprès des parlements, programmes de conseil scientifique auprès des gouvernements, postes en think tank. Identifiez les 3 programmes les plus pertinents pour votre pays et votre domaine, et renseignez-vous sur leurs calendriers de candidature : la plupart demandent de s'y prendre 6 à 12 mois à l'avance.",
-    "goal_rd": "Les candidatures en R&D industrielle venant du monde académique réussissent quand elles sont précises : les projets de l'entreprise rejoignent votre expérience de recherche, et vous avez rendu ce lien explicite. Avant de postuler à un poste, prenez 20 minutes pour comprendre ce que cette entreprise construit, puis montrez-lui exactement en quoi votre parcours est pertinent.",
-    "goal_default": "Avant d'écrire la moindre candidature : rédigez un paragraphe décrivant le travail que vous voulez faire dans 5 ans. Rendez-le assez précis pour qu'une personne qui ne vous connaît pas comprenne ce que vous voulez dire. Si vous n'y arrivez pas encore, c'est le signe qu'il faut d'abord explorer davantage.",
-    "community": "Trouvez la communauté professionnelle la plus active de votre domaine scientifique (un groupe Slack, un réseau LinkedIn, une société savante ou une conférence de niche) et repérez 5 personnes dont la trajectoire ressemble à celle que vous aimeriez avoir dans 10 ans. Suivez leur travail. Échangez avec elles de façon sincère.",
+    "edu_default": "Parlez à 3 personnes qui exercent déjà les métiers que vous visez.",
+    "goal_startup": "Décrivez en une page le problème que vous voulez résoudre, avant de parler de solution ou de financement.",
+    "goal_consulting": "Repérez 5 cabinets de conseil actifs dans votre domaine et écrivez, pour chacun, le lien avec votre recherche.",
+    "goal_policy": "Repérez 3 organismes de conseil scientifique ou de politique publique qui recrutent dans votre domaine, et notez leurs dates de candidature.",
+    "goal_rd": "Avant chaque candidature en R&D, notez ce que l'entreprise développe et le lien précis avec votre recherche.",
+    "goal_default": "Décrivez en un paragraphe le travail que vous voulez faire dans 5 ans.",
+    "community": "Rejoignez une communauté professionnelle de votre domaine et suivez 5 personnes dont le parcours vous attire.",
     "type": {
-      "deep_scientist": "Soyez explicite avec vous-même sur le type d'environnement scientifique dans lequel vous vous épanouissez vraiment : pas celui que vous pensez devoir vouloir, mais celui que votre expérience vous désigne. L'adéquation à l'environnement n'est pas un luxe, c'est une condition de performance.",
-      "data_thinker": "Constituez un portfolio visible de travaux sur les données qui montre vos compétences en dehors d'un cadre purement académique. GitHub, Kaggle, un projet d'analyse personnel : ces éléments témoignent de votre savoir-faire d'une manière que les publications seules ne permettent pas.",
-      "storyteller": "Commencez à écrire publiquement, si ce n'est pas déjà fait. Un ensemble régulier de textes scientifiques accessibles (une newsletter, une chronique, un blog) est l'un des signaux les plus directs que vous puissiez envoyer aux organisations qui recrutent en communication scientifique.",
-      "strategic_mind": "Forgez-vous un point de vue sur une question stratégique précise de votre domaine scientifique : un marché mal desservi, une technologie surévaluée. Les cabinets de conseil et les équipes stratégie recrutent des personnes qui ont un regard, pas seulement des connaissances.",
-      "bridge_builder": "Votre valeur est la plus visible quand vous provoquez activement des rencontres, pas quand vous dites que vous pourriez le faire. Avant votre prochain échange sur votre carrière, identifiez deux personnes de deux univers différents de votre domaine qui gagneraient à se connaître, et présentez-les l'une à l'autre.",
-      "knowledge_architect": "Produisez un travail de synthèse qui serait vraiment utile à quelqu'un hors du monde académique : une analyse de paysage, une revue systématique d'un domaine émergent. Publiez-le là où les gens peuvent le trouver.",
-      "entrepreneur": "Discutez avec 3 fondateurs ou fondatrices ayant un parcours scientifique : pas des personnalités célèbres, mais des personnes qui construisent quelque chose dans votre domaine depuis 2 à 4 ans. Demandez-leur précisément ce qu'elles auraient aimé savoir au stade où vous êtes aujourd'hui.",
-      "research_orchestrator": "Saisissez activement les occasions de coordonner quelque chose (un cycle de réunions d'équipe, un projet collaboratif, un programme de formation) avant qu'on vous en confie officiellement le rôle. Les responsables de recherche qui obtiennent tôt des opportunités sont presque toujours celles et ceux qui ont commencé à diriger de manière informelle."
+      "deep_scientist": "Listez les conditions de travail dans lesquelles vous avez été le plus efficace, et comparez-les à celles des offres.",
+      "data_thinker": "Publiez un projet d'analyse de données que l'on peut consulter en dehors de vos articles.",
+      "storyteller": "Publiez un premier texte scientifique accessible, puis tenez un rythme régulier.",
+      "strategic_mind": "Rédigez une page d'analyse sur un marché ou une technologie de votre domaine, avec votre avis.",
+      "bridge_builder": "Présentez l'une à l'autre deux personnes de votre réseau qui gagneraient à se connaître.",
+      "knowledge_architect": "Publiez une synthèse de votre domaine, utile à quelqu'un hors du monde académique.",
+      "entrepreneur": "Parlez à 3 fondateurs ou fondatrices issus de la recherche : demandez ce qu'ils auraient aimé savoir à votre stade.",
+      "research_orchestrator": "Proposez-vous pour coordonner quelque chose de concret : des réunions d'équipe, un projet commun ou une formation."
     },
-    "type_default": "Réalisez un travail concret qui rende vos compétences visibles aux personnes avec qui vous voulez travailler."
+    "type_default": "Réalisez un travail concret qui montre vos compétences aux personnes avec qui vous voulez travailler."
   }
 }

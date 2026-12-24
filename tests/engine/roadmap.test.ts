@@ -13,10 +13,7 @@ const strings = (r: Roadmap) => r.sections.flatMap((s) => [s.id, s.title, ...s.p
 const HTML = /<\/?[a-z!]|&(lt|gt|amp|quot|nbsp|#\d+|#x[0-9a-f]+);/i;
 const TIMELINES: (Timeline | undefined)[] = ['gt18', 'm6_18', 'lt6', 'done', undefined];
 const LANGS: Lang[] = ['fr', 'en'];
-const PART_IDS = [
-  'executive-summary', 'before-week-1', 'six-pillars', 'month-1', 'month-2', 'month-3',
-  'templates', 'kpi-dashboard', 'weekly-review', 'final-coaching-note',
-];
+const PART_IDS = ['your-rhythm', 'before-week-1', 'month-1', 'month-2', 'month-3', 'templates'];
 
 const profileOf = (id: string) => legacy.find((l) => l.id === id)!.profileId;
 const build = (set: Answers & { id: string }, patch: Partial<Answers>, lang: Lang) => {
@@ -66,10 +63,10 @@ describe('buildRoadmap', () => {
 
   it('names the rhythm and why in the title and intro', () => {
     const cases: [Timeline, string, string, string][] = [
-      ['gt18', 'Votre rythme\u00a0: Exploration, environ 2 h par semaine', 'Your rhythm: Exploration, about 2 hours a week', 'plus de 18 mois'],
-      ['m6_18', 'Votre rythme\u00a0: Préparation, environ 4 h par semaine', 'Your rhythm: Preparation, about 4 hours a week', '6 à 18 mois'],
-      ['lt6', 'Votre rythme\u00a0: Recherche active, 1 à 3 h par jour', 'Your rhythm: Active search, 1 to 3 hours a day', 'moins de 6 mois'],
-      ['done', 'Votre rythme\u00a0: Recherche active, 1 à 3 h par jour', 'Your rhythm: Active search, 1 to 3 hours a day', 'disponible dès maintenant'],
+      ['gt18', 'Exploration, environ 2 h par semaine', 'Exploration, about 2 hours a week', 'plus de 18 mois'],
+      ['m6_18', 'Préparation, environ 4 h par semaine', 'Preparation, about 4 hours a week', '6 à 18 mois'],
+      ['lt6', 'Recherche active, environ 5 h par semaine', 'Active search, about 5 hours a week', 'moins de 6 mois'],
+      ['done', 'Recherche active, environ 5 h par semaine', 'Active search, about 5 hours a week', 'disponible dès maintenant'],
     ];
     for (const [timeline, frTitle, enTitle, why] of cases) {
       const fr = buildRoadmap({ ...frPhd, timeline }, 'deep_scientist', 'fr').sections[0];
@@ -80,14 +77,12 @@ describe('buildRoadmap', () => {
     }
   });
 
-  it('gives each rhythm its own plan: 1, 2 or 3 blocks a week, and timed days only for active search', () => {
+  it('gives each rhythm its own plan: 1, 2 or 3 blocks a week', () => {
     const blocks = (r: Roadmap) => r.sections.filter((s) => /^week-1-hour-\d+$/.test(s.id)).length;
-    const timed = (r: Roadmap) => r.sections.some((s) => s.items.some((i) => /^\*\*\d\d:\d\d–/.test(i)));
     const explore = buildRoadmap({ ...frPhd, timeline: 'gt18' }, 'deep_scientist', 'fr');
     const prepare = buildRoadmap({ ...frPhd, timeline: 'm6_18' }, 'deep_scientist', 'fr');
     const active = buildRoadmap({ ...frPhd, timeline: 'lt6' }, 'deep_scientist', 'fr');
     expect([blocks(explore), blocks(prepare), blocks(active)]).toEqual([1, 2, 3]);
-    expect([timed(explore), timed(prepare), timed(active)]).toEqual([false, false, true]);
     const weekTitles = (r: Roadmap) => r.sections.filter((s) => /^week-\d+$/.test(s.id)).map((s) => s.title);
     expect(weekTitles(explore)).toHaveLength(12);
     expect(new Set([...weekTitles(explore), ...weekTitles(prepare), ...weekTitles(active)]).size).toBe(36);
@@ -96,13 +91,31 @@ describe('buildRoadmap', () => {
     expect(prepare.sections[0].paragraphs.join(' ')).not.toMatch(/rédigez encore votre thèse/);
   });
 
-  it('splits timed blocks into separate items (active search)', () => {
-    const r = buildRoadmap({ ...frPhd, location: 'DE', timeline: 'done' }, 'deep_scientist', 'en');
-    const hour1 = r.sections.find((s) => s.id === 'week-1-hour-1')!;
-    expect(hour1.title).toBe('Outreach & Relationships');
-    expect(hour1.items).toHaveLength(4);
-    expect(hour1.items[0]).toBe('**00:00–00:10** Open your target list. Identify about ten people to contact this week.');
-    expect(r.sections.find((s) => s.id === 'week-1-triggers')!.items).toHaveLength(2);
+  it('keeps active search doable: a few actions per theme, no timetable, two applications a week', () => {
+    for (const lang of LANGS) {
+      const ctx = { careers: ['UX Researcher', 'Data analyst'], gaps: ['SQL', 'Figma'] };
+      const r = buildRoadmap({ ...frPhd, timeline: 'lt6' }, 'deep_scientist', lang, ctx);
+      const sessions = r.sections.filter((s) => /^week-\d+-hour-\d$/.test(s.id));
+      expect(sessions).toHaveLength(36);
+      for (const s of sessions) {
+        expect(s.items.length, s.id).toBeGreaterThanOrEqual(2);
+        expect(s.items.length, s.id).toBeLessThanOrEqual(3);
+      }
+      const text = roadmapToText(r);
+      expect(text).not.toMatch(/\d\d:\d\d|1 à 3 h|1 to 3 hours|chaque jour|every day|\bdemain\b|\btomorrow\b/i);
+      for (const m of text.matchAll(/(\d+) (?:candidatures|applications)\b/g)) expect(Number(m[1]), m[0]).toBeLessThanOrEqual(2);
+    }
+  });
+
+  it('names the careers of the result and the missing skills, and does without them when there are none', () => {
+    const week = (r: Roadmap, id: string) => r.sections.find((s) => s.id === id)!.items.join(' ');
+    const a = { ...frPhd, timeline: 'lt6' as const };
+    const withCtx = buildRoadmap(a, 'deep_scientist', 'en', { careers: ['UX Researcher', 'Data analyst'], gaps: ['SQL', 'Figma'] });
+    expect(week(withCtx, 'week-1-hour-1')).toContain('“UX Researcher”, “Data analyst”');
+    expect(week(withCtx, 'week-2-hour-2')).toContain('“UX Researcher”, you still lack: SQL, Figma');
+    const without = buildRoadmap(a, 'deep_scientist', 'en');
+    expect(week(without, 'week-1-hour-1')).toContain('roles such as');
+    expect(week(without, 'week-2-hour-2')).not.toContain('you still lack');
   });
 
   it('anchors the plan in France for people located in France', () => {

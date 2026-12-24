@@ -6,6 +6,9 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, NB, esc, jsonForScript, head, topBar, footer, langScript } from './page-chrome.mjs';
 
+/** Current offers from Adzuna on career pages. Switch on once ADZUNA_APP_ID and ADZUNA_APP_KEY are set on Cloudflare. */
+const LIVE_JOBS = false;
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -87,6 +90,9 @@ const L = {
     jobsHint: `Recherches préremplies avec «${NB}{q}${NB}». Elles s'ouvrent dans un nouvel onglet.`,
     abgHint: "ABG (tapez l'intitulé dans la recherche)",
     related: 'Métiers proches',
+    prep: "Préparer l'entretien pour ce métier",
+    check: "Vérifier une offre avec mon profil",
+    live: 'Afficher les offres du moment',
     soon: 'fiche bientôt',
     cta: 'Faire le diagnostic',
     ctaText: 'Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.'.replace(' ?', `${NB}?`),
@@ -122,6 +128,9 @@ const L = {
     jobsHint: 'Searches prefilled with "{q}". They open in a new tab.',
     abgHint: 'ABG (type the job title in the search)',
     related: 'Related careers',
+    prep: 'Prepare the interview for this career',
+    check: 'Check a job ad against my profile',
+    live: 'Show current offers',
     soon: 'page coming soon',
     cta: 'Take the assessment',
     ctaText: 'Torn between several paths? The free assessment ranks the careers for your profile.',
@@ -239,6 +248,11 @@ ${jobAdHTML(p, x, l)}
 <ul class="jobs">
 ${jobs}
 </ul>
+${LIVE_JOBS ? `<div class="live" data-career="${p.id}"><button type="button" class="live-go">${T.live}</button><div class="live-out" role="status"></div></div>
+` : ''}<ul class="jobs apply">
+<li><a href="/offre">${T.check}</a></li>
+<li><a href="/entretien?metier=${p.id}">${T.prep}</a></li>
+</ul>
 
 <h2>${T.related}</h2>
 <ul>
@@ -256,6 +270,30 @@ ${
 <p class="updated">${T.updated} ${monthYear(p.updated, l)}.</p>
 </section>`;
 }
+
+const LIVE_CSS = `.live{margin:0 0 1rem}
+.live-go{font:600 16px/1.2 'DM Sans',system-ui,sans-serif;min-height:48px;padding:12px 20px;border:0;border-radius:12px;background:var(--route);color:#fff;cursor:pointer}
+.live-out ul{list-style:none;padding:0;margin:.5rem 0}
+.live-out li{padding:12px 0;border-top:1px solid var(--line);margin:0}
+.live-out p{margin:0;font-size:15px}
+.adz{display:inline-flex;align-items:center;min-width:116px;min-height:24px;font-size:15px;font-weight:700}`;
+/** Offers are fetched on click only: Adzuna's free plan has a monthly quota. Its terms ask for a linked label on each ad. */
+const LIVE_SCRIPT = `var LV={fr:{wait:'Recherche des offres…',none:'Aucune offre récente trouvée pour ce métier. Essayez les liens ci-dessus.',err:'Les offres ne sont pas disponibles pour le moment. Essayez les liens ci-dessus.',on:'publiée le'},en:{wait:'Looking for offers…',none:'No recent offer found for this career. Try the links above.',err:'Offers are not available right now. Try the links above.',on:'posted on'}};
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('.live-go'):null;if(!b)return;
+    var box=b.parentNode,out=box.querySelector('.live-out'),l=lang;b.hidden=true;out.textContent=LV[l].wait;
+    function node(tag,text){var n=document.createElement(tag);if(text)n.textContent=text;return n;}
+    function link(href,text){var a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;}
+    fetch('/api/jobs/'+box.getAttribute('data-career')).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+      if(!d.jobs.length){out.textContent=LV[l].none;return;}
+      var ul=node('ul');
+      d.jobs.forEach(function(j){var li=node('li'),p=node('p');p.appendChild(link(j.url,j.title));li.appendChild(p);
+        li.appendChild(node('p',[j.company,j.place,LV[l].on+' '+new Date(j.created+'T12:00:00').toLocaleDateString(l==='fr'?'fr-FR':'en-GB')].filter(Boolean).join(', ')));
+        var a=link('https://www.adzuna.fr','Adzuna');a.className='adz';li.appendChild(a);ul.appendChild(li);});
+      out.textContent='';out.appendChild(ul);
+    }).catch(function(){out.textContent=LV[l].err;b.hidden=false;});
+  });
+`;
 
 function careerPage(p) {
   const c = byId.get(p.id);
@@ -276,7 +314,7 @@ function careerPage(p) {
     skills: p.fr.skills.map((s) => s.text).join(' ; '.replace(' ;', `${NB};`)),
     url: canonical,
   };
-  return `${head({ title: titles.fr, description, canonical, jsonLd })}
+  return `${head({ title: titles.fr, description, canonical, jsonLd, extraCss: LIVE_JOBS ? LIVE_CSS : '' })}
 <body>
 <main>
 ${topBar(`<span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="${L.fr.all}" data-en="${L.en.all}">${L.fr.all}</a>`)}
@@ -286,10 +324,33 @@ ${section(p, c, 'fr')}
 ${section(p, c, 'en')}
 </main>
 ${footer}
-${langScript(titles)}
+${langScript(titles, LIVE_JOBS ? LIVE_SCRIPT : '')}
 </body>
 </html>
 `;
+}
+
+/** public/metiers/data/<id>.json: the career page's content for the comparison, /entretien and the interview AI. */
+function careerData(p) {
+  const text = (l) => {
+    const x = p[l];
+    return {
+      title: byId.get(p.id).title[l],
+      summary: x.summary,
+      week: x.week,
+      skills: x.skills.map((k) => ({ text: k.text, phd: !!k.phd })),
+      routes: x.routes,
+      salary: x.salary.items.map((i) => i.text),
+      salaryNote: x.salary.note,
+      employers: x.employers,
+      edge: x.edge,
+      pitfalls: x.pitfalls,
+      notForYou: x.notForYou,
+      missions: x.jobAd.missions,
+      profile: x.jobAd.profile,
+    };
+  };
+  return { id: p.id, slug: p.slug, search: p.search, fr: text('fr'), en: text('en') };
 }
 
 // ── index page with filters and comparator ──────────
@@ -323,24 +384,10 @@ ${cmp}
     })
     .join('\n');
 
-  const cmpData = Object.fromEntries(
-    withPage.map((c) => {
-      const p = pageById.get(c.id);
-      const lang = (l) => ({
-        title: c.title[l],
-        summary: p[l].summary,
-        routes: p[l].routes,
-        salary: p[l].salary.items.map((i) => i.text),
-        salaryNote: p[l].salary.note,
-        notForYou: p[l].notForYou,
-      });
-      return [c.id, { slug: p.slug, fr: lang('fr'), en: lang('en') }];
-    }),
-  );
+  const comparable = withPage.map((c) => c.id);
 
   const titles = { fr: `Les métiers après une thèse · L'Après-Thèse`, en: `Careers after a PhD · L'Après-Thèse` };
   const n = careers.length;
-  const k = withPage.length;
   const extraCss = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
 html:not(.js) [data-l="en"]::before{content:' / '}
 .filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
@@ -364,23 +411,28 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .cmp-out{margin-top:1.25rem;padding-top:.25rem;border-top:1px solid var(--line)}
 .cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
-.cmp-grid{display:grid;gap:12px}
-.cmp-col{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
-.cmp-col h4{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1rem 0 .25rem}
-.cmp-col p,.cmp-col li{font-size:14.5px}
+.cmp-t{border-collapse:collapse;width:100%;table-layout:fixed}
+.cmp-t th,.cmp-t td{vertical-align:top;text-align:left;padding:12px 14px;border-top:1px solid var(--line)}
+.cmp-t thead th{border-top:0;font:600 18px/1.25 'Fraunces',Georgia,serif}
+.cmp-t tbody th{font-size:14px;font-weight:700;color:var(--ink)}
+.cmp-t .c0{width:132px}
+.cmp-t p,.cmp-t li{font-size:14.5px;line-height:1.55;margin-bottom:.4rem}
+.cmp-t ul{padding-left:1.1rem;margin:0}
+.cmp-share{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:1rem}
+@media (max-width:700px){.cmp-t .c0{width:96px}.cmp-t th,.cmp-t td{padding:10px 8px}}
 .cmp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}`;
 
-  const compareScript = `var CMP=JSON.parse(document.getElementById('cmp-data').textContent);
+  const compareScript = `var SHEETS={},KNOWN=${jsonForScript(comparable)};
   var LBL=${jsonForScript({
-    fr: { inShort: 'En bref', routes: 'Comment y entrer', salary: 'Salaire', notForYou: "Ce n'est pas pour vous si…", page: 'Voir la fiche', count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
-    en: { inShort: 'In short', routes: 'How to get in', salary: 'Salary', notForYou: 'Not for you if…', page: 'See the page', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
+    fr: { rows: { summary: 'En bref', week: 'Une semaine type', has: 'Déjà acquis en thèse', learn: 'À apprendre', routes: 'Comment y entrer', salary: 'Salaire', employers: 'Employeurs', pitfalls: 'Les pièges', notForYou: "Ce n'est pas pour vous si…" }, topic: 'Critère', load: 'Chargement…', err: "La comparaison n'a pas pu être chargée. Réessayez.", link: 'Copier le lien de cette comparaison', copied: 'Lien copié', manual: `Copiez l'adresse affichée dans la barre du navigateur.`, count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
+    en: { rows: { summary: 'In short', week: 'A typical week', has: 'Already from your PhD', learn: 'To learn', routes: 'How to get in', salary: 'Salary', employers: 'Employers', pitfalls: 'Pitfalls', notForYou: 'Not for you if…' }, topic: 'Topic', load: 'Loading…', err: 'The comparison could not be loaded. Try again.', link: 'Copy the link to this comparison', copied: 'Link copied', manual: 'Copy the address shown in the browser bar.', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
   })};
-  var cur='fr',open=false;
+  var cur='fr',open=false,asked=false,jump=false;
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function picked(){var r=[],bs=document.querySelectorAll('.cmp input:checked');for(var i=0;i<bs.length;i++)r.push(bs[i].value);return r;}
   function filter(){
     var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,n=0;
-    var q=document.getElementById('f-q').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/\s+/).filter(Boolean);
+    var q=document.getElementById('f-q').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/\\s+/).filter(Boolean);
     var cs=document.querySelectorAll('.card');
     for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' '),t=c.getAttribute('data-q');
       var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&q.every(function(w){return t.indexOf(w)>=0;});c.hidden=!ok;if(ok)n++;}
@@ -394,29 +446,43 @@ html:not(.js) [data-l="en"]::before{content:' / '}
     document.getElementById('cmp-bar').hidden=!p.length;
     if(open)render();
   }
+  function setUrl(ids){try{history.replaceState(null,'',ids.length?'?comparer='+ids.join(','):location.pathname);}catch(e){}}
+  function shut(){document.getElementById('cmp-out').hidden=true;open=false;setUrl([]);}
   function render(){
-    var p=picked(),out=document.getElementById('cmp-out');
-    if(p.length<2){out.hidden=true;open=false;return;}
-    var L=LBL[cur],cols=p.map(function(id){var d=CMP[id][cur];
-      var list=function(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';};
-      return '<div class="cmp-col"><h3><a href="/metiers/'+CMP[id].slug+'">'+esc(d.title)+'</a></h3>'+
-        '<h4>'+L.inShort+'</h4><p>'+esc(d.summary)+'</p>'+
-        '<h4>'+L.routes+'</h4>'+list(d.routes)+
-        '<h4>'+L.salary+'</h4>'+(d.salary.length?list(d.salary):'')+'<p>'+esc(d.salaryNote)+'</p>'+
-        '<h4>'+esc(L.notForYou)+'</h4>'+list(d.notForYou)+'</div>';});
-    var g=document.getElementById('cmp-grid');g.style.gridTemplateColumns='repeat('+p.length+',minmax(200px,1fr))';g.innerHTML=cols.join('');
-    out.hidden=false;open=true;
+    var p=picked(),out=document.getElementById('cmp-out'),g=document.getElementById('cmp-grid'),L=LBL[cur];
+    if(p.length<2){shut();return;}
+    out.hidden=false;open=true;setUrl(p);document.getElementById('cmp-msg').textContent='';document.getElementById('cmp-link').textContent=L.link;
+    var miss=p.filter(function(id){return !SHEETS[id];});
+    if(miss.length){
+      g.textContent=L.load;
+      Promise.all(miss.map(function(id){return fetch('/metiers/data/'+id+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){SHEETS[id]=d;});}))
+        .then(function(){if(open)render();},function(){g.textContent=LBL[cur].err;});
+      return;
+    }
+    var list=function(a){return a.length?'<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'';};
+    var names=function(a,phd){return list(a.filter(function(x){return x.phd===phd;}).map(function(x){return x.text;}));};
+    var cell={summary:function(d){return '<p>'+esc(d.summary)+'</p>';},has:function(d){return names(d.skills,true);},learn:function(d){return names(d.skills,false);},
+      salary:function(d){return list(d.salary)+'<p>'+esc(d.salaryNote)+'</p>';}};
+    var cols=p.map(function(id){return SHEETS[id];});
+    g.innerHTML='<table class="cmp-t" style="min-width:'+(p.length*170+110)+'px"><thead><tr><th scope="col" class="c0">'+L.topic+'</th>'+
+      cols.map(function(c){return '<th scope="col"><a href="/metiers/'+c.slug+'">'+esc(c[cur].title)+'</a></th>';}).join('')+'</tr></thead><tbody>'+
+      Object.keys(L.rows).map(function(k){return '<tr><th scope="row">'+esc(L.rows[k])+'</th>'+cols.map(function(c){return '<td>'+(cell[k]?cell[k](c[cur]):list(c[cur][k]))+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
+    if(jump){jump=false;out.scrollIntoView({block:'start'});}
   }
   function onLang(l){cur=l;
     var os=document.querySelectorAll('option[data-fr]');for(var i=0;i<os.length;i++)os[i].textContent=os[i].getAttribute('data-'+l);
     var qi=document.getElementById('f-q');if(qi)qi.placeholder=qi.getAttribute('data-ph-'+l);
+    if(!asked){asked=true;
+      var ids=(new URLSearchParams(location.search).get('comparer')||'').split(',').filter(function(x,i,a){return KNOWN.indexOf(x)>=0&&a.indexOf(x)===i;}).slice(0,3);
+      if(ids.length>1){ids.forEach(function(x){document.querySelector('.cmp input[value="'+x+'"]').checked=true;});open=true;jump=true;}}
     if(document.getElementById('count'))filter();if(document.getElementById('cmp-state'))bar();}
   document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field')filter();else if(t.closest&&t.closest('.cmp'))bar();});
   document.addEventListener('input',function(e){if(e.target.id==='f-q')filter();});
   document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     if(t.id==='cmp-go'){render();var o=document.getElementById('cmp-out');o.scrollIntoView({behavior:'smooth',block:'start'});o.focus({preventScroll:true});}
-    if(t.id==='cmp-close'){document.getElementById('cmp-out').hidden=true;open=false;}
-    if(t.id==='cmp-clear'){var bs=document.querySelectorAll('.cmp input');for(var i=0;i<bs.length;i++)bs[i].checked=false;document.getElementById('cmp-out').hidden=true;open=false;bar();}
+    if(t.id==='cmp-close')shut();
+    if(t.id==='cmp-link'){var m=document.getElementById('cmp-msg');if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){m.textContent=LBL[cur].copied;},function(){m.textContent=LBL[cur].manual;});else m.textContent=LBL[cur].manual;}
+    if(t.id==='cmp-clear'){var bs=document.querySelectorAll('.cmp input');for(var i=0;i<bs.length;i++)bs[i].checked=false;shut();bar();}
   });
 `;
 
@@ -433,8 +499,8 @@ ${topBar()}
 
 <h1>${both('Les métiers après une thèse', 'Careers after a PhD')}</h1>
 <p class="lead">${both(
-    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. ${k} ont déjà une fiche détaillée (accès après une thèse, salaire sourcé, fiche de poste type, offres, pièges)${NB}; les autres arrivent.`,
-    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. ${k} already have a detailed page (how a PhD gets in, sourced salary, typical job ad, job offers, pitfalls); the others are coming.`,
+    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche explique comment y entrer après une thèse, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
+    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. Each page covers how a PhD gets in, the salary when a reliable source exists, a typical job ad, job offers and pitfalls.`,
   )}</p>
 
 <div class="filters" role="search">
@@ -446,7 +512,8 @@ ${topBar()}
 
 <div class="cmp-out" id="cmp-out" tabindex="-1" hidden>
   <div class="cmp-head"><h2>${both('Comparaison', 'Comparison')}</h2><button type="button" class="btn" id="cmp-close">${both('Fermer', 'Close')}</button></div>
-  <div class="cmp-scroll"><div class="cmp-grid" id="cmp-grid"></div></div>
+  <div class="cmp-scroll" id="cmp-grid" tabindex="0"></div>
+  <div class="cmp-share"><button type="button" class="btn" id="cmp-link"></button><span id="cmp-msg" role="status"></span></div>
 </div>
 
 <ul class="cards">
@@ -462,7 +529,6 @@ ${cards}
 <a class="cta" href="/">${both(L.fr.cta, L.en.cta)}</a>
 </main>
 ${footer}
-<script type="application/json" id="cmp-data">${jsonForScript(cmpData)}</script>
 ${langScript(titles, compareScript)}
 </body>
 </html>
@@ -481,6 +547,7 @@ function sitemap() {
     [`${SITE}/privacy`, prevMod.get(`${SITE}/privacy`) ?? latest],
     [`${SITE}/metiers/`, latest],
     [`${SITE}/dictionnaire`, prevMod.get(`${SITE}/dictionnaire`) ?? '2026-12-20'],
+    ...['offre', 'cv', 'entretien'].map((k) => [`${SITE}/${k}`, prevMod.get(`${SITE}/${k}`) ?? '2026-12-23']),
     ...[...pages].sort((a, b) => a.slug.localeCompare(b.slug)).map((p) => [`${SITE}/metiers/${p.slug}`, p.updated]),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -506,6 +573,10 @@ for (const p of pages) {
   slugs.add(p.slug);
   writeFileSync(join(outDir, `${p.slug}.html`), careerPage(p));
 }
+const dataDir = join(outDir, 'data');
+mkdirSync(dataDir, { recursive: true });
+for (const f of readdirSync(dataDir)) if (f.endsWith('.json') && !pageById.has(f.slice(0, -5))) unlinkSync(join(dataDir, f));
+for (const p of pages) writeFileSync(join(dataDir, `${p.id}.json`), JSON.stringify(careerData(p)) + '\n');
 writeFileSync(join(outDir, 'index.html'), indexPage());
 const map = Object.fromEntries([...pages].sort((a, b) => a.id.localeCompare(b.id)).map((p) => [p.id, p.slug]));
 writeFileSync(join(outDir, 'pages.json'), JSON.stringify(map, null, 2) + '\n');

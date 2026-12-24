@@ -1,16 +1,19 @@
 import type { Lang } from '../../engine/types';
 import { validateAnswers } from '../../engine/validate';
-import { buildResult } from '../../engine/result';
+import { buildResult, roadmapContext } from '../../engine/result';
+import { buildTemplateAnalysis } from '../../engine/analysis';
+import { buildRoadmap } from '../../engine/roadmap';
 import countries from '../../../content/countries.json';
-import { error, forbiddenOrigin, guarded, json, readJson, unsupportedMediaType } from '../http';
+import { error, forbiddenOrigin, guarded, json, parseLang, readJson, unsupportedMediaType } from '../http';
 import { isTokenShaped, newToken } from '../tokens';
-import { isStorableText } from '../db';
+import { isStorableText, type SubmissionRow } from '../db';
 import { rateLimit } from '../ratelimit';
 import { loadContentCached } from '../memo';
 import type { Deps } from './deps';
 import type { Params } from './content';
 
-const SUBMIT_LIMIT_PER_HOUR = 10;
+/** Per network address: a whole doctoral school can take the assessment together. */
+export const SUBMIT_LIMIT_PER_HOUR = 60;
 const FREE_TEXT_MAX = 600; // code points, matching the char_length check in the database
 const BODY_KEYS = new Set(['quiz', 'lang', 'answers', 'free_text']);
 
@@ -96,18 +99,43 @@ export function getResult(req: Request, deps: Deps, params: Params): Promise<Res
   return guarded('submissions.get', () => getResultInner(req, deps, params));
 }
 
-async function getResultInner(_req: Request, deps: Deps, params: Params): Promise<Response> {
+async function getResultInner(req: Request, deps: Deps, params: Params): Promise<Response> {
   const token = paramToken(params);
   if (!token) return notFound();
   const row = await deps.db.getSubmissionByPublicToken(token);
   if (!row) return notFound();
+  const url = new URL(req.url);
   // never return the delete token, the answers or the free text
-  return json({
+  return json(await resultBody(row, deps, parseLang(url), url.searchParams.get('target')));
+}
+
+/**
+ * What a result page needs. The written texts depend only on the answers and the result: written again each time, in
+ * the language asked for, so that a saved result also gets the corrections made to the texts since. `target` is the
+ * career of the result the plan is written for (the first one by default).
+ */
+export async function resultBody(row: SubmissionRow, deps: Deps, lang: Lang, target?: unknown) {
+  const profileId = row.result_snapshot.profile.id;
+  const content = await loadContentCached(deps, row.quiz_id);
+  const saved = row.result_snapshot.careers;
+  const first = saved.find((c) => c.id === target);
+  const careers = first ? [first, ...saved.filter((c) => c !== first)] : saved;
+  const texts = content
+    ? {
+        texts: {
+          lang,
+          analysis: buildTemplateAnalysis(row.answers, profileId, lang),
+          roadmap: buildRoadmap(row.answers, profileId, lang, roadmapContext(careers, content, lang)),
+        },
+      }
+    : {};
+  return {
     result: row.result_snapshot,
+    ...texts,
     analysis_source: row.analysis_source,
     analysis: row.analysis,
     ai_available: row.free_text !== null && row.analysis === null && aiEnabled(deps),
-  });
+  };
 }
 
 export function deleteResult(req: Request, deps: Deps, params: Params): Promise<Response> {

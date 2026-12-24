@@ -64,7 +64,7 @@ const lifeSciPhd: Profile = {
   ],
 };
 const socialMaster: Profile = {
-  edu: 'ms', field: 'social', cats: ['communication', 'synthesis', 'partnerships'], goals: ['policy', 'scicomm'],
+  edu: 'ms', field: 'socio', cats: ['communication', 'synthesis', 'partnerships'], goals: ['policy', 'scicomm'],
   values: ['impact', 'teaching'], workstyle: 'stakeholders', risk: 'moderate',
   careers: [
     { title: 'Chargé(e) de communication scientifique', sector: 'clinical', cats: ['communication'] },
@@ -161,8 +161,8 @@ describe('pickSkills (results page)', () => {
     expect(sa).toContain('exp-life_sci');
     expect(sa).toContain('conception-etudes');
     expect(sa).toContain('analyse-donnees');
-    expect(sa).not.toContain('exp-social');
-    expect(sb).toContain('exp-social');
+    expect(sa).not.toContain('exp-socio');
+    expect(sb).toContain('exp-socio');
     expect(sb).toContain('vulgarisation');
     expect(sb).toContain('veille');
     expect(sb).toContain('parties-prenantes');

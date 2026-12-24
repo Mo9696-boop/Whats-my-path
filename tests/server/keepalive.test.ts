@@ -45,16 +45,26 @@ describe('runMaintenance', () => {
     expect(await db.rateLimitHit('b', 'k', 10 * 24 * 3600)).toBe(2);
   });
 
-  it('anonymises free text older than 24 calendar months, keeps 23-month-old text', async () => {
+  it('anonymises free text older than 12 calendar months, keeps 11-month-old text', async () => {
     vi.useFakeTimers();
     const db = memoryDb(loadSeedContent());
-    const old = await addSubmission(db, new Date('2024-11-18T06:00:00.000Z'), 'old words'); // 25 months
-    const recent = await addSubmission(db, new Date('2025-01-18T06:00:00.000Z'), 'recent words'); // 23 months
+    const old = await addSubmission(db, new Date('2025-11-18T06:00:00.000Z'), 'old words'); // 13 months
+    const recent = await addSubmission(db, new Date('2026-01-18T06:00:00.000Z'), 'recent words'); // 11 months
 
     const res = await runMaintenance(db, NOW);
     expect(res.anonymized).toBe(1);
     expect((await db.getSubmissionByPublicToken(old.public_token))!.free_text).toBeNull();
     expect((await db.getSubmissionByPublicToken(recent.public_token))!.free_text).toBe('recent words');
+  });
+
+  it('deletes results older than 24 calendar months, keeps 23-month-old ones', async () => {
+    vi.useFakeTimers();
+    const db = memoryDb(loadSeedContent());
+    const old = await addSubmission(db, new Date('2024-11-18T06:00:00.000Z'), null); // 25 months
+    const recent = await addSubmission(db, new Date('2025-01-18T06:00:00.000Z'), null); // 23 months
+    expect((await runMaintenance(db, NOW)).results).toBe(1);
+    expect(await db.getSubmissionByPublicToken(old.public_token)).toBeNull();
+    expect(await db.getSubmissionByPublicToken(recent.public_token)).not.toBeNull();
   });
 
   it('propagates a failing ping and skips the remaining steps', async () => {

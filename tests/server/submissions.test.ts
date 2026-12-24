@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
-import { submit, getResult, deleteResult } from '../../src/server/handlers/submissions';
+import { submit, getResult, deleteResult, SUBMIT_LIMIT_PER_HOUR } from '../../src/server/handlers/submissions';
 import { pickProfileType } from '../../src/engine/profile';
 import { isTokenShaped, newToken } from '../../src/server/tokens';
 import { DbError, INVALID_JSON_BODY, UNTRANSLATABLE_CHARACTER } from '../../src/server/db';
@@ -78,6 +78,18 @@ describe('POST /api/submissions', () => {
     expect(row!.career_scores.length).toBeGreaterThan(0);
     expect(row!.free_text).toBeNull();
     expect(row!.result_snapshot).toEqual(body.result);
+  });
+
+  it('gives the written texts of a saved result in the other language, without the answers', async () => {
+    const deps = makeDeps();
+    const { public_token, result } = await jbody(submit(post(goodBody()), deps));
+    const get = (lang: string) => jbody(getResult(new Request(`http://x/api/results/${public_token}?lang=${lang}`), deps, { token: public_token }));
+    expect((await get('en')).texts).toEqual({ lang: 'en', analysis: result.analysis, roadmap: result.roadmap });
+    const fr = await get('fr');
+    const own = (await jbody(submit(post(goodBody({ lang: 'fr' })), deps))).result;
+    expect(fr.texts).toEqual({ lang: 'fr', analysis: own.analysis, roadmap: own.roadmap });
+    expect(fr.result).toEqual(result);
+    expect(fr.answers).toBeUndefined();
   });
 
   it('defaults lang to fr and honours en', async () => {
@@ -179,20 +191,20 @@ describe('POST /api/submissions', () => {
     expect(await submissionCount(deps)).toBe(0);
   });
 
-  it('rate-limits the 11th submission from one IP within the hour', async () => {
+  it('rate-limits one address after 60 submissions in the hour, not a whole laboratory after 10', async () => {
     const deps = makeDeps();
-    for (let i = 0; i < 10; i++) expect((await submit(post(goodBody(), '1.2.3.4'), deps)).status).toBe(201);
+    for (let i = 0; i < SUBMIT_LIMIT_PER_HOUR; i++) expect((await submit(post(goodBody(), '1.2.3.4'), deps)).status).toBe(201);
     const res = await submit(post(goodBody(), '1.2.3.4'), deps);
     expect(res.status).toBe(429);
     expect((await jbody(res)).error.code).toBe('rate_limited');
-    expect(await submissionCount(deps)).toBe(10);
+    expect(await submissionCount(deps)).toBe(SUBMIT_LIMIT_PER_HOUR);
     // another IP is unaffected
     expect((await submit(post(goodBody(), '5.6.7.8'), deps)).status).toBe(201);
   });
 
   it('rate-limits before looking at the body', async () => {
     const deps = makeDeps();
-    for (let i = 0; i < 10; i++) await submit(post(null, '9.9.9.9'), deps);
+    for (let i = 0; i < SUBMIT_LIMIT_PER_HOUR; i++) await submit(post(null, '9.9.9.9'), deps);
     expect((await submit(post(null, '9.9.9.9'), deps)).status).toBe(429);
   });
 });
@@ -279,7 +291,7 @@ describe('GET /api/results/:token and POST /api/delete/:token', () => {
     expect(body.analysis_source).toBe('template');
     expect(body.analysis).toBeNull();
     expect(body.ai_available).toBe(true);
-    expect(Object.keys(body).sort()).toEqual(['ai_available', 'analysis', 'analysis_source', 'result']);
+    expect(Object.keys(body).sort()).toEqual(['ai_available', 'analysis', 'analysis_source', 'result', 'texts']);
     const text = JSON.stringify(body);
     expect(text).not.toContain(c.delete_token);
     expect(text).not.toContain('my private words');

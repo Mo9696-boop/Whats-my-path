@@ -1,53 +1,685 @@
 {
-  "groups": ["projet", "analyse", "expertise", "ecrire", "equipe", "valeur", "posture"],
-  "pick": { "total": 12, "perGroup": 3 },
+  "groups": [
+    "projet",
+    "analyse",
+    "expertise",
+    "ecrire",
+    "equipe",
+    "valeur",
+    "posture"
+  ],
+  "pick": {
+    "total": 12,
+    "perGroup": 3
+  },
   "skills": [
-    { "id": "conduite-projet", "group": "projet", "base": 3, "w": { "cats": { "ops": 2, "design": 1 }, "workstyle": { "leading": 2 }, "goals": { "industry": 1, "rd": 1 }, "sectors": { "pharma-rd": 1, "clinical": 1, "bioproduction": 1 } } },
-    { "id": "planification", "group": "projet", "base": 2, "w": { "cats": { "ops": 2 }, "values": { "stability": 1, "balance": 1 }, "workstyle": { "flexible": 1 } } },
-    { "id": "budget", "group": "projet", "base": 0, "minEdu": 2, "w": { "cats": { "ops": 2, "strategy": 1 }, "workstyle": { "leading": 1 }, "goals": { "startup": 2, "industry": 1 }, "sectors": { "innovation-ip-funding": 1 } } },
-    { "id": "risques", "group": "projet", "base": 1, "w": { "cats": { "design": 2, "ops": 1 }, "sectors": { "quality-regulatory": 2, "clinical": 1, "bioproduction": 1 }, "risk": { "stable": 1 } } },
-    { "id": "tracabilite", "group": "projet", "base": 1, "w": { "cats": { "bench": 2, "ops": 2, "writing": 1 }, "sectors": { "quality-regulatory": 3, "clinical": 2, "bioproduction": 2, "diagnostics-cosmetics-agrifood": 1 } } },
-
-    { "id": "analyse-donnees", "group": "analyse", "base": 2, "w": { "cats": { "data": 3, "bench": 1, "design": 1 }, "sectors": { "studies-consulting-society": 2, "data-ai": 2 }, "fields": { "math": 1, "cs_data": 1, "physics": 1 } } },
-    { "id": "conception-etudes", "group": "analyse", "base": 1, "w": { "cats": { "design": 3, "bench": 1 }, "goals": { "rd": 2 }, "sectors": { "studies-consulting-society": 2, "pharma-rd": 1, "clinical": 1 } } },
-    { "id": "esprit-critique", "group": "analyse", "base": 2, "w": { "cats": { "synthesis": 2, "design": 1, "strategy": 1 }, "goals": { "consulting": 1, "policy": 1 }, "values": { "intellectual": 1 } } },
-    { "id": "resolution-problemes", "group": "analyse", "base": 2, "w": { "cats": { "bench": 1, "data": 1, "strategy": 1 }, "values": { "building": 1 }, "risk": { "ambiguity": 1 }, "goals": { "consulting": 1 } } },
-    { "id": "visualisation", "group": "analyse", "base": 0, "w": { "cats": { "data": 2, "communication": 1 }, "sectors": { "data-ai": 1 }, "goals": { "scicomm": 1 } } },
-    { "id": "veille", "group": "analyse", "base": 1, "w": { "cats": { "synthesis": 3 }, "goals": { "policy": 2, "consulting": 1 }, "sectors": { "innovation-ip-funding": 1, "quality-regulatory": 1 } } },
-
-    { "id": "exp-life_sci", "group": "expertise", "field": "life_sci" },
-    { "id": "exp-medicine", "group": "expertise", "field": "medicine" },
-    { "id": "exp-chemistry", "group": "expertise", "field": "chemistry" },
-    { "id": "exp-physics", "group": "expertise", "field": "physics" },
-    { "id": "exp-cs_data", "group": "expertise", "field": "cs_data" },
-    { "id": "exp-env_sci", "group": "expertise", "field": "env_sci" },
-    { "id": "exp-social", "group": "expertise", "field": "social" },
-    { "id": "exp-math", "group": "expertise", "field": "math" },
-    { "id": "exp-generic", "group": "expertise", "field": "other" },
-    { "id": "outils-numeriques", "group": "expertise", "base": 0, "w": { "cats": { "data": 2 }, "fields": { "cs_data": 3, "math": 2, "physics": 1 }, "sectors": { "data-ai": 2, "software-it": 2 } } },
-    { "id": "cadre-reglementaire", "group": "expertise", "base": 0, "w": { "cats": { "ops": 2 }, "sectors": { "quality-regulatory": 2, "clinical": 2 }, "fields": { "medicine": 2, "life_sci": 1 } } },
-
-    { "id": "ecriture-technique", "group": "ecrire", "base": 2, "w": { "cats": { "writing": 3 }, "goals": { "scicomm": 1 }, "sectors": { "clinical": 1, "quality-regulatory": 1 } } },
-    { "id": "vulgarisation", "group": "ecrire", "base": 1, "w": { "sectors": { "studies-consulting-society": 1 }, "cats": { "communication": 3 }, "goals": { "scicomm": 3, "policy": 1 }, "values": { "impact": 1, "teaching": 1 } } },
-    { "id": "presentation-orale", "group": "ecrire", "base": 2, "w": { "cats": { "communication": 2, "partnerships": 1 }, "workstyle": { "stakeholders": 1 }, "sectors": { "commercial-science": 2 } } },
-    { "id": "argumentation", "group": "ecrire", "base": 0, "minEdu": 2, "w": { "cats": { "writing": 2, "partnerships": 1, "strategy": 1 }, "goals": { "startup": 2, "consulting": 1 }, "sectors": { "studies-consulting-society": 1, "innovation-ip-funding": 2 } } },
-    { "id": "formation", "group": "ecrire", "base": 0, "w": { "cats": { "communication": 2 }, "values": { "teaching": 3 }, "sectors": { "commercial-science": 1 } } },
-
-    { "id": "collaboration", "group": "equipe", "base": 2, "w": { "cats": { "synthesis": 1, "partnerships": 1 }, "workstyle": { "small_team": 2, "flexible": 1 }, "goals": { "rd": 1 } } },
-    { "id": "encadrement", "group": "equipe", "base": 0, "minEdu": 2, "w": { "workstyle": { "leading": 3 }, "values": { "teaching": 2 }, "cats": { "ops": 1 } } },
-    { "id": "parties-prenantes", "group": "equipe", "base": 0, "w": { "cats": { "partnerships": 3 }, "workstyle": { "stakeholders": 3 }, "goals": { "consulting": 2, "industry": 1 }, "sectors": { "studies-consulting-society": 2, "commercial-science": 2, "clinical": 1 } } },
-    { "id": "negociation", "group": "equipe", "base": 0, "w": { "cats": { "partnerships": 2, "strategy": 1 }, "workstyle": { "stakeholders": 1, "leading": 1 }, "goals": { "policy": 1 } } },
-    { "id": "international", "group": "equipe", "base": 1, "w": { "cats": { "partnerships": 1, "communication": 1 } } },
-
-    { "id": "innovation", "group": "valeur", "base": 0, "w": { "values": { "building": 3 }, "goals": { "startup": 2, "rd": 1 }, "risk": { "ambiguity": 1, "bigswings": 2 }, "sectors": { "innovation-ip-funding": 1 } } },
-    { "id": "vision-strategique", "group": "valeur", "base": 0, "w": { "cats": { "strategy": 3 }, "goals": { "consulting": 2, "industry": 1 }, "workstyle": { "leading": 1 }, "values": { "financial": 1 } } },
-    { "id": "sens-business", "group": "valeur", "base": 0, "w": { "cats": { "strategy": 2, "partnerships": 1 }, "goals": { "industry": 2, "startup": 2, "consulting": 1 }, "values": { "financial": 1 }, "sectors": { "studies-consulting-society": 1, "commercial-science": 1, "innovation-ip-funding": 1 } } },
-    { "id": "oriente-usage", "group": "valeur", "base": 0, "w": { "values": { "impact": 3 }, "goals": { "policy": 1 }, "sectors": { "clinical": 1, "diagnostics-cosmetics-agrifood": 1, "medtech-electronics": 1 }, "fields": { "medicine": 1, "social": 1 } } },
-
-    { "id": "autonomie", "group": "posture", "base": 2, "w": { "workstyle": { "independent": 3 }, "values": { "intellectual": 1 }, "goals": { "startup": 1 } } },
-    { "id": "perseverance", "group": "posture", "base": 2, "w": { "risk": { "ambiguity": 1, "bigswings": 1 } } },
-    { "id": "apprentissage", "group": "posture", "base": 2, "w": { "workstyle": { "flexible": 2 }, "goals": { "open": 2 }, "risk": { "ambiguity": 1 } } },
-    { "id": "adaptabilite", "group": "posture", "base": 1, "w": { "workstyle": { "flexible": 2 }, "risk": { "moderate": 1, "ambiguity": 1, "bigswings": 1 }, "goals": { "startup": 1 } } },
-    { "id": "integrite", "group": "posture", "base": 1, "w": { "values": { "reputation": 1 }, "sectors": { "quality-regulatory": 1, "clinical": 1 }, "cats": { "ops": 1 } } }
+    {
+      "id": "conduite-projet",
+      "group": "projet",
+      "base": 3,
+      "w": {
+        "cats": {
+          "ops": 2,
+          "design": 1
+        },
+        "workstyle": {
+          "leading": 2
+        },
+        "goals": {
+          "industry": 1,
+          "rd": 1
+        },
+        "sectors": {
+          "pharma-rd": 1,
+          "clinical": 1,
+          "bioproduction": 1
+        }
+      }
+    },
+    {
+      "id": "planification",
+      "group": "projet",
+      "base": 2,
+      "w": {
+        "cats": {
+          "ops": 2
+        },
+        "values": {
+          "stability": 1,
+          "balance": 1
+        },
+        "workstyle": {
+          "flexible": 1
+        }
+      }
+    },
+    {
+      "id": "budget",
+      "group": "projet",
+      "base": 0,
+      "minEdu": 2,
+      "w": {
+        "cats": {
+          "ops": 2,
+          "strategy": 1
+        },
+        "workstyle": {
+          "leading": 1
+        },
+        "goals": {
+          "startup": 2,
+          "industry": 1
+        },
+        "sectors": {
+          "innovation-ip-funding": 1
+        }
+      }
+    },
+    {
+      "id": "risques",
+      "group": "projet",
+      "base": 1,
+      "w": {
+        "cats": {
+          "design": 2,
+          "ops": 1
+        },
+        "sectors": {
+          "quality-regulatory": 2,
+          "clinical": 1,
+          "bioproduction": 1
+        },
+        "risk": {
+          "stable": 1
+        }
+      }
+    },
+    {
+      "id": "tracabilite",
+      "group": "projet",
+      "base": 1,
+      "w": {
+        "cats": {
+          "bench": 2,
+          "ops": 2,
+          "writing": 1
+        },
+        "sectors": {
+          "quality-regulatory": 3,
+          "clinical": 2,
+          "bioproduction": 2,
+          "diagnostics-cosmetics-agrifood": 1
+        }
+      }
+    },
+    {
+      "id": "analyse-donnees",
+      "group": "analyse",
+      "base": 2,
+      "w": {
+        "cats": {
+          "data": 3,
+          "bench": 1,
+          "design": 1
+        },
+        "sectors": {
+          "studies-consulting-society": 2,
+          "data-ai": 2
+        },
+        "fields": {
+          "math": 1,
+          "cs_data": 1,
+          "physics": 1,
+          "econ": 1,
+          "eng": 1
+        }
+      }
+    },
+    {
+      "id": "conception-etudes",
+      "group": "analyse",
+      "base": 1,
+      "w": {
+        "cats": {
+          "design": 3,
+          "bench": 1
+        },
+        "goals": {
+          "rd": 2
+        },
+        "sectors": {
+          "studies-consulting-society": 2,
+          "pharma-rd": 1,
+          "clinical": 1
+        }
+      }
+    },
+    {
+      "id": "esprit-critique",
+      "group": "analyse",
+      "base": 2,
+      "w": {
+        "cats": {
+          "synthesis": 2,
+          "design": 1,
+          "strategy": 1
+        },
+        "goals": {
+          "consulting": 1,
+          "policy": 1
+        },
+        "values": {
+          "intellectual": 1
+        }
+      }
+    },
+    {
+      "id": "resolution-problemes",
+      "group": "analyse",
+      "base": 2,
+      "w": {
+        "cats": {
+          "bench": 1,
+          "data": 1,
+          "strategy": 1
+        },
+        "values": {
+          "building": 1
+        },
+        "risk": {
+          "ambiguity": 1
+        },
+        "goals": {
+          "consulting": 1
+        }
+      }
+    },
+    {
+      "id": "visualisation",
+      "group": "analyse",
+      "base": 0,
+      "w": {
+        "cats": {
+          "data": 2,
+          "communication": 1
+        },
+        "sectors": {
+          "data-ai": 1
+        },
+        "goals": {
+          "scicomm": 1
+        }
+      }
+    },
+    {
+      "id": "veille",
+      "group": "analyse",
+      "base": 1,
+      "w": {
+        "cats": {
+          "synthesis": 3
+        },
+        "goals": {
+          "policy": 2,
+          "consulting": 1
+        },
+        "sectors": {
+          "innovation-ip-funding": 1,
+          "quality-regulatory": 1
+        }
+      }
+    },
+    {
+      "id": "exp-life_sci",
+      "group": "expertise",
+      "field": "life_sci"
+    },
+    {
+      "id": "exp-medicine",
+      "group": "expertise",
+      "field": "medicine"
+    },
+    {
+      "id": "exp-chemistry",
+      "group": "expertise",
+      "field": "chemistry"
+    },
+    {
+      "id": "exp-physics",
+      "group": "expertise",
+      "field": "physics"
+    },
+    {
+      "id": "exp-cs_data",
+      "group": "expertise",
+      "field": "cs_data"
+    },
+    {
+      "id": "exp-env_sci",
+      "group": "expertise",
+      "field": "env_sci"
+    },
+    {
+      "id": "exp-eng",
+      "group": "expertise",
+      "field": "eng"
+    },
+    {
+      "id": "exp-econ",
+      "group": "expertise",
+      "field": "econ"
+    },
+    {
+      "id": "exp-psy",
+      "group": "expertise",
+      "field": "psy"
+    },
+    {
+      "id": "exp-socio",
+      "group": "expertise",
+      "field": "socio"
+    },
+    {
+      "id": "exp-law",
+      "group": "expertise",
+      "field": "law"
+    },
+    {
+      "id": "exp-hum",
+      "group": "expertise",
+      "field": "hum"
+    },
+    {
+      "id": "exp-math",
+      "group": "expertise",
+      "field": "math"
+    },
+    {
+      "id": "exp-generic",
+      "group": "expertise",
+      "field": "other"
+    },
+    {
+      "id": "outils-numeriques",
+      "group": "expertise",
+      "base": 0,
+      "w": {
+        "cats": {
+          "data": 2
+        },
+        "fields": {
+          "cs_data": 3,
+          "math": 2,
+          "physics": 1,
+          "eng": 1
+        },
+        "sectors": {
+          "data-ai": 2,
+          "software-it": 2
+        }
+      }
+    },
+    {
+      "id": "cadre-reglementaire",
+      "group": "expertise",
+      "base": 0,
+      "w": {
+        "cats": {
+          "ops": 2
+        },
+        "sectors": {
+          "quality-regulatory": 2,
+          "clinical": 2
+        },
+        "fields": {
+          "medicine": 2,
+          "life_sci": 1
+        }
+      }
+    },
+    {
+      "id": "ecriture-technique",
+      "group": "ecrire",
+      "base": 2,
+      "w": {
+        "cats": {
+          "writing": 3
+        },
+        "goals": {
+          "scicomm": 1
+        },
+        "sectors": {
+          "clinical": 1,
+          "quality-regulatory": 1
+        }
+      }
+    },
+    {
+      "id": "vulgarisation",
+      "group": "ecrire",
+      "base": 1,
+      "w": {
+        "sectors": {
+          "studies-consulting-society": 1
+        },
+        "cats": {
+          "communication": 3
+        },
+        "goals": {
+          "scicomm": 3,
+          "policy": 1
+        },
+        "values": {
+          "impact": 1,
+          "teaching": 1
+        }
+      }
+    },
+    {
+      "id": "presentation-orale",
+      "group": "ecrire",
+      "base": 2,
+      "w": {
+        "cats": {
+          "communication": 2,
+          "partnerships": 1
+        },
+        "workstyle": {
+          "stakeholders": 1
+        },
+        "sectors": {
+          "commercial-science": 2
+        }
+      }
+    },
+    {
+      "id": "argumentation",
+      "group": "ecrire",
+      "base": 0,
+      "minEdu": 2,
+      "w": {
+        "cats": {
+          "writing": 2,
+          "partnerships": 1,
+          "strategy": 1
+        },
+        "goals": {
+          "startup": 2,
+          "consulting": 1
+        },
+        "sectors": {
+          "studies-consulting-society": 1,
+          "innovation-ip-funding": 2
+        }
+      }
+    },
+    {
+      "id": "formation",
+      "group": "ecrire",
+      "base": 0,
+      "w": {
+        "cats": {
+          "communication": 2
+        },
+        "values": {
+          "teaching": 3
+        },
+        "sectors": {
+          "commercial-science": 1
+        }
+      }
+    },
+    {
+      "id": "collaboration",
+      "group": "equipe",
+      "base": 2,
+      "w": {
+        "cats": {
+          "synthesis": 1,
+          "partnerships": 1
+        },
+        "workstyle": {
+          "small_team": 2,
+          "flexible": 1
+        },
+        "goals": {
+          "rd": 1
+        }
+      }
+    },
+    {
+      "id": "encadrement",
+      "group": "equipe",
+      "base": 0,
+      "minEdu": 2,
+      "w": {
+        "workstyle": {
+          "leading": 3
+        },
+        "values": {
+          "teaching": 2
+        },
+        "cats": {
+          "ops": 1
+        }
+      }
+    },
+    {
+      "id": "parties-prenantes",
+      "group": "equipe",
+      "base": 0,
+      "w": {
+        "cats": {
+          "partnerships": 3
+        },
+        "workstyle": {
+          "stakeholders": 3
+        },
+        "goals": {
+          "consulting": 2,
+          "industry": 1
+        },
+        "sectors": {
+          "studies-consulting-society": 2,
+          "commercial-science": 2,
+          "clinical": 1
+        }
+      }
+    },
+    {
+      "id": "negociation",
+      "group": "equipe",
+      "base": 0,
+      "w": {
+        "cats": {
+          "partnerships": 2,
+          "strategy": 1
+        },
+        "workstyle": {
+          "stakeholders": 1,
+          "leading": 1
+        },
+        "goals": {
+          "policy": 1
+        }
+      }
+    },
+    {
+      "id": "international",
+      "group": "equipe",
+      "base": 1,
+      "w": {
+        "cats": {
+          "partnerships": 1,
+          "communication": 1
+        }
+      }
+    },
+    {
+      "id": "innovation",
+      "group": "valeur",
+      "base": 0,
+      "w": {
+        "values": {
+          "building": 3
+        },
+        "goals": {
+          "startup": 2,
+          "rd": 1
+        },
+        "risk": {
+          "ambiguity": 1,
+          "bigswings": 2
+        },
+        "sectors": {
+          "innovation-ip-funding": 1
+        }
+      }
+    },
+    {
+      "id": "vision-strategique",
+      "group": "valeur",
+      "base": 0,
+      "w": {
+        "cats": {
+          "strategy": 3
+        },
+        "goals": {
+          "consulting": 2,
+          "industry": 1
+        },
+        "workstyle": {
+          "leading": 1
+        },
+        "values": {
+          "financial": 1
+        }
+      }
+    },
+    {
+      "id": "sens-business",
+      "group": "valeur",
+      "base": 0,
+      "w": {
+        "cats": {
+          "strategy": 2,
+          "partnerships": 1
+        },
+        "goals": {
+          "industry": 2,
+          "startup": 2,
+          "consulting": 1
+        },
+        "values": {
+          "financial": 1
+        },
+        "sectors": {
+          "studies-consulting-society": 1,
+          "commercial-science": 1,
+          "innovation-ip-funding": 1
+        }
+      }
+    },
+    {
+      "id": "oriente-usage",
+      "group": "valeur",
+      "base": 0,
+      "w": {
+        "values": {
+          "impact": 3
+        },
+        "goals": {
+          "policy": 1
+        },
+        "sectors": {
+          "clinical": 1,
+          "diagnostics-cosmetics-agrifood": 1,
+          "medtech-electronics": 1
+        },
+        "fields": {
+          "medicine": 1,
+          "psy": 2,
+          "socio": 1
+        }
+      }
+    },
+    {
+      "id": "autonomie",
+      "group": "posture",
+      "base": 2,
+      "w": {
+        "workstyle": {
+          "independent": 3
+        },
+        "values": {
+          "intellectual": 1
+        },
+        "goals": {
+          "startup": 1
+        }
+      }
+    },
+    {
+      "id": "perseverance",
+      "group": "posture",
+      "base": 2,
+      "w": {
+        "risk": {
+          "ambiguity": 1,
+          "bigswings": 1
+        }
+      }
+    },
+    {
+      "id": "apprentissage",
+      "group": "posture",
+      "base": 2,
+      "w": {
+        "workstyle": {
+          "flexible": 2
+        },
+        "goals": {
+          "open": 2
+        },
+        "risk": {
+          "ambiguity": 1
+        }
+      }
+    },
+    {
+      "id": "adaptabilite",
+      "group": "posture",
+      "base": 1,
+      "w": {
+        "workstyle": {
+          "flexible": 2
+        },
+        "risk": {
+          "moderate": 1,
+          "ambiguity": 1,
+          "bigswings": 1
+        },
+        "goals": {
+          "startup": 1
+        }
+      }
+    },
+    {
+      "id": "integrite",
+      "group": "posture",
+      "base": 1,
+      "w": {
+        "values": {
+          "reputation": 1
+        },
+        "sectors": {
+          "quality-regulatory": 1,
+          "clinical": 1
+        },
+        "cats": {
+          "ops": 1
+        }
+      }
+    }
   ]
 }

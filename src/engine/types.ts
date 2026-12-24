@@ -1,3 +1,5 @@
+import type { Effort, Requirement, Status } from './access';
+
 export type Lang = 'fr' | 'en';
 export type I18n = { en: string; fr?: string };
 
@@ -9,7 +11,20 @@ export interface Answers {
   /** When the contract or thesis ends. Optional: submissions made before the question existed lack it (see timelineOf). */
   timeline?: Timeline;
   field: string;
-  satisfaction: string;
+  /** Skills the user already has (option set « know »). Optional: added in quiz version 3. */
+  know?: string[];
+  /** No longer asked (quiz version 4): it changed nothing in the ranking. Saved answers may hold it. */
+  satisfaction?: string;
+  /** Work experience outside academic research. Asked since quiz version 4. */
+  exp?: 'none' | 'lt2' | 'y2_5' | 'gt5';
+  /** Optional details, asked after a first result: they change readiness, not interests. */
+  /** Has managed a team (students do not count). */
+  lead?: 'team' | 'none';
+  creds?: string[];
+  spec?: string[];
+  prep?: 'now' | 'm3' | 'm12';
+  french?: 'pro' | 'basic';
+  mobility?: 'local' | 'country' | 'abroad' | 'remote';
   goals: string[];
   cats: string[];
   values: string[];
@@ -77,6 +92,16 @@ export interface Content {
 
 export type CareerLevel = 'top' | 'good' | 'explore';
 
+/** Points by theme, kept so that a rank can be explained. */
+export interface Parts {
+  cats: number;
+  goals: number;
+  way: number;
+  field: number;
+  skills: number;
+  access: number;
+}
+
 export interface ScoredCareer {
   id: string;
   score: number;
@@ -89,6 +114,8 @@ export interface AnalysisSections {
   careerFit: string;
   challenge: string;
   nextSteps: string[];
+  /** Set when the AI wrote it in another language than the saved result. */
+  lang?: Lang;
 }
 
 export interface RoadmapSection {
@@ -102,9 +129,34 @@ export interface Roadmap {
   sections: RoadmapSection[];
 }
 
+/** Three separate judgments, as codes the page turns into sentences: wishes, readiness today, effort to get there. */
+export interface CareerFit {
+  /** How close the work is to the stated wishes. Says nothing about being hired. */
+  interest: 'high' | 'mid' | 'low';
+  status: Status;
+  effort: Effort;
+  requirements: Requirement[];
+  /** Strongest reasons first: « cat:data », « goal:rd », « field:core », « style:leading », « risk », « value:stability ». */
+  why: string[];
+  /** The most important thing to know against it: a requirement kind, or « style », « risk », « remote », « region », « overqualified », « mixed ». */
+  limit: string;
+  /** « offer », « answer », « skill:<id> », « firstjob », « career:<id> » or « check ». */
+  next: string;
+  /** What most separates it from the first career of the list. */
+  lower?: 'cats' | 'goals' | 'way' | 'field' | 'skills' | 'access';
+}
+
 export interface ResultSnapshot {
   lang: Lang;
-  profile: { id: string; name: string; tagline: string; description: string; color: string };
+  profile: {
+    id: string;
+    name: string;
+    tagline: string;
+    description: string;
+    color: string;
+    /** A second type the answers fit nearly as well. */
+    also?: { id: string; name: string };
+  };
   careers: {
     id: string;
     title: string;
@@ -114,6 +166,14 @@ export interface ResultSnapshot {
     /** Absent in snapshots saved before levels existed. */
     level?: CareerLevel;
     matchedCategories: string[];
+    /** Option ids of the skills the career asks for, split by what the user ticked. Absent when the question was skipped. */
+    skills?: { have: string[]; missing: string[] };
+    /** The same skills, not split, when the question was skipped: the reader can tick them on the career map. */
+    asks?: string[];
+    /** The answers do not separate this career from the one above it. */
+    tied?: true;
+    /** Why this career, and what stands in the way. Absent in snapshots saved before quiz version 4. */
+    fit?: CareerFit;
   }[];
   analysis: AnalysisSections;
   roadmap: Roadmap;

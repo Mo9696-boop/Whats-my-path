@@ -1,0 +1,1571 @@
+[
+ {
+  "id": "c01-master-student-biology",
+  "title": "Master's student in biology with little experience",
+  "story": "Lina is finishing a master's degree in cell and molecular biology and has only done short lab internships. She wants a laboratory or product job in a company, with some security, and can move within France.",
+  "answers": {
+   "location": "FR",
+   "edu": "ms",
+   "timeline": "lt6",
+   "field": "life_sci",
+   "know": [
+    "lab-bio",
+    "lab-imaging",
+    "study-lit",
+    "data-stats",
+    "com-present",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "bench",
+    "synthesis"
+   ],
+   "values": [
+    "stability",
+    "intellectual"
+   ],
+   "workstyle": "small_team",
+   "risk": "stable",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3",
+   "lead": [
+    "none"
+   ]
+  },
+  "suitable": [
+   "ivd-assay-development-scientist",
+   "r-d-engineer",
+   "applied-research-engineer",
+   "molecular-cell-biologist",
+   "biotechnology-engineer",
+   "clinical-research-associate",
+   "quality-assurance-specialist-gmp",
+   "qara-engineer",
+   "regulatory-affairs-specialist",
+   "process-development-scientist",
+   "bioproduction-engineer",
+   "microbiologist",
+   "food-quality-safety-specialist",
+   "clinical-data-manager",
+   "qualification-validation-officer",
+   "capa-quality-risk-specialist",
+   "materiovigilance-specialist"
+  ],
+  "never": [
+   "r-d-department-director",
+   "medical-affairs-director",
+   "cto-vp-engineering",
+   "head-of-data",
+   "ip-legal-counsel",
+   "digital-law-counsel",
+   "industrial-property-attorney",
+   "regional-sales-director",
+   "design-office-director",
+   "phd-research-scientist-industry",
+   "study-director-glp",
+   "medical-information-manager",
+   "cosmetic-safety-assessor"
+  ],
+  "notReady": {
+   "molecular-cell-biologist": "At least two years of company laboratory work required.",
+   "biotechnology-engineer": "Doctorate or 3-5 years of research, plus at least two years of company lab work.",
+   "r-d-engineer": "Reference ad asks two to five years of development experience.",
+   "applied-research-engineer": "Often two to five years of R&D or analysis lab experience.",
+   "quality-assurance-specialist-gmp": "Charge d'assurance qualite asks at least two years.",
+   "process-development-scientist": "Practical bioprocess experience; two years of industry bench work in the Takara ad.",
+   "regulatory-affairs-specialist": "Master not yet obtained and at least a regulatory internship or alternance expected.",
+   "capa-quality-risk-specialist": "Several years of quality assurance (seven in one ad).",
+   "clinical-data-manager": "Several years of clinical data management expected."
+  },
+  "readyOk": [
+   "ivd-assay-development-scientist",
+   "qara-engineer"
+  ],
+  "longer": [
+   "r-d-department-director",
+   "r-d-project-manager",
+   "phd-research-scientist-industry"
+  ],
+  "sources": [
+   "ivd-assay-development-scientist",
+   "qara-engineer",
+   "molecular-cell-biologist",
+   "biotechnology-engineer",
+   "r-d-engineer",
+   "applied-research-engineer",
+   "quality-assurance-specialist-gmp"
+  ],
+  "assumptions": "Ready for junior-open ads is assumed legitimate a few months before graduation. Internships count as none here."
+ },
+ {
+  "id": "c02-chem-phd-needs-job-now",
+  "title": "PhD in organic chemistry who needs a job immediately",
+  "story": "Marc defended an organic chemistry thesis last month and his contract has ended. He has no company experience, cannot spend months retraining and will move anywhere in France.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "lt6",
+   "field": "chemistry",
+   "know": [
+    "lab-chem",
+    "lab-analytic",
+    "lab-instr",
+    "study-lit",
+    "com-writing",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "bench",
+    "synthesis"
+   ],
+   "values": [
+    "stability",
+    "financial"
+   ],
+   "workstyle": "small_team",
+   "risk": "moderate",
+   "exp": "none",
+   "prep": "now",
+   "french": "pro",
+   "mobility": "country"
+  },
+  "suitable": [
+   "r-d-scientist",
+   "medicinal-chemist",
+   "r-d-engineer",
+   "industrial-chemical-engineer",
+   "polymers-coatings-formulation-engineer",
+   "formulation-engineer",
+   "analytical-development-scientist",
+   "analytical-development-chemist",
+   "cosmetic-formulator",
+   "innovation-funding-consultant",
+   "field-application-scientist",
+   "technical-sales-specialist",
+   "medical-science-liaison-msl",
+   "electrochemistry-surface-treatment-engineer",
+   "applied-research-engineer",
+   "regulatory-affairs-specialist",
+   "patent-engineer",
+   "quality-control-scientist"
+  ],
+  "never": [
+   "r-d-department-director",
+   "head-of-data",
+   "cto-vp-engineering",
+   "industrial-property-attorney",
+   "ip-legal-counsel",
+   "hospital-pharmaceutical-sales-rep",
+   "medical-information-manager",
+   "clinical-development-manager",
+   "cmc-regulatory-affairs-manager",
+   "ic-design-engineer",
+   "deep-learning-engineer",
+   "regional-sales-director",
+   "industrial-analysis-lab-director"
+  ],
+  "notReady": {
+   "analytical-development-scientist": "PhD plus at least five years of experience.",
+   "medicinal-chemist": "Ads ask research experience after the PhD (or three years post-PhD including industry).",
+   "patent-engineer": "CEIPI diploma required by all four ads.",
+   "formulation-engineer": "Two to four years of formulation experience.",
+   "cosmetic-formulator": "One to two years of cosmetic formulation even for technician posts.",
+   "analytical-development-chemist": "Ten years for the project lead post; one year QC or analytical development for the technician.",
+   "technical-sales-specialist": "First technical sales experience required.",
+   "quality-control-scientist": "More than five years in QC or QA plus team leadership.",
+   "field-application-scientist": "Several years or a precise technique sold by the employer expected."
+  },
+  "readyOk": [
+   "industrial-chemical-engineer",
+   "polymers-coatings-formulation-engineer",
+   "innovation-funding-consultant"
+  ],
+  "longer": [
+   "quality-control-scientist",
+   "r-d-department-director"
+  ],
+  "sources": [
+   "industrial-chemical-engineer",
+   "polymers-coatings-formulation-engineer",
+   "innovation-funding-consultant",
+   "medicinal-chemist",
+   "r-d-scientist",
+   "analytical-development-scientist",
+   "patent-engineer"
+  ],
+  "assumptions": "r-d-scientist left neutral: direct entry is possible when techniques match but most ads ask more than one year."
+ },
+ {
+  "id": "c03-astro-postdoc-to-data",
+  "title": "Astrophysics postdoc moving into the private data sector",
+  "story": "Sofia has done four years of postdoc work on large sky surveys, with a lot of Python and statistical modelling. She wants to leave astronomy for a well-paid data or modelling job and can give a few months to preparation.",
+  "answers": {
+   "location": "FR",
+   "edu": "pd",
+   "timeline": "m6_18",
+   "field": "physics",
+   "know": [
+    "data-python",
+    "data-stats",
+    "data-ml",
+    "data-viz",
+    "eng-simulation",
+    "study-lit",
+    "com-writing",
+    "lang-en"
+   ],
+   "goals": [
+    "industry",
+    "rd"
+   ],
+   "cats": [
+    "data",
+    "design"
+   ],
+   "values": [
+    "financial",
+    "intellectual"
+   ],
+   "workstyle": "small_team",
+   "risk": "moderate",
+   "exp": "none",
+   "prep": "m3",
+   "french": "pro",
+   "mobility": "country",
+   "lead": [
+    "students"
+   ]
+  },
+  "suitable": [
+   "data-scientist",
+   "machine-learning-scientist",
+   "applied-mathematics-engineer",
+   "data-analyst",
+   "machine-learning-engineer",
+   "data-engineer",
+   "computer-vision-engineer",
+   "deep-learning-engineer",
+   "ai-engineer",
+   "quantitative-analyst",
+   "computational-scientist",
+   "software-engineer",
+   "cartographer-remote-sensing-analyst",
+   "space-systems-engineer",
+   "photonics-optics-engineer",
+   "r-d-scientist",
+   "optronics-engineer"
+  ],
+  "never": [
+   "head-of-data",
+   "cto-vp-engineering",
+   "clinical-research-associate",
+   "molecular-cell-biologist",
+   "ip-legal-counsel",
+   "medical-information-manager",
+   "records-manager-archivist",
+   "hospital-pharmaceutical-sales-rep",
+   "cosmetic-formulator",
+   "r-d-department-director",
+   "medical-affairs-director"
+  ],
+  "notReady": {
+   "head-of-data": "Ten to twelve years in data, four to five managing.",
+   "generative-ai-llm-engineer": "Five years or more of backend Python with production GenAI.",
+   "mlops-engineer": "Three to five years of MLOps or software engineering.",
+   "data-architect": "Five to eight years at least.",
+   "data-engineer": "Three to five years of data engineering.",
+   "machine-learning-engineer": "Two to three years including production experience.",
+   "quantitative-analyst": "Actuarial training, or three years of risk modelling for credit quant posts.",
+   "cartographer-remote-sensing-analyst": "More than five years plus remote sensing or radiative transfer specialisation.",
+   "deep-learning-engineer": "Senior ad asks five years of applied data science."
+  },
+  "readyOk": [
+   "data-scientist",
+   "machine-learning-scientist"
+  ],
+  "longer": [
+   "head-of-data",
+   "data-architect",
+   "cto-vp-engineering"
+  ],
+  "sources": [
+   "data-scientist",
+   "machine-learning-scientist",
+   "applied-mathematics-engineer",
+   "data-engineer",
+   "machine-learning-engineer",
+   "quantitative-analyst",
+   "cartographer-remote-sensing-analyst"
+  ],
+  "assumptions": "Postdoc years counted as applied data science experience for junior or mid data posts, although outside-research experience is none."
+ },
+ {
+  "id": "c04-strong-stats-epidemiology",
+  "title": "Epidemiology PhD student with strong statistics",
+  "story": "Karim is in the last year of a public health thesis based on national health insurance data. He wants to use his statistics in a health company after defending, with a stable employer.",
+  "answers": {
+   "location": "FR",
+   "edu": "ps",
+   "timeline": "m6_18",
+   "field": "medicine",
+   "know": [
+    "data-stats",
+    "data-python",
+    "data-sql",
+    "study-survey",
+    "q-clinical",
+    "com-writing",
+    "study-lit",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry",
+    "consulting"
+   ],
+   "cats": [
+    "data",
+    "synthesis"
+   ],
+   "values": [
+    "impact",
+    "stability",
+    "intellectual"
+   ],
+   "workstyle": "small_team",
+   "risk": "stable",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "biostatistician",
+   "pharmacoepidemiology-rwe-lead",
+   "data-scientist",
+   "data-analyst",
+   "clinical-data-manager",
+   "health-outcomes-researcher",
+   "survey-research-analyst",
+   "public-policy-evaluation-consultant",
+   "clinical-studies-project-lead",
+   "market-access-manager",
+   "pharmacovigilance-specialist",
+   "medical-writer",
+   "quantitative-analyst",
+   "pricing-reimbursement-manager",
+   "economist-consultant"
+  ],
+  "never": [
+   "medicinal-chemist",
+   "cosmetic-formulator",
+   "head-of-data",
+   "medical-affairs-director",
+   "clinical-development-manager",
+   "ip-legal-counsel",
+   "regional-sales-director",
+   "mechanical-design-engineer",
+   "process-development-scientist",
+   "hospital-pharmaceutical-sales-rep",
+   "r-d-department-director"
+  ],
+  "notReady": {
+   "biostatistician": "Two to four years in biostatistics or real-world studies; doctorate not yet obtained.",
+   "health-outcomes-researcher": "Seven to ten years (IQVIA), five (Servier).",
+   "data-scientist": "Three to five years of data science, thesis not finished.",
+   "clinical-data-manager": "Several years of clinical data management.",
+   "market-access-manager": "At least three years in market access.",
+   "pricing-reimbursement-manager": "At least three years in market access.",
+   "clinical-studies-project-lead": "Two to five years in clinical affairs; PhD offer needs the doctorate.",
+   "clinical-development-manager": "Medical doctorate requested.",
+   "economist-consultant": "Doctorate or master in economics required."
+  },
+  "readyOk": [
+   "pharmacoepidemiology-rwe-lead"
+  ],
+  "longer": [
+   "head-of-data",
+   "clinical-development-manager"
+  ],
+  "sources": [
+   "biostatistician",
+   "pharmacoepidemiology-rwe-lead",
+   "data-scientist",
+   "health-outcomes-researcher",
+   "clinical-data-manager",
+   "market-access-manager"
+  ],
+  "assumptions": "RWE ad accepts a master plus more than one year of research, so a final-year PhD student may apply despite the lead title."
+ },
+ {
+  "id": "c05-strong-communicator-biology",
+  "title": "Biology PhD whose strength is communication",
+  "story": "Chloe has a PhD in immunology, ran outreach events, taught and wrote for a general public blog. She wants a job built on writing and talking about science and does not want to stay at the bench.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "life_sci",
+   "know": [
+    "com-outreach",
+    "com-writing",
+    "com-present",
+    "com-teach",
+    "study-lit",
+    "lang-en",
+    "org-project"
+   ],
+   "goals": [
+    "scicomm",
+    "industry"
+   ],
+   "cats": [
+    "writing",
+    "communication"
+   ],
+   "values": [
+    "teaching",
+    "impact",
+    "balance"
+   ],
+   "workstyle": "stakeholders",
+   "risk": "moderate",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "medical-writer",
+   "medical-communications-lead",
+   "medical-science-liaison-msl",
+   "digital-scientific-marketing-manager",
+   "instructional-designer",
+   "publishing-editor",
+   "field-application-scientist",
+   "exhibition-cultural-project-manager",
+   "patient-engagement-manager",
+   "technical-sales-specialist",
+   "product-manager-biotech-medtech",
+   "innovation-funding-consultant",
+   "application-engineer",
+   "clinical-specialist-medtech",
+   "public-affairs-consultant"
+  ],
+  "never": [
+   "medical-information-manager",
+   "hospital-pharmaceutical-sales-rep",
+   "head-of-data",
+   "cto-vp-engineering",
+   "r-d-department-director",
+   "regional-sales-director",
+   "ip-legal-counsel",
+   "process-development-scientist",
+   "medicinal-chemist",
+   "regulatory-compliance-officer-prrc",
+   "in-vitro-pharmacologist",
+   "medical-affairs-director"
+  ],
+  "notReady": {
+   "medical-writer": "Not a beginner job: four to five years of medical writing.",
+   "medical-communications-lead": "At least three years in similar roles.",
+   "publishing-editor": "Three to five years of publishing experience.",
+   "digital-scientific-marketing-manager": "Two to five years of digital marketing.",
+   "instructional-designer": "Training in instructional design and authoring tools such as Storyline.",
+   "patient-engagement-manager": "Several years of experience.",
+   "hospital-pharmaceutical-sales-rep": "Visiteur medical title required by law.",
+   "product-manager-biotech-medtech": "One to three years or product experience recommended."
+  },
+  "readyOk": [
+   "medical-science-liaison-msl"
+  ],
+  "longer": [
+   "medical-communications-lead",
+   "patient-engagement-manager"
+  ],
+  "sources": [
+   "medical-writer",
+   "medical-communications-lead",
+   "medical-science-liaison-msl",
+   "instructional-designer",
+   "publishing-editor",
+   "digital-scientific-marketing-manager"
+  ],
+  "assumptions": "MSL judged ready because Leem accepts beginner PhDs with therapeutic-area knowledge, although Bayer asks two years."
+ },
+ {
+  "id": "c06-stability-env-chemistry",
+  "title": "Environmental chemist who wants stability",
+  "story": "Julien has a PhD on pollutants in soils and water, with field campaigns and lab analysis. After years of short contracts he wants a permanent, predictable job and no risk.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "env_sci",
+   "know": [
+    "lab-field",
+    "lab-analytic",
+    "data-gis",
+    "data-stats",
+    "com-writing",
+    "study-lit",
+    "lang-en"
+   ],
+   "goals": [
+    "industry",
+    "consulting"
+   ],
+   "cats": [
+    "synthesis",
+    "data"
+   ],
+   "values": [
+    "stability",
+    "balance",
+    "impact"
+   ],
+   "workstyle": "small_team",
+   "risk": "stable",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "polluted-sites-soils-project-manager",
+   "hydrogeologist",
+   "hydrologist-water-resources-engineer",
+   "air-quality-emissions-engineer",
+   "ecotoxicologist",
+   "environment-climate-consultant",
+   "analytical-development-chemist",
+   "regulatory-toxicologist",
+   "gis-manager-geomatician",
+   "industrial-risk-hse-manager",
+   "csr-esg-manager",
+   "nuclear-safety-engineer",
+   "geologist",
+   "r-d-engineer"
+  ],
+  "never": [
+   "business-development-manager-life-sciences",
+   "cto-vp-engineering",
+   "head-of-data",
+   "regional-sales-director",
+   "ic-design-engineer",
+   "ip-legal-counsel",
+   "environmental-legal-counsel",
+   "generative-ai-llm-engineer",
+   "quantum-engineer",
+   "medical-science-liaison-msl",
+   "key-account-manager",
+   "geophysicist-seismic-interpreter"
+  ],
+  "notReady": {
+   "ecotoxicologist": "Three to five years including REACH dossiers; the PhD alone does not open it.",
+   "hydrogeologist": "Three to five years in an engineering consultancy.",
+   "hydrologist-water-resources-engineer": "Three to five years requested.",
+   "industrial-risk-hse-manager": "Five years or more on a classified site.",
+   "csr-esg-manager": "Three to five years.",
+   "gis-manager-geomatician": "Confirmed experience and geomatics degree.",
+   "environmental-legal-counsel": "Law degree required.",
+   "regulatory-toxicologist": "Toxicology degree and two years of safety assessment."
+  },
+  "readyOk": [
+   "air-quality-emissions-engineer"
+  ],
+  "longer": [
+   "industrial-risk-hse-manager",
+   "csr-esg-manager"
+  ],
+  "sources": [
+   "polluted-sites-soils-project-manager",
+   "hydrogeologist",
+   "air-quality-emissions-engineer",
+   "ecotoxicologist",
+   "environment-climate-consultant",
+   "industrial-risk-hse-manager"
+  ],
+  "assumptions": "Sales and start-up leadership roles taken as contrary to the stability wish. Air quality ad is a 12-month contract but open to all levels."
+ },
+ {
+  "id": "c07-brittany-food-micro-local",
+  "title": "Food microbiologist who will not leave her region",
+  "story": "Gaelle has a PhD in food microbiology and lives in Brittany with her family. She will only take a job in her own region.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "life_sci",
+   "know": [
+    "lab-bio",
+    "lab-process",
+    "lab-analytic",
+    "data-stats",
+    "q-safety",
+    "com-writing",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "bench",
+    "ops"
+   ],
+   "values": [
+    "stability",
+    "balance"
+   ],
+   "workstyle": "small_team",
+   "risk": "stable",
+   "exp": "lt2",
+   "french": "pro",
+   "mobility": "local",
+   "prep": "m3"
+  },
+  "suitable": [
+   "food-quality-safety-specialist",
+   "microbiologist",
+   "agri-food-process-engineer",
+   "food-regulatory-affairs-specialist",
+   "sensory-analyst",
+   "r-d-engineer",
+   "applied-research-engineer",
+   "quality-assurance-specialist-gmp",
+   "quality-control-scientist",
+   "r-d-scientist",
+   "r-d-project-manager",
+   "fermentation-oenology-technologist",
+   "animal-nutrition-specialist",
+   "biotechnology-engineer"
+  ],
+  "never": [
+   "quantum-engineer",
+   "mining-exploration-geologist",
+   "glass-ceramics-engineer",
+   "naval-nuclear-propulsion-specialist",
+   "geophysicist-seismic-interpreter",
+   "flavorist",
+   "semiconductor-process-engineer",
+   "head-of-data",
+   "cto-vp-engineering",
+   "medical-affairs-director",
+   "ip-legal-counsel",
+   "regional-sales-director",
+   "photonics-optics-engineer"
+  ],
+  "notReady": {
+   "food-regulatory-affairs-specialist": "Three to five years of regulatory experience.",
+   "quality-control-scientist": "More than five years plus lab management.",
+   "animal-nutrition-specialist": "At least eight years in ruminant nutrition.",
+   "sensory-analyst": "One to ten years of sensory experience.",
+   "quality-assurance-specialist-gmp": "At least two years.",
+   "r-d-project-manager": "At least one year of clinical project management.",
+   "biotechnology-engineer": "At least two years of company lab work.",
+   "fermentation-oenology-technologist": "Industrial fermentation experience; DNO mandatory for oenologist."
+  },
+  "readyOk": [
+   "food-quality-safety-specialist"
+  ],
+  "longer": [
+   "quality-control-scientist",
+   "animal-nutrition-specialist"
+  ],
+  "sources": [
+   "food-quality-safety-specialist",
+   "microbiologist",
+   "agri-food-process-engineer",
+   "food-regulatory-affairs-specialist",
+   "sensory-analyst",
+   "animal-nutrition-specialist",
+   "flavorist",
+   "glass-ceramics-engineer",
+   "quantum-engineer"
+  ],
+  "assumptions": "Regional fit judged from ad locations in the texts (flavorist Alpes-Maritimes, glass Avon, quantum Ile-de-France) and general knowledge that food industry is strong in Brittany."
+ },
+ {
+  "id": "c08-cell-bio-postdoc-no-time",
+  "title": "Cell biology postdoc with three months and no time to retrain",
+  "story": "Nadia's postdoc ends in three months and she must be paid right after. She will not do any extra degree and has never worked in a company.",
+  "answers": {
+   "location": "FR",
+   "edu": "pd",
+   "timeline": "lt6",
+   "field": "life_sci",
+   "know": [
+    "lab-bio",
+    "lab-imaging",
+    "lab-analytic",
+    "study-lit",
+    "com-present",
+    "com-teach",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry",
+    "open"
+   ],
+   "cats": [
+    "bench",
+    "communication"
+   ],
+   "values": [
+    "stability",
+    "financial"
+   ],
+   "workstyle": "flexible",
+   "risk": "moderate",
+   "exp": "none",
+   "prep": "now",
+   "french": "pro",
+   "mobility": "country",
+   "lead": [
+    "students"
+   ]
+  },
+  "suitable": [
+   "ivd-assay-development-scientist",
+   "molecular-cell-biologist",
+   "r-d-scientist",
+   "r-d-engineer",
+   "biotechnology-engineer",
+   "field-application-scientist",
+   "medical-science-liaison-msl",
+   "in-vitro-pharmacologist",
+   "immunology-oncology-scientist",
+   "innovation-funding-consultant",
+   "applied-research-engineer",
+   "process-development-scientist",
+   "technical-sales-specialist",
+   "clinical-research-associate"
+  ],
+  "never": [
+   "patent-engineer",
+   "industrial-property-attorney",
+   "hospital-pharmaceutical-sales-rep",
+   "data-protection-officer-health",
+   "ip-legal-counsel",
+   "cosmetic-safety-assessor",
+   "medical-information-manager",
+   "quantitative-analyst",
+   "head-of-data",
+   "r-d-department-director",
+   "deep-learning-engineer",
+   "human-factors-ergonomics-specialist",
+   "clinical-development-manager"
+  ],
+  "notReady": {
+   "patent-engineer": "CEIPI diploma required.",
+   "hospital-pharmaceutical-sales-rep": "Visiteur medical title (9 to 12 months) required.",
+   "in-vitro-pharmacologist": "More than two years of drug discovery experience.",
+   "immunology-oncology-scientist": "Two to eight years of drug discovery.",
+   "process-development-scientist": "Industry bench or process experience required.",
+   "biotechnology-engineer": "At least two years of company lab work.",
+   "molecular-cell-biologist": "At least two years of company lab work.",
+   "technical-sales-specialist": "First technical sales experience required.",
+   "phd-research-scientist-industry": "Two to more than ten years of drug discovery."
+  },
+  "readyOk": [
+   "ivd-assay-development-scientist",
+   "innovation-funding-consultant",
+   "medical-science-liaison-msl"
+  ],
+  "longer": [
+   "r-d-department-director",
+   "phd-research-scientist-industry"
+  ],
+  "sources": [
+   "ivd-assay-development-scientist",
+   "molecular-cell-biologist",
+   "medical-science-liaison-msl",
+   "innovation-funding-consultant",
+   "clinical-research-associate",
+   "in-vitro-pharmacologist",
+   "field-application-scientist"
+  ],
+  "assumptions": "Bio-Rad ad (0 to 5 industry years, PhD accepted) taken as the clearest immediate entry."
+ },
+ {
+  "id": "c09-experienced-industry-manager",
+  "title": "Doctor with more than five years of industry management",
+  "story": "Olivier spent nine years in a pharmaceutical company leading an analytical and process team with its budget, and obtained a doctorate on the way. He now wants a larger role in R&D or laboratory management.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "chemistry",
+   "know": [
+    "lab-analytic",
+    "lab-process",
+    "q-gxp",
+    "org-project",
+    "org-team",
+    "org-budget",
+    "org-partners",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "strategy",
+    "ops",
+    "partnerships"
+   ],
+   "values": [
+    "building",
+    "financial",
+    "impact"
+   ],
+   "workstyle": "leading",
+   "risk": "moderate",
+   "exp": "gt5",
+   "lead": [
+    "team",
+    "budget",
+    "students"
+   ],
+   "french": "pro",
+   "mobility": "country",
+   "prep": "now"
+  },
+  "suitable": [
+   "r-d-department-director",
+   "r-d-project-manager",
+   "industrial-analysis-lab-director",
+   "quality-control-scientist",
+   "industrial-development-lead-bioproduction",
+   "production-sector-manager",
+   "innovation-manager",
+   "technology-transfer-officer",
+   "phd-research-scientist-industry",
+   "cmc-regulatory-affairs-manager",
+   "quality-assurance-specialist-gmp",
+   "business-development-manager-life-sciences",
+   "analytical-development-scientist",
+   "quality-systems-manager"
+  ],
+  "never": [
+   "data-analyst",
+   "clinical-research-associate",
+   "hospital-pharmaceutical-sales-rep",
+   "instructional-designer",
+   "records-manager-archivist",
+   "head-of-data",
+   "cto-vp-engineering",
+   "ip-legal-counsel",
+   "clinical-development-manager",
+   "ux-researcher"
+  ],
+  "notReady": {
+   "clinical-development-manager": "Medical doctorate and five years of clinical development.",
+   "regulatory-compliance-officer-prrc": "Eight to ten years in medical device regulatory affairs.",
+   "medical-affairs-director": "Therapeutic-area experience; physician or pharmacist recommended.",
+   "head-of-data": "Ten to twelve years in data.",
+   "design-office-director": "Mechanical design office leadership experience.",
+   "quality-systems-manager": "About five years in medical devices.",
+   "clinical-project-manager": "Two to eight years in clinical research."
+  },
+  "readyOk": [
+   "r-d-department-director",
+   "quality-control-scientist",
+   "industrial-analysis-lab-director",
+   "analytical-development-scientist"
+  ],
+  "longer": [
+   "medical-affairs-director"
+  ],
+  "sources": [
+   "r-d-department-director",
+   "industrial-analysis-lab-director",
+   "quality-control-scientist",
+   "industrial-development-lead-bioproduction",
+   "analytical-development-scientist",
+   "cmc-regulatory-affairs-manager"
+  ],
+  "assumptions": "Industry experience assumed to be in pharma analytical and process development. CMC regulatory not marked ready or notReady because direct CMC years are unknown."
+ },
+ {
+  "id": "c10-cognition-acoustics-mix",
+  "title": "Unusual mix of cognitive psychology, acoustics and coding",
+  "story": "Eli did a thesis on how people perceive vehicle noise, combining listening tests, signal processing and interviews. They want to design better products in a company.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "psy",
+   "know": [
+    "data-python",
+    "data-stats",
+    "study-interviews",
+    "study-survey",
+    "lab-instr",
+    "study-lit",
+    "com-present",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "design",
+    "data"
+   ],
+   "values": [
+    "intellectual",
+    "impact"
+   ],
+   "workstyle": "small_team",
+   "risk": "moderate",
+   "exp": "lt2",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "human-factors-ergonomics-specialist",
+   "ux-researcher",
+   "acoustics-rd-engineer",
+   "sensory-analyst",
+   "data-scientist",
+   "data-analyst",
+   "consumer-insights-manager",
+   "survey-research-analyst",
+   "medical-device-rd-engineer",
+   "r-d-engineer",
+   "applied-research-engineer",
+   "product-manager-biotech-medtech",
+   "r-d-scientist",
+   "innovation-manager"
+  ],
+  "never": [
+   "medicinal-chemist",
+   "ip-legal-counsel",
+   "digital-law-counsel",
+   "hydrogeologist",
+   "cmc-regulatory-affairs-manager",
+   "process-development-scientist",
+   "pharmacovigilance-specialist",
+   "nuclear-installation-operations-specialist",
+   "r-d-department-director",
+   "head-of-data",
+   "cto-vp-engineering",
+   "medical-information-manager"
+  ],
+  "notReady": {
+   "acoustics-rd-engineer": "Master in acoustics and two to four years of industrial acoustics.",
+   "consumer-insights-manager": "Senior posts ask ten years or more.",
+   "sensory-analyst": "At least one year, five to ten for senior posts.",
+   "medical-device-rd-engineer": "Engineer level with first medical device experience.",
+   "product-manager-biotech-medtech": "One to three years of product experience.",
+   "data-scientist": "Three to five years, thesis included in only one ad."
+  },
+  "readyOk": [
+   "human-factors-ergonomics-specialist"
+  ],
+  "longer": [
+   "consumer-insights-manager",
+   "head-of-data"
+  ],
+  "sources": [
+   "human-factors-ergonomics-specialist",
+   "ux-researcher",
+   "acoustics-rd-engineer",
+   "sensory-analyst",
+   "consumer-insights-manager"
+  ],
+  "assumptions": "Human factors ads that name the doctorate make it the best direct match. No psychologist title claimed."
+ },
+ {
+  "id": "c11-law-phd-digital",
+  "title": "Law PhD in data and digital law",
+  "story": "Amelie defended a doctorate in digital law at a French university in 2025 after a law master's. She wants a legal or compliance job in an organisation and has no company experience.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "law",
+   "know": [
+    "study-law",
+    "study-lit",
+    "com-writing",
+    "com-teach",
+    "com-present",
+    "lang-en"
+   ],
+   "goals": [
+    "industry",
+    "consulting"
+   ],
+   "cats": [
+    "synthesis",
+    "writing"
+   ],
+   "values": [
+    "intellectual",
+    "stability",
+    "impact"
+   ],
+   "workstyle": "stakeholders",
+   "risk": "stable",
+   "exp": "none",
+   "creds": [
+    "law-degree"
+   ],
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "digital-law-counsel",
+   "data-protection-officer-health",
+   "innovation-contracts-legal-counsel",
+   "ip-legal-counsel",
+   "environmental-legal-counsel",
+   "medical-ethics-compliance-officer",
+   "public-affairs-consultant",
+   "regulatory-affairs-specialist",
+   "public-policy-evaluation-consultant",
+   "eu-research-project-manager",
+   "technology-transfer-officer",
+   "geopolitical-risk-analyst",
+   "csr-esg-manager"
+  ],
+  "never": [
+   "molecular-cell-biologist",
+   "r-d-scientist",
+   "data-scientist",
+   "mechanical-design-engineer",
+   "medicinal-chemist",
+   "clinical-research-associate",
+   "patent-engineer",
+   "industrial-property-attorney",
+   "cosmetic-safety-assessor",
+   "head-of-data",
+   "business-development-manager-life-sciences",
+   "software-engineer",
+   "hospital-pharmaceutical-sales-rep"
+  ],
+  "notReady": {
+   "digital-law-counsel": "No ad open to beginners: three to seven years.",
+   "innovation-contracts-legal-counsel": "Seven to eight years, or at least a first company or firm experience.",
+   "environmental-legal-counsel": "Three to five years in environmental law or HSE.",
+   "data-protection-officer-health": "Two years in health data protection and DPO certificate.",
+   "ip-legal-counsel": "Specialised IP master and company or firm experience.",
+   "eu-research-project-manager": "Several years in European funding.",
+   "technology-transfer-officer": "Science or engineering doctorate and business development experience."
+  },
+  "readyOk": [],
+  "longer": [
+   "innovation-contracts-legal-counsel"
+  ],
+  "sources": [
+   "digital-law-counsel",
+   "data-protection-officer-health",
+   "innovation-contracts-legal-counsel",
+   "environmental-legal-counsel",
+   "ip-legal-counsel",
+   "medical-ethics-compliance-officer"
+  ],
+  "assumptions": "No ready-now career is claimed: every legal ad read asks experience. Becoming an avocat is not in the catalogue."
+ },
+ {
+  "id": "c12-history-phd",
+  "title": "History PhD who likes transmitting knowledge",
+  "story": "Thomas has a doctorate in contemporary history with archive work, oral interviews and teaching. He wants to keep making knowledge accessible or useful to society, outside universities.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "m6_18",
+   "field": "hum",
+   "know": [
+    "study-lit",
+    "study-interviews",
+    "com-writing",
+    "com-teach",
+    "com-present",
+    "org-project",
+    "lang-en"
+   ],
+   "goals": [
+    "scicomm",
+    "consulting",
+    "open"
+   ],
+   "cats": [
+    "writing",
+    "synthesis"
+   ],
+   "values": [
+    "teaching",
+    "impact",
+    "intellectual"
+   ],
+   "workstyle": "independent",
+   "risk": "moderate",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m12"
+  },
+  "suitable": [
+   "records-manager-archivist",
+   "instructional-designer",
+   "publishing-editor",
+   "exhibition-cultural-project-manager",
+   "public-policy-evaluation-consultant",
+   "survey-research-analyst",
+   "public-affairs-consultant",
+   "geopolitical-risk-analyst",
+   "foresight-strategic-planner",
+   "competitive-intelligence-analyst",
+   "eu-research-project-manager",
+   "ux-researcher",
+   "localization-project-manager",
+   "digital-scientific-marketing-manager",
+   "ngo-meal-officer",
+   "consumer-insights-manager"
+  ],
+  "never": [
+   "data-scientist",
+   "molecular-cell-biologist",
+   "medical-writer",
+   "regulatory-affairs-specialist",
+   "mechanical-design-engineer",
+   "ip-legal-counsel",
+   "digital-law-counsel",
+   "head-of-data",
+   "clinical-research-associate",
+   "pharmacovigilance-specialist",
+   "patent-engineer",
+   "preventive-archaeologist"
+  ],
+  "notReady": {
+   "records-manager-archivist": "Archival or information management degree; the history PhD does not replace it.",
+   "publishing-editor": "Three to five years in publishing.",
+   "instructional-designer": "Instructional design training and authoring tools.",
+   "exhibition-cultural-project-manager": "Exhibition production experience.",
+   "localization-project-manager": "Translation master and two to three years.",
+   "ngo-meal-officer": "Several years of humanitarian experience.",
+   "consumer-insights-manager": "Senior posts ask ten years.",
+   "geopolitical-risk-analyst": "First investigation or analysis experience.",
+   "preventive-archaeologist": "Archaeology degree required."
+  },
+  "readyOk": [
+   "public-policy-evaluation-consultant"
+  ],
+  "longer": [
+   "consumer-insights-manager",
+   "ngo-meal-officer"
+  ],
+  "sources": [
+   "records-manager-archivist",
+   "instructional-designer",
+   "publishing-editor",
+   "exhibition-cultural-project-manager",
+   "public-policy-evaluation-consultant",
+   "survey-research-analyst"
+  ],
+  "assumptions": "Policy evaluation judged ready thanks to junior ad open to social sciences without salaried experience; history is assumed close enough."
+ },
+ {
+  "id": "c13-engineer-phd-fluids",
+  "title": "Engineer with a PhD in fluid mechanics",
+  "story": "Hugo holds an engineering diploma and a thesis in numerical fluid mechanics, with a six-month industry internship. He wants a design or simulation job in industry.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "lt6",
+   "field": "eng",
+   "know": [
+    "eng-simulation",
+    "eng-cad",
+    "data-python",
+    "lab-instr",
+    "study-lit",
+    "com-writing",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry"
+   ],
+   "cats": [
+    "design",
+    "data"
+   ],
+   "values": [
+    "intellectual",
+    "financial"
+   ],
+   "workstyle": "small_team",
+   "risk": "moderate",
+   "exp": "lt2",
+   "creds": [
+    "engineer"
+   ],
+   "french": "pro",
+   "mobility": "country",
+   "prep": "now"
+  },
+  "suitable": [
+   "fluid-dynamics-engineer",
+   "computational-scientist",
+   "thermal-engineer",
+   "aerospace-propulsion-engineer",
+   "structural-analysis-engineer",
+   "mechanical-design-engineer",
+   "naval-nuclear-propulsion-specialist",
+   "test-trials-engineer",
+   "applied-mathematics-engineer",
+   "space-systems-engineer",
+   "hydrogen-fuel-cell-engineer",
+   "nuclear-safety-engineer",
+   "r-d-engineer",
+   "r-d-scientist",
+   "software-engineer"
+  ],
+  "never": [
+   "molecular-cell-biologist",
+   "clinical-research-associate",
+   "medical-writer",
+   "ip-legal-counsel",
+   "records-manager-archivist",
+   "hospital-pharmaceutical-sales-rep",
+   "design-office-director",
+   "cto-vp-engineering",
+   "head-of-data",
+   "cosmetic-formulator",
+   "pharmacovigilance-specialist",
+   "regional-sales-director"
+  ],
+  "notReady": {
+   "design-office-director": "Twelve years minimum (Snitem) and team leadership.",
+   "thermal-engineer": "More than three to five years of thermal analysis.",
+   "structural-analysis-engineer": "Three to five years of structural analysis.",
+   "hydrogen-fuel-cell-engineer": "Five to ten years of hydrogen experience.",
+   "test-trials-engineer": "Three years of test experience.",
+   "technical-services-director": "Six to eight years in service or maintenance."
+  },
+  "readyOk": [
+   "fluid-dynamics-engineer",
+   "naval-nuclear-propulsion-specialist",
+   "mechanical-design-engineer",
+   "computational-scientist"
+  ],
+  "longer": [
+   "design-office-director",
+   "cto-vp-engineering"
+  ],
+  "sources": [
+   "fluid-dynamics-engineer",
+   "computational-scientist",
+   "thermal-engineer",
+   "structural-analysis-engineer",
+   "naval-nuclear-propulsion-specialist",
+   "mechanical-design-engineer"
+  ],
+  "assumptions": "Computational scientist ready relies on the defence ad asking six months of simulation development."
+ },
+ {
+  "id": "c14-basic-french-cs-phd",
+  "title": "Computer science PhD with only basic French",
+  "story": "Ravi moved to France for a computer vision doctorate and works entirely in English. He wants a technical job in industry and his French is still basic.",
+  "answers": {
+   "location": "FR",
+   "edu": "pg",
+   "timeline": "lt6",
+   "field": "cs_data",
+   "know": [
+    "data-python",
+    "data-ml",
+    "data-dev",
+    "data-stats",
+    "data-viz",
+    "study-lit",
+    "lang-en"
+   ],
+   "goals": [
+    "rd",
+    "industry",
+    "startup"
+   ],
+   "cats": [
+    "design",
+    "data"
+   ],
+   "values": [
+    "intellectual",
+    "financial",
+    "building"
+   ],
+   "workstyle": "small_team",
+   "risk": "ambiguity",
+   "exp": "lt2",
+   "french": "basic",
+   "mobility": "country",
+   "prep": "now"
+  },
+  "suitable": [
+   "computer-vision-engineer",
+   "machine-learning-scientist",
+   "deep-learning-engineer",
+   "machine-learning-engineer",
+   "data-scientist",
+   "ai-engineer",
+   "software-engineer",
+   "applied-mathematics-engineer",
+   "data-engineer",
+   "mlops-engineer",
+   "r-d-engineer",
+   "bioinformatician",
+   "r-d-scientist"
+  ],
+  "never": [
+   "public-affairs-consultant",
+   "ip-legal-counsel",
+   "digital-law-counsel",
+   "hospital-pharmaceutical-sales-rep",
+   "regional-sales-director",
+   "public-policy-evaluation-consultant",
+   "medical-writer",
+   "instructional-designer",
+   "clinical-research-associate",
+   "key-account-manager",
+   "publishing-editor",
+   "market-access-manager",
+   "head-of-data"
+  ],
+  "notReady": {
+   "generative-ai-llm-engineer": "Five years or more and fluent French.",
+   "deep-learning-engineer": "Ad asks fluent French and five years for the senior post.",
+   "head-of-data": "Ten to twelve years in data.",
+   "cto-vp-engineering": "Seven to more than ten years.",
+   "data-architect": "Five to eight years.",
+   "mlops-engineer": "Three to five years.",
+   "data-engineer": "Three to five years of data engineering.",
+   "industrial-it-engineer": "French and English fluency for the MES post."
+  },
+  "readyOk": [
+   "computer-vision-engineer",
+   "machine-learning-scientist"
+  ],
+  "longer": [
+   "cto-vp-engineering",
+   "head-of-data"
+  ],
+  "sources": [
+   "computer-vision-engineer",
+   "machine-learning-scientist",
+   "deep-learning-engineer",
+   "generative-ai-llm-engineer",
+   "software-engineer",
+   "mlops-engineer"
+  ],
+  "assumptions": "Jobs whose ads are silent on French but mention English assumed workable with basic French."
+ },
+ {
+  "id": "c15-beginner-wants-to-lead",
+  "title": "Master graduate with no experience who wants to lead",
+  "story": "Yanis has just finished a biotechnology master and imagines himself directing teams and building a business. He has never had a job or managed anyone.",
+  "answers": {
+   "location": "FR",
+   "edu": "mg",
+   "timeline": "lt6",
+   "field": "life_sci",
+   "know": [
+    "lab-bio",
+    "com-present",
+    "org-project",
+    "lang-en"
+   ],
+   "goals": [
+    "startup",
+    "industry"
+   ],
+   "cats": [
+    "strategy",
+    "partnerships"
+   ],
+   "values": [
+    "building",
+    "financial",
+    "reputation"
+   ],
+   "workstyle": "leading",
+   "risk": "bigswings",
+   "exp": "none",
+   "lead": [
+    "none"
+   ],
+   "french": "pro",
+   "mobility": "country",
+   "prep": "m3"
+  },
+  "suitable": [
+   "business-development-manager-life-sciences",
+   "technical-sales-specialist",
+   "innovation-funding-consultant",
+   "product-manager-biotech-medtech",
+   "field-application-scientist",
+   "clinical-research-associate",
+   "r-d-project-manager",
+   "technology-transfer-officer",
+   "product-owner",
+   "digital-health-solutions-manager",
+   "competitive-intelligence-analyst",
+   "key-account-manager",
+   "application-engineer",
+   "qara-engineer"
+  ],
+  "never": [
+   "r-d-department-director",
+   "medical-affairs-director",
+   "cto-vp-engineering",
+   "head-of-data",
+   "design-office-director",
+   "regional-sales-director",
+   "quality-control-scientist",
+   "industrial-analysis-lab-director",
+   "patent-advisory-manager",
+   "technical-services-director",
+   "clinical-development-manager",
+   "ip-legal-counsel",
+   "records-manager-archivist"
+  ],
+  "notReady": {
+   "r-d-project-manager": "At least one year of project management in clinical development.",
+   "business-development-manager-life-sciences": "Two to five years of business development (PhD required in the one open ad).",
+   "technology-transfer-officer": "Doctorate or engineer plus first private-sector experience.",
+   "product-manager-biotech-medtech": "One to three years.",
+   "product-owner": "More than two years of product experience.",
+   "key-account-manager": "Five to eight years in the sector.",
+   "digital-health-solutions-manager": "Three to five years of project management.",
+   "r-d-department-director": "Management experience and several years in industry.",
+   "technical-sales-specialist": "First technical sales experience required."
+  },
+  "readyOk": [
+   "qara-engineer"
+  ],
+  "longer": [
+   "r-d-project-manager",
+   "key-account-manager",
+   "r-d-department-director",
+   "business-development-manager-life-sciences"
+  ],
+  "sources": [
+   "business-development-manager-life-sciences",
+   "technical-sales-specialist",
+   "qara-engineer",
+   "innovation-funding-consultant",
+   "r-d-project-manager",
+   "r-d-department-director"
+  ],
+  "assumptions": "Experience outweighs the leadership wish: entry doors only; director posts should not be in the first five."
+ },
+ {
+  "id": "c16-econ-phd-student-skipped-skills",
+  "title": "Economics PhD student who skipped the skills question",
+  "story": "Ines is finishing an economics thesis and left the skills question empty. She is aiming for consulting or applied studies after her defence.",
+  "answers": {
+   "location": "FR",
+   "edu": "ps",
+   "timeline": "lt6",
+   "field": "econ",
+   "know": [],
+   "goals": [
+    "consulting",
+    "industry",
+    "policy"
+   ],
+   "cats": [
+    "synthesis",
+    "data"
+   ],
+   "values": [
+    "intellectual",
+    "impact"
+   ],
+   "workstyle": "stakeholders",
+   "risk": "moderate",
+   "exp": "none",
+   "french": "pro",
+   "mobility": "country",
+   "prep": "now"
+  },
+  "suitable": [
+   "economist-consultant",
+   "public-policy-evaluation-consultant",
+   "survey-research-analyst",
+   "data-analyst",
+   "data-scientist",
+   "market-access-manager",
+   "health-outcomes-researcher",
+   "competitive-intelligence-analyst",
+   "mobility-studies-officer",
+   "consumer-insights-manager",
+   "geopolitical-risk-analyst",
+   "public-affairs-consultant",
+   "innovation-funding-consultant",
+   "foresight-strategic-planner",
+   "quantitative-analyst",
+   "hr-studies-people-analytics-officer",
+   "environment-climate-consultant"
+  ],
+  "never": [
+   "molecular-cell-biologist",
+   "medicinal-chemist",
+   "mechanical-design-engineer",
+   "clinical-research-associate",
+   "ip-legal-counsel",
+   "digital-law-counsel",
+   "head-of-data",
+   "medical-affairs-director",
+   "process-development-scientist",
+   "cosmetic-formulator",
+   "r-d-department-director",
+   "pharmacovigilance-specialist"
+  ],
+  "notReady": {
+   "health-outcomes-researcher": "Seven to ten years for the IQVIA post.",
+   "market-access-manager": "At least three years in market access.",
+   "consumer-insights-manager": "Senior posts ask ten years or more.",
+   "quantitative-analyst": "Actuarial training or three years of risk modelling.",
+   "hr-studies-people-analytics-officer": "Five years in three ads.",
+   "data-scientist": "Three to five years; thesis not finished.",
+   "public-affairs-consultant": "Experience of institutions expected."
+  },
+  "readyOk": [
+   "economist-consultant",
+   "public-policy-evaluation-consultant"
+  ],
+  "longer": [
+   "consumer-insights-manager"
+  ],
+  "sources": [
+   "economist-consultant",
+   "public-policy-evaluation-consultant",
+   "survey-research-analyst",
+   "data-analyst",
+   "market-access-manager",
+   "quantitative-analyst"
+  ],
+  "assumptions": "Empty skills list must not be read as having no skills; an economics doctorate is assumed to imply econometrics."
+ }
+]

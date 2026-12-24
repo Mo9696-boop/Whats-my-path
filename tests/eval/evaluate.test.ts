@@ -1,0 +1,24 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { evaluate, type Case } from './evaluate';
+
+// Floors, not targets: the figures of docs/evaluation.md, so that a change to the engine or the ratings that makes the
+// recommendations worse on the independent cases is seen. The cases are written by an AI: provisional, not a validation.
+const load = (f: string) => JSON.parse(readFileSync(`tests/eval/${f}`, 'utf8')) as Case[];
+describe.each([
+  ['cases-working.json', { first: 16, three: 15, absurd: 1, ready: 8 }],
+  ['cases-heldout.json', { first: 13, three: 12, absurd: 0, ready: 2 }],
+])('%s', (file, min) => {
+  const t = evaluate(load(file)).totals;
+  it('keeps the first careers suitable', () => {
+    expect(t['first career suitable']).toBeGreaterThanOrEqual(min.first);
+    expect(t['at least 2 of the first 3 suitable']).toBeGreaterThanOrEqual(min.three);
+    expect(t['absurd careers in the first 5 (count)']).toBeLessThanOrEqual(min.absurd);
+    expect(t['cases with an absurd career in the first 3']).toBe(0);
+  });
+  it('does not promise what is out of reach', () => {
+    expect(t['not-ready careers shown as ready (or « très bon choix »)']).toBeLessThanOrEqual(min.ready);
+    expect(t['longer-term careers shown as ready']).toBeLessThanOrEqual(2);
+    expect(t['confirmed posts among the first 3, for people without 2 years outside academia']).toBe(0);
+  });
+});

@@ -26,7 +26,7 @@
     "pd_uncertain": "Postdoc uncertainty often comes from having seen the full academic machine up close - and having an honest reaction to what you found. If the next step you are told is natural no longer excites you, that is data. This analysis is designed to help you interpret it and to look at what exists outside the lab.",
     "pd_clear": "Having clarity at the postdoc level is the product of years of careful, close observation. The analysis that follows will help you build on that clarity to prepare your move into industry, rather than second-guess it."
   },
-  "opening_default": "You are at a pivotal moment in your research career, and the decisions you make now will shape the next decade significantly.",
+  "opening_default": "Here is what your answers say about what you are looking for, and the careers that come close to it.",
   "strengths": {
     "intro": "Your scientific profile is built on ",
     "categories": {
@@ -75,12 +75,18 @@
       "life_sci": "In life sciences specifically, the range of paths outside the lab - biotech, pharma, clinical research, quality, regulatory affairs and medical communications - is broader than almost any other field, and the demand for scientifically credible people has never been higher.",
       "medicine": "Clinical research backgrounds are among the most directly transferable into pharma and CRO environments. Your understanding of patient populations, trial design, and regulatory logic is exactly what those organizations are actively recruiting for.",
       "chemistry": "Chemistry backgrounds are remarkably versatile - from materials science startups to pharmaceutical R&D to regulatory affairs to technical consulting. The deep quantitative and experimental training transfers further than most chemistry PhDs realize.",
-      "physics": "Physics and engineering backgrounds carry a quantitative rigor that is highly valued in data science, financial modeling, technical consulting, and deep-tech startups - often more than domain-specific biology training.",
+      "physics": "Physics backgrounds carry a quantitative rigor that is highly valued in data science, optics, modeling and nuclear safety.",
       "cs_data": "Computer science and data backgrounds give you something increasingly rare in research: the ability to build the tools other scientists use. That positions you well in bioinformatics, health tech, AI-driven drug discovery, and scientific software.",
       "env_sci": "Environmental science backgrounds connect naturally to science policy, sustainability consulting, NGO work, and impact-focused organizations - areas where scientific credibility and genuine values alignment are both required.",
       "social": "Social science backgrounds carry specific value in health economics, behavioral science consulting, patient-centered research, and science communication - areas that need people who understand both the science and the human dimension.",
       "math": "Mathematics and statistics backgrounds are among the most versatile in research. The demand for rigorous quantitative thinking spans industry R&D, financial modeling, data science, consulting, and policy analysis.",
-      "other": "Interdisciplinary backgrounds carry a specific advantage: the ability to bridge communities that do not usually talk to each other. That is the core skill in science communication, policy work, technology transfer, and consulting."
+      "other": "Interdisciplinary backgrounds carry a specific advantage: the ability to bridge communities that do not usually talk to each other. That is the core skill in science communication, policy work, technology transfer, and consulting.",
+      "eng": "Engineering backgrounds lead directly to design offices, testing, industrialisation and safety. Recruiters there look for people who can turn a model into a system that works.",
+      "econ": "Economics and management backgrounds are sought after in economic consulting, market access, public policy evaluation and market research, wherever a decision has to rest on well-built figures.",
+      "psy": "Psychology and cognitive science backgrounds are useful in user research, ergonomics, sensory analysis, consumer insights and working-conditions consulting, careers built on careful observation of people.",
+      "socio": "Sociology, political science and geography backgrounds are useful in public policy evaluation, urban planning and mobility studies, surveys and public affairs, careers that require understanding a field and making it clear to the people who decide.",
+      "law": "Law backgrounds are useful in data protection, ethics and compliance, intellectual property, public affairs and urban planning, careers where a text has to be turned into workable decisions.",
+      "hum": "Literature, language, history and arts backgrounds are useful in instructional design, computational linguistics, preventive archaeology, geopolitical analysis and science communication, careers that require analysing sources and writing clearly."
     },
     "workstyle": {
       "independent": "Given that you do your best work with focused, uninterrupted time, that preference should be a genuine filter when evaluating roles - not an afterthought.",
@@ -104,29 +110,29 @@
   },
   "nextSteps": {
     "edu": {
-      "ms": "Map the 3-5 roles you are most curious about and find one person doing each of them with a research background. Ask for a 20-minute conversation - not for advice, but to understand what the path actually looks like from the inside.",
-      "mg": "Spend 90 minutes rewriting your experience in the language of the field you are targeting - not your academic CV, but a version that translates what you have done into terms that field actually uses.",
-      "ps": "Talk to at least 3 researchers who completed PhDs in adjacent fields and went in the direction you are considering - not to ask what you should do, but to understand what the transition actually looked like and what surprised them.",
-      "pg": "Identify 5 specific organizations doing work you find genuinely interesting. Research each one specifically: their pipelines, their recent hires, their scientific agenda. Targeted applications from people who understand what a specific organization is building get through filters that generic ones do not.",
-      "pd": "Your most urgent task is probably not applying to more roles - it is translating your specific research experience into language that non-academic hiring managers can evaluate. Draft a one-page summary of what you have done and what it enables you to do, in plain language."
+      "ms": "Pick 3 careers that intrigue you and find one person with a research background in each to talk to for 20 minutes.",
+      "mg": "Rewrite your experience in the words of the sector you are aiming for, using 3 real job ads.",
+      "ps": "Talk to 3 PhDs from your field who went in the direction you are considering: ask what surprised them.",
+      "pg": "Pick 5 organizations whose work interests you and note their current projects and recent hires.",
+      "pd": "Sum up on one page, without jargon, what you have done and what it enables you to do."
     },
-    "edu_default": "Map your target roles and start having real conversations with people already doing them.",
-    "goal_startup": "Before fundraising or incorporating anything: write a 300-word problem statement for the scientific challenge you want to address. Not a solution, not a business plan - a problem. If you cannot write it clearly, the idea is not ready yet. If you can, you have the beginning of a credible pitch.",
-    "goal_consulting": "Entry into life sciences consulting with a research background is most efficient when you target firms with active practices in your scientific domain. Research the specific practice areas at 5-6 firms and make the connection explicit in your application.",
-    "goal_policy": "Science policy has specific entry points that vary by geography: parliamentary science fellowships, government science advisor programs, think tank positions. Identify 3 programs most relevant to your country and field, and understand their application windows - most require planning 6-12 months ahead.",
-    "goal_rd": "Industry R&D applications from academia succeed when they are specific: the company's pipeline connects to your research experience, and you have made that connection explicit. Before applying to any role, spend 20 minutes understanding what that specific company is building - then show them exactly why your background is relevant.",
-    "goal_default": "Before writing a single application: write one paragraph describing the work you want to be doing in 5 years. Make it specific enough that a stranger could read it and understand what you mean. If you cannot write it yet, that is the signal that more exploration is needed first.",
-    "community": "Find your scientific field's most active professional community - a Slack group, LinkedIn network, professional society, or niche conference - and identify 5 people whose career trajectories look like what you want yours to look like in 10 years. Follow their work. Engage with it genuinely.",
+    "edu_default": "Talk to 3 people who already do the jobs you are aiming for.",
+    "goal_startup": "Describe on one page the problem you want to solve, before any solution or funding.",
+    "goal_consulting": "Find 5 consulting firms active in your field and write down, for each, the link with your research.",
+    "goal_policy": "Find 3 science advice or public policy bodies that hire in your field, and note their application dates.",
+    "goal_rd": "Before each R&D application, note what the company is developing and the precise link with your research.",
+    "goal_default": "Describe in one paragraph the work you want to be doing in 5 years.",
+    "community": "Join a professional community in your field and follow 5 people whose path appeals to you.",
     "type": {
-      "deep_scientist": "Be explicit with yourself about what kind of scientific environment you actually thrive in - not what you think you should want, but what your experience tells you. Environment fit is not a luxury - it is a performance requirement.",
-      "data_thinker": "Build a visible portfolio of data work that demonstrates your capabilities outside a purely academic context. GitHub, Kaggle, a personal analytics project - these signal competence in ways that publications alone do not.",
-      "storyteller": "Start writing publicly, if you have not already. A consistent body of accessible scientific writing - a newsletter, a column, a blog - is one of the most direct signals you can send to organizations that hire science communicators.",
-      "strategic_mind": "Develop a point of view on a specific strategic question in your scientific domain: a market that is underserved, a technology that has been overvalued. Consultants and strategy teams hire people with perspectives, not just knowledge.",
-      "bridge_builder": "Your value is most visible when you are actively making connections happen - not just when you say you could. Before your next career conversation, identify two people in different parts of your field who should know each other and introduce them.",
-      "knowledge_architect": "Develop one piece of synthesis work that would be genuinely useful to someone outside academia: a landscape analysis, a systematic review of an emerging area. Put it where people can find it.",
-      "entrepreneur": "Talk to 3 founders with scientific backgrounds - not famous ones, but people who are 2-4 years into building something in your domain. Ask specifically what they wish they had known at the stage you are currently at.",
-      "research_orchestrator": "Actively seek opportunities to coordinate something - a lab meeting series, a collaborative project, a training program - before you are officially given the role to do so. Research leaders who get early opportunities are almost always the ones who started leading informally first."
+      "deep_scientist": "List the working conditions in which you were most effective, and compare them with those in job ads.",
+      "data_thinker": "Publish a data analysis project that people can look at outside your papers.",
+      "storyteller": "Publish a first accessible science text, then keep a regular pace.",
+      "strategic_mind": "Write a one-page analysis of a market or technology in your field, with your own view.",
+      "bridge_builder": "Introduce two people in your network who would benefit from knowing each other.",
+      "knowledge_architect": "Publish a synthesis of your field that is useful to someone outside academia.",
+      "entrepreneur": "Talk to 3 founders with a research background: ask what they wish they had known at your stage.",
+      "research_orchestrator": "Offer to coordinate something concrete: team meetings, a joint project or a training course."
     },
-    "type_default": "Build one concrete piece of work that makes your capabilities visible to the people you want to work with."
+    "type_default": "Produce one concrete piece of work that shows your skills to the people you want to work with."
   }
 }

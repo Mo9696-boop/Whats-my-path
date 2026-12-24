@@ -32,11 +32,19 @@ export interface SubmissionRow {
 
 export type NewSubmission = Omit<SubmissionRow, 'id' | 'created_at' | 'analysis' | 'analysis_source' | 'ai_started_at'>;
 
+/** What a change of answers or of link rewrites; a null analysis removes the AI text written for the previous result. */
+export type SubmissionPatch = Partial<
+  Pick<SubmissionRow, 'public_token' | 'quiz_version' | 'answers' | 'profile_type' | 'career_scores' | 'result_snapshot' | 'lang' | 'analysis' | 'analysis_source' | 'ai_started_at'>
+>;
+
 export interface Db {
   loadContent(quizId: string): Promise<Content | null>;
   getCareer(id: string): Promise<Career | null>;
   insertSubmission(row: NewSubmission): Promise<SubmissionRow>;
   getSubmissionByPublicToken(token: string): Promise<SubmissionRow | null>;
+  /** delete_token is the owner's key: it opens, updates, re-links and deletes the result. Never derivable from public_token. */
+  getSubmissionByOwnerKey(key: string): Promise<SubmissionRow | null>;
+  updateSubmission(id: string, patch: SubmissionPatch): Promise<void>;
   deleteSubmissionByDeleteToken(token: string): Promise<boolean>; // cascades email + ai_usage
   claimAiGeneration(id: string, now: Date): Promise<boolean>; // sets ai_started_at only if analysis is null and (ai_started_at is null or older than 2 min); true if this caller won
   saveAiAnalysis(id: string, analysis: AnalysisSections): Promise<void>; // analysis_source='ai'
@@ -53,7 +61,13 @@ export interface Db {
   eraseEmail(token: string): Promise<boolean>;
   rateLimitHit(bucket: string, keyHash: string, windowSec: number): Promise<number>; // inserts a hit, returns hits in window including this one
   purgeRateLimits(olderThan: Date): Promise<void>;
-  anonymizeFreeText(olderThan: Date): Promise<number>; // sets free_text = null on submissions created before olderThan
+  anonymizeFreeText(olderThan: Date): Promise<number>; // removes the free text, and the AI analysis written from it, from submissions created before olderThan
+  deleteOldSubmissions(olderThan: Date): Promise<number>; // cascades email + ai_usage
+  deleteOldEmails(olderThan: Date): Promise<number>; // by consent date, linked to a result or not
+  /** Rows the three steps above should have cleared: 0 after a successful run. */
+  countOverdue(textBefore: Date, rowsBefore: Date): Promise<number>;
+  /** Adds one to today's anonymous counter. No identifier is stored. */
+  metricHit(name: string): Promise<void>;
   ping(): Promise<void>;
 }
 
@@ -177,6 +191,16 @@ export function supabaseDb(env: Env): Db {
       return r ? toSubmission(r) : null;
     },
 
+    async getSubmissionByOwnerKey(key) {
+      const res = await sb.from('submissions').select(SUBMISSION_COLS).eq('delete_token', key).maybeSingle();
+      const r = maybe(res, 'getSubmissionByOwnerKey');
+      return r ? toSubmission(r) : null;
+    },
+
+    async updateSubmission(id, patch) {
+      maybe(await sb.from('submissions').update(patch).eq('id', id), 'updateSubmission');
+    },
+
     async deleteSubmissionByDeleteToken(token) {
       // email_signups and ai_usage rows go with it via ON DELETE CASCADE
       const res = await sb.from('submissions').delete().eq('delete_token', token).select('id');
@@ -275,11 +299,38 @@ export function supabaseDb(env: Env): Db {
     async anonymizeFreeText(olderThan) {
       const res = await sb
         .from('submissions')
-        .update({ free_text: null })
+        .update({ free_text: null, analysis: null, analysis_source: 'template' })
         .lt('created_at', olderThan.toISOString())
-        .not('free_text', 'is', null)
+        .or('free_text.not.is.null,analysis.not.is.null')
         .select('id');
       return check(res, 'anonymizeFreeText').length;
+    },
+
+    async deleteOldSubmissions(olderThan) {
+      const res = await sb.from('submissions').delete().lt('created_at', olderThan.toISOString()).select('id');
+      return check(res, 'deleteOldSubmissions').length;
+    },
+
+    async deleteOldEmails(olderThan) {
+      const res = await sb.from('email_signups').delete().lt('consent_at', olderThan.toISOString()).select('id');
+      return check(res, 'deleteOldEmails').length;
+    },
+
+    async countOverdue(textBefore, rowsBefore) {
+      const head = { count: 'exact', head: true } as const;
+      const [texts, rows, emails] = await Promise.all([
+        sb.from('submissions').select('id', head).lt('created_at', textBefore.toISOString()).or('free_text.not.is.null,analysis.not.is.null'),
+        sb.from('submissions').select('id', head).lt('created_at', rowsBefore.toISOString()),
+        sb.from('email_signups').select('id', head).lt('consent_at', rowsBefore.toISOString()),
+      ]);
+      return [texts, rows, emails].reduce((n, r) => {
+        maybe(r, 'countOverdue');
+        return n + (r.count ?? 0);
+      }, 0);
+    },
+
+    async metricHit(name) {
+      maybe(await sb.rpc('metric_hit', { metric: name }), 'metricHit');
     },
 
     async ping() {

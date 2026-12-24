@@ -96,12 +96,33 @@ describe('POST /api/results/:token/analysis', () => {
     expect(input.answersLabels.edu).toBe('PhD student');
     expect(Array.isArray(input.answersLabels.goals)).toBe(true);
     expect(input.answersLabels.goals).not.toContain('academia'); // labels, not ids
-    expect(input.answersLabels.location).toBe('France');
+    // the AI has no use for the country, the mood or the mobility: they stay here
+    for (const k of ['location', 'satisfaction', 'mobility']) expect(input.answersLabels).not.toHaveProperty(k);
     // 'cats' resolves from content.categories, not content.options
     expect(input.answersLabels.cats).toEqual(['Hands-on at the bench', 'Designing smarter studies']);
     const serialized = JSON.stringify(input);
     expect(serialized).not.toContain(sub.public_token);
     expect(serialized).not.toContain(sub.delete_token);
+  });
+
+  it('writes in the language the reader is using now, and remembers it', async () => {
+    const ai = fakeProvider();
+    const deps = makeDeps(ai);
+    const { public_token: token } = await createSubmission(deps); // saved in English
+    const body = await jbody(
+      generateAnalysis(
+        new Request(`http://x/api/results/${token}/analysis?lang=fr`, { method: 'POST', headers: { 'CF-Connecting-IP': freshIp() } }),
+        deps,
+        { token },
+      ),
+    );
+    const input = ai.generate.mock.calls[0][0] as AiInput;
+    const content = loadSeedContent();
+    expect(input.lang).toBe('fr');
+    expect(input.profile.name).toBe(content.profileTypes.find((p) => p.id === input.profile.id)!.name.fr);
+    expect(input.topCareers.map((c) => c.title)).toEqual(input.topCareers.map((c) => content.careers.find((x) => x.id === c.id)!.title.fr));
+    expect(body.analysis).toEqual({ ...aiSections, lang: 'fr' });
+    expect((await deps.db.getSubmissionByPublicToken(token))!.analysis).toEqual({ ...aiSections, lang: 'fr' });
   });
 
   it('a second call returns the stored analysis without calling the provider again', async () => {
@@ -187,20 +208,20 @@ describe('POST /api/results/:token/analysis', () => {
     expect((await call(deps, 'nope')).status).toBe(404);
   });
 
-  it('over the ai rate limit (3/hour) → template 200, provider not called', async () => {
+  it('over the ai rate limit (12/hour) → template 200, provider not called', async () => {
     const ai = fakeProvider(async () => {
       throw new Error('fail');
     });
     const deps = makeDeps(ai);
     const ip = '10.9.9.9';
     const subs = [];
-    for (let i = 0; i < 4; i++) subs.push(await createSubmission(deps));
-    for (let i = 0; i < 3; i++) await call(deps, subs[i].public_token, ip);
-    expect(ai.generate).toHaveBeenCalledTimes(3);
-    const res = await call(deps, subs[3].public_token, ip);
+    for (let i = 0; i < 13; i++) subs.push(await createSubmission(deps));
+    for (let i = 0; i < 12; i++) await call(deps, subs[i].public_token, ip);
+    expect(ai.generate).toHaveBeenCalledTimes(12);
+    const res = await call(deps, subs[12].public_token, ip);
     expect(res.status).toBe(200);
     expect((await jbody(res)).analysis_source).toBe('template');
-    expect(ai.generate).toHaveBeenCalledTimes(3);
+    expect(ai.generate).toHaveBeenCalledTimes(12);
   });
 
   it('submission deleted mid-generation → still 200, FK error from logAiUsage swallowed', async () => {

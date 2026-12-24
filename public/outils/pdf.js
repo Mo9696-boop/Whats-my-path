@@ -1,0 +1,188 @@
+// The diagnostic as a PDF, written in the browser: nothing is sent anywhere and no library is needed.
+// Standard PDF fonts (Helvetica) with the WinAnsi encoding, which covers French and English.
+const W = 595, H = 842, M = 48;
+const INK = '#12263A', INK2 = '#4A5B6B', GREEN = '#087A4D', SOFT = '#DDF1E6', LINE = '#CFD9CC';
+
+// Helvetica widths (1/1000 em) for the characters 32 to 126; accented letters use the width of their base letter.
+const WIDTHS = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,
+  1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,
+  333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+const SPECIAL = { '€': 0x80, '…': 0x85, 'Œ': 0x8c, '‘': 0x91, '’': 0x92, '“': 0x93, '”': 0x94, '•': 0x95, '–': 0x96, '—': 0x97, 'œ': 0x9c };
+const WIDE = { '€': 556, '…': 1000, 'Œ': 1000, '‘': 222, '’': 222, '“': 333, '”': 333, '•': 350, '–': 556, '—': 1000, 'œ': 944, '«': 556, '»': 556, '°': 400 };
+
+/** Characters the font cannot show are replaced, never dropped silently. */
+export const clean = (s) => String(s ?? '').replace(/\*\*/g, '').replace(/[\u202f\u2009]/g, '\u00a0').replace(/[^\S\u00a0]+/g, ' ').replace(/→/g, '>').replace(/[✓✔\u{FE0F}\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}⏱⚡]/gu, '').trim();
+const byteOf = (ch) => SPECIAL[ch] ?? (ch.charCodeAt(0) < 0x7f || (ch.charCodeAt(0) >= 0xa0 && ch.charCodeAt(0) <= 0xff) ? ch.charCodeAt(0) : 0x3f);
+const widthOf = (ch) => ch === '\u00a0' ? 278 : WIDE[ch] ?? WIDTHS[ch.normalize('NFD').charCodeAt(0) - 32] ?? 556;
+export const textWidth = (s, size, bold) => ([...s].reduce((n, ch) => n + widthOf(ch), 0) * size * (bold ? 1.07 : 1)) / 1000;
+
+export function wrap(s, size, max, bold) {
+  const lines = [];
+  let cur = '';
+  for (const word of clean(s).split(' ')) {
+    const next = cur ? `${cur} ${word}` : word;
+    if (cur && textWidth(next, size, bold) > max) { lines.push(cur); cur = word; } else cur = next;
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+
+const rgb = (hex) => [1, 3, 5].map((i) => (parseInt(hex.slice(i, i + 2), 16) / 255).toFixed(3)).join(' ');
+const n2 = (x) => String(Math.round(x * 100) / 100);
+const literal = (s) => [...s].map((ch) => { const b = byteOf(ch); return b === 0x28 || b === 0x29 || b === 0x5c ? `\\${String.fromCharCode(b)}` : String.fromCharCode(b); }).join('');
+
+function writer() {
+  const pages = [];
+  let ops = [];
+  const w = {
+    y: M,
+    page() { ops = []; pages.push(ops); w.y = M; },
+    /** Starts a new page when fewer than h points are left. */
+    room(h) { if (w.y + h > H - M - 16) w.page(); },
+    rect(x, y, width, height, fill, stroke) {
+      if (fill) ops.push(`${rgb(fill)} rg ${n2(x)} ${n2(H - y - height)} ${n2(width)} ${n2(height)} re f`);
+      if (stroke) ops.push(`${rgb(stroke)} RG 0.8 w ${n2(x)} ${n2(H - y - height)} ${n2(width)} ${n2(height)} re S`);
+    },
+    line(x1, y1, x2, y2, color) { ops.push(`${rgb(color)} RG 0.8 w ${n2(x1)} ${n2(H - y1)} m ${n2(x2)} ${n2(H - y2)} l S`); },
+    circle(x, y, r, fill, stroke) {
+      const k = r * 0.5523, Y = H - y;
+      ops.push(`${rgb(fill)} rg ${rgb(stroke ?? fill)} RG 1 w ${n2(x + r)} ${n2(Y)} m ${n2(x + r)} ${n2(Y + k)} ${n2(x + k)} ${n2(Y + r)} ${n2(x)} ${n2(Y + r)} c ${n2(x - k)} ${n2(Y + r)} ${n2(x - r)} ${n2(Y + k)} ${n2(x - r)} ${n2(Y)} c ${n2(x - r)} ${n2(Y - k)} ${n2(x - k)} ${n2(Y - r)} ${n2(x)} ${n2(Y - r)} c ${n2(x + k)} ${n2(Y - r)} ${n2(x + r)} ${n2(Y - k)} ${n2(x + r)} ${n2(Y)} c B`);
+    },
+    /** One line of text; y is the baseline. */
+    put(s, x, y, size, color = INK, bold = false) { ops.push(`BT /${bold ? 'B' : 'R'} ${size} Tf ${rgb(color)} rg ${n2(x)} ${n2(H - y)} Td (${literal(clean(s))}) Tj ET`); },
+    /** A wrapped paragraph at the current height. */
+    text(s, { x = M, size = 10.5, color = INK2, bold = false, width = W - M - x, lead = 1.42, after = 0 } = {}) {
+      for (const l of wrap(s, size, width, bold)) { w.room(size * lead); w.y += size * lead; w.put(l, x, w.y, size, color, bold); }
+      w.y += after;
+    },
+  };
+  w.page();
+  return { w, pages };
+}
+
+function assemble(pages, title) {
+  const objs = [];
+  const add = (s) => objs.push(s);
+  const kids = pages.map((_, i) => `${5 + i * 2} 0 R`).join(' ');
+  add('<< /Type /Catalog /Pages 2 0 R >>');
+  add(`<< /Type /Pages /Kids [${kids}] /Count ${pages.length} >>`);
+  for (const f of ['Helvetica', 'Helvetica-Bold']) add(`<< /Type /Font /Subtype /Type1 /BaseFont /${f} /Encoding /WinAnsiEncoding >>`);
+  pages.forEach((ops, i) => {
+    const body = ops.join('\n');
+    add(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents ${6 + i * 2} 0 R >>`);
+    add(`<< /Length ${body.length} >>\nstream\n${body}\nendstream`);
+  });
+  add(`<< /Title (${literal(clean(title))}) >>`);
+  let out = '%PDF-1.4\n';
+  const at = objs.map((o, i) => { const p = out.length; out += `${i + 1} 0 obj\n${o}\nendobj\n`; return p; });
+  const xref = out.length;
+  out += `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n${at.map((p) => `${String(p).padStart(10, '0')} 00000 n \n`).join('')}trailer\n<< /Size ${objs.length + 1} /Root 1 0 R /Info ${objs.length} 0 R >>\nstartxref\n${xref}\n%%EOF`;
+  return Uint8Array.from(out, (ch) => ch.charCodeAt(0));
+}
+
+/**
+ * d = { brand, site, title, kicker, name, tagline, facts, labels, careers, weeks, why, templates, templatesTitle }
+ * careers: [{ n, title, sector, level, have, miss, dx, dy, top }] with x, and dx and dy in points inside a 499 x 210 frame, when the map can be drawn;
+ * weeks: [{ title, goal, blocks: [{ title, items: [{ text, done }] }] }].
+ */
+export function resultPdf(d) {
+  const { w, pages } = writer();
+  const L = d.labels;
+  w.put(d.brand, M, w.y + 8, 11, GREEN, true);
+  w.line(M, w.y + 18, W - M, w.y + 18, LINE);
+  w.y += 34;
+  w.text(d.kicker, { size: 10 });
+  w.text(d.name, { size: 25, color: INK, bold: true, lead: 1.2 });
+  w.text(d.tagline, { size: 12.5, color: INK, after: 4 });
+  const half = (W - 2 * M - 24) / 2, top = w.y;
+  d.facts.forEach((f, i) => {
+    const x = M + i * (half + 24);
+    w.y = top;
+    w.text(f.title, { x, size: 10.5, color: INK, bold: true, width: half, after: 3 });
+    for (const r of f.rows) {
+      const y = w.y;
+      w.text(r.label, { x, size: 9.5, width: half - 86 });
+      w.put(r.count, x + half - textWidth(clean(r.count), 8.5), y + 13.5, 8.5, INK2);
+      w.rect(x, w.y + 5, half, 5, '#E2EADF');
+      w.rect(x, w.y + 5, half * r.share, 5, i ? '#E3BC2F' : GREEN);
+      w.y += 15;
+    }
+    f.end = w.y;
+  });
+  w.y = Math.max(top, ...d.facts.map((f) => f.end)) + 12;
+
+  const placed = d.careers.filter((c) => typeof c.x === 'number');
+  if (placed.length) {
+    const h = 210, x0 = M, y0 = w.y + 38, width = W - 2 * M;
+    w.put(L.map, M, w.y + 14, 14, INK, true);
+    w.rect(x0, y0, width, h, '#F6F8F3', LINE);
+    w.line(x0 + width / 2, y0, x0 + width / 2, y0 + h, LINE);
+    w.line(x0, y0 + h / 2, x0 + width, y0 + h / 2, LINE);
+    for (const c of [...placed].reverse()) {
+      const cx = x0 + c.dx, cy = y0 + c.dy;
+      w.circle(cx, cy, 10, c.top ? GREEN : '#FFFFFF', GREEN);
+      w.put(String(c.n), cx - textWidth(String(c.n), 9, true) / 2, cy + 3.2, 9, c.top ? '#FFFFFF' : GREEN, true);
+    }
+    w.put(L.axisY, x0, y0 - 6, 8.5, INK2);
+    w.put(L.axisX, x0 + width - textWidth(clean(L.axisX), 8.5), y0 + h + 12, 8.5, INK2);
+    w.y = y0 + h + 24;
+  }
+
+  w.room(80);
+  w.text(L.careers, { size: 14, color: INK, bold: true, after: 4 });
+  for (const c of d.careers) {
+    const block = (s, size) => wrap(s, size, W - 2 * M).length * size * 1.42;
+    w.room(c.top ? 24 + block(c.sector, 9.5) + block(`${L.have} ${c.have.join(', ')}`, 9.5) + block(`${L.miss} ${c.miss.join(', ')}`, 9.5) : 18);
+    const y = w.y;
+    if (c.top) {
+      w.text(`${c.n}. ${c.title}`, { size: 11.5, color: INK, bold: true, width: W - 2 * M - 100 });
+      w.put(c.level, W - M - textWidth(clean(c.level), 9, true), y + 15, 9, GREEN, true);
+      w.text(c.sector, { size: 9.5 });
+      if (c.have.length) w.text(`${L.have} ${c.have.join(', ')}`, { size: 9.5 });
+      if (c.miss.length) w.text(`${L.miss} ${c.miss.join(', ')}`, { size: 9.5 });
+      w.y += 7;
+    } else w.text(`${c.n}. ${c.title}`, { size: 10 });
+  }
+
+  if (d.weeks.length) {
+    w.page();
+    w.text(L.plan, { size: 19, color: INK, bold: true, lead: 1.2, after: 2 });
+    w.text(d.why, { after: 10 });
+    for (const wk of d.weeks) {
+      w.room(74);
+      w.y += 6;
+      const lines = wrap(wk.title, 11.5, W - 2 * M - 16, true);
+      w.rect(M, w.y, W - 2 * M, lines.length * 15 + 8, SOFT);
+      for (const l of lines) { w.y += 15; w.put(l, M + 8, w.y, 11.5, INK, true); }
+      w.y += 10;
+      w.text(wk.goal, { size: 9.5, color: GREEN, bold: true });
+      for (const b of wk.blocks) {
+        w.room(34);
+        w.text(b.title, { size: 10, color: INK, bold: true });
+        for (const it of b.items) {
+          const height = wrap(it.text, 10, W - 2 * M - 16).length * 13.6;
+          w.room(height);
+          w.rect(M + 1, w.y + 5, 7.5, 7.5, it.done ? GREEN : '#FFFFFF', it.done ? GREEN : INK2);
+          w.text(it.text, { x: M + 16, size: 10, lead: 1.36 });
+        }
+      }
+      (wk.notes ?? []).forEach((n, i) => w.text(n, { size: 9.5, color: i ? INK2 : INK, bold: !i }));
+    }
+  }
+  if (d.templates?.length) {
+    w.room(90);
+    w.y += 14;
+    w.text(d.templatesTitle, { size: 14, color: INK, bold: true, after: 4 });
+    for (const m of d.templates) {
+      w.room(60);
+      w.text(m.title, { size: 10.5, color: INK, bold: true });
+      for (const line of m.text.split('\n')) if (line.trim()) w.text(line, { size: 10 });
+      w.y += 8;
+    }
+  }
+  pages.forEach((ops, i) => {
+    const foot = `${d.site}   ${i + 1}/${pages.length}`;
+    ops.push(`BT /R 8.5 Tf ${rgb(INK2)} rg ${n2(W - M - textWidth(foot, 8.5))} ${n2(M - 18)} Td (${literal(foot)}) Tj ET`);
+  });
+  return assemble(pages, d.title);
+}

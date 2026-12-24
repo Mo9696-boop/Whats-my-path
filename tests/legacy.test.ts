@@ -40,7 +40,7 @@ describe('legacy harness', () => {
 
   it('exposes the legacy content arrays', () => {
     // The legacy in-browser fallback keeps its original careers minus the academic ones; careers.json now holds
-    // the 200 careers of the 2026-12-20 catalogue, then the retired careers (unpublished, kept so old ids resolve).
+    // the 208 careers of the 2026-12-20 catalogue, then the retired careers (unpublished, kept so old ids resolve).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
   });
@@ -98,10 +98,10 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has the 200 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
+  it('careers.json has the 208 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
     const careers = readJson<{ id: string; published: boolean }[]>('content/seed/careers.json');
-    expect(careers.filter((c) => c.published)).toHaveLength(200);
-    expect(careers.slice(0, 200).every((c) => c.published)).toBe(true);
+    expect(careers.filter((c) => c.published)).toHaveLength(208);
+    expect(careers.slice(0, 208).every((c) => c.published)).toBe(true);
     expect(new Set(careers.map((c) => c.id)).size).toBe(careers.length);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
@@ -121,11 +121,13 @@ describe('extracted content', () => {
     expect(readJson<unknown[]>('content/seed/sectors.json')).toHaveLength(23);
     const quiz = readJson<{ questions: { id: string }[] }>('content/seed/quiz-diagnostic.json');
     expect(quiz.questions.map((q) => q.id)).toEqual([
-      'location', 'edu', 'timeline', 'field', 'satisfaction', 'goals', 'cats', 'values', 'workstyle', 'risk',
+      'location', 'edu', 'timeline', 'field', 'know', 'exp', 'goals', 'cats', 'values', 'workstyle', 'risk',
+      'lead', 'creds', 'spec', 'prep', 'french', 'mobility', 'satisfaction',
     ]);
     const options = readJson<Record<string, unknown[]>>('content/seed/options.json');
     expect(Object.fromEntries(Object.entries(options).map(([k, v]) => [k, v.length]))).toEqual({
-      edu: 5, timeline: 4, field: 9, satisfaction: 5, goals: 7, values: 8, workstyle: 5, risk: 4,
+      edu: 5, timeline: 4, field: 14, know: 37, satisfaction: 5, goals: 7, values: 8, workstyle: 5, risk: 4,
+      exp: 4, lead: 2, creds: 7, spec: 27, prep: 3, french: 2, mobility: 4,
     });
   });
 

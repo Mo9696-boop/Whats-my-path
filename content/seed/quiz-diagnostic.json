@@ -1,6 +1,6 @@
 {
   "id": "diagnostic",
-  "version": 2,
+  "version": 4,
   "title": {
     "en": "What's My Path?",
     "fr": "Quel est mon chemin ?"
@@ -16,8 +16,8 @@
         "fr": "Où vous trouvez-vous actuellement ?"
       },
       "sub": {
-        "en": "Your location shapes which opportunities, ecosystems, and pathways are most accessible to you.",
-        "fr": "Votre localisation détermine les opportunités, les écosystèmes et les parcours qui vous sont les plus accessibles."
+        "en": "If you are in France, your plan points to French resources. Your country does not change the ranking of the careers.",
+        "fr": "Si vous êtes en France, votre plan cite des ressources françaises. Votre pays ne change pas le classement des métiers."
       }
     },
     {
@@ -31,8 +31,8 @@
         "fr": "Où en êtes-vous en ce moment ?"
       },
       "sub": {
-        "en": "This shapes the entire analysis that follows. Be honest - there is no right answer here.",
-        "fr": "Cela conditionne toute l'analyse qui suit. Soyez honnête : il n'y a pas de bonne réponse."
+        "en": "Some posts ask for a completed doctorate, others are meant for a lower level of study.",
+        "fr": "Certains postes demandent un doctorat soutenu, d'autres sont prévus pour un niveau d'études inférieur."
       }
     },
     {
@@ -61,23 +61,39 @@
         "fr": "Quel est votre domaine de recherche ?"
       },
       "sub": {
-        "en": "This makes your results significantly more specific. A life sciences PhD and a physics PhD have genuinely different career landscapes - and your analysis should reflect that.",
-        "fr": "Vos résultats n'en seront que plus précis. Un doctorat en sciences de la vie et un doctorat en physique ouvrent des horizons professionnels réellement différents, et votre analyse doit en tenir compte."
+        "en": "Pick the closest one. Careers that recruit from your field move up, and those reserved for other fields move down.",
+        "fr": "Prenez le plus proche. Les métiers qui recrutent dans votre domaine montent, ceux qui sont réservés à d'autres domaines descendent."
       }
     },
     {
-      "id": "satisfaction",
-      "type": "single",
-      "optionsRef": "satisfaction",
-      "required": true,
+      "id": "know",
+      "type": "multi",
+      "optionsRef": "know",
+      "required": false,
+      "max": 15,
       "step": 5,
       "prompt": {
-        "en": "How do you honestly feel about your current path?",
-        "fr": "Que ressentez-vous vraiment par rapport à votre parcours actuel ?"
+        "en": "What can you already do?",
+        "fr": "Que savez-vous déjà faire ?"
       },
       "sub": {
-        "en": "This is the most revealing question in the whole assessment. Answer what you actually feel - not what you think you should feel.",
-        "fr": "C'est la question la plus révélatrice de toute l'évaluation. Répondez à ce que vous ressentez réellement, pas à ce que vous pensez devoir ressentir."
+        "en": "Tick what you could show in an interview, 15 at most. For each career you will see what you already have and what is missing. You can also skip this question.",
+        "fr": "Cochez ce que vous pourriez montrer en entretien, 15 au maximum. Pour chaque métier, vous verrez ce que vous avez déjà et ce qui vous manque. Vous pouvez aussi passer cette question."
+      }
+    },
+    {
+      "id": "exp",
+      "type": "single",
+      "optionsRef": "exp",
+      "required": false,
+      "step": 6,
+      "prompt": {
+        "en": "How much experience do you have outside academic research?",
+        "fr": "Quelle est votre expérience hors de la recherche académique ?"
+      },
+      "sub": {
+        "en": "Many job ads ask for a first experience in a company. Your answer tells what is within reach today and what needs a step in between.",
+        "fr": "Beaucoup d'annonces demandent une première expérience en entreprise. Votre réponse dit ce qui est accessible aujourd'hui et ce qui demande une étape."
       }
     },
     {
@@ -86,7 +102,7 @@
       "optionsRef": "goals",
       "required": true,
       "max": 3,
-      "step": 6,
+      "step": 7,
       "prompt": {
         "en": "What directions genuinely interest you?",
         "fr": "Quelles directions vous intéressent vraiment ?"
@@ -102,7 +118,7 @@
       "optionsRef": "cats",
       "required": true,
       "max": 3,
-      "step": 7,
+      "step": 8,
       "prompt": {
         "en": "What genuinely energizes you?",
         "fr": "Qu'est-ce qui vous donne vraiment de l'énergie ?"
@@ -118,7 +134,7 @@
       "optionsRef": "values",
       "required": true,
       "max": 3,
-      "step": 8,
+      "step": 9,
       "prompt": {
         "en": "What matters most to you at work?",
         "fr": "Qu'est-ce qui compte le plus pour vous au travail ?"
@@ -133,7 +149,7 @@
       "type": "single",
       "optionsRef": "workstyle",
       "required": true,
-      "step": 9,
+      "step": 10,
       "title": {
         "en": "Finally - how do you work and relate to risk?",
         "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"
@@ -143,8 +159,8 @@
         "fr": "Comment travaillez-vous le mieux ?"
       },
       "sub": {
-        "en": "Two quick things. These shape both your profile type and the honest assessment in your results.",
-        "fr": "Deux questions rapides. Elles déterminent à la fois votre type de profil et l'évaluation honnête de vos résultats."
+        "en": "Two quick things. They count for the ranking of the careers.",
+        "fr": "Deux questions rapides. Elles comptent pour le classement des métiers."
       }
     },
     {
@@ -152,7 +168,7 @@
       "type": "single",
       "optionsRef": "risk",
       "required": true,
-      "step": 9,
+      "step": 10,
       "title": {
         "en": "Finally - how do you work and relate to risk?",
         "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"
@@ -162,8 +178,115 @@
         "fr": "Quel est votre rapport à l'incertitude et au risque ?"
       },
       "sub": {
-        "en": "Two quick things. These shape both your profile type and the honest assessment in your results.",
-        "fr": "Deux questions rapides. Elles déterminent à la fois votre type de profil et l'évaluation honnête de vos résultats."
+        "en": "Two quick things. They count for the ranking of the careers.",
+        "fr": "Deux questions rapides. Elles comptent pour le classement des métiers."
+      }
+    },
+    {
+      "id": "lead",
+      "type": "single",
+      "optionsRef": "lead",
+      "required": false,
+      "step": 11,
+      "prompt": {
+        "en": "Have you managed a team, apart from students?",
+        "fr": "Avez-vous dirigé une équipe, hors étudiants ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "creds",
+      "type": "multi",
+      "optionsRef": "creds",
+      "required": false,
+      "max": 7,
+      "step": 11,
+      "prompt": {
+        "en": "Do you hold one of these degrees or titles?",
+        "fr": "Avez-vous un de ces diplômes ou titres ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "spec",
+      "type": "multi",
+      "optionsRef": "spec",
+      "required": false,
+      "max": 27,
+      "step": 11,
+      "prompt": {
+        "en": "Were you trained in one of these specialities?",
+        "fr": "Avez-vous été formé dans une de ces spécialités ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "prep",
+      "type": "single",
+      "optionsRef": "prep",
+      "required": false,
+      "step": 11,
+      "prompt": {
+        "en": "How much time can you give to training?",
+        "fr": "Combien de temps pouvez-vous consacrer à vous former ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "french",
+      "type": "single",
+      "optionsRef": "french",
+      "required": false,
+      "step": 11,
+      "prompt": {
+        "en": "Can you work in French?",
+        "fr": "Pouvez-vous travailler en français ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "mobility",
+      "type": "single",
+      "optionsRef": "mobility",
+      "required": false,
+      "step": 11,
+      "prompt": {
+        "en": "Where can you work?",
+        "fr": "Où pouvez-vous travailler ?"
+      },
+      "sub": {
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "satisfaction",
+      "type": "single",
+      "optionsRef": "satisfaction",
+      "required": false,
+      "step": 12,
+      "prompt": {
+        "en": "How do you honestly feel about your current path?",
+        "fr": "Que ressentez-vous vraiment par rapport à votre parcours actuel ?"
+      },
+      "sub": {
+        "en": "Answer what you actually feel. This sets the tone of your analysis, not the ranking of the careers.",
+        "fr": "Répondez à ce que vous ressentez réellement. Cela règle le ton de votre analyse, pas le classement des métiers."
       }
     }
   ]

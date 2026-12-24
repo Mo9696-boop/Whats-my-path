@@ -1,0 +1,272 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "innovation-contracts-legal-counsel",
+  "slug": "juriste-contrats-innovation",
+  "updated": "2026-12-23",
+  "titles": [
+    "Juriste contrats",
+    "Juriste contrats industriels",
+    "Juriste d'affaires",
+    "Juriste contrats IT",
+    "Contract manager juridique"
+  ],
+  "search": "juriste contrats R&D partenariats",
+  "research": false,
+  "related": [
+    "technology-transfer-officer",
+    "innovation-funding-consultant",
+    "patent-advisory-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Offre Juriste Senior Contrats Industriels, Kalea Conseil via Hellowork (publiée le 16 décembre 2026)",
+      "year": 2026,
+      "url": "https://www.hellowork.com/fr-fr/emplois/83359751.html"
+    },
+    {
+      "name": "Onisep, fiche métier Juriste d'entreprise",
+      "year": 2026,
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/juriste-d-entreprise"
+    },
+    {
+      "name": "Conseil national des barreaux, Toutes les conditions d'accès à la profession d'avocat",
+      "year": 2026,
+      "url": "https://cnb.avocat.fr/fr/toutes-les-conditions-dacces-la-profession"
+    },
+    {
+      "name": "Conseil national des barreaux, Vademecum de l'exercice du droit, édition d'octobre 2026 (titre d'avocat, juriste d'entreprise)",
+      "year": 2026,
+      "url": "https://cnb.avocat.fr/medias/file/vademecum---l-exercice-du-droit---2026-6ad648b13fc736.93807795.pdf"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Juriste Senior Contrats Industriels, Kalea Conseil via Hellowork (publiée le 16 décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83359751.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste Contrats Industriels, cabinet Fed Legal via Hellowork (publiée le 5 décembre 2026)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85135334.html",
+      "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste Propriété Intellectuelle, Safran (publiée le 11 juillet 2026, offre clôturée)",
+      "url": "https://www.welcometothejungle.com/fr/companies/safran/jobs/juriste-propriete-intellectuelle-f-h_chateaufort",
+      "consulted": "2026-12-23"
+    }
+  ],
+  "fr": {
+    "summary": "Le juriste contrats et innovation écrit et négocie les accords qui encadrent la recherche et le développement d'une entreprise : collaboration, consortium, co-développement, licence, confidentialité, prestations. Il travaille en direction juridique, au contact des ingénieurs et des commerciaux. Aucune des offres consultées ne demande de doctorat, et un diplôme de droit est indispensable.",
+    "week": [
+      "Rédiger un accord de confidentialité ou un contrat de collaboration de recherche.",
+      "Négocier un accord de consortium : rôles, gouvernance, partage des risques, propriété des résultats, sortie.",
+      "Revoir une licence ou une cession de droits dans un contrat de développement.",
+      "Expliquer à un chef de projet ce qu'une clause l'oblige à faire.",
+      "Suivre un différend avec un partenaire, avec les opérationnels et un cabinet d'avocats.",
+      "Mettre à jour les modèles de contrats et former les équipes."
+    ],
+    "skills": [
+      {
+        "text": "Lecture précise de textes juridiques et recherche juridique",
+        "phd": true
+      },
+      {
+        "text": "Compréhension d'un projet de recherche et de ses résultats",
+        "phd": true
+      },
+      {
+        "text": "Rédaction claire et argumentée",
+        "phd": true
+      },
+      {
+        "text": "Droit des contrats et droit commercial",
+        "phd": false
+      },
+      {
+        "text": "Négociation contractuelle, en français et en anglais",
+        "phd": false
+      },
+      {
+        "text": "Clauses de propriété intellectuelle : licences, cessions, résultats communs",
+        "phd": false
+      },
+      {
+        "text": "Gestion des précontentieux",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Il faut un diplôme de droit : l'Onisep indique un master en droit, et toutes les offres consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. Les offres citent un master deux en droit des contrats, des affaires, international ou de la propriété intellectuelle.",
+      "L'expérience pèse lourd : l'offre de Kalea Conseil demande au moins huit ans, celle de Fed Legal au moins sept, sur des contrats industriels et commerciaux. Le poste de Safran, tourné vers la recherche, parle idéalement d'une première expérience en entreprise ou en cabinet.",
+      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un master en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni.",
+      "Docteur en droit et tenté par le barreau : si la thèse a été soutenue dans une université française au plus tard le trente et un décembre deux mille vingt-quatre, vous entrez à l'école d'avocats sans passer l'examen d'entrée. Pour une thèse soutenue ensuite, la dispense suppose en plus une compétence en droit français, prouvée par deux années d'enseignement du droit dans le supérieur public (au moins soixante heures par an), deux années comme juriste assistant ou assistant de justice, ou deux années d'activité de juriste (au moins sept cents heures par an). Dans les deux cas, il reste à suivre la formation et à obtenir le CAPA."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Famille Apec « les métiers juridiques », où figure le métier de juriste : médiane de 52 k€ brut annuel (fixe et variable) chez les cadres ; 80 % gagnent entre 40 et 80 k€ (édition 2026).",
+          "source": 0
+        },
+        {
+          "text": "Offre Kalea Conseil de juriste senior en contrats industriels : de 60 à 75 k€ brut par an, plus une part variable, pour au moins huit ans d'expérience.",
+          "source": 1
+        }
+      ],
+      "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur l'ensemble des métiers juridiques, avocats et notaires compris ; ce ne sont pas des salaires d'embauche. L'offre citée vise un profil confirmé, pas un début de carrière."
+    },
+    "employers": [
+      "Groupes industriels, comme Safran pour les contrats de son centre de recherche et technologie.",
+      "Acteurs industriels de la transition énergétique, par exemple le client d'une offre de Kalea Conseil.",
+      "Groupes industriels et technologiques à activité internationale, comme le client d'une offre de Fed Legal."
+    ],
+    "edge": [
+      "Avoir vécu un projet collaboratif pendant la thèse : consortium, convention de financement, résultats à partager.",
+      "L'offre de Safran cite les financements de consortium nationaux et européens : un terrain que vous pouvez déjà connaître.",
+      "Un anglais de négociation, demandé par les groupes internationaux."
+    ],
+    "pitfalls": [
+      "Écrire un contrat parfait en droit mais inapplicable par l'équipe projet.",
+      "Oublier à qui appartiennent les résultats communs et ce que chacun peut en faire.",
+      "Viser d'emblée un poste de juriste senior sans avoir pratiqué le contrat en entreprise."
+    ],
+    "notForYou": [
+      "Négocier, céder sur un point et tenir sur un autre vous met mal à l'aise.",
+      "Des délais courts imposés par les équipes commerciales vous sont insupportables."
+    ],
+    "thisWeek": "Cette semaine, reprenez un accord de confidentialité ou de consortium que vous avez signé ou croisé, annotez les clauses de propriété et de sortie, puis demandez à un juriste contrats d'entreprise ce qu'il aurait négocié autrement.",
+    "jobAd": {
+      "title": "Juriste contrats et innovation",
+      "employer": "Direction juridique d'un groupe industriel ou technologique",
+      "context": "Vous accompagnez les équipes de recherche, d'ingénierie et commerciales sur les contrats qui portent l'innovation.",
+      "missions": [
+        "Rédiger et négocier les contrats de partenariat, de co-développement, de recherche et de prestations.",
+        "Établir les accords de confidentialité et de consortium.",
+        "Encadrer les licences et les cessions de droits.",
+        "Conseiller les équipes opérationnelles sur les risques et les clauses à adapter.",
+        "Gérer les précontentieux avec les conseils externes.",
+        "Contribuer aux formations internes et aux outils juridiques."
+      ],
+      "profile": [
+        "Master deux en droit des contrats, des affaires, international ou de la propriété intellectuelle.",
+        "Expérience en entreprise ou en cabinet, longue sur les postes seniors.",
+        "Solide maîtrise de la rédaction et de la négociation contractuelles.",
+        "Anglais professionnel à l'écrit et à l'oral.",
+        "Autonomie et sens pratique."
+      ],
+      "conditions": [
+        "Contrat à durée indéterminée, statut cadre.",
+        "De 60 à 75 k€ par an (offre Juriste Senior Contrats Industriels, Kalea Conseil via Hellowork, consultée en décembre 2026)."
+      ]
+    }
+  },
+  "en": {
+    "summary": "An innovation and contracts legal counsel writes and negotiates the agreements framing a company's research and development: collaboration, consortium, co-development, licence, confidentiality, services. You work in a legal department, alongside engineers and sales teams. None of the ads consulted asks for a doctorate, and a law degree is essential.",
+    "week": [
+      "Draft a confidentiality agreement or a research collaboration contract.",
+      "Negotiate a consortium agreement: roles, governance, risk sharing, ownership of results, exit.",
+      "Review a licence or assignment of rights within a development contract.",
+      "Explain to a project manager what a clause requires of them.",
+      "Follow a dispute with a partner, with operational teams and a law firm.",
+      "Update contract templates and train teams."
+    ],
+    "skills": [
+      {
+        "text": "Precise reading of legal texts and legal research",
+        "phd": true
+      },
+      {
+        "text": "Understanding a research project and its results",
+        "phd": true
+      },
+      {
+        "text": "Clear, reasoned drafting",
+        "phd": true
+      },
+      {
+        "text": "Contract and commercial law",
+        "phd": false
+      },
+      {
+        "text": "Contract negotiation in French and English",
+        "phd": false
+      },
+      {
+        "text": "Intellectual property clauses: licences, assignments, joint results",
+        "phd": false
+      },
+      {
+        "text": "Handling pre-litigation",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "A law degree is required: Onisep states a master's in law, and every ad consulted asks for legal training. A doctorate in another discipline is not enough. The ads cite a second-year master's in contract, business, international or intellectual property law.",
+      "Experience weighs heavily: the Kalea Conseil ad asks for at least eight years and the Fed Legal ad for at least seven, on industrial and commercial contracts. The research-oriented Safran post speaks ideally of a first experience in a company or a law firm.",
+      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a master's in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished.",
+      "If you hold a law doctorate and are drawn to the bar: with a thesis defended at a French university no later than the thirty-first of December two thousand and twenty-four, you enter bar school without sitting the entrance exam. For a later thesis, the exemption also requires proof of competence in French law: two years of law teaching in public higher education (at least sixty hours a year), two years as a judicial assistant (juriste assistant or assistant de justice), or two years of legal work (at least seven hundred hours a year). In both cases you still have to complete the training and pass the CAPA."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Apec family \"legal jobs\", which lists the job of juriste (in-house or legal counsel): median €52k gross per year (fixed and variable) among managers; 80% earn between €40k and €80k (2026 edition).",
+          "source": 0
+        },
+        {
+          "text": "Kalea Conseil ad for a senior industrial contracts counsel: €60k to €75k gross a year, plus variable pay, for at least eight years' experience.",
+          "source": 1
+        }
+      ],
+      "note": "These figures cover managers already in post, all ages together, and all legal jobs, lawyers and notaries included; they are not starting salaries. The ad quoted targets an experienced profile, not an entry post."
+    },
+    "employers": [
+      "Industrial groups, such as Safran for the contracts of its research and technology centre.",
+      "Industrial players in the energy transition, for example the client of a Kalea Conseil ad.",
+      "Industrial and technology groups operating internationally, such as the client of a Fed Legal ad."
+    ],
+    "edge": [
+      "Having lived through a collaborative project during your doctorate: consortium, funding agreement, results to share.",
+      "The Safran ad cites national and European consortium funding: ground you may already know.",
+      "Negotiation-level English, asked for by international groups."
+    ],
+    "pitfalls": [
+      "Writing a contract that is perfect in law but unworkable for the project team.",
+      "Forgetting who owns joint results and what each party may do with them.",
+      "Aiming straight at a senior post without having handled contracts in a company."
+    ],
+    "notForYou": [
+      "Negotiating, giving way on one point and holding on another makes you uneasy.",
+      "Short deadlines set by sales teams are unbearable to you."
+    ],
+    "thisWeek": "This week, take a confidentiality or consortium agreement you have signed or come across, annotate the ownership and exit clauses, then ask a company contracts counsel what they would have negotiated differently.",
+    "jobAd": {
+      "title": "Innovation and contracts legal counsel",
+      "employer": "Legal department of an industrial or technology group",
+      "context": "You support research, engineering and sales teams on the contracts that carry innovation.",
+      "missions": [
+        "Draft and negotiate partnership, co-development, research and service contracts.",
+        "Prepare confidentiality and consortium agreements.",
+        "Frame licences and assignments of rights.",
+        "Advise operational teams on risks and clauses to adapt.",
+        "Handle pre-litigation with outside counsel.",
+        "Contribute to internal training and legal tools."
+      ],
+      "profile": [
+        "Second-year master's in contract, business, international or intellectual property law.",
+        "Company or law firm experience, long for senior posts.",
+        "Strong contract drafting and negotiation.",
+        "Professional English, written and spoken.",
+        "Autonomy and practical sense."
+      ],
+      "conditions": [
+        "Permanent contract, manager status.",
+        "€60k to €75k a year (Juriste Senior Contrats Industriels ad, Kalea Conseil via Hellowork, consulted December 2026)."
+      ]
+    }
+  }
+}

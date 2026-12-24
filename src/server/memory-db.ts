@@ -34,6 +34,7 @@ const ARRAY_DIMS = ['goals', 'cats'] as const;
 /** memoryDb plus test-only inspection of state the Db interface doesn't expose. */
 export interface MemoryDb extends Db {
   inspectAiUsageCount(submissionId: string): number;
+  inspectMetrics(): Record<string, number>;
   inspectEmails(): { email: string; submission_id: string | null; unsubscribed: boolean; unsubscribe_token: string }[];
 }
 
@@ -42,6 +43,7 @@ export function memoryDb(seed: Content): MemoryDb {
   const submissions = new Map<string, SubmissionRow>();
   const emails: EmailRow[] = [];
   const aiUsage: { submission_id: string }[] = [];
+  const metrics: Record<string, number> = {};
   let rateLimits: { bucket: string; key_hash: string; at: number }[] = [];
 
   // mirrors the submission_id foreign keys on ai_usage and email_signups
@@ -94,6 +96,18 @@ export function memoryDb(seed: Content): MemoryDb {
     async getSubmissionByPublicToken(token) {
       const s = byPublic(token);
       return s ? clone(s) : null;
+    },
+
+    async getSubmissionByOwnerKey(key) {
+      const s = [...submissions.values()].find((x) => x.delete_token === key);
+      return s ? clone(s) : null;
+    },
+
+    async updateSubmission(id, patch) {
+      const s = submissions.get(id);
+      if (!s) return;
+      if (patch.public_token && byPublic(patch.public_token)) throw new DbError('db.updateSubmission: duplicate token', UNIQUE_VIOLATION);
+      Object.assign(s, clone(patch));
     },
 
     async deleteSubmissionByDeleteToken(token) {
@@ -189,15 +203,47 @@ export function memoryDb(seed: Content): MemoryDb {
     async anonymizeFreeText(olderThan) {
       let n = 0;
       for (const s of submissions.values()) {
-        if (s.free_text !== null && Date.parse(s.created_at) < olderThan.getTime()) {
+        if ((s.free_text !== null || s.analysis !== null) && Date.parse(s.created_at) < olderThan.getTime()) {
           s.free_text = null;
+          s.analysis = null;
+          s.analysis_source = 'template';
           n++;
         }
       }
       return n;
     },
 
+    async deleteOldSubmissions(olderThan) {
+      const old = [...submissions.values()].filter((s) => Date.parse(s.created_at) < olderThan.getTime());
+      for (const s of old) await this.deleteSubmissionByDeleteToken(s.delete_token);
+      return old.length;
+    },
+
+    async deleteOldEmails(olderThan) {
+      const before = emails.length;
+      for (let i = emails.length - 1; i >= 0; i--) if (Date.parse(emails[i].consent_at) < olderThan.getTime()) emails.splice(i, 1);
+      return before - emails.length;
+    },
+
+    async countOverdue(textBefore, rowsBefore) {
+      const all = [...submissions.values()];
+      const older = (at: string, d: Date) => Date.parse(at) < d.getTime();
+      return (
+        all.filter((s) => (s.free_text !== null || s.analysis !== null) && older(s.created_at, textBefore)).length +
+        all.filter((s) => older(s.created_at, rowsBefore)).length +
+        emails.filter((e) => older(e.consent_at, rowsBefore)).length
+      );
+    },
+
+    async metricHit(name) {
+      metrics[name] = (metrics[name] ?? 0) + 1;
+    },
+
     async ping() {},
+
+    inspectMetrics() {
+      return { ...metrics };
+    },
 
     inspectEmails() {
       return emails.map((e) => ({ email: e.email, submission_id: e.submission_id, unsubscribed: e.unsubscribed_at !== null, unsubscribe_token: e.unsubscribe_token }));
