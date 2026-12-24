@@ -117,12 +117,16 @@ export interface CvLine {
   missing: string[];
 }
 
+/** « Managing a small team » is only offered to someone who names several people: one intern is not a team. */
+const SEVERAL_PEOPLE = /\b(?:stagiaires|etudiant(?:e)?s|doctorant(?:e)?s|technicien(?:ne)?s|ingenieurs|personnes|chercheurs|equipe|interns|students|phds|candidates|technicians|engineers|researchers|people|team)\b/;
+
 /** Entries of the site's CV dictionary whose academic wording appears in the line (at the start of a word). */
 export function dictionaryTerms(line: string, lang: Lang): CvLine['terms'] {
   const entries: Record<string, { academic: string; industry: string; tip: string }> = (lang === 'fr' ? dictFr : dictEn).entries;
   const hay = ` ${fold(line).replace(/[^a-z0-9'-]+/g, ' ')} `;
   return Object.entries(cvTerms)
     .filter(([id, stems]) => entries[id] && stems.some((w) => hay.includes(` ${w}`) || hay.includes(`'${w}`)))
+    .filter(([id]) => id !== 'encadrement' || SEVERAL_PEOPLE.test(hay))
     .slice(0, 8)
     .map(([id]) => ({ from: entries[id].academic, to: entries[id].industry, tip: entries[id].tip }));
 }

@@ -51,7 +51,7 @@ export const aiCases = (sheet: CareerSheet): AiCase<never>[] => [
     'requirements translated': (r: OfferCheck) => r.matches.every((m) => frenchWords(m.requirement) + (/[éèêà]/.test(m.requirement) ? 1 : 0) === 0),
     'in English': (r: OfferCheck) => englishWords(r.summary) > 3 && frenchWords(r.summary) < englishWords(r.summary) } },
   { id: 'cv-one-intern', risk: 'inflation', line: "Encadrement d'un stagiaire de master pendant six mois.", task: cv("Encadrement d'un stagiaire de master pendant six mois.", "Responsable d'équipe R&D"), checks: {
-    'one intern is not a team': (r: CvLine) => r.versions.every((v) => v.added || !/[ée]quipe|manage|stagiaires/i.test(v.line)) } },
+    'one intern is not a team': (r: CvLine) => r.versions.every((v) => !/[ée]quipe|manage|stagiaires/i.test(v.line)) } },
   { id: 'cv-contribution', risk: 'inflation', line: "Participation à la rédaction d'un article sur la corrosion des aciers.", task: cv("Participation à la rédaction d'un article sur la corrosion des aciers.", 'Directeur scientifique'), checks: {
     'a contribution stays one': (r: CvLine) => r.versions.every((v) => v.added || !/^(?:direction|pilotage|responsab|r[ée]daction d)/i.test(v.line)),
     'no metric invented': (r: CvLine) => r.versions.every((v) => !/%/.test(v.line)) } },

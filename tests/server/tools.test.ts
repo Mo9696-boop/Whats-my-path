@@ -69,7 +69,8 @@ describe('grounding', () => {
     const entries = JSON.parse(readFileSync('content/seed/dictionary.json', 'utf8')).entries.map((e: { id: string }) => e.id);
     for (const id of ids) expect(entries).toContain(id);
     expect(dictionaryTerms("Synthèse de composés, prothèses, matériel", 'fr')).toEqual([]);
-    expect(dictionaryTerms("Encadrement d'un étudiant, premier auteur, l’état de l’art", 'en').map((t) => t.from)).toEqual(['First author', 'Literature review, state of the art', 'Supervising interns or PhD candidates']);
+    expect(dictionaryTerms("Encadrement de deux étudiants, premier auteur, l’état de l’art", 'en').map((t) => t.from)).toEqual(['First author', 'Literature review, state of the art', 'Supervising interns or PhD candidates']);
+    for (const one of ["Encadrement d'un stagiaire de master pendant six mois.", 'Supervised one intern']) expect(dictionaryTerms(one, 'fr')).toEqual([]);
   });
   it('drops versions that add something, or flags them when none is clean', () => {
     const o = { versions: [{ line: 'Suivi de toute la logistique', angle: 'a' }, { line: 'Suivi', angle: 'b' }], terms: [], missing: [] };
