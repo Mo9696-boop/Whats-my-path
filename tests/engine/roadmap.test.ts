@@ -203,6 +203,14 @@ describe('roadmap copy', () => {
   });
 });
 
+describe('the plan of a master\'s student or graduate', () => {
+  it.each(['ms', 'mg'] as const)('%s: never speaks to a doctor, in any rhythm, in or out of France', (edu) => {
+    for (const set of sets) for (const timeline of TIMELINES) for (const location of ['FR', 'DE'])
+      for (const [lang, phd] of [['fr', /directeur de thèse|école doctorale|docteurs|votre thèse|après le doctorat|ABG/i], ['en', /your supervisor|doctoral school|\bPhDs\b|your thesis|after the PhD|\bABG\b/i]] as const)
+        for (const s of strings(build(set, { edu, timeline, location }, lang))) expect(s, s).not.toMatch(phd);
+  });
+});
+
 describe('roadmapToText', () => {
   it('joins titles, paragraphs and items, drops ** and collapses whitespace', () => {
     const r: Roadmap = {

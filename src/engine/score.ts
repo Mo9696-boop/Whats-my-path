@@ -143,13 +143,16 @@ export function rankCareers(a: Answers, careers: Career[]): RankedCareer[] {
   return reachableFirst(diversifyTop(sorted, (id) => sectorOf.get(id) ?? '')).map(({ id, score, matchedCategories, parts, readiness }) => ({ id, score, matchedCategories, parts, readiness }));
 }
 
+/** The person would first need a whole doctorate: not a career to put forward to a master's graduate. */
+const needsDoctorate = (r: Readiness) => r.status === 'longer' && r.requirements.some((x) => x.kind === 'degree' && x.degree === 'phd' && !x.ok);
+
 /** The first career is one the person can get to, and at most one of the first three is a longer-term one. */
 function reachableFirst(list: Scored[]): Scored[] {
   const out = [...list];
   let longer = 0;
   for (let i = 0; i < Math.min(FIRST, out.length); i++) {
     if (out[i].readiness.status !== 'longer') continue;
-    if (i > 0 && longer < MAX_LONGER_FIRST) {
+    if (i > 0 && longer < MAX_LONGER_FIRST && !needsDoctorate(out[i].readiness)) {
       longer++;
       continue;
     }

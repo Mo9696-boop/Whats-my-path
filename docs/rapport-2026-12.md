@@ -94,3 +94,14 @@ Fait le 24 décembre 2026. À refaire dans cet ordre pour une prochaine version,
 4. Écrire de nouveaux profils de contrôle, jamais vus, avant tout nouveau réglage.
 5. Remplacer les annonces expirées.
 6. Demander l'accès à l'API France Travail, si une structure peut la porter.
+
+## Correction du 24 décembre : le site parlait surtout aux docteurs
+
+Constat : 161 métiers sur 208 ont au moins une annonce ouverte à un master, mais les fiches, le plan et les questions d'entretien s'adressaient à des docteurs.
+
+- Chaque fiche dit le diplôme et l'expérience demandés, d'après `career-access.json`. Sept métiers demandent plus d'expérience à un master qu'à un docteur (`masterYears`), neuf ont des annonces qui exigent un doctorat (`phdSome`).
+- La liste des métiers a un filtre « Mon niveau » : 192 métiers avec un master, dont 44 sans expérience.
+- Moteur : un étudiant en master n'est plus dit sans diplôme pour un métier ouvert dès la licence ; un métier qui exige un doctorat n'est plus dans les trois premiers d'un master.
+- Plan : contacts, sites d'offres et services adaptés au master.
+
+Limites : 80 fiches n'ont pas de paragraphe rédigé sur l'entrée par le master (le diplôme et l'expérience y sont). 5 des 30 cas d'évaluation seulement sont des masters.

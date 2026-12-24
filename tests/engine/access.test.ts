@@ -55,6 +55,19 @@ describe('readiness', () => {
     const skipped = careers.map((c) => readinessOf({ ...base, know: undefined }, c));
     for (const r of skipped) expect(r.status).not.toBe('ready');
   });
+  it('does not ask a master\'s student for a degree when a bachelor\'s is enough', () => {
+    const missing = (id: string) => readinessOf({ ...base, edu: 'ms' }, careers.find((c) => c.id === id)!).requirements.filter((r) => r.kind === 'degree' && !r.ok);
+    for (const [id, x] of Object.entries(seed)) if (x.degree === 'bachelor') expect(missing(id), id).toEqual([]);
+  });
+  it('asks a master for the years that a doctorate replaces', () => {
+    const c = careers.find((x) => x.id === 'study-director-glp')!;
+    const years = (edu: 'mg' | 'pg') => readinessOf({ ...base, edu, exp: 'none' }, c).requirements.filter((r) => r.kind === 'exp');
+    expect(years('pg')).toEqual([]);
+    expect(years('mg')).toMatchObject([{ ok: false, years: 3 }]);
+  });
+  it('never calls ready, for a master\'s graduate, a career whose ads all ask for a doctorate', () => {
+    for (const c of careers) if (accessOf(c).degree === 'phd') expect(readinessOf({ ...base, edu: 'mg', exp: 'none' }, c).status, c.id).toBe('longer');
+  });
   it('does not depend on what the person likes', () => {
     for (const c of careers) expect(readinessOf({ ...base, goals: ['policy'], cats: ['writing'], values: ['teaching'], risk: 'bigswings', workstyle: 'leading' }, c)).toEqual(readinessOf(base, c));
   });
@@ -65,6 +78,11 @@ describe('readiness', () => {
 });
 
 describe('the first three careers', () => {
+  it('never put a career that requires a doctorate in front of a master\'s graduate', () => {
+    for (const field of content.options.field.map((o) => o.id))
+      for (const cats of [['bench'], ['data'], ['writing']])
+        for (const c of run({ field, edu: 'mg', timeline: 'done', cats }).slice(0, 3)) expect(accessOf(c).degree, `${field} ${cats} ${c.id}`).not.toBe('phd');
+  });
   it('start with one that is not a longer-term one, and hold at most one of those', () => {
     for (const field of ['life_sci', 'physics', 'math', 'law', 'psy'])
       for (const edu of ['mg', 'pg', 'pd'] as const) {

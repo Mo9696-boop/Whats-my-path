@@ -49,9 +49,9 @@
   ],
   "target_roles_default": "researcher transitioning to industry",
   "rhythm_why": {
-    "gt18": "Your thesis or contract ends in more than 18 months. So I suggest the Exploration rhythm: about 2 hours a week, in a single session, without taking anything away from your research. The goal of these 90 days is not to land an offer. It is to know which careers really draw you, and to have talked with people who do them.",
-    "m6_18": "Your thesis or contract ends in 6 to 18 months. So I suggest the Preparation rhythm: about 4 hours a week, in two sessions. That is enough to reach the end of your contract with a clear target, a ready CV and contacts already made, without sacrificing the end of your research.",
-    "lt6": "Your thesis or contract ends in less than 6 months. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms, and it stays manageable alongside the end of a thesis or contract.",
+    "gt18": "{end_of} in more than 18 months. So I suggest the Exploration rhythm: about 2 hours a week, in a single session, without taking anything away from your research. The goal of these 90 days is not to land an offer. It is to know which careers really draw you, and to have talked with people who do them.",
+    "m6_18": "{end_of} in 6 to 18 months. So I suggest the Preparation rhythm: about 4 hours a week, in two sessions. That is enough to reach the end of your contract with a clear target, a ready CV and contacts already made, without sacrificing the end of your research.",
+    "lt6": "{end_of} in less than 6 months. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms, and it stays manageable alongside the end of your studies or contract.",
     "done": "You are available now. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms. If you have more time, add conversations first, not applications."
   },
   "linkedin_items": [
@@ -137,9 +137,24 @@
   "resources": [
     {
       "when": {
-        "fr": true
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
       },
       "text": "**ABG (Association Bernard Gregory):** job offers aimed at PhDs and resources on career transitions. Also look into the Doctoriales, career seminars run by many doctoral schools."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ms",
+          "mg"
+        ]
+      },
+      "text": "**Your university's careers office:** placement and first-job offers, CV reviews, alumni contacts."
     },
     {
       "when": {
@@ -214,11 +229,16 @@
       "when": {
         "fr": false
       },
-      "text": "**Your university's career service:** workshops, CV reviews and often a network of PhD alumni willing to talk."
+      "text": "**Your university's career service:** workshops, CV reviews and often a network of alumni willing to talk."
     },
     {
       "when": {
-        "fr": false
+        "fr": false,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
       },
       "text": "**EURAXESS** and your country's job boards for researchers: roles open to PhDs, in the public and private sectors."
     },
@@ -251,7 +271,7 @@
           "pd"
         ]
       },
-      "text": "**If you need a visa or residence permit:** check early what the target country allows after a PhD to look for work."
+      "text": "**If you need a visa or residence permit:** check early what the target country allows after your degree to look for work."
     }
   ],
   "templates": {
@@ -518,7 +538,7 @@
           "hours": [
             [
               "Reread your three notes. Keep two and write in five lines why.",
-              "List about ten people who do these jobs: former members of your lab, PhDs from your doctoral school or university on LinkedIn.",
+              "List about ten people who do these jobs: {alumni}.",
               "Add them to the “People” tab of your tracker."
             ]
           ],
@@ -584,7 +604,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No conversation yet → ask your supervisor or a former lab member to introduce you to someone in their network."
+            "No conversation yet → ask {mentor} to introduce you to someone in their network."
           ]
         },
         {
@@ -694,7 +714,7 @@
           "kpi": "master CV version 1",
           "hours": [
             [
-              "List about fifteen people to contact in the coming months: former PhDs from your lab or doctoral school, the lab's industry contacts, seminar speakers.",
+              "List about fifteen people to contact in the coming months: {alumni}, the lab's industry contacts, seminar speakers.",
               "Note for each what connects you to them."
             ],
             [
@@ -814,7 +834,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No conversation yet → go through an introduction rather than a cold message, and ask your supervisor who they know."
+            "No conversation yet → go through an introduction rather than a cold message, and ask {mentor} who they know."
           ]
         },
         {
@@ -955,7 +975,7 @@
                 },
                 "text": "“{career1}” is a longer-term path. First read the page of the job “{step}”: it is the step this plan aims at."
               },
-              "On LinkedIn, find 10 people who do one of these jobs: {careers}. Start with PhDs from {fieldName}.",
+              "On LinkedIn, find 10 people who do one of these jobs: {careers}. Start with {peers} from {fieldName}.",
               "Send them a connection request, with one sentence saying why you are writing to that person in particular (template 1). Write the names and dates in your tracker."
             ],
             [
@@ -1277,9 +1297,28 @@
       "rules": [
         {
           "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "Apec, Welcome to the Jungle and LinkedIn"
+        },
+        {
+          "when": {
             "fr": true
           },
           "text": "the ABG website (jobs for PhDs), Apec and LinkedIn"
+        },
+        {
+          "when": {
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "LinkedIn and organisations' careers pages"
         }
       ],
       "fallback": "EURAXESS, LinkedIn and organizations' career pages"
@@ -1308,9 +1347,28 @@
         },
         {
           "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "your university's job fairs and career workshops"
+        },
+        {
+          "when": {
             "fr": true
           },
           "text": "ABG events and those of your university's PhD network"
+        },
+        {
+          "when": {
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "your university's career workshops"
         }
       ],
       "fallback": "your university's career workshops and your country's PhD associations"
@@ -1328,6 +1386,16 @@
     },
     "company_sources": {
       "rules": [
+        {
+          "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "your master's partner companies, those that take placement students from your year, startups in your university's incubator"
+        },
         {
           "when": {
             "fr": true
@@ -1487,6 +1555,66 @@
         }
       ],
       "fallback": "general industry"
+    },
+    "end_of": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "Your thesis or contract ends"
+        }
+      ],
+      "fallback": "Your master's or contract ends"
+    },
+    "alumni": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "former members of your lab, PhDs from your doctoral school or university on LinkedIn"
+        }
+      ],
+      "fallback": "alumni of your master's, of the lab where you did your placement or of your university on LinkedIn"
+    },
+    "mentor": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "your supervisor or a former lab member"
+        }
+      ],
+      "fallback": "your master's director or placement supervisor"
+    },
+    "peers": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "PhDs"
+        }
+      ],
+      "fallback": "master's graduates"
     }
   },
   "careers_default": "roles such as {targetRoles}"

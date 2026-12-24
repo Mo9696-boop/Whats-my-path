@@ -106,7 +106,7 @@ export function offerPage() {
   return page({
     key: 'offre',
     title: { fr: "Vérifier une offre d'emploi avec mon profil · L'Après-Thèse", en: "Check a job ad against my profile · L'Après-Thèse" },
-    description: "Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour les docteurs et doctorants.",
+    description: "Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour qui quitte la recherche, du master au postdoc.",
     body: `<h1>${both('Cette offre est-elle pour vous ?', 'Is this job for you?')}</h1>
 <p class="lead">${both(
       "Collez l'annonce et décrivez votre expérience. Vous verrez ce que vous couvrez déjà, ce qui manque et les mots de l'annonce à reprendre dans votre CV.",
@@ -132,7 +132,7 @@ export function cvPage() {
       'Paste a line of your CV as it is. You get two or three versions a recruiter outside research will understand. Figures missing from your text stay in [brackets] for you to fill in.',
     )}</p>
 <form id="tool" data-tool="cv" novalidate>
-${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant de master ».", hintEn: "For example: 'Two-year postdoc on antibiotic resistance, supervision of one master's student'." })}
+${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Stage de master de six mois sur la résistance aux antibiotiques, analyse des données sous R », ou « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant de master ».", hintEn: "For example: 'Six-month master\'s placement on antibiotic resistance, data analysis in R', or 'Two-year postdoc on antibiotic resistance, supervision of one master's student'." })}
 <div class="field"><label for="target">${both('Le poste visé (facultatif)', 'The job you are aiming for (optional)')}</label>
 <input type="text" id="target" name="target" maxlength="120" autocomplete="off"></div>
 ${submit('Traduire cette ligne', 'Translate this line')}
@@ -160,12 +160,12 @@ export function interviewPage() {
     .join('\n');
   return page({
     key: 'entretien',
-    title: { fr: "Préparer un entretien d'embauche après une thèse · L'Après-Thèse", en: "Prepare a job interview after a PhD · L'Après-Thèse" },
-    description: `Préparez votre entretien hors recherche : les questions posées aux docteurs, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
+    title: { fr: "Préparer un entretien d'embauche après un master ou une thèse · L'Après-Thèse", en: "Prepare a job interview after a master's or a PhD · L'Après-Thèse" },
+    description: `Préparez votre entretien hors recherche : les questions les plus posées, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
     body: `<h1>${both("Préparer l'entretien", 'Prepare the interview')}</h1>
 <p class="lead">${both(
-      'Choisissez le métier : la préparation part de ce que demandent de vraies offres. Les questions posées à presque tous les docteurs sont plus bas.',
-      'Choose the career: the preparation starts from what real job ads ask for. The questions nearly every PhD gets are further down.',
+      'Choisissez le métier : la préparation part de ce que demandent de vraies offres. Les questions posées à presque tous ceux qui sortent de la recherche sont plus bas.',
+      'Choose the career: the preparation starts from what real job ads ask for. The questions nearly everyone coming from research gets are further down.',
     )}</p>
 <div class="field"><label for="career">${both('Le métier', 'The career')}</label>
 <select id="career" name="career"><option value="" data-fr="Choisir un métier" data-en="Choose a career">Choisir un métier</option>
@@ -177,7 +177,7 @@ ${area({ id: 'profile', name: 'profile', rows: 5, max: 2000, optional: true, fr:
 ${submit('Proposer des questions pour ce métier', 'Suggest questions for this career')}
 </form>
 ${OUT}
-<h2>${both('Les questions posées aux docteurs', 'Questions PhDs get asked')}</h2>
+<h2>${both('Les questions qui reviennent toujours', 'Questions that always come up')}</h2>
 ${common}`,
   });
 }

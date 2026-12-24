@@ -42,8 +42,8 @@
       "required": false,
       "step": 3,
       "prompt": {
-        "en": "When does your contract or your PhD end?",
-        "fr": "Quand votre contrat ou votre thèse se termine-t-il ?"
+        "en": "When does your Master's, your PhD or your contract end?",
+        "fr": "Quand se termine votre master, votre thèse ou votre contrat ?"
       },
       "sub": {
         "en": "This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead. If you are a Master's student, answer for the end of your Master's.",

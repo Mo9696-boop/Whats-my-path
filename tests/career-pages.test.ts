@@ -194,3 +194,21 @@ describe('generated career pages', () => {
     }
   });
 });
+
+describe('degree and experience on the career pages', () => {
+  const access = read('content/seed/career-access.json') as Record<string, { degree: string; masterYears?: number }>;
+  const slugs = read('public/metiers/pages.json') as Record<string, string>;
+  const html = (id: string) => readFileSync(new URL(`public/metiers/${slugs[id]}.html`, root), 'utf8');
+  it('says on every page what a master and a doctorate open', () => {
+    for (const id of published) expect(html(id).match(/<ul class="entry">/g)?.length, id).toBe(2);
+    for (const [id, a] of Object.entries(access)) if (a.degree === 'phd') expect(html(id), id).toContain('Avec un master, regardez plutôt');
+  });
+  it('no longer addresses doctors only', () => {
+    for (const id of published) expect(html(id), id).not.toMatch(/Comment un docteur y entre|acquis en thèse|fiche métier pour docteurs/);
+  });
+});
+
+it('holds no broken character in the content', () => {
+  const dirs = ['content/seed/', 'content/careers/', 'content/text/fr/', 'content/text/en/'];
+  for (const d of dirs) for (const f of readdirSync(new URL(d, root))) if (f.endsWith('.json')) expect(readFileSync(new URL(d + f, root), 'utf8'), d + f).not.toContain('\ufffd');
+});

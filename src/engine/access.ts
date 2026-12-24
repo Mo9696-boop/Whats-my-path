@@ -13,6 +13,10 @@ export interface CareerAccess {
   /** Years outside academic research asked by the most accessible ads. */
   years: number;
   degree: 'bachelor' | 'master' | 'phd' | 'unstated';
+  /** Years asked with a master's degree, when a doctorate shortens or replaces them. */
+  masterYears?: number;
+  /** Part of the ads require a doctorate, others take a master's degree. */
+  phdSome?: boolean;
   /** The ads disagree: some ask for much more. */
   mixed?: boolean;
   /** Managing a team is part of the post from the start. */
@@ -86,12 +90,13 @@ export function readinessOf(a: Answers, c: Career): Readiness {
   };
 
   const have = a.exp === undefined ? null : YEARS[a.exp];
-  if (x.years > 0) {
-    const gap = have === null ? null : x.years - have;
+  const years = degreeOf(a) < 2 ? (x.masterYears ?? x.years) : x.years;
+  if (years > 0) {
+    const gap = have === null ? null : years - have;
     // some experience, even short, is what « one more year than you have » supposes
     // « more than 5 years » has no upper end: only the person knows whether it covers an ad asking for eight or ten
     const ok = gap === null ? null : gap <= 0 || (gap <= YEARS_TOLERANCE && have! > 0) || (a.exp === 'gt5' ? null : false);
-    req.push({ kind: 'exp', ok, years: x.years, ...(x.mixed ? { mixed: true as const } : {}) });
+    req.push({ kind: 'exp', ok, years, ...(x.mixed ? { mixed: true as const } : {}) });
     if (ok === null) {
       worst('unknown');
       open ||= x.entry === 'senior';
@@ -111,7 +116,7 @@ export function readinessOf(a: Answers, c: Career): Readiness {
     }
   }
 
-  const need = x.degree === 'phd' ? 2 : 1;
+  const need = x.degree === 'phd' ? 2 : x.degree === 'bachelor' ? 0 : 1;
   const has = degreeOf(a);
   if (has < need || need === 2) req.push({ kind: 'degree', ok: has >= need, degree: need === 2 ? 'phd' : 'master' });
   if (has < need) {

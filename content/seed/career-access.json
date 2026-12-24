@@ -9,7 +9,8 @@
    "phd-research-scientist-industry",
    "process-development-scientist",
    "r-d-project-manager"
-  ]
+  ],
+  "masterYears": 3
  },
  "r-d-engineer": {
   "entry": "some",
@@ -136,7 +137,8 @@
    "non-clinical-toxicologist",
    "in-vitro-pharmacologist",
    "immunology-oncology-scientist"
-  ]
+  ],
+  "masterYears": 3
  },
  "non-clinical-toxicologist": {
   "entry": "some",
@@ -276,7 +278,9 @@
    "regulatory-affairs-specialist",
    "clinical-project-manager",
    "clinical-specialist-medtech"
-  ]
+  ],
+  "phdSome": true,
+  "masterYears": 2
  },
  "medical-writer": {
   "entry": "senior",
@@ -906,7 +910,8 @@
    "bioinformatician",
    "machine-learning-scientist",
    "data-scientist"
-  ]
+  ],
+  "phdSome": true
  },
  "biostatistician": {
   "entry": "some",
@@ -1067,7 +1072,8 @@
    "machine-learning-engineer",
    "data-scientist",
    "computational-biologist-chemoinformatician"
-  ]
+  ],
+  "masterYears": 3
  },
  "applied-mathematics-engineer": {
   "entry": "some",
@@ -1122,7 +1128,9 @@
   ],
   "specialty": [
    "optics"
-  ]
+  ],
+  "phdSome": true,
+  "masterYears": 5
  },
  "software-engineer": {
   "entry": "some",
@@ -1380,7 +1388,8 @@
   ],
   "specialty": [
    "optics"
-  ]
+  ],
+  "phdSome": true
  },
  "optronics-engineer": {
   "entry": "some",
@@ -1499,7 +1508,8 @@
   "bridge": [
    "photonics-optics-engineer",
    "device-characterization-engineer"
-  ]
+  ],
+  "phdSome": true
  },
  "mechatronics-engineer": {
   "entry": "some",
@@ -1600,7 +1610,8 @@
   ],
   "specialty": [
    "fluids"
-  ]
+  ],
+  "phdSome": true
  },
  "aerospace-propulsion-engineer": {
   "entry": "open",
@@ -2308,7 +2319,9 @@
   "bridge": [
    "field-application-scientist",
    "technical-sales-specialist"
-  ]
+  ],
+  "phdSome": true,
+  "masterYears": 2
  },
  "key-account-manager": {
   "entry": "senior",
@@ -2492,7 +2505,8 @@
   ],
   "specialty": [
    "linguistics"
-  ]
+  ],
+  "phdSome": true
  },
  "instructional-designer": {
   "entry": "open",
@@ -2623,7 +2637,9 @@
   ],
   "specialty": [
    "planning"
-  ]
+  ],
+  "phdSome": true,
+  "masterYears": 1
  },
  "preventive-archaeologist": {
   "entry": "some",

@@ -49,9 +49,9 @@
   ],
   "target_roles_default": "transition de la recherche vers l'entreprise",
   "rhythm_why": {
-    "gt18": "Votre thèse ou votre contrat se termine dans plus de 18 mois. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. C'est de savoir quels métiers vous attirent vraiment et d'avoir parlé à des personnes qui les exercent.",
-    "m6_18": "Votre thèse ou votre contrat se termine dans 6 à 18 mois. Je vous propose donc le rythme Préparation : environ 4 h par semaine, en deux séances. C'est assez pour arriver à la fin de votre contrat avec une cible claire, un CV prêt et des contacts déjà noués, sans sacrifier la fin de votre recherche.",
-    "lt6": "Votre thèse ou votre contrat se termine dans moins de 6 mois. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes, et il reste tenable à côté d'une fin de thèse ou de contrat.",
+    "gt18": "{end_of} dans plus de 18 mois. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. C'est de savoir quels métiers vous attirent vraiment et d'avoir parlé à des personnes qui les exercent.",
+    "m6_18": "{end_of} dans 6 à 18 mois. Je vous propose donc le rythme Préparation : environ 4 h par semaine, en deux séances. C'est assez pour arriver à la fin de votre contrat avec une cible claire, un CV prêt et des contacts déjà noués, sans sacrifier la fin de votre recherche.",
+    "lt6": "{end_of} dans moins de 6 mois. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes, et il reste tenable à côté d'une fin d'études ou de contrat.",
     "done": "Vous êtes disponible dès maintenant. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes. Si vous avez plus de temps, ajoutez d'abord des conversations, pas des candidatures."
   },
   "linkedin_items": [
@@ -137,9 +137,24 @@
   "resources": [
     {
       "when": {
-        "fr": true
+        "fr": true,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
       },
       "text": "**ABG (Association Bernard Gregory)** : des offres destinées aux docteurs et des ressources sur l'insertion. Renseignez-vous aussi sur les Doctoriales, séminaires d'insertion professionnelle proposés par de nombreuses écoles doctorales."
+    },
+    {
+      "when": {
+        "fr": true,
+        "edu": [
+          "ms",
+          "mg"
+        ]
+      },
+      "text": "**Le service d'insertion professionnelle de votre université** : offres de stage et de premier emploi, relecture de CV, contacts d'anciens."
     },
     {
       "when": {
@@ -214,11 +229,16 @@
       "when": {
         "fr": false
       },
-      "text": "**Le service carrières de votre université** : ateliers, relecture de CV et, souvent, un réseau d'anciens docteurs prêts à échanger."
+      "text": "**Le service carrières de votre université** : ateliers, relecture de CV et, souvent, un réseau d'anciens prêts à échanger."
     },
     {
       "when": {
-        "fr": false
+        "fr": false,
+        "edu": [
+          "ps",
+          "pg",
+          "pd"
+        ]
       },
       "text": "**EURAXESS** et les sites d'offres pour chercheurs de votre pays : des postes ouverts aux docteurs, dans le public comme dans le privé."
     },
@@ -251,7 +271,7 @@
           "pd"
         ]
       },
-      "text": "**Si vous avez besoin d'un visa ou d'un titre de séjour** : vérifiez tôt ce que le pays visé permet après le doctorat pour chercher un emploi."
+      "text": "**Si vous avez besoin d'un visa ou d'un titre de séjour** : vérifiez tôt ce que le pays visé permet après le diplôme pour chercher un emploi."
     }
   ],
   "templates": {
@@ -518,7 +538,7 @@
           "hours": [
             [
               "Relisez vos trois fiches. Gardez-en deux et écrivez en cinq lignes pourquoi.",
-              "Listez une dizaine de personnes qui exercent ces métiers : anciens de votre laboratoire, docteurs de votre école doctorale ou de votre université sur LinkedIn.",
+              "Listez une dizaine de personnes qui exercent ces métiers : {alumni}.",
               "Ajoutez-les à l'onglet « Personnes » de votre tableau de suivi."
             ]
           ],
@@ -584,7 +604,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune conversation à ce stade → demandez à votre directeur de thèse ou à un ancien du laboratoire de vous présenter à une personne de son réseau."
+            "Aucune conversation à ce stade → demandez à {mentor} de vous présenter à une personne de son réseau."
           ]
         },
         {
@@ -694,7 +714,7 @@
           "kpi": "CV maître version 1",
           "hours": [
             [
-              "Listez une quinzaine de personnes à contacter dans les prochains mois : anciens docteurs de votre laboratoire ou de votre école doctorale, contacts industriels du laboratoire, intervenants de séminaires.",
+              "Listez une quinzaine de personnes à contacter dans les prochains mois : {alumni}, contacts industriels du laboratoire, intervenants de séminaires.",
               "Notez pour chacune ce qui vous relie à elle."
             ],
             [
@@ -814,7 +834,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune conversation à ce stade → passez par une mise en relation plutôt que par un message à froid, et demandez à votre directeur de thèse qui il connaît."
+            "Aucune conversation à ce stade → passez par une mise en relation plutôt que par un message à froid, et demandez une piste à {mentor}."
           ]
         },
         {
@@ -955,7 +975,7 @@
                 },
                 "text": "« {career1} » est une piste à plus long terme. Lisez d'abord la fiche du métier « {step} » : c'est l'étape que vise ce plan."
               },
-              "Cherchez sur LinkedIn 10 personnes qui font l'un de ces métiers : {careers}. Commencez par les docteurs de votre domaine ({fieldName}).",
+              "Cherchez sur LinkedIn 10 personnes qui font l'un de ces métiers : {careers}. Commencez par {peers} ({fieldName}).",
               "Envoyez-leur une demande de connexion, avec une phrase qui dit pourquoi vous écrivez à cette personne en particulier (modèle 1). Notez les noms et les dates dans votre tableau de suivi."
             ],
             [
@@ -1277,9 +1297,28 @@
       "rules": [
         {
           "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "l'Apec, Welcome to the Jungle et LinkedIn"
+        },
+        {
+          "when": {
             "fr": true
           },
           "text": "le site de l'ABG (offres pour docteurs), l'Apec et LinkedIn"
+        },
+        {
+          "when": {
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "LinkedIn et les pages carrières des organisations"
         }
       ],
       "fallback": "EURAXESS, LinkedIn et les pages carrières des organisations"
@@ -1308,9 +1347,28 @@
         },
         {
           "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "les forums emploi et les ateliers carrière de votre université"
+        },
+        {
+          "when": {
             "fr": true
           },
           "text": "les événements de l'ABG et ceux du réseau des docteurs de votre université"
+        },
+        {
+          "when": {
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "les ateliers carrière de votre université"
         }
       ],
       "fallback": "les ateliers carrière de votre université et les associations de docteurs de votre pays"
@@ -1328,6 +1386,16 @@
     },
     "company_sources": {
       "rules": [
+        {
+          "when": {
+            "fr": true,
+            "edu": [
+              "ms",
+              "mg"
+            ]
+          },
+          "text": "les entreprises partenaires de votre master, celles qui prennent des stagiaires de votre promotion, les startups de l'incubateur de votre université"
+        },
         {
           "when": {
             "fr": true
@@ -1487,6 +1555,66 @@
         }
       ],
       "fallback": "l'industrie en général"
+    },
+    "end_of": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "Votre thèse ou votre contrat se termine"
+        }
+      ],
+      "fallback": "Votre master ou votre contrat se termine"
+    },
+    "alumni": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "anciens de votre laboratoire, docteurs de votre école doctorale ou de votre université sur LinkedIn"
+        }
+      ],
+      "fallback": "anciens de votre master, de votre laboratoire de stage ou de votre université sur LinkedIn"
+    },
+    "mentor": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "votre directeur de thèse ou un ancien du laboratoire"
+        }
+      ],
+      "fallback": "votre responsable de master ou votre maître de stage"
+    },
+    "peers": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps",
+              "pg",
+              "pd"
+            ]
+          },
+          "text": "les docteurs de votre domaine"
+        }
+      ],
+      "fallback": "les diplômés de master de votre domaine"
     }
   },
   "careers_default": "des postes de type {targetRoles}"

@@ -28,6 +28,7 @@ const pages = readdirSync(contentDir)
     return byId.has(p.id);
   });
 const pageById = new Map(pages.map((p) => [p.id, p]));
+const access = readJson('content/seed/career-access.json');
 
 // ── helpers ─────────────────────────────────────────
 const MONTHS = {
@@ -68,9 +69,21 @@ const L = {
     inShort: 'En bref',
     week: 'Une semaine type',
     skills: 'Compétences et outils',
-    phd: 'acquis en thèse',
+    phd: 'acquis en recherche',
+    entry: "Ce qu'il faut pour entrer",
+    entryNote: "D'après l'annonce la plus accessible parmi celles que j'ai lues.",
+    degree: { label: 'Diplôme', bachelor: 'dès la licence (bac +3)', master: "master ou diplôme d'ingénieur (bac +5)", phd: 'doctorat', unstated: 'aucun niveau précis dans les annonces lues' },
+    phdSome: 'certaines annonces exigent un doctorat',
+    withMaster: `Avec un master, regardez plutôt${NB}:`,
+    exp: { label: 'Expérience', open: 'débutant accepté', years: (n) => `environ ${n} an${n > 1 ? 's' : ''} hors recherche universitaire`, mixed: 'davantage dans d’autres annonces'.replace('’', "'") },
+    withPhd: (e) => `${e} avec un doctorat`,
+    withMasterExp: (e) => `avec un master, ${e}`,
+    first: `Étape possible avant${NB}:`,
+    special: 'Titre particulier',
+    specialSome: 'demandé dans des annonces lues',
+    card: { bachelor: 'Dès la licence', master: 'Dès le master', phd: 'Doctorat demandé', unstated: 'Diplôme non précisé', open: 'débutant accepté', some: 'première expérience', senior: 'poste confirmé' },
     titles: 'Intitulés à chercher',
-    routes: 'Comment un docteur y entre',
+    routes: 'Comment y entrer',
     salary: "Salaire d'embauche",
     employers: 'Employeurs types en France',
     edge: 'Ce qui fait la différence au recrutement',
@@ -106,9 +119,21 @@ const L = {
     inShort: 'In short',
     week: 'A typical week',
     skills: 'Skills and tools',
-    phd: 'from your PhD',
+    phd: 'from research',
+    entry: 'What it takes to get in',
+    entryNote: 'Based on the most accessible of the ads I read.',
+    degree: { label: 'Degree', bachelor: "from a bachelor's degree", master: "master's or engineering degree", phd: 'doctorate', unstated: 'no clear level in the ads read' },
+    phdSome: 'some ads require a doctorate',
+    withMaster: "With a master's, look instead at:",
+    exp: { label: 'Experience', open: 'beginners accepted', years: (n) => `about ${n} year${n > 1 ? 's' : ''} outside academic research`, mixed: 'more in other ads' },
+    withPhd: (e) => `${e} with a doctorate`,
+    withMasterExp: (e) => `with a master's degree, ${e}`,
+    first: 'Possible step before:',
+    special: 'Specific qualification',
+    specialSome: 'asked for in ads I read',
+    card: { bachelor: "From a bachelor's", master: "From a master's", phd: 'Doctorate required', unstated: 'Degree not stated', open: 'beginners accepted', some: 'some experience', senior: 'experienced post' },
     titles: 'Job titles to search for',
-    routes: 'How a PhD gets in',
+    routes: 'How to get in',
     salary: 'Starting salary',
     employers: 'Typical employers in France',
     edge: 'What makes the difference when hiring',
@@ -186,6 +211,36 @@ ${p.jobAdSources.map((s) => `<li>${esc(s.name)}, ${T.adConsulted} ${dayMonthYear
 </details>`;
 }
 
+/** « débutant accepté », or both answers when a doctorate opens the career sooner than a master's degree. */
+function experience(a, T, l) {
+  const own = a.entry === 'open' ? T.exp.open : T.exp.years(a.years);
+  if (!a.masterYears) return own;
+  return `${T.withPhd(own)}${l === 'fr' ? `${NB};` : ';'} ${T.withMasterExp(T.exp.years(a.masterYears))}`;
+}
+
+/** Degree and experience asked, from career-access.json: the same facts the assessment uses. */
+function entryHTML(id, l) {
+  const a = access[id];
+  const T = L[l];
+  const col = l === 'fr' ? `${NB}:` : ':';
+  const links = a.bridge
+    .filter((b) => a.degree !== 'phd' || access[b].degree !== 'phd')
+    .map((b) => (pageById.has(b) ? `<a href="/metiers/${pageById.get(b).slug}">${esc(byId.get(b).title[l])}</a>` : esc(byId.get(b).title[l])))
+    .join(', ');
+  const rows = [
+    `<strong>${T.degree.label}${col}</strong> ${esc(T.degree[a.degree])}${a.phdSome ? ` (${T.phdSome})` : ''}`,
+    `<strong>${T.exp.label}${col}</strong> ${esc(experience(a, T, l))}${a.mixed && !a.phdSome && !a.masterYears ? ` (${esc(T.exp.mixed)})` : ''}`,
+  ];
+  if (a.credential) rows.push(`<strong>${T.special}${col}</strong> ${esc(a.credential.label[l])}${a.credential.always ? '' : ` (${T.specialSome})`}`);
+  if (a.degree === 'phd') rows.push(`<strong>${T.withMaster}</strong> ${links}`);
+  else if (a.entry === 'senior') rows.push(`<strong>${T.first}</strong> ${links}`);
+  return `<h2>${T.entry}</h2>
+<ul class="entry">
+${rows.map((r) => `<li>${r}</li>`).join('\n')}
+</ul>
+<p class="note">${T.entryNote}</p>`;
+}
+
 function section(p, c, l) {
   const x = p[l];
   const T = L[l];
@@ -206,6 +261,8 @@ function section(p, c, l) {
 
 <h2>${T.inShort}</h2>
 <p>${esc(x.summary)}</p>
+
+${entryHTML(p.id, l)}
 
 <h2>${T.week}</h2>
 ${ul(x.week)}
@@ -299,10 +356,10 @@ function careerPage(p) {
   const c = byId.get(p.id);
   const canonical = `${SITE}/metiers/${p.slug}`;
   const titles = {
-    fr: `${c.title.fr} : fiche métier pour docteurs · L'Après-Thèse`.replace(' :', `${NB}:`),
-    en: `${c.title.en}: career guide for PhDs · L'Après-Thèse`,
+    fr: `${c.title.fr} : fiche métier après un master ou une thèse · L'Après-Thèse`.replace(' :', `${NB}:`),
+    en: `${c.title.en}: career guide after a master's or a PhD · L'Après-Thèse`,
   };
-  const description = `${p.fr.summary.split(/(?<=\.)\s/)[0]} Comment y entrer après une thèse, salaire, offres et pièges.`;
+  const description = `${p.fr.summary.split(/(?<=\.)\s/)[0]} Comment y entrer après un master ou une thèse, salaire, offres et pièges.`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Occupation',
@@ -310,7 +367,7 @@ function careerPage(p) {
     alternateName: [c.title.en, ...p.titles.filter((t) => t !== c.title.fr && t !== c.title.en)],
     description: c.description.fr,
     occupationLocation: { '@type': 'Country', name: 'France' },
-    qualifications: 'Doctorat',
+    qualifications: L.fr.degree[access[p.id].degree],
     skills: p.fr.skills.map((s) => s.text).join(' ; '.replace(' ;', `${NB};`)),
     url: canonical,
   };
@@ -353,6 +410,19 @@ function careerData(p) {
   return { id: p.id, slug: p.slug, search: p.search, fr: text('fr'), en: text('en') };
 }
 
+/** Filter « Mon niveau »: m = open to a master's degree, m0 and d0 = first posts for a master's or a doctorate. */
+function levels(id) {
+  const a = access[id];
+  const m = a.degree !== 'phd' && !a.credential?.always;
+  const open = a.entry === 'open' && !a.credential?.always;
+  return [m && 'm', m && open && !a.masterYears && 'm0', open && 'd0'].filter(Boolean).join(' ');
+}
+const cardEntry = (id, l) => {
+  const a = access[id];
+  const T = L[l];
+  return `${T.card[a.degree]}, ${a.masterYears && a.entry === 'open' ? T.withPhd(T.card.open) : T.card[a.entry]}`;
+};
+
 // ── index page with filters and comparator ──────────
 function indexPage() {
   const withPage = careers.filter((c) => pageById.has(c.id));
@@ -375,9 +445,10 @@ function indexPage() {
         ? `<label class="cmp"><input type="checkbox" value="${c.id}" aria-describedby="t-${c.id}"> ${both('Comparer', 'Compare')}</label>`
         : '';
       const words = [c.title.fr, c.title.en, c.description.fr, c.description.en, ...(p ? p.titles : [])].join(' ');
-      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}" data-q="${esc(fold(words))}">
+      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}" data-q="${esc(fold(words))}" data-lv="${levels(c.id)}">
 <h3 id="t-${c.id}">${title}</h3>
 <p class="card-m">${both(sectorName(c.sector, 'fr'), sectorName(c.sector, 'en'))}</p>
+<p class="card-e">${both(cardEntry(c.id, 'fr'), cardEntry(c.id, 'en'))}</p>
 <p class="card-d">${both(c.description.fr, c.description.en)}</p>
 ${cmp}
 </li>`;
@@ -386,13 +457,14 @@ ${cmp}
 
   const comparable = withPage.map((c) => c.id);
 
-  const titles = { fr: `Les métiers après une thèse · L'Après-Thèse`, en: `Careers after a PhD · L'Après-Thèse` };
+  const titles = { fr: `Les métiers après un master ou une thèse · L'Après-Thèse`, en: `Careers after a master's or a PhD · L'Après-Thèse` };
   const n = careers.length;
   const extraCss = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
 html:not(.js) [data-l="en"]::before{content:' / '}
 .filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
-.filters label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
+.filters label{max-width:100%;min-width:0;display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
 .filters input{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:260px;max-width:100%}
+.filters label span{max-width:100%}
 .filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
 .count{font-size:14.5px;margin:.25rem 0 1rem}
 .cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
@@ -401,10 +473,12 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .card.has-page{border-color:#9FC9AE;background:#FBFDF9}
 .card h3 a{color:var(--ink);text-decoration-color:var(--route)}
 .card-m{font-size:13px;font-weight:700;color:var(--route);margin:.1rem 0 .35rem}
+.card-e{font-size:13.5px;color:var(--ink);margin:0 0 .35rem}
 .card-d{font-size:14.5px;margin-bottom:.5rem}
 .cmp{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:auto;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer}
 .cmp input{width:20px;height:20px;accent-color:var(--route)}
 .cmp-bar{position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:1rem -12px 0;padding:10px 12px;background:var(--ink);color:#fff;border-radius:12px}
+.cmp-bar[hidden]{display:none}
 .cmp-bar p{color:#fff;margin:0;font-size:14.5px}
 .btn{font:600 15px/1 'DM Sans',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
 .btn-go{background:var(--mark);border-color:var(--mark)}
@@ -424,18 +498,18 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 
   const compareScript = `var SHEETS={},KNOWN=${jsonForScript(comparable)};
   var LBL=${jsonForScript({
-    fr: { rows: { summary: 'En bref', week: 'Une semaine type', has: 'Déjà acquis en thèse', learn: 'À apprendre', routes: 'Comment y entrer', salary: 'Salaire', employers: 'Employeurs', pitfalls: 'Les pièges', notForYou: "Ce n'est pas pour vous si…" }, topic: 'Critère', load: 'Chargement…', err: "La comparaison n'a pas pu être chargée. Réessayez.", link: 'Copier le lien de cette comparaison', copied: 'Lien copié', manual: `Copiez l'adresse affichée dans la barre du navigateur.`, count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
-    en: { rows: { summary: 'In short', week: 'A typical week', has: 'Already from your PhD', learn: 'To learn', routes: 'How to get in', salary: 'Salary', employers: 'Employers', pitfalls: 'Pitfalls', notForYou: 'Not for you if…' }, topic: 'Topic', load: 'Loading…', err: 'The comparison could not be loaded. Try again.', link: 'Copy the link to this comparison', copied: 'Link copied', manual: 'Copy the address shown in the browser bar.', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
+    fr: { rows: { summary: 'En bref', week: 'Une semaine type', has: 'Déjà acquis en recherche', learn: 'À apprendre', routes: 'Comment y entrer', salary: 'Salaire', employers: 'Employeurs', pitfalls: 'Les pièges', notForYou: "Ce n'est pas pour vous si…" }, topic: 'Critère', load: 'Chargement…', err: "La comparaison n'a pas pu être chargée. Réessayez.", link: 'Copier le lien de cette comparaison', copied: 'Lien copié', manual: `Copiez l'adresse affichée dans la barre du navigateur.`, count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
+    en: { rows: { summary: 'In short', week: 'A typical week', has: 'Already from research', learn: 'To learn', routes: 'How to get in', salary: 'Salary', employers: 'Employers', pitfalls: 'Pitfalls', notForYou: 'Not for you if…' }, topic: 'Topic', load: 'Loading…', err: 'The comparison could not be loaded. Try again.', link: 'Copy the link to this comparison', copied: 'Link copied', manual: 'Copy the address shown in the browser bar.', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
   })};
   var cur='fr',open=false,asked=false,jump=false;
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function picked(){var r=[],bs=document.querySelectorAll('.cmp input:checked');for(var i=0;i<bs.length;i++)r.push(bs[i].value);return r;}
   function filter(){
-    var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,n=0;
+    var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,v=document.getElementById('f-level').value,n=0;
     var q=document.getElementById('f-q').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/\\s+/).filter(Boolean);
     var cs=document.querySelectorAll('.card');
-    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' '),t=c.getAttribute('data-q');
-      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&q.every(function(w){return t.indexOf(w)>=0;});c.hidden=!ok;if(ok)n++;}
+    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' '),t=c.getAttribute('data-q'),lv=c.getAttribute('data-lv').split(' ');
+      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&(!v||lv.indexOf(v)>=0)&&q.every(function(w){return t.indexOf(w)>=0;});c.hidden=!ok;if(ok)n++;}
     document.getElementById('count').textContent=n===1?LBL[cur].one:LBL[cur].count.replace('{n}',n);
   }
   function bar(){
@@ -476,7 +550,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
       var ids=(new URLSearchParams(location.search).get('comparer')||'').split(',').filter(function(x,i,a){return KNOWN.indexOf(x)>=0&&a.indexOf(x)===i;}).slice(0,3);
       if(ids.length>1){ids.forEach(function(x){document.querySelector('.cmp input[value="'+x+'"]').checked=true;});open=true;jump=true;}}
     if(document.getElementById('count'))filter();if(document.getElementById('cmp-state'))bar();}
-  document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field')filter();else if(t.closest&&t.closest('.cmp'))bar();});
+  document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field'||t.id==='f-level')filter();else if(t.closest&&t.closest('.cmp'))bar();});
   document.addEventListener('input',function(e){if(e.target.id==='f-q')filter();});
   document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     if(t.id==='cmp-go'){render();var o=document.getElementById('cmp-out');o.scrollIntoView({behavior:'smooth',block:'start'});o.focus({preventScroll:true});}
@@ -488,7 +562,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 
   return `${head({
     title: titles.fr,
-    description: `Les ${n} métiers hors du monde académique du catalogue de L'Après-Thèse, à filtrer par secteur, par discipline ou par mot-clé, avec des fiches détaillées${NB}: accès après la thèse, salaire sourcé, offres.`,
+    description: `Les ${n} métiers hors du monde académique du catalogue de L'Après-Thèse, à filtrer par secteur, par discipline ou par mot-clé, avec des fiches détaillées${NB}: diplôme et expérience demandés, salaire sourcé, offres.`,
     canonical: `${SITE}/metiers/`,
     type: 'website',
     extraCss,
@@ -497,14 +571,15 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 <main class="wide">
 ${topBar()}
 
-<h1>${both('Les métiers après une thèse', 'Careers after a PhD')}</h1>
+<h1>${both('Les métiers après un master ou une thèse', "Careers after a master's or a PhD")}</h1>
 <p class="lead">${both(
-    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche explique comment y entrer après une thèse, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
-    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. Each page covers how a PhD gets in, the salary when a reliable source exists, a typical job ad, job offers and pitfalls.`,
+    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche indique le diplôme et l'expérience demandés, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
+    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. Each page covers the degree and experience asked for, the salary when a reliable source exists, a typical job ad, job offers and pitfalls.`,
   )}</p>
 
 <div class="filters" role="search">
   <label for="f-q">${both('Rechercher', 'Search')}<input type="search" id="f-q" autocomplete="off" data-ph-fr="Un intitulé, un mot-clé…" data-ph-en="A job title, a keyword…" placeholder="Un intitulé, un mot-clé…"></label>
+  <label for="f-level">${both('Mon niveau', 'My level')}<select id="f-level">${[['', 'Tous les niveaux', 'All levels'], ['m', 'Master', "Master's"], ['m0', 'Master, sans expérience', "Master's, no experience"], ['d0', 'Doctorat, sans expérience', 'Doctorate, no experience']].map(([v, fr, en]) => `<option value="${v}" data-fr="${esc(fr)}" data-en="${esc(en)}">${esc(fr)}</option>`).join('')}</select></label>
   <label for="f-sector">${both('Secteur', 'Sector')}<select id="f-sector"><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option>${sectorOpts}</select></label>
   <label for="f-field">${both('Discipline', 'Field')}<select id="f-field"><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option>${fieldOptsHTML}</select></label>
 </div>
