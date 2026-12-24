@@ -413,8 +413,8 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(page).toMatch(/const FREE_STEP=10,RESULT_STEP=11;/);
     expect(ui.fr.introStats[1]).toEqual(['10', 'questions et 1 facultative']);
     expect(ui.en.introStats[1]).toEqual(['10', 'questions plus 1 optional']);
-    expect(ui.fr.intro.end.sub).toContain('10 questions honnêtes, plus 1 facultative');
-    expect(ui.en.intro.end.sub).toContain('10 honest questions, plus 1 optional');
+    expect(ui.fr.intro.end.sub).toContain('10 questions, plus 1 facultative');
+    expect(ui.en.intro.end.sub).toContain('10 questions, plus 1 optional');
     expect(ui.fr.metaDesc).toContain('10 questions et 1 facultative');
     expect(ui.en.metaDesc).toContain('10 questions plus 1 optional');
     expect(html).toMatch(/<meta name="description" content="[^"]*10 questions et 1 facultative/);
