@@ -98,7 +98,7 @@ describe('buildRoadmap', () => {
       const sessions = r.sections.filter((s) => /^week-\d+-hour-\d$/.test(s.id));
       expect(sessions).toHaveLength(36);
       for (const s of sessions) {
-        expect(s.items.length, s.id).toBeGreaterThanOrEqual(2);
+        expect(s.items.length, s.id).toBeGreaterThanOrEqual(1);
         expect(s.items.length, s.id).toBeLessThanOrEqual(3);
       }
       const text = roadmapToText(r);

@@ -491,7 +491,12 @@
               },
               "List about ten skills you use in your research: actions (designing an experiment, analyzing data, supervising an intern, presenting), not topics.",
               "Mark the ones you enjoy and the ones you would rather stop doing.",
-              "Reread your paths on this site and note the 3 careers that intrigue you most."
+              {
+                "any": [
+                  "Read the pages of your first three paths: {job1}, {job2}, {job3}. Note what intrigues you.",
+                  "Reread your paths on this site and note the 3 careers that intrigue you most."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -503,8 +508,18 @@
           "kpi": "3 half-page notes",
           "hours": [
             [
-              "For each of your 3 careers, read 2 or 3 real job ads on {offer_sites}.",
-              "For each career, note the tasks, the skills asked for and the vocabulary that keeps coming back.",
+              {
+                "any": [
+                  "Also search for {job1} under these names: {titles1}. Look on {offer_sites} and keep two ads.",
+                  "For each of your 3 careers, read 2 or 3 real job ads on {offer_sites}."
+                ]
+              },
+              {
+                "any": [
+                  "Also search for {job2} under these names: {titles2}. Look on {offer_sites} and keep two ads.",
+                  "For each career, note the tasks, the skills asked for and the vocabulary that keeps coming back."
+                ]
+              },
               "Write one sentence: what draws you, what puts you off.",
               {
                 "when": {
@@ -524,7 +539,7 @@
           "hours": [
             [
               "Browse {ed_training}.",
-              "Sign up for a training session or workshop in the next three months.",
+              "{need1}",
               "Note how to reach {advice_service}: you will need it later."
             ]
           ],
@@ -539,11 +554,17 @@
             [
               "Reread your three notes. Keep two and write in five lines why.",
               "List about ten people who do these jobs: {alumni}.",
-              "Add them to the “People” tab of your tracker."
+              {
+                "any": [
+                  "Also search for {job3} under these names: {titles3}. Look on {offer_sites} and keep two ads.",
+                  "Add them to the “People” tab of your tracker."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
+            "**Common mistake for {job1}:** {mistake}",
             "None of the careers appeals to you → that is not a failure. Go back to the 10 other paths in your result and redo week 2 with two of them."
           ]
         },
@@ -553,9 +574,13 @@
           "kpi": "3 messages sent",
           "hours": [
             [
-              "Choose 3 people from your list, starting with those you share something with (lab, school, city).",
-              "Adapt template 1 to each: one sentence on what led you to them, an ask for 15 minutes.",
-              "Send the 3 messages and log them in your tracker."
+              {
+                "any": [
+                  "**Who hires:** {employer1a} Find two people there to write to.",
+                  "Choose 3 people from your list, starting with those you share something with (lab, school, city)."
+                ]
+              },
+              "Adapt template 1 to each: one sentence on what led you to them, an ask for 15 minutes."
             ]
           ],
           "micro_prompts": false,
@@ -568,8 +593,13 @@
           "hours": [
             [
               "Prepare 5 questions: a typical day, the path to the role, the skills that really matter, what surprised them, who to talk to next.",
-              "Follow up with template 2 on anyone who has not replied for a week.",
-              "If a conversation is set, reread the person's profile and note what you want to learn."
+              {
+                "any": [
+                  "Also ask whether this task really takes up much of the job: {mission1a}",
+                  "If a conversation is set, reread the person's profile and note what you want to learn."
+                ]
+              },
+              "Follow up with template 2 on anyone who has not replied for a week."
             ]
           ],
           "micro_prompts": false,
@@ -584,7 +614,12 @@
           "hours": [
             [
               "Rewrite your LinkedIn headline and “About” section (see the preparation checklist). No need to signal that you are looking for a job.",
-              "Translate three lines of your background into plain language: what you did, and what it made possible.",
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1b} Tell a similar case of your own, in one minute.",
+                  "Translate three lines of your background into plain language: what you did, and what it made possible."
+                ]
+              },
               "Have your first informational interview if it falls this week, then note what you learned."
             ]
           ],
@@ -597,7 +632,12 @@
           "kpi": "2 conversations in total",
           "hours": [
             [
-              "Have or schedule a second conversation.",
+              {
+                "any": [
+                  "Have or schedule a second conversation, about the job {job2}.",
+                  "Have or schedule a second conversation."
+                ]
+              },
               "Compare what you heard with your career notes: what has changed?",
               "Send a thank-you note to everyone who gave you their time."
             ]
@@ -613,8 +653,12 @@
           "kpi": "1 small exercise done",
           "hours": [
             [
-              "Choose a small exercise close to the target career, for example {portfolioFocus}.",
-              "Make a first version in one session: the goal is to try, not to be perfect.",
+              {
+                "any": [
+                  "**Exercise for {job1}:** {exercise1}",
+                  "Choose a small exercise close to the target career, for example {portfolioFocus}."
+                ]
+              },
               "Note what you enjoyed and what was hard."
             ]
           ],
@@ -629,7 +673,12 @@
             [
               "Write to someone who does the career that draws you most, ideally someone who hires.",
               "Prepare one precise question: “If you received my application in a year, what would make the difference?”",
-              "Note their answer: it is your list of skills to strengthen before your contract ends."
+              {
+                "any": [
+                  "Skill to show: {gap2}. Set a date for a small project or a short course.",
+                  "Note their answer: it is your list of skills to strengthen before your contract ends."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -642,7 +691,12 @@
           "hours": [
             [
               "From your preparation-checklist document, write a CV of 2 pages max.",
-              "Reuse the vocabulary of the job ads you read in week 2.",
+              {
+                "any": [
+                  "**Exercise for {job2}:** {exercise2}",
+                  "Reuse the vocabulary of the job ads you read in week 2."
+                ]
+              },
               "Ask someone you met during these weeks, or {advice_service}, to review it."
             ]
           ],
@@ -697,12 +751,23 @@
                 },
                 "text": "“{career1}” is a longer-term path. First read the page of the job “{step}”: it is the step this plan aims at."
               },
-              "Reread your paths and choose two career families to prepare for.",
-              "For each, read 4 or 5 job ads on {offer_sites}. Note the skills and vocabulary that keep coming back."
+              {
+                "any": [
+                  "Choose two jobs to prepare for, for example {job1} and {job2}.",
+                  "Reread your paths and choose two career families to prepare for."
+                ]
+              },
+              {
+                "any": [
+                  "Also search for {job1} under these names: {titles1}. Look on {offer_sites} and keep two ads.",
+                  "For each, read 4 or 5 job ads on {offer_sites}. Note the skills and vocabulary that keep coming back."
+                ]
+              }
             ],
             [
               "Set up your tracker (see the preparation checklist).",
-              "Take stock of your research skills: actions, not topics."
+              "Take stock of your research skills: actions, not topics.",
+              "{need1}"
             ]
           ],
           "micro_prompts": false,
@@ -715,7 +780,12 @@
           "hours": [
             [
               "List about fifteen people to contact in the coming months: {alumni}, the lab's industry contacts, seminar speakers.",
-              "Note for each what connects you to them."
+              {
+                "any": [
+                  "**Who hires:** {employer1a} Find two people there to write to.",
+                  "Note for each what connects you to them."
+                ]
+              }
             ],
             [
               "Write your master CV from your skills inventory.",
@@ -754,16 +824,26 @@
           "kpi": "3 messages sent",
           "hours": [
             [
-              "Send 3 messages based on template 1, starting with the people closest to you.",
-              "Log them with a follow-up date."
+              "Send 3 messages based on template 1, starting with the people closest to you."
             ],
             [
-              "Monthly review: do your two career families still hold?",
-              "Record yourself giving your 90-second introduction. Listen back and simplify."
+              {
+                "any": [
+                  "Monthly review: do {job1} and {job2} still appeal to you?",
+                  "Monthly review: do your two career families still hold?"
+                ]
+              },
+              {
+                "any": [
+                  "**Exercise for {job1}:** {exercise1}",
+                  "Record yourself giving your 90-second introduction. Listen back and simplify."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
+            "**Common mistake for {job1}:** {mistake}",
             "One career family no longer appeals to you → replace it now rather than dragging it into month 3."
           ]
         },
@@ -774,11 +854,21 @@
           "hours": [
             [
               "Follow up with template 2 on anyone who has not replied for a week.",
-              "Send 2 or 3 new messages."
+              {
+                "any": [
+                  "**Who hires:** {employer1b} Find two people there to write to.",
+                  "Send 2 or 3 new messages."
+                ]
+              }
             ],
             [
               "Prepare your informational interview questions: typical day, path, skills that matter, how hiring works, who to talk to next.",
-              "Write your first STAR story: situation, task, actions, concrete result."
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1a} Tell a similar case of your own, in one minute.",
+                  "Write your first STAR story: situation, task, actions, concrete result."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -790,12 +880,26 @@
           "kpi": "1 conversation held",
           "hours": [
             [
-              "Have your first conversation. End with: “Who would you suggest I talk to?”",
-              "Send a thank-you the same day."
+              {
+                "any": [
+                  "Have your first conversation, about the job {job1}. End with: “Who would you suggest I talk to?”",
+                  "Have your first conversation. End with: “Who would you suggest I talk to?”"
+                ]
+              }
             ],
             [
-              "Prepare two tailored versions of your CV, one per career family.",
-              "Note what the conversation taught you about the vocabulary of the job and add it to the CV."
+              {
+                "any": [
+                  "Also search for {job2} under these names: {titles2}. Look on {offer_sites} and keep two ads.",
+                  "Note what the conversation taught you about the vocabulary of the job and add it to the CV."
+                ]
+              },
+              {
+                "any": [
+                  "Prepare two versions of your CV: one for {job1}, one for {job2}.",
+                  "Prepare two tailored versions of your CV, one per career family."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -808,10 +912,20 @@
           "hours": [
             [
               "Find out how your target careers hire: steps, calendar, tests (case study, technical test, role play).",
-              "Send 2 new messages."
+              {
+                "any": [
+                  "**Who hires:** {employer2a} Find two people there to write to.",
+                  "Send 2 new messages."
+                ]
+              }
             ],
             [
-              "Write two more STAR stories: an obstacle you overcame, a collaboration with non-specialists.",
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1b} Tell a similar case of your own, in one minute.",
+                  "Write two more STAR stories: an obstacle you overcame, a collaboration with non-specialists."
+                ]
+              },
               "Practice out loud: “Why leave research?” or “Why this role?”"
             ]
           ],
@@ -824,12 +938,22 @@
           "kpi": "2 conversations in total",
           "hours": [
             [
-              "Have a second conversation, ideally in the other career family.",
+              {
+                "any": [
+                  "Have a second conversation, about the job {job2}.",
+                  "Have a second conversation, ideally in the other career family."
+                ]
+              },
               "Ask someone you already met for an introduction (template 3)."
             ],
             [
-              "Monthly review: which career family draws you most after these conversations?",
-              "Choose 1 or 2 precise job titles for month 3."
+              "Choose 1 or 2 precise job titles for month 3.",
+              {
+                "any": [
+                  "**Exercise for {job2}:** {exercise2}",
+                  "Monthly review: which career family draws you most after these conversations?"
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -843,12 +967,21 @@
           "kpi": "2 test applications",
           "hours": [
             [
-              "Choose 2 job ads very close to your target and send a tailored application to each.",
-              "Log them in your tracker."
+              {
+                "any": [
+                  "Choose one ad for {job1} and one for {job2}, then send a targeted application to each.",
+                  "Choose 2 job ads very close to your target and send a tailored application to each."
+                ]
+              }
             ],
             [
               "Write a short cover letter: what you can do, why this organization, what you offer.",
-              "Have your CV reviewed by someone in the sector or by {advice_service}."
+              {
+                "any": [
+                  "Skill to show: {gap2}. Set a date for a small project or a short course.",
+                  "Have your CV reviewed by someone in the sector or by {advice_service}."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -860,8 +993,13 @@
           "kpi": "1 unsolicited application",
           "hours": [
             [
-              "Find 5 organizations that could hire you without a posted job, for example {company_sources}.",
-              "For one of them, find the right person to write to (a team lead, not only HR)."
+              {
+                "any": [
+                  "**Who hires:** {employer1c} Find two people there to write to.",
+                  "Find 5 organizations that could hire you without a posted job, for example {company_sources}."
+                ]
+              },
+              "Pick one of these organisations and find whom to write to: a team lead, not only human resources."
             ],
             [
               "Write a short unsolicited application, centered on a problem you can help them solve.",
@@ -887,11 +1025,21 @@
           "kpi": "1 mock interview",
           "hours": [
             [
-              "Ask a peer, someone you met, or {advice_service} for a mock interview.",
+              {
+                "any": [
+                  "Ask a peer, someone you met or {advice_service} for a mock interview for {job1}.",
+                  "Ask a peer, someone you met, or {advice_service} for a mock interview."
+                ]
+              },
               "Research salaries for your target roles: {salary_sources}."
             ],
             [
-              "Do the mock interview and note the three points to work on.",
+              {
+                "any": [
+                  "**Task of the post ({job2}):** {mission2a} Tell a similar case of your own, in one minute.",
+                  "Do the mock interview and note the three points to work on."
+                ]
+              },
               "Rework the weakest answer and record yourself again."
             ]
           ],
@@ -932,6 +1080,7 @@
             ],
             [
               "Write your plan for the last 6 months: target titles, priority organizations, people to contact again.",
+              "{need2}",
               "Note the date when you will have 6 months left: on that day, retake this assessment to move to the Active search rhythm."
             ]
           ],
@@ -960,7 +1109,7 @@
         {
           "num": 1,
           "objective": "Setup, targeting and LinkedIn profile",
-          "kpi": "aim for 10 outreaches and a CV adapted to 2 job ads",
+          "kpi": "aim for 10 contacts and 2 ads kept",
           "hours": [
             [
               {
@@ -979,13 +1128,23 @@
               "Send them a connection request, with one sentence saying why you are writing to that person in particular (template 1). Write the names and dates in your tracker."
             ],
             [
-              "Find 3 ads for these jobs on {offer_sites}. Keep the two that suit you best.",
-              "List the words that keep coming back in these ads and tick the ones already in your CV.",
-              "Rewrite the top 3 lines of your CV with these words."
+              {
+                "any": [
+                  "Also search for {job1} under these names: {titles1}. Look on {offer_sites} and keep two ads.",
+                  "Find 3 ads for these jobs on {offer_sites}. Keep the two that suit you best."
+                ]
+              },
+              "{need1}",
+              "Rewrite the first 3 lines of your CV with the words of these ads."
             ],
             [
               "Record yourself: “Introduce yourself in 90 seconds.” Listen back, cut the jargon, do it once more.",
-              "Write a short LinkedIn post: what your research made possible, explained to someone in another line of work."
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1a} Tell a similar case of your own, in one minute.",
+                  "Write a short LinkedIn post: what your research made possible, explained to someone in another line of work."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1000,11 +1159,21 @@
           "kpi": "aim for 10 outreaches, 2 applications and 2 recorded interview answers",
           "hours": [
             [
-              "Send 10 messages, each with a detail specific to the person: a project, an article, a job change.",
+              {
+                "any": [
+                  "Write to 10 people, starting with these employers: {employer1a}",
+                  "Send 10 messages, each with a detail specific to the person: a project, an article, a job change."
+                ]
+              },
               "Reply to the people who accepted your request and suggest a 15-minute call."
             ],
             [
-              "Send your first 2 applications, one per session, to the ads you kept last week.",
+              {
+                "any": [
+                  "Send your first 2 applications for {job1}, one per session.",
+                  "Send your first 2 applications, one per session, to the ads you kept last week."
+                ]
+              },
               "For each one, adapt the top third of your CV with the prompts below. Add only what you can really do.",
               {
                 "when": {
@@ -1014,12 +1183,17 @@
               }
             ],
             [
-              "Prepare two interview questions, “Tell me about a success” and “Tell me about a disagreement”, then record your answers.",
-              "Sum up your main research achievement in one paragraph: the problem, what you did, what it changed."
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1b} Tell a similar case of your own, in one minute.",
+                  "Prepare two interview questions, “Tell me about a success” and “Tell me about a disagreement”, then record your answers."
+                ]
+              }
             ]
           ],
           "micro_prompts": true,
           "triggers": [
+            "**Common mistake for {job1}:** {mistake}",
             "Almost no replies → test an opening based on a problem rather than a compliment.",
             "You cannot finish one application per session → keep the same CV and change only the top 3 lines, using the exact words of the job ad."
           ]
@@ -1027,20 +1201,38 @@
         {
           "num": 3,
           "objective": "Nearby organizations and introductions",
-          "kpi": "aim for 5 introduction requests and 2 applications",
+          "kpi": "aim for 5 introduction requests, 2 applications and 1 exercise from the job",
           "hours": [
             [
-              "List about ten organizations that hire for your target jobs. Start with {company_sources}.",
-              "In each one, find one or two people in the team that interests you.",
+              {
+                "any": [
+                  "**Who hires:** {employer1b} Find two people there to write to.",
+                  "List about ten organizations that hire for your target jobs. Start with {company_sources}."
+                ]
+              },
               "Ask people you already know for 5 introductions (template 3)."
             ],
             [
-              "Read 5 job ads and rank them from best to worst fit.",
-              "Send a targeted application to the top two."
+              {
+                "any": [
+                  "Also search for {job2} under these names: {titles2}. Look on {offer_sites} and keep two ads.",
+                  "Read 5 job ads and rank them from best to worst fit."
+                ]
+              },
+              {
+                "any": [
+                  "Send an application to each of these two ads for {job2}.",
+                  "Send a targeted application to these two ads."
+                ]
+              }
             ],
             [
-              "Do a 3-question mock interview, with a peer or by recording yourself.",
-              "Note the two answers that lack a specific example, and find that example."
+              {
+                "any": [
+                  "**Exercise for {job1}:** {exercise1}",
+                  "Note the two answers that lack a specific example, and find that example."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1056,10 +1248,21 @@
           "hours": [
             [
               "Follow up on messages unanswered for a week (template 2).",
-              "Have or schedule 2 coffee chats. Three questions are enough: what does your week look like, how were you hired, what is missing from my CV?"
+              {
+                "any": [
+                  "Have or schedule 2 coffee chats with people who work as {job1}. Ask: what does your week look like, how were you hired, what is missing from my CV?",
+                  "Have or schedule 2 coffee chats. Three questions are enough: what does your week look like, how were you hired, what is missing from my CV?"
+                ]
+              }
             ],
             [
-              "Send 2 applications. First rework the part of your CV that the ads ask for most and that you show least.",
+              {
+                "any": [
+                  "Send 2 applications for {job1}. First rework the part of your CV these ads ask for most.",
+                  "Send 2 applications. First rework the part of your CV that the ads ask for most and that you show least."
+                ]
+              },
+              "{need2}",
               {
                 "when": {
                   "fr": true,
@@ -1084,8 +1287,12 @@
               }
             ],
             [
-              "Do a full mock interview of about twenty minutes and record it.",
-              "Review the month: messages, replies, conversations, applications. What got replies?",
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1c} Tell a similar case of your own, in one minute.",
+                  "Do a full mock interview of about twenty minutes and record it."
+                ]
+              },
               "Decide on one single thing to change in month 2: the target job, the message or the CV."
             ]
           ],
@@ -1105,35 +1312,68 @@
               "Schedule 2 coffee chats, if possible with {referralFocus}."
             ],
             [
-              "Send 2 applications, only to ads where you meet most of the criteria.",
-              "Compare your month 1 applications: which ones got a reply, and what do they have in common?"
+              {
+                "any": [
+                  "Send 2 applications for {job2}, only where you meet most of the criteria.",
+                  "Send 2 applications, only to ads where you meet most of the criteria."
+                ]
+              },
+              {
+                "any": [
+                  "Skill to show: {gap2}. Set a date for a small project or a short course.",
+                  "Compare your month 1 applications: which ones got a reply, and what do they have in common?"
+                ]
+              }
             ],
             [
-              "Rework your weakest answer from month 1, building on {interviewFocus}.",
-              "Write your first STAR story (situation, task, action, result): a problem you solved."
+              {
+                "any": [
+                  "**Task of the post ({job2}):** {mission2a} Tell a similar case of your own, in one minute.",
+                  "Write your first STAR story (situation, task, action, result): a problem you solved."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Still few interviews → pause cold applications for a week. Have 2 informational interviews first to check your positioning.",
             "No interview yet → your CV is the bottleneck. Make the summary start with the target job title, not your background."
           ]
         },
         {
           "num": 6,
-          "objective": "STAR story bank and first portfolio pieces",
-          "kpi": "aim for 10 outreaches, 2 applications and 2 new STAR stories",
+          "objective": "An exercise from the job and the first portfolio pieces",
+          "kpi": "aim for 10 contacts, 2 applications and 1 exercise from the job",
           "hours": [
             [
-              "Write to 10 people in organizations close to {fieldName}. Mention a specific project or article in half of the messages.",
-              "Have one coffee chat and ask at the end: “Who would you suggest I talk to?”"
+              {
+                "any": [
+                  "Write to 10 people, starting with these employers: {employer2a}",
+                  "Write to 10 people in organizations close to {fieldName}. Mention a specific project or article in half of the messages."
+                ]
+              },
+              {
+                "any": [
+                  "Have one coffee chat about the job {job2} and ask at the end: “Who would you suggest I talk to?”",
+                  "Have one coffee chat and ask at the end: “Who would you suggest I talk to?”"
+                ]
+              }
             ],
             [
-              "Send 2 applications, one of them through someone you know.",
+              {
+                "any": [
+                  "Send 2 applications, one for {job1} and one for {job2}, one of them through someone you know.",
+                  "Send 2 applications, one of them through someone you know."
+                ]
+              },
               "Start building {portfolioFocus}."
             ],
             [
-              "Write two STAR stories: a failure you recovered from, a piece of work done with non-scientists.",
+              {
+                "any": [
+                  "**Exercise for {job2}:** {exercise2}",
+                  "Write two STAR stories: a failure you recovered from, a piece of work done with non-scientists."
+                ]
+              },
               "{w6_drill}"
             ]
           ],
@@ -1150,71 +1390,103 @@
           "hours": [
             [
               "Identify 5 people in your network who can introduce you to a target organization and write to them (template 3).",
-              "Contact the people recommended to you during your coffee chats, mentioning who sent you."
+              {
+                "any": [
+                  "**Who hires:** {employer1c} Find two people there to write to.",
+                  "Contact the people recommended to you during your coffee chats, mentioning who sent you."
+                ]
+              }
             ],
             [
-              "Send 2 applications, first where someone can recommend you.",
-              "List your open applications with, for each one, the next step and a follow-up date."
+              "Send 2 applications, first where someone can recommend you."
             ],
             [
-              "Do a full mock interview, with a peer if you can. Work mostly on the opening and the close.",
-              "Write two STAR stories: a result obtained in {fieldName}, work under pressure.",
-              "{w7_drill}"
+              {
+                "any": [
+                  "**Task of the post ({job2}):** {mission2b} Tell a similar case of your own, in one minute.",
+                  "Write two STAR stories: a result obtained in {fieldName}, work under pressure."
+                ]
+              },
+              {
+                "any": [
+                  "Do a full mock interview for {job1}, with a peer if you can.",
+                  "Do a full mock interview, with a peer if you can. Work mostly on the opening and the close."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Few interviews by the end of week 7 → put most of your effort into applications backed by an introduction.",
-            "Introduction requests ignored → your ask is vague or premature. Help first (share their content, introduce someone)."
+            "Few interviews by the end of week 7 → put most of your effort into applications backed by an introduction."
           ]
         },
         {
           "num": 8,
           "objective": "Offer preparation and salary research",
-          "kpi": "aim for 10 outreaches, 2 applications and a complete STAR bank",
+          "kpi": "aim for 10 contacts, 2 applications and a salary range",
           "hours": [
             [
-              "Write to 10 people, first in organizations where you have an open application.",
+              {
+                "any": [
+                  "Write to 10 people, starting with these employers: {employer2b}",
+                  "Write to 10 people, first in organizations where you have an open application."
+                ]
+              },
               "Schedule a coffee chat with someone recently hired by one of them: they know the hiring process."
             ],
             [
-              "Look up salaries for your target jobs: {salary_sources}. Write down a range and your minimum.",
+              {
+                "any": [
+                  "Read the salaries on the {paid_job} page, then check with {salary_sources}. Note a range and your minimum.",
+                  "Look up salaries for your target jobs: {salary_sources}. Write down a range and your minimum."
+                ]
+              },
               "Send 2 applications."
             ],
             [
-              "Practice late-stage questions: “Why us?”, “What are your salary expectations?”",
-              "Write your last two STAR stories: a concrete result, an initiative you took.",
-              "Review month 2: which channel got you interviews? Give it more time in month 3."
+              "Practice late-stage questions: “Why us?”, “What are your salary expectations?”"
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "No offer in sight after 8 weeks → do not panic, but correct course. Schedule 2 informational interviews within two weeks to check your positioning.",
-            "Still few interviews → send this week's 2 applications to neighboring roles to see whether another title works better."
+            "No offer in sight after 8 weeks → do not panic, but correct course. Schedule 2 informational interviews within two weeks to check your positioning."
           ]
         },
         {
           "num": 9,
           "objective": "Keep every process moving",
-          "kpi": "aim for 10 outreaches, 2 applications and 1 final-round simulation",
+          "kpi": "aim for 2 ads from your third path, 2 applications and follow-ups",
           "hours": [
             [
-              "Write to 10 people, even if one hiring process is going well: it can stop overnight.",
+              {
+                "any": [
+                  "Also search for {job3} under these names: {titles3}. Look on {offer_sites} and keep two ads.",
+                  "Write to 10 people, even if one hiring process is going well: it can stop overnight."
+                ]
+              },
               "Send a brief follow-up to every recruiter who has been silent for a week."
             ],
             [
-              "Send 2 applications, even if you are waiting for an answer.",
+              {
+                "any": [
+                  "Send 2 applications for {job3}, even if you are waiting for an answer elsewhere.",
+                  "Send 2 applications, even if you are waiting for an answer."
+                ]
+              },
               "Study the organization where you are furthest along: recent news, products or missions, team. Prepare your “Why us?”"
             ],
             [
-              "Simulate the final interview for this job, with a peer playing the recruiter if you can.",
-              "Prepare 3 questions to ask, for example: “What does success look like in the first months?”"
+              {
+                "any": [
+                  "**Task of the post ({job1}):** {mission1d} Tell a similar case of your own, in one minute.",
+                  "Simulate the final interview for this job, with a peer playing the recruiter if you can."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Tempted to slow down because “one process is going well” → until you have a written, signed offer, keep going.",
-            "No final interview by the end of week 9 → keep the next 2 applications for roles where someone can recommend you."
+            "Tempted to slow down because “one process is going well” → until you have a written, signed offer, keep going."
           ]
         },
         {
@@ -1223,11 +1495,20 @@
           "kpi": "aim for 10 outreaches, 2 applications and an offer evaluation grid",
           "hours": [
             [
-              "Write to 10 people in your 3 priority organizations and at their competitors.",
-              "Thank the people who interviewed you, with a useful article or idea (template 4)."
+              {
+                "any": [
+                  "Write to 10 people, starting with these employers: {employer3a}",
+                  "Write to 10 people in your 3 priority organizations and at their competitors."
+                ]
+              }
             ],
             [
-              "Send 2 applications to keep leads open.",
+              {
+                "any": [
+                  "Send 2 applications to keep leads open: one for {job1}, one for {job3}.",
+                  "Send 2 applications to keep leads open."
+                ]
+              },
               "Write your decision grid: minimum salary, tasks, location, team, prospects. Rank these criteria."
             ],
             [
@@ -1237,8 +1518,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Offer received but it feels low → do not accept on the spot. Say: “Thank you, I am very interested in this offer. Could I have a few days to consider it?” Then negotiate with your script.",
-            "No written offer yet → keep the same rhythm until signature."
+            "Offer received but it feels low → do not accept on the spot. Say: “Thank you, I am very interested in this offer. Could I have a few days to consider it?” Then negotiate with your script."
           ]
         },
         {
@@ -1247,16 +1527,19 @@
           "kpi": "decision on the offer, or 2 backup applications",
           "hours": [
             [
-              "Follow up on open processes: a second offer is your best argument in a negotiation.",
-              "Keep some outreach going until the contract is signed."
+              "Follow up on open processes: a second offer is your best argument in a negotiation."
             ],
             [
               "Do you have an offer? Negotiate before signing and read the whole contract: trial period, notice, non-compete, intellectual property.",
               "No offer yet? Send 2 applications and ask for 2 introductions."
             ],
             [
-              "List what you must finish or hand over before you leave.",
-              "{w11_research}"
+              {
+                "any": [
+                  "**Exercise for {job3}:** {exercise3}",
+                  "List what you must finish or hand over before you leave."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1279,8 +1562,7 @@
               "No offer yet: choose the channel and the job that got you the most interviews, and build the next month on them."
             ],
             [
-              "Write a one-page review: what worked, what did not, what you would change.",
-              "{w12_relationships}"
+              "Write a one-page review: what worked, what did not, what you would change."
             ]
           ],
           "micro_prompts": false,
@@ -1617,5 +1899,15 @@
       "fallback": "master's graduates"
     }
   },
-  "careers_default": "roles such as {targetRoles}"
+  "careers_default": "roles such as {targetRoles}",
+  "needs": {
+    "years": {
+      "one": "The most accessible ads for {job} ask for about 1 year of experience. List what may count: internship, contract, project with a company.",
+      "many": "The most accessible ads for {job} ask for about {years} years of experience. List what may count: internship, contract, project with a company."
+    },
+    "credential": "The ads for {job} ask for this: {label}. Check whether you have it, or how to get it, before applying.",
+    "french": "The {job} post is mostly done in French. Sign up for a professional French course this week.",
+    "field": "Your field is not the most common one for {job}. Write one sentence that makes the link, and put it at the top of your CV."
+  },
+  "closed_ad": "If the ad named here is closed, take a similar one."
 }

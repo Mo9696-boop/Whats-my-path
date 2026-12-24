@@ -125,7 +125,7 @@ export async function resultBody(row: SubmissionRow, deps: Deps, lang: Lang, tar
         texts: {
           lang,
           analysis: buildTemplateAnalysis(row.answers, profileId, lang),
-          roadmap: buildRoadmap(row.answers, profileId, lang, roadmapContext(careers, content, lang)),
+          roadmap: buildRoadmap(row.answers, profileId, lang, roadmapContext(row.answers, careers, content, lang)),
         },
       }
     : {};

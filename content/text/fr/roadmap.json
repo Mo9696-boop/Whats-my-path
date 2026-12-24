@@ -491,7 +491,12 @@
               },
               "Listez une dizaine de savoir-faire utilisés dans votre recherche : des actions (concevoir une expérience, analyser des données, encadrer un stagiaire, présenter), pas des sujets.",
               "Marquez ceux que vous aimez faire et ceux que vous préféreriez ne plus faire.",
-              "Relisez vos pistes sur ce site et notez les 3 métiers qui vous intriguent le plus."
+              {
+                "any": [
+                  "Lisez les fiches de vos trois premières pistes : {job1}, {job2}, {job3}. Notez ce qui vous intrigue.",
+                  "Relisez vos pistes sur ce site et notez les 3 métiers qui vous intriguent le plus."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -503,14 +508,24 @@
           "kpi": "3 fiches d'une demi-page",
           "hours": [
             [
-              "Pour chacun de vos 3 métiers, lisez 2 ou 3 offres réelles sur {offer_sites}.",
-              "Notez pour chaque métier : les missions, les compétences demandées, le vocabulaire qui revient.",
+              {
+                "any": [
+                  "Cherchez aussi {job1} sous ces noms : {titles1}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Pour chacun de vos 3 métiers, lisez 2 ou 3 offres réelles sur {offer_sites}."
+                ]
+              },
+              {
+                "any": [
+                  "Cherchez aussi {job2} sous ces noms : {titles2}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Notez pour chaque métier : les missions, les compétences demandées, le vocabulaire qui revient."
+                ]
+              },
               "Écrivez une phrase : ce qui vous attire, ce qui vous rebute.",
               {
                 "when": {
                   "gaps": true
                 },
-                "text": "Pour le métier « {career1} », il vous manque encore : {gaps}. Choisissez une de ces compétences et notez comment l'acquérir ou la montrer."
+                "text": "Pour le métier « {career1} », voici ce qui vous manque d'abord : {gaps}. Choisissez une de ces compétences et notez comment la montrer."
               }
             ]
           ],
@@ -524,7 +539,7 @@
           "hours": [
             [
               "Parcourez {ed_training}.",
-              "Inscrivez-vous à une formation ou à un atelier dans les trois prochains mois.",
+              "{need1}",
               "Notez l'adresse de {advice_service} : vous en aurez besoin plus tard."
             ]
           ],
@@ -539,11 +554,17 @@
             [
               "Relisez vos trois fiches. Gardez-en deux et écrivez en cinq lignes pourquoi.",
               "Listez une dizaine de personnes qui exercent ces métiers : {alumni}.",
-              "Ajoutez-les à l'onglet « Personnes » de votre tableau de suivi."
+              {
+                "any": [
+                  "Cherchez aussi {job3} sous ces noms : {titles3}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Ajoutez-les à l'onglet « Personnes » de votre tableau de suivi."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
+            "**Erreur fréquente pour {job1} :** {mistake}",
             "Aucun métier ne vous attire → ce n'est pas un échec. Reprenez les 10 autres pistes de votre résultat et refaites la semaine 2 avec deux d'entre elles."
           ]
         },
@@ -553,9 +574,13 @@
           "kpi": "3 messages envoyés",
           "hours": [
             [
-              "Choisissez 3 personnes dans votre liste, en commençant par celles avec qui vous avez un point commun (laboratoire, école, ville).",
-              "Adaptez le modèle 1 à chacune : une phrase sur ce qui vous a amené vers elle, une demande de 15 minutes.",
-              "Envoyez les 3 messages et notez-les dans votre tableau de suivi."
+              {
+                "any": [
+                  "**Qui recrute :** {employer1a} Trouvez-y deux personnes à qui écrire.",
+                  "Choisissez 3 personnes dans votre liste, en commençant par celles avec qui vous avez un point commun (laboratoire, école, ville)."
+                ]
+              },
+              "Adaptez le modèle 1 à chacune : une phrase sur ce qui vous a amené vers elle, une demande de 15 minutes."
             ]
           ],
           "micro_prompts": false,
@@ -568,8 +593,13 @@
           "hours": [
             [
               "Préparez 5 questions : une journée type, le parcours jusqu'au poste, les compétences qui comptent vraiment, ce qui a surpris, à qui parler ensuite.",
-              "Relancez avec le modèle 2 les personnes qui n'ont pas répondu depuis une semaine.",
-              "Si une conversation est fixée, relisez le profil de la personne et notez ce que vous voulez apprendre."
+              {
+                "any": [
+                  "Demandez aussi si cette mission prend vraiment une grande part du poste : {mission1a}",
+                  "Si une conversation est fixée, relisez le profil de la personne et notez ce que vous voulez apprendre."
+                ]
+              },
+              "Relancez avec le modèle 2 les personnes qui n'ont pas répondu depuis une semaine."
             ]
           ],
           "micro_prompts": false,
@@ -584,7 +614,12 @@
           "hours": [
             [
               "Réécrivez votre titre et la section « Infos » de LinkedIn (voir la liste de préparation). Inutile de signaler que vous cherchez un emploi.",
-              "Traduisez trois lignes de votre parcours en langage simple : ce que vous avez fait, et ce que cela a permis.",
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1b} Racontez un cas vécu proche, en une minute.",
+                  "Traduisez trois lignes de votre parcours en langage simple : ce que vous avez fait, et ce que cela a permis."
+                ]
+              },
               "Menez votre premier entretien d'information si la date tombe cette semaine, puis notez ce que vous avez appris."
             ]
           ],
@@ -597,7 +632,12 @@
           "kpi": "2 conversations au total",
           "hours": [
             [
-              "Menez ou fixez une deuxième conversation.",
+              {
+                "any": [
+                  "Menez ou fixez une deuxième conversation, sur le métier {job2}.",
+                  "Menez ou fixez une deuxième conversation."
+                ]
+              },
               "Comparez ce que vous avez entendu avec vos fiches métiers : qu'est-ce qui a changé ?",
               "Envoyez un mot de remerciement à chaque personne qui vous a accordé du temps."
             ]
@@ -613,8 +653,12 @@
           "kpi": "1 petit exercice terminé",
           "hours": [
             [
-              "Choisissez un petit exercice proche du métier visé, par exemple {portfolioFocus}.",
-              "Faites-en une première version en une séance : l'objectif est d'essayer, pas d'être parfait.",
+              {
+                "any": [
+                  "**Exercice pour {job1} :** {exercise1}",
+                  "Choisissez un petit exercice proche du métier visé, par exemple {portfolioFocus}."
+                ]
+              },
               "Notez ce qui vous a plu et ce qui vous a coûté."
             ]
           ],
@@ -629,7 +673,12 @@
             [
               "Écrivez à une personne qui exerce le métier qui vous attire le plus, si possible quelqu'un qui recrute.",
               "Préparez une question précise : « Si vous receviez ma candidature dans un an, qu'est-ce qui ferait la différence ? »",
-              "Notez sa réponse : c'est votre liste de compétences à renforcer d'ici la fin de votre contrat."
+              {
+                "any": [
+                  "Compétence à montrer : {gap2}. Fixez une date pour un petit projet ou une formation courte.",
+                  "Notez sa réponse : c'est votre liste de compétences à renforcer d'ici la fin de votre contrat."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -642,7 +691,12 @@
           "hours": [
             [
               "À partir de votre document de la liste de préparation, écrivez un CV de 2 pages maximum.",
-              "Reprenez le vocabulaire des offres lues en semaine 2.",
+              {
+                "any": [
+                  "**Exercice pour {job2} :** {exercise2}",
+                  "Reprenez le vocabulaire des offres lues en semaine 2."
+                ]
+              },
               "Demandez une relecture à une personne rencontrée pendant ces semaines, ou à {advice_service}."
             ]
           ],
@@ -697,12 +751,23 @@
                 },
                 "text": "« {career1} » est une piste à plus long terme. Lisez d'abord la fiche du métier « {step} » : c'est l'étape que vise ce plan."
               },
-              "Relisez vos pistes et choisissez deux familles de métiers à préparer.",
-              "Pour chacune, lisez 4 ou 5 offres sur {offer_sites}. Notez les compétences et le vocabulaire qui reviennent."
+              {
+                "any": [
+                  "Choisissez deux métiers à préparer, par exemple {job1} et {job2}.",
+                  "Relisez vos pistes et choisissez deux familles de métiers à préparer."
+                ]
+              },
+              {
+                "any": [
+                  "Cherchez aussi {job1} sous ces noms : {titles1}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Pour chacune, lisez 4 ou 5 offres sur {offer_sites}. Notez les compétences et le vocabulaire qui reviennent."
+                ]
+              }
             ],
             [
               "Mettez en place votre tableau de suivi (voir la liste de préparation).",
-              "Faites l'inventaire de vos savoir-faire de recherche : des actions, pas des sujets."
+              "Faites l'inventaire de vos savoir-faire de recherche : des actions, pas des sujets.",
+              "{need1}"
             ]
           ],
           "micro_prompts": false,
@@ -715,7 +780,12 @@
           "hours": [
             [
               "Listez une quinzaine de personnes à contacter dans les prochains mois : {alumni}, contacts industriels du laboratoire, intervenants de séminaires.",
-              "Notez pour chacune ce qui vous relie à elle."
+              {
+                "any": [
+                  "**Qui recrute :** {employer1a} Trouvez-y deux personnes à qui écrire.",
+                  "Notez pour chacune ce qui vous relie à elle."
+                ]
+              }
             ],
             [
               "Écrivez votre CV maître à partir de votre inventaire.",
@@ -724,7 +794,7 @@
                 "when": {
                   "gaps": true
                 },
-                "text": "Pour le métier « {career1} », il vous manque encore : {gaps}. Choisissez une de ces compétences et notez comment l'acquérir ou la montrer."
+                "text": "Pour le métier « {career1} », voici ce qui vous manque d'abord : {gaps}. Choisissez une de ces compétences et notez comment la montrer."
               }
             ]
           ],
@@ -754,16 +824,26 @@
           "kpi": "3 messages envoyés",
           "hours": [
             [
-              "Envoyez 3 messages à partir du modèle 1, en commençant par les personnes les plus proches de vous.",
-              "Notez-les avec une date de relance."
+              "Envoyez 3 messages à partir du modèle 1, en commençant par les personnes les plus proches de vous."
             ],
             [
-              "Bilan du mois : vos deux familles de métiers tiennent-elles toujours ?",
-              "Enregistrez-vous en train de dire votre présentation de 90 secondes. Réécoutez et simplifiez."
+              {
+                "any": [
+                  "Bilan du mois : {job1} et {job2} vous attirent-ils toujours ?",
+                  "Bilan du mois : vos deux familles de métiers tiennent-elles toujours ?"
+                ]
+              },
+              {
+                "any": [
+                  "**Exercice pour {job1} :** {exercise1}",
+                  "Enregistrez-vous en train de dire votre présentation de 90 secondes. Réécoutez et simplifiez."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
+            "**Erreur fréquente pour {job1} :** {mistake}",
             "Une famille de métiers ne vous attire plus → remplacez-la maintenant plutôt que de la traîner jusqu'au mois 3."
           ]
         },
@@ -774,11 +854,21 @@
           "hours": [
             [
               "Relancez avec le modèle 2 les personnes sans réponse depuis une semaine.",
-              "Envoyez 2 ou 3 nouveaux messages."
+              {
+                "any": [
+                  "**Qui recrute :** {employer1b} Trouvez-y deux personnes à qui écrire.",
+                  "Envoyez 2 ou 3 nouveaux messages."
+                ]
+              }
             ],
             [
               "Préparez vos questions d'entretien d'information : journée type, parcours, compétences qui comptent, manière de recruter, à qui parler ensuite.",
-              "Écrivez votre première histoire STAR : situation, tâche, actions, résultat concret."
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1a} Racontez un cas vécu proche, en une minute.",
+                  "Écrivez votre première histoire STAR : situation, tâche, actions, résultat concret."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -790,12 +880,26 @@
           "kpi": "1 conversation menée",
           "hours": [
             [
-              "Menez votre première conversation. Terminez par : « À qui me conseilleriez-vous de parler ? »",
-              "Envoyez un remerciement le jour même."
+              {
+                "any": [
+                  "Menez votre première conversation, sur le métier {job1}. Terminez par : « À qui me conseilleriez-vous de parler ? »",
+                  "Menez votre première conversation. Terminez par : « À qui me conseilleriez-vous de parler ? »"
+                ]
+              }
             ],
             [
-              "Préparez deux versions ciblées de votre CV, une par famille de métiers.",
-              "Notez ce que la conversation vous a appris sur le vocabulaire du métier et reportez-le dans le CV."
+              {
+                "any": [
+                  "Cherchez aussi {job2} sous ces noms : {titles2}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Notez ce que la conversation vous a appris sur le vocabulaire du métier et reportez-le dans le CV."
+                ]
+              },
+              {
+                "any": [
+                  "Préparez deux versions de votre CV : une pour {job1}, une pour {job2}.",
+                  "Préparez deux versions ciblées de votre CV, une par famille de métiers."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -808,10 +912,20 @@
           "hours": [
             [
               "Renseignez-vous sur la manière de recruter dans vos métiers cibles : étapes, calendrier, épreuves (étude de cas, test technique, mise en situation).",
-              "Envoyez 2 nouveaux messages."
+              {
+                "any": [
+                  "**Qui recrute :** {employer2a} Trouvez-y deux personnes à qui écrire.",
+                  "Envoyez 2 nouveaux messages."
+                ]
+              }
             ],
             [
-              "Écrivez deux autres histoires STAR : un obstacle surmonté, une collaboration avec des non-spécialistes.",
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1b} Racontez un cas vécu proche, en une minute.",
+                  "Écrivez deux autres histoires STAR : un obstacle surmonté, une collaboration avec des non-spécialistes."
+                ]
+              },
               "Entraînez-vous à voix haute sur : « Pourquoi quitter la recherche ? » ou « Pourquoi ce poste ? »"
             ]
           ],
@@ -824,12 +938,22 @@
           "kpi": "2 conversations au total",
           "hours": [
             [
-              "Menez une deuxième conversation, si possible dans l'autre famille de métiers.",
+              {
+                "any": [
+                  "Menez une deuxième conversation, sur le métier {job2}.",
+                  "Menez une deuxième conversation, si possible dans l'autre famille de métiers."
+                ]
+              },
               "Demandez une mise en relation à une personne déjà rencontrée (modèle 3)."
             ],
             [
-              "Bilan du mois : quelle famille de métiers vous attire le plus après ces conversations ?",
-              "Choisissez 1 ou 2 intitulés de poste précis pour le mois 3."
+              "Choisissez 1 ou 2 intitulés de poste précis pour le mois 3.",
+              {
+                "any": [
+                  "**Exercice pour {job2} :** {exercise2}",
+                  "Bilan du mois : quelle famille de métiers vous attire le plus après ces conversations ?"
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -843,12 +967,21 @@
           "kpi": "2 candidatures tests",
           "hours": [
             [
-              "Choisissez 2 offres très proches de votre cible et envoyez une candidature ciblée pour chacune.",
-              "Notez-les dans votre tableau de suivi."
+              {
+                "any": [
+                  "Choisissez une offre pour {job1} et une pour {job2}, puis envoyez une candidature ciblée à chacune.",
+                  "Choisissez 2 offres très proches de votre cible et envoyez une candidature ciblée pour chacune."
+                ]
+              }
             ],
             [
               "Écrivez une lettre de motivation courte : ce que vous savez faire, pourquoi cette organisation, ce que vous proposez.",
-              "Faites relire votre CV par une personne du secteur ou par {advice_service}."
+              {
+                "any": [
+                  "Compétence à montrer : {gap2}. Fixez une date pour un petit projet ou une formation courte.",
+                  "Faites relire votre CV par une personne du secteur ou par {advice_service}."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -860,8 +993,13 @@
           "kpi": "1 candidature spontanée",
           "hours": [
             [
-              "Repérez 5 organisations qui pourraient vous recruter sans offre publiée, par exemple {company_sources}.",
-              "Pour l'une d'elles, trouvez la bonne personne à qui écrire (responsable d'équipe, pas seulement les ressources humaines)."
+              {
+                "any": [
+                  "**Qui recrute :** {employer1c} Trouvez-y deux personnes à qui écrire.",
+                  "Repérez 5 organisations qui pourraient vous recruter sans offre publiée, par exemple {company_sources}."
+                ]
+              },
+              "Choisissez l'une de ces organisations et trouvez à qui écrire : un responsable d'équipe, pas seulement les ressources humaines."
             ],
             [
               "Écrivez une candidature spontanée courte, centrée sur un problème que vous pouvez les aider à résoudre.",
@@ -887,11 +1025,21 @@
           "kpi": "1 entretien blanc",
           "hours": [
             [
-              "Demandez un entretien blanc à un pair, à une personne rencontrée ou à {advice_service}.",
+              {
+                "any": [
+                  "Demandez un entretien blanc pour {job1} à un pair, à une personne rencontrée ou à {advice_service}.",
+                  "Demandez un entretien blanc à un pair, à une personne rencontrée ou à {advice_service}."
+                ]
+              },
               "Renseignez-vous sur les salaires de vos postes cibles : {salary_sources}."
             ],
             [
-              "Passez l'entretien blanc et notez les trois points à travailler.",
+              {
+                "any": [
+                  "**Mission du poste ({job2}) :** {mission2a} Racontez un cas vécu proche, en une minute.",
+                  "Passez l'entretien blanc et notez les trois points à travailler."
+                ]
+              },
               "Retravaillez la réponse la plus faible et enregistrez-vous à nouveau."
             ]
           ],
@@ -932,6 +1080,7 @@
             ],
             [
               "Écrivez votre plan pour les 6 derniers mois : intitulés visés, organisations prioritaires, personnes à recontacter.",
+              "{need2}",
               "Notez la date à laquelle il vous restera 6 mois : ce jour-là, refaites ce diagnostic pour passer au rythme Recherche active."
             ]
           ],
@@ -960,7 +1109,7 @@
         {
           "num": 1,
           "objective": "Mise en place, ciblage et profil LinkedIn",
-          "kpi": "visez 10 prises de contact et un CV adapté à 2 offres",
+          "kpi": "visez 10 prises de contact et 2 offres gardées",
           "hours": [
             [
               {
@@ -979,13 +1128,23 @@
               "Envoyez-leur une demande de connexion, avec une phrase qui dit pourquoi vous écrivez à cette personne en particulier (modèle 1). Notez les noms et les dates dans votre tableau de suivi."
             ],
             [
-              "Trouvez 3 offres pour ces métiers sur {offer_sites}. Gardez les deux qui vous ressemblent le plus.",
-              "Relevez les mots qui reviennent dans ces offres et cochez ceux que votre CV contient déjà.",
-              "Réécrivez les 3 premières lignes de votre CV avec ces mots."
+              {
+                "any": [
+                  "Cherchez aussi {job1} sous ces noms : {titles1}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Trouvez 3 offres pour ces métiers sur {offer_sites}. Gardez les deux qui vous ressemblent le plus."
+                ]
+              },
+              "{need1}",
+              "Réécrivez les 3 premières lignes de votre CV avec les mots de ces offres."
             ],
             [
               "Enregistrez-vous : « Présentez-vous en 90 secondes. » Réécoutez, supprimez le jargon, recommencez une fois.",
-              "Écrivez un court post LinkedIn : ce que votre recherche a permis, expliqué à quelqu'un d'un autre métier."
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1a} Racontez un cas vécu proche, en une minute.",
+                  "Écrivez un court post LinkedIn : ce que votre recherche a permis, expliqué à quelqu'un d'un autre métier."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1000,26 +1159,41 @@
           "kpi": "visez 10 prises de contact, 2 candidatures et 2 réponses d'entretien enregistrées",
           "hours": [
             [
-              "Envoyez 10 messages, chacun avec un détail propre à la personne : un projet, un article, un changement de poste.",
+              {
+                "any": [
+                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer1a}",
+                  "Envoyez 10 messages, chacun avec un détail propre à la personne : un projet, un article, un changement de poste."
+                ]
+              },
               "Répondez aux personnes qui ont accepté votre demande et proposez un appel de 15 minutes."
             ],
             [
-              "Envoyez vos 2 premières candidatures, une par séance, aux offres gardées la semaine dernière.",
+              {
+                "any": [
+                  "Envoyez vos 2 premières candidatures pour {job1}, une par séance.",
+                  "Envoyez vos 2 premières candidatures, une par séance, aux offres gardées la semaine dernière."
+                ]
+              },
               "Pour chacune, adaptez le premier tiers du CV avec les prompts ci-dessous. N'ajoutez que ce que vous savez vraiment faire.",
               {
                 "when": {
                   "gaps": true
                 },
-                "text": "Pour le métier « {career1} », il vous manque encore : {gaps}. Choisissez une de ces compétences et notez comment l'acquérir ou la montrer."
+                "text": "Pour le métier « {career1} », voici ce qui vous manque d'abord : {gaps}. Choisissez une de ces compétences et notez comment la montrer."
               }
             ],
             [
-              "Préparez deux questions d'entretien, « Racontez une réussite » et « Racontez un désaccord », puis enregistrez vos réponses.",
-              "Résumez votre principale réussite de recherche en un paragraphe : le problème, ce que vous avez fait, ce que cela a changé."
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1b} Racontez un cas vécu proche, en une minute.",
+                  "Préparez deux questions d'entretien, « Racontez une réussite » et « Racontez un désaccord », puis enregistrez vos réponses."
+                ]
+              }
             ]
           ],
           "micro_prompts": true,
           "triggers": [
+            "**Erreur fréquente pour {job1} :** {mistake}",
             "Presque aucune réponse → testez une accroche fondée sur un problème plutôt que sur un compliment.",
             "Vous n'arrivez pas à terminer une candidature par séance → gardez le même CV et ne changez que les 3 premières lignes, avec les mots exacts de l'offre."
           ]
@@ -1027,20 +1201,38 @@
         {
           "num": 3,
           "objective": "Organisations proches de vous et mises en relation",
-          "kpi": "visez 5 demandes de mise en relation et 2 candidatures",
+          "kpi": "visez 5 demandes de mise en relation, 2 candidatures et 1 exercice du métier",
           "hours": [
             [
-              "Listez une dizaine d'organisations qui recrutent pour vos métiers cibles. Commencez par {company_sources}.",
-              "Dans chacune, repérez une ou deux personnes de l'équipe qui vous intéresse.",
+              {
+                "any": [
+                  "**Qui recrute :** {employer1b} Trouvez-y deux personnes à qui écrire.",
+                  "Listez une dizaine d'organisations qui recrutent pour vos métiers cibles. Commencez par {company_sources}."
+                ]
+              },
               "Demandez 5 mises en relation à des personnes que vous connaissez déjà (modèle 3)."
             ],
             [
-              "Lisez 5 offres et classez-les, de celle qui vous correspond le mieux à celle qui vous correspond le moins.",
-              "Envoyez une candidature ciblée aux deux premières."
+              {
+                "any": [
+                  "Cherchez aussi {job2} sous ces noms : {titles2}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Lisez 5 offres et classez-les, de celle qui vous correspond le mieux à celle qui vous correspond le moins."
+                ]
+              },
+              {
+                "any": [
+                  "Envoyez une candidature à chacune de ces deux offres pour {job2}.",
+                  "Envoyez une candidature ciblée à ces deux offres."
+                ]
+              }
             ],
             [
-              "Faites un entretien blanc de 3 questions, avec un pair ou en vous enregistrant.",
-              "Notez les deux réponses où il manque un exemple précis, et trouvez cet exemple."
+              {
+                "any": [
+                  "**Exercice pour {job1} :** {exercise1}",
+                  "Notez les deux réponses où il manque un exemple précis, et trouvez cet exemple."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1056,10 +1248,21 @@
           "hours": [
             [
               "Relancez les messages restés sans réponse depuis une semaine (modèle 2).",
-              "Menez ou fixez 2 cafés réseau. Trois questions suffisent : à quoi ressemble votre semaine, comment avez-vous été recruté, que manque-t-il à mon CV ?"
+              {
+                "any": [
+                  "Menez ou fixez 2 cafés réseau avec des personnes qui exercent le métier {job1}. Demandez : à quoi ressemble votre semaine, comment avez-vous été recruté, que manque-t-il à mon CV ?",
+                  "Menez ou fixez 2 cafés réseau. Trois questions suffisent : à quoi ressemble votre semaine, comment avez-vous été recruté, que manque-t-il à mon CV ?"
+                ]
+              }
             ],
             [
-              "Envoyez 2 candidatures. Reprenez d'abord la partie du CV que les offres demandent le plus et que vous montrez le moins.",
+              {
+                "any": [
+                  "Envoyez 2 candidatures pour {job1}. Reprenez d'abord la partie du CV que ces offres demandent le plus.",
+                  "Envoyez 2 candidatures. Reprenez d'abord la partie du CV que les offres demandent le plus et que vous montrez le moins."
+                ]
+              },
+              "{need2}",
               {
                 "when": {
                   "fr": true,
@@ -1084,8 +1287,12 @@
               }
             ],
             [
-              "Faites un entretien blanc complet d'une vingtaine de minutes et enregistrez-le.",
-              "Faites le bilan du mois : messages, réponses, conversations, candidatures. Qu'est-ce qui a donné des réponses ?",
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1c} Racontez un cas vécu proche, en une minute.",
+                  "Faites un entretien blanc complet d'une vingtaine de minutes et enregistrez-le."
+                ]
+              },
               "Décidez d'une seule chose à changer au mois 2 : le métier visé, le message ou le CV."
             ]
           ],
@@ -1105,35 +1312,68 @@
               "Fixez 2 cafés réseau, si possible avec {referralFocus}."
             ],
             [
-              "Envoyez 2 candidatures, seulement à des offres dont vous remplissez l'essentiel des critères.",
-              "Comparez vos candidatures du mois 1 : lesquelles ont eu une réponse, et qu'ont-elles en commun ?"
+              {
+                "any": [
+                  "Envoyez 2 candidatures pour {job2}, seulement si vous remplissez l'essentiel des critères.",
+                  "Envoyez 2 candidatures, seulement à des offres dont vous remplissez l'essentiel des critères."
+                ]
+              },
+              {
+                "any": [
+                  "Compétence à montrer : {gap2}. Fixez une date pour un petit projet ou une formation courte.",
+                  "Comparez vos candidatures du mois 1 : lesquelles ont eu une réponse, et qu'ont-elles en commun ?"
+                ]
+              }
             ],
             [
-              "Reprenez votre réponse la plus faible du mois 1 en vous appuyant sur {interviewFocus}.",
-              "Écrivez votre première histoire STAR (situation, tâche, action, résultat) : un problème que vous avez résolu."
+              {
+                "any": [
+                  "**Mission du poste ({job2}) :** {mission2a} Racontez un cas vécu proche, en une minute.",
+                  "Écrivez votre première histoire STAR (situation, tâche, action, résultat) : un problème que vous avez résolu."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Toujours peu d'entretiens → suspendez les candidatures à froid pendant une semaine. Menez d'abord 2 entretiens d'information pour vérifier votre positionnement.",
             "Aucun entretien obtenu pour l'instant → votre CV est le goulot. Faites commencer le résumé par l'intitulé du poste visé, pas par votre parcours."
           ]
         },
         {
           "num": 6,
-          "objective": "Banque d'histoires STAR et premières pièces du portfolio",
-          "kpi": "visez 10 prises de contact, 2 candidatures et 2 nouvelles histoires STAR",
+          "objective": "Un exercice du métier et les premières pièces du portfolio",
+          "kpi": "visez 10 prises de contact, 2 candidatures et 1 exercice du métier",
           "hours": [
             [
-              "Écrivez à 10 personnes dans des organisations proches de votre domaine ({fieldName}). Citez un projet ou un article précis dans la moitié des messages.",
-              "Menez un café réseau et demandez à la fin : « À qui me conseilleriez-vous de parler ? »"
+              {
+                "any": [
+                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer2a}",
+                  "Écrivez à 10 personnes dans des organisations proches de votre domaine ({fieldName}). Citez un projet ou un article précis dans la moitié des messages."
+                ]
+              },
+              {
+                "any": [
+                  "Menez un café réseau sur le métier {job2} et demandez à la fin : « À qui me conseilleriez-vous de parler ? »",
+                  "Menez un café réseau et demandez à la fin : « À qui me conseilleriez-vous de parler ? »"
+                ]
+              }
             ],
             [
-              "Envoyez 2 candidatures, dont une en passant par quelqu'un que vous connaissez.",
+              {
+                "any": [
+                  "Envoyez 2 candidatures, une pour {job1} et une pour {job2}, dont une en passant par quelqu'un que vous connaissez.",
+                  "Envoyez 2 candidatures, dont une en passant par quelqu'un que vous connaissez."
+                ]
+              },
               "Commencez à constituer {portfolioFocus}."
             ],
             [
-              "Écrivez deux histoires STAR : un échec dont vous vous êtes relevé, un travail mené avec des non-scientifiques.",
+              {
+                "any": [
+                  "**Exercice pour {job2} :** {exercise2}",
+                  "Écrivez deux histoires STAR : un échec dont vous vous êtes relevé, un travail mené avec des non-scientifiques."
+                ]
+              },
               "{w6_drill}"
             ]
           ],
@@ -1150,71 +1390,103 @@
           "hours": [
             [
               "Identifiez 5 personnes de votre réseau qui peuvent vous présenter à une organisation cible et écrivez-leur (modèle 3).",
-              "Contactez les personnes qu'on vous a recommandées pendant vos cafés réseau, en citant qui vous envoie."
+              {
+                "any": [
+                  "**Qui recrute :** {employer1c} Trouvez-y deux personnes à qui écrire.",
+                  "Contactez les personnes qu'on vous a recommandées pendant vos cafés réseau, en citant qui vous envoie."
+                ]
+              }
             ],
             [
-              "Envoyez 2 candidatures, en priorité là où quelqu'un peut vous recommander.",
-              "Listez vos candidatures en cours avec, pour chacune, la prochaine étape et une date de relance."
+              "Envoyez 2 candidatures, en priorité là où quelqu'un peut vous recommander."
             ],
             [
-              "Faites un entretien blanc complet, avec un pair si possible. Travaillez surtout le début et la fin.",
-              "Écrivez deux histoires STAR : un résultat obtenu dans votre domaine ({fieldName}), un travail sous pression.",
-              "{w7_drill}"
+              {
+                "any": [
+                  "**Mission du poste ({job2}) :** {mission2b} Racontez un cas vécu proche, en une minute.",
+                  "Écrivez deux histoires STAR : un résultat obtenu dans votre domaine ({fieldName}), un travail sous pression."
+                ]
+              },
+              {
+                "any": [
+                  "Faites un entretien blanc complet pour {job1}, avec un pair si possible.",
+                  "Faites un entretien blanc complet, avec un pair si possible. Travaillez surtout le début et la fin."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Peu d'entretiens à la fin de la semaine 7 → passez l'essentiel de votre effort sur les candidatures appuyées par une mise en relation.",
-            "Demandes de mise en relation ignorées → votre demande est floue ou prématurée. Rendez d'abord service (partagez un contenu, présentez quelqu'un)."
+            "Peu d'entretiens à la fin de la semaine 7 → passez l'essentiel de votre effort sur les candidatures appuyées par une mise en relation."
           ]
         },
         {
           "num": 8,
           "objective": "Préparation de l'offre et étude des salaires",
-          "kpi": "visez 10 prises de contact, 2 candidatures et une banque STAR complète",
+          "kpi": "visez 10 prises de contact, 2 candidatures et une fourchette de salaire",
           "hours": [
             [
-              "Écrivez à 10 personnes, d'abord dans les organisations où vous avez une candidature en cours.",
+              {
+                "any": [
+                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer2b}",
+                  "Écrivez à 10 personnes, d'abord dans les organisations où vous avez une candidature en cours."
+                ]
+              },
               "Fixez un café réseau avec une personne recrutée récemment par l'une d'elles : elle connaît le processus de recrutement."
             ],
             [
-              "Cherchez les salaires de vos métiers cibles : {salary_sources}. Notez une fourchette et votre minimum.",
+              {
+                "any": [
+                  "Lisez les salaires de la fiche {paid_job}, puis vérifiez avec {salary_sources}. Notez une fourchette et votre minimum.",
+                  "Cherchez les salaires de vos métiers cibles : {salary_sources}. Notez une fourchette et votre minimum."
+                ]
+              },
               "Envoyez 2 candidatures."
             ],
             [
-              "Entraînez-vous aux questions de fin de parcours : « Pourquoi nous ? », « Quelles sont vos prétentions ? »",
-              "Écrivez vos deux dernières histoires STAR : un résultat concret, une initiative que vous avez prise.",
-              "Faites le bilan du mois 2 : quel canal vous a donné des entretiens ? Consacrez-lui plus de temps au mois 3."
+              "Entraînez-vous aux questions de fin de parcours : « Pourquoi nous ? », « Quelles sont vos prétentions ? »"
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune offre en vue après 8 semaines → pas de panique, mais corrigez le tir. Planifiez 2 entretiens d'information d'ici deux semaines pour vérifier votre positionnement.",
-            "Toujours peu d'entretiens → adressez les 2 candidatures de la semaine à des postes voisins pour voir si un autre intitulé fonctionne mieux."
+            "Aucune offre en vue après 8 semaines → pas de panique, mais corrigez le tir. Planifiez 2 entretiens d'information d'ici deux semaines pour vérifier votre positionnement."
           ]
         },
         {
           "num": 9,
           "objective": "Garder tous les processus en mouvement",
-          "kpi": "visez 10 prises de contact, 2 candidatures et 1 simulation de dernier tour",
+          "kpi": "visez 2 offres de votre troisième piste, 2 candidatures et des relances",
           "hours": [
             [
-              "Écrivez à 10 personnes, même si un recrutement avance bien : il peut s'arrêter du jour au lendemain.",
+              {
+                "any": [
+                  "Cherchez aussi {job3} sous ces noms : {titles3}. Regardez sur {offer_sites} et gardez deux offres.",
+                  "Écrivez à 10 personnes, même si un recrutement avance bien : il peut s'arrêter du jour au lendemain."
+                ]
+              },
               "Relancez brièvement chaque recruteur silencieux depuis une semaine."
             ],
             [
-              "Envoyez 2 candidatures, même si vous attendez une réponse.",
+              {
+                "any": [
+                  "Envoyez 2 candidatures pour {job3}, même si vous attendez une réponse ailleurs.",
+                  "Envoyez 2 candidatures, même si vous attendez une réponse."
+                ]
+              },
               "Étudiez l'organisation la plus avancée : actualités récentes, produits ou missions, équipe. Préparez votre « Pourquoi nous ? »"
             ],
             [
-              "Simulez le dernier entretien pour ce poste, avec un pair dans le rôle du recruteur si possible.",
-              "Préparez 3 questions à poser, par exemple : « À quoi ressemble la réussite sur les premiers mois ? »"
+              {
+                "any": [
+                  "**Mission du poste ({job1}) :** {mission1d} Racontez un cas vécu proche, en une minute.",
+                  "Simulez le dernier entretien pour ce poste, avec un pair dans le rôle du recruteur si possible."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
           "triggers": [
-            "Tentation de ralentir parce qu'« un processus se passe bien » → tant que vous n'avez pas d'offre écrite et signée, continuez.",
-            "Aucun dernier entretien à la fin de la semaine 9 → réservez les 2 candidatures suivantes aux postes où quelqu'un peut vous recommander."
+            "Tentation de ralentir parce qu'« un processus se passe bien » → tant que vous n'avez pas d'offre écrite et signée, continuez."
           ]
         },
         {
@@ -1223,11 +1495,20 @@
           "kpi": "visez 10 prises de contact, 2 candidatures et une grille d'évaluation des offres",
           "hours": [
             [
-              "Écrivez à 10 personnes dans vos 3 organisations prioritaires et chez leurs concurrents.",
-              "Remerciez les personnes qui vous ont reçu en entretien, avec un article ou une idée utile (modèle 4)."
+              {
+                "any": [
+                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer3a}",
+                  "Écrivez à 10 personnes dans vos 3 organisations prioritaires et chez leurs concurrents."
+                ]
+              }
             ],
             [
-              "Envoyez 2 candidatures pour garder des pistes ouvertes.",
+              {
+                "any": [
+                  "Envoyez 2 candidatures pour garder des pistes ouvertes : une pour {job1}, une pour {job3}.",
+                  "Envoyez 2 candidatures pour garder des pistes ouvertes."
+                ]
+              },
               "Écrivez votre grille de décision : salaire minimum, missions, lieu, équipe, évolution. Classez ces critères."
             ],
             [
@@ -1237,8 +1518,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'intéresse vraiment. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script.",
-            "Pas encore d'offre écrite → gardez le même rythme jusqu'à la signature."
+            "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'intéresse vraiment. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script."
           ]
         },
         {
@@ -1247,16 +1527,19 @@
           "kpi": "décision sur l'offre, ou 2 candidatures de secours",
           "hours": [
             [
-              "Relancez les recrutements en cours : une deuxième offre est votre meilleur argument pour négocier.",
-              "Gardez quelques prises de contact tant que le contrat n'est pas signé."
+              "Relancez les recrutements en cours : une deuxième offre est votre meilleur argument pour négocier."
             ],
             [
               "Vous avez une offre ? Négociez avant de signer et lisez tout le contrat : période d'essai, préavis, non-concurrence, propriété intellectuelle.",
               "Pas encore d'offre ? Envoyez 2 candidatures et demandez 2 mises en relation."
             ],
             [
-              "Listez ce que vous devez terminer ou transmettre avant de partir.",
-              "{w11_research}"
+              {
+                "any": [
+                  "**Exercice pour {job3} :** {exercise3}",
+                  "Listez ce que vous devez terminer ou transmettre avant de partir."
+                ]
+              }
             ]
           ],
           "micro_prompts": false,
@@ -1279,8 +1562,7 @@
               "Pas encore d'offre : choisissez le canal et le métier qui ont donné le plus d'entretiens, et bâtissez le mois suivant dessus."
             ],
             [
-              "Écrivez une page de bilan : ce qui a marché, ce qui n'a pas marché, ce que vous changeriez.",
-              "{w12_relationships}"
+              "Écrivez une page de bilan : ce qui a marché, ce qui n'a pas marché, ce que vous changeriez."
             ]
           ],
           "micro_prompts": false,
@@ -1617,5 +1899,15 @@
       "fallback": "les diplômés de master de votre domaine"
     }
   },
-  "careers_default": "des postes de type {targetRoles}"
+  "careers_default": "des postes de type {targetRoles}",
+  "needs": {
+    "years": {
+      "one": "Les offres les plus accessibles pour {job} demandent environ 1 an d'expérience. Listez ce qui peut compter : stage, contrat, projet mené avec une entreprise.",
+      "many": "Les offres les plus accessibles pour {job} demandent environ {years} ans d'expérience. Listez ce qui peut compter : stage, contrat, projet mené avec une entreprise."
+    },
+    "credential": "Les offres pour {job} demandent ceci : {label}. Vérifiez si vous l'avez, ou comment l'obtenir, avant de postuler.",
+    "french": "Le poste de {job} se fait surtout en français. Inscrivez-vous à un cours de français professionnel dès cette semaine.",
+    "field": "Votre domaine n'est pas le plus courant pour {job}. Écrivez une phrase qui fait le lien, et placez-la en haut de votre CV."
+  },
+  "closed_ad": "Si l'offre citée est fermée, prenez-en une semblable."
 }

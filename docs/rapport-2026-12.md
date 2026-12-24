@@ -105,3 +105,11 @@ Constat : 161 métiers sur 208 ont au moins une annonce ouverte à un master, ma
 - Plan : contacts, sites d'offres et services adaptés au master.
 
 Limites : 80 fiches n'ont pas de paragraphe rédigé sur l'entrée par le master (le diplôme et l'expérience y sont). 5 des 30 cas d'évaluation seulement sont des masters.
+
+## Le plan de 90 jours était presque le même pour tous
+
+Constat, mesuré sur les 30 cas : pour deux personnes au même rythme, 87 à 92 % des actions de la semaine étaient identiques.
+
+- Chaque semaine prend maintenant ses actions dans les fiches des trois premiers métiers : autres noms du poste, employeurs cités, missions, exercice, erreur fréquente, années et diplômes demandés (`content/seed/career-plan.json`, produit par `scripts/build-plan-data.mjs`, à relancer après toute modification d'une fiche ; un test le vérifie).
+- Part identique après correction : 45 % en recherche active, 52 % en préparation, 62 % en exploration. Le reste est la méthode (relancer, faire le bilan, négocier).
+- Limites : les 30 cas sont écrits par une IA ; des exercices partent d'une offre datée, qui peut être fermée (le plan le dit) ; le plan a moins d'actions, mais elles sont plus longues : environ 10 % de mots en plus en recherche active, 30 % dans les deux autres rythmes.

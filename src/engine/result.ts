@@ -5,6 +5,7 @@ import { fitOf } from './fit';
 import { matchOf } from './match';
 import { buildTemplateAnalysis } from './analysis';
 import { buildRoadmap, type RoadmapContext } from './roadmap';
+import { careerPlan, planNeeds, type CareerPlan } from './plan-data';
 import { t } from './i18n';
 
 /** The result shows a top 5, then up to 10 more paths. */
@@ -13,21 +14,31 @@ export const MORE_CAREERS = 10;
 const LEVEL_ORDER: Record<CareerLevel, number> = { top: 0, good: 1, explore: 2 };
 
 function skillsOf(c: Career, know: string[] | undefined) {
-  const asked = matchOf(c).skills.map((x) => x.id);
+  // required skills first: the plan names the first missing ones
+  const asked = [...matchOf(c).skills].sort((x, y) => Number(y.k === 'core') - Number(x.k === 'core')).map((x) => x.id);
   if (!know?.length || !asked.length) return asked.length ? { asks: asked } : {};
   return { skills: { have: asked.filter((id) => know.includes(id)), missing: asked.filter((id) => !know.includes(id)) } };
 }
 
-/** Career titles and missing skills of a result, in the language asked for, for the 90-day plan. */
-export function roadmapContext(careers: ResultSnapshot['careers'], content: Content, lang: Lang): RoadmapContext {
+/** What the 90-day plan takes from a result, in the language asked for: careers, missing skills, what the ads ask for. */
+export function roadmapContext(a: Answers, careers: ResultSnapshot['careers'], content: Content, lang: Lang): RoadmapContext {
   const title = (c: ResultSnapshot['careers'][number]) => {
     const known = content.careers.find((x) => x.id === c.id);
     return known ? t(known.title, lang) : c.title;
   };
   const step = careers[0]?.fit?.status === 'longer' ? content.careers.find((x) => `career:${x.id}` === careers[0].fit!.next) : undefined;
   const skill = (id: string) => content.options.know?.find((o) => o.id === id);
+  const aim = step ?? content.careers.find((x) => x.id === careers[0]?.id);
+  const ids = [...new Set([...(step ? [step.id] : []), ...careers.map((c) => c.id)])];
+  const plans = ids.flatMap((id): CareerPlan[] => {
+    const known = content.careers.find((x) => x.id === id);
+    const plan = known && careerPlan(a, id, t(known.title, lang), lang);
+    return plan ? [plan] : [];
+  });
   return {
     careers: careers.map(title),
+    plans: plans.slice(0, 3),
+    ...(aim ? { needs: planNeeds(a, aim, lang) } : {}),
     ...(step ? { step: t(step.title, lang) } : {}),
     gaps: (careers[0]?.skills?.missing ?? []).flatMap((id) => skill(id) ?? []).map((o) => t(o.label, lang)),
   };
@@ -77,6 +88,6 @@ export function buildResult(
     }),
     analysis: buildTemplateAnalysis(a, profileId, lang),
   };
-  const roadmap = buildRoadmap(a, profileId, lang, roadmapContext(snapshot.careers, content, lang));
+  const roadmap = buildRoadmap(a, profileId, lang, roadmapContext(a, snapshot.careers, content, lang));
   return { snapshot: { ...snapshot, roadmap }, profileId, scores };
 }

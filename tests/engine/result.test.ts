@@ -37,7 +37,7 @@ describe('buildResult', () => {
         if (i > 0) expect(c.score).toBeLessThanOrEqual(snapshot.careers[i - 1].score);
       }
       expect(snapshot.analysis).toEqual(buildTemplateAnalysis(answers, profileId, lang));
-      expect(snapshot.roadmap).toEqual(buildRoadmap(answers, profileId, lang, roadmapContext(snapshot.careers, content, lang)));
+      expect(snapshot.roadmap).toEqual(buildRoadmap(answers, profileId, lang, roadmapContext(answers, snapshot.careers, content, lang)));
     });
   }
 

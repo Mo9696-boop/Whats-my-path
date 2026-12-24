@@ -3,6 +3,7 @@ import roadmapFr from '../../content/text/fr/roadmap.json';
 import profileTypesSeed from '../../content/seed/profile_types.json';
 import { timelineOf } from './timeline';
 import { activeGoals } from './goals';
+import type { CareerPlan, PlanNeeds } from './plan-data';
 import type { Answers, Lang, ProfileType, Roadmap, RoadmapSection, Timeline } from './types';
 
 // Builds the 90-day plan from content/text/{en,fr}/roadmap.json; this module only selects and
@@ -33,8 +34,11 @@ type When = {
 };
 type Chain = { rules: { when: When; text: string }[]; fallback: string };
 type GoalRule = { goal: string; text: string };
-/** A list entry: always shown (string) or shown when its condition matches. */
-type Item = string | { when: When; text: string };
+/**
+ * A list entry: always shown (string), shown when its condition matches, or the first text of `any` the result can
+ * fill. An entry that needs something the result does not have (a third employer, say) is left out.
+ */
+type Item = string | { when: When; text: string } | { any: string[] };
 type Week = {
   num: number;
   objective: string;
@@ -72,6 +76,8 @@ interface RoadmapText {
   headings: ByKey<string>;
   markers: { check: string };
   focus: { interview: Chain; portfolio: Chain; referral: Chain };
+  needs: { years: { one: string; many: string }; credential: string; french: string; field: string };
+  closed_ad: string;
   micro_prompts: { labels: string[]; a: Chain; b: string; c: string };
   template_labels: string[];
   rhythms: Record<RhythmId, RhythmText>;
@@ -102,8 +108,14 @@ export interface RoadmapContext {
   gaps: string[];
   /** The first career is a longer-term one: the easier career to go through first. */
   step?: string;
+  /** The careers the plan works on, from their sourced pages: the one it aims at first. */
+  plans?: CareerPlan[];
+  needs?: PlanNeeds;
 }
 const NAMED_CAREERS = 3;
+const LISTED = 4;
+/** The result lists every missing skill; the plan names the first ones, the required ones coming first. */
+const NAMED_GAPS = 3;
 
 export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: RoadmapContext = { careers: [], gaps: [] }): Roadmap {
   const R = TEXT[lang];
@@ -129,10 +141,16 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: Roa
   };
   const choose = (c: Chain) => c.rules.find((r) => matches(r.when))?.text ?? c.fallback;
   const byGoal = (rules: GoalRule[], fallback: string) => rules.find((r) => goals.includes(r.goal))?.text ?? fallback;
-  const pick = (items: Item[]) =>
-    items.flatMap((i) => (typeof i === 'string' ? [i] : matches(i.when) ? [i.text] : []));
-
   const vars: ByKey<string> = {};
+  // plan variables the result could not fill: an entry that names one is not shown
+  const known = (s: string) => ![...s.matchAll(/\{(\w+)\}/g)].some((m) => vars[m[1]] === '');
+  const pick = (items: Item[]) =>
+    items.flatMap((i) => {
+      if (typeof i === 'string') return known(i) ? [i] : [];
+      if ('any' in i) return i.any.filter(known).slice(0, 1);
+      return matches(i.when) && known(i.text) ? [i.text] : [];
+    });
+
   // Translates `s` and resolves its {placeholders}: `extra`, then the answer-derived vars, then choices.
   const fill = (s: string, extra: ByKey<string | number> = {}): string =>
     s.replace(/\{(\w+)\}/g, (_, k: string) => {
@@ -151,7 +169,28 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: Roa
   vars.careers = [...new Set([...(ctx.step ? [ctx.step] : []), ...ctx.careers])].slice(0, NAMED_CAREERS).map(quoted).join(', ') || fill(R.careers_default);
   vars.career1 = ctx.careers[0] ?? '';
   vars.step = ctx.step ?? '';
-  vars.gaps = ctx.gaps.join(', ');
+  vars.gaps = ctx.gaps.slice(0, NAMED_GAPS).join(', ');
+  for (let n = 1; n <= NAMED_CAREERS; n++) {
+    const p = ctx.plans?.[n - 1];
+    vars[`job${n}`] = p ? quoted(p.title) : '';
+    vars[`titles${n}`] = p?.titles.length ? p.titles.map(quoted).join(', ') : '';
+    vars[`exercise${n}`] = p ? p.exercise + (p.usesAd ? ` ${R.closed_ad}` : '') : '';
+    for (let i = 0; i < LISTED; i++) {
+      vars[`employer${n}${'abcd'[i]}`] = p?.employers[i] ?? '';
+      vars[`mission${n}${'abcd'[i]}`] = p?.missions[i] ?? '';
+    }
+  }
+  vars.mistake = ctx.plans?.[0]?.mistake ?? '';
+  vars.paid_job = ctx.plans?.[0]?.paid ? vars.job1 : '';
+  const N = ctx.needs ?? {};
+  const needs = [
+    ...(N.credential ? [R.needs.credential.replace('{label}', () => N.credential!)] : []),
+    ...(N.years ? [(N.years === 1 ? R.needs.years.one : R.needs.years.many).replace('{years}', String(N.years))] : []),
+    ...(N.french ? [R.needs.french] : []),
+    ...(N.field ? [R.needs.field] : []),
+  ].map((s) => s.replace('{job}', () => vars.job1));
+  for (let i = 0; i < 2; i++) vars[`need${i + 1}`] = vars.job1 ? (needs[i] ?? '') : '';
+  for (let i = 0; i < LISTED; i++) vars[`gap${i + 1}`] = ctx.gaps[i] ? quoted(ctx.gaps[i]) : '';
   vars.interviewFocus = fill(choose(R.focus.interview));
   vars.portfolioFocus = fill(choose(R.focus.portfolio));
   vars.referralFocus = fill(choose(R.focus.referral));
