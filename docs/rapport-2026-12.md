@@ -1,6 +1,6 @@
 # L'Après-Thèse : rapport de transformation
 
-23 décembre 2026. **Rien n'est en ligne, rien n'est enregistré dans git, et la base n'a pas été touchée.**
+23 décembre 2026, mis en ligne le 24 décembre 2026. La base était vide de tout résultat et de toute adresse e-mail à ce moment-là.
 
 ## 1. Résumé
 
@@ -59,11 +59,12 @@ Les limites par adresse sont larges, car un laboratoire partage souvent la même
 - 1 808 tests réussis, 20 ignorés (ils demandent une vraie base Supabase). Vérification des types : aucune erreur.
 - IA réelle : 14 cas sur 14 au troisième passage, 12 sur 14 aux deux premiers.
 - À l'écran, sur serveur local : questionnaire, trois pistes, comparaison, avis, précision, plan, reprise, lien de lecture, suppression, suivi, français et anglais, largeur mobile, export PDF (7 pages, contenu non relu cette fois). Contraste et noms des boutons contrôlés par script.
-- **Pas testé** : un parcours complet au clavier (seul le début de la page Offre l'a été), la migration 0006 sur une vraie base, un lecteur d'écran, Safari et Firefox, un vrai téléphone, Groq et Gemini.
+- **Pas testé** : un parcours complet au clavier (seul le début de la page Offre l'a été), un lecteur d'écran, Safari et Firefox, un vrai téléphone, l'analyse écrite par Gemini, la tâche quotidienne avec les nouvelles durées.
+- **Vérifié en ligne le 24 décembre** : contenu identique aux fichiers dans les deux langues, un diagnostic complet par clics puis sa suppression, les trois outils IA (2 à 3 secondes), les compteurs. Défaut trouvé et corrigé : « un stagiaire » devenait « une petite équipe » dans l'outil CV.
 
 ## 7. Mise en ligne
 
-Dans cet ordre, seulement après ton accord :
+Fait le 24 décembre 2026. À refaire dans cet ordre pour une prochaine version, sans l'étape 3 :
 
 1. Sauvegarder la base (tables `submissions`, `email_signups`, `quizzes`, `options`, `careers`).
 2. Enregistrer et envoyer le code, sans `.claude/` ni `li.html`.
@@ -87,7 +88,7 @@ Dans cet ordre, seulement après ton accord :
 
 ## 9. Suite, par ordre d'importance
 
-1. Mettre en ligne et vérifier.
+1. Vérifier que la tâche quotidienne passe bien.
 2. Faire tester par 15 à 20 docteurs, avec leur vrai parcours. C'est la seule preuve qui manque vraiment.
 3. Montrer dix résultats à deux ou trois recruteurs.
 4. Écrire de nouveaux profils de contrôle, jamais vus, avant tout nouveau réglage.
