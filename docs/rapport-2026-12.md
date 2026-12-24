@@ -56,11 +56,11 @@ Les limites par adresse sont larges, car un laboratoire partage souvent la même
 
 ## 6. Tests
 
-- 1 808 tests réussis, 20 ignorés (ils demandent une vraie base Supabase). Vérification des types : aucune erreur.
+- 1 809 tests réussis, 20 ignorés (ils demandent une vraie base Supabase). Vérification des types : aucune erreur.
 - IA réelle : 14 cas sur 14 au troisième passage, 12 sur 14 aux deux premiers.
 - À l'écran, sur serveur local : questionnaire, trois pistes, comparaison, avis, précision, plan, reprise, lien de lecture, suppression, suivi, français et anglais, largeur mobile, export PDF (7 pages, contenu non relu cette fois). Contraste et noms des boutons contrôlés par script.
 - **Pas testé** : un parcours complet au clavier (seul le début de la page Offre l'a été), un lecteur d'écran, Safari et Firefox, un vrai téléphone, l'analyse écrite par Gemini, la tâche quotidienne avec les nouvelles durées.
-- **Vérifié en ligne le 24 décembre** : contenu identique aux fichiers dans les deux langues, un diagnostic complet par clics puis sa suppression, les trois outils IA (2 à 3 secondes), les compteurs. Défaut trouvé et corrigé : « un stagiaire » devenait « une petite équipe » dans l'outil CV.
+- **Vérifié en ligne le 24 décembre** : contenu identique aux fichiers dans les deux langues, un diagnostic complet par clics puis sa suppression, les trois outils IA (2 à 3 secondes), les compteurs. Défaut trouvé et corrigé : « un stagiaire » devenait « une petite équipe » dans l'outil CV. Second défaut corrigé : la base refusait les compteurs de fin de diagnostic.
 
 ## 7. Mise en ligne
 

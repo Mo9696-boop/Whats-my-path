@@ -3,9 +3,9 @@ import type { Deps } from './handlers/deps';
 /** The only events counted: a name and a day, never who, which career or which text. Definitions: docs/metrics.md. */
 export const CLIENT_EVENTS = [
   'start',
-  'done_lt5', // result shown, by minutes since the first question
-  'done_5_10',
-  'done_gt10',
+  'done_short', // result shown, by minutes since the first question
+  'done_medium',
+  'done_long',
   'refine',
   'fits',
   'rejected',

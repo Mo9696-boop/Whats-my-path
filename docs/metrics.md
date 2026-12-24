@@ -5,8 +5,8 @@ Do Not Track or Global Privacy Control are not counted. Names are listed in `src
 
 | Question | Calculation |
 |---|---|
-| Do people finish? | (`done_lt5` + `done_5_10` + `done_gt10`) / `start` |
-| How long until a first result? | the split between the three `done_*` |
+| Do people finish? | (`done_short` + `done_medium` + `done_long`) / `start` |
+| How long until a first result? | the split between `done_short` (under 5 min), `done_medium` (5 to 10) and `done_long` |
 | Do the paths miss? | `rejected` / (`fits` + `rejected` + `known`) |
 | Do people compare? | `compare` / all `done_*` |
 | Do they act? | `action_done` / all `done_*` (actions, not people) |

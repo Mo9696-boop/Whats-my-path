@@ -1049,7 +1049,7 @@ async function startLoading(){
   const[saved]=await Promise.all([submitResult(),loadContent()]);
   if(saved){
     state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;takeResult(saved);rememberResult();
-    const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_lt5':min<=10?'done_5_10':'done_gt10');
+    const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_short':min<=10?'done_medium':'done_long');
   }else{state.result=null;state.saveError=true;}
   loadingRun=false;state.loading=false;render();
 }
