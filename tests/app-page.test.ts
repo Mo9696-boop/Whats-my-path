@@ -27,7 +27,7 @@ function fnSource(src: string, name: string): string {
 }
 
 const ctx = vm.createContext({});
-vm.runInContext(['esc', 'rich', 'parsePlan', 'tickHTML', 'weekHTML', 'planHTML', 'topMissing', 'mapPoints', 'spread', 'skillCounts'].map((n) => fnSource(page, n)).join('\n'), ctx);
+vm.runInContext(['esc', 'rich', 'parsePlan', 'tickHTML', 'weekHTML', 'planHTML', 'topMissing', 'mapPoints'].map((n) => fnSource(page, n)).join('\n'), ctx);
 vm.runInContext(`const state={plan:{week:0}};const planDone=()=>new Set(['week-1-hour-1:0']);const tt=(k)=>k;const MAP_PAD=26,MAP_LEARN=6;const lacks=j=>j.skills?.missing||j.asks||[];const askedOf=j=>(j.skills?.have?.length||0)+lacks(j).length;`, ctx);
 const esc = (v: unknown): string => vm.runInContext('esc', ctx)(v);
 const rich = (v: unknown): string => vm.runInContext('rich', ctx)(v);
@@ -120,13 +120,6 @@ describe('career map', () => {
     expect(after[2].x).toBe(before[2].x);
   });
 
-  it('counts, among the careers shown, the skills the reader has and lacks', () => {
-    const c = run('skillCounts')(careers);
-    expect([...c.have].map((x) => [...x])).toEqual([['a', 2]]);
-    expect([...c.missing].map((x) => [...x])).toEqual([['b', 2], ['c', 2]]);
-    expect(run('skillCounts')([{ title: 'x' }]).have).toHaveLength(0);
-  });
-
   it('is drawn when the skills question was skipped, and ticking a skill moves the careers', () => {
     const skipped = [{ score: 5, asks: ['a', 'b'] }, { score: 4, asks: ['a'] }];
     expect(run('mapPoints')(skipped, new Set()).map((p: { x: number }) => p.x)).toEqual([0, 0]);
@@ -142,14 +135,6 @@ describe('career map', () => {
     expect(run('topMissing')(careers).map((x: unknown[]) => x[0])).toEqual(['b', 'c']);
   });
 
-  it('keeps 15 careers at the same place apart and inside a phone-sized frame', () => {
-    const p = run('spread')(Array.from({ length: 15 }, () => ({ x: 0, y: 1 })), 320, 300, 15) as { x: number; y: number }[];
-    for (const [i, a] of p.entries()) {
-      expect(a.x).toBeGreaterThanOrEqual(15); expect(a.x).toBeLessThanOrEqual(305);
-      expect(a.y).toBeGreaterThanOrEqual(15); expect(a.y).toBeLessThanOrEqual(285);
-      for (const b of p.slice(i + 1)) expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThan(26);
-    }
-  });
 });
 
 describe('when the result cannot be computed', () => {

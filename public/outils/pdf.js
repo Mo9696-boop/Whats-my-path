@@ -1,7 +1,19 @@
 // The diagnostic as a PDF, written in the browser: nothing is sent anywhere and no library is needed.
 // Standard PDF fonts (Helvetica) with the WinAnsi encoding, which covers French and English.
 const W = 595, H = 842, M = 48;
-const INK = '#12263A', INK2 = '#4A5B6B', GREEN = '#087A4D', SOFT = '#DDF1E6', LINE = '#CFD9CC';
+const INK = '#12263A', INK2 = '#4A5B6B', GREEN = '#087A4D', SOFT = '#E4F2EA', LINE = '#DCE3DC', MARK = '#FFE066', MINT = '#9FE0BF', PALE = '#DCE5EC';
+
+/** The logo, same shapes as public/img/logo.svg (checked by tests/pdf.test.ts); its view box is 150 120 1240 760. */
+export const LOGO = [
+  ['#12263A', 'M617 137H632L912 862H850L624 240L400 862H338Z'],
+  ['#12263A', 'M162 587H757V605H162Z'],
+  ['#A98BEE', 'M806 592L1342 401L1352 430Z'],
+  ['#6F97F0', 'M806 592L1362 470L1368 500Z'],
+  ['#4CC5D9', 'M806 592L1373 541L1375 572Z'],
+  ['#72C98C', 'M806 592L1375 613L1373 643Z'],
+  ['#E7C962', 'M806 592L1367 684L1362 714Z'],
+  ['#EF7E6C', 'M806 592L1352 754L1342 783Z'],
+];
 
 // Helvetica widths (1/1000 em) for the characters 32 to 126; accented letters use the width of their base letter.
 const WIDTHS = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,
@@ -11,7 +23,7 @@ const SPECIAL = { '€': 0x80, '…': 0x85, 'Œ': 0x8c, '‘': 0x91, '’': 0x92
 const WIDE = { '€': 556, '…': 1000, 'Œ': 1000, '‘': 222, '’': 222, '“': 333, '”': 333, '•': 350, '–': 556, '—': 1000, 'œ': 944, '«': 556, '»': 556, '°': 400 };
 
 /** Characters the font cannot show are replaced, never dropped silently. */
-export const clean = (s) => String(s ?? '').replace(/\*\*/g, '').replace(/[\u202f\u2009]/g, '\u00a0').replace(/[^\S\u00a0]+/g, ' ').replace(/→/g, '>').replace(/[✓✔\u{FE0F}\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}⏱⚡]/gu, '').trim();
+export const clean = (s) => String(s ?? '').replace(/\*\*/g, '').replace(/[\u202f\u2009]/g, '\u00a0').replace(/[^\S\u00a0]+/g, ' ').replace(/→/g, '>').replace(/—/g, '-').replace(/[✓✔\u{FE0F}\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}⏱⚡]/gu, '').trim();
 const byteOf = (ch) => SPECIAL[ch] ?? (ch.charCodeAt(0) < 0x7f || (ch.charCodeAt(0) >= 0xa0 && ch.charCodeAt(0) <= 0xff) ? ch.charCodeAt(0) : 0x3f);
 const widthOf = (ch) => ch === '\u00a0' ? 278 : WIDE[ch] ?? WIDTHS[ch.normalize('NFD').charCodeAt(0) - 32] ?? 556;
 export const textWidth = (s, size, bold) => ([...s].reduce((n, ch) => n + widthOf(ch), 0) * size * (bold ? 1.07 : 1)) / 1000;
@@ -36,7 +48,7 @@ function writer() {
   let ops = [];
   const w = {
     y: M,
-    page() { ops = []; pages.push(ops); w.y = M; },
+    page() { ops = []; pages.push(ops); w.y = M; w.logo(M, H - M + 8, 24); },
     /** Starts a new page when fewer than h points are left. */
     room(h) { if (w.y + h > H - M - 16) w.page(); },
     rect(x, y, width, height, fill, stroke) {
@@ -48,6 +60,29 @@ function writer() {
       const k = r * 0.5523, Y = H - y;
       ops.push(`${rgb(fill)} rg ${rgb(stroke ?? fill)} RG 1 w ${n2(x + r)} ${n2(Y)} m ${n2(x + r)} ${n2(Y + k)} ${n2(x + k)} ${n2(Y + r)} ${n2(x)} ${n2(Y + r)} c ${n2(x - k)} ${n2(Y + r)} ${n2(x - r)} ${n2(Y + k)} ${n2(x - r)} ${n2(Y)} c ${n2(x - r)} ${n2(Y - k)} ${n2(x - k)} ${n2(Y - r)} ${n2(x)} ${n2(Y - r)} c ${n2(x + k)} ${n2(Y - r)} ${n2(x + r)} ${n2(Y - k)} ${n2(x + r)} ${n2(Y)} c B`);
     },
+    /** A filled rectangle with round corners. */
+    panel(x, y, width, height, r, fill) {
+      const k = r * 0.4477, b = H - y - height, tY = H - y, R = x + width, p = (...a) => a.map(n2).join(' ');
+      return `${rgb(fill)} rg ${p(x + r, b)} m ${p(R - r, b)} l ${p(R - k, b, R, b + k, R, b + r)} c ${p(R, tY - r)} l ${p(R, tY - k, R - k, tY, R - r, tY)} c ${p(x + r, tY)} l ${p(x + k, tY, x, tY - k, x, tY - r)} c ${p(x, b + r)} l ${p(x, b + k, x + k, b, x + r, b)} c f`;
+    },
+    /** The logo, its top left corner at x, y. */
+    logo(x, y, width) {
+      const s = width / 1240, X = (v) => n2(x + (v - 150) * s), Y = (v) => n2(H - y - (v - 120) * s);
+      for (const [fill, d] of LOGO) {
+        let cx = 0, cy = 0;
+        const path = [...d.matchAll(/([MLHVZ])([\d. ]*)/g)].map(([, c, a]) => {
+          if (c === 'Z') return 'h';
+          const v = a.trim().split(' ').map(Number);
+          const out = [];
+          if (c === 'H') { cx = v[0]; out.push(`${X(cx)} ${Y(cy)} l`); } else if (c === 'V') { cy = v[0]; out.push(`${X(cx)} ${Y(cy)} l`); } else for (let i = 0; i < v.length; i += 2) { cx = v[i]; cy = v[i + 1]; out.push(`${X(cx)} ${Y(cy)} ${c === 'M' && !i ? 'm' : 'l'}`); }
+          return out.join(' ');
+        }).join(' ');
+        ops.push(`${rgb(fill)} rg ${path} f`);
+      }
+    },
+    /** Position in the page, to slide a background under what is written next. */
+    mark: () => ops.length,
+    under(at, op) { ops.splice(at, 0, op); },
     /** One line of text; y is the baseline. */
     put(s, x, y, size, color = INK, bold = false) { ops.push(`BT /${bold ? 'B' : 'R'} ${size} Tf ${rgb(color)} rg ${n2(x)} ${n2(H - y)} Td (${literal(clean(s))}) Tj ET`); },
     /** A wrapped paragraph at the current height. */
@@ -81,67 +116,95 @@ function assemble(pages, title) {
 }
 
 /**
- * d = { brand, site, title, kicker, name, tagline, facts, labels, careers, weeks, why, templates, templatesTitle }
- * careers: [{ n, title, sector, level, have, miss, dx, dy, top }] with x, and dx and dy in points inside a 499 x 210 frame, when the map can be drawn;
+ * d = { brand, site, title, labels, lead, alts, careers, weeks, why, templates, templatesTitle }
+ * lead, alts and careers hold rows { n, title, level, line, task, why, limits, have, total, count, haveText, missText, missShort };
+ * have is null when the reader's skills are not known;
  * weeks: [{ title, goal, blocks: [{ title, items: [{ text, done }] }] }].
  */
 export function resultPdf(d) {
   const { w, pages } = writer();
-  const L = d.labels;
-  w.put(d.brand, M, w.y + 8, 11, GREEN, true);
-  w.line(M, w.y + 18, W - M, w.y + 18, LINE);
+  const L = d.labels, full = W - 2 * M;
+  /** Small discs: filled for the skills held, then empty. */
+  const discs = (c, x, y, on, off) => { for (let i = 0; i < c.total; i++) w.circle(x + 5 + i * 15, y, 4.2, i < c.have ? on : off, on); };
+  w.logo(M, w.y - 8, 46);
+  w.put(d.brand, M + 55, w.y + 13, 15, INK, true);
   w.y += 34;
-  w.text(d.kicker, { size: 10 });
-  w.text(d.name, { size: 25, color: INK, bold: true, lead: 1.2 });
-  w.text(d.tagline, { size: 12.5, color: INK, after: 4 });
-  const half = (W - 2 * M - 24) / 2, top = w.y;
-  d.facts.forEach((f, i) => {
-    const x = M + i * (half + 24);
-    w.y = top;
-    w.text(f.title, { x, size: 10.5, color: INK, bold: true, width: half, after: 3 });
-    for (const r of f.rows) {
-      const y = w.y;
-      w.text(r.label, { x, size: 9.5, width: half - 86 });
-      w.put(r.count, x + half - textWidth(clean(r.count), 8.5), y + 13.5, 8.5, INK2);
-      w.rect(x, w.y + 5, half, 5, '#E2EADF');
-      w.rect(x, w.y + 5, half * r.share, 5, i ? '#E3BC2F' : GREEN);
-      w.y += 15;
-    }
-    f.end = w.y;
-  });
-  w.y = Math.max(top, ...d.facts.map((f) => f.end)) + 12;
+  w.line(M, w.y, W - M, w.y, LINE);
+  w.y += 12;
+  w.text(L.result, { size: 22, bold: true, color: INK, lead: 1.2, after: 12 });
 
-  const placed = d.careers.filter((c) => typeof c.x === 'number');
-  if (placed.length) {
-    const h = 210, x0 = M, y0 = w.y + 38, width = W - 2 * M;
-    w.put(L.map, M, w.y + 14, 14, INK, true);
-    w.rect(x0, y0, width, h, '#F6F8F3', LINE);
-    w.line(x0 + width / 2, y0, x0 + width / 2, y0 + h, LINE);
-    w.line(x0, y0 + h / 2, x0 + width, y0 + h / 2, LINE);
-    for (const c of [...placed].reverse()) {
-      const cx = x0 + c.dx, cy = y0 + c.dy;
-      w.circle(cx, cy, 10, c.top ? GREEN : '#FFFFFF', GREEN);
-      w.put(String(c.n), cx - textWidth(String(c.n), 9, true) / 2, cy + 3.2, 9, c.top ? '#FFFFFF' : GREEN, true);
+  if (d.lead) {
+    const c = d.lead, P = 22, x = M + P, inner = full - 2 * P, at = w.mark(), top = w.y;
+    w.y += P - 6;
+    w.text(L.lead, { x, size: 10, color: MARK, bold: true });
+    w.text(c.title, { x, size: 22, color: '#FFFFFF', bold: true, lead: 1.2, width: inner, after: 3 });
+    w.text(c.line, { x, size: 10.5, color: MINT, bold: true, width: inner, after: 2 });
+    w.text(c.task, { x, size: 11, color: PALE, width: inner, after: 8 });
+    const half = (inner - 24) / 2, y0 = w.y;
+    const ends = [[L.why, c.why, MINT], [L.limits, c.limits, MARK]].filter(([, list]) => list.length).map(([title, list, color], i) => {
+      const cx = x + i * (half + 24);
+      w.y = y0;
+      w.text(title, { x: cx, size: 10.5, color: '#FFFFFF', bold: true, width: half, after: 2 });
+      for (const it of list) { w.circle(cx + 3, w.y + 9.5, 2.4, color); w.text(it, { x: cx + 12, size: 9.5, color: PALE, width: half - 12, after: 2 }); }
+      return w.y;
+    });
+    w.y = Math.max(y0, ...ends) + 10;
+    if (c.total) {
+      w.line(x, w.y, x + inner, w.y, '#3D4F60');
+      w.y += 6;
+      if (c.have !== null) {
+        w.y += 12;
+        w.put(c.count, x, w.y + 3, 10.5, '#FFFFFF', true);
+        discs(c, x + textWidth(clean(c.count), 10.5, true) + 12, w.y, MINT, INK);
+        w.y += 7;
+      }
+      for (const l of [c.haveText, c.missText]) if (l) w.text(l, { x, size: 9.5, color: PALE, width: inner });
     }
-    w.put(L.axisY, x0, y0 - 6, 8.5, INK2);
-    w.put(L.axisX, x0 + width - textWidth(clean(L.axisX), 8.5), y0 + h + 12, 8.5, INK2);
-    w.y = y0 + h + 24;
+    w.y += P - 6;
+    w.under(at, w.panel(M, top, full, w.y - top, 12, INK));
+    w.y += 14;
   }
 
-  w.room(80);
-  w.text(L.careers, { size: 14, color: INK, bold: true, after: 4 });
-  for (const c of d.careers) {
-    const block = (s, size) => wrap(s, size, W - 2 * M).length * size * 1.42;
-    w.room(c.top ? 24 + block(c.sector, 9.5) + block(`${L.have} ${c.have.join(', ')}`, 9.5) + block(`${L.miss} ${c.miss.join(', ')}`, 9.5) : 18);
-    const y = w.y;
-    if (c.top) {
-      w.text(`${c.n}. ${c.title}`, { size: 11.5, color: INK, bold: true, width: W - 2 * M - 100 });
-      w.put(c.level, W - M - textWidth(clean(c.level), 9, true), y + 15, 9, GREEN, true);
-      w.text(c.sector, { size: 9.5 });
-      if (c.have.length) w.text(`${L.have} ${c.have.join(', ')}`, { size: 9.5 });
-      if (c.miss.length) w.text(`${L.miss} ${c.miss.join(', ')}`, { size: 9.5 });
-      w.y += 7;
-    } else w.text(`${c.n}. ${c.title}`, { size: 10 });
+  if (d.alts.length) {
+    const half = (full - 24) / 2;
+    w.room(150);
+    w.text(L.alts, { size: 14, color: INK, bold: true, after: 8 });
+    const top = w.y;
+    w.y = Math.max(...d.alts.map((c, i) => {
+      const x = M + i * (half + 24);
+      w.rect(x, top, half, 1.8, INK);
+      w.y = top + 5;
+      w.text(c.title, { x, size: 11.5, color: INK, bold: true, width: half });
+      w.text(c.level, { x, size: 9.5, color: GREEN, bold: true, width: half });
+      w.text(c.task, { x, size: 9.5, width: half });
+      if (c.limits.length) w.text(`${L.limit} ${c.limits[0]}`, { x, size: 9.5, width: half });
+      if (c.total && c.have !== null) { w.y += 12; discs(c, x, w.y, GREEN, '#FFFFFF'); w.put(c.count, x + c.total * 15 + 6, w.y + 3, 9, INK2); w.y += 6; }
+      return w.y;
+    }));
+  }
+
+  if (d.careers.length) {
+    w.page();
+    w.text(L.careers, { size: 19, color: INK, bold: true, lead: 1.2 });
+    w.text(L.careersSub, { after: 6 });
+    const right = 176, x0 = W - M - right, track = right - 78;
+    for (const c of d.careers) {
+      const wide = full - right - 18, h = wrap(`${c.n}. ${c.title}`, 10.5, wide, true).length * 14.9 + (wrap(c.level, 8.8, wide).length + wrap(c.missShort, 8.8, full).length) * 11.5 + 5;
+      w.room(h);
+      w.line(M, w.y, W - M, w.y, LINE);
+      const y = w.y + 11;
+      if (c.total && c.have !== null) {
+        const at = x0 + 5 + (track - 10) * (c.have / c.total);
+        w.rect(x0, y - 0.8, track, 1.6, LINE);
+        w.rect(x0, y - 0.8, at - x0, 1.6, '#9BD0B5');
+        w.circle(at, y, 5, GREEN);
+      }
+      w.put(c.count, W - M - textWidth(clean(c.count), 8), y + 3, 8, INK2);
+      w.y += 1;
+      w.text(`${c.n}. ${c.title}`, { size: 10.5, color: INK, bold: true, width: wide });
+      w.text(c.level, { size: 8.8, lead: 1.3, color: GREEN, width: wide });
+      w.text(c.missShort, { size: 8.8, lead: 1.3, width: full, after: 4 });
+    }
   }
 
   if (d.weeks.length) {
