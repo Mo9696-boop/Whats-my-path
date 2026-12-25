@@ -49,7 +49,7 @@
   ],
   "target_roles_default": "transition de la recherche vers l'entreprise",
   "rhythm_why": {
-    "gt18": "{end_of} dans plus de 18 mois. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. C'est de savoir quels métiers vous attirent vraiment et d'avoir parlé à des personnes qui les exercent.",
+    "gt18": "{end_of} dans plus de 18 mois. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. C'est de savoir quels métiers vous attirent et d'avoir parlé à des personnes qui les exercent.",
     "m6_18": "{end_of} dans 6 à 18 mois. Je vous propose donc le rythme Préparation : environ 4 h par semaine, en deux séances. C'est assez pour arriver à la fin de votre contrat avec une cible claire, un CV prêt et des contacts déjà noués, sans sacrifier la fin de votre recherche.",
     "lt6": "{end_of} dans moins de 6 mois. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes, et il reste tenable à côté d'une fin d'études ou de contrat.",
     "done": "Vous êtes disponible dès maintenant. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes. Si vous avez plus de temps, ajoutez d'abord des conversations, pas des candidatures."
@@ -592,10 +592,10 @@
           "kpi": "5 questions prêtes",
           "hours": [
             [
-              "Préparez 5 questions : une journée type, le parcours jusqu'au poste, les compétences qui comptent vraiment, ce qui a surpris, à qui parler ensuite.",
+              "Préparez 5 questions : une journée type, le parcours jusqu'au poste, les compétences qui comptent, ce qui a surpris, à qui parler ensuite.",
               {
                 "any": [
-                  "Demandez aussi si cette mission prend vraiment une grande part du poste : {mission1a}",
+                  "Demandez aussi si cette mission prend une grande part du poste : {mission1a}",
                   "Si une conversation est fixée, relisez le profil de la personne et notez ce que vous voulez apprendre."
                 ]
               },
@@ -1108,7 +1108,7 @@
       "weeks": [
         {
           "num": 1,
-          "objective": "Mise en place, ciblage et profil LinkedIn",
+          "objective": "Choisir vos métiers et mettre LinkedIn à jour",
           "kpi": "visez 10 prises de contact et 2 offres gardées",
           "hours": [
             [
@@ -1155,7 +1155,7 @@
         },
         {
           "num": 2,
-          "objective": "CV et élan des prises de contact",
+          "objective": "Adapter votre CV et écrire aux premières personnes",
           "kpi": "visez 10 prises de contact, 2 candidatures et 2 réponses d'entretien enregistrées",
           "hours": [
             [
@@ -1174,7 +1174,7 @@
                   "Envoyez vos 2 premières candidatures, une par séance, aux offres gardées la semaine dernière."
                 ]
               },
-              "Pour chacune, adaptez le premier tiers du CV avec les prompts ci-dessous. N'ajoutez que ce que vous savez vraiment faire.",
+              "Pour chacune, adaptez le premier tiers du CV avec les prompts ci-dessous. N'ajoutez que ce que vous savez faire.",
               {
                 "when": {
                   "gaps": true
@@ -1200,7 +1200,7 @@
         },
         {
           "num": 3,
-          "objective": "Organisations proches de vous et mises en relation",
+          "objective": "Contacter les employeurs proches de vous",
           "kpi": "visez 5 demandes de mise en relation, 2 candidatures et 1 exercice du métier",
           "hours": [
             [
@@ -1243,7 +1243,7 @@
         },
         {
           "num": 4,
-          "objective": "Revue des processus et point d'étape",
+          "objective": "Faire le point sur le premier mois",
           "kpi": "bilan mensuel, visez 2 candidatures et 2 cafés réseau",
           "hours": [
             [
@@ -1299,12 +1299,12 @@
           "micro_prompts": false,
           "triggers": [
             "Aucun entretien après vos premières candidatures → arrêtez les candidatures à froid pendant une semaine. Faites passer chaque candidature par une conversation.",
-            "Peu de réponses, aux messages comme aux candidatures → réexaminez votre ciblage. Les postes visés correspondent-ils vraiment à votre profil ?"
+            "Peu de réponses, aux messages comme aux candidatures → réexaminez votre ciblage. Les postes visés correspondent-ils à votre profil ?"
           ]
         },
         {
           "num": 5,
-          "objective": "Système d'entretien et relance des contacts chaleureux",
+          "objective": "S'entraîner aux entretiens et relancer vos contacts",
           "kpi": "visez 10 relances ou messages, 2 candidatures, 2 cafés réseau",
           "hours": [
             [
@@ -1336,12 +1336,12 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucun entretien obtenu pour l'instant → votre CV est le goulot. Faites commencer le résumé par l'intitulé du poste visé, pas par votre parcours."
+            "Aucun entretien obtenu pour l'instant → le problème vient d'abord de votre CV. Faites commencer le résumé par l'intitulé du poste visé, pas par votre parcours."
           ]
         },
         {
           "num": 6,
-          "objective": "Un exercice du métier et les premières pièces du portfolio",
+          "objective": "Faire un exercice du métier et le montrer",
           "kpi": "visez 10 prises de contact, 2 candidatures et 1 exercice du métier",
           "hours": [
             [
@@ -1385,7 +1385,7 @@
         },
         {
           "num": 7,
-          "objective": "Mises en relation et profondeur des processus",
+          "objective": "Se faire recommander",
           "kpi": "visez 10 demandes de mise en relation ou messages et 2 candidatures recommandées",
           "hours": [
             [
@@ -1422,7 +1422,7 @@
         },
         {
           "num": 8,
-          "objective": "Préparation de l'offre et étude des salaires",
+          "objective": "Connaître les salaires avant la première offre",
           "kpi": "visez 10 prises de contact, 2 candidatures et une fourchette de salaire",
           "hours": [
             [
@@ -1454,7 +1454,7 @@
         },
         {
           "num": 9,
-          "objective": "Garder tous les processus en mouvement",
+          "objective": "Relancer et ouvrir une troisième piste",
           "kpi": "visez 2 offres de votre troisième piste, 2 candidatures et des relances",
           "hours": [
             [
@@ -1491,7 +1491,7 @@
         },
         {
           "num": 10,
-          "objective": "Pistes en parallèle jusqu'à la signature",
+          "objective": "Garder plusieurs candidatures en cours",
           "kpi": "visez 10 prises de contact, 2 candidatures et une grille d'évaluation des offres",
           "hours": [
             [
@@ -1518,12 +1518,12 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'intéresse vraiment. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script."
+            "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'intéresse beaucoup. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script."
           ]
         },
         {
           "num": 11,
-          "objective": "Négociation et pistes de secours",
+          "objective": "Négocier une offre",
           "kpi": "décision sur l'offre, ou 2 candidatures de secours",
           "hours": [
             [
@@ -1550,7 +1550,7 @@
         },
         {
           "num": 12,
-          "objective": "Signer, conclure et préparer la suite",
+          "objective": "Signer, ou préparer les trois mois suivants",
           "kpi": "offre signée, ou plan des 30 prochains jours",
           "hours": [
             [

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import accessSeed from '../../content/seed/career-access.json';
-import { accessOf, readinessOf, type CareerAccess } from '../../src/engine/access';
+import { accessOf, lacksDiploma, readinessOf, type CareerAccess } from '../../src/engine/access';
 import { buildResult } from '../../src/engine/result';
 import type { Answers } from '../../src/engine/types';
 import { loadSeedContent } from '../helpers/content';
@@ -125,5 +125,31 @@ describe('a change of trade', () => {
   });
   it('never comes first', () => {
     expect(run(a)[0].fit!.status).not.toBe('longer');
+  });
+});
+
+describe('a job resting on a diploma', () => {
+  // seen on the live site: a biology doctor sent first to oenologist, which needs a national diploma of its own
+  const bio: Partial<Answers> = { edu: 'pg', timeline: 'done', field: 'life_sci', exp: 'none', know: ['lab-bio', 'data-stats'], goals: ['industry'], cats: ['bench'], workstyle: 'flexible', creds: undefined };
+  it('is never the first career of someone who has not said they hold it', () => {
+    for (const field of content.options.field.map((o) => o.id))
+      for (const cats of content.categories.map((c) => [c.id]))
+        for (const edu of ['ms', 'mg', 'pg'] as const) {
+          const first = run({ ...bio, field, cats, edu })[0];
+          if (first) expect(lacksDiploma(first.fit!), `${field} ${cats} ${edu} ${first.id}`).toBe(false);
+        }
+  });
+  it('says so on its card, and does not suggest a skill to make up for it', () => {
+    const c = run(bio).find((x) => x.id === 'fermentation-oenology-technologist')!;
+    expect(c.fit).toMatchObject({ limit: 'credential', next: 'check' });
+  });
+  it('is not a job the plan has them apply for', () => {
+    const plan = JSON.stringify(buildResult({ ...base, ...bio }, content, 'fr').snapshot.roadmap);
+    expect(plan).not.toContain('nologue');
+  });
+  it('can come first again once the diploma is stated', () => {
+    const c = careers.find((x) => x.id === 'agri-food-process-engineer')!;
+    expect(lacksDiploma(readinessOf({ ...base, creds: ['engineer'] }, c))).toBe(false);
+    expect(lacksDiploma(readinessOf({ ...base, creds: ['none'] }, c))).toBe(true);
   });
 });

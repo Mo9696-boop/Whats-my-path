@@ -136,8 +136,10 @@ export interface CareerFit {
   status: Status;
   effort: Effort;
   requirements: Requirement[];
-  /** Strongest reasons first: « cat:data », « goal:rd », « field:core », « style:leading », « risk », « value:stability ». */
+  /** Every reason, strongest first (the page says once those its cards share): « cat:data:3 » (3: core of the week), « goal:rd », « field:core », « skill:data-stats+data-python », « style:leading », « risk », « value:stability ». */
   why: string[];
+  /** The main task of the job, from its page. */
+  task?: I18n;
   /** The most important thing to know against it: a requirement kind, or « style », « risk », « remote », « region », « overqualified », « mixed ». */
   limit: string;
   /** « offer », « answer », « skill:<id> », « firstjob », « career:<id> » or « check ». */

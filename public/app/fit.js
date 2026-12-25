@@ -12,20 +12,24 @@ const low=s=>{s=String(s);return/^[A-ZÉÈÀÊ][a-zéèêàôîûç']/.test(s)?s
 const careerTitle=id=>tx(content?.careers?.find(c=>c.id===id)?.title||shownSnap()?.careers?.find(c=>c.id===id)?.title||'');
 
 function whyText(code){
-  const[k,v]=String(code).split(':');
-  if(k==='cat')return t('whyCat',low(tx(catInfo(v).label)));
+  const[k,v,w]=String(code).split(':');
+  if(k==='cat')return t(w==='3'?'whyCatCore':'whyCat',low(tx(catInfo(v).label)));
+  if(k==='skill')return t('whySkill',v.split('+').map(id=>low(lbl('know',id))).join(', '));
   if(k==='goal')return t('whyGoal',low(lbl('goals',v)));
   if(k==='field')return t('whyField');
   if(k==='style')return t('whyStyle',low(lbl('workstyle',v)));
   return t('whyRisk');
 }
+const WHY_MAX=3;
+/** A reason every card gives says nothing about any of them: it is said once above, each card keeps its own. */
+const sharedWhy=js=>js.length<2?[]:js[0].fit.why.filter(c=>js.every(j=>j.fit.why.includes(c)));
 /** One requirement as a sentence. */
 function reqText(r){
   const label=r.label&&(r.label[LANG]||r.label.fr);
   if(r.kind==='exp')return r.ok?t('rExpOk'):t('rExp',r.years)+(r.mixed?t('rMixed'):'');
   if(r.kind==='team')return t('rTeam');
   if(r.kind==='degree')return t(r.degree==='phd'?'rPhd':'rMaster');
-  if(r.kind==='credential')return t(r.always?'rCred':'rCredSome',tx(label),r.legal);
+  if(r.kind==='credential')return t(r.always?'rCred':r.title?'rCredTitle':'rCredSome',tx(label),r.legal);
   if(r.kind==='field')return t(r.ok?'rFieldOk':'rFieldNo');
   if(r.kind==='specialty')return t('rSpec',r.ids.map(id=>low(lbl('spec',id))).join(t('or')));
   if(r.kind==='skills')return r.ok===null?t('rSkillsNo'):r.missing.length?t(r.ok?'rSkillsAlmost':'rSkills',r.missing.map(id=>low(lbl('know',id))).join(', ')):t('rSkillsOk');
@@ -59,13 +63,14 @@ function feedbackHTML(j){
   const cur=feedbackOf(j.id);
   return`<div class="fb" role="group" aria-label="${tt('fbH')}">${['fits','explore','known','rejected'].map(k=>`<button type="button" class="fb-b" data-fb="${k}" data-id="${esc(j.id)}" data-focus="fb-${k}-${esc(j.id)}" aria-pressed="${cur===k}">${tk('fb',k)}</button>`).join('')}</div>`;
 }
-function fitCardHTML(j,n){
-  const f=j.fit,page=pageOf(j.id),target=planTarget()===j.id;
+function fitCardHTML(j,n,shared){
+  const f=j.fit,why=f.why.filter(c=>!shared.includes(c)).slice(0,WHY_MAX),task=f.task&&(f.task[LANG]||f.task.fr),page=pageOf(j.id),target=planTarget()===j.id;
   return`<article class="fit st-${f.status}" aria-labelledby="ft-${n}">
     <p class="fit-tags"><span class="st">${tk('status',f.status)}</span><span class="in">${tk('interest',f.interest)}</span></p>
     <h2 class="fit-t" id="ft-${n}">${page?`<a href="${esc(page)}">${esc(tx(j.title))}</a>`:esc(tx(j.title))}</h2>
     <p class="fit-e">${esc(tx(sectorLabel(j.sector)))}<br>${tk('effort',f.effort)}</p>
-    <h3>${tt('whyH')}</h3><ul class="fit-why">${f.why.map(c=>`<li>${esc(whyText(c))}</li>`).join('')}</ul>
+    ${task?`<h3>${tt('taskH')}</h3><p class="fit-lim">${esc(tx(task))}</p>`:''}
+    ${why.length?`<h3>${tt('whyH')}</h3><ul class="fit-why">${why.map(c=>`<li>${esc(whyText(c))}</li>`).join('')}</ul>`:''}
     <h3>${tt('limitH')}</h3><p class="fit-lim">${esc(limitText(f))}</p>
     <h3>${tt('nextH')}</h3><p class="fit-next">${nextHTML(j)}</p>
     <details><summary>${tt('detail')}</summary>${detailHTML(j)}</details>
@@ -93,8 +98,8 @@ function compareHTML(js){
   ${row('cmpMiss',miss)}${row('limitH',j=>esc(limitText(j.fit)))}</tbody></table></div>`;
 }
 function pathsHTML(all){
-  const{first,aside}=splitCareers(all);
-  return`<div class="fits n${first.length}">${first.map(fitCardHTML).join('')}</div>
+  const{first,aside}=splitCareers(all),shared=sharedWhy(first);
+  return`${shared.length?`<p class="fit-shared"><strong>${tt('sharedH')}</strong> ${shared.slice(0,WHY_MAX).map(c=>esc(whyText(c))).join('. ')}.</p>`:''}<div class="fits n${first.length}">${first.map((j,n)=>fitCardHTML(j,n,shared)).join('')}</div>
   <p class="fb-msg" id="fb-msg" role="status">${state.fbMsg?tk('fbSaved',state.fbMsg):''}</p>
   ${aside.length?`<p class="aside"><strong>${tt('fbAside')} :</strong> ${aside.map(j=>`${esc(tx(j.title))} <button type="button" class="link-btn" data-undo="${esc(j.id)}">${tt('undo')}<span class="sr-only"> ${esc(tx(j.title))}</span></button>`).join(' ')}</p>`:''}
   ${first.length>1?`<button type="button" class="btn btn-ghost btn-sm" id="cmp-btn" aria-expanded="${!!state.cmpOpen}" aria-controls="cmp">${tt(state.cmpOpen?'cmpHide':'cmpShow')}</button><div id="cmp"${state.cmpOpen?'':' hidden'}>${compareHTML(first)}</div>`:''}`;

@@ -1,7 +1,7 @@
 import type { Answers, Career, CareerLevel, Parts, ScoredCareer } from './types';
 import { activeGoals } from './goals';
 import { fieldRating } from './fields';
-import { readinessOf, type Readiness } from './access';
+import { lacksDiploma, readinessOf, type Readiness } from './access';
 import { matchOf, type CareerMatch } from './match';
 
 /** Only used for posts meant for a lower level of study (max_stage). */
@@ -146,7 +146,10 @@ export function rankCareers(a: Answers, careers: Career[]): RankedCareer[] {
 /** The person would first need a whole doctorate: not a career to put forward to a master's graduate. */
 const needsDoctorate = (r: Readiness) => r.status === 'longer' && r.requirements.some((x) => x.kind === 'degree' && x.degree === 'phd' && !x.ok);
 
-/** The first career is one the person can get to, and at most one of the first three is a longer-term one. */
+/**
+ * The first career is one the person can get to, and never one resting on a diploma they have not said they hold;
+ * at most one of the first three is a longer-term one.
+ */
 function reachableFirst(list: Scored[]): Scored[] {
   const out = [...list];
   let longer = 0;
@@ -159,6 +162,12 @@ function reachableFirst(list: Scored[]): Scored[] {
     const other = out.findIndex((c, k) => k > i && c.readiness.status !== 'longer' && c.score >= WORTH_SHOWING);
     if (other < 0) longer++;
     else out.splice(i, 0, ...out.splice(other, 1));
+  }
+  if (out[0] && lacksDiploma(out[0].readiness)) {
+    const free = (c: Scored) => !lacksDiploma(c.readiness) && c.readiness.status !== 'longer';
+    const other = out.findIndex((c) => free(c) && c.score >= WORTH_SHOWING);
+    const any = other < 0 ? out.findIndex(free) : other;
+    if (any > 0) out.unshift(...out.splice(any, 1));
   }
   return out;
 }

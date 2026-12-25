@@ -35,7 +35,9 @@ fields (`["any"]` when all of them are): `tests/engine/match.test.ts` checks it.
 
 Each entry of `career-access.json` quotes the sentence of the career page it rests on, and a test checks the sentence is there.
 `bridge` lists the careers to go through first: a `longer` career never appears without explanation, never comes first when
-another one is worth showing, and only one can be among the first three.
+another one is worth showing, and only one can be among the first three. A career resting on a diploma the person has not
+said they hold (`credential.always`, or `credential.title` when the job is named after it) never comes first either;
+`credential.covers` lists the other diplomas or disciplines that satisfy it.
 
 A new career needs an entry in `career-access.json` too: the tests fail without it.
 

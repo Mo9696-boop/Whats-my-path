@@ -287,6 +287,7 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .fit-why li::before{content:'';position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sc)}
 .fit-lim{font-size:14.5px;line-height:1.5;color:var(--ink2);margin-top:4px}
 .fit-next{margin-top:8px}
+.fit-shared{font-size:15px;line-height:1.55;color:var(--ink2);margin:10px 0 14px}
 .fit-next .btn,.fit .btn{white-space:normal;text-align:left;line-height:1.3}
 .fit details{margin-top:14px;border-top:1px solid var(--grid)}
 .fit summary,.refine summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;font-size:14.5px;color:var(--ink)}
@@ -613,7 +614,7 @@ fr:{
   aiFallback:"L'analyse personnelle n'est pas disponible pour le moment. Réessayez plus tard.",
   aiFail:'Impossible de rédiger votre analyse pour le moment. Veuillez réessayer plus tard.',
   aiBadge:'Analyse personnelle',
-  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Un avertissement honnête',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',careersLink:'Métiers',seePage:'Voir la fiche',method:'Méthode et auteur',linkBoxH:'Votre résultat',
+  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Point de vigilance',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',careersLink:'Métiers',seePage:'Voir la fiche',method:'Méthode et auteur',linkBoxH:'Votre résultat',
   mapH:'Votre carte des métiers',mapSub:'Chaque rond est un métier. Touchez-en un pour voir ce que vous avez déjà et ce qui vous manque.',
   mapX:'Vous avez déjà les compétences',mapY:'Correspond à vos réponses',mapLearn:'Et si vous appreniez une compétence ? Les métiers qui la demandent se déplacent.',mapTick:'Que savez-vous déjà faire ? Cochez : les métiers se déplacent.',mapCount:n=>`${n} métiers`,
   pdfBtn:'Télécharger mon résultat en PDF',pdfName:'mon-apres-these.pdf',pdfFail:"Le PDF n'a pas pu être créé. Vérifiez votre connexion, puis réessayez.",pdfCareers:n=>`Vos ${n} pistes`,
@@ -716,7 +717,7 @@ en:{
   aiFallback:'The personal analysis is not available right now. Please try again later.',
   aiFail:'Could not write your analysis right now. Please try again later.',
   aiBadge:'Personal analysis',
-  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'An honest heads-up',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',careersLink:'Careers',seePage:'See the career page',method:'Method and author',linkBoxH:'Your result',
+  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'Point to watch',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',careersLink:'Careers',seePage:'See the career page',method:'Method and author',linkBoxH:'Your result',
   mapH:'Your career map',mapSub:'Each disc is a career. Tap one to see what you already have and what is missing.',
   mapX:'You already have the skills',mapY:'Matches your answers',mapLearn:'What if you learned a skill? The careers that ask for it move.',mapTick:'What can you already do? Tick it: the careers move.',mapCount:n=>`${n} careers`,
   pdfBtn:'Download my result as a PDF',pdfName:'my-apres-these.pdf',pdfFail:'The PDF could not be created. Check your connection, then try again.',pdfCareers:n=>`Your ${n} paths`,

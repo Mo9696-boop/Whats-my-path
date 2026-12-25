@@ -22,7 +22,16 @@ export interface CareerAccess {
   /** Managing a team is part of the post from the start. */
   manages?: boolean;
   /** always: every post needs it; legal: required by law, not only by employers. */
-  credential?: { id: string; legal: boolean; always: boolean; label: I18n };
+  credential?: {
+    id: string;
+    legal: boolean;
+    always: boolean;
+    label: I18n;
+    /** The job is named after it: some posts do without, but nobody holds the title without it. */
+    title?: true;
+    /** Other option ids (diplomas, disciplines) that satisfy it. */
+    covers?: string[];
+  };
   /** Training the ads name and the broad fields of the quiz do not separate: one of these option ids of « spec ». */
   specialty?: string[];
   /** Neighbouring careers that open earlier, most accessible first. */
@@ -39,7 +48,7 @@ export type Requirement =
   | { kind: 'exp'; ok: boolean | null; years: number; mixed?: true }
   | { kind: 'team'; ok: boolean | null }
   | { kind: 'degree'; ok: boolean; degree: 'master' | 'phd' }
-  | { kind: 'credential'; ok: boolean | null; id: string; legal: boolean; label: I18n; always: boolean }
+  | { kind: 'credential'; ok: boolean | null; id: string; legal: boolean; label: I18n; always: boolean; title?: true }
   | { kind: 'specialty'; ok: boolean | null; ids: string[] }
   | { kind: 'field'; ok: boolean; core: boolean }
   | { kind: 'skills'; ok: boolean | null; missing: string[] }
@@ -128,12 +137,14 @@ export function readinessOf(a: Answers, c: Career): Readiness {
 
   if (x.credential) {
     const k = x.credential;
-    const ok = a.creds?.includes(k.id) || (k.id === 'law-degree' && a.field === 'law') ? true : k.id === 'law-degree' || (a.creds && KNOWN_CREDS.has(k.id)) ? false : null;
-    req.push({ kind: 'credential', ok, id: k.id, legal: k.legal, label: k.label, always: k.always });
+    const covered = k.covers?.some((id) => id === a.field || a.creds?.includes(id));
+    const ok = covered || a.creds?.includes(k.id) || (k.id === 'law-degree' && a.field === 'law') ? true : k.id === 'law-degree' || (a.creds && KNOWN_CREDS.has(k.id)) ? false : null;
+    req.push({ kind: 'credential', ok, id: k.id, legal: k.legal, label: k.label, always: k.always, ...(k.title ? { title: true as const } : {}) });
     if (k.always && ok === false) {
       worst('longer');
       months += 24;
     } else if (k.always && ok === null) worst(k.id === 'patent-exam' ? 'longer' : 'prepare');
+    else if (k.title && !ok) worst('prepare');
   }
 
   const field = fieldRating(a.field, m.fields);
@@ -177,6 +188,12 @@ export function readinessOf(a: Answers, c: Career): Readiness {
   const final: Status = open && (status as Status) !== 'longer' ? 'unknown' : status;
   return { status: final, effort: months <= 3 ? 'low' : months < 12 ? 'medium' : 'high', requirements: req };
 }
+
+/** Granted by an authority once hired, not studied for: it says nothing against applying. */
+const NOT_A_DIPLOMA = new Set(['security-clearance']);
+/** The post rests on a diploma the person has not said they hold: no adviser would name it first. */
+export const lacksDiploma = (r: Pick<Readiness, 'requirements'>) =>
+  r.requirements.some((x) => x.kind === 'credential' && x.ok !== true && (x.always || !!x.title) && !NOT_A_DIPLOMA.has(x.id));
 
 /** Diplomas the question « creds » lists: only for these does leaving the box empty mean « no ». */
 export const KNOWN_CREDS = new Set(['engineer', 'pharmacist', 'physician', 'vet', 'law-degree', 'psychologist']);

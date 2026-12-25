@@ -1,5 +1,5 @@
 import planSeed from '../../content/seed/career-plan.json';
-import type { Answers, Career, Lang } from './types';
+import type { Answers, Career, I18n, Lang } from './types';
 import { readinessOf } from './access';
 
 /** What the plan takes from a career page (scripts/build-plan-data.mjs): t titles, e employers, m tasks, x exercise, p mistakes, s: gives salaries. */
@@ -57,6 +57,12 @@ export function careerPlan(a: Pick<Answers, 'edu'>, id: string, title: string, l
     usesAd: /\b(offres?|annonces?|ads?)\b/i.test(x.x),
     mistake: master ? x.p.find((s) => !FROM_PHD.test(s)) : x.p[0],
   };
+}
+
+/** What the job consists of, in one line of its page. */
+export function mainTask(a: Pick<Answers, 'edu'>, id: string): I18n | undefined {
+  const [fr, en] = (['fr', 'en'] as const).map((l) => careerPlan(a, id, '', l)?.missions[0]);
+  return fr && en ? { fr, en } : undefined;
 }
 
 export function planNeeds(a: Answers, c: Career, lang: Lang): PlanNeeds {

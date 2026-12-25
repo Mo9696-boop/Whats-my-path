@@ -744,7 +744,7 @@
   "credential": {
    "id": "other",
    "legal": true,
-   "always": true,
+   "always": true, "covers": ["pharmacist", "physician"],
    "label": {
     "fr": "Diplôme exigé par le règlement cosmétique européen",
     "en": "Degree required by the EU cosmetics regulation"
@@ -876,7 +876,7 @@
   "credential": {
    "id": "other",
    "legal": false,
-   "always": false,
+   "always": false, "title": true,
    "label": {
     "fr": "Diplôme national d'œnologue (DNO)",
     "en": "French national oenologist diploma (DNO)"

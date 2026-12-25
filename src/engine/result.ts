@@ -3,6 +3,7 @@ import { profileTypes } from './profile';
 import { TIE_GAP, careerLevel, rankCareers } from './score';
 import { fitOf } from './fit';
 import { matchOf } from './match';
+import { lacksDiploma } from './access';
 import { buildTemplateAnalysis } from './analysis';
 import { buildRoadmap, type RoadmapContext } from './roadmap';
 import { careerPlan, planNeeds, type CareerPlan } from './plan-data';
@@ -21,7 +22,9 @@ function skillsOf(c: Career, know: string[] | undefined) {
 }
 
 /** What the 90-day plan takes from a result, in the language asked for: careers, missing skills, what the ads ask for. */
-export function roadmapContext(a: Answers, careers: ResultSnapshot['careers'], content: Content, lang: Lang): RoadmapContext {
+export function roadmapContext(a: Answers, all: ResultSnapshot['careers'], content: Content, lang: Lang): RoadmapContext {
+  // the plan has the person apply: apart from the career it is made for, none that needs a diploma they do not have
+  const careers = all.filter((c, i) => i === 0 || !c.fit || !lacksDiploma(c.fit));
   const title = (c: ResultSnapshot['careers'][number]) => {
     const known = content.careers.find((x) => x.id === c.id);
     return known ? t(known.title, lang) : c.title;

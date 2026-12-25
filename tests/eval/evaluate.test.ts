@@ -7,7 +7,9 @@ import { evaluate, type Case } from './evaluate';
 const load = (f: string) => JSON.parse(readFileSync(`tests/eval/${f}`, 'utf8')) as Case[];
 describe.each([
   ['cases-working.json', { first: 16, three: 15, absurd: 1, ready: 8 }],
-  ['cases-heldout.json', { first: 13, three: 12, absurd: 0, ready: 2 }],
+  // 13 until 24 December 2026: H14 (tempted by wine, no oenologist diploma) got « oenologist » first, which its own case
+  // lists as not ready. A job resting on a missing diploma no longer comes first; its next career is off the adviser's list.
+  ['cases-heldout.json', { first: 12, three: 12, absurd: 0, ready: 2 }],
 ])('%s', (file, min) => {
   const t = evaluate(load(file)).totals;
   it('keeps the first careers suitable', () => {

@@ -15,7 +15,7 @@ Regression floors: `tests/eval/evaluate.test.ts`.
 
 | Measure | Old engine, working (16) | Now, working (16) | Old, held-out (14) | Now, held-out (14) |
 |---|---|---|---|---|
-| First career suitable | 13 | 16 | 11 | 13 |
+| First career suitable | 13 | 16 | 11 | 12 (13 before the diploma rule, case H14) |
 | At least 2 of the first 3 suitable | 13 | 15 | 11 | 12 |
 | Suitable among the first 5 | 0.65 | 0.70 | 0.67 | 0.74 |
 | Absurd career in the first 5 | 1 | 1 | 0 | 0 |
