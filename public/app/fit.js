@@ -1,4 +1,4 @@
-// The result cards: three paths, why, what stands in the way, one next step; opinion, comparison, details panel, links.
+// The result: one path in full, two alternatives, why, what stands in the way, one next step; opinion, comparison, details panel, links.
 // Classic script: it shares the global scope of index.html (state, t, tt, tx, esc, optLabel…). The server sends codes
 // (src/engine/fit.ts), this file turns them into sentences. Every data string goes through esc().
 const FIRST=3;
@@ -9,6 +9,9 @@ const pageOf=id=>own(careerPages,id)?`/metiers/${encodeURIComponent(careerPages[
 const tk=(key,id)=>esc(tx(t(key)[id]));
 const lbl=(set,id)=>tx(optLabel(set,id,[]));
 const low=s=>{s=String(s);return/^[A-ZÉÈÀÊ][a-zéèêàôîûç']/.test(s)?s[0].toLowerCase()+s.slice(1):s;};
+const colon=()=>LANG==='fr'?'\u00a0:':':';
+/** A skill without its examples in brackets, where there is little room. */
+const knowShort=id=>lbl('know',id).replace(/\s*\(.*\)$/,'');
 const careerTitle=id=>tx(content?.careers?.find(c=>c.id===id)?.title||shownSnap()?.careers?.find(c=>c.id===id)?.title||'');
 
 function whyText(code){
@@ -20,9 +23,7 @@ function whyText(code){
   if(k==='style')return t('whyStyle',low(lbl('workstyle',v)));
   return t('whyRisk');
 }
-const WHY_MAX=3;
-/** A reason every card gives says nothing about any of them: it is said once above, each card keeps its own. */
-const sharedWhy=js=>js.length<2?[]:js[0].fit.why.filter(c=>js.every(j=>j.fit.why.includes(c)));
+const WHY_MAX=4;
 /** One requirement as a sentence. */
 function reqText(r){
   const label=r.label&&(r.label[LANG]||r.label.fr);
@@ -39,22 +40,22 @@ const LIMITS={remote:'limRemote',risk:'limRisk',style:'limStyle',region:'limRegi
 function limitText(f){
   if(own(LIMITS,f.limit))return t(LIMITS[f.limit]);
   const r=f.requirements.find(x=>x.kind===f.limit&&x.ok===false)||f.requirements.find(x=>x.kind===f.limit&&x.ok===null)||f.requirements.find(x=>x.kind===f.limit);
+  if(r?.kind==='skills'&&r.missing?.length)return t(r.ok?'rSkillsAlmost':'rSkills',r.missing.slice(0,2).map(id=>low(knowShort(id))).join(t('and'))); // the whole list is in the details
   return r?reqText(r):t('limAds');
 }
 function nextHTML(j){
   const[k,v]=String(j.fit.next).split(':'),page=pageOf(j.id);
-  const link=(href,text)=>href?`<a class="btn btn-sm" href="${esc(href)}">${esc(text)}</a>`:`<span>${esc(text)}</span>`;
+  const link=(href,text)=>href?`<a href="${esc(href)}">${esc(text)}</a>`:`<span>${esc(text)}</span>`;
   if(k==='offer')return link('/offre',t('nOffer'));
-  if(k==='answer')return state.deleteToken?`<button type="button" class="btn btn-sm" data-refine>${tt('nAnswer')}</button>`:link(page,t('nCheck'));
-  if(k==='skill')return link(page,t('nSkill',low(lbl('know',v))));
+  if(k==='answer')return state.deleteToken?`<button type="button" class="link-btn" data-refine>${tt('nAnswer')}</button>`:link(page,t('nCheck'));
   if(k==='career')return link(pageOf(v),t('nCareer',careerTitle(v)));
   return link(page,t(k==='firstjob'?'nFirst':'nCheck'));
 }
 const reqHTML=r=>`<li class="rq ${r.ok===true?'ok':r.ok===false?'no':'q'}"><span aria-hidden="true">${r.ok===true?'✓':r.ok===false?'✗':'?'}</span>${esc(reqText(r))}</li>`;
 function detailHTML(j){
   const f=j.fit,plus=j.skills?.missing||[];
-  return`<p class="fit-sw">${tk('statusWhy',f.status)}</p>
-  ${f.requirements.length?`<p class="jb-lbl">${tt('reqH')}</p><ul class="rqs">${f.requirements.map(reqHTML).join('')}</ul><p class="fit-n">${tt('reqNote')}</p>`:''}
+  return`<p>${tk('statusWhy',f.status)}</p>
+  ${f.requirements.length?`<p class="jb-lbl">${tt('reqH')}</p><ul class="rqs">${f.requirements.map(reqHTML).join('')}</ul><p>${tt('reqNote')}</p>`:''}
   ${j.skills?.have?.length?`<p class="jb-lbl">${tt('skHave')}</p><p>${j.skills.have.map(knowName).join(', ')}</p>`:''}
   ${plus.length?`<p class="jb-lbl">${tt('skMiss')}</p><p>${plus.map(knowName).join(', ')}</p>`:''}
   <p>${esc(tx(j.description))}</p>`;
@@ -63,20 +64,40 @@ function feedbackHTML(j){
   const cur=feedbackOf(j.id);
   return`<div class="fb" role="group" aria-label="${tt('fbH')}">${['fits','explore','known','rejected'].map(k=>`<button type="button" class="fb-b" data-fb="${k}" data-id="${esc(j.id)}" data-focus="fb-${k}-${esc(j.id)}" aria-pressed="${cur===k}">${tk('fb',k)}</button>`).join('')}</div>`;
 }
-function fitCardHTML(j,n,shared){
-  const f=j.fit,why=f.why.filter(c=>!shared.includes(c)).slice(0,WHY_MAX),task=f.task&&(f.task[LANG]||f.task.fr),page=pageOf(j.id),target=planTarget()===j.id;
-  return`<article class="fit st-${f.status}" aria-labelledby="ft-${n}">
-    <p class="fit-tags"><span class="st">${tk('status',f.status)}</span><span class="in">${tk('interest',f.interest)}</span></p>
-    <h2 class="fit-t" id="ft-${n}">${page?`<a href="${esc(page)}">${esc(tx(j.title))}</a>`:esc(tx(j.title))}</h2>
-    <p class="fit-e">${esc(tx(sectorLabel(j.sector)))}<br>${tk('effort',f.effort)}</p>
-    ${task?`<h3>${tt('taskH')}</h3><p class="fit-lim">${esc(tx(task))}</p>`:''}
-    ${why.length?`<h3>${tt('whyH')}</h3><ul class="fit-why">${why.map(c=>`<li>${esc(whyText(c))}</li>`).join('')}</ul>`:''}
-    <h3>${tt('limitH')}</h3><p class="fit-lim">${esc(limitText(f))}</p>
-    <h3>${tt('nextH')}</h3><p class="fit-next">${nextHTML(j)}</p>
-    <details><summary>${tt('detail')}</summary>${detailHTML(j)}</details>
-    ${target?`<p class="fit-aim on">✓ ${tt('aimed')}</p>`:`<button type="button" class="link-btn fit-aim" data-aim="${esc(j.id)}">${tt('aim')}</button>`}
+/** The skills of a career as stations: those the reader has, then the ones the ads insist on, then the others. */
+function wayOf(j){
+  const have=j.skills?.have||[],key=j.fit.requirements.find(r=>r.kind==='skills')?.missing||[],miss=lacks(j);
+  return{have,miss:[...miss.filter(id=>key.includes(id)),...miss.filter(id=>!key.includes(id))]};
+}
+function wayHTML(j){
+  const{have,miss}=wayOf(j),n=have.length+miss.length;if(!n)return'';
+  return`<div class="way"><p>${j.skills?`<b>${tt('wayHave',have.length,n)}</b> ${miss.length?tt('wayNext',low(knowShort(miss[0]))):tt('wayAll')}`:tt('wayAsk',n)}</p>
+    <ol>${[...have,...miss].map((id,i)=>`<li${i<have.length?' class="h"':j.skills&&i===have.length?' class="n"':''}>${esc(knowShort(id))}</li>`).join('')}<li class="end" aria-hidden="true"><span>${esc(tx(j.title))}</span></li></ol></div>`;
+}
+/** The path being looked at: the first one, or the alternative the reader opened. */
+function leadHTML(j,first){
+  const f=j.fit,task=f.task&&(f.task[LANG]||f.task.fr),page=pageOf(j.id),next=nextHTML(j);
+  return`<article class="lead" aria-labelledby="lead-t">
+    <div class="lead-g"><div>
+      <p class="lead-k">${tt(first?'leadFirst':'leadOther')}</p>
+      <h2 class="lead-t" id="lead-t">${esc(tx(j.title))}</h2>
+      <ul class="lead-f"><li>${tk('status',f.status)}</li><li>${tk('interest',f.interest)}</li></ul>
+      ${task?`<p class="lead-task">${esc(tx(task))}</p>`:''}
+      <div class="lead-act"><button type="button" class="btn" data-aim="${esc(j.id)}">${tt('seePlan')}</button>${next}${page&&!next.includes(`"${esc(page)}"`)?`<a href="${esc(page)}">${tt('seePage')}</a>`:''}</div>
+    </div><div>
+      ${f.why.length?`<h3>${tt('whyH')}</h3><ul class="lead-l">${f.why.slice(0,WHY_MAX).map(c=>`<li>${esc(whyText(c))}</li>`).join('')}</ul>`:''}
+      <h3>${tt('limitH')}</h3><ul class="lead-l no"><li>${esc(limitText(f))}</li><li>${tk('effort',f.effort)}</li></ul>
+    </div></div>
+    ${wayHTML(j)}
     ${feedbackHTML(j)}
   </article>`;
+}
+function altHTML(j){
+  const f=j.fit,task=f.task&&(f.task[LANG]||f.task.fr),{have,miss}=wayOf(j),n=have.length+miss.length;
+  return`<article class="alt"><h3>${esc(tx(j.title))}</h3><p class="alt-s">${tk('status',f.status)}</p>
+    ${task?`<p>${esc(tx(task))}</p>`:''}<p><b>${tt('limitH')}${colon()}</b> ${esc(LANG==='fr'?low(limitText(f)):limitText(f))}</p>
+    ${j.skills&&n?`<p class="dotline"><span class="sr-only">${tt('skHead',have.length,n)}</span>${'<i class="h" aria-hidden="true"></i>'.repeat(have.length)}${'<i aria-hidden="true"></i>'.repeat(miss.length)}<span aria-hidden="true">${tt('skHead',have.length,n)}</span></p>`:''}
+    <button type="button" class="link-btn go-btn" data-lead="${esc(j.id)}">${tt('look')}<span class="sr-only">${colon()} ${esc(tx(j.title))}</span></button></article>`;
 }
 /** Paths beyond the first three: one line each, with the reason they rank lower. */
 function fitRowHTML(j,i){
@@ -85,8 +106,8 @@ function fitRowHTML(j,i){
     <button type="button" class="career-head" aria-expanded="false" aria-controls="jb-${i}" data-tog="jb-${i}">
       <span class="career-main"><span class="career-t">${esc(tx(j.title))}</span>${f.lower?`<span class="career-m">${tt('lowerH')} ${tk('lower',f.lower)}</span>`:`<span class="career-m">${esc(tx(sectorLabel(j.sector)))}</span>`}</span>
       <span class="st st-${f.status}">${tk('status',f.status)}</span><span class="chv" aria-hidden="true"></span></button>
-    <div class="jb" id="jb-${i}" hidden><p class="fit-lim"><strong>${tt('limitH')} :</strong> ${esc(limitText(f))}</p>${detailHTML(j)}
-      ${page?`<p class="jb-page"><a href="${esc(page)}">${tt('seePage')} →</a></p>`:''}<button type="button" class="link-btn" data-aim="${esc(j.id)}">${tt('aim')}</button>${feedbackHTML(j)}</div>
+    <div class="jb" id="jb-${i}" hidden><p class="fit-lim"><strong>${tt('limitH')}${colon()}</strong> ${esc(limitText(f))}</p>${detailHTML(j)}
+      ${page?`<p class="jb-page"><a href="${esc(page)}">${tt('seePage')}</a></p>`:''}<button type="button" class="link-btn" data-aim="${esc(j.id)}">${tt('aim')}</button>${feedbackHTML(j)}</div>
   </article>`;
 }
 const splitCareers=all=>{const kept=all.filter(j=>!isAside(j.id));return{first:kept.slice(0,FIRST),rest:kept.slice(FIRST),aside:all.filter(j=>isAside(j.id))};};
@@ -98,11 +119,14 @@ function compareHTML(js){
   ${row('cmpMiss',miss)}${row('limitH',j=>esc(limitText(j.fit)))}</tbody></table></div>`;
 }
 function pathsHTML(all){
-  const{first,aside}=splitCareers(all),shared=sharedWhy(first);
-  return`${shared.length?`<p class="fit-shared"><strong>${tt('sharedH')}</strong> ${shared.slice(0,WHY_MAX).map(c=>esc(whyText(c))).join('. ')}.</p>`:''}<div class="fits n${first.length}">${first.map((j,n)=>fitCardHTML(j,n,shared)).join('')}</div>
+  const{first,aside}=splitCareers(all),lead=first.find(j=>j.id===state.lead)||first[0],alts=first.filter(j=>j!==lead);
+  return`${lead?leadHTML(lead,lead===first[0]):''}
   <p class="fb-msg" id="fb-msg" role="status">${state.fbMsg?tk('fbSaved',state.fbMsg):''}</p>
-  ${aside.length?`<p class="aside"><strong>${tt('fbAside')} :</strong> ${aside.map(j=>`${esc(tx(j.title))} <button type="button" class="link-btn" data-undo="${esc(j.id)}">${tt('undo')}<span class="sr-only"> ${esc(tx(j.title))}</span></button>`).join(' ')}</p>`:''}
-  ${first.length>1?`<button type="button" class="btn btn-ghost btn-sm" id="cmp-btn" aria-expanded="${!!state.cmpOpen}" aria-controls="cmp">${tt(state.cmpOpen?'cmpHide':'cmpShow')}</button><div id="cmp"${state.cmpOpen?'':' hidden'}>${compareHTML(first)}</div>`:''}`;
+  ${aside.length?`<p class="aside"><strong>${tt('fbAside')}${colon()}</strong> ${aside.map(j=>`${esc(tx(j.title))} <button type="button" class="link-btn" data-undo="${esc(j.id)}">${tt('undo')}<span class="sr-only"> ${esc(tx(j.title))}</span></button>`).join(' ')}</p>`:''}
+  ${lead?`<details class="fold"><summary>${tt('detail')}</summary>${detailHTML(lead)}</details>`:''}
+  ${alts.length?`<section class="alts" aria-labelledby="alt-h"><h2 id="alt-h">${tt('altH',alts.length)}</h2><div class="alts-g">${alts.map(altHTML).join('')}</div>
+  <details class="fold" id="cmp"${state.cmpOpen?' open':''}><summary>${tt('cmpShow')}</summary>${compareHTML(first)}</details></section>`:''}
+  <div class="now" id="today"></div>`;
 }
 function setFeedback(id,s){
   const st=Store.read(),j=shownSnap().careers.find(c=>c.id===id),careers={...st.careers};
@@ -130,7 +154,7 @@ function refineHTML(careers){
     const items=refineItems(id,careers);if(!items.length||(id==='french'&&a.location!=='FR'))return'';
     const multi=id==='creds'||id==='spec',cur=[].concat(a[id]||[]);
     return`<fieldset class="rf"><legend>${esc(tx(qText(id,'p')))}</legend>${items.map(o=>`<label><input type="${multi?'checkbox':'radio'}" name="rf-${id}" value="${esc(o.id)}"${cur.includes(o.id)?' checked':''}><span>${esc(o.l)}</span></label>`).join('')}</fieldset>`;};
-  return`<details class="refine" id="refine"${state.refineOpen?' open':''}><summary>${tt('refH')}</summary><p class="map-sub">${tt('refSub')}</p>
+  return`<details class="fold" id="refine"${state.refineOpen?' open':''}><summary>${tt('refH')}</summary><p>${tt('refSub')}</p>
   <form id="refine-form">${REFINE.map(field).join('')}<button class="btn" type="submit" id="refine-btn">${tt('refBtn')}</button></form></details>
   <p class="fb-msg" id="refine-msg" role="status">${esc(state.refineMsg||'')}</p>`;
 }
@@ -191,14 +215,13 @@ const ownerLink=()=>`${location.origin}/#k=${state.deleteToken}`;
 function linkBoxHTML(){
   if(!state.publicToken)return'';
   const mine=!!state.deleteToken;
-  return`<section class="linkbox" aria-labelledby="linkbox-h">
-    <h2 class="linkbox-lbl" id="linkbox-h">${tt(mine?'own':'readH')}</h2>
+  return`<details class="fold linkbox"><summary>${tt(mine?'own':'readH')}</summary>
     ${mine?`<p>${tt('ownKept')} ${tt('ownWarn')}</p>
     <div class="linkbox-row"><button type="button" class="btn btn-sm" id="own-copy">${tt('ownCopy')}</button><a class="btn btn-ghost btn-sm" href="/suivi">${tt('track')}</a><button type="button" class="btn btn-ghost btn-sm" id="forget-btn">${tt('forget')}</button><button type="button" class="btn btn-ghost btn-sm danger-btn" id="delete-btn">${tt('del')}</button></div>
     <h3 class="linkbox-lbl read">${tt('readH')}</h3>`:''}
     <div class="linkbox-row"><code id="private-link">${esc(privateLink())}</code><button type="button" class="btn btn-ghost btn-sm" id="copy-btn">${tt('copy')}</button>${mine?`<button type="button" class="btn btn-ghost btn-sm" id="relink-btn">${tt('relink')}</button>`:''}</div>
     <p>${tt('readNote')} ${tt('keepNote')}</p><p id="link-msg" role="status"></p>
-  </section>`;
+  </details>`;
 }
 /** Forgets the ticks of every plan of this result; returns them as [what follows the token in the key, value]. */
 function clearPlans(){
@@ -236,11 +259,12 @@ async function deleteMyResult(){
 // ── PLAN FOR ONE CAREER ──────────────────────────────────
 const planTarget=()=>state.target||shownSnap()?.careers?.[0]?.id;
 async function aimAt(id){
+  if(id===planTarget()){setTab('plan',true);return;}
   const mine=!!state.deleteToken;
   const r=mine?await api('POST','/api/owner',{key:state.deleteToken,action:'open',lang:LANG,target:id}):await api('GET',`/api/results/${encodeURIComponent(state.publicToken)}?lang=${LANG}&target=${encodeURIComponent(id)}`);
-  if(r.status!==200){const m=document.getElementById('plan-msg');if(m)m.textContent=t('planFail');return;}
-  state.target=id;state.texts={};keepTexts(r.data);if(mine)Store.write({target:id});
-  render();document.getElementById('aim-sel')?.focus({preventScroll:true});document.getElementById('roadmap-box')?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});
+  if(r.status!==200){const m=document.getElementById(state.tab==='plan'?'plan-msg':'fb-msg');if(m)m.textContent=t('planFail');return;}
+  state.target=id;state.texts={};state.plan={week:0,done:null};state.tab='plan';keepTexts(r.data);if(mine)Store.write({target:id});
+  render();document.getElementById('aim-sel')?.focus({preventScroll:true});showTabs();
 }
 function planHeadHTML(careers){
   const cur=planTarget();
@@ -253,11 +277,12 @@ document.addEventListener('click',e=>{
   else if(b.dataset.undo)setFeedback(b.dataset.undo,null);
   else if(b.dataset.aim)aimAt(b.dataset.aim);
   else if(b.dataset.refine!==undefined){const d=document.getElementById('refine');if(d){d.open=true;d.scrollIntoView({block:'start'});d.querySelector('input')?.focus({preventScroll:true});}}
-  else if(b.id==='cmp-btn'){state.cmpOpen=!state.cmpOpen;if(state.cmpOpen)ev('compare');render();document.getElementById('cmp-btn')?.focus({preventScroll:true});}
+  else if(b.dataset.lead){state.lead=b.dataset.lead;state.fbMsg='';render();document.getElementById('lead-t')?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'});}
   else if(b.dataset.useful){ev(b.dataset.useful==='yes'?'useful_yes':'useful_no');state.useful=true;document.getElementById('useful').textContent=t('useThanks');}
   else if(b.id==='own-copy')navigator.clipboard.writeText(ownerLink()).then(()=>{b.textContent=t('copied');setTimeout(()=>{b.textContent=t('ownCopy');},2000);},()=>{const m=document.getElementById('link-msg');m.textContent=ownerLink();getSelection().selectAllChildren(m);});
   else if(b.id==='relink-btn')relink();
   else if(b.id==='forget-btn')forgetResult();
 });
+document.addEventListener('toggle',e=>{if(e.target?.id==='cmp'&&e.target.open!==!!state.cmpOpen){state.cmpOpen=e.target.open;if(state.cmpOpen)ev('compare');}},true);
 document.addEventListener('submit',e=>{if(e.target?.id==='refine-form')submitRefine(e);});
 document.addEventListener('change',e=>{if(e.target?.id==='aim-sel')aimAt(e.target.value);});

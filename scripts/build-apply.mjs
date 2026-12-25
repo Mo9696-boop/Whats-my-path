@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE, esc, head, topBar, footer, langScript } from './page-chrome.mjs';
+import { SITE, esc, head, header, footer, langScript } from './page-chrome.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -24,7 +24,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .field textarea{line-height:1.55;resize:vertical}
 .field textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .field [aria-invalid="true"]{border-color:#A32D2D}
-.meter{font-size:13.5px;margin:.25rem 0 0;text-align:right;font-variant-numeric:tabular-nums}
+.meter{font-size:14px;margin:.25rem 0 0;text-align:right;font-variant-numeric:tabular-nums}
 .go{font:600 16px/1.2 'DM Sans',system-ui,sans-serif;min-height:48px;padding:12px 22px;border:0;border-radius:12px;background:var(--route);color:#fff;cursor:pointer}
 .go:hover{background:#06603C}
 .go[aria-disabled="true"]{opacity:.65;cursor:progress}
@@ -44,16 +44,22 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .rows p{margin:.2rem 0 0}
 .rows .t{color:var(--ink);font-weight:700;margin:0}
 .rows q{color:var(--ink);font-style:italic}
-.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:999px;border:1px solid #E2C46A;background:#FFF8DC;color:#5A4300;margin-left:6px}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:1px 9px;border-radius:999px;border:1px solid #E2C46A;background:#FFF8DC;color:#5A4300;margin-left:6px}
 .tag.must{border-color:#E3B7A6;background:#FAECE7;color:#6B260F}
-.line{font-size:17px;color:var(--ink);margin:.2rem 0 .5rem!important}
+.line{font-size:18px;color:var(--ink);margin:.2rem 0 .5rem!important}
 .next{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--line)}
 .next a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 details.q{border-top:1px solid var(--line)}
 details.q summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:700;color:var(--ink)}
 details.q summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
 details.q p{margin-bottom:.7rem}
-@media print{.top,footer,form,.next,.small,.cta{display:none}}`;
+.tl{list-style:none;padding:0;margin:1rem 0}
+.tl li{margin:0;border-top:1px solid var(--line)}
+.tl a{display:block;padding:20px 0;text-decoration:none}
+.tl h2{margin:0 0 .2rem;font-size:20px}
+.tl a:hover h2{color:var(--route)}
+.tl p{margin:0}
+@media print{form,.next,.small,.cta{display:none}}`;
 
 const PRIVACY = both(
   "Rien de ce que vous écrivez ici n'est enregistré. Votre texte est traité par une IA hébergée par Groq ou, en secours, par Cloudflare ; jamais par Google. Les adresses e-mail, numéros de téléphone et liens sont retirés avant l'envoi. Ne mettez ni nom ni information confidentielle.",
@@ -84,10 +90,10 @@ function page({ key, title, description, body, scripts = ['/outils/postuler.js']
   const titles = { fr: nb(title.fr), en: title.en };
   return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: CSS })}
 <body>
+${header('/outils/')}
 <main>
-${topBar()}
 ${body}
-${next(key)}
+${key === 'outils/' ? '' : next(key)}
 </main>
 ${footer}
 ${scripts.map((f) => `<script src="${f}?v=${version(f)}"></script>`).join('\n')}
@@ -182,6 +188,26 @@ ${common}`,
   });
 }
 
+/** The tools, one line each: where the « Outils » entry of the menu leads. */
+export function toolsPage() {
+  const rows = [
+    ['/offre', "Vérifier une offre d'emploi", 'Check a job ad', 'Collez une annonce : voyez ce que vous couvrez déjà et ce qui manque.', 'Paste an ad: see what you already cover and what is missing.'],
+    ['/cv', 'Traduire une ligne de CV', 'Translate a CV line', 'Une phrase de laboratoire devient une phrase de recruteur.', 'A sentence from the lab becomes a sentence for a recruiter.'],
+    ['/entretien', 'Préparer un entretien', 'Prepare an interview', "Les questions les plus posées pour le métier visé, et ce qu'elles vérifient.", 'The most common questions for the job you want, and what they check.'],
+    ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary', "Les mots de la recherche et leur équivalent en entreprise.", 'Academic words and what companies say instead.'],
+    ['/suivi', 'Mon suivi', 'My tracker', 'Vos métiers gardés, vos compétences et vos candidatures, dans ce navigateur seulement.', 'The careers you kept, your skills and your applications, in this browser only.'],
+  ];
+  return page({
+    key: 'outils/',
+    title: { fr: "Outils pour candidater après un master ou une thèse · L'Après-Thèse", en: "Tools to apply after a master's or a PhD · L'Après-Thèse" },
+    description: 'Cinq outils gratuits pour passer de la recherche à la candidature : vérifier une offre, traduire son CV, préparer un entretien, trouver le bon mot, suivre ses démarches.',
+    scripts: [],
+    body: `<h1>${both('Outils', 'Tools')}</h1>
+<p class="lead">${both('Gratuits, sans compte, du master au postdoc.', "Free, no account, from master's to postdoc.")}</p>
+<ul class="tl">${rows.map(([href, fr, en, dfr, den]) => `<li><a href="${href}"><h2>${both(fr, en)}</h2><p>${both(dfr, den)}</p></a></li>`).join('')}</ul>`,
+  });
+}
+
 /** « Mon suivi »: everything on it is read from the browser by public/app/suivi.js. */
 export function trackerPage() {
   const know = Object.fromEntries(readJson('content/seed/options.json').know.map((o) => [o.id, o.label]));
@@ -225,5 +251,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   writeFileSync(join(ROOT, 'public/cv.html'), cvPage());
   writeFileSync(join(ROOT, 'public/entretien.html'), interviewPage());
   writeFileSync(join(ROOT, 'public/suivi.html'), trackerPage());
-  console.log('offre.html, cv.html, entretien.html, suivi.html');
+  writeFileSync(join(ROOT, 'public/outils/index.html'), toolsPage());
+  console.log('offre.html, cv.html, entretien.html, suivi.html, outils/index.html');
 }

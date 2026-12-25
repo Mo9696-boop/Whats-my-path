@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, unlinkSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE, NB, esc, jsonForScript, head, topBar, footer, langScript } from './page-chrome.mjs';
+import { SITE, NB, esc, jsonForScript, head, header, footer, langScript } from './page-chrome.mjs';
 
 /** Current offers from Adzuna on career pages. Switch on once ADZUNA_APP_ID and ADZUNA_APP_KEY are set on Cloudflare. */
 const LIVE_JOBS = false;
@@ -332,8 +332,8 @@ const LIVE_CSS = `.live{margin:0 0 1rem}
 .live-go{font:600 16px/1.2 'DM Sans',system-ui,sans-serif;min-height:48px;padding:12px 20px;border:0;border-radius:12px;background:var(--route);color:#fff;cursor:pointer}
 .live-out ul{list-style:none;padding:0;margin:.5rem 0}
 .live-out li{padding:12px 0;border-top:1px solid var(--line);margin:0}
-.live-out p{margin:0;font-size:15px}
-.adz{display:inline-flex;align-items:center;min-width:116px;min-height:24px;font-size:15px;font-weight:700}`;
+.live-out p{margin:0;font-size:16px}
+.adz{display:inline-flex;align-items:center;min-width:116px;min-height:24px;font-size:16px;font-weight:700}`;
 /** Offers are fetched on click only: Adzuna's free plan has a monthly quota. Its terms ask for a linked label on each ad. */
 const LIVE_SCRIPT = `var LV={fr:{wait:'Recherche des offres…',none:'Aucune offre récente trouvée pour ce métier. Essayez les liens ci-dessus.',err:'Les offres ne sont pas disponibles pour le moment. Essayez les liens ci-dessus.',on:'publiée le'},en:{wait:'Looking for offers…',none:'No recent offer found for this career. Try the links above.',err:'Offers are not available right now. Try the links above.',on:'posted on'}};
   document.addEventListener('click',function(e){
@@ -373,9 +373,8 @@ function careerPage(p) {
   };
   return `${head({ title: titles.fr, description, canonical, jsonLd, extraCss: LIVE_JOBS ? LIVE_CSS : '' })}
 <body>
+${header('/metiers/')}
 <main>
-${topBar(`<span aria-hidden="true">/</span><a class="crumb" href="/metiers/" data-fr="${L.fr.all}" data-en="${L.en.all}">${L.fr.all}</a>`)}
-
 ${section(p, c, 'fr')}
 
 ${section(p, c, 'en')}
@@ -463,23 +462,23 @@ ${cmp}
 html:not(.js) [data-l="en"]::before{content:' / '}
 .filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
 .filters label{max-width:100%;min-width:0;display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
-.filters input{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:260px;max-width:100%}
+.filters input{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:240px;max-width:100%}
 .filters label span{max-width:100%}
-.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
-.count{font-size:14.5px;margin:.25rem 0 1rem}
+.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:230px;max-width:100%}
+.count{font-size:14px;margin:.25rem 0 1rem}
 .cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .card{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;flex-direction:column}
 .card[hidden]{display:none}
-.card.has-page{border-color:#9FC9AE;background:#FBFDF9}
-.card h3 a{color:var(--ink);text-decoration-color:var(--route)}
-.card-m{font-size:13px;font-weight:700;color:var(--route);margin:.1rem 0 .35rem}
-.card-e{font-size:13.5px;color:var(--ink);margin:0 0 .35rem}
-.card-d{font-size:14.5px;margin-bottom:.5rem}
-.cmp{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:auto;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--route)}
+.card-m{font-size:14px;font-weight:700;color:var(--route);margin:.1rem 0 .35rem}
+.card-e{font-size:14px;color:var(--ink);margin:0 0 .35rem}
+.card-d{font-size:14px;margin-bottom:.5rem}
+.cmp{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:auto;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
 .cmp input{width:20px;height:20px;accent-color:var(--route)}
 .cmp-bar{position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:1rem -12px 0;padding:10px 12px;background:var(--ink);color:#fff;border-radius:12px}
 .cmp-bar[hidden]{display:none}
-.cmp-bar p{color:#fff;margin:0;font-size:14.5px}
+.cmp-bar p{color:#fff;margin:0;font-size:14px}
 .btn{font:600 15px/1 'DM Sans',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
 .btn-go{background:var(--mark);border-color:var(--mark)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
@@ -490,7 +489,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 .cmp-t thead th{border-top:0;font:600 18px/1.25 'Fraunces',Georgia,serif}
 .cmp-t tbody th{font-size:14px;font-weight:700;color:var(--ink)}
 .cmp-t .c0{width:132px}
-.cmp-t p,.cmp-t li{font-size:14.5px;line-height:1.55;margin-bottom:.4rem}
+.cmp-t p,.cmp-t li{font-size:14px;line-height:1.55;margin-bottom:.4rem}
 .cmp-t ul{padding-left:1.1rem;margin:0}
 .cmp-share{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:1rem}
 @media (max-width:700px){.cmp-t .c0{width:96px}.cmp-t th,.cmp-t td{padding:10px 8px}}
@@ -568,9 +567,8 @@ html:not(.js) [data-l="en"]::before{content:' / '}
     extraCss,
   })}
 <body>
+${header('/metiers/')}
 <main class="wide">
-${topBar()}
-
 <h1>${both('Les métiers après un master ou une thèse', "Careers after a master's or a PhD")}</h1>
 <p class="lead">${both(
     `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche indique le diplôme et l'expérience demandés, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
@@ -621,6 +619,7 @@ function sitemap() {
     [`${SITE}/methode`, prevMod.get(`${SITE}/methode`) ?? latest],
     [`${SITE}/privacy`, prevMod.get(`${SITE}/privacy`) ?? latest],
     [`${SITE}/metiers/`, latest],
+    [`${SITE}/outils/`, prevMod.get(`${SITE}/outils/`) ?? '2026-12-25'],
     [`${SITE}/dictionnaire`, prevMod.get(`${SITE}/dictionnaire`) ?? '2026-12-20'],
     ...['offre', 'cv', 'entretien'].map((k) => [`${SITE}/${k}`, prevMod.get(`${SITE}/${k}`) ?? '2026-12-23']),
     ...[...pages].sort((a, b) => a.slug.localeCompare(b.slug)).map((p) => [`${SITE}/metiers/${p.slug}`, p.updated]),

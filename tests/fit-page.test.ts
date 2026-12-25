@@ -23,7 +23,7 @@ function pageFor(lang: 'fr' | 'en', snapshot: unknown, kept: Record<string, { s:
     const tx=s=>String(s??''),t=(k,...a)=>{const v=UI_RESULT[LANG][k]??'['+k+']';return typeof v==='function'?v(...a):v;},tt=(k,...a)=>esc(t(k,...a));
     const optLabel=(set,id)=>{const o=content.options[set].find(x=>x.id===id);if(!o)throw new Error(set+' '+id);return o.label[LANG];};
     const opts=set=>content.options[set].map(o=>({id:o.id,l:o.label[LANG]})),qText=id=>content.quiz.questions.find(q=>q.id===id).prompt[LANG];
-    const catInfo=id=>({label:content.categories.find(x=>x.id===id).label[LANG]}),knowName=id=>esc(optLabel('know',id)),sectorLabel=s=>s;
+    const catInfo=id=>({label:content.categories.find(x=>x.id===id).label[LANG]}),knowName=id=>esc(optLabel('know',id)),sectorLabel=s=>s,lacks=j=>j.skills?.missing||j.asks||[];
     ${src('fit.js')}`, c);
   return c;
 }
@@ -37,9 +37,11 @@ describe.each(['fr', 'en'] as const)('result cards (%s)', (lang) => {
       const snap = buildResult(a, content, lang).snapshot;
       const c = pageFor(lang, snap);
       const html = (vm.runInContext('pathsHTML', c)(snap.careers) as string) + snap.careers.map((j, k) => vm.runInContext('fitRowHTML', c)(j, k)).join('') + vm.runInContext('refineHTML', c)(snap.careers);
-      expect(html.match(/<article class="fit /g), `case ${i}`).toHaveLength(3);
-      // [key] marks a text that does not exist in the table; skHave, skMiss and seePage live in index.html
-      expect(html.replace(/\[(skHave|skMiss|seePage)\]/g, ''), `case ${i}`).not.toMatch(/undefined|null|NaN|\[[a-zA-Z]+\]|=>/);
+      // one path in full, two alternatives
+      expect(html.match(/<article class="lead"/g), `case ${i}`).toHaveLength(1);
+      expect(html.match(/<article class="alt"/g), `case ${i}`).toHaveLength(2);
+      // [key] marks a text that does not exist in the table; skHave, skMiss, skHead and seePage live in index.html
+      expect(html.replace(/\[(skHave|skMiss|skHead|seePage)\]/g, ''), `case ${i}`).not.toMatch(/undefined|null|NaN|\[[a-zA-Z]+\]|=>/);
       expect(html).not.toMatch(/\d\s?%/); // no probability
     }
   });
@@ -54,6 +56,17 @@ describe.each(['fr', 'en'] as const)('result cards (%s)', (lang) => {
     const { first: three, aside } = vm.runInContext('splitCareers', c2)(snap.careers) as { first: { id: string }[]; aside: { id: string }[] };
     expect(three.map((x) => x.id)).toEqual(snap.careers.slice(1, 4).map((x) => x.id));
     expect(aside.map((x) => x.id)).toEqual([first.id]);
+  });
+
+  it('shows in full the alternative the reader opens, and the first path again once it is set aside', () => {
+    const snap = buildResult(people[0], content, lang).snapshot;
+    const c = pageFor(lang, snap);
+    const lead = () => /data-aim="([^"]+)"/.exec(vm.runInContext('pathsHTML', c)(snap.careers) as string)![1];
+    expect(lead()).toBe(snap.careers[0].id);
+    vm.runInContext(`state.lead=${JSON.stringify(snap.careers[1].id)}`, c);
+    expect(lead()).toBe(snap.careers[1].id);
+    vm.runInContext('state.lead="gone"', c);
+    expect(lead()).toBe(snap.careers[0].id);
   });
 });
 

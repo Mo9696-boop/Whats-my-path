@@ -8,32 +8,41 @@
 <link rel="stylesheet" href="/fonts/fonts.css?v=2">
 <link rel="canonical" href="https://apres-these.pages.dev/privacy">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app/site.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066}
-body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
-main{max-width:760px;margin:24px auto 48px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
-h1,h2{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
-h1{font-size:36px;font-weight:560;margin:1.25rem 0 .75rem}
-h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
+body{color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{width:100%;max-width:var(--wrap);margin:0 auto;padding:44px var(--pad) 72px}
+main:not(.wide)>*{max-width:760px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
+h1{font-size:clamp(30px,4.4vw,40px);font-weight:600;margin:0 0 1rem;max-width:24ch;text-wrap:balance}
 h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
-section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
 p,li{color:var(--ink2);margin-bottom:.6rem}
-ul{padding-left:1.25rem;margin-bottom:.6rem}
+ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
 a{color:var(--route);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
 strong{color:var(--ink);font-weight:700}
-code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:0 4px}
-.back{display:inline-block;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
-.back:hover{text-decoration:underline}
-@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:24px 18px 32px}h1{font-size:30px}}
+.updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:1.25rem;padding:12px 22px;border-radius:12px;background:var(--route);color:#fff;font-weight:600;text-decoration:none}
+.cta:hover{background:#06603C}
+section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
+.js section+section{border-top:0;margin-top:0;padding-top:0}
+@media (max-width:560px){main{padding-top:28px;padding-bottom:48px}}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;background:var(--soft);border-radius:4px;padding:0 4px}
 </style>
 </head>
 <body>
+<!--header--><header class="hd"><div class="hd-in">
+  <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="40" height="25">L'Après-Thèse</a>
+  <nav class="nav" aria-label="Menu"><a href="/" data-fr="Diagnostic" data-en="Assessment">Diagnostic</a><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><a href="/outils/" data-fr="Outils" data-en="Tools">Outils</a><a href="/methode" data-fr="Méthode" data-en="Method">Méthode</a></nav>
+  <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div></header><!--/header-->
 <main>
-<a class="back" href="/">&larr; L'Après-Thèse</a>
-
-<section id="fr" lang="fr" style="border-top:none">
+<section id="fr" lang="fr">
 <h1>Confidentialité</h1>
 <p>L'Après-Thèse est un outil gratuit pour les chercheurs et chercheuses. Cette page explique, simplement, ce qui est enregistré quand vous faites le diagnostic, pourquoi, et comment le supprimer.</p>
 
@@ -139,7 +148,33 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;b
 <p>You can ask for access, correction or deletion of your data at this address. You can also contact the data protection authority in your country.</p>
 </section>
 
-<p style="margin-top:2.5rem"><a class="back" href="/">&larr; L'Après-Thèse</a> · <a href="/methode">Méthode et auteur / Method and author</a> · <a href="/metiers/">Métiers / Careers</a> · <a href="/dictionnaire">Dictionnaire CV / CV dictionary</a></p>
 </main>
+<!--footer--><footer class="ft"><div class="ft-in">
+  <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
+    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question ? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question ? Écrivez-moi sur LinkedIn</a></div>
+  <div><h2 data-fr="Outils" data-en="Tools">Outils</h2><ul><li><a href="/offre" data-fr="Vérifier une offre" data-en="Check a job ad">Vérifier une offre</a></li><li><a href="/cv" data-fr="Traduire mon CV" data-en="Translate my CV">Traduire mon CV</a></li><li><a href="/entretien" data-fr="Préparer un entretien" data-en="Prepare an interview">Préparer un entretien</a></li><li><a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a></li></ul></div>
+  <div><h2 data-fr="Le site" data-en="This site">Le site</h2><ul><li><a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a></li><li><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a></li><li><a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a></li><li><a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li></ul></div>
+  <div><h2 data-fr="Du même auteur" data-en="By the same author">Du même auteur</h2><ul><li><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" data-fr="Academia to Industry" data-en="Academia to Industry" target="_blank" rel="noopener">Academia to Industry</a></li><li><a href="https://lavalorisation.com/" data-fr="La Valorisation" data-en="La Valorisation" target="_blank" rel="noopener">La Valorisation</a></li><li><a href="https://lavalorisation.com/cvlab" data-fr="CVLab" data-en="CVLab" target="_blank" rel="noopener">CVLab</a></li></ul></div>
+</div></footer><!--/footer-->
+<script>
+(function(){
+  var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
+  document.documentElement.classList.add('js');
+  var TITLES={"fr":"Confidentialité · L'Après-Thèse","en":"Privacy · L'Après-Thèse"};
+  
+  function show(l){
+    lang=l;document.documentElement.lang=l;
+    var fr=document.getElementById('fr'),en=document.getElementById('en');
+    if(fr&&en){fr.hidden=l!=='fr';en.hidden=l!=='en';}
+    document.title=TITLES[l];
+    var ts=document.querySelectorAll('[data-fr]');for(var i=0;i<ts.length;i++)ts[i].textContent=ts[i].getAttribute('data-'+l);
+    var bs=document.querySelectorAll('[data-lang]');for(var j=0;j<bs.length;j++)bs[j].setAttribute('aria-pressed',String(bs[j].getAttribute('data-lang')===l));
+    if(typeof onLang==='function')onLang(l);
+  }
+  var bs=document.querySelectorAll('[data-lang]');
+  for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){var l=this.getAttribute('data-lang');try{localStorage.setItem('lang',l);}catch(e){}show(l);});
+  show(lang);
+})();
+</script>
 </body>
 </html>

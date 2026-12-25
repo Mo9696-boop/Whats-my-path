@@ -271,9 +271,8 @@ describe('generated files', () => {
   });
 
   it('links « Dictionnaire CV » from every footer', () => {
-    for (const p of ['public/methode.html', 'public/privacy.html', 'public/404.html', 'public/metiers/index.html', 'public/dictionnaire.html']) {
+    for (const p of ['public/methode.html', 'public/privacy.html', 'public/404.html', 'public/index.html', 'public/metiers/index.html', 'public/dictionnaire.html']) {
       expect(readFileSync(p, 'utf8'), p).toContain('href="/dictionnaire"');
     }
-    expect(fnSource(page, 'footerHTML')).toContain('href="/dictionnaire"');
   });
 });

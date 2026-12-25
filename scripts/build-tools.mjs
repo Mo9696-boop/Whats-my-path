@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE, NB, esc, jsonForScript, head, topBar, footer, langScript } from './page-chrome.mjs';
+import { SITE, NB, esc, jsonForScript, head, header, footer, langScript } from './page-chrome.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -165,16 +165,16 @@ export function dictionaryPage(data) {
 .filters label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
 .filters input,.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
 .filters input{width:280px}
-.count{font-size:14.5px;margin:.25rem 0 .5rem}
+.count{font-size:14px;margin:.25rem 0 .5rem}
 .dcat[hidden],.term[hidden]{display:none}
 .terms{list-style:none;padding:0;margin:0}
 .term{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;margin:0;padding:12px 0;border-top:1px solid var(--line)}
 .term p{margin:0}
 .term-a{color:var(--ink)}
-.term-tip{grid-column:1/-1;font-size:15px;margin-top:4px!important}
-.lbl{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route)}
+.term-tip{grid-column:1/-1;font-size:16px;margin-top:4px!important}
+.lbl{display:block;font-size:14px;font-weight:700;color:var(--route)}
 .term-a .lbl{color:var(--ink2)}
-.rm{display:inline-block;font-size:13px;font-weight:700;padding:1px 10px;border-radius:999px;background:#FAECE7;color:#4A1B0C;border:1px solid #F5C4B3}
+.rm{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;border-radius:999px;background:#FAECE7;color:#4A1B0C;border:1px solid #F5C4B3}
 .bas{list-style:none;padding:0;display:grid;gap:12px}
 .ba{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .ba p{margin:.4rem 0 0}
@@ -201,9 +201,8 @@ export function dictionaryPage(data) {
 `;
   return `${head({ title: titles.fr, description: L.fr.desc(n), canonical, type: 'website', jsonLd, extraCss })}
 <body>
+${header('/outils/')}
 <main>
-${topBar()}
-
 ${langSection(data, 'fr')}
 
 ${langSection(data, 'en')}

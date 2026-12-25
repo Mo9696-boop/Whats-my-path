@@ -7,38 +7,27 @@ export const jsonForScript = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
 
 // ── shared chrome ───────────────────────────────────
 export const CSS = `*{box-sizing:border-box;margin:0;padding:0}
-:root{--paper:#F6F8F3;--grid:#E2EADF;--ink:#12263A;--ink2:#4A5B6B;--route:#087A4D;--line:#CFD9CC;--mark:#FFE066;--soft:#EEF5EC}
-body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
-main{max-width:760px;margin:24px auto 24px;padding:32px 40px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
-main.wide{max-width:960px}
+body{color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.7;font-size:16px}
+main{width:100%;max-width:var(--wrap);margin:0 auto;padding:44px var(--pad) 72px}
+main:not(.wide)>*{max-width:760px}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'opsz' 144,'SOFT' 50;color:var(--ink);letter-spacing:-.4px;line-height:1.2}
-h1{font-size:36px;font-weight:560;margin:.5rem 0 .75rem}
-h1::after{content:'';display:block;width:64px;height:8px;margin-top:8px;background:var(--mark);border-radius:2px}
-h2{font-size:22px;font-weight:600;margin:1.9rem 0 .5rem}
+h1{font-size:clamp(30px,4.4vw,40px);font-weight:600;margin:0 0 1rem;max-width:24ch;text-wrap:balance}
+h2{font-size:20px;font-weight:600;margin:1.9rem 0 .5rem}
 h3{font-size:18px;font-weight:600;margin:0 0 .25rem}
 p,li{color:var(--ink2);margin-bottom:.6rem}
 ul,ol{padding-left:1.25rem;margin-bottom:.6rem}
 a{color:var(--route);text-underline-offset:3px}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
 strong{color:var(--ink);font-weight:700}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
-.back{display:inline-flex;align-items:center;min-height:44px;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
-.back:hover{text-decoration:underline}
-.crumb{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;flex:none}
-.lang button{font:600 13px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;padding:0 14px;min-height:44px;min-width:46px;border:0;background:none;color:var(--ink2);cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.lang button:focus-visible{outline-offset:-3px}
-.kicker{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--route);margin:1.25rem 0 0}
-.meta{font-size:14.5px}
-.lead{font-size:17px;color:var(--ink)}
-.badge{display:inline-block;font-size:12px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
+.kicker{font-size:16px;font-weight:600;color:var(--route);margin:0 0 .5rem}
+.meta{font-size:14px}
+.lead{font-size:18px;color:var(--ink)}
+.badge{display:inline-block;font-size:14px;font-weight:700;line-height:1.4;padding:1px 8px;margin-left:6px;border-radius:999px;background:var(--soft);color:var(--route);border:1px solid #BFD8C5;white-space:nowrap}
 .chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:15px}
+.chips li{margin:0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:16px}
 .salary li{color:var(--ink)}
-.ref{font-size:12.5px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
-.note{font-size:15px}
+.ref{font-size:14px;vertical-align:super;line-height:0;margin-left:2px;text-decoration:none;font-weight:700}
+.note{font-size:16px}
 .week{background:#FFFBE6;border:1px solid #F2E3A0;border-radius:12px;padding:14px 18px}
 .week p{color:var(--ink);margin:0}
 .jobs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -46,11 +35,11 @@ strong{color:var(--ink);font-weight:700}
 .jobs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;text-decoration:none;background:#fff}
 .jobs a:hover{border-color:var(--route)}
 .hint{font-size:14px}
-.soon{font-size:13px;font-weight:600;color:var(--ink2)}
-.sources li{font-size:14.5px;overflow-wrap:anywhere}
+.soon{font-size:14px;font-weight:600;color:var(--ink2)}
+.sources li{font-size:14px;overflow-wrap:anywhere}
 .updated{font-size:14px;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
 .ad{margin-top:1.9rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
-.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;color:var(--ink);list-style:none}
+.ad summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;cursor:pointer;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);list-style:none}
 .ad summary::-webkit-details-marker{display:none}
 .ad summary::before{content:'+';display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;border-radius:50%;background:var(--route);color:#fff;font:700 16px/1 'DM Sans',system-ui,sans-serif}
 .ad[open] summary::before{content:'–'}
@@ -64,9 +53,7 @@ strong{color:var(--ink);font-weight:700}
 .cta:hover{background:#06603C}
 section+section{border-top:1px solid var(--line);margin-top:2.75rem;padding-top:.5rem}
 .js section+section{border-top:0;margin-top:0;padding-top:0}
-footer{max-width:760px;margin:0 auto 40px;padding:0 24px;display:flex;flex-wrap:wrap;gap:0 12px;justify-content:center;align-items:center;font-size:13.5px;color:var(--ink2)}
-footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-@media (max-width:560px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:20px 18px 32px}h1{font-size:30px}}`;
+@media (max-width:560px){main{padding-top:28px;padding-bottom:48px}}`;
 
 export function head({ title, description, canonical, type = 'article', jsonLd, extraCss = '' }) {
   return `<!DOCTYPE html>
@@ -92,32 +79,40 @@ export function head({ title, description, canonical, type = 'article', jsonLd, 
 <link rel="canonical" href="${canonical}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css?v=2">
+<link rel="stylesheet" href="/app/site.css">
 ${jsonLd ? `<script type="application/ld+json">${jsonForScript(jsonLd)}</script>\n` : ''}<style>
 ${CSS}${extraCss ? `\n${extraCss}` : ''}
 </style>
 </head>`;
 }
 
-export const topBar = (crumb) => `<div class="top">
-  <div class="crumbs"><a class="back" href="/">&larr; L'Après-Thèse</a>${crumb ?? ''}</div>
+const MENU = [['/', 'Diagnostic', 'Assessment'], ['/metiers/', 'Métiers', 'Careers'], ['/outils/', 'Outils', 'Tools'], ['/methode', 'Méthode', 'Method']];
+const link = ([href, fr, en], attrs = '') => `<a href="${href}" data-fr="${esc(fr)}" data-en="${esc(en)}"${attrs}>${esc(fr)}</a>`;
+
+/** Header of every page. `current` is the menu entry the page belongs to. */
+export const header = (current) => `<header class="hd"><div class="hd-in">
+  <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="40" height="25">L'Après-Thèse</a>
+  <nav class="nav" aria-label="Menu">${MENU.map((m) => link(m, m[0] === current ? ' aria-current="true"' : '')).join('')}</nav>
   <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
     <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
     <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
   </div>
-</div>`;
+</div></header>`;
 
-export const footer = `<footer>
-  <a href="/">L'Après-Thèse</a><span aria-hidden="true">·</span>
-  <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a><span aria-hidden="true">·</span>
-  <a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a><span aria-hidden="true">·</span>
-  <a href="/offre" data-fr="Vérifier une offre" data-en="Check a job ad">Vérifier une offre</a><span aria-hidden="true">·</span>
-  <a href="/cv" data-fr="Traduire mon CV" data-en="Translate my CV">Traduire mon CV</a><span aria-hidden="true">·</span>
-  <a href="/entretien" data-fr="Entretien" data-en="Interview">Entretien</a><span aria-hidden="true">·</span>
-  <a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a><span aria-hidden="true">·</span>
-  <a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a><span aria-hidden="true">·</span>
-  <a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a><span aria-hidden="true">·</span>
-  <a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
-</footer>`;
+const FOOT = [
+  ['Outils', 'Tools', [['/offre', 'Vérifier une offre', 'Check a job ad'], ['/cv', 'Traduire mon CV', 'Translate my CV'], ['/entretien', 'Préparer un entretien', 'Prepare an interview'], ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary']]],
+  ['Le site', 'This site', [['/suivi', 'Mon suivi', 'My tracker'], ['/metiers/', 'Métiers', 'Careers'], ['/methode', 'Méthode et auteur', 'Method and author'], ['/privacy', 'Confidentialité', 'Privacy']]],
+  ['Du même auteur', 'By the same author', [['https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/', 'Academia to Industry', 'Academia to Industry'], ['https://lavalorisation.com/', 'La Valorisation', 'La Valorisation'], ['https://lavalorisation.com/cvlab', 'CVLab', 'CVLab']]],
+];
+const outside = (href) => (href.startsWith('https:') ? ' target="_blank" rel="noopener"' : '');
+
+/** Footer of every page; `extra` is added under the author (the home page has its private dashboard dot there). */
+export const footerWith = (extra = '') => `<footer class="ft"><div class="ft-in">
+  <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
+    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question${NB}? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question${NB}? Écrivez-moi sur LinkedIn</a>${extra}</div>
+${FOOT.map(([fr, en, links]) => `  <div><h2 data-fr="${fr}" data-en="${en}">${fr}</h2><ul>${links.map((l) => `<li>${link(l, outside(l[0]))}</li>`).join('')}</ul></div>`).join('\n')}
+</div></footer>`;
+export const footer = footerWith();
 
 /**
  * French by default; the choice is shared with the app and methode.html (localStorage key 'lang').

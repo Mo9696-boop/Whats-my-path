@@ -6,12 +6,14 @@ import { validateAnswers } from '../src/engine/validate';
 import type { RoadmapSection } from '../src/engine/types';
 import { loadCountries, loadSeedContent } from './helpers/content';
 import { visibleText } from '../scripts/legacy-harness.mjs';
+import { FRAMED, framed } from '../scripts/build-frame.mjs';
 
 // Tests the browser code of public/index.html directly: its rendering helpers are pulled out of the
 // inline script by name and run in a vm (the full page script needs a DOM and the API).
 
 const scriptOf = (path: string) => readFileSync(path, 'utf8').match(/<script>([\s\S]*?)<\/script>/)![1];
 const page = scriptOf('public/index.html');
+const siteCss = readFileSync('public/app/site.css', 'utf8');
 const fitJs = readFileSync('public/app/fit.js', 'utf8');
 
 /** Source of a top-level `function name(` declaration: from its line to the next line that is exactly "}". */
@@ -323,9 +325,10 @@ describe('language and copy (French by default, FR/EN switch)', () => {
 describe('results page and trust signals (phase 1, task 3)', () => {
   const html = readFileSync('public/index.html', 'utf8');
 
-  it('orders the results: three paths, details, map, plan, other paths, analysis, CV tools, share, email, links', () => {
+  it('puts the result in four tabs, with what keeps, shares or deletes it below every tab', () => {
     const src = fnSource(page, 'resultsHTML');
-    const order = ['pathsHTML(all)', 'pdf-btn', 'refineHTML(all)', 'mapHTML(snap)', 'roadmap-box', 'more-btn', 'analysisTopHTML(an)', 'tools-box', 'shareHTML(', 'emailHTML()', 'linkBoxHTML()'];
+    expect(page).toContain("const TABS=['paths','plan','skills','apply'];");
+    const order = ['pathsHTML(all)', 'refineHTML(all)', 'more-btn', 'analysisTopHTML(an)', 'plan:roadmapHTML()', 'skills:mapHTML(snap)', 'toolsHTML()', 'pdf-btn', 'role="tablist"', 'role="tabpanel"', 'linkBoxHTML()', 'shareHTML(', 'emailHTML()'];
     const at = order.map((k) => src.indexOf(k));
     for (const [i, k] of order.entries()) expect(at[i], k).toBeGreaterThan(-1);
     expect([...at].sort((a, b) => a - b)).toEqual(at);
@@ -360,7 +363,7 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(vm.runInContext('analysisTopHTML', c)(an)).toBe(''); // no stock text: the section exists only for a personal analysis
     vm.runInContext("state.analysisSource='ai'", c);
     const rest = vm.runInContext('analysisTopHTML', c)(an) as string;
-    expect(rest).toContain('<details open>');
+    expect(rest).toContain('<details class="fold" open>');
     expect(rest).toContain('Un. Détail.');
     expect(rest).toContain('quatre');
   });
@@ -467,9 +470,9 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(fnSource(page, 'skillsHTML')).toContain("tt('kbMulti','I')");
   });
 
-  it('gives the language switch and the footer links a 44 px tap target', () => {
-    expect(html).toMatch(/\.lang button\{[^}]*min-height:44px/);
-    expect(html).toMatch(/\.foot-in a\{[^}]*min-height:44px/);
+  it('gives the language switch, and the footer links on a phone, a 44 px tap target', () => {
+    expect(siteCss).toMatch(/\.lang button\{[^}]*min-height:44px/);
+    expect(siteCss.slice(siteCss.indexOf('@media (max-width:800px)'))).toMatch(/\.ft a\{min-height:44px\}/);
   });
 
   it('frames the plan for every rhythm, not only an active job search', () => {
@@ -480,9 +483,9 @@ describe('results page and trust signals (phase 1, task 3)', () => {
   });
 
   it('links the method page from the footer and the results', () => {
-    expect(fnSource(page, 'footerHTML')).toContain('href="/methode"');
+    const frame = FRAMED['index.html'].join('');
+    for (const href of ['/methode', '/metiers/', '/outils/']) expect(frame, href).toContain(`href="${href}"`);
     expect(fnSource(page, 'resultsHTML')).toContain('href="/methode"');
-    expect(fnSource(page, 'footerHTML')).toContain('href="/metiers/"');
     expect(fnSource(page, 'careerHTML')).toContain('/metiers/${encodeURIComponent(careerPages[j.id])}');
   });
 
@@ -518,7 +521,6 @@ describe('method page and visibility', () => {
     for (const tag of ['<meta name="referrer" content="strict-origin-when-cross-origin">', '/fonts/fonts.css?v=2', 'href="/favicon.svg"', '<link rel="canonical" href="https://apres-these.pages.dev/methode">']) {
       expect(methode).toContain(tag);
     }
-    expect(methode).toMatch(/\.lang button\{[^}]*min-height:44px/);
   });
 
   it('serves a real robots.txt and a sitemap of the home, method, privacy, dictionary, application tools and career pages', () => {
@@ -526,10 +528,10 @@ describe('method page and visibility', () => {
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.slice(0, 5)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/dictionnaire']);
-    expect(locs.slice(5, 8)).toEqual(['offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
+    expect(locs.slice(0, 5)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
+    expect(locs.slice(5, 9)).toEqual(['dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(8)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(9)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
@@ -539,5 +541,24 @@ describe('method page and visibility', () => {
     expect(notFound).toContain('href="/"');
     // results are opened with ?r=<token> on the home page, never with a path, so no rewrite is needed
     expect(page).toContain('`${location.origin}/#r=${encodeURIComponent(state.publicToken||\'\')}`');
+  });
+});
+
+describe('one frame for every page', () => {
+  it('keeps the pages written by hand on the shared header and footer (run scripts/build-frame.mjs after changing them)', () => {
+    for (const name of Object.keys(FRAMED)) expect(readFileSync(`public/${name}`, 'utf8'), name).toBe(framed(name));
+  });
+
+  it('gives every page the menu, one stylesheet for the frame and no grid background', () => {
+    const pages = ['index', 'methode', 'privacy', '404', 'offre', 'cv', 'entretien', 'suivi', 'dictionnaire', 'outils/index', 'metiers/index', 'metiers/data-scientist'];
+    for (const p of pages) {
+      const h = readFileSync(`public/${p}.html`, 'utf8');
+      expect(h.match(/<header class="hd">/g), p).toHaveLength(1);
+      expect(h.match(/<footer class="ft">/g), p).toHaveLength(1);
+      expect(h, p).toContain('<link rel="stylesheet" href="/app/site.css">');
+      expect(h, p).not.toContain('background-size:28px');
+      // the two languages of the frame come from its attributes
+      expect(h.match(/data-fr="[^"]+" data-en="[^"]+"/g)!.length, p).toBeGreaterThan(12);
+    }
   });
 });
