@@ -8,7 +8,7 @@ Keep these values private (never paste them in a chat, an email or a public file
 
 ## 0. Before go-live: check your contact details
 
-`public/privacy.html` names you as the person responsible and gives your contact email. The page tells people to write to this address to erase their email or a result, so it must be an address you read. To change it later (for example to an address on your own domain), search the file for the current address and replace every occurrence (4 places).
+`public/privacy.html` names you as the person responsible and gives your contact email. The page tells people to write to this address to erase a result, so it must be an address you read. To change it later (for example to an address on your own domain), search the file for the current address and replace every occurrence (4 places).
 
 ## 0b. Get the code and install it
 
@@ -60,7 +60,7 @@ The site works without AI (it writes the analysis from templates). Do this step 
    Also add one plain **Variable** (not a secret): `NODE_VERSION` = `22`, so the build uses a current Node.js. Leave `DEV` unset: it is only for local development. If you skip AI, you can leave the four `AI_*` secrets out. Redeploy after changing secrets (Deployments > Retry, or push a commit).
 5. Deploy the daily keep-alive worker: `npx wrangler login`, then `npx wrangler deploy -c workers/keepalive/wrangler.toml` (if it asks you to register a free `workers.dev` subdomain, accept; the worker itself gets no public address, it only runs on its daily schedule). Then set its two secrets: `npx wrangler secret put SUPABASE_URL -c workers/keepalive/wrangler.toml` and `npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY -c workers/keepalive/wrangler.toml` (paste each value when asked).
 
-Why the keep-alive worker matters: Supabase pauses free projects after about a week without activity. This worker pings the database every day so it never pauses, deletes anti-abuse rows older than 24 hours, and anonymises free text older than 24 months. If it fails, Cloudflare shows the run as failed (Workers & Pages > the worker > Logs).
+Why the keep-alive worker matters: Supabase pauses free projects after about a week without activity. This worker pings the database every day so it never pauses, deletes anti-abuse rows older than 24 hours, and anonymises free text older than 12 months. If it fails, Cloudflare shows the run as failed (Workers & Pages > the worker > Logs).
 
 ## 4. Check that it works
 
@@ -77,15 +77,13 @@ The old address (`mo9696-boop.github.io/Whats-my-path/`) now serves only `index.
 
 ## 6. Where to see your data
 
-- Supabase dashboard > **Table editor**: `submissions` (results), `email_signups` (emails), `ai_usage` (AI calls).
-- To export emails: Table editor > `email_signups` > **Export > CSV**. Only contact people who have consented and have not unsubscribed (`unsubscribed_at` is empty).
-- To erase someone's email on request: delete their row in `email_signups`.
-- To delete a result on request: ask the person for their private link (it ends with `?r=` followed by a code). In the Table editor open `submissions`, filter the `public_token` column by that code, and delete the row. The linked email and AI usage rows are deleted with it.
+- Supabase dashboard > **Table editor**: `submissions` (results), `ai_usage` (AI calls).
+- To delete a result on request: ask the person for their private link (it ends with `?r=` followed by a code). In the Table editor open `submissions`, filter the `public_token` column by that code, and delete the row. The linked AI usage rows are deleted with it.
 
 ## 7. Free-tier limits to watch
 
 - **Supabase free:** about 500 MB of database and 5 GB of egress (data sent out) per month, and the project pauses after a week of inactivity (the keep-alive worker prevents this). If a project does get paused, open the dashboard and click Restore.
-- **Database capacity:** each saved result takes about **25 KB** in Postgres, so the 500 MB free database holds roughly **19,000 results**. When it is full, Supabase makes the database read-only: the site keeps working (quiz, results from templates) but stops saving new results and emails. To check the size, open Supabase > **SQL Editor** and run:
+- **Database capacity:** each saved result takes about **25 KB** in Postgres, so the 500 MB free database holds roughly **19,000 results**. When it is full, Supabase makes the database read-only: the site keeps working (quiz, results from templates) but stops saving new results. To check the size, open Supabase > **SQL Editor** and run:
 
   ```sql
   select pg_size_pretty(pg_database_size(current_database()));

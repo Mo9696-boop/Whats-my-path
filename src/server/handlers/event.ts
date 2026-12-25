@@ -16,6 +16,6 @@ export async function event(req: Request, deps: Deps): Promise<Response> {
   if (now !== minute) [minute, seen] = [now, 0];
   if (++seen > MAX_PER_MINUTE) return done;
   const body = (await readJson(req, 200)) as { name?: unknown } | null;
-  if (typeof body?.name === 'string' && NAMES.has(body.name)) await count(deps, body.name as Metric);
+  if (typeof body?.name === 'string' && NAMES.has(body.name)) await count(deps, req, body.name as Metric);
   return done;
 }

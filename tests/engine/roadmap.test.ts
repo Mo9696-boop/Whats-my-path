@@ -29,7 +29,7 @@ const frPhd: Answers = {
   location: 'FR', edu: 'ps', field: 'life_sci', satisfaction: 'excited',
   goals: ['rd', 'industry'], cats: ['bench'], values: ['impact'], workstyle: 'independent', risk: 'stable',
 };
-const FR_ANCHORS = [/\bABG\b/, /\bApec\b/, /France Travail/, /\bARE\b/, /\bCIR\b/, /CIFRE/, /Doctoriales/, /ADUM/, /recherche d'emploi ou création d'entreprise/];
+const FR_ANCHORS = [/\bABG\b/, /\bApec\b/, /France Travail/, /\bARE\b/, /CIFRE/, /Doctoriales/, /ADUM/, /recherche d'emploi ou création d'entreprise/];
 
 describe('rhythmOf', () => {
   it('picks the rhythm from the timeline, with the m6_18 default for old answers', () => {
@@ -127,6 +127,11 @@ describe('buildRoadmap', () => {
     }
     const fr = buildRoadmap({ ...frPhd, timeline: 'm6_18' }, 'deep_scientist', 'fr');
     expect(fr.sections.find((s) => s.id === 'resources')!.title).toBe('Ressources gratuites à connaître en France');
+    // the tax argument for « jeunes docteurs » was abolished by the 2025 finance law (BOI-RES-BIC-000017-20250813)
+    for (const lang of LANGS) expect(readFileSync(`content/text/${lang}/roadmap.json`, 'utf8')).not.toMatch(/jeunes docteurs|\bCIR\b/);
+    // every legal line names its source and the month it was checked
+    for (const lang of LANGS) for (const r of (JSON.parse(readFileSync(`content/text/${lang}/roadmap.json`, 'utf8')) as { resources: { text: string }[] }).resources)
+      if (/ARE\b|après un master, la CIFRE|a CIFRE lets|création d'entreprise/.test(r.text)) expect(r.text).toMatch(/service-public\.gouv\.fr|anrt\.asso\.fr/);
     // The residence permit is phrased conditionally: nationality is never asked.
     expect(roadmapToText(fr)).toContain('Si vous avez besoin d\'un titre de séjour');
   });

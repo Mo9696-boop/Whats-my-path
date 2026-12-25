@@ -101,7 +101,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
   };
 
   if (!(await globalLimit(deps, 'ai'))) {
-    await count(deps, 'ai_capped');
+    await count(deps, req, 'ai_capped');
     return template();
   }
 
@@ -115,7 +115,7 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
     // provider messages are fixed strings ('gemini: http 429', 'gemini: timeout', ...): never the key or response text
     console.error('[analysis.ai] failed:', safeReason(e));
     await logUsage(deps, { submission_id: row.id, model: ai.model, input_tokens: 0, output_tokens: 0, ok: false });
-    await count(deps, 'ai_fallback');
+    await count(deps, req, 'ai_fallback');
     return template();
   }
 
@@ -133,6 +133,6 @@ async function generateAnalysisInner(req: Request, deps: Deps, params: Params): 
   } catch {
     /* ignored */
   }
-  await count(deps, 'ai_ok');
+  await count(deps, req, 'ai_ok');
   return reply('ai', sections);
 }

@@ -4,8 +4,7 @@ import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { content, careersList } from '../../src/server/handlers/content';
 import { submit } from '../../src/server/handlers/submissions';
 import { generateAnalysis } from '../../src/server/handlers/analysis';
-import { stats } from '../../src/server/handlers/stats';
-import { CONTENT_TTL_MS, STATS_TTL_MS, TtlMemo, resetMemos } from '../../src/server/memo';
+import { CONTENT_TTL_MS, TtlMemo, resetMemos } from '../../src/server/memo';
 import type { AiProvider } from '../../src/server/ai/provider';
 import type { Deps } from '../../src/server/handlers/deps';
 import { loadSeedContent } from '../helpers/content';
@@ -19,11 +18,9 @@ const { id: _id, ...answers } = sets[0];
 function clocked(ai: AiProvider | null = null) {
   let t = Date.parse('2026-12-19T10:00:00Z');
   const db = memoryDb(loadSeedContent());
-  const calls = { loadContent: 0, statsCounts: 0 };
+  const calls = { loadContent: 0 };
   const realLoad = db.loadContent.bind(db);
-  const realStats = db.statsCounts.bind(db);
   db.loadContent = (q) => (calls.loadContent++, realLoad(q));
-  db.statsCounts = (d) => (calls.statsCounts++, realStats(d));
   const deps: Deps & { db: MemoryDb } = {
     db,
     ai,
@@ -105,29 +102,5 @@ describe('content memo (10 min, per isolate)', () => {
     resetMemos();
     await content(get('/api/content/diagnostic'), deps, { quiz: 'diagnostic' });
     expect(calls.loadContent).toBe(4);
-  });
-});
-
-describe('stats memo (900 s, per normalized dims)', () => {
-  it('reuses counts for the same dim set in any order until the TTL; Cache-Control unchanged', async () => {
-    const { deps, calls, advance } = clocked();
-    const r1 = await stats(get('/api/stats?dims=profile,field'), deps);
-    expect(r1.headers.get('cache-control')).toBe('public, max-age=900');
-    expect(calls.statsCounts).toBe(2);
-
-    const r2 = await stats(get('/api/stats?dims=field,profile,field'), deps);
-    expect(calls.statsCounts).toBe(2);
-    expect(Object.keys(await r2.json())).toEqual(['field', 'profile']); // requested order kept
-    expect(await r1.json()).toEqual({ profile: { total: '<5', buckets: {} }, field: { total: '<5', buckets: {} } });
-
-    await stats(get('/api/stats?dims=profile'), deps); // a different set is its own entry
-    expect(calls.statsCounts).toBe(3);
-
-    advance(STATS_TTL_MS - 1);
-    await stats(get('/api/stats?dims=profile,field'), deps);
-    expect(calls.statsCounts).toBe(3);
-    advance(1);
-    await stats(get('/api/stats?dims=profile,field'), deps);
-    expect(calls.statsCounts).toBe(5);
   });
 });

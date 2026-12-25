@@ -139,7 +139,7 @@ describe('career map', () => {
 
 describe('when the result cannot be computed', () => {
   it('offers another try and never shows a result from another calculation', () => {
-    expect(page).toContain('function submitQuiz(){state.saveError=false;');
+    expect(page).toContain('state.saveError=false;state.loading=true');
     expect(page).toContain('else if(state.saveError)html=saveErrorHTML();');
     expect(page).not.toMatch(/legacySnapshot|scoreJobs|getProfileType|const JOBS=/);
   });
@@ -186,7 +186,7 @@ describe('hardening (Task 18)', () => {
     await api('POST', '/api/delete/x');
     await api('POST', '/api/results/x/analysis', undefined, 90000);
     await api('POST', '/api/submissions', { a: 1 });
-    await api('GET', '/api/stats?dims=profile');
+    await api('GET', '/api/results/x');
     expect(calls.slice(0, 3).map((c) => c.headers['Content-Type'])).toEqual(['application/json', 'application/json', 'application/json']);
     expect(calls[3].headers['Content-Type']).toBeUndefined();
   });
@@ -269,12 +269,38 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(setLang).not.toMatch(/token/i);
   });
 
-  it('sends the current language to the API (content, submissions, emails, analysis, stats)', () => {
+  it('sends the current language to the API (content, submissions, analysis)', () => {
     expect(page).toContain('/api/content/diagnostic?lang=${l}');
     expect(page).toMatch(/api\('POST','\/api\/submissions',\{quiz:'diagnostic',lang:LANG,/);
-    expect(fnSource(page, 'submitEmail')).toContain('consent_text:t(\'consent\'),lang:LANG');
     expect(fnSource(page, 'writeAnalysis')).toContain('/analysis?lang=${LANG}');
-    expect(fnSource(page, 'loadAllStats')).toContain('&lang=${LANG}');
+  });
+
+  it('keeps the promises it makes: no sign-up, no hidden dashboard, no written analysis for everyone', () => {
+    expect(page).not.toMatch(/\/api\/(emails|stats|jobs)|fdot|communityHTML|shareHTML/);
+    for (const l of ['fr', 'en'] as const) expect(JSON.stringify([ui[l].intro.end, ui[l].metaDesc])).not.toMatch(/analyse écrite|written analysis/);
+    for (const f of ['public/index.html', 'public/methode.html', 'public/privacy.html']) expect(readFileSync(f, 'utf8'), f).not.toMatch(/type="email"|Penseur des données|email address linked/);
+  });
+
+  it('works without single-letter shortcuts and says what to do without JavaScript', () => {
+    expect(page).not.toMatch(/KEYS|stepItems|opt-key/);
+    expect(readFileSync('public/index.html', 'utf8')).toMatch(/<noscript>[^]*href="\/metiers\/"[^]*<\/noscript>/);
+  });
+
+  it('keeps the answers in this browser until the result is saved, without the free text, and lets the reader erase them', () => {
+    expect(fnSource(page, 'saveDraft')).toContain('a:answers()');
+    expect(fnSource(page, 'answers')).not.toMatch(/freeText|free_text/);
+    expect(fnSource(page, 'startLoading')).toContain('Store.write({draft:null})');
+    expect(fnSource(page, 'clearDraft')).toContain('Store.write({draft:null})');
+    const privacy = readFileSync('public/privacy.html', 'utf8');
+    expect(privacy).toMatch(/30 jours au plus/);
+    expect(privacy).toMatch(/30 days at most/);
+    expect(page).toContain('const DRAFT_DAYS=30;');
+  });
+
+  it('names the publisher and the host in the legal notice, linked from every page', () => {
+    const legal = readFileSync('public/mentions-legales.html', 'utf8');
+    for (const x of ['Mohamad AL HAJJ', 'contact@lavalorisation.com', 'Cloudflare, Inc.', '101 Townsend St.', '+1 650 319 8930']) expect(legal.split(x).length - 1, x).toBeGreaterThanOrEqual(2);
+    for (const f of ['public/index.html', 'public/metiers/index.html', 'public/offre.html', 'public/privacy.html']) expect(readFileSync(f, 'utf8'), f).toContain('href="/mentions-legales"');
   });
 
   it('has the same UI keys in both languages', () => {
@@ -310,10 +336,10 @@ describe('language and copy (French by default, FR/EN switch)', () => {
 describe('results page and trust signals (phase 1, task 3)', () => {
   const html = readFileSync('public/index.html', 'utf8');
 
-  it('puts the result in four tabs, with what keeps, shares or deletes it below every tab', () => {
+  it('puts the result in four tabs, with what keeps or deletes it below every tab', () => {
     const src = fnSource(page, 'resultsHTML');
     expect(page).toContain("const TABS=['paths','plan','skills','apply'];");
-    const order = ['pathsHTML(all)', 'refineHTML(all)', 'more-btn', 'analysisTopHTML(an)', 'plan:roadmapHTML()', 'skills:mapHTML(snap)', 'toolsHTML()', 'pdf-btn', 'role="tablist"', 'role="tabpanel"', 'linkBoxHTML()', 'shareHTML(', 'emailHTML()'];
+    const order = ['pathsHTML(all)', 'refineHTML(all)', 'more-btn', 'analysisTopHTML(an)', 'plan:roadmapHTML()', 'skills:mapHTML(snap)', 'toolsHTML()', 'pdf-btn', 'role="tablist"', 'role="tabpanel"', 'linkBoxHTML()'];
     const at = order.map((k) => src.indexOf(k));
     for (const [i, k] of order.entries()) expect(at[i], k).toBeGreaterThan(-1);
     expect([...at].sort((a, b) => a - b)).toEqual(at);
@@ -351,26 +377,6 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(rest).toContain('<details class="fold" open>');
     expect(rest).toContain('Un. Détail.');
     expect(rest).toContain('quatre');
-  });
-
-  it('hides the community block until every number shown is at least 200', () => {
-    const c = vm.createContext({ LANG: 'fr', UI: ui, state: {} as Record<string, unknown> });
-    vm.runInContext(['frTypo', 'fx', 't', 'esc'].map((n) => fnSource(page, n)).join('\n'), c);
-    vm.runInContext(`const tt=(key,...a)=>esc(t(key,...a));const tx=s=>fx(String(s??''));const approx=v=>v==='<5'?'&lt;5':typeof v==='number'?\`≈\${v}\`:'0';
-      const shownSnap=()=>({profile:{id:'data_thinker',name:'Le Penseur des données'}});const COMMUNITY_MIN=200;`, c);
-    vm.runInContext(fnSource(page, 'communityHTML'), c);
-    const run = (stats: unknown): string => {
-      (c as { state: Record<string, unknown> }).state.stats = stats;
-      return vm.runInContext('communityHTML()', c);
-    };
-    expect(run(undefined)).toBe('');
-    expect(run('loading')).toBe('');
-    expect(run(null)).toBe('');
-    expect(run({ profile: { total: '<5', buckets: {} } })).toBe('');
-    expect(run({ profile: { total: 195, buckets: { data_thinker: 50 } } })).toBe('');
-    const big = run({ profile: { total: 400, buckets: { data_thinker: 50 } } });
-    expect(big).toContain('≈400');
-    expect(big).not.toContain('≈50');
   });
 
   it('shows profile and careers in the current language when the result was saved in the other one', () => {
@@ -450,11 +456,6 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(page).not.toMatch(/Mistral/);
   });
 
-  it('shows the letter keys on the strengths cards, since its help text mentions them', () => {
-    expect(fnSource(page, 'skillsHTML')).toContain('<span class="opt-key" aria-hidden="true">${KEYS[i]}</span>');
-    expect(fnSource(page, 'skillsHTML')).toContain("tt('kbMulti','I')");
-  });
-
   it('gives the language switch, and the footer links on a phone, a 44 px tap target', () => {
     expect(siteCss).toMatch(/\.lang button\{[^}]*min-height:44px/);
     expect(siteCss.slice(siteCss.indexOf('@media (max-width:800px)'))).toMatch(/\.ft a\{min-height:44px\}/);
@@ -474,13 +475,12 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(fnSource(page, 'careerHTML')).toContain('/metiers/${encodeURIComponent(careerPages[j.id])}');
   });
 
-  it('declares a 1200×630 og:image and a large Twitter card; LinkedIn shares the site URL', () => {
+  it('declares a 1200×630 og:image and a large Twitter card', () => {
     expect(html).toContain('<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">');
     expect(html).toContain('<meta property="og:image:width" content="1200">');
     expect(html).toContain('<meta property="og:image:height" content="630">');
     expect(html).toMatch(/<meta property="og:image:alt" content="[^"]+">/);
     expect(html).toContain('<meta name="twitter:card" content="summary_large_image">');
-    expect(fnSource(page, 'shareHTML')).toContain('share-offsite/?url=${encodeURIComponent(SITE)}');
     const png = readFileSync('public/img/og.png');
     expect(png.subarray(1, 4).toString()).toBe('PNG');
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
@@ -513,10 +513,10 @@ describe('method page and visibility', () => {
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.slice(0, 5)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
-    expect(locs.slice(5, 9)).toEqual(['dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
+    expect(locs.slice(0, 6)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/mentions-legales', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
+    expect(locs.slice(6, 10)).toEqual(['dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(9)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(10)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 

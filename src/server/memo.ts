@@ -27,10 +27,8 @@ export class TtlMemo<T> {
 }
 
 export const CONTENT_TTL_MS = 10 * 60 * 1000;
-export const STATS_TTL_MS = 900 * 1000; // matches the stats Cache-Control max-age
 
 const contentMemo = new TtlMemo<Content | null>(CONTENT_TTL_MS);
-export const statsMemo = new TtlMemo<unknown>(STATS_TTL_MS);
 
 /**
  * deps.db.loadContent through the isolate memo, keyed by quiz id (content is language-independent: labels
@@ -43,5 +41,4 @@ export function loadContentCached(deps: Deps, quizId: string): Promise<Content |
 /** Test hook: forget every memoized value. */
 export function resetMemos(): void {
   contentMemo.clear();
-  statsMemo.clear();
 }

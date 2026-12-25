@@ -156,8 +156,8 @@
   ]
  },
  "medicinal-chemist": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 1,
   "degree": "phd",
   "quote": "Avec un doctorat en chimie organique, suivi d'une première expérience de recherche",
   "mixed": true,
@@ -167,7 +167,8 @@
   ],
   "specialty": [
    "orgchem"
-  ]
+  ],
+  "postdoc": true
  },
  "molecular-cell-biologist": {
   "entry": "some",
@@ -216,10 +217,10 @@
   ]
  },
  "clinical-research-associate": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 1,
   "degree": "master",
-  "quote": "certaines offres acceptent un profil débutant avec un stage solide",
+  "quote": "Un doctorat de recherche est accepté, mais il ne remplace pas une première expérience en essais cliniques.",
   "mixed": true,
   "bridge": [
    "clinical-research-coordinator",
@@ -305,10 +306,10 @@
   ]
  },
  "medical-science-liaison-msl": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "bachelor",
-  "quote": "Il parle de profils débutants ou expérimentés, avec une expérience dans le domaine thérapeutique.",
+  "quote": "l'offre Bayer de Lyon exige deux ans minimum, même avec un doctorat jugé idéal",
   "mixed": true,
   "bridge": [
    "patient-engagement-manager"
@@ -335,10 +336,10 @@
   ]
  },
  "pharmacovigilance-specialist": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "bachelor",
-  "quote": "décrit le métier comme accessible aux jeunes diplômés",
+  "quote": "Plusieurs années d'expérience en pharmacovigilance : de quatre à six ans pour le poste de chef de projet, au moins quatre ans pour le traitement de cas sous-traité, une première expérience pour l'offre de chargé.",
   "mixed": true,
   "credential": {
    "id": "pharmacist",
@@ -354,10 +355,10 @@
   ]
  },
  "materiovigilance-specialist": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 1,
   "degree": "master",
-  "quote": "qui présente le métier comme accessible aux jeunes diplômés",
+  "quote": "une première expérience en qualité, idéalement dans le dispositif médical",
   "mixed": true,
   "credential": {
    "id": "pharmacist",
@@ -448,10 +449,10 @@
   ]
  },
  "patient-engagement-manager": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "Une alternance ou un premier poste d'appui dans une équipe d'affaires patients, ouvert aux masters scientifiques (pharmacie, sciences) ou en affaires publiques et politiques publiques.",
+  "quote": "la fiche métier de l'AFCROS décrit le poste comme réservé aux personnes expérimentées",
   "mixed": true,
   "bridge": [
    "medical-science-liaison-msl",
@@ -506,7 +507,7 @@
   "entry": "open",
   "years": 0,
   "degree": "bachelor",
-  "quote": "Le Leem décrit un métier accessible aux jeunes diplômés ayant fait des stages professionnalisants",
+  "quote": "demande un bac plus deux à cinq en production, ingénierie industrielle ou gestion de projet, avec une expérience en environnement BPF idéalement",
   "mixed": true,
   "bridge": [
    "industrialization-methods-engineer"
@@ -524,10 +525,10 @@
   ]
  },
  "quality-assurance-specialist-gmp": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "le Leem indique un métier accessible aux jeunes diplômés et aux profils scientifiques avec une expérience en qualité ou en production",
+  "quote": "Le poste de chargé d'assurance qualité demande au moins deux ans d'expérience.",
   "mixed": true,
   "credential": {
    "id": "pharmacist",
@@ -555,10 +556,10 @@
   ]
  },
  "qualification-validation-officer": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 1,
   "degree": "master",
-  "quote": "Les postes d'entrée existent côté technicien",
+  "quote": "les offres demandent au moins une première expérience en qualification ou en mise en service",
   "mixed": true,
   "bridge": [
    "quality-assurance-specialist-gmp",
@@ -578,10 +579,10 @@
   ]
  },
  "regulatory-affairs-specialist": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 1,
   "degree": "bachelor",
-  "quote": "Le même document présente le métier comme accessible aux débutants qui ont au moins fait un stage ou une alternance dans l'environnement réglementaire.",
+  "quote": "accessible aux débutants qui ont au moins fait un stage ou une alternance dans l'environnement réglementaire",
   "mixed": true,
   "bridge": [
    "qara-engineer"
@@ -619,10 +620,10 @@
   ]
  },
  "data-protection-officer-health": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "Le Snitem présente le métier comme accessible aux jeunes diplômés, avec un master orienté droit ou informatique",
+  "quote": "au moins deux ans d'expérience en droit de la santé ou en protection des données de santé",
   "mixed": true,
   "credential": {
    "id": "other",
@@ -744,7 +745,11 @@
   "credential": {
    "id": "other",
    "legal": true,
-   "always": true, "covers": ["pharmacist", "physician"],
+   "always": true,
+   "covers": [
+    "pharmacist",
+    "physician"
+   ],
    "label": {
     "fr": "Diplôme exigé par le règlement cosmétique européen",
     "en": "Degree required by the EU cosmetics regulation"
@@ -876,7 +881,8 @@
   "credential": {
    "id": "other",
    "legal": false,
-   "always": false, "title": true,
+   "always": false,
+   "title": true,
    "label": {
     "fr": "Diplôme national d'œnologue (DNO)",
     "en": "French national oenologist diploma (DNO)"
@@ -1063,17 +1069,16 @@
   ]
  },
  "machine-learning-scientist": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 3,
   "degree": "master",
-  "quote": "Directement après une thèse en informatique, mathématiques ou physique avec une part importante d'apprentissage automatique.",
+  "quote": "Environ trois à cinq ans d'expérience d'apprentissage automatique appliqué à des problèmes scientifiques ou industriels.",
   "mixed": true,
   "bridge": [
    "machine-learning-engineer",
    "data-scientist",
    "computational-biologist-chemoinformatician"
-  ],
-  "masterYears": 3
+  ]
  },
  "applied-mathematics-engineer": {
   "entry": "some",
@@ -1365,10 +1370,10 @@
   ]
  },
  "application-engineer": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "La fiche métier du Snitem décrit un poste accessible aux débutants de niveau master",
+  "quote": "demande une expérience significative en application clinique de dispositifs interventionnels",
   "mixed": true,
   "bridge": [
    "field-application-scientist",
@@ -1831,7 +1836,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "les débutants sont acceptés en bureau d'études",
+  "quote": "l'offre d'ingénieur sûreté opérationnelle d'Orano à La Hague accepte pourtant un ingénieur junior, formé sur place à la maîtrise des risques nucléaires",
   "mixed": true,
   "credential": {
    "id": "security-clearance",
@@ -1874,7 +1879,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "la fiche métier EDF indique « débutant ou première expérience »",
+  "quote": "l'offre affiche deux à cinq ans d'expérience dans son en-tête mais décrit un poste de débutant",
   "bridge": [
    "nuclear-safety-engineer",
    "naval-nuclear-propulsion-specialist",
@@ -2008,10 +2013,10 @@
   ]
  },
  "polluted-sites-soils-project-manager": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 3,
   "degree": "master",
-  "quote": "l'Apec précise que le poste peut être accessible aux débutants en bureau d'études",
+  "quote": "les offres lues demandent trois ans (Fondasol), six ans (Inovadia) ou six à huit ans (Antea Group) en bureau d'études",
   "mixed": true,
   "bridge": [
    "hydrologist-water-resources-engineer",
@@ -2040,10 +2045,10 @@
   ]
  },
  "hydrologist-water-resources-engineer": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 3,
   "degree": "master",
-  "quote": "l'Apec indique que le poste d'hydraulicien est accessible en début de carrière en bureau d'études",
+  "quote": "les offres de chargé de projets lues demandent toutefois trois à cinq ans",
   "mixed": true,
   "bridge": [
    "polluted-sites-soils-project-manager",
@@ -2140,8 +2145,8 @@
   ]
  },
  "geophysicist-seismic-interpreter": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "phd",
   "quote": "expérience significative en recherche appliquée ou scientifique (plus de deux ans dans l'en-tête de l'annonce)",
   "mixed": true,
@@ -2152,7 +2157,8 @@
   ],
   "specialty": [
    "geophysics"
-  ]
+  ],
+  "postdoc": true
  },
  "gis-manager-geomatician": {
   "entry": "some",
@@ -2311,17 +2317,16 @@
   ]
  },
  "business-development-manager-life-sciences": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "exigeait un doctorat en biosciences, l'expérience de génération de chiffre d'affaires étant seulement un atout",
+  "quote": "trois des quatre offres lues demandent de l'expérience commerciale",
   "mixed": true,
   "bridge": [
    "field-application-scientist",
    "technical-sales-specialist"
   ],
-  "phdSome": true,
-  "masterYears": 2
+  "phdSome": true
  },
  "key-account-manager": {
   "entry": "senior",
@@ -2387,10 +2392,10 @@
   ]
  },
  "digital-scientific-marketing-manager": {
-  "entry": "open",
-  "years": 0,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "La fiche du Snitem décrit un poste ouvert aux jeunes diplômés",
+  "quote": "de deux à cinq ans de marketing digital",
   "mixed": true,
   "bridge": [
    "product-manager-biotech-medtech",

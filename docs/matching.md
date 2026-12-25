@@ -39,6 +39,14 @@ another one is worth showing, and only one can be among the first three. A caree
 said they hold (`credential.always`, or `credential.title` when the job is named after it) never comes first either;
 `credential.covers` lists the other diplomas or disciplines that satisfy it.
 
+`entry: open` must rest on an ad that accepts beginners, never on a general job sheet (tested). `postdoc: true` means an ad
+accepts a postdoc as experience: only then does a postdoc replace the missing years.
+
+**First post** (`firstPost` in `fit.ts`). When experience is missing, `fit.first` names the job to look for: the career itself if
+its ads ask for one year at most, otherwise a neighbour within reach among its bridges, then among theirs. `q` is the title to
+type in a job board. The page shows « Par un premier poste » instead of « après une préparation ciblée », and opens the
+beginner ads on Apec for people in France.
+
 A new career needs an entry in `career-access.json` too: the tests fail without it.
 
 ## What does not change the ranking

@@ -18,8 +18,12 @@ export const CLIENT_EVENTS = [
 ] as const;
 export type Metric = (typeof CLIENT_EVENTS)[number] | 'ai_ok' | 'ai_fallback' | 'tool_ok' | 'tool_fail' | 'ai_capped';
 
+/** The browser asks not to be tracked: nothing is counted, on this side either (privacy.html says so). */
+const optedOut = (req: Request) => req.headers.get('dnt') === '1' || req.headers.get('sec-gpc') === '1';
+
 /** Best effort: a counter that fails never changes an answer. */
-export async function count(deps: Deps, name: Metric): Promise<void> {
+export async function count(deps: Deps, req: Request, name: Metric): Promise<void> {
+  if (optedOut(req)) return;
   try {
     await deps.db.metricHit(name);
   } catch {

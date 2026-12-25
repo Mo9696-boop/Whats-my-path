@@ -3,14 +3,14 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { footer, footerWith, header } from './page-chrome.mjs';
+import { footer, header } from './page-chrome.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DOT = '<button type="button" class="fdot" id="fdot" tabindex="-1" aria-hidden="true"></button>';
 export const FRAMED = {
-  'index.html': [header('/'), footerWith(DOT)],
+  'index.html': [header('/'), footer],
   'methode.html': [header('/methode'), footer],
   'privacy.html': [header(), footer],
+  'mentions-legales.html': [header(), footer],
   '404.html': [header(), footer],
 };
 /** The page with the current header and footer. */

@@ -144,6 +144,8 @@ export interface CareerFit {
   limit: string;
   /** « offer », « answer », « skill:<id> », « firstjob », « career:<id> » or « check ». */
   next: string;
+  /** The first post to look for when experience is missing: career id and what to type in a job board. */
+  first?: { id: string; q: string };
   /** What most separates it from the first career of the list. */
   lower?: 'cats' | 'goals' | 'way' | 'field' | 'skills' | 'access';
 }

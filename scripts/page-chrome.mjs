@@ -101,18 +101,17 @@ export const header = (current) => `<header class="hd"><div class="hd-in">
 
 const FOOT = [
   ['Outils', 'Tools', [['/offre', 'Vérifier une offre', 'Check a job ad'], ['/cv', 'Traduire mon CV', 'Translate my CV'], ['/entretien', 'Préparer un entretien', 'Prepare an interview'], ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary']]],
-  ['Le site', 'This site', [['/suivi', 'Mon suivi', 'My tracker'], ['/metiers/', 'Métiers', 'Careers'], ['/methode', 'Méthode et auteur', 'Method and author'], ['/privacy', 'Confidentialité', 'Privacy']]],
+  ['Le site', 'This site', [['/suivi', 'Mon suivi', 'My tracker'], ['/metiers/', 'Métiers', 'Careers'], ['/methode', 'Méthode et auteur', 'Method and author'], ['/privacy', 'Confidentialité', 'Privacy'], ['/mentions-legales', 'Mentions légales', 'Legal notice']]],
   ['Du même auteur', 'By the same author', [['https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/', 'Academia to Industry', 'Academia to Industry'], ['https://lavalorisation.com/', 'La Valorisation', 'La Valorisation'], ['https://lavalorisation.com/cvlab', 'CVLab', 'CVLab']]],
 ];
 const outside = (href) => (href.startsWith('https:') ? ' target="_blank" rel="noopener"' : '');
 
-/** Footer of every page; `extra` is added under the author (the home page has its private dashboard dot there). */
-export const footerWith = (extra = '') => `<footer class="ft"><div class="ft-in">
+/** Footer of every page. */
+export const footer = `<footer class="ft"><div class="ft-in">
   <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
-    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question${NB}? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question${NB}? Écrivez-moi sur LinkedIn</a>${extra}</div>
+    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question${NB}? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question${NB}? Écrivez-moi sur LinkedIn</a></div>
 ${FOOT.map(([fr, en, links]) => `  <div><h2 data-fr="${fr}" data-en="${en}">${fr}</h2><ul>${links.map((l) => `<li>${link(l, outside(l[0]))}</li>`).join('')}</ul></div>`).join('\n')}
 </div></footer>`;
-export const footer = footerWith();
 
 /**
  * French by default; the choice is shared with the app and methode.html (localStorage key 'lang').

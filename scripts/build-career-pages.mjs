@@ -6,9 +6,6 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, NB, esc, jsonForScript, head, header, footer, langScript } from './page-chrome.mjs';
 
-/** Current offers from Adzuna on career pages. Switch on once ADZUNA_APP_ID and ADZUNA_APP_KEY are set on Cloudflare. */
-const LIVE_JOBS = false;
-
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -51,9 +48,12 @@ const fieldsText = (c, l) => {
 /** Prefilled job searches. ABG has no keyword parameter in its links: the reader types the title there. */
 function jobLinks(p) {
   const q = encodeURIComponent(p.search);
+  // France Travail wants every word in the ad: a long search finds nothing there, a job title does
+  const long = p.search.split(' ').length > 3 && !p.titles.some((t) => t.toLowerCase() === p.search.toLowerCase());
+  const ft = encodeURIComponent(long ? p.titles[0] : p.search);
   const links = [
-    { name: 'APEC', url: `https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=${q}` },
-    { name: 'France Travail', url: `https://candidat.francetravail.fr/offres/recherche?motsCles=${q}` },
+    { name: 'APEC', url: `https://www.apec.fr/candidat/recherche-emploi.html/emploi?q=${q}` },
+    { name: 'France Travail', url: `https://candidat.francetravail.fr/offres/recherche?motsCles=${ft}` },
     { name: 'Welcome to the Jungle', url: `https://www.welcometothejungle.com/fr/jobs?query=${q}` },
     { name: 'LinkedIn', url: `https://www.linkedin.com/jobs/search/?keywords=${q}&location=France` },
     { name: 'ABG', url: 'https://emploi.abg.asso.fr/fr/candidatOffres', abg: true },
@@ -100,12 +100,11 @@ const L = {
     adConditions: 'Conditions',
     adSources: 'Offres consultées',
     adConsulted: 'consultée le',
-    jobsHint: `Recherches préremplies avec «${NB}{q}${NB}». Elles s'ouvrent dans un nouvel onglet.`,
+    jobsHint: `Recherches déjà remplies. Elles s'ouvrent dans un nouvel onglet.`,
     abgHint: "ABG (tapez l'intitulé dans la recherche)",
     related: 'Métiers proches',
     prep: "Préparer l'entretien pour ce métier",
     check: "Vérifier une offre avec mon profil",
-    live: 'Afficher les offres du moment',
     soon: 'fiche bientôt',
     cta: 'Faire le diagnostic',
     ctaText: 'Vous hésitez entre plusieurs pistes ? Le diagnostic gratuit classe les métiers selon votre profil.'.replace(' ?', `${NB}?`),
@@ -150,12 +149,11 @@ const L = {
     adConditions: 'Conditions',
     adSources: 'Ads consulted',
     adConsulted: 'consulted on',
-    jobsHint: 'Searches prefilled with "{q}". They open in a new tab.',
+    jobsHint: 'Searches already filled in. They open in a new tab.',
     abgHint: 'ABG (type the job title in the search)',
     related: 'Related careers',
     prep: 'Prepare the interview for this career',
     check: 'Check a job ad against my profile',
-    live: 'Show current offers',
     soon: 'page coming soon',
     cta: 'Take the assessment',
     ctaText: 'Torn between several paths? The free assessment ranks the careers for your profile.',
@@ -301,12 +299,11 @@ ${ul(x.notForYou)}
 ${jobAdHTML(p, x, l)}
 
 <h2>${T.jobs}</h2>
-<p class="hint">${esc(T.jobsHint.replace('{q}', p.search))}</p>
+<p class="hint">${esc(T.jobsHint)}</p>
 <ul class="jobs">
 ${jobs}
 </ul>
-${LIVE_JOBS ? `<div class="live" data-career="${p.id}"><button type="button" class="live-go">${T.live}</button><div class="live-out" role="status"></div></div>
-` : ''}<ul class="jobs apply">
+<ul class="jobs apply">
 <li><a href="/offre">${T.check}</a></li>
 <li><a href="/entretien?metier=${p.id}">${T.prep}</a></li>
 </ul>
@@ -328,30 +325,6 @@ ${
 </section>`;
 }
 
-const LIVE_CSS = `.live{margin:0 0 1rem}
-.live-go{font:600 16px/1.2 'DM Sans',system-ui,sans-serif;min-height:48px;padding:12px 20px;border:0;border-radius:12px;background:var(--route);color:#fff;cursor:pointer}
-.live-out ul{list-style:none;padding:0;margin:.5rem 0}
-.live-out li{padding:12px 0;border-top:1px solid var(--line);margin:0}
-.live-out p{margin:0;font-size:16px}
-.adz{display:inline-flex;align-items:center;min-width:116px;min-height:24px;font-size:16px;font-weight:700}`;
-/** Offers are fetched on click only: Adzuna's free plan has a monthly quota. Its terms ask for a linked label on each ad. */
-const LIVE_SCRIPT = `var LV={fr:{wait:'Recherche des offres…',none:'Aucune offre récente trouvée pour ce métier. Essayez les liens ci-dessus.',err:'Les offres ne sont pas disponibles pour le moment. Essayez les liens ci-dessus.',on:'publiée le'},en:{wait:'Looking for offers…',none:'No recent offer found for this career. Try the links above.',err:'Offers are not available right now. Try the links above.',on:'posted on'}};
-  document.addEventListener('click',function(e){
-    var b=e.target.closest?e.target.closest('.live-go'):null;if(!b)return;
-    var box=b.parentNode,out=box.querySelector('.live-out'),l=lang;b.hidden=true;out.textContent=LV[l].wait;
-    function node(tag,text){var n=document.createElement(tag);if(text)n.textContent=text;return n;}
-    function link(href,text){var a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;}
-    fetch('/api/jobs/'+box.getAttribute('data-career')).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
-      if(!d.jobs.length){out.textContent=LV[l].none;return;}
-      var ul=node('ul');
-      d.jobs.forEach(function(j){var li=node('li'),p=node('p');p.appendChild(link(j.url,j.title));li.appendChild(p);
-        li.appendChild(node('p',[j.company,j.place,LV[l].on+' '+new Date(j.created+'T12:00:00').toLocaleDateString(l==='fr'?'fr-FR':'en-GB')].filter(Boolean).join(', ')));
-        var a=link('https://www.adzuna.fr','Adzuna');a.className='adz';li.appendChild(a);ul.appendChild(li);});
-      out.textContent='';out.appendChild(ul);
-    }).catch(function(){out.textContent=LV[l].err;b.hidden=false;});
-  });
-`;
-
 function careerPage(p) {
   const c = byId.get(p.id);
   const canonical = `${SITE}/metiers/${p.slug}`;
@@ -371,7 +344,7 @@ function careerPage(p) {
     skills: p.fr.skills.map((s) => s.text).join(' ; '.replace(' ;', `${NB};`)),
     url: canonical,
   };
-  return `${head({ title: titles.fr, description, canonical, jsonLd, extraCss: LIVE_JOBS ? LIVE_CSS : '' })}
+  return `${head({ title: titles.fr, description, canonical, jsonLd })}
 <body>
 ${header('/metiers/')}
 <main>
@@ -380,7 +353,7 @@ ${section(p, c, 'fr')}
 ${section(p, c, 'en')}
 </main>
 ${footer}
-${langScript(titles, LIVE_JOBS ? LIVE_SCRIPT : '')}
+${langScript(titles)}
 </body>
 </html>
 `;
@@ -618,6 +591,7 @@ function sitemap() {
     [`${SITE}/`, prevMod.get(`${SITE}/`) ?? latest],
     [`${SITE}/methode`, prevMod.get(`${SITE}/methode`) ?? latest],
     [`${SITE}/privacy`, prevMod.get(`${SITE}/privacy`) ?? latest],
+    [`${SITE}/mentions-legales`, prevMod.get(`${SITE}/mentions-legales`) ?? latest],
     [`${SITE}/metiers/`, latest],
     [`${SITE}/outils/`, prevMod.get(`${SITE}/outils/`) ?? '2026-12-25'],
     [`${SITE}/dictionnaire`, prevMod.get(`${SITE}/dictionnaire`) ?? '2026-12-20'],

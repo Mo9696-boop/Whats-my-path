@@ -160,7 +160,7 @@
       "when": {
         "fr": true
       },
-      "text": "**Apec:** free support for recent graduates and professionals (a session with an adviser, CV review, workshops), plus salary studies."
+      "text": "**Apec:** free advice for professionals and recent graduates, plus salary studies. Source: apec.fr, checked in December 2026."
     },
     {
       "when": {
@@ -180,18 +180,7 @@
           "pd"
         ]
       },
-      "text": "**France Travail and the ARE:** when a doctoral contract or fixed-term research contract ends, register with France Travail without waiting. Depending on your situation, you may be entitled to unemployment benefit (ARE), paid by your institution or by France Travail: ask both."
-    },
-    {
-      "when": {
-        "fr": true,
-        "edu": [
-          "ps",
-          "pg",
-          "pd"
-        ]
-      },
-      "text": "**The “jeunes docteurs” argument of the research tax credit (CIR):** for a company doing R&D, hiring a young PhD on a permanent contract can count more favorably in the CIR. It is a concrete argument with a small company. Check the current conditions before you use it."
+      "text": "**France Travail and the ARE:** when a doctoral contract or fixed-term research contract ends, register with France Travail without waiting, within 12 months at the latest. If you mostly worked for a public employer, that employer pays the unemployment benefit (ARE), unless it has an agreement with France Travail: ask its HR department. Source: service-public.gouv.fr, page F38882, checked in December 2026."
     },
     {
       "when": {
@@ -201,7 +190,7 @@
           "mg"
         ]
       },
-      "text": "**CIFRE:** if you are considering a PhD, a CIFRE lets you do it as an employee of a company, with support from the ANRT. It is a way into private R&D, to be prepared with the company and the lab."
+      "text": "**CIFRE:** after a master's degree, a CIFRE lets you do a PhD as an employee of a company, which receives support from the ANRT. The application is prepared with the company and the lab. Source: anrt.asso.fr, checked in December 2026."
     },
     {
       "when": {
@@ -223,7 +212,7 @@
           "pd"
         ]
       },
-      "text": "**If you need a residence permit:** after the PhD, the “recherche d'emploi ou création d'entreprise” permit can give you time to find a job. Apply before your current permit expires and check the conditions on service-public.fr."
+      "text": "**If you need a residence permit:** after a master's degree or a PhD, the “recherche d'emploi ou création d'entreprise” permit gives you one year to find a job. Apply at the préfecture within the 2 months before your student permit ends. Other rules apply to Algerian nationals and to the “talent-chercheur” permit. Source: service-public.gouv.fr, page F17319, checked in December 2026."
     },
     {
       "when": {
@@ -1002,18 +991,7 @@
               "Pick one of these organisations and find whom to write to: a team lead, not only human resources."
             ],
             [
-              "Write a short unsolicited application, centered on a problem you can help them solve.",
-              {
-                "when": {
-                  "fr": true,
-                  "edu": [
-                    "ps",
-                    "pg",
-                    "pd"
-                  ]
-                },
-                "text": "For a small company doing R&D, add the “jeunes docteurs” argument of the research tax credit, after checking the current conditions."
-              }
+              "Write a short unsolicited application, centered on a problem you can help them solve."
             ]
           ],
           "micro_prompts": false,
@@ -1064,7 +1042,7 @@
                     "pd"
                   ]
                 },
-                "text": "Note the end-of-contract steps: register with France Travail without waiting, ask your institution and France Travail about the ARE, and, if you need a residence permit, apply for the “recherche d'emploi ou création d'entreprise” permit before your current one expires."
+                "text": "Note the end-of-contract steps: register with France Travail without waiting, ask HR who will pay the ARE and, if you need a residence permit, apply for the “recherche d'emploi ou création d'entreprise” permit within the 2 months before your student permit ends."
               },
               {
                 "when": {
@@ -1272,7 +1250,7 @@
                     "pd"
                   ]
                 },
-                "text": "Contract ending soon? Register with France Travail without waiting and ask your institution who will pay the ARE. If you need a residence permit, prepare your application for the “recherche d'emploi ou création d'entreprise” permit."
+                "text": "Contract ending soon? Register with France Travail without waiting and ask HR who will pay the ARE. If you need a residence permit, apply for the “recherche d'emploi ou création d'entreprise” permit within the 2 months before your student permit ends."
               },
               {
                 "when": {

@@ -15,12 +15,12 @@ Regression floors: `tests/eval/evaluate.test.ts`.
 
 | Measure | Old engine, working (16) | Now, working (16) | Old, held-out (14) | Now, held-out (14) |
 |---|---|---|---|---|
-| First career suitable | 13 | 16 | 11 | 12 (13 before the diploma rule, case H14) |
-| At least 2 of the first 3 suitable | 13 | 15 | 11 | 12 |
-| Suitable among the first 5 | 0.65 | 0.70 | 0.67 | 0.74 |
-| Absurd career in the first 5 | 1 | 1 | 0 | 0 |
-| Not-ready career shown as ready | 16 | 8 | 13 | 2 |
-| Longer-term career shown as ready | 1 | 2 | 2 | 0 |
+| First career suitable | 13 | 15 (16 before the ratings were checked again, case c05) | 11 | 12 (13 before the diploma rule, case H14) |
+| At least 2 of the first 3 suitable | 13 | 16 | 11 | 12 |
+| Suitable among the first 5 | 0.65 | 0.69 | 0.67 | 0.73 |
+| Absurd career in the first 5 | 1 | 0 | 0 | 0 |
+| Not-ready career shown as ready | 16 | 4 | 13 | 2 |
+| Longer-term career shown as ready | 1 | 0 | 2 | 0 |
 | Confirmed post in the first 3, under 2 years' experience | 4 | 0 | 2 | 0 |
 
 ### Known limits
@@ -28,10 +28,12 @@ Regression floors: `tests/eval/evaluate.test.ts`.
 - The held-out totals were looked at several times during tuning (not their details, until the end). They are no longer blind:
   write new cases before the next tuning.
 - "Shown as ready" compares the old label « très bon choix » with the new readiness status: close, not identical.
-- One absurd career remains in fifth place: a geophysicist for an environmental chemist (c06).
-- One case regressed on "longer-term shown as ready" (1 to 2). The remaining "ready" errors come from careers whose ads
+- The remaining "ready" errors come from careers whose ads
   disagree: one accepts beginners, another asks for five years.
-- c05, a communicator: only one of the first three careers is suitable.
+- c05, a communicator: the first career (food regulatory affairs) is off the adviser's list. Before 25 December 2026 it was
+  digital marketing, wrongly rated open to beginners: its ads ask for two years.
+- On 25 December 2026 the 54 careers rated open to beginners were read again: 17 rested on a general job sheet or on ads that
+  ask for one to three years, and were moved to "first experience".
 - `match.test.ts` builds its ideal person from the ratings themselves: it checks consistency, not truth.
 - The effort (weeks, months, a year) is an estimate from what is missing. Nobody measured it.
 - Requirements come from a few French ads per career. There is no regional or foreign data.

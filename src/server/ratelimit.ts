@@ -5,7 +5,7 @@ async function sha256Hex(s: string): Promise<string> {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-type Bucket = 'submit' | 'ai' | 'email' | 'tools' | 'jobs' | 'owner';
+type Bucket = 'submit' | 'ai' | 'tools' | 'owner';
 const HOUR = 3600;
 const DAY = 24 * HOUR;
 

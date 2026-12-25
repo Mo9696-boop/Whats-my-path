@@ -115,9 +115,9 @@ describe('rateLimit', () => {
       calls.push([b, k, w]);
       return orig(b, k, w);
     };
-    await rateLimit(d, req('203.0.113.77'), 'email', 5);
+    await rateLimit(d, req('203.0.113.77'), 'owner', 5);
     expect(calls).toHaveLength(1);
-    expect(calls[0][0]).toBe('email');
+    expect(calls[0][0]).toBe('owner');
     expect(calls[0][1]).toMatch(/^[0-9a-f]{64}$/);
     expect(calls[0][1]).not.toContain('203.0.113.77');
     expect(calls[0][2]).toBe(3600);

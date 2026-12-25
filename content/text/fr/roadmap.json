@@ -160,7 +160,7 @@
       "when": {
         "fr": true
       },
-      "text": "**Apec** : un accompagnement gratuit pour les jeunes diplômés et les cadres (entretien avec un conseiller, relecture de CV, ateliers), et des études de rémunération."
+      "text": "**Apec** : un conseil gratuit pour les cadres et les jeunes diplômés, et des études de rémunération. Source : apec.fr, vérifié en décembre 2026."
     },
     {
       "when": {
@@ -180,18 +180,7 @@
           "pd"
         ]
       },
-      "text": "**France Travail et l'ARE** : à la fin d'un contrat doctoral ou d'un CDD de recherche, inscrivez-vous à France Travail sans attendre. Selon votre situation, vous pouvez avoir droit à l'allocation chômage (ARE), versée par votre établissement ou par France Travail : posez la question aux deux."
-    },
-    {
-      "when": {
-        "fr": true,
-        "edu": [
-          "ps",
-          "pg",
-          "pd"
-        ]
-      },
-      "text": "**L'argument « jeunes docteurs » du crédit d'impôt recherche (CIR)** : pour une entreprise qui fait de la R&D, embaucher un jeune docteur en CDI peut être mieux pris en compte dans le CIR. C'est un argument concret face à une PME. Vérifiez les conditions en vigueur avant de vous en servir."
+      "text": "**France Travail et l'ARE** : à la fin d'un contrat doctoral ou d'un CDD de recherche, inscrivez-vous à France Travail sans attendre, au plus tard dans les 12 mois. Si vous avez surtout travaillé pour un employeur public, c'est lui qui verse l'allocation chômage (ARE), sauf convention avec France Travail : demandez à ses ressources humaines. Source : service-public.gouv.fr, fiche F38882, vérifié en décembre 2026."
     },
     {
       "when": {
@@ -201,7 +190,7 @@
           "mg"
         ]
       },
-      "text": "**CIFRE** : si vous envisagez un doctorat, la CIFRE permet de le préparer en étant salarié d'une entreprise, avec une aide de l'ANRT. C'est une porte d'entrée vers la R&D privée, à préparer avec l'entreprise et le laboratoire."
+      "text": "**CIFRE** : après un master, la CIFRE permet de préparer un doctorat en étant salarié d'une entreprise, qui reçoit une aide de l'ANRT. Le dossier se monte avec l'entreprise et le laboratoire. Source : anrt.asso.fr, vérifié en décembre 2026."
     },
     {
       "when": {
@@ -223,7 +212,7 @@
           "pd"
         ]
       },
-      "text": "**Si vous avez besoin d'un titre de séjour** : après le doctorat, la carte « recherche d'emploi ou création d'entreprise » peut vous laisser le temps de trouver un poste. Faites la demande avant l'expiration de votre titre actuel et vérifiez les conditions sur service-public.fr."
+      "text": "**Si vous avez besoin d'un titre de séjour** : après un master ou un doctorat, la carte « recherche d'emploi ou création d'entreprise » donne un an pour trouver un poste. Elle se demande en préfecture dans les 2 mois avant la fin du titre étudiant. Les règles diffèrent pour les ressortissants algériens et pour la carte « talent-chercheur ». Source : service-public.gouv.fr, fiche F17319, vérifié en décembre 2026."
     },
     {
       "when": {
@@ -1002,18 +991,7 @@
               "Choisissez l'une de ces organisations et trouvez à qui écrire : un responsable d'équipe, pas seulement les ressources humaines."
             ],
             [
-              "Écrivez une candidature spontanée courte, centrée sur un problème que vous pouvez les aider à résoudre.",
-              {
-                "when": {
-                  "fr": true,
-                  "edu": [
-                    "ps",
-                    "pg",
-                    "pd"
-                  ]
-                },
-                "text": "Pour une PME qui fait de la R&D, ajoutez l'argument « jeunes docteurs » du crédit d'impôt recherche, après avoir vérifié les conditions en vigueur."
-              }
+              "Écrivez une candidature spontanée courte, centrée sur un problème que vous pouvez les aider à résoudre."
             ]
           ],
           "micro_prompts": false,
@@ -1064,7 +1042,7 @@
                     "pd"
                   ]
                 },
-                "text": "Notez les démarches de fin de contrat : inscription à France Travail sans attendre, question de l'ARE à votre établissement et à France Travail, et, si vous avez besoin d'un titre de séjour, la carte « recherche d'emploi ou création d'entreprise » à demander avant l'expiration de votre titre."
+                "text": "Notez les démarches de fin de contrat : inscription à France Travail sans attendre, question aux ressources humaines sur qui versera l'ARE et, si vous avez besoin d'un titre de séjour, la carte « recherche d'emploi ou création d'entreprise » à demander dans les 2 mois avant la fin du titre étudiant."
               },
               {
                 "when": {
@@ -1272,7 +1250,7 @@
                     "pd"
                   ]
                 },
-                "text": "Fin de contrat proche ? Inscrivez-vous à France Travail sans attendre et demandez à votre établissement qui versera l'ARE. Si vous avez besoin d'un titre de séjour, préparez la demande de carte « recherche d'emploi ou création d'entreprise »."
+                "text": "Fin de contrat proche ? Inscrivez-vous à France Travail sans attendre et demandez à vos ressources humaines qui versera l'ARE. Si vous avez besoin d'un titre de séjour, demandez la carte « recherche d'emploi ou création d'entreprise » dans les 2 mois avant la fin du titre étudiant."
               },
               {
                 "when": {

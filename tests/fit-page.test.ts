@@ -42,7 +42,10 @@ describe.each(['fr', 'en'] as const)('result cards (%s)', (lang) => {
       expect(html.match(/<article class="alt"/g), `case ${i}`).toHaveLength(2);
       // [key] marks a text that does not exist in the table; skHave, skMiss, skHead and seePage live in index.html
       expect(html.replace(/\[(skHave|skMiss|skHead|seePage)\]/g, ''), `case ${i}`).not.toMatch(/undefined|null|NaN|\[[a-zA-Z]+\]|=>/);
-      expect(html).not.toMatch(/\d\s?%/); // no probability
+      expect(html.replace(/href="[^"]*"/g, '')).not.toMatch(/\d\s?%/); // no probability
+      // missing experience never reads « a targeted preparation »: a first post, and its beginner ads
+      const lead = snap.careers[0].fit!;
+      if (lead.first && lead.next !== 'check') expect(html, `case ${i}`).toContain('experience=debutant');
     }
   });
 

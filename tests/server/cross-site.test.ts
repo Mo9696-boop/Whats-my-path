@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { submit, deleteResult } from '../../src/server/handlers/submissions';
-import { signup, erase } from '../../src/server/handlers/emails';
 import { generateAnalysis } from '../../src/server/handlers/analysis';
 import { forbiddenOrigin, unsupportedMediaType } from '../../src/server/http';
 import type { AiProvider } from '../../src/server/ai/provider';
@@ -47,7 +46,6 @@ function req(path: string, opts: { origin?: string; type?: string | null; body?:
 }
 
 const submission = { quiz: 'diagnostic', lang: 'en', answers, free_text: 'I study yeast.' };
-const emailBody = { email: 'a@b.fr', consent: true, consent_text: 'I agree.', lang: 'en' };
 
 async function created(deps: Deps) {
   const res = await submit(req('/api/submissions', { type: 'application/json', body: submission }), deps);
@@ -104,21 +102,6 @@ describe('POST /api/submissions', () => {
   });
 });
 
-describe('POST /api/emails', () => {
-  it('415s a text/plain body and 403s a foreign Origin; nothing is stored', async () => {
-    const deps = makeDeps();
-    await expectRefused(await signup(req('/api/emails', { type: 'text/plain', body: emailBody }), deps), 415, 'unsupported_media_type');
-    await expectRefused(
-      await signup(req('/api/emails', { origin: 'https://evil.example', type: 'application/json', body: emailBody }), deps),
-      403,
-      'forbidden_origin',
-    );
-    expect(deps.db.inspectEmails()).toHaveLength(0);
-    expect((await signup(req('/api/emails', { origin: ORIGIN, type: 'application/json', body: emailBody }), deps)).status).toBe(200);
-    expect(deps.db.inspectEmails()).toHaveLength(1);
-  });
-});
-
 describe('POST /api/delete/:token', () => {
   it('403s a foreign Origin without deleting; same origin deletes', async () => {
     const deps = makeDeps();
@@ -150,14 +133,3 @@ describe('POST /api/results/:token/analysis', () => {
   });
 });
 
-describe('POST /api/unsubscribe/:token/erase', () => {
-  it('403s a foreign Origin without erasing; same origin erases', async () => {
-    const deps = makeDeps();
-    expect((await signup(req('/api/emails', { type: 'application/json', body: emailBody }), deps)).status).toBe(200);
-    const token = deps.db.inspectEmails()[0].unsubscribe_token;
-    await expectRefused(await erase(req('/e', { origin: 'https://evil.example' }), deps, { token }), 403, 'forbidden_origin');
-    expect(deps.db.inspectEmails()).toHaveLength(1);
-    expect((await erase(req('/e', { origin: ORIGIN }), deps, { token })).status).toBe(200);
-    expect(deps.db.inspectEmails()).toHaveLength(0);
-  });
-});

@@ -15,6 +15,8 @@ export interface CareerAccess {
   degree: 'bachelor' | 'master' | 'phd' | 'unstated';
   /** Years asked with a master's degree, when a doctorate shortens or replaces them. */
   masterYears?: number;
+  /** The years can be spent in academic research: a postdoc counts. */
+  postdoc?: true;
   /** Part of the ads require a doctorate, others take a master's degree. */
   phdSome?: boolean;
   /** The ads disagree: some ask for much more. */
@@ -101,7 +103,7 @@ export function readinessOf(a: Answers, c: Career): Readiness {
   const have = a.exp === undefined ? null : YEARS[a.exp];
   const years = degreeOf(a) < 2 ? (x.masterYears ?? x.years) : x.years;
   if (years > 0) {
-    const gap = have === null ? null : years - have;
+    const gap = x.postdoc && a.edu === 'pd' ? 0 : have === null ? null : years - have;
     // some experience, even short, is what « one more year than you have » supposes
     // « more than 5 years » has no upper end: only the person knows whether it covers an ad asking for eight or ten
     const ok = gap === null ? null : gap <= 0 || (gap <= YEARS_TOLERANCE && have! > 0) || (a.exp === 'gt5' ? null : false);

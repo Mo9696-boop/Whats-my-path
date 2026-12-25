@@ -3,14 +3,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { memoryDb } from '../../src/server/memory-db';
 import { loadSeedContent } from '../helpers/content';
-import { searchOffers } from '../../src/server/adzuna';
 import { makeToolsRunner } from '../../src/server/ai/provider';
 import type { AiTask, TaskRunner } from '../../src/server/ai/task';
 import { applyCheck, cvCheckTask, cvLineTask, dictionaryTerms, interviewTask, numbersComeFrom, offerTask, redact } from '../../src/server/ai/tool-tasks';
 import { sheetLoader } from '../../src/server/career-sheet';
 import type { Env } from '../../src/server/env';
 import type { Deps } from '../../src/server/handlers/deps';
-import { careerJobs, jobsMemo } from '../../src/server/handlers/jobs';
 import { runTool, TOOLS_LIMIT_PER_HOUR } from '../../src/server/handlers/tools';
 
 const ID = 'ai-engineer';
@@ -48,7 +46,7 @@ const post = (body: unknown, headers: Record<string, string> = {}) =>
   new Request('https://x.test/api/tools/t', { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
 const call = (tool: string, body: unknown, d = deps(), h: Record<string, string> = {}) => runTool(post(body, h), d, { tool });
 
-beforeEach(() => { seen = []; jobsMemo.clear(); vi.spyOn(console, 'error').mockImplementation(() => {}); });
+beforeEach(() => { seen = []; vi.spyOn(console, 'error').mockImplementation(() => {}); });
 afterEach(() => { vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 
 describe('grounding', () => {
@@ -163,26 +161,5 @@ describe('career sheets and live offers', () => {
     expect(await sheetLoader({ fetch })('nothing')).toBeNull();
     expect(await sheetLoader({ fetch })('../secret')).toBeNull();
     expect(fetch).toHaveBeenCalledTimes(2);
-  });
-  const job = (title: string, o = {}) => ({ title, created: '2026-12-20T08:00:00Z', redirect_url: 'https://www.adzuna.fr/land/ad/1', company: { display_name: 'ACME' }, location: { display_name: 'Lyon' }, ...o });
-  it('asks for French offers and drops academic posts, internships, duplicates and foreign links', async () => {
-    const urls: string[] = [];
-    vi.stubGlobal('fetch', async (u: string) => { urls.push(u); return Response.json({ results: [job('<strong>Ingénieur</strong> IA'), job('Ingénieur IA'), job('Post-doctorat IA'), job('Stage ingénieur IA'), job('Thèse CIFRE IA'), job('Data', { redirect_url: 'https://evil.test/adzuna.fr' })] }); });
-    expect(await searchOffers('i', 'k', 'ingénieur IA')).toEqual([{ title: 'Ingénieur IA', company: 'ACME', place: 'Lyon', created: '2026-12-20', url: 'https://www.adzuna.fr/land/ad/1' }]);
-    expect(urls[0]).toContain('/jobs/fr/search/');
-  });
-  it('never leaks the key, is 404 without a key and memoizes', async () => {
-    const req = () => new Request('https://x.test/api/jobs/x');
-    expect((await careerJobs(req(), deps(), { id: ID })).status).toBe(404);
-    const d = deps({ env: env({ ADZUNA_APP_ID: 'i', ADZUNA_APP_KEY: 'topsecret' }) });
-    vi.stubGlobal('fetch', async (u: string) => { throw new Error(`failed ${u}`); });
-    const bad = await careerJobs(req(), d, { id: ID });
-    expect(bad.status).toBe(503);
-    expect((await bad.text()) + JSON.stringify(vi.mocked(console.error).mock.calls)).not.toContain('topsecret');
-    const ok = vi.fn(async () => Response.json({ results: [job('Ingénieur IA')] }));
-    vi.stubGlobal('fetch', ok);
-    await careerJobs(req(), d, { id: ID });
-    expect((await careerJobs(req(), d, { id: ID })).status).toBe(200);
-    expect(ok).toHaveBeenCalledOnce();
   });
 });

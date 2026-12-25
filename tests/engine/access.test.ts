@@ -30,6 +30,9 @@ describe('career-access.json', () => {
       expect(flat(strings(JSON.parse(readFileSync(f, 'utf8')))), id).toContain(flat(x.quote));
     }
   });
+  it('rests « open to beginners » on ads, not on a general job sheet', () => {
+    for (const [id, x] of Object.entries(seed)) if (x.entry === 'open') expect(x.quote, id).not.toMatch(/Leem|Snitem|CIDJ|ONISEP|fiche métier|l.Apec (indique|précise)/i);
+  });
   it('uses known specialities, and bridges that are easier to enter', () => {
     const spec = new Set(content.options.spec.map((o) => o.id));
     for (const [id, x] of Object.entries(seed)) {
@@ -151,5 +154,27 @@ describe('a job resting on a diploma', () => {
     const c = careers.find((x) => x.id === 'agri-food-process-engineer')!;
     expect(lacksDiploma(readinessOf({ ...base, creds: ['engineer'] }, c))).toBe(false);
     expect(lacksDiploma(readinessOf({ ...base, creds: ['none'] }, c))).toBe(true);
+  });
+});
+
+describe('missing experience', () => {
+  const profiles: Partial<Answers>[] = [{}, { edu: 'mg', field: 'physics', know: ['data-python'], cats: ['data'] }, { edu: 'ms', field: 'psy', cats: ['writing'], goals: ['policy'] }, { edu: 'pg', field: 'chemistry', goals: ['industry'] }, { edu: 'pg', field: 'law', cats: ['writing'], goals: ['consulting'] }];
+  it('names a first job to look for whenever experience is what separates the person from the career', () => {
+    let seen = 0;
+    for (const a of profiles)
+      for (const c of run(a)) {
+        const f = c.fit!, gap = f.requirements.some((r) => r.kind === 'exp' && r.ok === false);
+        if (!gap || f.status !== 'prepare' || lacksDiploma(f)) continue; // a longer-term path may lack skills or a field too
+        seen++;
+        expect(f.first, `${JSON.stringify(a)} ${c.id}`).toBeDefined();
+        expect(f.first!.q, c.id).toMatch(/^[^/()]{3,}$/);
+      }
+    expect(seen).toBeGreaterThan(5);
+  });
+  it('counts a postdoc as experience only where an ad says so', () => {
+    const chem = careers.find((c) => c.id === 'medicinal-chemist')!;
+    const exp = (edu: 'pg' | 'pd') => readinessOf({ ...base, edu, exp: 'none' }, chem).requirements.find((r) => r.kind === 'exp' && r.ok === false);
+    expect(exp('pd')).toBeUndefined();
+    expect(exp('pg')).toBeDefined();
   });
 });

@@ -63,22 +63,22 @@ async function runToolInner(req: Request, deps: Deps, params: Params): Promise<R
   if (!deps.tools) return error('unavailable', 'AI is off', 503);
   if (!(await rateLimit(deps, req, 'tools', TOOLS_LIMIT_PER_HOUR))) return error('rate_limited', 'too many requests', 429);
   if (!(await globalLimit(deps, 'tools'))) {
-    await count(deps, 'ai_capped');
+    await count(deps, req, 'ai_capped');
     return error('unavailable', 'daily AI limit reached', 503);
   }
   try {
     const { value } = await deps.tools.run(task);
     if (line === null) {
-      await count(deps, 'tool_ok');
+      await count(deps, req, 'tool_ok');
       return json({ result: value });
     }
     // a line nobody could check is not shown: the check failing fails the request
     const cv = value as CvLine;
     const check = await deps.tools.run(cvCheckTask({ line, versions: cv.versions.map((v) => v.line) }));
-    await count(deps, 'tool_ok');
+    await count(deps, req, 'tool_ok');
     return json({ result: applyCheck(cv, check.value.added) });
   } catch (e) {
-    await count(deps, 'tool_fail');
+    await count(deps, req, 'tool_fail');
     console.error('[tools.ai] failed:', safeReason(e));
     return error('unavailable', 'AI did not answer', 503);
   }

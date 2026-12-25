@@ -52,24 +52,44 @@ function limitOf(a: Answers, c: Career, req: Requirement[]): string {
   return accessOf(c).mixed ? 'mixed' : 'ads';
 }
 
-function nextOf(a: Answers, c: Career, status: CareerFit['status'], req: Requirement[], byId: Map<string, Career>): string {
+/** Below this many years asked, the beginner ads of the career itself are the first step. */
+const OWN_ADS_YEARS = 1;
+const missesExp = (req: Requirement[]) => req.some((r) => r.kind === 'exp' && r.ok === false);
+
+/** The first post to look for when experience is missing: a neighbour the person can enter, or the beginner ads of the career itself. */
+export function firstPost(a: Answers, c: Career, status: CareerFit['status'], req: Requirement[], byId: Map<string, Career>): Career | undefined {
+  if (status !== 'longer' && !missesExp(req)) return undefined;
+  const own = status !== 'longer' && !lacksDiploma({ requirements: req }) ? c : undefined;
+  if (own && accessOf(c).years <= OWN_ADS_YEARS) return own;
+  const near = accessOf(c).bridge.map((id) => byId.get(id)).filter((x): x is Career => !!x);
+  const seen = new Set([c.id]);
+  const steps = [...near, ...near.flatMap((x) => accessOf(x).bridge.map((id) => byId.get(id)))]
+    .filter((x): x is Career => !!x && !seen.has(x.id) && !!seen.add(x.id))
+    .map((x) => ({ x, r: readinessOf(a, x) }));
+  return (steps.find((s) => s.r.status === 'ready') ?? steps.find((s) => s.r.status === 'prepare' && !missesExp(s.r.requirements)))?.x ?? own ?? steps.find((s) => s.r.status === 'prepare')?.x;
+}
+
+function nextOf(a: Answers, c: Career, status: CareerFit['status'], req: Requirement[], first?: Career): string {
   if (status === 'unknown') {
     const asked: Partial<Record<Requirement['kind'], unknown>> = { exp: a.exp, team: a.lead, credential: a.creds, specialty: a.spec, skills: a.know?.length };
     return req.some((r) => r.ok === null && r.kind in asked && !asked[r.kind]) ? 'answer' : 'check';
   }
   if (status === 'ready') return 'offer';
-  if (status === 'longer') {
-    const step = accessOf(c)
-      .bridge.map((id) => byId.get(id))
-      .find((x) => x && readinessOf(a, x).status !== 'longer');
-    if (step) return `career:${step.id}`;
-  }
+  if (status !== 'longer' && lacksDiploma({ requirements: req })) return 'check';
+  if (first && first !== c) return `career:${first.id}`;
   // no skill to start with makes up for a diploma: first find out whether the post can do without
   if (lacksDiploma({ requirements: req })) return 'check';
+  if (first) return 'firstjob';
   const skills = req.find((r) => r.kind === 'skills');
   if (skills && skills.kind === 'skills' && skills.ok === false) return `skill:${skills.missing[0]}`;
-  if (req.some((r) => r.kind === 'exp' && r.ok === false)) return 'firstjob';
   return 'check';
+}
+
+const GENERIC = new Set(['Chargé', 'Consultant', 'Spécialiste', 'Ingénieur', 'Technicien']);
+/** A job title as typed in a job board: no brackets, one of the names. « Chargé(e) / Responsable qualité » gives « Chargé qualité ». */
+export function searchTitle(s: string): string {
+  const [one, two] = s.replace(/\s*\([^)]*\)/g, '').split(/\s*\/\s*/).map((x) => x.trim());
+  return !two || !GENERIC.has(one) ? one : `${one} ${two.split(' ').slice(1).join(' ')}`.trim();
 }
 
 export function fitOf(a: Answers, c: Career, s: RankedCareer, ranked: RankedCareer[], byId: Map<string, Career>): CareerFit {
@@ -77,6 +97,7 @@ export function fitOf(a: Answers, c: Career, s: RankedCareer, ranked: RankedCare
   const i = interestOf(s.parts);
   const first = ranked[0];
   const task = mainTask(a, c.id);
+  const step = firstPost(a, c, status, requirements, byId);
   const gaps = (Object.keys(s.parts) as (keyof Parts)[]).map((k) => ({ k, d: first.parts[k] - s.parts[k] })).sort((x, y) => y.d - x.d);
   return {
     interest: i >= INTEREST_HIGH ? 'high' : i >= INTEREST_MID ? 'mid' : 'low',
@@ -86,7 +107,8 @@ export function fitOf(a: Answers, c: Career, s: RankedCareer, ranked: RankedCare
     why: whyOf(a, c),
     ...(task ? { task } : {}),
     limit: limitOf(a, c, requirements),
-    next: nextOf(a, c, status, requirements, byId),
+    next: nextOf(a, c, status, requirements, step),
+    ...(step ? { first: { id: step.id, q: searchTitle(step.title.fr ?? step.title.en ?? '') } } : {}),
     ...(s !== first && gaps[0].d >= 1 ? { lower: gaps[0].k } : {}),
   };
 }

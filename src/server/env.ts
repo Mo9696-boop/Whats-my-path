@@ -13,8 +13,6 @@ export interface Env {
   AI_DAILY_LIMIT?: string; // optional: analyses per 24 h for the whole site (default in ratelimit.ts, 0 = none)
   TOOLS_DAILY_LIMIT?: string; // the same for the application tools
   RATE_LIMIT_SALT: string;
-  ADZUNA_APP_ID?: string; // live job offers; both needed, else the offers endpoint answers 404
-  ADZUNA_APP_KEY?: string;
   DEV: string; // 'true' only in local development (.dev.vars); enables the fake AI provider
 }
 
@@ -30,8 +28,6 @@ const OPTIONAL = [
   'AI_LAST_RESORT_MODEL',
   'AI_DAILY_LIMIT',
   'TOOLS_DAILY_LIMIT',
-  'ADZUNA_APP_ID',
-  'ADZUNA_APP_KEY',
   'DEV',
 ] as const;
 

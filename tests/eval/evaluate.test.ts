@@ -6,7 +6,9 @@ import { evaluate, type Case } from './evaluate';
 // recommendations worse on the independent cases is seen. The cases are written by an AI: provisional, not a validation.
 const load = (f: string) => JSON.parse(readFileSync(`tests/eval/${f}`, 'utf8')) as Case[];
 describe.each([
-  ['cases-working.json', { first: 16, three: 15, absurd: 1, ready: 8 }],
+  // 16 until 25 December 2026: c05 (biology doctor who communicates) got « digital marketing » first, rated open to beginners
+  // while its ads ask for two years. Seventeen such ratings were corrected; its new first career is off the adviser's list.
+  ['cases-working.json', { first: 15, three: 16, absurd: 0, ready: 4 }],
   // 13 until 24 December 2026: H14 (tempted by wine, no oenologist diploma) got « oenologist » first, which its own case
   // lists as not ready. A job resting on a missing diploma no longer comes first; its next career is off the adviser's list.
   ['cases-heldout.json', { first: 12, three: 12, absurd: 0, ready: 2 }],

@@ -43,18 +43,27 @@ function limitText(f){
   if(r?.kind==='skills'&&r.missing?.length)return t(r.ok?'rSkillsAlmost':'rSkills',r.missing.slice(0,2).map(id=>low(knowShort(id))).join(t('and'))); // the whole list is in the details
   return r?reqText(r):t('limAds');
 }
+/** What to show as status: missing experience is gained in a first post, not by preparation. */
+const statusOf=f=>f.status==='prepare'&&f.requirements.some(r=>r.kind==='exp'&&r.ok===false)?'firstpost':f.status;
+/** Beginner ads on Apec for the first post to look for (France only; results saved before 25 December 2026 have no `first`). */
+function firstAdsHTML(f){
+  if(!f.first?.q||(state.answers?.location&&state.answers.location!=='FR'))return'';
+  return`<a href="https://www.apec.fr/candidat/recherche-emploi.html/emploi?q=${encodeURIComponent(f.first.q)}&amp;experience=debutant" target="_blank" rel="noopener">${tt('nAds',f.first.q)}</a>`;
+}
 function nextHTML(j){
   const[k,v]=String(j.fit.next).split(':'),page=pageOf(j.id);
   const link=(href,text)=>href?`<a href="${esc(href)}">${esc(text)}</a>`:`<span>${esc(text)}</span>`;
   if(k==='offer')return link('/offre',t('nOffer'));
   if(k==='answer')return state.deleteToken?`<button type="button" class="link-btn" data-refine>${tt('nAnswer')}</button>`:link(page,t('nCheck'));
-  if(k==='career')return link(pageOf(v),t('nCareer',careerTitle(v)));
+  const ads=firstAdsHTML(j.fit);
+  if(k==='career')return link(pageOf(v),t('nCareer',careerTitle(v)))+ads;
+  if(k==='firstjob'&&ads)return ads;
   return link(page,t(k==='firstjob'?'nFirst':'nCheck'));
 }
 const reqHTML=r=>`<li class="rq ${r.ok===true?'ok':r.ok===false?'no':'q'}"><span aria-hidden="true">${r.ok===true?'✓':r.ok===false?'✗':'?'}</span>${esc(reqText(r))}</li>`;
 function detailHTML(j){
   const f=j.fit,plus=j.skills?.missing||[];
-  return`<p>${tk('statusWhy',f.status)}</p>
+  return`<p>${tk('statusWhy',statusOf(f))}</p>
   ${f.requirements.length?`<p class="jb-lbl">${tt('reqH')}</p><ul class="rqs">${f.requirements.map(reqHTML).join('')}</ul><p>${tt('reqNote')}</p>`:''}
   ${j.skills?.have?.length?`<p class="jb-lbl">${tt('skHave')}</p><p>${j.skills.have.map(knowName).join(', ')}</p>`:''}
   ${plus.length?`<p class="jb-lbl">${tt('skMiss')}</p><p>${plus.map(knowName).join(', ')}</p>`:''}
@@ -81,7 +90,7 @@ function leadHTML(j,first){
     <div class="lead-g"><div>
       <p class="lead-k">${tt(first?'leadFirst':'leadOther')}</p>
       <h2 class="lead-t" id="lead-t">${esc(tx(j.title))}</h2>
-      <ul class="lead-f"><li>${tk('status',f.status)}</li><li>${tk('interest',f.interest)}</li></ul>
+      <ul class="lead-f"><li>${tk('status',statusOf(f))}</li><li>${tk('interest',f.interest)}</li></ul>
       ${task?`<p class="lead-task">${esc(tx(task))}</p>`:''}
       <div class="lead-act"><button type="button" class="btn" data-aim="${esc(j.id)}">${tt('seePlan')}</button>${next}${page&&!next.includes(`"${esc(page)}"`)?`<a href="${esc(page)}">${tt('seePage')}</a>`:''}</div>
     </div><div>
@@ -94,7 +103,7 @@ function leadHTML(j,first){
 }
 function altHTML(j){
   const f=j.fit,task=f.task&&(f.task[LANG]||f.task.fr),{have,miss}=wayOf(j),n=have.length+miss.length;
-  return`<article class="alt"><h3>${esc(tx(j.title))}</h3><p class="alt-s">${tk('status',f.status)}</p>
+  return`<article class="alt"><h3>${esc(tx(j.title))}</h3><p class="alt-s">${tk('status',statusOf(f))}</p>
     ${task?`<p>${esc(tx(task))}</p>`:''}<p><b>${tt('limitH')}${colon()}</b> ${esc(LANG==='fr'?low(limitText(f)):limitText(f))}</p>
     ${j.skills&&n?`<p class="dotline"><span class="sr-only">${tt('skHead',have.length,n)}</span>${'<i class="h" aria-hidden="true"></i>'.repeat(have.length)}${'<i aria-hidden="true"></i>'.repeat(miss.length)}<span aria-hidden="true">${tt('skHead',have.length,n)}</span></p>`:''}
     <button type="button" class="link-btn go-btn" data-lead="${esc(j.id)}">${tt('look')}<span class="sr-only">${colon()} ${esc(tx(j.title))}</span></button></article>`;
@@ -105,7 +114,7 @@ function fitRowHTML(j,i){
   return`<article class="career">
     <button type="button" class="career-head" aria-expanded="false" aria-controls="jb-${i}" data-tog="jb-${i}">
       <span class="career-main"><span class="career-t">${esc(tx(j.title))}</span>${f.lower?`<span class="career-m">${tt('lowerH')} ${tk('lower',f.lower)}</span>`:`<span class="career-m">${esc(tx(sectorLabel(j.sector)))}</span>`}</span>
-      <span class="st st-${f.status}">${tk('status',f.status)}</span><span class="chv" aria-hidden="true"></span></button>
+      <span class="st st-${f.status}">${tk('status',statusOf(f))}</span><span class="chv" aria-hidden="true"></span></button>
     <div class="jb" id="jb-${i}" hidden><p class="fit-lim"><strong>${tt('limitH')}${colon()}</strong> ${esc(limitText(f))}</p>${detailHTML(j)}
       ${page?`<p class="jb-page"><a href="${esc(page)}">${tt('seePage')}</a></p>`:''}<button type="button" class="link-btn" data-aim="${esc(j.id)}">${tt('aim')}</button>${feedbackHTML(j)}</div>
   </article>`;
@@ -115,7 +124,7 @@ function compareHTML(js){
   const miss=j=>(j.fit.requirements.find(r=>r.kind==='skills')?.missing||[]).map(knowName).join(', ')||tt('cmpNone');
   const row=(k,f)=>`<tr><th scope="row">${tt(k)}</th>${js.map(j=>`<td>${f(j)}</td>`).join('')}</tr>`;
   return`<div class="cmp-w" tabindex="0" role="region" aria-label="${tt('cmpH')}"><table class="cmp"><thead><tr><td></td>${js.map(j=>`<th scope="col">${esc(tx(j.title))}</th>`).join('')}</tr></thead><tbody>
-  ${row('cmpInterest',j=>tk('interest',j.fit.interest))}${row('cmpStatus',j=>tk('status',j.fit.status))}${row('cmpEffort',j=>esc(tx(t('effort')[j.fit.effort]).replace(/^.*?:\s*/,'')))}
+  ${row('cmpInterest',j=>tk('interest',j.fit.interest))}${row('cmpStatus',j=>tk('status',statusOf(j.fit)))}${row('cmpEffort',j=>esc(tx(t('effort')[j.fit.effort]).replace(/^.*?:\s*/,'')))}
   ${row('cmpMiss',miss)}${row('limitH',j=>esc(limitText(j.fit)))}</tbody></table></div>`;
 }
 function pathsHTML(all){

@@ -1,8 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { memoryDb, type MemoryDb } from '../../src/server/memory-db';
 import { content, careerById, careersList } from '../../src/server/handlers/content';
-import { stats } from '../../src/server/handlers/stats';
-import { signup, unsubscribe, erase } from '../../src/server/handlers/emails';
 import { generateAnalysis } from '../../src/server/handlers/analysis';
 import { DbError } from '../../src/server/db';
 import { newToken } from '../../src/server/tokens';
@@ -33,13 +31,6 @@ const cases: [string, () => Promise<Response>][] = [
   ['content.quiz', () => content(get('/api/content/diagnostic'), depsFailing('loadContent'), { quiz: 'diagnostic' })],
   ['content.careers', () => careersList(get('/api/careers'), depsFailing('loadContent'), {})],
   ['content.career', () => careerById(get('/api/careers/x'), depsFailing('getCareer'), { id: 'x' })],
-  ['stats', () => stats(get('/api/stats?dims=profile'), depsFailing('statsCounts'))],
-  [
-    'emails.signup',
-    () => signup(post({ email: 'a@b.fr', consent: true, consent_text: 'I agree.' }), depsFailing('upsertEmail')),
-  ],
-  ['emails.unsubscribe', () => unsubscribe(get('/u'), depsFailing('unsubscribe'), { token: newToken() })],
-  ['emails.erase', () => erase(post(), depsFailing('eraseEmail'), { token: newToken() })],
   [
     'analysis.generate',
     () => generateAnalysis(post(), depsFailing('getSubmissionByPublicToken'), { token: newToken() }),
@@ -65,9 +56,9 @@ describe('handler failures', () => {
   it('a non-Error throw logs only its type', async () => {
     const spy = vi.spyOn(console, 'error').mockImplementation(() => {});
     spy.mockClear();
-    const deps = depsFailing('statsCounts');
-    deps.db.statsCounts = () => Promise.reject('raw string with a@b.fr');
-    expect((await stats(get('/api/stats?dims=profile'), deps)).status).toBe(500);
-    expect(spy.mock.calls).toEqual([['[stats] failed:', 'string']]);
+    const deps = depsFailing('loadContent');
+    deps.db.loadContent = () => Promise.reject('raw string with a@b.fr');
+    expect((await careersList(get('/api/careers'), deps, {})).status).toBe(500);
+    expect(spy.mock.calls).toEqual([['[content.careers] failed:', 'string']]);
   });
 });

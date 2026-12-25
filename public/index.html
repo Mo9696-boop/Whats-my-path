@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs</title>
-<meta name="description" content="Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 10 questions et 1 facultative, une analyse écrite de ce qui vous correspond, parmi 208 métiers hors du monde académique que j'ai cartographiés.">
+<meta name="description" content="Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 10 questions et 1 facultative, vos pistes parmi 208 métiers hors du monde académique, ce qui vous manque et un plan sur 90 jours.">
 <meta property="og:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta property="og:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié plus de deux cents. Sept minutes pour savoir lesquels vous correspondent.">
 <meta property="og:type" content="website">
@@ -80,16 +80,13 @@ mark.hl{background-image:linear-gradient(transparent 55%,var(--mark) 55%,var(--m
 .opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;font:inherit;color:var(--ink);cursor:pointer;transition:border-color .15s,background-color .15s}
 .opt:hover{border-color:var(--ink2)}
 .opt[aria-pressed="true"]{border-color:var(--route);background:var(--route-soft)}
-.opt-key{flex:none;width:28px;height:28px;border-radius:8px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--ink2);background:var(--paper)}
 .opt-flag{flex:none;width:28px;text-align:center;font-size:20px;line-height:1}
-.opt[aria-pressed="true"] .opt-key{background:var(--route);border-color:var(--route);color:#fff}
 .opt-body{flex:1;min-width:0}
 .opt-title{display:block;font-weight:600;font-size:16px}
 .opt-desc{display:block;color:var(--ink2);font-size:14px;margin-top:2px;line-height:1.45}
 .opt-mark{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line);background:#fff}
 .opt-mark.sq{border-radius:6px}
 [aria-pressed="true"]>.opt-mark{background:var(--route);border-color:var(--route);box-shadow:inset 0 0 0 4px var(--route-soft)}
-.kb-hint{font-size:14px;color:var(--ink2);margin-top:12px}
 .selcount{font-size:14px;color:var(--ink2);margin-top:14px;min-height:22px}
 .selcount b{color:var(--route)}
 .opt[aria-disabled="true"],.skc[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
@@ -101,7 +98,6 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .skc{display:flex;align-items:flex-start;gap:12px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:14px;font:inherit;color:var(--ink);cursor:pointer;transition:border-color .15s,background-color .15s}
 .skc:hover{border-color:var(--ink2)}
 .skc[aria-pressed="true"]{border-color:var(--route);background:var(--route-soft)}
-.skc[aria-pressed="true"] .opt-key{background:var(--route);border-color:var(--route);color:#fff}
 .skc-icon{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center}
 .skc-icon svg{width:20px;height:20px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .skc-body{flex:1;min-width:0}
@@ -379,21 +375,16 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .ai-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0}.ai-row span{color:var(--ink2)}
 .challenge{background:var(--warn-bg);border-radius:12px;padding:18px 20px;margin-top:18px}.challenge .an-h{color:var(--warn-ink)}.challenge .an-p{color:var(--ink)}
 .steps{list-style:none;margin-top:8px}.steps li{display:flex;gap:14px;color:var(--ink2);line-height:1.65;margin-top:10px}.steps .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--route);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
-/* end of every tab: keep, share, delete */
+/* end of every tab: keep, delete */
 .res-ft{margin-top:64px;border-top:1px solid var(--line)}
 .useful{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-weight:600;padding:16px 0;border-bottom:1px solid var(--line)}
-.linkbox-row,.share-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
-.linkbox code,.share-row code{flex:0 1 auto;min-width:0;font:14px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all;max-width:100%}
+.linkbox-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.linkbox code{flex:0 1 auto;min-width:0;font:14px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all;max-width:100%}
 .linkbox-lbl.read{font:700 16px/1.4 var(--sans);margin-top:22px}
 .danger-btn{color:var(--danger)}
-.share-card{background:var(--ink);color:#fff;border-radius:14px;padding:26px 28px;margin-top:16px;max-width:520px}
-.fold .share-card p{color:#DCE5EC;margin-top:8px;font-size:14px}.fold .share-card .sc-n{color:#fff;font:600 28px/1.15 var(--serif)}
-.community{padding:18px 0;border-bottom:1px solid var(--line)}.community .big{margin-top:6px}.community .note{font-size:14px;color:var(--ink2)}
-.email-row{display:flex;gap:10px;margin-top:16px;max-width:520px}.email-row input{flex:1;min-width:0}
-.consent{display:flex;gap:10px;align-items:flex-start;color:var(--ink2);line-height:1.5;margin-top:14px;cursor:pointer}
-.consent input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--route)}
-.email-msg{color:var(--danger)}.email-ok{font-weight:600;color:var(--route)}
 .restart-row{margin-top:20px}
+main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{margin-top:12px}
+.draft{font-size:14px;color:var(--ink2);margin-top:18px}
 .intro-back{font-size:16px;margin-bottom:14px}
 @media (max-width:800px){
   .res{padding-top:22px}.tabs{gap:24px;margin:16px calc(var(--pad)*-1) 20px;padding:0 var(--pad)}
@@ -406,16 +397,9 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
   .trail{grid-template-columns:repeat(6,1fr)}
   .map-b{grid-template-columns:1fr 56px;gap:4px 14px;padding:12px 0}.map-t{grid-column:1/-1;grid-row:2}
 }
-.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.dash-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
-.dash-card h2{font-size:14px;font-weight:700;margin-bottom:10px}
-.dash-row{margin-bottom:9px;font-size:14px}
-.dash-row div:first-child{display:flex;justify-content:space-between;gap:8px}
 
 @media (max-width:560px){
   .skgrid{grid-template-columns:1fr}
-  .dash-grid{grid-template-columns:1fr}
-  .email-row{flex-direction:column}
   .intro{min-height:max(380px,calc(100svh - 230px))}
   .intro-stats{gap:22px}
   .opt{padding:12px 13px;gap:11px}
@@ -436,12 +420,12 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
     <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
   </div>
 </div></header><!--/header-->
-<main id="main" tabindex="-1"><div id="progbar"></div><div id="app"></div></main>
+<main id="main" tabindex="-1"><div id="progbar"></div><div id="app"></div><noscript><p>Le diagnostic a besoin de JavaScript, désactivé dans votre navigateur. Les <a href="/metiers/">208 fiches métiers</a> se lisent sans.</p><p lang="en">The assessment needs JavaScript, which is off in your browser. The <a href="/metiers/">208 career pages</a> can be read without it.</p></noscript></main>
 <!--footer--><footer class="ft"><div class="ft-in">
   <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
-    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question ? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question ? Écrivez-moi sur LinkedIn</a><button type="button" class="fdot" id="fdot" tabindex="-1" aria-hidden="true"></button></div>
+    <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question ? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question ? Écrivez-moi sur LinkedIn</a></div>
   <div><h2 data-fr="Outils" data-en="Tools">Outils</h2><ul><li><a href="/offre" data-fr="Vérifier une offre" data-en="Check a job ad">Vérifier une offre</a></li><li><a href="/cv" data-fr="Traduire mon CV" data-en="Translate my CV">Traduire mon CV</a></li><li><a href="/entretien" data-fr="Préparer un entretien" data-en="Prepare an interview">Préparer un entretien</a></li><li><a href="/dictionnaire" data-fr="Dictionnaire CV" data-en="CV dictionary">Dictionnaire CV</a></li></ul></div>
-  <div><h2 data-fr="Le site" data-en="This site">Le site</h2><ul><li><a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a></li><li><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a></li><li><a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a></li><li><a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li></ul></div>
+  <div><h2 data-fr="Le site" data-en="This site">Le site</h2><ul><li><a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a></li><li><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a></li><li><a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a></li><li><a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li><li><a href="/mentions-legales" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a></li></ul></div>
   <div><h2 data-fr="Du même auteur" data-en="By the same author">Du même auteur</h2><ul><li><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" data-fr="Academia to Industry" data-en="Academia to Industry" target="_blank" rel="noopener">Academia to Industry</a></li><li><a href="https://lavalorisation.com/" data-fr="La Valorisation" data-en="La Valorisation" target="_blank" rel="noopener">La Valorisation</a></li><li><a href="https://lavalorisation.com/cvlab" data-fr="CVLab" data-en="CVLab" target="_blank" rel="noopener">CVLab</a></li></ul></div>
 </div></footer><!--/footer-->
 <div class="prism" id="prism" aria-hidden="true"><svg viewBox="150 120 1240 760"><path class="beam" fill="#12263A" d="M162 587H757V605H162Z"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><path class="ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></svg></div>
@@ -484,11 +468,9 @@ const GOALS=[{id:'rd',l:"Move to industry R&D",d:"Applied science in biotech, ph
 const VALUES=[{id:'intellectual',l:"Intellectual freedom",d:"Curiosity-driven work, autonomous thinking, depth"},{id:'impact',l:"Real-world impact",d:"Knowing my work changes outcomes for real people"},{id:'financial',l:"Financial reward",d:"Strong compensation and clear career progression"},{id:'teaching',l:"Teaching & mentoring others",d:"Developing people is intrinsically rewarding to me"},{id:'building',l:"Building & creating",d:"Making things that didn't exist before"},{id:'reputation',l:"Scientific recognition",d:"Peer credibility, publications, professional esteem"},{id:'stability',l:"Stability & clear structure",d:"Predictable progression and a secure environment"},{id:'balance',l:"Work-life balance",d:"Sustainable pace, flexibility, personal time protected"}];
 const WORKSTYLE=[{id:'independent',l:"Independently",d:"Deep focus, minimal interruption - I do my best work alone"},{id:'small_team',l:"In a small, close-knit team",d:"Tight collaboration, shared ownership of outcomes"},{id:'stakeholders',l:"With lots of external interaction",d:"Clients, partners, stakeholders - I enjoy that complexity"},{id:'leading',l:"Leading and coordinating",d:"I want to orchestrate people and resources"},{id:'flexible',l:"Flexibly - whatever it takes",d:"I adapt to whatever the role or phase requires"}];
 const RISK=[{id:'stable',l:"Clear paths, proven trajectories",d:"I prefer knowing what's coming with a roadmap in hand"},{id:'moderate',l:"Moderate uncertainty is fine",d:"I can handle ambiguity when the direction feels right"},{id:'ambiguity',l:"Ambiguity genuinely energizes me",d:"I make it up as I go - and I thrive doing that"},{id:'bigswings',l:"Big swings only",d:"High risk, high reward - the only mode I find interesting"}];
-const KEYS='ABCDEFGHIJKLMN';
 const FREE_STEP=10,RESULT_STEP=11; // steps 0-9: the 10 screens (workstyle and risk share the last); 10: optional free text; 11: results
-// Tokens live only in this in-memory state: never in localStorage, sessionStorage or cookies.
-function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,know:new Set(),exp:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',shareOpen:false,dir:1,loading:false,
-  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,answers:null,target:null,fbMsg:'',cmpOpen:false,refineOpen:false,refineMsg:'',useful:false,t0:0,analysis:null,analysisSource:'template',texts:{},tab:'paths',lead:null,map:{sel:-1,learn:new Set()},plan:{week:0,done:null},aiAvailable:false,aiBusy:false,aiMsg:'',emailDone:false,stats:undefined,moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
+function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,know:new Set(),exp:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',dir:1,loading:false,
+  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,answers:null,target:null,fbMsg:'',cmpOpen:false,refineOpen:false,refineMsg:'',useful:false,t0:0,analysis:null,analysisSource:'template',texts:{},tab:'paths',lead:null,map:{sel:-1,learn:new Set()},plan:{week:0,done:null},aiAvailable:false,aiBusy:false,aiMsg:'',moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
 let state=freshState();
 
 // ── LANGUAGE ─────────────────────────────────────────────
@@ -517,7 +499,7 @@ fr:{
   dictCount:n=>n===1?'1 terme affiché.':`${n} termes affichés.`,dictCountAll:n=>n===1?'Aucun terme de votre profil ne correspond : 1 terme trouvé dans tout le dictionnaire.':`Aucun terme de votre profil ne correspond : ${n} termes trouvés dans tout le dictionnaire.`,dictNone:'Aucun terme ne correspond. Essayez un autre mot.',
   dictEx:'Avant, après : des lignes de CV réécrites',dictBefore:'Avant',dictAfter:'Après',dictPage:'Ouvrir le dictionnaire complet',
   docTitle:"L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs",
-  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 10 questions et 1 facultative, une analyse écrite de ce qui vous correspond, parmi 208 métiers hors du monde académique que j'ai cartographiés.",
+  metaDesc:"Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 10 questions et 1 facultative, vos pistes parmi 208 métiers hors du monde académique, ce qui vous manque et un plan sur 90 jours.",
   langGroup:'Langue',skipToContent:'Aller au contenu',
   toolBy:'Un outil conçu par',liCta:'Une question\u00a0? Écrivez-moi sur LinkedIn',title:'docteur en oncologie',privacy:'Confidentialité',
   skipIntro:"Passer l'introduction",introNext:'Suite',introStart:'Commencer le diagnostic',
@@ -530,12 +512,11 @@ fr:{
     no1:{type:'s',id:'no1',text:"La plupart des chercheurs n'en connaissent que [[trois]]."},
     no2:{type:'s',id:'no2',text:"J'en ai cartographié [[plus de deux cents]]."},
     yes:{type:'s',id:'yes',text:'Très bien. Reste à vérifier que votre intuition [[tient la route]].'},
-    end:{type:'end',id:'end',eyebrow:'',text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 10 questions, plus 1 facultative. Vous recevrez une analyse écrite complète de ce qui vous correspond, et des pistes concrètes pour la suite.'}
+    end:{type:'end',id:'end',eyebrow:'',text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 10 questions, plus 1 facultative. Vous verrez les métiers qui vous correspondent, ce qui vous manque pour y entrer et un plan sur 90 jours.'}
   },
   qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question facultative',
   back:'← Retour',next:'Continuer',lastQ:'Dernière question',
-  kbSingle:l=>`Touches A à ${l} pour choisir, Entrée pour continuer`,
-  kbMulti:l=>`Touches A à ${l} pour cocher ou décocher, Entrée pour continuer`,
+  draftNote:'Vos réponses restent dans ce navigateur.',draftClear:'Tout effacer',draftH:n=>`Diagnostic commencé, question ${n} sur 10.`,draftGo:'Reprendre',
   pickOne:'Choisissez au moins une réponse pour continuer.',
   nSelected:n=>`${n} sélectionnée${n>1?'s':''}`,capReached:m=>`C'est le maximum (${m}) : retirez un choix pour en sélectionner un autre.`,
   pathsUnlocked:n=>`${n} métier${n>1?'s':''} concerné${n>1?'s':''}`,
@@ -554,7 +535,7 @@ fr:{
     risk:{p:"Quel est votre rapport à l'incertitude et au risque ?",s:'',ti:''}
   },
   freeEy:'Facultatif',freeTitle:'Décrivez votre recherche en deux lignes (facultatif)',
-  freeSub:'Une courte description rend votre analyse plus personnelle. Vous pouvez passer cette étape.',
+  freeSub:'Avec ce texte, vous pourrez demander une analyse écrite de votre résultat. Vous pouvez passer cette étape.',
   freePh:"Par exemple : j'étudie la réponse des microbes du sol à la sécheresse, par des prélèvements sur le terrain et du séquençage.",
   aiNotice:"Ce texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse ou, en secours, à Groq puis à Cloudflare. Google peut utiliser ce texte pour améliorer ses produits. N'écrivez ni nom, ni résultat non publié, ni information confidentielle.",
   skip:'Passer',build:'Construire ma carte des carrières',
@@ -562,20 +543,17 @@ fr:{
   loadTitle:'Construction de votre carte des carrières…',
   opening:'Ouverture de votre résultat…',missing:"Ce résultat n'existe plus",missingSub:'Il a peut-être été supprimé. Vous pouvez refaire le diagnostic.',
   loadError:'Impossible de charger ce résultat',loadErrorSub:'Vérifiez votre connexion et rechargez la page, ou commencez un nouveau diagnostic.',
-  saveError:"Votre résultat n'a pas pu être calculé",saveErrorSub:'Vos réponses sont gardées tant que cette page reste ouverte. Vérifiez votre connexion, puis réessayez.',saveRetry:'Réessayer',
+  saveError:"Votre résultat n'a pas pu être calculé",saveErrorSub:'Vos réponses sont gardées dans ce navigateur. Vérifiez votre connexion, puis réessayez.',saveRetry:'Réessayer',
   langNote:l=>`Votre analyse personnelle a été rédigée par l'IA en ${l==='en'?'anglais':'français'} : elle reste dans cette langue.`,
   copy:'Copier le lien',copied:'Copié !',copySelected:'Lien sélectionné : appuyez sur Ctrl+C',
   del:'Supprimer mon résultat',deleting:'Suppression…',
   confirmDelete:'Supprimer définitivement votre résultat ? Votre lien privé ne fonctionnera plus. Cette action est irréversible.',
   deleteFail:'Impossible de supprimer votre résultat pour le moment. Veuillez réessayer.',
-  share:'Partager mon résultat',hideShare:'Masquer la carte',
-  shareK:"Ma première piste après la recherche · L'Après-Thèse",shareAlso:'Mes autres pistes :',shareBy:'Mohamad AL HAJJ, docteur en oncologie · apres-these.pages.dev',
-  shareHint:'Faites une capture de cette carte pour la partager. Le lien du site :',shareLinkedIn:'Partager le site sur LinkedIn',
   aiBtn:'Rédiger mon analyse personnelle',aiBusy:'Rédaction de votre analyse…',
   aiFallback:"L'analyse personnelle n'est pas disponible pour le moment. Réessayez plus tard.",
   aiFail:'Impossible de rédiger votre analyse pour le moment. Veuillez réessayer plus tard.',
   aiBadge:'Analyse personnelle',
-  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Point de vigilance',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',shareH:'Partager',methodLink:'Comment je calcule ce résultat',careersLink:'Métiers',seePage:'Voir la fiche',method:'Méthode et auteur',linkBoxH:'Votre résultat',
+  hOpening:"D'où vous partez",hStrengths:'Ce qui vous distingue',hFit:'Pourquoi ces métiers vous correspondent',hChallenge:'Point de vigilance',hNext:'Pour aller plus loin',actionsH:n=>n===1?'Votre prochaine action':`Vos ${n} prochaines actions`,analysisH:'Votre analyse',methodLink:'Comment je calcule ce résultat',careersLink:'Métiers',seePage:'Voir la fiche',method:'Méthode et auteur',linkBoxH:'Votre résultat',
   mapSub:'Plus le point est à droite, plus vous avez de compétences demandées. Touchez un métier pour voir lesquelles.',mapOf:(n,m)=>`${n} sur ${m}`,
   mapLearn:'Et si vous appreniez une compétence ?',mapTick:'Que savez-vous déjà faire ?',mapCount:n=>`${n} métiers`,
   pdfBtn:'Télécharger mon résultat en PDF',pdfName:'mon-apres-these.pdf',pdfFail:"Le PDF n'a pas pu être créé. Vérifiez votre connexion, puis réessayez.",pdfCareers:n=>`Vos ${n} pistes`,pdfDots:'Plus le point est à droite, plus vous avez de compétences demandées.',pdfMiss:'À acquérir',pdfAsked:'Compétences demandées',pdfAsks:n=>`${n} compétence${n>1?'s':''} demandée${n>1?'s':''}`,
@@ -589,18 +567,7 @@ fr:{
   lvTop:'Très bon choix',lvGood:'Bon choix',lvExplore:'À explorer',
   rmTitle:'Votre plan sur 90 jours, à votre rythme',
   rmBadge:'Votre plan sur 90 jours',yourField:'votre domaine',
-  emailH:'Restons en contact',emailP:"De temps en temps, des nouvelles de L'Après-Thèse : nouveaux métiers, ressources et outils pour les chercheurs.",
-  emailPh:'vous@exemple.fr',emailLbl:'Adresse e-mail',subscribe:"M'inscrire",honeypot:'Site web',
-  consent:"J'accepte de recevoir de temps en temps des nouvelles de L'Après-Thèse. Je peux me désinscrire à tout moment.",
-  privacyPolicy:'Politique de confidentialité',emailThanks:'Merci, votre inscription est enregistrée.',
-  emailInvalid:'Veuillez saisir une adresse e-mail valide.',emailTick:'Veuillez cocher la case pour accepter de recevoir des nouvelles.',
-  emailTooMany:'Trop de tentatives. Veuillez réessayer plus tard.',emailCheck:'Veuillez vérifier votre adresse e-mail.',emailFail:"Impossible de vous inscrire pour le moment. Veuillez réessayer plus tard.",
-  commH:'La communauté',commTotal:v=>`${v} chercheurs ont fait ce diagnostic.`,
-  roundNote:'Les chiffres sont arrondis à 5 près, et les groupes de moins de 5 personnes sont masqués.',statsOff:'Les statistiques ne sont pas disponibles pour le moment.',
-  restart:'Recommencer le diagnostic',
-  dashK:'Tableau de bord privé',dashH:v=>`${v} chercheurs ont fait ce diagnostic`,dashBack:'Retour',noData:'Pas encore de données',
-  dashSec:['Types de profil','Domaines de recherche',"Niveaux d'études",'Directions de carrière','Domaines de compétences'],
-  dashAnon:'Toutes les données sont anonymes. Pour ouvrir ce tableau de bord, cliquez 5 fois sur le point vert en bas de page.'
+  restart:'Recommencer le diagnostic'
 },
 en:{
   toolsKicker:'Prepare your CV',toolsH:"Translate your research into recruiters' language",
@@ -620,7 +587,7 @@ en:{
   dictCount:n=>n===1?'1 term shown.':`${n} terms shown.`,dictCountAll:n=>n===1?'No term from your profile matches: 1 term found in the whole dictionary.':`No term from your profile matches: ${n} terms found in the whole dictionary.`,dictNone:'No term matches. Try another word.',
   dictEx:'Before and after: rewritten CV lines',dictBefore:'Before',dictAfter:'After',dictPage:'Open the full dictionary',
   docTitle:"L'Après-Thèse · Free career assessment for researchers",
-  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 10 questions plus 1 optional, and a written analysis of where you fit, among 208 careers outside academia that I mapped.",
+  metaDesc:"A free career assessment for Master's students, PhD candidates, PhDs and postdocs: 10 questions plus 1 optional, your paths among 208 careers outside academia, what you still need and a 90-day plan.",
   langGroup:'Language',skipToContent:'Skip to content',
   toolBy:'A tool by',liCta:'A question? Message me on LinkedIn',title:'PhD in oncology',privacy:'Privacy',
   skipIntro:'Skip intro',introNext:'Next',introStart:'Start the assessment',
@@ -633,12 +600,11 @@ en:{
     no1:{type:'s',id:'no1',text:'Most researchers only know [[three]].'},
     no2:{type:'s',id:'no2',text:'I mapped [[more than 200]].'},
     yes:{type:'s',id:'yes',text:'Good. Time to check whether your instinct [[holds up]].'},
-    end:{type:'end',id:'end',eyebrow:'',text:'This tool is [[made for you]].',sub:'Answer 10 questions, plus 1 optional. Get a full written analysis of where you fit, and concrete next steps.'}
+    end:{type:'end',id:'end',eyebrow:'',text:'This tool is [[made for you]].',sub:'Answer 10 questions, plus 1 optional. See the careers that fit you, what you still need to enter them and a 90-day plan.'}
   },
   qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Optional question',
   back:'← Back',next:'Continue',lastQ:'Last question',
-  kbSingle:l=>`Press A to ${l} to select, Enter to continue`,
-  kbMulti:l=>`Press A to ${l} to toggle, Enter to continue`,
+  draftNote:'Your answers stay in this browser.',draftClear:'Erase everything',draftH:n=>`Assessment started, question ${n} of 10.`,draftGo:'Continue',
   pickOne:'Select at least one to continue.',
   nSelected:n=>`${n} selected`,capReached:m=>`That is the maximum (${m}): remove one to pick another.`,
   pathsUnlocked:n=>`${n} career path${n>1?'s':''}`,
@@ -657,7 +623,7 @@ en:{
     risk:{p:'Your relationship with uncertainty and risk?',s:'',ti:''}
   },
   freeEy:'Optional',freeTitle:'Describe your research in two lines (optional)',
-  freeSub:'A short description makes your analysis more personal. You can skip this step.',
+  freeSub:'With this text you can ask for a written analysis of your result. You can skip this step.',
   freePh:'For example: I study how soil microbes respond to drought, using field sampling and sequencing.',
   aiNotice:'This text is saved with your result and may be sent to Google (Gemini) to write your analysis or, as a backup, to Groq and then Cloudflare. Google may use this text to improve its products. Leave out names, unpublished results and confidential details.',
   skip:'Skip',build:'Build my career map',
@@ -665,20 +631,17 @@ en:{
   loadTitle:'Building your career map…',
   opening:'Opening your result…',missing:'This result no longer exists',missingSub:'It may have been deleted. You can take the assessment again.',
   loadError:'Could not load this result',loadErrorSub:'Please check your connection and reload the page, or start a new assessment.',
-  saveError:'Your result could not be computed',saveErrorSub:'Your answers are kept as long as this page stays open. Check your connection, then try again.',saveRetry:'Try again',
+  saveError:'Your result could not be computed',saveErrorSub:'Your answers are kept in this browser. Check your connection, then try again.',saveRetry:'Try again',
   langNote:l=>`Your personal analysis was written by AI in ${l==='fr'?'French':'English'}: it stays in that language.`,
   copy:'Copy link',copied:'Copied!',copySelected:'Selected - press Ctrl+C',
   del:'Delete my result',deleting:'Deleting…',
   confirmDelete:'Delete your result permanently? Your private link will stop working. This cannot be undone.',
   deleteFail:'Could not delete your result right now. Please try again.',
-  share:'Share my result',hideShare:'Hide the card',
-  shareK:"My first path after research · L'Après-Thèse",shareAlso:'My other paths:',shareBy:'Mohamad AL HAJJ, PhD in oncology · apres-these.pages.dev',
-  shareHint:'Take a screenshot of this card to share it. The site link:',shareLinkedIn:'Share the site on LinkedIn',
   aiBtn:'Write my personal analysis',aiBusy:'Writing your analysis…',
   aiFallback:'The personal analysis is not available right now. Please try again later.',
   aiFail:'Could not write your analysis right now. Please try again later.',
   aiBadge:'Personal analysis',
-  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'Point to watch',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',shareH:'Share',methodLink:'How I compute this result',careersLink:'Careers',seePage:'See the career page',method:'Method and author',linkBoxH:'Your result',
+  hOpening:'Where you are coming from',hStrengths:'What makes you distinctly you',hFit:'Why these career paths fit your profile',hChallenge:'Point to watch',hNext:'Going further',actionsH:n=>n===1?'Your next action':`Your ${n} next actions`,analysisH:'Your analysis',methodLink:'How I compute this result',careersLink:'Careers',seePage:'See the career page',method:'Method and author',linkBoxH:'Your result',
   mapSub:'The further right the dot, the more of the required skills you have. Tap a career to see which ones.',mapOf:(n,m)=>`${n} of ${m}`,
   mapLearn:'What if you learned a skill?',mapTick:'What can you already do?',mapCount:n=>`${n} careers`,
   pdfBtn:'Download my result as a PDF',pdfName:'my-apres-these.pdf',pdfFail:'The PDF could not be created. Check your connection, then try again.',pdfCareers:n=>`Your ${n} paths`,pdfDots:'The further right the dot, the more of the required skills you have.',pdfMiss:'To acquire',pdfAsked:'Skills asked for',pdfAsks:n=>`${n} skill${n===1?'':'s'} asked for`,
@@ -692,18 +655,7 @@ en:{
   lvTop:'Very good fit',lvGood:'Good fit',lvExplore:'Worth exploring',
   rmTitle:'Your 90-day plan, at your own pace',
   rmBadge:'Your 90-day plan',yourField:'your field',
-  emailH:'Stay in touch',emailP:"Occasional updates from L'Après-Thèse: new career paths, resources and tools for researchers.",
-  emailPh:'you@example.com',emailLbl:'Email address',subscribe:'Subscribe',honeypot:'Website',
-  consent:"I agree to receive occasional updates from L'Après-Thèse. I can unsubscribe at any time.",
-  privacyPolicy:'Privacy policy',emailThanks:'Thank you. You are on the list.',
-  emailInvalid:'Please enter a valid email address.',emailTick:'Please tick the box to agree to receive updates.',
-  emailTooMany:'Too many attempts. Please try again later.',emailCheck:'Please check your email address.',emailFail:'Could not sign you up right now. Please try again later.',
-  commH:'The community',commTotal:v=>`${v} researchers have completed this assessment.`,
-  roundNote:'Numbers are rounded to the nearest 5, and groups smaller than 5 are hidden.',statsOff:'Statistics are unavailable right now.',
-  restart:'Start over',
-  dashK:'Private data dashboard',dashH:v=>`${v} researchers have completed this assessment`,dashBack:'Back',noData:'No data yet',
-  dashSec:['Profile types','Research fields','Education levels','Career directions','Skill areas'],
-  dashAnon:'All data is anonymous. Access this dashboard by clicking the green dot in the footer 5 times.'
+  restart:'Start over'
 }};
 for(const l of['fr','en'])Object.assign(UI[l],UI_RESULT[l]); // public/app/texts.js
 
@@ -760,7 +712,6 @@ function opts(set,fallback){
   return fallback;
 }
 function optLabel(set,id,fallback){return content?.options?.[set]?.find(o=>o.id===id)?.label||fallback?.find(o=>o.id===id)?.l||id;}
-function profileLabel(id){return content?.profileTypes?.find(p=>p.id===id)?.name||id;}
 // Careers carry an English sector id: show the localised label when the content API provides one, else the id.
 function sectorLabel(id){const s=Array.isArray(content?.sectors)?content.sectors.find(x=>x&&x.id===id):null;return s&&typeof s.label==='string'?s.label:id;}
 function qText(id,k){const q=content?.quiz?.questions?.find(x=>x.id===id);const map={p:'prompt',s:'sub',ti:'title'};const v=q&&q[map[k]];return typeof v==='string'&&v?v:(UI[LANG].qs[id]?.[k]||'');}
@@ -804,9 +755,9 @@ function renderProg(){
 }
 
 // ── QUESTION SCREENS ─────────────────────────────────────
-function optButtons(items,key,sel,multi,labelId,noKeys,full){
+function optButtons(items,key,sel,multi,labelId,full){
   const isSel=id=>sel instanceof Set?sel.has(id):sel===id;
-  return`<div class="opts" role="group" aria-labelledby="${labelId}">${items.map((it,i)=>`<button type="button" class="opt" aria-pressed="${isSel(it.id)}"${full&&!isSel(it.id)?' aria-disabled="true"':''} data-${key}="${esc(it.id)}" data-focus="${key}-${esc(it.id)}">${noKeys?'':`<span class="opt-key" aria-hidden="true">${KEYS[i]||''}</span>`}<span class="opt-body"><span class="opt-title">${esc(tx(it.l))}</span>${it.d?`<span class="opt-desc">${esc(tx(it.d))}</span>`:''}</span><span class="opt-mark${multi?' sq':''}" aria-hidden="true"></span></button>`).join('')}</div>`;}
+  return`<div class="opts" role="group" aria-labelledby="${labelId}">${items.map(it=>`<button type="button" class="opt" aria-pressed="${isSel(it.id)}"${full&&!isSel(it.id)?' aria-disabled="true"':''} data-${key}="${esc(it.id)}" data-focus="${key}-${esc(it.id)}"><span class="opt-body"><span class="opt-title">${esc(tx(it.l))}</span>${it.d?`<span class="opt-desc">${esc(tx(it.d))}</span>`:''}</span><span class="opt-mark${multi?' sq':''}" aria-hidden="true"></span></button>`).join('')}</div>`;}
 
 function footHTML(ok,label,back=true){
   return`<div class="foot">${back?`<button type="button" class="link-btn" id="bck">${tt('back')}</button>`:''}<div class="foot-r"><button type="button" class="btn" id="nxt"${ok?'':' disabled'}>${esc(label||t('next'))}</button></div></div>`;}
@@ -823,18 +774,18 @@ const LOCS=[{id:'france',code:'FR',flag:'🇫🇷'},{id:'germany',code:'DE',flag
 function locationHTML(){
   const other=state.location==='other';
   return`<section class="qs">${qHead('location')}
-  <div class="opts" role="group" aria-labelledby="qh">${LOCS.map((loc,i)=>`<button type="button" class="opt" aria-pressed="${state.location===loc.id}" data-loc="${loc.id}" data-focus="loc-${loc.id}"><span class="opt-flag" aria-hidden="true">${loc.flag}</span><span class="opt-body"><span class="opt-title">${esc(loc.code?regionName(loc.code):t('otherCountry'))}</span></span><span class="opt-key" aria-hidden="true">${KEYS[i]}</span></button>`).join('')}</div>
+  <div class="opts" role="group" aria-labelledby="qh">${LOCS.map(loc=>`<button type="button" class="opt" aria-pressed="${state.location===loc.id}" data-loc="${loc.id}" data-focus="loc-${loc.id}"><span class="opt-flag" aria-hidden="true">${loc.flag}</span><span class="opt-body"><span class="opt-title">${esc(loc.code?regionName(loc.code):t('otherCountry'))}</span></span></button>`).join('')}</div>
   ${other?`<label class="field-lbl" for="loc-other-select">${tt('countryLabel')}</label>
   <select id="loc-other-select" data-focus="loc-select"><option value="">${content?tt('chooseCountry'):tt('loadingCountries')}</option>${countryOptions().map(o=>`<option value="${esc(o.code)}"${state.country===o.code?' selected':''}>${esc(o.name)}</option>`).join('')}</select>`:''}
-  <p class="kb-hint">${tt('kbSingle','E')}</p></section>
+  </section>
   ${footHTML(locationReady(),null,false)}`;}
 
 function singleHTML(id,set,fallback,key,sel){
   const items=opts(set,fallback);
-  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,false,'qh')}<p class="kb-hint">${tt('kbSingle',KEYS[items.length-1])}</p></section>${footHTML(!!sel)}`;}
+  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,false,'qh')}</section>${footHTML(!!sel)}`;}
 function multiHTML(id,items,key,sel,nextLabel){
   const max=maxOf(id);
-  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,true,'qh',false,sel.size>=max)}${selCount(sel.size,max)}<p class="kb-hint">${tt('kbMulti',KEYS[items.length-1])}</p></section>${footHTML(sel.size>0,nextLabel)}`;}
+  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,true,'qh',sel.size>=max)}${selCount(sel.size,max)}</section>${footHTML(sel.size>0,nextLabel)}`;}
 
 // The « know » options come in families: the part of the id before the dash.
 function knowHTML(){
@@ -847,15 +798,15 @@ function knowHTML(){
 function skillsHTML(){
   const n=state.cats.size,max=maxOf('cats');
   return`<section class="qs">${qHead('cats')}
-  <div class="skgrid" role="group" aria-labelledby="qh">${CATS.map((c,i)=>{const ci=catInfo(c.id);const sel=state.cats.has(c.id);const cnt=catCount(c.id,c.n);
-    return`<button type="button" class="skc" aria-pressed="${sel}"${n>=max&&!sel?' aria-disabled="true"':''} data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-key" aria-hidden="true">${KEYS[i]}</span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
-  ${selCount(n,max)}<p class="kb-hint">${tt('kbMulti','I')}</p></section>${footHTML(n>0)}`;}
+  <div class="skgrid" role="group" aria-labelledby="qh">${CATS.map(c=>{const ci=catInfo(c.id);const sel=state.cats.has(c.id);const cnt=catCount(c.id,c.n);
+    return`<button type="button" class="skc" aria-pressed="${sel}"${n>=max&&!sel?' aria-disabled="true"':''} data-cat="${c.id}" data-focus="cat-${c.id}"><span class="skc-icon" style="background:${ci.colors.light}" aria-hidden="true"><svg viewBox="0 0 24 24" style="stroke:${ci.colors.text}">${c.p}</svg></span><span class="skc-body"><span class="skc-t">${esc(tx(ci.label))}</span><span class="skc-s">${esc(tx(ci.sub))}</span><span class="skc-n">${tt('pathsUnlocked',cnt)}</span></span><span class="opt-mark sq" aria-hidden="true"></span></button>`;}).join('')}</div>
+  ${selCount(n,max)}</section>${footHTML(n>0)}`;}
 
 function workRiskHTML(){
   const ok=state.workstyle&&state.risk;
   return`<section class="qs"><h1 class="q" id="qh" tabindex="-1">${esc(tx(qText('workstyle','ti')))}</h1><p class="sub">${esc(tx(qText('workstyle','s')))}</p>
-  <h2 class="group-h" id="ws-h">${esc(tx(qText('workstyle','p')))}</h2>${optButtons(opts('workstyle',WORKSTYLE),'ws',state.workstyle,false,'ws-h',true)}
-  <h2 class="group-h" id="rk-h">${esc(tx(qText('risk','p')))}</h2>${optButtons(opts('risk',RISK),'rk',state.risk,false,'rk-h',true)}
+  <h2 class="group-h" id="ws-h">${esc(tx(qText('workstyle','p')))}</h2>${optButtons(opts('workstyle',WORKSTYLE),'ws',state.workstyle,false,'ws-h')}
+  <h2 class="group-h" id="rk-h">${esc(tx(qText('risk','p')))}</h2>${optButtons(opts('risk',RISK),'rk',state.risk,false,'rk-h')}
   </section>${footHTML(ok)}`;}
 
 function freeTextHTML(){return`<section class="qs">
@@ -909,7 +860,9 @@ function introShow(){
   const st=intro.path[intro.i];
   document.getElementById('progbar').innerHTML='';
   const text=tx(st.text),plain=text.replace(/\[\[|\]\]/g,'');
+  const d=draft();
   document.getElementById('app').innerHTML=`<section class="intro" aria-labelledby="intro-h">
+    ${d?`<p class="intro-back">${tt('draftH',Math.min(d.step+1,FREE_STEP))} <button type="button" class="link-btn" id="draft-go">${tt('draftGo')}</button> <button type="button" class="link-btn" id="draft-clear">${tt('draftClear')}</button></p>`:''}
     ${Store.read().key?`<p class="intro-back">${tt('resume')} <button type="button" class="link-btn" id="resume-btn">${tt('resumeBtn')}</button></p>`:''}
     <div class="intro-card" id="intro-card">
       <p class="intro-ey">${esc(tx(st.eyebrow||''))}</p>
@@ -921,7 +874,9 @@ function introShow(){
     <div class="intro-foot">${st.type==='end'?'<span></span>':`<button type="button" class="link-btn" id="intro-skip">${tt('skipIntro')} →</button>`}
       <div class="dots" aria-hidden="true">${intro.path.map((_,k)=>`<i class="${k===intro.i?'on':''}"></i>`).join('')}</div></div>
   </section>`;
-  const rb=document.getElementById('resume-btn');if(rb)rb.onclick=()=>{introStop();openOwner(Store.read().key);};
+  const rb=document.getElementById('resume-btn');if(rb)rb.onclick=()=>{introStop();history.pushState({step:RESULT_STEP},'');openOwner(Store.read().key);};
+  const dg=document.getElementById('draft-go');if(dg)dg.onclick=()=>{const d=draft();state.step=d.step;pushStep();resumeDraft();};
+  const dc=document.getElementById('draft-clear');if(dc)dc.onclick=clearDraft;
   document.querySelectorAll('[data-chip]').forEach(b=>b.addEventListener('click',()=>{
     const k=Number(b.dataset.chip);intro.started=true;
     if(st.id==='q1'){const m=[null,'ps','pg','pd',null][k];if(m)setEdu(m);}
@@ -950,57 +905,26 @@ function introNext(){
   later(()=>{intro.i++;introShow();},300);
 }
 function introSkip(){intro.started=true;intro.i=intro.path.length-1;introShow();}
-function startQuiz(){introStop();state.t0=Date.now();ev('start');clearResultParam();state.view=null;state.dir=1;state.step=0;render();refreshLabels();}
+function startQuiz(){introStop();state.t0=Date.now();ev('start');clearResultParam();state.view=null;state.dir=1;state.step=0;pushStep();render();refreshLabels();}
+
+// ── DRAFT AND BACK BUTTON ── each question is a page of the browser history; the answers wait in this browser until the
+// result is saved (never the free text, never sent before the end).
+const DRAFT_DAYS=30;
+const pushStep=()=>history.pushState({step:state.step,back:true},'');
+function saveDraft(){if(state.step>=0&&state.step<=FREE_STEP&&state.location)Store.write({draft:{step:state.step,at:Date.now(),a:answers()}});}
+function draft(){const d=Store.read().draft;return d&&d.a&&Number.isInteger(d.step)&&d.step>=0&&d.step<=FREE_STEP&&Date.now()-d.at<DRAFT_DAYS*864e5?d:null;}
+function resumeDraft(step){const d=draft();introStop();restoreAnswers(d.a);if(!locationReady()){state.location=null;step=0;}state.t0=0;state.step=step??d.step;render();refreshLabels();}
+function clearDraft(){Store.write({draft:null});restart();}
+function goBack(){if(history.state?.back)history.back();else{go(-1);history.replaceState({step:state.step},'');}}
+addEventListener('popstate',e=>{
+  if(location.hash||state.loading)return;
+  let s=Number.isInteger(e.state?.step)?e.state.step:-1;
+  if(s===RESULT_STEP&&!state.result||s>0&&s<RESULT_STEP&&!locationReady())s=-1;
+  state.view=null;state.saveError=false;state.dir=s<state.step?-1:1;state.step=s;render();
+  if(s<0)introSkip();
+});
 // The questions need the content API: show them again once it has answered.
 function refreshLabels(){const had=content;loadContent().then(c=>{if(c&&c!==had&&!state.view&&!state.loading&&state.step>=0&&state.step<FREE_STEP)render();});}
-
-// ── STATS (GET /api/stats: counts rounded to multiples of 5, groups under 5 omitted, total may be "<5") ──
-let wmpFdotClicks=0;
-const STAT_DIMS=['profile','field','edu','goals','cats'];
-
-async function loadAllStats(dims=STAT_DIMS){
-  const r=await api('GET',`/api/stats?dims=${dims.join(',')}&lang=${LANG}`);
-  return r.status===200&&r.data&&typeof r.data==='object'?r.data:null;
-}
-
-function sortedEntries(obj){return Object.entries(obj||{}).filter(([,v])=>typeof v==='number').sort((a,b)=>b[1]-a[1]);}
-function bar(n,max){return`<div style="height:6px;border-radius:3px;background:var(--grid);margin-top:4px"><div style="height:100%;width:${max?Math.round((n/max)*100):0}%;background:var(--route);border-radius:3px"></div></div>`;}
-const approx=v=>v==='<5'?'&lt;5':typeof v==='number'?`≈${v}`:'0';
-
-async function showDashboard(){
-  const[s]=await Promise.all([loadAllStats(),loadContent()]);
-  const names=t('dashSec');
-  const section=(title,dim,labelFn)=>{
-    const entries=sortedEntries(s?.[dim]?.buckets);
-    return`<div class="dash-card"><h2>${esc(title)}</h2>
-      ${entries.length?entries.map(([k,v])=>`<div class="dash-row"><div><span>${esc(tx(labelFn(k)))}</span><span>${approx(v)}</span></div>${bar(v,entries[0]?.[1])}</div>`).join(''):`<p style="font-size:13px;color:var(--ink2)">${tt('noData')}</p>`}
-    </div>`;};
-  const heading=s?t('dashH',approx(s.profile?.total)):tt('statsOff');
-  document.getElementById('progbar').innerHTML='';
-  introStop();
-  document.getElementById('app').innerHTML=`<section class="res">
-    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:10px">
-      <div><p class="kicker">${tt('dashK')}</p><h1 class="sec-h" id="qh" tabindex="-1">${heading}</h1></div>
-      <button type="button" class="btn btn-ghost btn-sm" id="dash-back">${tt('dashBack')}</button>
-    </div>
-    <div class="dash-grid">
-      ${section(names[0],'profile',profileLabel)}
-      ${section(names[1],'field',k=>optLabel('field',k,FIELDS))}
-      ${section(names[2],'edu',k=>optLabel('edu',k,EDU))}
-      ${section(names[3],'goals',k=>optLabel('goals',k,GOALS))}
-      ${section(names[4],'cats',k=>catInfo(k).label)}
-    </div>
-    <p style="font-size:13px;color:var(--ink2);text-align:center">${tt('roundNote')}</p>
-    <p style="font-size:12.5px;color:var(--ink2);text-align:center;margin-top:6px">${tt('dashAnon')}</p>
-  </section>`;
-  document.getElementById('dash-back').addEventListener('click',()=>{lastKey=null;render();});
-  const h=document.getElementById('qh');if(h)h.focus();
-}
-
-function fdotClick(){
-  wmpFdotClicks++;
-  if(wmpFdotClicks>=5){wmpFdotClicks=0;showDashboard();}
-}
 
 // ── LOADING ──────────────────────────────────────────────
 // Logo prism, animated in place (transparent; plays forward then smoothly back; static under reduced motion).
@@ -1038,7 +962,7 @@ async function startLoading(){
   if(loadingRun)return;loadingRun=true;const since=Date.now();
   const[saved]=await Promise.all([submitResult(),loadContent()]);
   if(saved){
-    state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;takeResult(saved);rememberResult();
+    state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;state.lead=null;state.target=null;state.tab='paths';state.plan={week:0,done:null};takeResult(saved);rememberResult();Store.write({draft:null});
     const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_short':min<=10?'done_medium':'done_long');
     await readLoading(since);
   }else{state.result=null;state.saveError=true;}
@@ -1117,34 +1041,6 @@ function refreshAnalysis(){
   const top=document.getElementById('an-top');
   if(top)top.outerHTML=analysisTopHTML(an).replace(/—/g,' - ');
   const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);
-}
-
-function emailHTML(){
-  if(state.emailDone)return`<p class="email-ok useful" id="email-box" role="status">${tt('emailThanks')}</p>`;
-  return`<details class="fold" id="email-box"><summary>${tt('emailH')}</summary>
-  <p>${tt('emailP')}</p>
-  <form id="email-form" novalidate>
-    <div class="email-row"><input type="email" id="email-input" placeholder="${tt('emailPh')}" autocomplete="email" maxlength="254" required aria-label="${tt('emailLbl')}"><button class="btn" type="submit" id="email-btn">${tt('subscribe')}</button></div>
-    <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden"><label>${tt('honeypot')} <input type="text" id="email-website" name="website" tabindex="-1" autocomplete="off"></label></div>
-    <label class="consent"><input type="checkbox" id="email-consent" required><span>${tt('consent')}</span></label>
-    <p class="notice-small"><a href="/privacy">${tt('privacyPolicy')}</a></p>
-    <p class="email-msg" id="email-msg" role="status"></p>
-  </form></details>`;}
-
-async function submitEmail(e){
-  e.preventDefault();
-  const msg=k=>{const m=document.getElementById('email-msg');if(m)m.textContent=k?t(k):'';};
-  const email=document.getElementById('email-input').value.trim();
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg('emailInvalid');return;}
-  if(!document.getElementById('email-consent').checked){msg('emailTick');return;}
-  const btn=document.getElementById('email-btn');btn.disabled=true;msg('');
-  // the consent text sent is exactly the one shown, in the current language
-  const body={email,consent:true,consent_text:t('consent'),lang:LANG,website:document.getElementById('email-website').value};
-  if(state.publicToken)body.public_token=state.publicToken;
-  const r=await api('POST','/api/emails',body);
-  btn.disabled=false;
-  if(r.status===200){state.emailDone=true;document.getElementById('email-box').outerHTML=emailHTML();return;}
-  msg(r.status===429?'emailTooMany':r.status===400?'emailCheck':'emailFail');
 }
 
 // The analysis and the plan of a saved result, written again by the server in the other language.
@@ -1379,27 +1275,7 @@ function bindTools(){
   dictFilter();
 }
 
-const SITE='https://apres-these.pages.dev/';
-
-function shareHTML(careers){
-  return`<details class="fold"${state.shareOpen?' open':''}><summary>${tt('shareH')}</summary>
-    <div class="share-row">
-      <button type="button" class="btn btn-ghost btn-sm" id="share-btn" aria-expanded="${state.shareOpen}" aria-controls="share-box">${tt(state.shareOpen?'hideShare':'share')}</button>
-      <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE)}" target="_blank" rel="noopener">${tt('shareLinkedIn')}</a>
-    </div>
-    <div id="share-box"${state.shareOpen?'':' hidden'}>
-      <div class="share-card">
-        <p class="sc-k">${tt('shareK')}</p>
-        <p class="sc-n">${esc(tx(careers[0]?.title))}</p>
-        <p class="sc-d">${tt('shareAlso')} ${careers.slice(1,5).map(j=>esc(tx(j.title))).join(', ')}</p>
-        <p class="sc-f">${tt('shareBy')}</p>
-      </div>
-      <p>${tt('shareHint')}</p>
-      <div class="share-row"><code>${esc(SITE)}</code></div>
-    </div>
-  </details>`;}
-
-// Four tabs: the paths, the plan, the skills, the application tools. Below them, on every tab: keep, share, delete.
+// Four tabs: the paths, the plan, the skills, the application tools. Below them, on every tab: keep, delete.
 // Snapshots saved before the paths were explained (no `fit`) keep the simple list of careers.
 function resultsHTML(raw){
   const snap=localSnap(raw);
@@ -1426,33 +1302,9 @@ function resultsHTML(raw){
   <div class="res-ft">
   ${state.useful||!state.deleteToken?'':`<p class="useful" id="useful">${tt('useQ')} <button type="button" class="btn btn-ghost btn-sm" data-useful="yes">${tt('yes')}</button> <button type="button" class="btn btn-ghost btn-sm" data-useful="no">${tt('no')}</button></p>`}
   ${linkBoxHTML()}
-  ${shareHTML(all)}
-  ${emailHTML()}
-  <section class="community" id="community" aria-labelledby="comm-h"${communityHTML()?'':' hidden'}>${communityHTML()}</section>
   <div class="restart-row"><button type="button" class="link-btn" id="restart-btn">${tt('restart')}</button></div>
   </div>
 </div>`;}
-
-// Community numbers are shown only once they mean something: every number displayed is at least COMMUNITY_MIN
-// (a small count such as "<5 researchers" reads as "nobody uses this"). Below that, the block stays hidden.
-const COMMUNITY_MIN=200;
-function communityHTML(){
-  const s=state.stats;
-  if(!s||s==='loading'||!s.profile)return'';
-  const total=s.profile.total;
-  if(typeof total!=='number'||total<COMMUNITY_MIN)return'';
-  return`<h2 id="comm-h">${tt('commH')}</h2>
-    <p class="big">${t('commTotal',approx(total))}</p>
-    <p class="note">${tt('roundNote')}</p>`;
-}
-async function loadCommunity(){
-  if(state.stats!==undefined)return;
-  state.stats='loading';
-  const s=await loadAllStats(['profile']);
-  state.stats=s||null;
-  const el=document.getElementById('community');
-  if(el){const h=communityHTML();el.innerHTML=h;el.hidden=!h;}
-}
 
 // The plan comes with the result: for the first path or the one the reader chose.
 function roadmapHTML(){
@@ -1584,7 +1436,7 @@ function pdfData(){
   const counted=known||state.map.learn.size>0,names=l=>l.map(knowShort).join(', ');
   const row=j=>{
     const i=all.indexOf(j),f=j.fit,{have,miss}=f?wayOf(j):{have:j.skills?.have||[],miss:lacks(j)},p=pts[i]||{have:0,n:0},task=f?.task&&(f.task[LANG]||f.task.fr);
-    return{n:i+1,title:tx(j.title),level:f?tx(t('status')[f.status]):t(LEVELS[levelOf(j,i)]),line:f?`${tx(t('status')[f.status])}, ${low(tx(t('interest')[f.interest]))}`:t(LEVELS[levelOf(j,i)]),task:tx(task||j.description),
+    return{n:i+1,title:tx(j.title),level:f?tx(t('status')[statusOf(f)]):t(LEVELS[levelOf(j,i)]),line:f?`${tx(t('status')[statusOf(f)])}, ${low(tx(t('interest')[f.interest]))}`:t(LEVELS[levelOf(j,i)]),task:tx(task||j.description),
       why:f?f.why.slice(0,WHY_MAX).map(whyText):[],limits:f?[limitText(f),tx(t('effort')[f.effort])]:[],
       have:counted?p.have:null,total:p.n,count:p.n?(counted?t('skHead',p.have,p.n):t('pdfAsks',p.n)):'',
       haveText:have.length?`${t('skHave')}${colon()} ${names(have)}`:'',missText:miss.length?`${t(j.skills?'pdfMiss':'pdfAsked')}${colon()} ${names(miss)}`:'',missShort:miss.length?`${t(j.skills?'pdfMiss':'pdfAsked')}${colon()} ${names(miss.slice(0,2))}${miss.length>2?'…':''}`:''};
@@ -1681,10 +1533,13 @@ function render(){
   else if(state.step===FREE_STEP)html=freeTextHTML();
   else if(state.saveError)html=saveErrorHTML();
   else html=resultsHTML(resultSnap());
+  if(!state.view&&!state.loading&&state.step<=FREE_STEP&&state.location){
+    saveDraft();html+=`<p class="draft">${tt('draftNote')} <button type="button" class="link-btn" id="draft-clear">${tt('draftClear')}</button></p>`;
+  }
   a.innerHTML=html.replace(/—/g,' - ');
   bind();
   if(state.loading)startLoading();
-  if(state.step===RESULT_STEP&&!state.view&&!state.loading&&!state.saveError){loadCommunity();moveMap();refreshTrail();}
+  if(state.step===RESULT_STEP&&!state.view&&!state.loading&&!state.saveError){moveMap();refreshTrail();}
   if(changed){
     window.scrollTo(0,0);
     const h=document.getElementById('qh');if(h)h.focus({preventScroll:true});
@@ -1696,8 +1551,8 @@ function render(){
 // The result is computed by the server only. When it cannot answer, the answers stay in memory for another try.
 function saveErrorHTML(){return`<section class="qs"><h1 class="q" id="qh" tabindex="-1">${tt('saveError')}</h1><p class="sub">${tt('saveErrorSub')}</p>
   <div class="foot"><div class="foot-r"><button type="button" class="btn" id="save-retry">${tt('saveRetry')}</button></div></div></section>`;}
-function submitQuiz(){state.saveError=false;state.loading=true;state.step=RESULT_STEP;render();}
-function go(d){state.dir=d;state.step+=d;render();}
+function submitQuiz(){const again=state.step===RESULT_STEP;state.saveError=false;state.loading=true;state.step=RESULT_STEP;if(!again)pushStep();render();}
+function go(d){state.dir=d;state.step+=d;if(d>0)pushStep();render();}
 
 function bind(){
   const s=document.getElementById('start-btn');if(s)s.addEventListener('click',startQuiz);
@@ -1720,54 +1575,26 @@ function bind(){
   const sk=document.getElementById('skip-btn');if(sk)sk.addEventListener('click',()=>{state.freeText='';submitQuiz();});
   const sr=document.getElementById('save-retry');if(sr)sr.addEventListener('click',submitQuiz);
   const n=document.getElementById('nxt');if(n)n.addEventListener('click',()=>{if(state.step===FREE_STEP)submitQuiz();else go(1);});
-  const b=document.getElementById('bck');if(b)b.addEventListener('click',()=>go(-1));
-  const sh=document.getElementById('share-btn');if(sh)sh.addEventListener('click',()=>{state.shareOpen=!state.shareOpen;const box=document.getElementById('share-box');if(box)box.hidden=!state.shareOpen;sh.setAttribute('aria-expanded',String(state.shareOpen));sh.textContent=t(state.shareOpen?'hideShare':'share');});
+  const b=document.getElementById('bck');if(b)b.addEventListener('click',goBack);
+  const dc=document.getElementById('draft-clear');if(dc)dc.addEventListener('click',clearDraft);
   const cp=document.getElementById('copy-btn');if(cp)cp.addEventListener('click',copyLink);
   const del=document.getElementById('delete-btn');if(del)del.addEventListener('click',deleteMyResult);
   const ai=document.getElementById('ai-btn');if(ai)ai.addEventListener('click',writeAnalysis);
-  const ef=document.getElementById('email-form');if(ef)ef.addEventListener('submit',submitEmail);
   const rs=document.getElementById('restart-btn');if(rs)rs.addEventListener('click',restart);
 }
 
-// Letter keys pick options, Enter continues. Never while typing, never with a modifier, and Enter on a
-// focused button keeps its own meaning.
-function stepItems(step){
-  if(step===0)return LOCS;
-  if(step===1)return opts('edu',EDU);
-  if(step===2)return opts('timeline',TIMELINE);
-  if(step===3)return opts('field',FIELDS);
-  if(step===5)return opts('exp',EXP);
-  if(step===6)return goalItems();
-  if(step===7)return CATS;
-  if(step===8)return opts('values',VALUES);
-  return null;
-}
+// Enter continues, Escape skips the introduction. No single-letter shortcut: they get in the way of voice control (WCAG 2.1.4).
 document.addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(!state.view&&state.step<0){if(e.key==='Escape'&&intro.i<intro.path.length-1)introSkip();return;}
   if(state.view||state.loading||state.step>=FREE_STEP)return;
   if(e.target&&e.target.closest&&e.target.closest('input,select,textarea'))return;
-  const items=stepItems(state.step);
-  const idx=e.key.length===1?KEYS.toLowerCase().indexOf(e.key.toLowerCase()):-1;
-  if(items&&idx>=0&&idx<items.length){
-    const id=items[idx].id;
-    if(state.step===0)state.location=id;
-    else if(state.step===1)setEdu(id);
-    else if(state.step===2)state.timeline=id;
-    else if(state.step===3)state.field=id;
-    else if(state.step===5)state.exp=id;
-    else if(state.step===6)toggleCapped(state.goals,id,'goals');
-    else if(state.step===7)toggleCapped(state.cats,id,'cats');
-    else toggleCapped(state.values,id,'values');
-    render();return;
-  }
   if(e.key!=='Enter'||(e.target&&e.target.closest&&e.target.closest('button,a')))return;
   const ok=[locationReady(),state.edu,state.timeline,state.field,true,state.exp,state.goals.size>0,state.cats.size>0,state.values.size>0,state.workstyle&&state.risk][state.step];
   if(ok)go(1);
 });
 
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-document.getElementById('fdot').addEventListener('click',fdotClick);
 renderChrome();
 // #r=… opens a result to read, #k=… is the personal link of its owner. The owner key leaves the address bar at once, so
 // that copying the address never gives it away; ?r=… is the former form of the read-only link.
@@ -1780,7 +1607,8 @@ function openFromAddress(){
   openResult(tok);return true;
 }
 addEventListener('hashchange',()=>{if(/^#[rk]=/.test(location.hash)){state=freshState();lastKey=null;openFromAddress();}});
-if(!openFromAddress())render();
+// a page reloaded in the middle of the questions opens where it was
+if(!openFromAddress()){const at=history.state?.step;if(draft()&&Number.isInteger(at)&&at>=0&&at<=FREE_STEP)resumeDraft(at);else render();}
 // Labels and countries in the current language; re-render a question screen once they arrive.
 refreshLabels();
 </script>
