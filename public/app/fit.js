@@ -258,11 +258,53 @@ async function deleteMyResult(){
   const r=await api('POST','/api/owner',{key:state.deleteToken,action:'delete'});
   if(r.status===200||r.status===404){ // 404: already deleted
     clearPlans();
-    if(Store.read().key===state.deleteToken)Store.write({key:null,first:null,date:null,target:null,plan:null});
+    if(Store.read().key===state.deleteToken)Store.write({key:null,first:null,date:null,target:null,plan:null,measure:null});
     clearResultParam();state=freshState();state.view='deleted';render();return;
   }
   if(btn){btn.disabled=false;btn.textContent=t('del');}
   document.getElementById('link-msg').textContent=t('deleteFail');
+}
+
+// ── DOES IT HELP? ── one question before the result, the same one after, then /bilan at 90 days. Only counters leave the
+// browser (docs/metrics.md); nothing is asked when the browser refuses to be counted.
+const LEVEL_NAMES={before:['before_one','before_two','before_three','before_four','before_five'],after:['after_one','after_two','after_three','after_four','after_five']};
+function scaleHTML(when,cur){
+  return`<div class="scale" role="group" aria-labelledby="sc-${when}"><p class="scale-q" id="sc-${when}">${tt('clarQ')}</p>
+    <div class="scale-r"><span>${tt('clarLow')}</span>${[1,2,3,4,5].map(n=>`<button type="button" class="scale-b" data-${when}="${n}" aria-label="${tt('clarN',n)}"${when==='before'?` aria-pressed="${cur===n}"`:''}>${n}</button>`).join('')}<span>${tt('clarHigh')}</span></div></div>`;
+}
+function afterHTML(){
+  const s=Store.read(),m=s.measure||{};
+  if(!state.deleteToken||s.key!==state.deleteToken||!canCount())return'';
+  return`<section class="after" id="after"><h2>${tt('afterH')}</h2>
+    ${m.b&&!m.a?scaleHTML('after'):''}
+    ${m.n?'':`<p class="after-n">${tt('newQ')} <button type="button" class="btn btn-ghost btn-sm" data-new="yes">${tt('yes')}</button> <button type="button" class="btn btn-ghost btn-sm" data-new="no">${tt('no')}</button></p>`}
+    <p class="after-m" id="after-msg" role="status" tabindex="-1">${m.a||m.n?tt('useThanks'):''}</p>
+    <p class="after-r">${tt('remindWhy')} <button type="button" class="link-btn" id="remind-btn">${tt('remindBtn')}</button></p></section>`;
+}
+function measured(patch){
+  Store.write({measure:{...Store.read().measure,...patch}});
+  const box=document.getElementById('after');if(box)box.outerHTML=afterHTML();
+  document.getElementById('after-msg')?.focus({preventScroll:true});
+}
+function answerAfter(n){
+  const b=Store.read().measure?.b;if(!b||Store.read().measure.a)return;
+  ev([LEVEL_NAMES.before[b-1],LEVEL_NAMES.after[n-1],n>b?'clear_up':n<b?'clear_down':'clear_same']);measured({a:n});
+}
+function answerNew(v){if(Store.read().measure?.n)return;ev(v==='yes'?'new_yes':'new_no');measured({n:v});}
+/** Calendar event of one day, 90 days ahead, with an alert at 9 am. It names nobody and holds no link to the result. */
+function reminderICS(now){
+  const p=n=>String(n).padStart(2,'0'),day=k=>{const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+k);return`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}`;};
+  const txt=s=>t(s).replace(/[\\;,]/g,'\\$&'),url=`${location.origin}/bilan`,stamp=now.toISOString().replace(/[-:]|\.\d+/g,'');
+  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Apres-These//Bilan//FR','BEGIN:VEVENT',`UID:${stamp}-${Math.random().toString(36).slice(2,10)}@apres-these`,`DTSTAMP:${stamp}`,
+    `DTSTART;VALUE=DATE:${day(90)}`,`DTEND;VALUE=DATE:${day(91)}`,`SUMMARY:${txt('remindT')}`,`DESCRIPTION:${txt('remindD')} ${url}`,`URL:${url}`,'TRANSP:TRANSPARENT',
+    'BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${txt('remindT')}`,'TRIGGER:PT9H','END:VALARM','END:VEVENT','END:VCALENDAR'];
+  // lines of 75 bytes at most (RFC 5545), counted large: an accented letter is two bytes
+  return lines.map(l=>{const out=[];while(l.length>36){out.push(l.slice(0,36));l=l.slice(36);}out.push(l);return out.join('\r\n ');}).join('\r\n')+'\r\n';
+}
+function downloadReminder(){
+  const a=document.createElement('a'),u=URL.createObjectURL(new Blob([reminderICS(new Date())],{type:'text/calendar;charset=utf-8'}));
+  a.href=u;a.download='apres-these-90-jours.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),10000);
+  ev('reminder');const m=document.getElementById('after-msg');if(m)m.textContent=t('remindOk');
 }
 
 // ── PLAN FOR ONE CAREER ──────────────────────────────────
@@ -287,7 +329,10 @@ document.addEventListener('click',e=>{
   else if(b.dataset.aim)aimAt(b.dataset.aim);
   else if(b.dataset.refine!==undefined){const d=document.getElementById('refine');if(d){d.open=true;d.scrollIntoView({block:'start'});d.querySelector('input')?.focus({preventScroll:true});}}
   else if(b.dataset.lead){state.lead=b.dataset.lead;state.fbMsg='';render();document.getElementById('lead-t')?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'});}
-  else if(b.dataset.useful){ev(b.dataset.useful==='yes'?'useful_yes':'useful_no');state.useful=true;document.getElementById('useful').textContent=t('useThanks');}
+  else if(b.dataset.before){state.clarity=+b.dataset.before;document.querySelectorAll('[data-before]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}
+  else if(b.dataset.after)answerAfter(+b.dataset.after);
+  else if(b.dataset.new)answerNew(b.dataset.new);
+  else if(b.id==='remind-btn')downloadReminder();
   else if(b.id==='own-copy')navigator.clipboard.writeText(ownerLink()).then(()=>{b.textContent=t('copied');setTimeout(()=>{b.textContent=t('ownCopy');},2000);},()=>{const m=document.getElementById('link-msg');m.textContent=ownerLink();getSelection().selectAllChildren(m);});
   else if(b.id==='relink-btn')relink();
   else if(b.id==='forget-btn')forgetResult();

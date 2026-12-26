@@ -4,7 +4,7 @@
   'use strict';
   var T = {
     fr: {
-      none: "Aucun résultat gardé sur ce navigateur.", start: 'Faire le diagnostic', from: 'Résultat du ', open: 'Ouvrir mon résultat', plan: ' actions cochées sur ',
+      none: "Aucun résultat gardé sur ce navigateur.", start: 'Faire le diagnostic', from: 'Résultat du ', bilan: 'Où en êtes-vous ? Trois questions anonymes', open: 'Ouvrir mon résultat', plan: ' actions cochées sur ',
       noCareer: "Rien pour l'instant. Sur votre résultat, choisissez « Me correspond » ou « À creuser » sous un métier.", remove: 'Retirer', compare: 'Comparer côte à côte', sheet: 'Voir la fiche',
       fits: 'me correspond', explore: 'à creuser', update: 'Recalculer mon résultat', busy: 'Calcul…', noKey: "Pour recalculer, il faut un résultat gardé sur ce navigateur.",
       same: 'Résultat recalculé. Vos trois premières pistes ne changent pas.', moved: 'Résultat recalculé. Vos trois premières pistes : ', fail: 'Le calcul a échoué. Rien n\'a changé : réessayez.', old: 'Ce résultat vient d\'un ancien questionnaire. Refaites le diagnostic pour le mettre à jour.', full: 'Votre résultat compte déjà 15 compétences, le maximum.',
@@ -12,7 +12,7 @@
       clear: 'Effacer tout ce que garde ce navigateur ? Votre résultat reste sur le serveur : copiez d\'abord votre lien personnel si vous voulez le retrouver ou le supprimer.', cleared: 'Tout est effacé sur ce navigateur.'
     },
     en: {
-      none: 'No result kept on this browser.', start: 'Take the assessment', from: 'Result of ', open: 'Open my result', plan: ' actions ticked out of ',
+      none: 'No result kept on this browser.', start: 'Take the assessment', from: 'Result of ', bilan: 'Where are you now? Three anonymous questions', open: 'Open my result', plan: ' actions ticked out of ',
       noCareer: 'Nothing yet. On your result, choose "Fits me" or "Explore further" under a career.', remove: 'Remove', compare: 'Compare side by side', sheet: 'See the career page',
       fits: 'fits me', explore: 'to explore', update: 'Recalculate my result', busy: 'Calculating…', noKey: 'Recalculating needs a result kept on this browser.',
       same: 'Result recalculated. Your first three paths do not change.', moved: 'Result recalculated. Your first three paths: ', fail: 'The calculation failed. Nothing changed: try again.', old: 'This result comes from an older questionnaire. Take the assessment again to update it.', full: 'Your result already has 15 skills, the maximum.',
@@ -50,6 +50,7 @@
       add(box, m, el('p', text));
     }
     add(box, link('/#k=' + encodeURIComponent(S.key), t('open'), 'cta'));
+    if (!S.bilan && Date.now() - Date.parse(S.date) > 80 * 864e5) add(box, add(el('p'), link('/bilan', t('bilan'))));
   }
   function careers(S) {
     var box = fill('s-careers'), ids = Object.keys(S.careers).filter(function (id) { return S.careers[id].s === 'fits' || S.careers[id].s === 'explore'; });

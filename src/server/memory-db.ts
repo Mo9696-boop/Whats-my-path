@@ -239,6 +239,10 @@ export function memoryDb(seed: Content): MemoryDb {
       metrics[name] = (metrics[name] ?? 0) + 1;
     },
 
+    async metricTotals(names) {
+      return Object.fromEntries(names.filter((n) => metrics[n]).map((n) => [n, metrics[n]]));
+    },
+
     async ping() {},
 
     inspectMetrics() {

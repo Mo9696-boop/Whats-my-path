@@ -93,7 +93,7 @@ function page({ key, title, description, body, scripts = ['/outils/postuler.js']
 ${header('/outils/')}
 <main>
 ${body}
-${key === 'outils/' ? '' : next(key)}
+${key === 'outils/' || key === 'bilan' ? '' : next(key)}
 </main>
 ${footer}
 ${scripts.map((f) => `<script src="${f}?v=${version(f)}"></script>`).join('\n')}
@@ -246,11 +246,52 @@ ${input('app-u', 500, "L'adresse de l'annonce", 'The address of the ad', 'url')}
   });
 }
 
+/** Three anonymous questions 90 days after the result, reached from the calendar reminder or « Mon suivi ». */
+export function ninetyPage() {
+  const group = (legend, type, name, rows) => `<fieldset class="ask"><legend>${legend}</legend>${rows.map(([v, fr, en]) => `<label class="chk"><input type="${type}" name="${name}" value="${v}"> <span>${both(fr, en)}</span></label>`).join('')}</fieldset>`;
+  return page({
+    key: 'bilan',
+    scripts: ['/app/store.js', '/app/bilan.js'],
+    title: { fr: "Où en êtes-vous ? · L'Après-Thèse", en: "Where are you now? · L'Après-Thèse" },
+    description: 'Trois questions anonymes, 90 jours après votre diagnostic.',
+    body: `<style>.ask{border:0;margin:1.75rem 0}.ask legend{font-weight:700;color:var(--ink);margin-bottom:.4rem}.chk{display:flex;gap:12px;align-items:center;min-height:44px;color:var(--ink);cursor:pointer}.chk input{flex:none;width:20px;height:20px;accent-color:var(--route)}</style>
+<h1>${both('Où en êtes-vous ?', 'Where are you now?')}</h1>
+<p class="lead">${both('Trois questions, sans nom ni e-mail. Une mauvaise nouvelle compte autant qu\'une bonne.', 'Three questions, no name, no email. Bad news counts as much as good news.')}</p>
+<form id="bilan" novalidate>
+${group(both('Depuis votre diagnostic, vous avez…', 'Since your assessment, you have…'), 'checkbox', 'did', [
+      ['b_talk', "parlé à quelqu'un qui exerce un de ces métiers", 'talked to someone who does one of these jobs'],
+      ['b_apply', 'envoyé au moins une candidature', 'sent at least one application'],
+      ['b_interview', 'passé au moins un entretien', 'had at least one interview'],
+      ['b_none', 'rien de tout cela', 'none of these'],
+    ])}
+${group(both("Aujourd'hui, votre situation", 'Your situation today'), 'radio', 'now', [
+      ['b_job', "J'ai un poste hors de la recherche académique", 'I have a job outside academic research'],
+      ['b_search', 'Je cherche un poste', 'I am looking for a job'],
+      ['b_study', 'Je suis encore en master, en thèse ou en postdoc', "I am still in my master's, PhD or postdoc"],
+      ['b_academia', 'Je reste dans la recherche académique', 'I am staying in academic research'],
+      ['b_other', 'Autre situation', 'Something else'],
+    ])}
+${group(both('Le métier que vous exercez ou visez était-il dans votre résultat ?', 'Was the job you do or aim for in your result?'), 'radio', 'match', [
+      ['b_in', 'Oui', 'Yes'],
+      ['b_near', 'Non, mais un métier proche', 'No, but a similar one'],
+      ['b_out', 'Non', 'No'],
+      ['b_unsure', 'Je ne sais pas encore', 'I do not know yet'],
+    ])}
+<button type="submit" class="go">${both('Envoyer mes réponses', 'Send my answers')}</button>
+</form>
+<p class="status" id="b-msg" role="status" tabindex="-1"></p>
+<p class="priv">${both('Seuls des compteurs sont gardés : rien ne relie vos réponses à vous ou à votre résultat. Les totaux sont publiés dans la page Méthode, bons ou mauvais.', 'Only counters are kept: nothing links your answers to you or to your result. The totals are published on the Method page, good or bad.')} <a href="/methode">${both('Méthode', 'Method')}</a></p>
+<p><a href="/suivi">${both('Retrouver mon résultat', 'Find my result')}</a></p>
+<noscript><p>Cette page a besoin de JavaScript. / This page needs JavaScript.</p></noscript>`,
+  });
+}
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   writeFileSync(join(ROOT, 'public/offre.html'), offerPage());
   writeFileSync(join(ROOT, 'public/cv.html'), cvPage());
   writeFileSync(join(ROOT, 'public/entretien.html'), interviewPage());
   writeFileSync(join(ROOT, 'public/suivi.html'), trackerPage());
+  writeFileSync(join(ROOT, 'public/bilan.html'), ninetyPage());
   writeFileSync(join(ROOT, 'public/outils/index.html'), toolsPage());
-  console.log('offre.html, cv.html, entretien.html, suivi.html, outils/index.html');
+  console.log('offre.html, cv.html, entretien.html, suivi.html, bilan.html, outils/index.html');
 }

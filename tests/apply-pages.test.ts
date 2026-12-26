@@ -1,10 +1,10 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { cvPage, interviewPage, offerPage, toolsPage, trackerPage } from '../scripts/build-apply.mjs';
+import { cvPage, interviewPage, ninetyPage, offerPage, toolsPage, trackerPage } from '../scripts/build-apply.mjs';
 import { LIMITS } from '../src/server/handlers/tools';
 
 const read = (p: string) => readFileSync(p, 'utf8');
-const pages: Record<string, string> = { offre: offerPage(), cv: cvPage(), entretien: interviewPage(), suivi: trackerPage(), 'outils/index': toolsPage() };
+const pages: Record<string, string> = { offre: offerPage(), cv: cvPage(), entretien: interviewPage(), suivi: trackerPage(), bilan: ninetyPage(), 'outils/index': toolsPage() };
 const published = JSON.parse(read('content/seed/careers.json')).filter((c: { published: boolean }) => c.published);
 
 describe('application pages', () => {

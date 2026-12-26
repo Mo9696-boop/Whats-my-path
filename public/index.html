@@ -377,7 +377,10 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .steps{list-style:none;margin-top:8px}.steps li{display:flex;gap:14px;color:var(--ink2);line-height:1.65;margin-top:10px}.steps .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--route);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
 /* end of every tab: keep, delete */
 .res-ft{margin-top:64px;border-top:1px solid var(--line)}
-.useful{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-weight:600;padding:16px 0;border-bottom:1px solid var(--line)}
+.after{padding:24px 0 12px;border-bottom:1px solid var(--line)}.after h2{font:600 22px/1.3 var(--serif)}
+.after-n{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:20px}.after-m{color:var(--route);font-weight:600;margin-top:12px;outline:0}.after-m:empty{display:none}.after-r{color:var(--ink2);margin-top:12px}
+.scale{margin-top:20px}.scale-q{color:var(--ink)}.scale-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:var(--ink2)}
+.scale-b{width:44px;height:44px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:600 16px/1 var(--sans);cursor:pointer}.scale-b:hover{border-color:var(--route)}.scale-b[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .linkbox-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
 .linkbox code{flex:0 1 auto;min-width:0;font:14px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all;max-width:100%}
 .linkbox-lbl.read{font:700 16px/1.4 var(--sans);margin-top:22px}
@@ -470,7 +473,7 @@ const WORKSTYLE=[{id:'independent',l:"Independently",d:"Deep focus, minimal inte
 const RISK=[{id:'stable',l:"Clear paths, proven trajectories",d:"I prefer knowing what's coming with a roadmap in hand"},{id:'moderate',l:"Moderate uncertainty is fine",d:"I can handle ambiguity when the direction feels right"},{id:'ambiguity',l:"Ambiguity genuinely energizes me",d:"I make it up as I go - and I thrive doing that"},{id:'bigswings',l:"Big swings only",d:"High risk, high reward - the only mode I find interesting"}];
 const FREE_STEP=10,RESULT_STEP=11; // steps 0-9: the 10 screens (workstyle and risk share the last); 10: optional free text; 11: results
 function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,know:new Set(),exp:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',dir:1,loading:false,
-  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,answers:null,target:null,fbMsg:'',cmpOpen:false,refineOpen:false,refineMsg:'',useful:false,t0:0,analysis:null,analysisSource:'template',texts:{},tab:'paths',lead:null,map:{sel:-1,learn:new Set()},plan:{week:0,done:null},aiAvailable:false,aiBusy:false,aiMsg:'',moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
+  view:null,result:null,saveError:false,publicToken:null,deleteToken:null,answers:null,target:null,fbMsg:'',cmpOpen:false,refineOpen:false,refineMsg:'',clarity:null,t0:0,analysis:null,analysisSource:'template',texts:{},tab:'paths',lead:null,map:{sel:-1,learn:new Set()},plan:{week:0,done:null},aiAvailable:false,aiBusy:false,aiMsg:'',moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
 let state=freshState();
 
 // ── LANGUAGE ─────────────────────────────────────────────
@@ -534,7 +537,7 @@ fr:{
     workstyle:{p:'Comment travaillez-vous le mieux ?',s:"Deux questions rapides. Elles comptent pour le classement des métiers.",ti:'Pour finir : comment travaillez-vous et quel est votre rapport au risque ?'},
     risk:{p:"Quel est votre rapport à l'incertitude et au risque ?",s:'',ti:''}
   },
-  freeEy:'Facultatif',freeTitle:'Décrivez votre recherche en deux lignes (facultatif)',
+  freeEy:'Facultatif',lastT:'Avant votre résultat (facultatif)',freeTitle:'Décrivez votre recherche en deux lignes',
   freeSub:'Avec ce texte, vous pourrez demander une analyse écrite de votre résultat. Vous pouvez passer cette étape.',
   freePh:"Par exemple : j'étudie la réponse des microbes du sol à la sécheresse, par des prélèvements sur le terrain et du séquençage.",
   aiNotice:"Ce texte est enregistré avec votre résultat et peut être envoyé à Google (Gemini) pour rédiger votre analyse ou, en secours, à Groq puis à Cloudflare. Google peut utiliser ce texte pour améliorer ses produits. N'écrivez ni nom, ni résultat non publié, ni information confidentielle.",
@@ -622,7 +625,7 @@ en:{
     workstyle:{p:'How do you work best?',s:"Two quick things. They count for the ranking of the careers.",ti:'Finally - how do you work and relate to risk?'},
     risk:{p:'Your relationship with uncertainty and risk?',s:'',ti:''}
   },
-  freeEy:'Optional',freeTitle:'Describe your research in two lines (optional)',
+  freeEy:'Optional',lastT:'Before your result (optional)',freeTitle:'Describe your research in two lines',
   freeSub:'With this text you can ask for a written analysis of your result. You can skip this step.',
   freePh:'For example: I study how soil microbes respond to drought, using field sampling and sequencing.',
   aiNotice:'This text is saved with your result and may be sent to Google (Gemini) to write your analysis or, as a backup, to Groq and then Cloudflare. Google may use this text to improve its products. Leave out names, unpublished results and confidential details.',
@@ -810,8 +813,10 @@ function workRiskHTML(){
   </section>${footHTML(ok)}`;}
 
 function freeTextHTML(){return`<section class="qs">
-  <h1 class="q" id="qh" tabindex="-1">${tt('freeTitle')}</h1><p class="sub">${tt('freeSub')}</p>
-  <textarea id="free-text" maxlength="600" rows="4" aria-labelledby="qh" aria-describedby="ai-notice" placeholder="${tt('freePh')}" style="margin-top:20px;resize:vertical;line-height:1.6"></textarea>
+  <h1 class="q" id="qh" tabindex="-1">${tt('lastT')}</h1>
+  ${canCount()?scaleHTML('before',state.clarity):''}
+  <h2 class="group-h" id="ft-h">${tt('freeTitle')}</h2><p class="sub">${tt('freeSub')}</p>
+  <textarea id="free-text" maxlength="600" rows="4" aria-labelledby="ft-h" aria-describedby="ai-notice" placeholder="${tt('freePh')}" style="margin-top:20px;resize:vertical;line-height:1.6"></textarea>
   <div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start">
     <p id="ai-notice" class="notice-small">${tt('aiNotice')} <a href="/privacy" target="_blank" rel="noopener">${tt('privacy')}</a></p>
     <span id="free-count" class="counter" style="margin-top:10px">${state.freeText.length} / 600</span>
@@ -962,7 +967,7 @@ async function startLoading(){
   if(loadingRun)return;loadingRun=true;const since=Date.now();
   const[saved]=await Promise.all([submitResult(),loadContent()]);
   if(saved){
-    state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;state.lead=null;state.target=null;state.tab='paths';state.plan={week:0,done:null};takeResult(saved);rememberResult();Store.write({draft:null});
+    state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;state.lead=null;state.target=null;state.tab='paths';state.plan={week:0,done:null};takeResult(saved);rememberResult();Store.write({draft:null,measure:state.clarity?{b:state.clarity}:null});
     const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_short':min<=10?'done_medium':'done_long');
     await readLoading(since);
   }else{state.result=null;state.saveError=true;}
@@ -1300,7 +1305,7 @@ function resultsHTML(raw){
   <div class="tabs" id="res-tabs" role="tablist" aria-label="${tt('resT')}">${tabs.map(k=>`<button type="button" role="tab" id="t-${k}" data-tab="${k}" aria-controls="p-${k}" aria-selected="${k===state.tab}" tabindex="${k===state.tab?0:-1}">${tk('tabs',k)}</button>`).join('')}</div>
   ${tabs.map(k=>`<div role="tabpanel" id="p-${k}" aria-labelledby="t-${k}"${k===state.tab?'':' hidden'}>${panes[k]}</div>`).join('')}
   <div class="res-ft">
-  ${state.useful||!state.deleteToken?'':`<p class="useful" id="useful">${tt('useQ')} <button type="button" class="btn btn-ghost btn-sm" data-useful="yes">${tt('yes')}</button> <button type="button" class="btn btn-ghost btn-sm" data-useful="no">${tt('no')}</button></p>`}
+  ${afterHTML()}
   ${linkBoxHTML()}
   <div class="restart-row"><button type="button" class="link-btn" id="restart-btn">${tt('restart')}</button></div>
   </div>

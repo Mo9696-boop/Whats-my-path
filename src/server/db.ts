@@ -68,6 +68,8 @@ export interface Db {
   countOverdue(textBefore: Date, rowsBefore: Date): Promise<number>;
   /** Adds one to today's anonymous counter. No identifier is stored. */
   metricHit(name: string): Promise<void>;
+  /** All-time totals of these counters. */
+  metricTotals(names: string[]): Promise<Record<string, number>>;
   ping(): Promise<void>;
 }
 
@@ -331,6 +333,19 @@ export function supabaseDb(env: Env): Db {
 
     async metricHit(name) {
       maybe(await sb.rpc('metric_hit', { metric: name }), 'metricHit');
+    },
+
+    async metricTotals(names) {
+      const out: Record<string, number> = {};
+      const PAGE = 1000; // PostgREST returns at most 1000 rows
+      for (let from = 0; ; from += PAGE) {
+        const rows = (maybe(
+          await sb.from('metrics').select('name,n').in('name', names).order('day').order('name').range(from, from + PAGE - 1),
+          'metricTotals',
+        ) ?? []) as { name: string; n: number }[];
+        for (const r of rows) out[r.name] = (out[r.name] ?? 0) + Number(r.n);
+        if (rows.length < PAGE) return out;
+      }
     },
 
     async ping() {

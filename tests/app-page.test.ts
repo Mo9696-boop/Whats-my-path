@@ -289,7 +289,7 @@ describe('language and copy (French by default, FR/EN switch)', () => {
   it('keeps the answers in this browser until the result is saved, without the free text, and lets the reader erase them', () => {
     expect(fnSource(page, 'saveDraft')).toContain('a:answers()');
     expect(fnSource(page, 'answers')).not.toMatch(/freeText|free_text/);
-    expect(fnSource(page, 'startLoading')).toContain('Store.write({draft:null})');
+    expect(fnSource(page, 'startLoading')).toContain('Store.write({draft:null,');
     expect(fnSource(page, 'clearDraft')).toContain('Store.write({draft:null})');
     const privacy = readFileSync('public/privacy.html', 'utf8');
     expect(privacy).toMatch(/30 jours au plus/);

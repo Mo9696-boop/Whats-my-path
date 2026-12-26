@@ -79,3 +79,40 @@ it('has the same texts in both languages, in the first person singular', () => {
   expect(keys(T.fr)).toEqual(keys(T.en));
   expect(src('texts.js')).not.toMatch(/\b(nous|notre|nos)\b|\b(we|our|us)\b|—|·/i);
 });
+
+describe.each(['fr', 'en'] as const)('does it help (%s)', (lang) => {
+  const page = (kept: object, count = true) => {
+    const c = pageFor(lang, { careers: [] });
+    const sent: unknown[] = [];
+    Object.assign(c, { canCount: () => count, ev: (n: unknown) => sent.push(n), location: { origin: 'https://apres-these.pages.dev' } });
+    (vm.runInContext('Store', c) as { write(p: object): void }).write({ key: 'k', ...kept });
+    return { c, sent, html: () => vm.runInContext('afterHTML()', c) as string };
+  };
+
+  it('asks again only the person who answered before, and sends both answers together, once', () => {
+    expect(page({}).html()).not.toContain('data-after');
+    const { c, sent, html } = page({ measure: { b: 2 } });
+    expect(html().match(/data-after=/g)).toHaveLength(5);
+    vm.runInContext('answerAfter(4);answerAfter(1)', c);
+    expect(JSON.parse(JSON.stringify(sent))).toEqual([['before_two', 'after_four', 'clear_up']]);
+    expect(html()).not.toContain('data-after');
+    vm.runInContext("answerNew('no');answerNew('yes')", c);
+    expect(sent.slice(1)).toEqual(['new_no']);
+    expect(html()).not.toMatch(/data-new|\[[a-zA-Z]+\]|undefined/);
+  });
+
+  it('asks nothing of a reader of a shared link, or when the browser refuses to be counted', () => {
+    expect(page({ key: 'other', measure: { b: 2 } }).html()).toBe('');
+    expect(page({ measure: { b: 2 } }, false).html()).toBe('');
+  });
+
+  it('writes a valid calendar event 90 days ahead, without any trace of the result', () => {
+    const { c } = page({});
+    const ics = vm.runInContext("reminderICS(new Date('2026-12-26T10:00:00'))", c) as string;
+    for (const l of ics.split('\r\n')) expect(Buffer.byteLength(l), l).toBeLessThanOrEqual(75);
+    const text = ics.replace(/\r\n /g, '');
+    expect(text).not.toMatch(/[^\r]\n|undefined|#k=|#r=/);
+    for (const x of ['DTSTART;VALUE=DATE:20270326', 'DTEND;VALUE=DATE:20270327', 'URL:https://apres-these.pages.dev/bilan', 'TRIGGER:PT9H']) expect(text).toContain(x);
+    expect(text.trim()).toMatch(/^BEGIN:VCALENDAR[^]*END:VCALENDAR$/);
+  });
+});

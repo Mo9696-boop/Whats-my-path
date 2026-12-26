@@ -1,6 +1,7 @@
 // What this browser remembers between visits, shared by the result page and /suivi. Never sent to the server.
 // localStorage key « suivi »: { v, key (owner key of the result), first, date, careers: { id: { s, t, slug, m } },
-// skills: [ids acquired since], apps: [applications], target, plan: { d (done), n (total) } }
+// skills: [ids acquired since], apps: [applications], target, plan: { d (done), n (total) },
+// measure: { b (answer 1-5 before the result), a, n (answered since) }, bilan: day the 90-day questions were answered }
 const Store=(()=>{
   const KEY='suivi',EMPTY={v:1,careers:{},skills:[],apps:[]};
   function read(){
@@ -18,7 +19,9 @@ const Store=(()=>{
   return{read,write,clear};
 })();
 // Anonymous counters (docs/metrics.md): a name out of a fixed list, no identifier. Nothing is sent when the browser asks not to be tracked.
+// Answers given together go together, as a list. Resolves to whether the server took them.
+const canCount=()=>!(navigator.globalPrivacyControl||navigator.doNotTrack==='1');
 function ev(name){
-  if(navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
-  try{fetch('/api/event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name}),keepalive:true}).catch(()=>{});}catch{}
+  if(!canCount())return Promise.resolve(false);
+  try{return fetch('/api/event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name}),keepalive:true}).then(r=>r.ok,()=>false);}catch{return Promise.resolve(false);}
 }

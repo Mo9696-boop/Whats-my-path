@@ -11,7 +11,10 @@ Do Not Track or Global Privacy Control are not counted. Names are listed in `src
 | Do people compare? | `compare` / all `done_*` |
 | Do they act? | `action_done` / all `done_*` (actions, not people) |
 | Do they come back? | `return` / all `done_*` |
-| Does it help to decide? | `useful_yes` / (`useful_yes` + `useful_no`) |
+| Do people know better which jobs exist? | `clear_up` / (`clear_up` + `clear_same` + `clear_down`); means of `before_*` and `after_*`, sent together so both cover the same answers |
+| Do they discover careers? | `new_yes` / (`new_yes` + `new_no`) |
+| Who takes the reminder? | `reminder` / all `done_*` |
+| What happens at 90 days? | `bilan` = answers; `b_talk`, `b_apply`, `b_interview`, `b_none` (several possible); `b_job`, `b_search`, `b_study`, `b_academia`, `b_other`; `b_in`, `b_near`, `b_out`, `b_unsure` |
 | Does the AI hold? | `ai_fallback` / (`ai_ok` + `ai_fallback`), `tool_fail` / (`tool_ok` + `tool_fail`), `ai_capped` |
 
 ```sql
@@ -19,7 +22,10 @@ select name, sum(n) from metrics where day > current_date - 30 group by name ord
 ```
 
 **Limits.** Events are counted, not people: one person can count several times, and anyone can send events. People who answer
-"useful" or give an opinion are not representative. Under about 100 finished assessments, a percentage means little.
+the optional questions are not representative, there is no comparison group, and people who get a job may answer more often. Under about 100 finished assessments, a percentage means little.
+
+**Published.** `/api/measure` feeds « Est-ce que ça aide ? » on `/methode`: only the number of answers under 30, then every total,
+good or bad. `useful_yes` and `useful_no` were asked until 26 December 2026 and are no longer counted.
 
 **Testing a change.** Write the expected effect and the counter first. Compare four full weeks before and after, one change at a
 time. A difference can come from the audience: treat it as a clue, not a proof.
