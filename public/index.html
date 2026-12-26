@@ -113,7 +113,8 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 /* Logo prism: the light (the thesis) goes in, the spectrum (the paths) comes out. Rays light up as the intro advances. */
 .prism{display:none}
 @media (min-width:1180px){
-  .prism{display:block;position:fixed;top:50%;right:max(var(--pad),calc(50% - 532px));width:320px;transform:translateY(-55%);pointer-events:none;opacity:0;transition:opacity .5s}
+  main{position:relative}
+  .prism{display:block;position:absolute;top:50%;right:max(var(--pad),calc(50% - 532px));width:320px;transform:translateY(-55%);pointer-events:none;opacity:0;transition:opacity .5s}
   body.in-intro .prism{opacity:1}
 }
 .prism svg{width:100%;height:auto;display:block;overflow:visible}
@@ -425,7 +426,7 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
     <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
   </div>
 </div></header><!--/header-->
-<main id="main" tabindex="-1"><div id="progbar"></div><div id="app"></div><noscript><p>Le diagnostic a besoin de JavaScript, désactivé dans votre navigateur. Les <a href="/metiers/">208 fiches métiers</a> se lisent sans.</p><p lang="en">The assessment needs JavaScript, which is off in your browser. The <a href="/metiers/">208 career pages</a> can be read without it.</p></noscript></main>
+<main id="main" tabindex="-1"><div class="prism" id="prism" aria-hidden="true"><svg viewBox="150 120 1240 760"><path class="beam" fill="#12263A" d="M162 587H757V605H162Z"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><path class="ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></svg></div><div id="progbar"></div><div id="app"></div><noscript><p>Le diagnostic a besoin de JavaScript, désactivé dans votre navigateur. Les <a href="/metiers/">208 fiches métiers</a> se lisent sans.</p><p lang="en">The assessment needs JavaScript, which is off in your browser. The <a href="/metiers/">208 career pages</a> can be read without it.</p></noscript></main>
 <!--footer--><footer class="ft"><div class="ft-in">
   <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
     <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question ? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question ? Écrivez-moi sur LinkedIn</a></div>
@@ -433,7 +434,6 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
   <div><h2 data-fr="Le site" data-en="This site">Le site</h2><ul><li><a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a></li><li><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a></li><li><a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a></li><li><a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li><li><a href="/conditions" data-fr="Conditions d'utilisation" data-en="Terms of use">Conditions d'utilisation</a></li><li><a href="/mentions-legales" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a></li></ul></div>
   <div><h2 data-fr="Du même auteur" data-en="By the same author">Du même auteur</h2><ul><li><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" data-fr="Academia to Industry" data-en="Academia to Industry" target="_blank" rel="noopener">Academia to Industry</a></li><li><a href="https://lavalorisation.com/" data-fr="La Valorisation" data-en="La Valorisation" target="_blank" rel="noopener">La Valorisation</a></li><li><a href="https://lavalorisation.com/cvlab" data-fr="CVLab" data-en="CVLab" target="_blank" rel="noopener">CVLab</a></li></ul></div>
 </div></footer><!--/footer-->
-<div class="prism" id="prism" aria-hidden="true"><svg viewBox="150 120 1240 760"><path class="beam" fill="#12263A" d="M162 587H757V605H162Z"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><path class="ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></svg></div>
 <script src="/app/texts.js"></script>
 <script src="/app/store.js"></script>
 <script src="/app/fit.js"></script>
