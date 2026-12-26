@@ -579,6 +579,7 @@ function sitemap() {
     [`${SITE}/methode`, prevMod.get(`${SITE}/methode`) ?? latest],
     [`${SITE}/privacy`, prevMod.get(`${SITE}/privacy`) ?? latest],
     [`${SITE}/mentions-legales`, prevMod.get(`${SITE}/mentions-legales`) ?? latest],
+    [`${SITE}/conditions`, prevMod.get(`${SITE}/conditions`) ?? latest],
     [`${SITE}/metiers/`, latest],
     [`${SITE}/outils/`, prevMod.get(`${SITE}/outils/`) ?? '2026-12-25'],
     ...['explorer', 'publications'].map((k) => [`${SITE}/${k}`, prevMod.get(`${SITE}/${k}`) ?? '2026-12-26']),

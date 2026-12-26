@@ -303,6 +303,18 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     for (const f of ['public/index.html', 'public/metiers/index.html', 'public/offre.html', 'public/privacy.html']) expect(readFileSync(f, 'utf8'), f).toContain('href="/mentions-legales"');
   });
 
+  it('has terms of use in both languages, linked from every page', () => {
+    const html = readFileSync('public/conditions.html', 'utf8');
+    const [, fr, en] = html.match(/<section id="fr"[^>]*>([\s\S]*?)<\/section>\s*<section id="en"[^>]*>([\s\S]*?)<\/section>/)!;
+    expect(fr.match(/<h2>/g)).toHaveLength(10);
+    expect(en.match(/<h2>/g)).toHaveLength(10);
+    expect(fr).toMatch(/gratuit et sans compte/);
+    expect(fr.replace(/<[^>]+>/g, ' ')).not.toMatch(/ [:;?!»]|·|\bnous\b/i);
+    expect(html).toContain('<link rel="canonical" href="https://apres-these.pages.dev/conditions">');
+    expect(html).not.toMatch(/Mentions légales ·|Legal notice ·/);
+    for (const f of ['index', 'metiers/index', 'offre', 'explorer', 'privacy']) expect(readFileSync(`public/${f}.html`, 'utf8'), f).toContain('href="/conditions"');
+  });
+
   it('has the same UI keys in both languages', () => {
     expect(Object.keys(ui.fr).sort()).toEqual(Object.keys(ui.en).sort());
     expect(Object.keys(ui.fr.intro).sort()).toEqual(Object.keys(ui.en.intro).sort());
@@ -513,10 +525,10 @@ describe('method page and visibility', () => {
     expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.slice(0, 6)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/mentions-legales', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
-    expect(locs.slice(6, 12)).toEqual(['explorer', 'publications', 'dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
+    expect(locs.slice(0, 7)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/mentions-legales', 'https://apres-these.pages.dev/conditions', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
+    expect(locs.slice(7, 13)).toEqual(['explorer', 'publications', 'dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(12)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(13)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
@@ -535,7 +547,7 @@ describe('one frame for every page', () => {
   });
 
   it('gives every page the menu, one stylesheet for the frame and no grid background', () => {
-    const pages = ['index', 'methode', 'privacy', '404', 'offre', 'cv', 'entretien', 'suivi', 'dictionnaire', 'explorer', 'publications', 'outils/index', 'metiers/index', 'metiers/data-scientist'];
+    const pages = ['index', 'methode', 'privacy', '404', 'conditions', 'offre', 'cv', 'entretien', 'suivi', 'dictionnaire', 'explorer', 'publications', 'outils/index', 'metiers/index', 'metiers/data-scientist'];
     for (const p of pages) {
       const h = readFileSync(`public/${p}.html`, 'utf8');
       expect(h.match(/<header class="hd">/g), p).toHaveLength(1);

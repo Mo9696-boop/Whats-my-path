@@ -11,6 +11,7 @@ export const FRAMED = {
   'methode.html': [header('/methode'), footer],
   'privacy.html': [header(), footer],
   'mentions-legales.html': [header(), footer],
+  'conditions.html': [header(), footer],
   '404.html': [header(), footer],
 };
 /** The page with the current header and footer. */
