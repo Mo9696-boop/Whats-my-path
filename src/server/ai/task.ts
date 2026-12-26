@@ -4,6 +4,7 @@ import type { z } from 'zod';
 export type JsonSchema =
   | { type: 'string'; enum?: readonly string[] }
   | { type: 'boolean' }
+  | { type: 'number' }
   | { type: 'array'; items: JsonSchema }
   | { type: 'object'; properties: Record<string, JsonSchema>; required: readonly string[]; additionalProperties: false };
 

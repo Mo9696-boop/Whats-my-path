@@ -25,14 +25,11 @@ export function makeFakeProvider(): AiProvider {
 
 // One fixed answer per application tool, checked by the same validation as a real one.
 const TOOL_SAMPLES: Record<string, unknown> = {
-  offer: {
-    role: 'Exemple de poste <b>fictif</b>',
-    verdict: 'possible',
-    summary: 'Réponse fictive pour le développement local : rien ici ne vient de votre texte.',
-    matches: [{ requirement: 'Exigence fictive', quote: 'citation absente du texte', why: 'Explication fictive.' }],
-    gaps: [{ requirement: 'Manque fictif', essential: true, advice: 'Conseil fictif.' }],
-    keywords: ['analyse', 'gestion de projet', 'python'],
+  readad: {
+    is_ad: true, scam: false, role: 'Exemple de poste <b>fictif</b>', keywords: ['python', 'analyse'],
+    requirements: [{ label: 'Exigence fictive', quote: 'profil', category: 'skills', essential: true }],
   },
+  assesscv: { items: [{ n: 1, proof: 'citation absente du texte', status: 'covered', gap: '' }] },
   cvline: {
     versions: [
       { line: 'Pilotage fictif de [nombre] projets de recherche', angle: 'Gestion de projet' },

@@ -76,7 +76,7 @@ export function head({ title, description, canonical, type = 'article', jsonLd, 
 <meta property="og:image" content="${OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit, du master au postdoc.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${OG_IMAGE}">
 <link rel="canonical" href="${canonical}">

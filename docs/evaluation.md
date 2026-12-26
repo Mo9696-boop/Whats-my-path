@@ -61,6 +61,25 @@ ad, a senior post, an empty profile, an invitation to inflate a line, both langu
   had never described. The prompt and the checks were changed.
 - Three runs of 14 cases are few, and answers vary. The prompts were tuned on these same cases.
 
+### Comparing a CV with an ad (/offre)
+
+The AI reads the ad alone, then the CV against that fixed list, and must quote the CV. Code checks each quote and works out the
+percentage (`public/outils/score.js`: required 3, a plus 1, in part counts for half; these weights are a choice, not a finding).
+`npx tsx scripts/evaluate-cv.mts` scores five invented pairs of CV and ad three times. Expected ranges were written before.
+
+| Pair | Expected | First version | Rules tightened | Same list, once more |
+|---|---|---|---|---|
+| chemist, formulation | 65-95 | 85, 76, 94 | 85, 83, 82 | 85, 85 |
+| bioinformatician, formulation | 10-45 | 9, 18, 21 | 12, 10, 10 | 12, 22 |
+| historian, formulation | 0-25 | 9, 9, 0 | 9, 10, 10 | 9, 5 |
+| bioinformatician, data | 65-95 | 76, 83, 76 | 63, 66, 76 | 63, 63 |
+| chemist, data | 5-45 | 24, 24, 24 | 17, 11, 24 | 17, 17 |
+
+- The order of the profiles never changed. The same pair moved by up to 13 points: the page says about ten and asks to read the lines first.
+- After this table, one rule changed (work done in a laboratory counts as covered unless a company is named) and the advice was
+  replaced by a statement of the gap. The six trap cases were run again (6/6), the five pairs were not.
+- Nobody has compared this score with the judgement of a recruiter. It measures what the CV shows, not the chance of being hired.
+
 **Not measured:** Groq, which answers first in production (same model, another host, so another speed); Gemini, which writes the
 analysis of the free text; whether readers find these texts useful; whether the AI analysis helps more than the template.
 AI cost is zero by construction: free tiers only, no card.

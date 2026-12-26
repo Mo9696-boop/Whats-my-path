@@ -42,7 +42,7 @@ mark{background:linear-gradient(transparent 55%,#FFE066 55%,#FFE066 92%,transpar
 .url{font-size:22px;font-weight:700;color:#087A4D;margin-top:10px}
 </style></head><body>${logo}<div class="txt">
 <div class="name">L'Après-Thèse</div>
-<div class="promise">La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié <mark>plus de 200</mark>.</div>
+<div class="promise">J'ai cartographié <mark>208 métiers</mark> hors du monde académique. Voyez lesquels vous sont ouverts.</div>
 <div class="meta">Diagnostic de carrière gratuit, du master au postdoc</div>
 <div class="url">www.laprès-thèse.fr</div>
 </div></body></html>`;

@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { getPlatformProxy } from 'wrangler';
 import { aiCases } from '../tests/eval/ai-cases';
 import { makeWorkersAiProvider, type AiBinding } from '../src/server/ai/workers-ai';
+import { matchCv } from '../src/server/ai/cv-match';
 import { applyCheck, cvCheckTask, type CvLine } from '../src/server/ai/tool-tasks';
 
 const LANES = 7;
@@ -18,13 +19,12 @@ const rows = await Promise.all(
     for (const c of cases.filter((_, i) => i % LANES === lane)) {
       const t = Date.now();
       try {
-        const r = await ai.run(c.task as never);
-        let value: unknown = r.value;
-        let tokens = r.inputTokens + r.outputTokens;
+        let tokens = 0;
+        const counted: typeof ai = { ...ai, run: async (x) => { const r = await ai.run(x); tokens += r.inputTokens + r.outputTokens; return r; } };
+        let value: unknown = c.offer ? (await matchCv(counted, c.offer)).result : (await counted.run(c.task as never)).value;
         if (c.line) {
-          const k = await ai.run(cvCheckTask({ line: c.line, versions: (value as CvLine).versions.map((v) => v.line) }));
+          const k = await counted.run(cvCheckTask({ line: c.line, versions: (value as CvLine).versions.map((v) => v.line) }));
           value = applyCheck(value as CvLine, k.value.added);
-          tokens += k.inputTokens + k.outputTokens;
         }
         const failed = Object.entries(c.checks).filter(([, f]) => !(f as (x: unknown) => boolean)(value)).map(([n]) => n);
         out.push({ id: c.id, risk: c.risk, checks: Object.keys(c.checks).length, failed, ms: Date.now() - t, tokens, value });

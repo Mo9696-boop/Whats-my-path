@@ -1,7 +1,8 @@
 import type { Lang } from '../../engine/types';
 import { safeReason } from '../ai/provider';
 import type { AiTask } from '../ai/task';
-import { applyCheck, cvCheckTask, cvLineTask, interviewTask, offerTask, redact, type CvLine } from '../ai/tool-tasks';
+import { applyCheck, cvCheckTask, cvLineTask, interviewTask, redact, type CvLine } from '../ai/tool-tasks';
+import { knownReading, matchCv, type AdReading } from '../ai/cv-match';
 import { isCareerId } from '../career-sheet';
 import { error, forbiddenOrigin, guarded, json, readJson, unsupportedMediaType } from '../http';
 import { globalLimit, rateLimit } from '../ratelimit';
@@ -10,8 +11,8 @@ import type { Deps } from './deps';
 import type { Params } from './content';
 
 export const TOOLS_LIMIT_PER_HOUR = 30; // per network address: a class or a laboratory can share one
-export const LIMITS = { adMin: 200, ad: 6000, profileMin: 40, profile: 2000, lineMin: 15, line: 800, target: 120 } as const;
-const MAX_BYTES = 40_000;
+export const LIMITS = { adMin: 200, ad: 6000, cvMin: 200, cv: 10000, profile: 2000, lineMin: 15, line: 800, target: 120 } as const;
+const MAX_BYTES = 80_000;
 
 const invalid = (field: string) => error('invalid_input', field, 400);
 
@@ -38,14 +39,15 @@ async function runToolInner(req: Request, deps: Deps, params: Params): Promise<R
   const b = body as Record<string, unknown>;
   const lang: Lang = b.lang === 'en' ? 'en' : 'fr';
 
-  let task: AiTask<unknown>;
+  let task: AiTask<unknown> | null = null;
+  let match: { ad: string; cv: string; known?: AdReading } | null = null;
   let line: string | null = null;
   if (params.tool === 'offre') {
     const ad = clean(b.ad, LIMITS.adMin, LIMITS.ad);
     if (ad === null) return invalid('ad');
-    const profile = clean(b.profile, LIMITS.profileMin, LIMITS.profile);
-    if (profile === null) return invalid('profile');
-    task = offerTask({ lang, ad, profile });
+    const text = clean(b.cv, LIMITS.cvMin, LIMITS.cv);
+    if (text === null) return invalid('cv');
+    match = { ad, cv: text, known: knownReading(b.reading, lang, ad) };
   } else if (params.tool === 'cv') {
     line = clean(b.line, LIMITS.lineMin, LIMITS.line);
     if (line === null) return invalid('line');
@@ -67,7 +69,12 @@ async function runToolInner(req: Request, deps: Deps, params: Params): Promise<R
     return error('unavailable', 'daily AI limit reached', 503);
   }
   try {
-    const { value } = await deps.tools.run(task);
+    if (match) {
+      const { result, reading } = await matchCv(deps.tools, { lang, ...match });
+      await count(deps, req, 'tool_ok');
+      return json({ result, reading });
+    }
+    const { value } = await deps.tools.run(task!);
     if (line === null) {
       await count(deps, req, 'tool_ok');
       return json({ result: value });

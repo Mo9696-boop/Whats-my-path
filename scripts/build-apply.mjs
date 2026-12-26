@@ -87,9 +87,9 @@ function area({ id, name, rows, max, fr, en, hintFr, hintEn, optional }) {
 </div>`;
 }
 
-export function page({ key, title, description, body, scripts = ['/outils/postuler.js'] }) {
+export function page({ key, title, description, body, css = '', scripts = ['/outils/postuler.js'] }) {
   const titles = { fr: nb(title.fr), en: title.en };
-  return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: CSS })}
+  return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: css ? `${CSS}\n${css}` : CSS })}
 <body>
 ${header('/outils/')}
 <main>
@@ -109,20 +109,50 @@ const submit = (fr, en) => `<p class="priv">${PRIVACY}</p>
 <p class="status" id="status" role="status"></p>`;
 const OUT = `<div class="out" id="out" tabindex="-1" hidden></div>`;
 
+/** The file field and the dashboard of /offre. */
+const OFFER_CSS = `#file-s:empty{display:none}
+.field input[type=file]{padding:9px 12px}
+.warn{border:1px solid #E3B7A6;background:#FAECE7;color:#6B260F;border-radius:10px;padding:12px 16px;margin:1rem 0}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:1rem 0 .25rem}
+.score b{font:700 60px/1 'DM Sans',system-ui,sans-serif;color:var(--ink);letter-spacing:-2px}
+.score p{flex:1 1 220px;margin:0;color:var(--ink);font-size:18px;line-height:1.45}
+.bars{width:100%;border-collapse:collapse;margin:1rem 0 .5rem}
+.bars caption{text-align:left}
+.bars th,.bars td{padding:7px 0;text-align:left;font-size:16px;vertical-align:middle;border:0}
+.bars th{font-weight:600;color:var(--ink);width:7.5rem;padding-right:10px}
+.bars td:last-child{width:4.2rem;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.bars tr.cut th,.bars tr.cut td{border-top:1px solid var(--line)}
+.blocks{display:flex;gap:2px}
+.blocks i{flex:1;height:14px;border-radius:3px;background:#E3E7DE;border:1px solid #8A9A8C}
+.blocks i.covered,.key i.covered{background:var(--route);border-color:var(--route)}
+.blocks i.partial,.key i.partial{background:linear-gradient(to top,#E0A800 50%,#FFF3CC 50%);border-color:#9A7300}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:.25rem 0 1rem}
+.key li{display:flex;align-items:center;gap:7px;margin:0;font-size:15px;color:var(--ink)}
+.key i{width:14px;height:14px;border-radius:3px;background:#E3E7DE;border:1px solid #8A9A8C}
+.req{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 14px}
+.req .t{flex:1 1 240px}
+.req select{font:600 15px/1.2 'DM Sans',system-ui,sans-serif;color:var(--ink);min-height:44px;border:1px solid #8A9A8C;border-radius:10px;background:#fff;padding:6px 8px}`;
+
 export function offerPage() {
   return page({
     key: 'offre',
-    title: { fr: "Vérifier une offre d'emploi avec mon profil · L'Après-Thèse", en: "Check a job ad against my profile · L'Après-Thèse" },
-    description: "Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour qui quitte la recherche, du master au postdoc.",
+    css: OFFER_CSS,
+    scripts: ['/outils/score.js', '/outils/cv-file.js', '/outils/postuler.js'],
+    title: { fr: "Comparer mon CV à une offre d'emploi · L'Après-Thèse", en: "Compare my CV with a job ad · L'Après-Thèse" },
+    description: "Collez une annonce et votre CV : voyez quelle part des exigences votre CV montre, avec la preuve pour chacune, ce qui manque et les mots à ajouter. Gratuit, sans compte, du master au postdoc.",
     body: `<h1>${both('Cette offre est-elle pour vous ?', 'Is this job for you?')}</h1>
 <p class="lead">${both(
-      "Collez l'annonce et décrivez votre expérience. Vous verrez ce que vous couvrez déjà, ce qui manque et les mots de l'annonce à reprendre dans votre CV.",
-      'Paste the ad and describe your experience. You will see what you already cover, what is missing and which words of the ad to use in your CV.',
+      "Donnez l'annonce et votre CV. Vous verrez, exigence par exigence, ce que votre CV montre et ce qui manque.",
+      'Give the ad and your CV. You will see, requirement by requirement, what your CV shows and what is missing.',
     )}</p>
 <form id="tool" data-tool="offre" novalidate>
-${area({ id: 'ad', name: 'ad', rows: 9, max: 6000, fr: "Le texte de l'annonce", en: 'The job ad', hintFr: "Copiez les missions et le profil recherché. L'adresse de la page ne suffit pas.", hintEn: 'Copy the responsibilities and the profile wanted. The page address is not enough.' })}
-${area({ id: 'profile', name: 'profile', rows: 7, max: 2000, fr: 'Votre expérience', en: 'Your experience', hintFr: 'Quelques lignes de votre CV : sujet de recherche, méthodes, outils, encadrement, projets, langues. Plus vous êtes précis, plus la réponse est utile.', hintEn: 'A few lines from your CV: research topic, methods, tools, supervision, projects, languages. The more precise you are, the more useful the answer.' })}
-${submit("Comparer l'offre et mon profil", 'Compare the ad with my profile')}
+${area({ id: 'ad', name: 'ad', rows: 8, max: 6000, fr: "Le texte de l'annonce", en: 'The job ad', hintFr: "Copiez les missions et le profil recherché. L'adresse de la page ne suffit pas.", hintEn: 'Copy the responsibilities and the profile wanted. The page address is not enough.' })}
+<div class="field"><label for="file">${both('Votre CV en PDF ou Word', 'Your CV as a PDF or Word file')}</label>
+<p class="hint" id="file-h">${both("Le fichier est lu dans votre navigateur et n'est pas envoyé. Vous pouvez aussi coller le texte plus bas.", 'The file is read in your browser and is not sent. You can also paste the text below.')}</p>
+<input type="file" id="file" accept=".pdf,.docx,.txt" aria-describedby="file-h file-s">
+<p class="status" id="file-s" role="status"></p></div>
+${area({ id: 'cv', name: 'cv', rows: 9, max: 10000, fr: 'Le texte de votre CV', en: 'The text of your CV', hintFr: "C'est ce texte qui sera comparé. Relisez-le, puis effacez votre nom et votre adresse.", hintEn: 'This is the text that will be compared. Read it through, then remove your name and address.' })}
+${submit('Comparer mon CV à cette offre', 'Compare my CV with this ad')}
 </form>
 ${OUT}`,
   });
@@ -194,7 +224,7 @@ ${common}`,
 export function toolsPage() {
   const rows = [
     ['/explorer', "Passer à l'action sur un métier", 'Take action on a career', 'Compétences officielles, régions qui recrutent, employeurs, offres et formations.', 'Official skills, regions that hire, employers, job ads and training.'],
-    ['/offre', "Vérifier une offre d'emploi", 'Check a job ad', 'Collez une annonce : voyez ce que vous couvrez déjà et ce qui manque.', 'Paste an ad: see what you already cover and what is missing.'],
+    ['/offre', "Vérifier une offre d'emploi", 'Check a job ad', 'Comparez votre CV à une annonce : la part couverte, les preuves et ce qui manque.', 'Compare your CV with an ad: the share covered, the proof and what is missing.'],
     ['/cv', 'Traduire une ligne de CV', 'Translate a CV line', 'Une phrase de laboratoire devient une phrase de recruteur.', 'A sentence from the lab becomes a sentence for a recruiter.'],
     ['/entretien', 'Préparer un entretien', 'Prepare an interview', "Les questions les plus posées pour le métier visé, et ce qu'elles vérifient.", 'The most common questions for the job you want, and what they check.'],
     ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary', "Les mots de la recherche et leur équivalent en entreprise.", 'Academic words and what companies say instead.'],

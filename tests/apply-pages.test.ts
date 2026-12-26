@@ -18,8 +18,9 @@ describe('application pages', () => {
       expect(fr).not.toMatch(/·|\bnous\b/i);
       for (const [, id] of html.matchAll(/<(?:textarea|input|select)[^>]*\bid="([^"]+)"/g)) expect(html, id).toContain(`<label for="${id}">`);
     }
-    expect(pages.offre).toContain(`name="ad" rows="9" maxlength="${LIMITS.ad}"`);
-    expect(pages.offre).toContain(`maxlength="${LIMITS.profile}"`);
+    expect(pages.offre).toContain(`name="ad" rows="8" maxlength="${LIMITS.ad}"`);
+    expect(pages.offre).toContain(`name="cv" rows="9" maxlength="${LIMITS.cv}"`);
+    expect(pages.offre, 'the file itself is never posted').not.toMatch(/<input type="file"[^>]*name=/);
     expect(pages.cv).toContain(`maxlength="${LIMITS.line}"`);
   });
   it('gives every published career a data sheet and an interview entry, nothing more', () => {

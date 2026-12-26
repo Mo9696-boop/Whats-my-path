@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Vérifier une offre d'emploi avec mon profil · L'Après-Thèse</title>
-<meta name="description" content="Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour qui quitte la recherche, du master au postdoc.">
-<meta property="og:title" content="Vérifier une offre d'emploi avec mon profil · L'Après-Thèse">
-<meta property="og:description" content="Collez une offre d'emploi et quelques lignes sur vous : voyez ce que vous couvrez déjà, ce qui manque et les mots à reprendre dans votre CV. Gratuit, sans compte, pensé pour qui quitte la recherche, du master au postdoc.">
+<title>Comparer mon CV à une offre d'emploi · L'Après-Thèse</title>
+<meta name="description" content="Collez une annonce et votre CV : voyez quelle part des exigences votre CV montre, avec la preuve pour chacune, ce qui manque et les mots à ajouter. Gratuit, sans compte, du master au postdoc.">
+<meta property="og:title" content="Comparer mon CV à une offre d'emploi · L'Après-Thèse">
+<meta property="og:description" content="Collez une annonce et votre CV : voyez quelle part des exigences votre CV montre, avec la preuve pour chacune, ce qui manque et les mots à ajouter. Gratuit, sans compte, du master au postdoc.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/offre">
 <meta property="og:locale" content="fr_FR">
@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit, du master au postdoc.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">
 <link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/offre">
@@ -116,6 +116,28 @@ details.q p{margin-bottom:.7rem}
 .tl a:hover h2{color:var(--route)}
 .tl p{margin:0}
 @media print{form,.next,.small,.cta{display:none}}
+#file-s:empty{display:none}
+.field input[type=file]{padding:9px 12px}
+.warn{border:1px solid #E3B7A6;background:#FAECE7;color:#6B260F;border-radius:10px;padding:12px 16px;margin:1rem 0}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:1rem 0 .25rem}
+.score b{font:700 60px/1 'DM Sans',system-ui,sans-serif;color:var(--ink);letter-spacing:-2px}
+.score p{flex:1 1 220px;margin:0;color:var(--ink);font-size:18px;line-height:1.45}
+.bars{width:100%;border-collapse:collapse;margin:1rem 0 .5rem}
+.bars caption{text-align:left}
+.bars th,.bars td{padding:7px 0;text-align:left;font-size:16px;vertical-align:middle;border:0}
+.bars th{font-weight:600;color:var(--ink);width:7.5rem;padding-right:10px}
+.bars td:last-child{width:4.2rem;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.bars tr.cut th,.bars tr.cut td{border-top:1px solid var(--line)}
+.blocks{display:flex;gap:2px}
+.blocks i{flex:1;height:14px;border-radius:3px;background:#E3E7DE;border:1px solid #8A9A8C}
+.blocks i.covered,.key i.covered{background:var(--route);border-color:var(--route)}
+.blocks i.partial,.key i.partial{background:linear-gradient(to top,#E0A800 50%,#FFF3CC 50%);border-color:#9A7300}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:.25rem 0 1rem}
+.key li{display:flex;align-items:center;gap:7px;margin:0;font-size:15px;color:var(--ink)}
+.key i{width:14px;height:14px;border-radius:3px;background:#E3E7DE;border:1px solid #8A9A8C}
+.req{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 14px}
+.req .t{flex:1 1 240px}
+.req select{font:600 15px/1.2 'DM Sans',system-ui,sans-serif;color:var(--ink);min-height:44px;border:1px solid #8A9A8C;border-radius:10px;background:#fff;padding:6px 8px}
 </style>
 </head>
 <body>
@@ -129,22 +151,26 @@ details.q p{margin-bottom:.7rem}
 </div></header>
 <main>
 <h1><span data-l="fr" lang="fr">Cette offre est-elle pour vous ?</span><span data-l="en" lang="en">Is this job for you?</span></h1>
-<p class="lead"><span data-l="fr" lang="fr">Collez l'annonce et décrivez votre expérience. Vous verrez ce que vous couvrez déjà, ce qui manque et les mots de l'annonce à reprendre dans votre CV.</span><span data-l="en" lang="en">Paste the ad and describe your experience. You will see what you already cover, what is missing and which words of the ad to use in your CV.</span></p>
+<p class="lead"><span data-l="fr" lang="fr">Donnez l'annonce et votre CV. Vous verrez, exigence par exigence, ce que votre CV montre et ce qui manque.</span><span data-l="en" lang="en">Give the ad and your CV. You will see, requirement by requirement, what your CV shows and what is missing.</span></p>
 <form id="tool" data-tool="offre" novalidate>
 <div class="field">
 <label for="ad"><span data-l="fr" lang="fr">Le texte de l'annonce</span><span data-l="en" lang="en">The job ad</span></label>
 <p class="hint" id="ad-h"><span data-l="fr" lang="fr">Copiez les missions et le profil recherché. L'adresse de la page ne suffit pas.</span><span data-l="en" lang="en">Copy the responsibilities and the profile wanted. The page address is not enough.</span></p>
-<textarea id="ad" name="ad" rows="9" maxlength="6000" aria-describedby="ad-h ad-n" required></textarea>
+<textarea id="ad" name="ad" rows="8" maxlength="6000" aria-describedby="ad-h ad-n" required></textarea>
 <p class="meter" id="ad-n"></p>
 </div>
+<div class="field"><label for="file"><span data-l="fr" lang="fr">Votre CV en PDF ou Word</span><span data-l="en" lang="en">Your CV as a PDF or Word file</span></label>
+<p class="hint" id="file-h"><span data-l="fr" lang="fr">Le fichier est lu dans votre navigateur et n'est pas envoyé. Vous pouvez aussi coller le texte plus bas.</span><span data-l="en" lang="en">The file is read in your browser and is not sent. You can also paste the text below.</span></p>
+<input type="file" id="file" accept=".pdf,.docx,.txt" aria-describedby="file-h file-s">
+<p class="status" id="file-s" role="status"></p></div>
 <div class="field">
-<label for="profile"><span data-l="fr" lang="fr">Votre expérience</span><span data-l="en" lang="en">Your experience</span></label>
-<p class="hint" id="profile-h"><span data-l="fr" lang="fr">Quelques lignes de votre CV : sujet de recherche, méthodes, outils, encadrement, projets, langues. Plus vous êtes précis, plus la réponse est utile.</span><span data-l="en" lang="en">A few lines from your CV: research topic, methods, tools, supervision, projects, languages. The more precise you are, the more useful the answer.</span></p>
-<textarea id="profile" name="profile" rows="7" maxlength="2000" aria-describedby="profile-h profile-n" required></textarea>
-<p class="meter" id="profile-n"></p>
+<label for="cv"><span data-l="fr" lang="fr">Le texte de votre CV</span><span data-l="en" lang="en">The text of your CV</span></label>
+<p class="hint" id="cv-h"><span data-l="fr" lang="fr">C'est ce texte qui sera comparé. Relisez-le, puis effacez votre nom et votre adresse.</span><span data-l="en" lang="en">This is the text that will be compared. Read it through, then remove your name and address.</span></p>
+<textarea id="cv" name="cv" rows="9" maxlength="10000" aria-describedby="cv-h cv-n" required></textarea>
+<p class="meter" id="cv-n"></p>
 </div>
 <p class="priv"><span data-l="fr" lang="fr">Rien de ce que vous écrivez ici n'est enregistré. Votre texte est traité par une IA hébergée par Groq ou, en secours, par Cloudflare ; jamais par Google. Les adresses e-mail, numéros de téléphone et liens sont retirés avant l'envoi. Ne mettez ni nom ni information confidentielle.</span><span data-l="en" lang="en">Nothing you write here is stored. Your text is processed by an AI hosted by Groq or, as a backup, by Cloudflare; never by Google. Email addresses, phone numbers and links are removed before it is sent. Leave out names and confidential details.</span></p>
-<button type="submit" class="go"><span data-l="fr" lang="fr">Comparer l'offre et mon profil</span><span data-l="en" lang="en">Compare the ad with my profile</span></button>
+<button type="submit" class="go"><span data-l="fr" lang="fr">Comparer mon CV à cette offre</span><span data-l="en" lang="en">Compare my CV with this ad</span></button>
 <p class="status" id="status" role="status"></p>
 </form>
 <div class="out" id="out" tabindex="-1" hidden></div>
@@ -157,12 +183,14 @@ details.q p{margin-bottom:.7rem}
   <div><h2 data-fr="Le site" data-en="This site">Le site</h2><ul><li><a href="/suivi" data-fr="Mon suivi" data-en="My tracker">Mon suivi</a></li><li><a href="/metiers/" data-fr="Métiers" data-en="Careers">Métiers</a></li><li><a href="/methode" data-fr="Méthode et auteur" data-en="Method and author">Méthode et auteur</a></li><li><a href="/privacy" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li><li><a href="/conditions" data-fr="Conditions d'utilisation" data-en="Terms of use">Conditions d'utilisation</a></li><li><a href="/mentions-legales" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a></li></ul></div>
   <div><h2 data-fr="Du même auteur" data-en="By the same author">Du même auteur</h2><ul><li><a href="https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/" data-fr="Academia to Industry" data-en="Academia to Industry" target="_blank" rel="noopener">Academia to Industry</a></li><li><a href="https://lavalorisation.com/" data-fr="La Valorisation" data-en="La Valorisation" target="_blank" rel="noopener">La Valorisation</a></li><li><a href="https://lavalorisation.com/cvlab" data-fr="CVLab" data-en="CVLab" target="_blank" rel="noopener">CVLab</a></li></ul></div>
 </div></footer>
-<script src="/outils/postuler.js?v=4f34c637"></script>
+<script src="/outils/score.js?v=7022d76c"></script>
+<script src="/outils/cv-file.js?v=a089bda6"></script>
+<script src="/outils/postuler.js?v=1733aae2"></script>
 <script>
 (function(){
   var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}
   document.documentElement.classList.add('js');
-  var TITLES={"fr":"Vérifier une offre d'emploi avec mon profil · L'Après-Thèse","en":"Check a job ad against my profile · L'Après-Thèse"};
+  var TITLES={"fr":"Comparer mon CV à une offre d'emploi · L'Après-Thèse","en":"Compare my CV with a job ad · L'Après-Thèse"};
   
   function show(l){
     lang=l;document.documentElement.lang=l;

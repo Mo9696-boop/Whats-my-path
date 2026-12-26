@@ -7,7 +7,7 @@
 <title>L'Après-Thèse · Diagnostic de carrière gratuit pour les chercheurs</title>
 <meta name="description" content="Un diagnostic de carrière gratuit pour les étudiants en master, doctorants, docteurs et postdocs : 10 questions et 1 facultative, vos pistes parmi 208 métiers hors du monde académique, ce qui vous manque et un plan sur 90 jours.">
 <meta property="og:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
-<meta property="og:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié plus de deux cents. Sept minutes pour savoir lesquels vous correspondent.">
+<meta property="og:description" content="J'ai cartographié 208 métiers hors du monde académique. Sept minutes pour voir lesquels vous sont ouverts et ce qui vous manque.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/">
 <meta property="og:locale" content="fr_FR">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">
 <meta name="twitter:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
-<meta name="twitter:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié plus de deux cents.">
+<meta name="twitter:description" content="J'ai cartographié 208 métiers hors du monde académique. Sept minutes pour voir lesquels vous sont ouverts.">
 <link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css?v=2">
@@ -513,11 +513,11 @@ fr:{
   introBy:'Conçu par',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'Une question pour commencer',text:'Vous êtes en [[master]], en [[thèse]] ou en [[postdoc]]…',sub:'… et vous vous demandez ce qui vous attend hors du monde académique ?',choices:['En master','En thèse','Thèse soutenue','En postdoc','Autre']},
-    q2:{type:'q',id:'q2',eyebrow:'',text:"Savez-vous vraiment quels [[choix]] s'offrent à vous ensuite ?",choices:['Oui, plutôt','Pas vraiment','Aucune idée'],branch:true},
-    no1:{type:'s',id:'no1',text:"La plupart des chercheurs n'en connaissent que [[trois]]."},
-    no2:{type:'s',id:'no2',text:"J'en ai cartographié [[plus de deux cents]]."},
-    yes:{type:'s',id:'yes',text:'Très bien. Reste à vérifier que votre intuition [[tient la route]].'},
-    end:{type:'end',id:'end',eyebrow:'',text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 10 questions, plus 1 facultative. Vous verrez les métiers qui vous correspondent, ce qui vous manque pour y entrer et un plan sur 90 jours.'}
+    q2:{type:'q',id:'q2',eyebrow:'',text:'Savez-vous quels [[métiers]] vous sont ouverts ?',choices:['Oui, assez bien','Seulement quelques-uns','Pas du tout'],branch:true},
+    no1:{type:'s',id:'no1',text:"J'en ai cartographié [[208]], tous hors du monde académique."},
+    no2:{type:'s',id:'no2',text:'Vos réponses sont comparées à ce que chacun [[demande]].'},
+    yes:{type:'s',id:'yes',text:"Très bien. Voyons ce qu'il vous [[manque]] pour y entrer."},
+    end:{type:'end',id:'end',eyebrow:'',text:'Vos pistes, vos manques et [[par où commencer]].',sub:'10 questions, plus 1 facultative. À la fin : vos métiers les plus proches, les compétences à acquérir et un plan sur 90 jours.'}
   },
   qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question facultative',
   optTag:'(facultatif)',back:'← Retour',next:'Continuer',lastQ:'Dernière question',
@@ -601,11 +601,11 @@ en:{
   introBy:'Designed by',
   intro:{
     q1:{type:'q',id:'q1',eyebrow:'One question to start',text:"You're doing a [[Master's]], a [[PhD]] or a [[postdoc]]…",sub:"… and you're wondering what lies beyond academia?",choices:["Master's",'PhD student','PhD completed','Postdoc','Other']},
-    q2:{type:'q',id:'q2',eyebrow:'',text:'Do you really know what [[choices]] you have next?',choices:['Yes, mostly','Not really','No idea'],branch:true},
-    no1:{type:'s',id:'no1',text:'Most researchers only know [[three]].'},
-    no2:{type:'s',id:'no2',text:'I mapped [[more than 200]].'},
-    yes:{type:'s',id:'yes',text:'Good. Time to check whether your instinct [[holds up]].'},
-    end:{type:'end',id:'end',eyebrow:'',text:'This tool is [[made for you]].',sub:'Answer 10 questions, plus 1 optional. See the careers that fit you, what you still need to enter them and a 90-day plan.'}
+    q2:{type:'q',id:'q2',eyebrow:'',text:'Do you know which [[careers]] are open to you?',choices:['Yes, fairly well','Only a few','Not at all'],branch:true},
+    no1:{type:'s',id:'no1',text:'I mapped [[208]] of them, all outside academia.'},
+    no2:{type:'s',id:'no2',text:'Your answers are compared with what each one [[asks for]].'},
+    yes:{type:'s',id:'yes',text:'Good. Now see what you still [[need]] to get in.'},
+    end:{type:'end',id:'end',eyebrow:'',text:'Your options, your gaps and [[where to start]].',sub:'10 questions, plus 1 optional. At the end: your closest careers, the skills to acquire and a 90-day plan.'}
   },
   qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Optional question',
   optTag:'(optional)',back:'← Back',next:'Continue',lastQ:'Last question',
