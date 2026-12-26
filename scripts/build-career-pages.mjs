@@ -404,7 +404,7 @@ function indexPage() {
         ? `<label class="cmp"><input type="checkbox" value="${c.id}" aria-describedby="t-${c.id}"> ${both('Comparer', 'Compare')}</label>`
         : '';
       const words = [c.title.fr, c.title.en, c.description.fr, c.description.en, ...(p ? p.titles : [])].join(' ');
-      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}" data-q="${esc(fold(words))}" data-lv="${levels(c.id)}">
+      return `<li class="card${p ? ' has-page' : ''}" data-id="${c.id}" data-sector="${esc(c.sector)}" data-fields="${esc((c.fields ?? ['any']).join(' '))}" data-q="${esc(fold(words))}" data-lv="${levels(c.id)}"${p?.titles.length ? ` data-t="${esc(p.titles.join('|'))}"` : ''}>
 <h3 id="t-${c.id}">${title}</h3>
 <p class="card-m">${both(sectorName(c.sector, 'fr'), sectorName(c.sector, 'en'))}</p>
 <p class="card-e">${both(cardEntry(c.id, 'fr'), cardEntry(c.id, 'en'))}</p>
@@ -421,10 +421,21 @@ ${cmp}
   const extraCss = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
 html:not(.js) [data-l="en"]::before{content:' / '}
 .filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.25rem 0 .5rem}
-.filters label{max-width:100%;min-width:0;display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
-.filters input{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:240px;max-width:100%}
-.filters label span{max-width:100%}
-.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:230px;max-width:100%}
+.f{position:relative;width:240px;max-width:100%}
+.f label{display:block;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.f input,.f select{font:inherit;box-sizing:border-box;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.f .pick{padding-right:34px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23555' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center}
+.f .pick::placeholder{color:var(--ink);opacity:1}
+.sug{position:absolute;z-index:5;top:100%;left:0;width:340px;max-width:calc(100vw - 32px);max-height:320px;overflow-y:auto;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(20,30,50,.16)}
+.sug.end{left:auto;right:0}
+.sug[hidden]{display:none}
+.sug li{margin:0;padding:10px;border-radius:7px;font-size:15px;line-height:1.35;color:var(--ink);cursor:pointer}
+.sug li small{display:block;font-size:13px;color:var(--body,#444)}
+.sug li:hover{background:#f3f4f7}
+.sug li.on{background:#e8ecf5;box-shadow:inset 3px 0 0 var(--route)}
+.sug li[aria-selected="true"]{font-weight:700}
+.sug li[aria-disabled]{cursor:default;background:none}
+@media (max-width:560px){.f{width:100%}.sug{width:100%}}
 .count{font-size:14px;margin:.25rem 0 1rem}
 .cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .card{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;flex-direction:column}
@@ -457,19 +468,98 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 
   const compareScript = `var SHEETS={},KNOWN=${jsonForScript(comparable)};
   var LBL=${jsonForScript({
-    fr: { rows: { summary: 'En bref', week: 'Une semaine type', has: 'Déjà acquis en recherche', learn: 'À apprendre', routes: 'Comment y entrer', salary: 'Salaire', employers: 'Employeurs', pitfalls: 'Les pièges', notForYou: "Ce n'est pas pour vous si…" }, topic: 'Critère', load: 'Chargement…', err: "La comparaison n'a pas pu être chargée. Réessayez.", link: 'Copier le lien de cette comparaison', copied: 'Lien copié', manual: `Copiez l'adresse affichée dans la barre du navigateur.`, count: '{n} métiers affichés.', one: '1 métier affiché.', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
-    en: { rows: { summary: 'In short', week: 'A typical week', has: 'Already from research', learn: 'To learn', routes: 'How to get in', salary: 'Salary', employers: 'Employers', pitfalls: 'Pitfalls', notForYou: 'Not for you if…' }, topic: 'Topic', load: 'Loading…', err: 'The comparison could not be loaded. Try again.', link: 'Copy the link to this comparison', copied: 'Link copied', manual: 'Copy the address shown in the browser bar.', count: '{n} careers shown.', one: '1 career shown.', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
+    fr: { rows: { summary: 'En bref', week: 'Une semaine type', has: 'Déjà acquis en recherche', learn: 'À apprendre', routes: 'Comment y entrer', salary: 'Salaire', employers: 'Employeurs', pitfalls: 'Les pièges', notForYou: "Ce n'est pas pour vous si…" }, topic: 'Critère', load: 'Chargement…', err: "La comparaison n'a pas pu être chargée. Réessayez.", link: 'Copier le lien de cette comparaison', copied: 'Lien copié', manual: `Copiez l'adresse affichée dans la barre du navigateur.`, count: '{n} métiers affichés.', one: '1 métier affiché.', none: 'Aucun résultat', aka: 'Aussi appelé', list: 'Suggestions', sel: '{n} sur 3 sélectionnés', pick: 'Cochez 2 ou 3 métiers pour les comparer.' },
+    en: { rows: { summary: 'In short', week: 'A typical week', has: 'Already from research', learn: 'To learn', routes: 'How to get in', salary: 'Salary', employers: 'Employers', pitfalls: 'Pitfalls', notForYou: 'Not for you if…' }, topic: 'Topic', load: 'Loading…', err: 'The comparison could not be loaded. Try again.', link: 'Copy the link to this comparison', copied: 'Link copied', manual: 'Copy the address shown in the browser bar.', count: '{n} careers shown.', one: '1 career shown.', none: 'No result', aka: 'Also called', list: 'Suggestions', sel: '{n} of 3 selected', pick: 'Tick 2 or 3 careers to compare them.' },
   })};
   var cur='fr',open=false,asked=false,jump=false;
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
   function picked(){var r=[],bs=document.querySelectorAll('.cmp input:checked');for(var i=0;i<bs.length;i++)r.push(bs[i].value);return r;}
+  function fold(x){return x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/\\u2019/g,"'").toLowerCase();}
+  function words(x){return fold(x).split(/\\s+/).filter(Boolean);}
+  function val(id){return document.getElementById(id).value;}
+  var only='';
+  // does this card pass the level, sector and field filters?
+  function passes(c){
+    var s=val('f-sector'),f=val('f-field'),v=val('f-level'),fs=c.getAttribute('data-fields').split(' ');
+    return (!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&(!v||c.getAttribute('data-lv').split(' ').indexOf(v)>=0);
+  }
+  // one or two letters (IA, RH) must start a word, otherwise "ia" also finds "commercial"
+  function has(t,w){if(w.length>2)return t.indexOf(w)>=0;for(var i=t.indexOf(w);i>=0;i=t.indexOf(w,i+1))if(!i||!/[a-z0-9]/.test(t.charAt(i-1)))return true;return false;}
   function filter(){
-    var s=document.getElementById('f-sector').value,f=document.getElementById('f-field').value,v=document.getElementById('f-level').value,n=0;
-    var q=document.getElementById('f-q').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/\\s+/).filter(Boolean);
-    var cs=document.querySelectorAll('.card');
-    for(var i=0;i<cs.length;i++){var c=cs[i],fs=c.getAttribute('data-fields').split(' '),t=c.getAttribute('data-q'),lv=c.getAttribute('data-lv').split(' ');
-      var ok=(!s||c.getAttribute('data-sector')===s)&&(!f||fs.indexOf('any')>=0||fs.indexOf(f)>=0)&&(!v||lv.indexOf(v)>=0)&&q.every(function(w){return t.indexOf(w)>=0;});c.hidden=!ok;if(ok)n++;}
+    var q=words(val('f-q')),n=0,cs=document.querySelectorAll('.card');
+    for(var i=0;i<cs.length;i++){var c=cs[i],t=c.getAttribute('data-q');
+      var ok=passes(c)&&(only?c.getAttribute('data-id')===only:q.every(function(w){return has(t,w);}));c.hidden=!ok;if(ok)n++;}
     document.getElementById('count').textContent=n===1?LBL[cur].one:LBL[cur].count.replace('{n}',n);
+  }
+  // 0: starts with the text, 1: every typed word starts a word, 2: found inside words (3 letters or more), -1: no
+  function rank(text,q){
+    var t=fold(text),ws=words(q);if(!ws.length)return 0;
+    if(t.indexOf(ws.join(' '))===0)return 0;
+    var ps=t.split(/[^a-z0-9&+]+/);
+    if(ws.every(function(w){return ps.some(function(p){return p.indexOf(w)===0;})||(/[^a-z0-9&+]/.test(w)&&t.indexOf(w)>=0);}))return 1;
+    return ws.every(function(w){return w.length>2&&t.indexOf(w)>=0;})?2:-1;
+  }
+  function cardTitle(c){return c.querySelector('h3 [data-l="'+cur+'"]').textContent;}
+  function titlesFor(q){
+    var r=[],cs=document.querySelectorAll('.card');if(!words(q).length)return r;
+    for(var i=0;i<cs.length;i++){var c=cs[i];if(!passes(c))continue;
+      var t=cardTitle(c),k=rank(t,q),aka='';
+      if(k<0||k>1){var as=(c.getAttribute('data-t')||'').split('|');for(var j=0;j<as.length;j++){var a=as[j]?rank(as[j],q):-1;if(a>=0&&a<2){k=2;aka=as[j];break;}}if(k===2&&!aka)k=3;}
+      if(k>=0)r.push({v:c.getAttribute('data-id'),t:t,aka:aka,k:k,i:i});}
+    return r.sort(function(a,b){return a.k-b.k||a.i-b.i;}).slice(0,8);
+  }
+  // one text field with a list of suggestions under it
+  function combo(input,o){
+    var ul=document.createElement('ul'),items=[],at=-1;
+    ul.className='sug';ul.id=input.id+'-list';ul.hidden=true;ul.setAttribute('role','listbox');ul.setAttribute('aria-label',LBL[cur].list);input.parentNode.appendChild(ul);
+    input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls',ul.id);input.setAttribute('aria-expanded','false');
+    function close(){ul.hidden=true;at=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');}
+    function mark(n,keep){var ls=ul.children;if(ls[at])ls[at].classList.remove('on');at=n;
+      if(items[at]){ls[at].classList.add('on');input.setAttribute('aria-activedescendant',ls[at].id);if(!keep){var l=ls[at],b=l.offsetTop+l.offsetHeight;if(l.offsetTop<ul.scrollTop)ul.scrollTop=l.offsetTop;else if(b>ul.scrollTop+ul.clientHeight)ul.scrollTop=b-ul.clientHeight;}}
+      else input.removeAttribute('aria-activedescendant');}
+    function show(q){
+      items=o.items(q);if(!items.length&&!o.strict){close();return;}
+      ul.setAttribute('aria-label',LBL[cur].list);
+      ul.innerHTML=items.length?items.map(function(x,i){return '<li role="option" id="'+ul.id+'-'+i+'" data-i="'+i+'" aria-selected="'+(o.value&&o.value()===x.v)+'">'+esc(x.t)+(x.aka?'<small>'+esc(LBL[cur].aka+(cur==='fr'?'\\u00a0: ':': ')+x.aka)+'</small>':'')+'</li>';}).join(''):'<li role="option" aria-disabled="true" aria-selected="false">'+esc(LBL[cur].none)+'</li>';
+      ul.hidden=false;input.setAttribute('aria-expanded','true');ul.scrollTop=0;at=-1;
+      ul.classList.remove('end');if(ul.getBoundingClientRect().right>document.documentElement.clientWidth)ul.classList.add('end');
+      if(o.strict&&words(q).length)mark(0);
+    }
+    function pick(i){var x=items[i];close();if(x)o.pick(x);}
+    input.addEventListener('input',function(){if(o.typed)o.typed();show(input.value);});
+    if(o.strict){
+      input.addEventListener('focus',function(){input.select();});
+      input.addEventListener('click',function(){if(ul.hidden)show('');});
+    }
+    input.addEventListener('blur',function(){close();if(o.sync)o.sync();});
+    input.addEventListener('keydown',function(e){
+      if(e.isComposing)return;
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+        e.preventDefault();var d=e.key==='ArrowDown'?1:-1;
+        if(ul.hidden){show(o.strict?'':input.value);if(ul.hidden)return;}
+        if(items.length)mark(at<0?(d>0?0:items.length-1):(at+d+items.length)%items.length);
+      }else if(e.key==='Enter'){if(!ul.hidden){e.preventDefault();if(at>=0)pick(at);else close();}}
+      else if(e.key==='Tab'){if(o.strict&&!ul.hidden&&at>=0)pick(at);}
+      else if(e.key==='Escape'&&!ul.hidden){e.preventDefault();close();if(o.sync)o.sync();}
+    });
+    // keep the focus in the field while the list is clicked or scrolled
+    ul.addEventListener('mousedown',function(e){e.preventDefault();});
+    ul.addEventListener('click',function(e){var l=e.target.closest('[data-i]');if(l)pick(+l.getAttribute('data-i'));});
+  }
+  var syncs=[];
+  function setUp(){
+    var qi=document.getElementById('f-q');
+    combo(qi,{items:titlesFor,typed:function(){only='';filter();},pick:function(x){only=x.v;qi.value=x.t;filter();}});
+    ['f-level','f-sector','f-field'].forEach(function(id){
+      var sel=document.getElementById(id),input=document.createElement('input');
+      input.type='text';input.id=id+'-q';input.className='pick';input.autocomplete='off';input.spellcheck=false;
+      sel.parentNode.insertBefore(input,sel);sel.hidden=true;document.querySelector('label[for="'+id+'"]').htmlFor=input.id;
+      function sync(){input.placeholder=sel.options[0].textContent;input.value=sel.value?sel.options[sel.selectedIndex].textContent:'';}
+      syncs.push(sync);
+      combo(input,{strict:true,value:function(){return sel.value;},sync:function(){if(!input.value.trim()&&sel.value){sel.value='';filter();}sync();},
+        items:function(q){var r=[],all=!words(q).length;for(var i=0;i<sel.options.length;i++){var t=sel.options[i].textContent,k=rank(t,q);if(all||(i&&k>=0))r.push({v:sel.options[i].value,t:t,k:all?0:k,i:i});}return r.sort(function(a,b){return a.k-b.k||a.i-b.i;});},
+        pick:function(x){sel.value=x.v;sync();filter();}});
+    });
   }
   function bar(){
     var p=picked(),bs=document.querySelectorAll('.cmp input');
@@ -504,13 +594,14 @@ html:not(.js) [data-l="en"]::before{content:' / '}
   }
   function onLang(l){cur=l;
     var os=document.querySelectorAll('option[data-fr]');for(var i=0;i<os.length;i++)os[i].textContent=os[i].getAttribute('data-'+l);
-    var qi=document.getElementById('f-q');if(qi)qi.placeholder=qi.getAttribute('data-ph-'+l);
+    var qi=document.getElementById('f-q');if(qi){qi.placeholder=qi.getAttribute('data-ph-'+l);
+      if(!syncs.length)setUp();syncs.forEach(function(f){f();});
+      if(only)qi.value=cardTitle(document.querySelector('.card[data-id="'+only+'"]'));}
     if(!asked){asked=true;
       var ids=(new URLSearchParams(location.search).get('comparer')||'').split(',').filter(function(x,i,a){return KNOWN.indexOf(x)>=0&&a.indexOf(x)===i;}).slice(0,3);
       if(ids.length>1){ids.forEach(function(x){document.querySelector('.cmp input[value="'+x+'"]').checked=true;});open=true;jump=true;}}
     if(document.getElementById('count'))filter();if(document.getElementById('cmp-state'))bar();}
-  document.addEventListener('change',function(e){var t=e.target;if(t.id==='f-sector'||t.id==='f-field'||t.id==='f-level')filter();else if(t.closest&&t.closest('.cmp'))bar();});
-  document.addEventListener('input',function(e){if(e.target.id==='f-q')filter();});
+  document.addEventListener('change',function(e){var t=e.target;if(t.closest&&t.closest('.cmp'))bar();});
   document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     if(t.id==='cmp-go'){render();var o=document.getElementById('cmp-out');o.scrollIntoView({behavior:'smooth',block:'start'});o.focus({preventScroll:true});}
     if(t.id==='cmp-close')shut();
@@ -536,10 +627,10 @@ ${header('/metiers/')}
   )}</p>
 
 <div class="filters" role="search">
-  <label for="f-q">${both('Rechercher', 'Search')}<input type="search" id="f-q" autocomplete="off" data-ph-fr="Un intitulé, un mot-clé…" data-ph-en="A job title, a keyword…" placeholder="Un intitulé, un mot-clé…"></label>
-  <label for="f-level">${both('Mon niveau', 'My level')}<select id="f-level">${[['', 'Tous les niveaux', 'All levels'], ['m', 'Master', "Master's"], ['m0', 'Master, sans expérience', "Master's, no experience"], ['d0', 'Doctorat, sans expérience', 'Doctorate, no experience']].map(([v, fr, en]) => `<option value="${v}" data-fr="${esc(fr)}" data-en="${esc(en)}">${esc(fr)}</option>`).join('')}</select></label>
-  <label for="f-sector">${both('Secteur', 'Sector')}<select id="f-sector"><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option>${sectorOpts}</select></label>
-  <label for="f-field">${both('Discipline', 'Field')}<select id="f-field"><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option>${fieldOptsHTML}</select></label>
+  <div class="f"><label for="f-q">${both('Rechercher', 'Search')}</label><input type="search" id="f-q" autocomplete="off" data-ph-fr="Un intitulé, un mot-clé…" data-ph-en="A job title, a keyword…" placeholder="Un intitulé, un mot-clé…"></div>
+  <div class="f"><label for="f-level">${both('Mon niveau', 'My level')}</label><select id="f-level">${[['', 'Tous les niveaux', 'All levels'], ['m', 'Master', "Master's"], ['m0', 'Master, sans expérience', "Master's, no experience"], ['d0', 'Doctorat, sans expérience', 'Doctorate, no experience']].map(([v, fr, en]) => `<option value="${v}" data-fr="${esc(fr)}" data-en="${esc(en)}">${esc(fr)}</option>`).join('')}</select></div>
+  <div class="f"><label for="f-sector">${both('Secteur', 'Sector')}</label><select id="f-sector"><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option>${sectorOpts}</select></div>
+  <div class="f"><label for="f-field">${both('Discipline', 'Field')}</label><select id="f-field"><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option>${fieldOptsHTML}</select></div>
 </div>
 <p class="count"><span id="count" aria-live="polite"></span> ${both(`Cochez «${NB}Comparer${NB}» sur 2 ou 3 fiches pour les voir côte à côte.`, 'Tick "Compare" on 2 or 3 pages to see them side by side.')}</p>
 
