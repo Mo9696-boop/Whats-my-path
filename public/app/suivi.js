@@ -5,7 +5,7 @@
   var T = {
     fr: {
       none: "Aucun résultat gardé sur ce navigateur.", start: 'Faire le diagnostic', from: 'Résultat du ', bilan: 'Où en êtes-vous ? Trois questions anonymes', open: 'Ouvrir mon résultat', plan: ' actions cochées sur ',
-      noCareer: "Rien pour l'instant. Sur votre résultat, choisissez « Me correspond » ou « À creuser » sous un métier.", remove: 'Retirer', compare: 'Comparer côte à côte', sheet: 'Voir la fiche',
+      noCareer: "Rien pour l'instant. Sur votre résultat, choisissez « Me correspond » ou « À creuser » sous un métier.", remove: 'Retirer', act: "Passer à l'action", firm: "Fiche de l'entreprise", compare: 'Comparer côte à côte', sheet: 'Voir la fiche',
       fits: 'me correspond', explore: 'à creuser', update: 'Recalculer mon résultat', busy: 'Calcul…', noKey: "Pour recalculer, il faut un résultat gardé sur ce navigateur.",
       same: 'Résultat recalculé. Vos trois premières pistes ne changent pas.', moved: 'Résultat recalculé. Vos trois premières pistes : ', fail: 'Le calcul a échoué. Rien n\'a changé : réessayez.', old: 'Ce résultat vient d\'un ancien questionnaire. Refaites le diagnostic pour le mettre à jour.', full: 'Votre résultat compte déjà 15 compétences, le maximum.',
       noApp: "Aucune candidature notée.", status: { todo: 'À envoyer', sent: 'Envoyée', chased: 'Relancée', interview: 'Entretien', offer: 'Offre reçue', no: 'Refus' }, since: 'depuis le ', del: 'Supprimer', ad: "Voir l'annonce", stLabel: 'Où en est la candidature : ', badUrl: "L'adresse doit commencer par http.", needTitle: 'Indiquez au moins le poste.', saved: 'Ajoutée.', noStore: 'Ce navigateur refuse de garder des données. Rien n\'a été noté.',
@@ -13,7 +13,7 @@
     },
     en: {
       none: 'No result kept on this browser.', start: 'Take the assessment', from: 'Result of ', bilan: 'Where are you now? Three anonymous questions', open: 'Open my result', plan: ' actions ticked out of ',
-      noCareer: 'Nothing yet. On your result, choose "Fits me" or "Explore further" under a career.', remove: 'Remove', compare: 'Compare side by side', sheet: 'See the career page',
+      noCareer: 'Nothing yet. On your result, choose "Fits me" or "Explore further" under a career.', remove: 'Remove', act: 'Take action', firm: 'Company record', compare: 'Compare side by side', sheet: 'See the career page',
       fits: 'fits me', explore: 'to explore', update: 'Recalculate my result', busy: 'Calculating…', noKey: 'Recalculating needs a result kept on this browser.',
       same: 'Result recalculated. Your first three paths do not change.', moved: 'Result recalculated. Your first three paths: ', fail: 'The calculation failed. Nothing changed: try again.', old: 'This result comes from an older questionnaire. Take the assessment again to update it.', full: 'Your result already has 15 skills, the maximum.',
       noApp: 'No application noted.', status: { todo: 'To send', sent: 'Sent', chased: 'Followed up', interview: 'Interview', offer: 'Offer received', no: 'Rejected' }, since: 'since ', del: 'Delete', ad: 'See the ad', stLabel: 'Status of the application: ', badUrl: 'The address must start with http.', needTitle: 'Enter at least the job title.', saved: 'Added.', noStore: 'This browser refuses to keep data. Nothing was noted.',
@@ -58,7 +58,7 @@
     var ul = add(el('ul', undefined, 'rows'));
     ids.forEach(function (id) {
       var c = S.careers[id], li = el('li'), p = el('p', title(c.t, id) + ', ' + T[lang][c.s], 't');
-      var row = add(el('p'), c.slug ? link('/metiers/' + encodeURIComponent(c.slug), t('sheet')) : null, document.createTextNode(' '), button(t('remove'), function () {
+      var row = add(el('p'), c.slug ? link('/metiers/' + encodeURIComponent(c.slug), t('sheet')) : null, document.createTextNode(' '), has(TITLES, id) ? link('/explorer?metier=' + encodeURIComponent(id), t('act')) : null, document.createTextNode(' '), button(t('remove'), function () {
         var S2 = Store.read(), next = Object.assign({}, S2.careers); delete next[id]; Store.write({ careers: next }); show(); }, title(c.t, id)));
       add(ul, add(li, p, row));
     });
@@ -108,12 +108,12 @@
       var name = a.t + (a.c ? ', ' + a.c : ''), sel = document.createElement('select'); sel.setAttribute('aria-label', nb(T[lang].stLabel + name));
       Object.keys(T[lang].status).forEach(function (k) { var o = el('option', T[lang].status[k]); o.value = k; o.selected = k === a.s; add(sel, o); });
       sel.addEventListener('change', function () { edit(a.id, { s: sel.value, d: today() }); });
-      var row = add(el('p', undefined, 'app'), sel, el('span', T[lang].since + day(a.d)), safeUrl(a.u) ? ext(a.u) : null, button(t('del'), function () { edit(a.id, null); }, name));
+      var row = add(el('p', undefined, 'app'), sel, el('span', T[lang].since + day(a.d)), safeUrl(a.u) ? ext(a.u, a.k === 'spont' ? 'firm' : 'ad') : null, button(t('del'), function () { edit(a.id, null); }, name));
       add(ul, add(el('li'), el('p', name, 't'), row));
     });
     add(box, ul);
   }
-  function ext(u) { var a = link(u, t('ad')); a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }
+  function ext(u, k) { var a = link(u, t(k)); a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }
   function edit(id, patch) {
     Store.write({ apps: Store.read().apps.reduce(function (out, x) { if (x.id !== id) out.push(x); else if (patch) out.push(Object.assign({}, x, patch)); return out; }, []) }); show();
   }

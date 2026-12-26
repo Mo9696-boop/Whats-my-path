@@ -83,6 +83,13 @@ function wayHTML(j){
   return`<div class="way"><p>${j.skills?`<b>${tt('wayHave',have.length,n)}</b> ${miss.length?tt('wayNext',low(knowShort(miss[0]))):tt('wayAll')}`:tt('wayAsk',n)}</p>
     <ol>${[...have,...miss].map((id,i)=>`<li${i<have.length?' class="h"':j.skills&&i===have.length?' class="n"':''}>${esc(knowShort(id))}</li>`).join('')}<li class="end" aria-hidden="true"><span>${esc(tx(j.title))}</span></li></ol></div>`;
 }
+/** What to do about this career, one page further: closed by default so that the first screen stays simple. */
+const ACTS=[['competences','actSkills'],['regions','actRegions'],['entreprises','actEmployers'],['offres','actOffers'],['formations','actTraining']];
+function actHTML(j){
+  if(!pageOf(j.id))return'';
+  const id=encodeURIComponent(j.id);
+  return`<details class="fold act"><summary>${tt('actH')}</summary><ul class="act-l">${ACTS.map(([h,k])=>`<li><a href="/explorer?metier=${id}#${h}">${tt(k)}</a></li>`).join('')}<li><a href="/cv">${tt('actCv')}</a></li><li><a href="/entretien?metier=${id}">${tt('actTalk')}</a></li></ul></details>`;
+}
 /** The path being looked at: the first one, or the alternative the reader opened. */
 function leadHTML(j,first){
   const f=j.fit,task=f.task&&(f.task[LANG]||f.task.fr),page=pageOf(j.id),next=nextHTML(j);
@@ -98,6 +105,7 @@ function leadHTML(j,first){
       <h3>${tt('limitH')}</h3><ul class="lead-l no"><li>${esc(limitText(f))}</li><li>${tk('effort',f.effort)}</li></ul>
     </div></div>
     ${wayHTML(j)}
+    ${actHTML(j)}
     ${feedbackHTML(j)}
   </article>`;
 }
@@ -198,7 +206,7 @@ function takeResult(d){
 /** Kept in this browser so that a refresh or another visit does not lose the result. */
 function rememberResult(){
   if(!state.deleteToken||!state.result)return;
-  Store.write({key:state.deleteToken,first:state.result.careers?.[0]?.title,date:Store.read().key===state.deleteToken?Store.read().date:new Date().toISOString().slice(0,10)});
+  Store.write({know:state.answers?.know||null,key:state.deleteToken,first:state.result.careers?.[0]?.title,date:Store.read().key===state.deleteToken?Store.read().date:new Date().toISOString().slice(0,10)});
 }
 async function openOwner(key,refine){
   if(!isResultToken(key)){state.view='missing';render();return;}
@@ -249,7 +257,7 @@ async function relink(){
 }
 function forgetResult(){
   if(!confirm(t('confirmForget')))return;
-  Store.write({key:null,first:null,date:null,target:null});state.deleteToken=null;render();
+  Store.write({key:null,first:null,date:null,target:null,know:null});state.deleteToken=null;render();
   const m=document.getElementById('link-msg');if(m)m.textContent=t('forgotten');
 }
 async function deleteMyResult(){
@@ -258,7 +266,7 @@ async function deleteMyResult(){
   const r=await api('POST','/api/owner',{key:state.deleteToken,action:'delete'});
   if(r.status===200||r.status===404){ // 404: already deleted
     clearPlans();
-    if(Store.read().key===state.deleteToken)Store.write({key:null,first:null,date:null,target:null,plan:null,measure:null});
+    if(Store.read().key===state.deleteToken)Store.write({key:null,first:null,date:null,target:null,plan:null,measure:null,know:null});
     clearResultParam();state=freshState();state.view='deleted';render();return;
   }
   if(btn){btn.disabled=false;btn.textContent=t('del');}
@@ -319,7 +327,7 @@ async function aimAt(id){
 }
 function planHeadHTML(careers){
   const cur=planTarget();
-  return`<label class="aim"><span>${tt('planFor')}</span><select id="aim-sel">${careers.map(j=>`<option value="${esc(j.id)}"${j.id===cur?' selected':''}>${esc(tx(j.title))}</option>`).join('')}</select></label><p id="plan-msg" role="status"></p>`;
+  return`<label class="aim"><span>${tt('planFor')}</span><select id="aim-sel">${careers.map(j=>`<option value="${esc(j.id)}"${j.id===cur?' selected':''}>${esc(tx(j.title))}</option>`).join('')}</select></label>${pageOf(cur)?`<p class="plan-act"><a href="/explorer?metier=${encodeURIComponent(cur)}">${tt('planAct')}</a></p>`:''}<p id="plan-msg" role="status"></p>`;
 }
 
 document.addEventListener('click',e=>{

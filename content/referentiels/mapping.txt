@@ -1,0 +1,209 @@
+# career | ROME code | e exact, c close, r to review | ESCO occupation (English label) | e/c/r | BMO family (FAP 2021) | employer groups | training keywords (fr)
+r-d-scientist|H1206|c|research engineer|c|N1X90|rdlife,rd,pharma|management de l'innovation
+r-d-engineer|H1206|e|research engineer|e|N1X90|rd,eng|management de l'innovation
+applied-research-engineer|H1206|c|research engineer|e|N1X90|rd,eng|management de l'innovation
+phd-research-scientist-industry|H1206|c|research engineer|c|N1X90|rd,rdlife,pharma|management de l'innovation
+r-d-department-director|H1218|c|research and development manager|e|N1X90|rd,pharma,rdlife|management de l'innovation
+biotechnology-engineer|H1206|c|bioengineer|c|N1X90|rdlife,pharma|biotechnologies
+r-d-project-manager|H1218|e|research and development manager|c|N1X90|rd,rdlife,pharma|gestion de projet
+formulation-galenical-scientist|H1220|c|industrial pharmacist|r|N1X90|pharma,rdlife|formulation chimie
+formulation-engineer|H1206|c|cosmetic chemist|r|N1X90|pharma,cosm,chem|formulation chimie
+analytical-development-scientist|H1206|c|analytical chemist|e|N1X90|pharma,test,rdlife|chimie analytique
+in-vitro-pharmacologist|H1206|c|pharmacologist|e|N1X90|rdlife,pharma|pharmacologie
+study-director-glp|H1206|c|pharmacologist|c|N1X90|rdlife,test|pharmacologie
+non-clinical-toxicologist|H1206|c|toxicologist|e|N1X90|rdlife,pharma,test|toxicologie
+medicinal-chemist|H1206|c|chemist|c|N1X90|pharma,rdlife,chem|chimie
+molecular-cell-biologist|H1206|c|biologist|c|N1X90|rdlife,pharma|biologie moléculaire
+immunology-oncology-scientist|H1206|c|immunologist|c|N1X90|rdlife,pharma|immunologie
+microbiologist|H1206|c|microbiologist|e|N1X90|rdlife,food,test|microbiologie
+competitive-intelligence-analyst|M1407|e|business intelligence manager|r|R4X90|consult,pharma,rd|veille stratégique
+clinical-research-associate|H1211|e|clinical trial assistant|c|N0X70|rdlife,pharma,clin|recherche clinique
+clinical-research-coordinator|H1223|e|clinical trial assistant|c|N1X90|clin,rdlife,pharma|recherche clinique
+clinical-project-manager|H1219|e|-|r|N1X90|rdlife,pharma,clin|recherche clinique
+clinical-development-manager|H1213|e|-|r|N1X90|pharma,rdlife|recherche clinique
+clinical-studies-project-lead|H1219|c|-|r|N1X90|rdlife,pharma,clin|recherche clinique
+medical-writer|H1226|e|medical writer|e|N1X90|pharma,rdlife,commed|rédaction scientifique
+medical-affairs-director|H1104|e|-|r|N1X90|pharma,med|affaires médicales
+medical-science-liaison-msl|M1710|e|-|r|R4X90|pharma,med|affaires médicales
+medical-information-manager|M1712|c|-|r|R4X90|pharma,med|information médicale
+pharmacovigilance-specialist|H1514|e|-|r|H1X93|pharma,rdlife|pharmacovigilance
+materiovigilance-specialist|H1529|e|-|r|H1X93|med|dispositifs médicaux
+cosmetovigilance-specialist|H1514|r|-|r|H1X93|cosm|cosmétologie
+clinical-specialist-medtech|D1412|r|medical sales representative|r|R4X91|med,medtrade|dispositifs médicaux
+medical-ethics-compliance-officer|H1519|e|-|r|H1X93|pharma,med|conformité
+pharmacoepidemiology-rwe-lead|H1216|e|epidemiologist|c|N1X90|rdlife,pharma,consult|épidémiologie
+medical-communications-lead|E1112|c|communication manager|c|U0X90|commed,pharma|communication santé
+health-outcomes-researcher|M1408|e|economist|r|L5X93|pharma,consult|économie de la santé
+patient-engagement-manager|M1713|e|-|r|R4X90|pharma,assoc|éducation thérapeutique
+bioproduction-engineer|H1242|c|pharmaceutical engineer|c|H1X93|pharma,rdlife|bioproduction
+industrial-development-lead-bioproduction|H1242|e|pharmaceutical engineer|c|H1X93|pharma,rdlife|bioproduction
+process-development-scientist|H1402|c|process engineer|c|H1X93|pharma,rdlife|bioproduction
+production-sector-manager|H2502|e|industrial production manager|e|H1X90|pharma,cosm,chem|management de production
+industrial-methods-engineer|H1402|c|industrial engineer|c|H1X93|pharma,mech|amélioration continue
+aseptic-fill-finish-lead|H2502|r|pharmaceutical engineer|r|H1X90|pharma|bonnes pratiques de fabrication
+quality-assurance-specialist-gmp|H1508|c|pharmaceutical quality specialist|e|H1X93|pharma,med|assurance qualité
+quality-control-scientist|H1517|c|pharmaceutical quality specialist|c|H1X93|pharma,test|contrôle qualité
+qualification-validation-officer|H1511|e|-|r|H1X93|pharma,eng|qualification validation
+quality-systems-manager|H1502|e|industrial quality manager|e|H1X93|pharma,med,mech|management de la qualité
+regulatory-affairs-specialist|H1507|e|regulatory affairs manager|c|H1X93|pharma,med|industries de santé
+cmc-regulatory-affairs-manager|H1509|e|regulatory affairs manager|e|H1X93|pharma,rdlife|industries de santé
+regulatory-compliance-officer-prrc|H1509|c|regulatory affairs manager|c|H1X93|med|dispositifs médicaux
+qara-engineer|H1520|c|quality engineer|c|H1X93|med|dispositifs médicaux
+data-protection-officer-health|K1906|e|data protection officer|e|L5X91|clin,itserv,consult|protection des données
+market-access-manager|M1708|c|-|r|R4X90|pharma,med,consult|accès au marché
+pricing-reimbursement-manager|M1408|c|pricing specialist|c|L5X93|pharma,consult|économie de la santé
+gmp-quality-auditor|H1515|e|-|r|H1X93|pharma,test,consult|audit qualité
+capa-quality-risk-specialist|H1520|c|quality engineer|c|H1X93|pharma,med|gestion des risques qualité
+industrial-analysis-lab-director|H1501|e|-|r|N1X90|test,pharma|contrôle qualité
+ivd-assay-development-scientist|H1206|c|biochemical engineer|r|N1X90|ivd,rdlife|biologie médicale
+cosmetic-formulator|H1206|c|cosmetic chemist|e|N1X90|cosm|cosmétologie
+cosmetic-packaging-engineer|H1206|c|packaging production manager|r|N1X90|cosm|matériaux
+cosmetic-safety-assessor|H1206|r|toxicologist|c|N1X90|cosm,test|toxicologie
+agronomy-r-d-engineer|A1303|e|agronomist|c|A2X90|agro,rdlife|agronomie
+agri-food-process-engineer|H1402|c|food production engineer|e|H1X93|food|agroalimentaire
+food-quality-safety-specialist|H1310|c|food safety specialist|e|H1X93|food|sécurité des aliments
+food-regulatory-affairs-specialist|H1507|c|food regulatory advisor|e|H1X93|food|sécurité des aliments
+flavorist|H1505|c|fragrance chemist|c|-|aroma,cosm|formulation chimie
+sensory-analyst|H1505|c|sensory scientist|e|-|food,cosm,test|agroalimentaire
+plant-breeding-seed-scientist|A1303|c|agronomist|c|A2X90|agro|agronomie
+animal-nutrition-specialist|A1303|c|animal feed nutritionist|e|A2X90|feed|agronomie
+fermentation-oenology-technologist|A1423|c|oenologist|e|A2X90|wine|œnologie
+bioinformatician|H1215|e|bioinformatics scientist|e|N1X90|rdlife,pharma,itdev|bioinformatique
+computational-biologist-chemoinformatician|H1215|c|bioinformatics scientist|c|N1X90|rdlife,pharma,itdev|bioinformatique
+biostatistician|K2403|e|statistician|c|N1X90|rdlife,pharma|statistiques
+clinical-data-manager|H1223|r|clinical informatics manager|r|N1X90|rdlife,pharma|recherche clinique
+data-scientist|M1405|e|data scientist|e|M2X90|itdev,itserv,bank|data scientist
+data-analyst|M1419|e|data analyst|e|M2X90|itdev,itserv,bank|data analyst
+data-engineer|M1811|e|data engineer|e|M2X90|itdev,itserv|data engineer
+data-architect|M1868|c|database designer|c|M2X90|itserv,itdev|architecture de données
+head-of-data|M1423|e|chief data officer|e|M2X91|itdev,bank,pharma|gouvernance des données
+ai-engineer|M1889|e|artificial intelligence engineer|e|M2X90|itdev,itserv,rd|intelligence artificielle
+machine-learning-engineer|M1889|e|artificial intelligence engineer|c|M2X90|itdev,itserv,rd|machine learning
+deep-learning-engineer|M1889|c|artificial intelligence engineer|c|M2X90|itdev,rd|deep learning
+generative-ai-llm-engineer|M1889|c|artificial intelligence engineer|c|M2X90|itdev,itserv|IA générative
+mlops-engineer|M1889|c|artificial intelligence engineer|r|M2X90|itdev,itserv|DevOps
+computer-vision-engineer|M1889|c|computer vision engineer|e|M2X90|itdev,rd,instr|traitement du signal
+machine-learning-scientist|M1889|c|computer scientist|c|M2X90|itdev,rd|machine learning
+applied-mathematics-engineer|K2408|c|mathematician|c|N1X90|rd,eng,itdev|mathématiques appliquées
+quantitative-analyst|M1201|c|financial analyst|r|QAX01|bank,fund,insur|finance quantitative
+quantum-engineer|H1206|r|physicist|r|N1X90|rd,instr,itdev|physique fondamentale
+software-engineer|M1805|e|software developer|e|M2X90|itdev,itserv|développeur logiciel
+embedded-firmware-engineer|M1892|e|embedded systems software developer|e|M2X90|itdev,instr,eng|systèmes embarqués
+industrial-it-engineer|M1892|c|automation engineer|r|M2X90|eng,itserv,mech|informatique industrielle
+devops-engineer|M1827|e|cloud DevOps engineer|e|M2X90|itserv,itdev|DevOps
+cloud-it-systems-architect|M1839|c|ICT system architect|e|M2X90|itserv,itdev|architecture cloud
+cybersecurity-engineer|M1856|e|ICT security technician|c|M2X93|itserv,itdev|cybersécurité
+application-integrator|M1813|e|ICT system integration consultant|c|M2X90|itserv,itdev|ingénierie système
+product-owner|M1864|e|ICT product manager|c|M2X91|itdev,itserv|product owner
+connected-medical-applications-manager|M1880|c|ICT product manager|r|M2X91|itdev,med|e-santé
+digital-health-solutions-manager|M1880|c|digital transformation manager|r|M2X93|itdev,med,clin|e-santé
+iot-architect|M1845|e|ICT system architect|c|M2X90|itserv,itdev,instr|internet des objets
+erp-mes-cmms-engineer|M1806|c|ICT consultant|c|M2X93|itserv,mech|management des systèmes d'information
+industrial-it-validation-engineer|H1511|c|-|r|H1X93|pharma,itserv,eng|qualification validation
+cto-vp-engineering|M1803|c|chief technology officer|e|M2X91|itdev,rd|management des systèmes d'information
+medical-device-rd-engineer|H1206|c|medical device engineer|e|N1X90|med|dispositifs médicaux
+medical-electronics-engineer|H1206|c|electronics engineer|c|N1X90|med,instr|électronique
+verification-validation-engineer|H1230|e|test engineer|c|N1X90|med,aero,eng|test et validation
+systems-engineer|H1206|c|energy systems engineer|r|N1X90|aero,instr,eng|ingénierie système
+biomaterials-implants-engineer|H1206|c|biomedical engineer|c|N1X90|med|biomatériaux
+application-engineer|H1101|c|application engineer|e|H1X92|instr,med,eng|management des systèmes d'information
+photonics-optics-engineer|H1206|c|photonics engineer|e|N1X90|optic,instr|optique
+optronics-engineer|H1206|c|optoelectronic engineer|e|N1X90|optic,instr,aero|optronique
+semiconductor-process-engineer|H1402|c|process engineer|c|H1X93|semi|microélectronique
+semiconductor-integration-engineer|H1402|c|microelectronics engineer|c|H1X93|semi|microélectronique
+device-characterization-engineer|H1206|c|microelectronics engineer|c|N1X90|semi,instr|microélectronique
+analog-electronics-engineer|H1206|c|electronics engineer|c|N1X90|semi,instr|électronique
+ic-design-engineer|H1206|c|integrated circuit design engineer|e|N1X90|semi,eng|microélectronique
+rf-microwave-engineer|H1206|c|electronics engineer|c|N1X90|instr,telecom,aero|électronique
+sensors-mems-engineer|H1206|c|sensor engineer|e|N1X90|semi,instr|mesures physiques
+mechatronics-engineer|H1206|c|mechatronics engineer|e|N1X90|mech,med,auto|mécatronique
+acoustics-rd-engineer|H1206|c|acoustical engineer|e|N1X90|eng,auto,instr|acoustique
+mechanical-design-engineer|H1206|c|mechanical engineer|e|N1X90|eng,mech,auto|conception mécanique
+computational-scientist|H1206|c|calculation engineer|c|N1X90|eng,aero,itdev|simulation numérique
+structural-analysis-engineer|F1112|c|material stress analyst|c|N1X90|eng,aero|génie mécanique
+thermal-engineer|H1206|c|thermal engineer|e|N1X90|eng,energy,auto|thermique
+fluid-dynamics-engineer|H1206|c|aerodynamics engineer|c|N1X90|eng,aero,energy|mécanique des fluides
+aerospace-propulsion-engineer|H1206|c|aerospace engineer|e|N1X90|aero,eng|aéronautique
+space-systems-engineer|H1206|c|aerospace engineer|c|N1X90|aero|aéronautique
+automation-controls-engineer|H1206|c|automation engineer|e|N1X90|eng,mech|automatisme
+robotics-engineer|H1206|c|robotics engineer|e|N1X90|mech,eng,rd|robotique
+electromechanical-engineer|H1206|c|electromechanical engineer|e|N1X90|mech,eng|électromécanique
+industrialization-methods-engineer|H1402|e|industrial engineer|c|H1X93|mech,aero,auto|industrialisation
+materials-metallurgy-engineer|H1206|c|materials engineer|e|N1X90|metal,aero,rd|matériaux
+composites-polymers-engineer|H1206|c|synthetic materials engineer|e|N1X90|plast,aero|matériaux composites
+test-trials-engineer|H1230|e|test engineer|e|N1X90|aero,auto,test|essais et mesures
+industrial-chemical-engineer|H1206|c|chemical engineer|e|N1X90|chem,eng|génie chimique
+analytical-development-chemist|H1206|c|analytical chemist|e|N1X90|chem,test,pharma|chimie analytique
+regulatory-toxicologist|H1507|r|toxicologist|c|N1X90|chem,test,consult|toxicologie
+ecotoxicologist|K2413|c|toxicologist|r|N1X91|test,envir,rd|écotoxicologie
+polymers-coatings-formulation-engineer|H1206|c|synthetic materials engineer|c|N1X90|paint,plast,chem|polymères
+electrochemistry-surface-treatment-engineer|H1206|c|surface engineer|c|N1X90|surf,aero,batt|matériaux
+glass-ceramics-engineer|H1206|c|materials engineer|c|N1X90|glass|matériaux
+nuclear-safety-engineer|H1306|e|nuclear engineer|c|H1X91|nuc,eng|nucléaire
+radiation-protection-specialist|H1302|c|radiation protection officer|e|H1X91|nuc,eng|radioprotection
+nuclear-installation-operations-specialist|H2708|c|nuclear reactor operator|c|-|nuc|nucléaire
+naval-nuclear-propulsion-specialist|H2708|r|nuclear engineer|r|-|ship,nuc|nucléaire
+nuclear-decommissioning-manager|F1116|e|dismantling engineer|c|B7X91|nuc,eng|démantèlement nucléaire
+wind-solar-project-lead|F1136|e|onshore wind energy engineer|c|B7X91|energy,eng|énergies renouvelables
+hydrogen-fuel-cell-engineer|H1241|c|alternative fuels engineer|c|N1X90|gas,energy,batt|hydrogène
+electrical-grid-engineer|F1141|c|electrical engineer|c|-|grid,eng|réseaux électriques
+smart-building-digitalization-expert|F1113|c|smart home engineer|r|-|eng,estate|GTB
+decarbonization-climate-transition-manager|A1321|r|sustainability manager|c|-|consult,eng,energy|bilan carbone
+environment-climate-consultant|H1239|r|environmental expert|c|-|eng,consult|bilan carbone
+csr-esg-manager|M1406|e|corporate social responsibility manager|e|-|consult,bank,insur|RSE
+polluted-sites-soils-project-manager|F1105|r|geological engineer|r|B7X91|envir,eng|sites et sols pollués
+industrial-risk-hse-manager|H1304|e|health safety and environmental manager|e|H1X91|chem,mech,nuc|QHSE
+air-quality-emissions-engineer|H1534|c|air pollution analyst|c|N1X90|test,eng|qualité de l'air
+hydrologist-water-resources-engineer|F1124|e|hydrologist|e|B7X91|eng,water|gestion de l'eau
+bim-manager|F1125|e|building information modelling consultant|e|B7X91|eng,build|BIM
+geologist|F1105|e|geologist|e|B7X91|eng,quarry|géologie
+mining-exploration-geologist|F1105|e|exploration geologist|e|B7X91|quarry,eng|géologie
+hydrogeologist|F1124|c|hydrogeologist|e|B7X91|eng,water|hydrogéologie
+geotechnical-engineer|F1128|e|geotechnician|r|B7X91|eng,build|géotechnique
+geophysicist-seismic-interpreter|F1143|e|geophysicist|e|B7X91|eng,oilsv|géosciences
+gis-manager-geomatician|M1895|e|geographic information systems specialist|e|M2X90|eng,itdev|géomatique
+cartographer-remote-sensing-analyst|M1808|e|cartographer|e|M2X90|eng,aero|télédétection
+technology-transfer-officer|H1221|c|innovation officer|r|N1X90|techno,rd|propriété industrielle
+industrial-property-attorney|H1212|c|intellectual property consultant|c|N1X90|ip|propriété industrielle
+patent-engineer|H1212|e|patent engineer|e|N1X90|ip,pharma,auto|propriété industrielle
+patent-advisory-manager|H1212|c|intellectual property consultant|c|N1X90|ip|propriété industrielle
+eu-research-project-manager|H1218|r|EU funds manager|c|N1X90|consult,rd|financements européens
+innovation-funding-consultant|M1429|c|innovation officer|r|-|consult|financements européens
+innovation-manager|M1717|e|innovation officer|c|R4X90|rd,itdev,energy|management de l'innovation
+field-application-scientist|H1101|c|application engineer|c|H1X92|labtrade,med,instr|management des systèmes d'information
+technical-sales-specialist|D1420|c|sales engineer|c|R4X91|labtrade,med,chem|développement commercial
+business-development-manager-life-sciences|M1707|e|commercial director|r|R4X90|rdlife,pharma,labtrade|développement commercial
+key-account-manager|D1444|e|sales account manager|c|R4X90|labtrade,pharma,med|grands comptes
+product-manager-biotech-medtech|M1703|e|product manager|e|R4X90|med,pharma,ivd|chef de produit
+regional-sales-director|D1406|e|sales manager|c|R4X90|labtrade,med,pharma|management commercial
+hospital-pharmaceutical-sales-rep|D1412|e|medical sales representative|e|R4X91|pharma,med,medtrade|visite médicale
+technical-services-director|H1107|c|service manager|r|H1X92|med,labtrade,mech|maintenance
+digital-scientific-marketing-manager|M1716|c|digital marketing manager|e|R4X90|labtrade,med,commed|marketing digital
+business-engineer|H1102|e|sales engineer|c|R4X91|eng,itserv|ingénieur d'affaires
+project-planning-engineer|H1401|c|project support officer|r|H1X93|eng,aero|planification de projet
+design-office-director|H1206|c|research and development manager|r|N1X90|eng,mech|management de projet
+ux-researcher|E1206|c|user experience analyst|e|U1X82|itdev,study|UX design
+survey-research-analyst|M1430|e|market research analyst|e|R4X90|study,consult|études marketing
+consumer-insights-manager|M1430|c|market research analyst|c|R4X90|study,cosm,food|études marketing
+human-factors-ergonomics-specialist|M1412|e|ergonomist|e|-|eng,consult,aero|ergonomie
+computational-linguist|K2416|c|language engineer|e|N1X91|itdev,transl|machine learning
+instructional-designer|K2132|c|instructional designer|e|-|train,itdev|ingénierie pédagogique
+public-policy-evaluation-consultant|M1403|c|policy officer|r|L5X93|consult,study|évaluation des politiques publiques
+economist-consultant|M1409|e|economist|e|L5X93|consult,bank|économétrie
+ngo-meal-officer|M1403|r|monitoring and evaluation officer|e|L5X93|assoc|évaluation des politiques publiques
+public-affairs-consultant|E1131|c|public affairs consultant|e|U0X90|lobby,consult|affaires publiques
+geopolitical-risk-analyst|M1424|c|intelligence officer|r|-|consult,bank,insur|intelligence économique
+working-conditions-consultant|M1417|c|health and safety officer|c|-|consult,train|qualité de vie au travail
+hr-studies-people-analytics-officer|M1403|r|human resources manager|r|L5X92|consult,bank,itserv|contrôle de gestion sociale
+urban-planning-studies-officer|K1807|e|urban planner|e|-|archi,eng|urbanisme
+mobility-studies-officer|K1811|r|transport planner|c|-|eng,transit|mobilité
+preventive-archaeologist|K2125|e|archaeologist|e|N1X91|human|archéologie
+foresight-strategic-planner|M1702|e|strategic planning manager|c|U0X90|ads,consult|stratégie digitale
+ip-legal-counsel|K1903|c|corporate lawyer|c|L5X91|ip,pharma,itdev|droit de la propriété intellectuelle
+innovation-contracts-legal-counsel|K1903|c|corporate lawyer|c|L5X91|law,rd,pharma|droit des contrats
+digital-law-counsel|K1903|c|corporate lawyer|c|L5X91|law,itdev|droit du numérique
+environmental-legal-counsel|K1903|c|corporate lawyer|c|L5X91|law,energy,eng|droit de l'environnement
+localization-project-manager|E1120|e|localiser|c|U0X81|transl,itdev|traduction
+publishing-editor|E1105|e|book editor|e|U0X92|publish|métiers du livre
+records-manager-archivist|K1613|e|archivist|e|U0X91|archive,bank|archivage
+exhibition-cultural-project-manager|K1605|c|exhibition curator|c|-|museum,event|médiation culturelle

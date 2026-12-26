@@ -13,7 +13,7 @@ const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 export const nb = (s) => String(s).replace(/ ([;:!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
 /** One text in both languages; CSS shows the current one. */
-const both = (fr, en) => `<span data-l="fr" lang="fr">${esc(nb(fr))}</span><span data-l="en" lang="en">${esc(en)}</span>`;
+export const both = (fr, en) => `<span data-l="fr" lang="fr">${esc(nb(fr))}</span><span data-l="en" lang="en">${esc(en)}</span>`;
 
 const CSS = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
 html:not(.js) [data-l="en"]::before{content:' / '}
@@ -74,7 +74,7 @@ const next = (me) =>
   `<nav class="next" aria-label="Outils / Tools">${Object.entries(LINKS)
     .filter(([k]) => k !== me)
     .map(([, [href, fr, en]]) => `<a href="${href}">${both(fr, en)}</a>`)
-    .join('')}<a href="/dictionnaire">${both('Dictionnaire CV', 'CV dictionary')}</a><a href="/">${both('Faire le diagnostic', 'Take the assessment')}</a></nav>`;
+    .join('')}<a href="/dictionnaire">${both('Dictionnaire CV', 'CV dictionary')}</a>${me === 'cv' ? `<a href="/publications">${both('Importer mes publications', 'Import my publications')}</a>` : ''}<a href="/">${both('Faire le diagnostic', 'Take the assessment')}</a></nav>`;
 
 function area({ id, name, rows, max, fr, en, hintFr, hintEn, optional }) {
   return `<div class="field">
@@ -85,7 +85,7 @@ function area({ id, name, rows, max, fr, en, hintFr, hintEn, optional }) {
 </div>`;
 }
 
-function page({ key, title, description, body, scripts = ['/outils/postuler.js'] }) {
+export function page({ key, title, description, body, scripts = ['/outils/postuler.js'] }) {
   const version = (f) => createHash('sha256').update(readFileSync(join(ROOT, 'public', f))).digest('hex').slice(0, 8);
   const titles = { fr: nb(title.fr), en: title.en };
   return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: CSS })}
@@ -93,7 +93,7 @@ function page({ key, title, description, body, scripts = ['/outils/postuler.js']
 ${header('/outils/')}
 <main>
 ${body}
-${key === 'outils/' || key === 'bilan' ? '' : next(key)}
+${['outils/', 'bilan', 'explorer', 'publications'].includes(key) ? '' : next(key)}
 </main>
 ${footer}
 ${scripts.map((f) => `<script src="${f}?v=${version(f)}"></script>`).join('\n')}
@@ -191,16 +191,18 @@ ${common}`,
 /** The tools, one line each: where the « Outils » entry of the menu leads. */
 export function toolsPage() {
   const rows = [
+    ['/explorer', "Passer à l'action sur un métier", 'Take action on a career', 'Compétences officielles, régions qui recrutent, employeurs, offres et formations.', 'Official skills, regions that hire, employers, job ads and training.'],
     ['/offre', "Vérifier une offre d'emploi", 'Check a job ad', 'Collez une annonce : voyez ce que vous couvrez déjà et ce qui manque.', 'Paste an ad: see what you already cover and what is missing.'],
     ['/cv', 'Traduire une ligne de CV', 'Translate a CV line', 'Une phrase de laboratoire devient une phrase de recruteur.', 'A sentence from the lab becomes a sentence for a recruiter.'],
     ['/entretien', 'Préparer un entretien', 'Prepare an interview', "Les questions les plus posées pour le métier visé, et ce qu'elles vérifient.", 'The most common questions for the job you want, and what they check.'],
     ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary', "Les mots de la recherche et leur équivalent en entreprise.", 'Academic words and what companies say instead.'],
+    ['/publications', 'Importer mes publications', 'Import my publications', 'Depuis HAL, ORCID ou un DOI, vers une liste prête pour votre CV.', 'From HAL, ORCID or a DOI, to a list ready for your CV.'],
     ['/suivi', 'Mon suivi', 'My tracker', 'Vos métiers gardés, vos compétences et vos candidatures, dans ce navigateur seulement.', 'The careers you kept, your skills and your applications, in this browser only.'],
   ];
   return page({
     key: 'outils/',
     title: { fr: "Outils pour candidater après un master ou une thèse · L'Après-Thèse", en: "Tools to apply after a master's or a PhD · L'Après-Thèse" },
-    description: 'Cinq outils gratuits pour passer de la recherche à la candidature : vérifier une offre, traduire son CV, préparer un entretien, trouver le bon mot, suivre ses démarches.',
+    description: 'Sept outils gratuits pour passer de la recherche à la candidature : explorer un métier, vérifier une offre, traduire son CV, préparer un entretien, trouver le bon mot, suivre ses démarches.',
     scripts: [],
     body: `<h1>${both('Outils', 'Tools')}</h1>
 <p class="lead">${both('Gratuits, sans compte, du master au postdoc.', "Free, no account, from master's to postdoc.")}</p>

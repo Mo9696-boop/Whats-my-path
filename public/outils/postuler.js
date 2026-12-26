@@ -18,7 +18,7 @@
       ai: "Texte écrit par une IA : relisez-le, elle peut se tromper. Ne gardez que ce que vous pourriez raconter en entretien.",
       missions: 'Préparez un exemple vécu pour chaque mission', missionsNote: "Ces missions viennent d'offres réelles. Pour chacune : la situation, ce que vous avez fait, le résultat.",
       profile: 'Ce que les employeurs vérifient', pitfalls: 'Les doutes auxquels répondre', edge: 'Ce qui fait la différence',
-      salary: 'Avant de parler salaire', ask: 'À clarifier avec vous-même avant le jour J', sheet: 'Voir la fiche du métier', load: "La fiche n'a pas pu être chargée. Choisissez à nouveau le métier.",
+      salary: 'Avant de parler salaire', ask: 'À clarifier avec vous-même avant le jour J', sheet: 'Voir la fiche du métier', explore: 'Compétences officielles, employeurs, offres', load: "La fiche n'a pas pu être chargée. Choisissez à nouveau le métier.",
       questions: 'Questions possibles pour ce métier', why: 'Ce qui est vérifié :', prep: 'À préparer :'
     },
     en: {
@@ -36,7 +36,7 @@
       ai: 'Written by an AI: read it carefully, it can be wrong. Keep only what you could talk about in an interview.',
       missions: 'Prepare a real example for each responsibility', missionsNote: 'These responsibilities come from real job ads. For each one: the situation, what you did, the result.',
       profile: 'What employers check', pitfalls: 'Doubts to answer', edge: 'What makes the difference',
-      salary: 'Before you talk about pay', ask: 'Settle with yourself before the day', sheet: 'See the career page', load: 'The career page could not be loaded. Choose the career again.',
+      salary: 'Before you talk about pay', ask: 'Settle with yourself before the day', sheet: 'See the career page', explore: 'Official skills, employers, job ads', load: 'The career page could not be loaded. Choose the career again.',
       questions: 'Possible questions for this career', why: 'What they check:', prep: 'To prepare:'
     }
   };
@@ -159,7 +159,8 @@
     sheetEl.textContent = '';
     if (!sheet) return;
     var c = sheet[lang], a = el('a', '', T[lang].sheet); a.href = '/metiers/' + encodeURIComponent(sheet.slug);
-    add(sheetEl, el('h2', '', c.title), el('p', '', c.summary), add(el('p'), a),
+    var x = el('a', '', T[lang].explore); x.href = '/explorer?metier=' + encodeURIComponent(select.value);
+    add(sheetEl, el('h2', '', c.title), el('p', '', c.summary), add(el('p'), a, document.createElement('br'), x),
       el('h2', '', T[lang].missions), el('p', 'hint', T[lang].missionsNote), bullets(c.missions),
       el('h2', '', T[lang].profile), bullets(c.profile), el('h2', '', T[lang].edge), bullets(c.edge),
       el('h2', '', T[lang].pitfalls), bullets(c.pitfalls),
@@ -182,6 +183,8 @@
     for (var i = 0; i < gs.length; i++) gs[i].label = gs[i].getAttribute('data-l' + l);
     if (select) renderSheet();
   };
+  // an ad chosen on /explorer comes with its text; nothing is sent until the reader asks
+  try { var kept = tool === 'offre' && sessionStorage.getItem('offre-ad'); if (kept) { document.getElementById('ad').value = kept; sessionStorage.removeItem('offre-ad'); } } catch (e) { /* ignored */ }
   if (select) {
     select.addEventListener('change', function () { choose(select.value); });
     var id = new URLSearchParams(location.search).get('metier');

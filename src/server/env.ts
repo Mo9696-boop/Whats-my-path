@@ -12,6 +12,8 @@ export interface Env {
   AI_LAST_RESORT_MODEL?: string; // optional Workers AI model tried after the backup
   AI_DAILY_LIMIT?: string; // optional: analyses per 24 h for the whole site (default in ratelimit.ts, 0 = none)
   TOOLS_DAILY_LIMIT?: string; // the same for the application tools
+  FT_CLIENT_ID?: string; // optional: France Travail job offers, after their approval (docs/integrations.md)
+  FT_CLIENT_SECRET?: string;
   RATE_LIMIT_SALT: string;
   DEV: string; // 'true' only in local development (.dev.vars); enables the fake AI provider
 }
@@ -28,6 +30,8 @@ const OPTIONAL = [
   'AI_LAST_RESORT_MODEL',
   'AI_DAILY_LIMIT',
   'TOOLS_DAILY_LIMIT',
+  'FT_CLIENT_ID',
+  'FT_CLIENT_SECRET',
   'DEV',
 ] as const;
 

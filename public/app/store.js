@@ -1,6 +1,8 @@
 // What this browser remembers between visits, shared by the result page and /suivi. Never sent to the server.
 // localStorage key « suivi »: { v, key (owner key of the result), first, date, careers: { id: { s, t, slug, m } },
 // skills: [ids acquired since], apps: [applications], target, plan: { d (done), n (total) },
+// know: [skills declared in the assessment], marks: { official skill: y (can prove) | p (to prove) | l (to learn) },
+// pubs: [publications chosen on /publications], dep: département chosen on /explorer,
 // measure: { b (answer 1-5 before the result), a, n (answered since) }, bilan: day the 90-day questions were answered }
 const Store=(()=>{
   const KEY='suivi',EMPTY={v:1,careers:{},skills:[],apps:[]};

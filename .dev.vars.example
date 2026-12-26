@@ -4,6 +4,9 @@ AI_API_KEY=
 AI_PROVIDER=
 AI_MODEL=
 AI_ENABLED=
+# Optional: France Travail job offers. Leave empty until France Travail has approved the site (docs/integrations.md).
+FT_CLIENT_ID=
+FT_CLIENT_SECRET=
 RATE_LIMIT_SALT=
 # Local development only: DEV=true (with AI_ENABLED=true, AI_PROVIDER=fake) enables the offline fake AI provider. Never set it in production.
 DEV=

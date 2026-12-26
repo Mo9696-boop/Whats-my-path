@@ -4,7 +4,7 @@ const UI_RESULT={
 fr:{
   resT:'Votre résultat',resSub:"Vos pistes sont classées selon vos envies, puis selon ce qui est accessible aujourd'hui.",
   tabs:{paths:'Mes pistes',plan:'Mon plan',skills:'Mes compétences',apply:'Candidater'},leadFirst:'À regarder en premier',leadOther:'Autre piste possible',seePlan:'Voir mon plan pour ce métier',look:'Regarder cette piste',altH:n=>n===1?'Une autre piste':'Deux autres pistes',allPlan:'Voir tout mon plan',
-  wayHave:(h,n)=>`${h} compétence${h>1?'s':''} sur ${n}.`,wayNext:x=>`La première à acquérir : ${x}.`,wayAll:'Vous avez toutes les compétences demandées.',wayAsk:n=>`Ce métier demande ${n} compétence${n>1?'s':''} :`,
+  wayHave:(h,n)=>`${h} compétence${h>1?'s':''} sur ${n}.`,wayNext:x=>`La première à acquérir : ${x}.`,actH:"Passer à l'action sur ce métier",actSkills:'Mes compétences, face à la fiche officielle',actRegions:'Les régions qui recrutent',actEmployers:'Des entreprises à contacter',actOffers:"Les offres d'emploi",actTraining:'Trouver une formation',actCv:'Traduire une ligne de CV',actTalk:"Préparer l'entretien",planAct:'Employeurs, offres et formations pour ce métier',wayAll:'Vous avez toutes les compétences demandées.',wayAsk:n=>`Ce métier demande ${n} compétence${n>1?'s':''} :`,
   applyD:{applyCmp:'Semaine type, salaire, accès et pièges, côte à côte.',applyOffer:'Collez une annonce : voyez ce que vous couvrez déjà et ce qui manque.',applyCv:'Une phrase de laboratoire devient une phrase de recruteur.',applyItw:"Les questions les plus posées, et ce qu'elles vérifient."},
   geoNote:c=>`Les exigences viennent d'annonces publiées en France. Pour ce pays (${c}), vérifiez-les sur place : je n'ai pas encore de données locales.`,
   interest:{high:'Envie forte',mid:'Envie bonne',low:'Envie partielle'},
@@ -45,7 +45,7 @@ fr:{
 en:{
   resT:'Your result',resSub:'Your paths are ranked by what you like, then by what is within reach today.',
   tabs:{paths:'My paths',plan:'My plan',skills:'My skills',apply:'Apply'},leadFirst:'Look at this one first',leadOther:'Another possible path',seePlan:'See my plan for this career',look:'Look at this path',altH:n=>n===1?'Another path':'Two other paths',allPlan:'See my whole plan',
-  wayHave:(h,n)=>`${h} skill${h===1?'':'s'} out of ${n}.`,wayNext:x=>`The first one to acquire: ${x}.`,wayAll:'You have every skill it asks for.',wayAsk:n=>`This career asks for ${n} skill${n>1?'s':''}:`,
+  wayHave:(h,n)=>`${h} skill${h===1?'':'s'} out of ${n}.`,wayNext:x=>`The first one to acquire: ${x}.`,actH:'Take action on this career',actSkills:'My skills against the official sheet',actRegions:'The regions that hire',actEmployers:'Companies to contact',actOffers:'Job ads',actTraining:'Find training',actCv:'Translate a CV line',actTalk:'Prepare the interview',planAct:'Employers, job ads and training for this career',wayAll:'You have every skill it asks for.',wayAsk:n=>`This career asks for ${n} skill${n>1?'s':''}:`,
   applyD:{applyCmp:'Typical week, salary, how to get in and pitfalls, side by side.',applyOffer:'Paste an ad: see what you already cover and what is missing.',applyCv:'A sentence from the lab becomes a sentence for a recruiter.',applyItw:'The most common questions, and what they check.'},
   geoNote:c=>`The requirements come from job ads published in France. For this country (${c}), check them locally: I have no local data yet.`,
   interest:{high:'Strong interest',mid:'Good interest',low:'Partial interest'},

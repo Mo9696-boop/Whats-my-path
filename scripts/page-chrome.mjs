@@ -100,7 +100,7 @@ export const header = (current) => `<header class="hd"><div class="hd-in">
 </div></header>`;
 
 const FOOT = [
-  ['Outils', 'Tools', [['/offre', 'Vérifier une offre', 'Check a job ad'], ['/cv', 'Traduire mon CV', 'Translate my CV'], ['/entretien', 'Préparer un entretien', 'Prepare an interview'], ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary']]],
+  ['Outils', 'Tools', [['/explorer', "Passer à l'action", 'Take action'], ['/offre', 'Vérifier une offre', 'Check a job ad'], ['/cv', 'Traduire mon CV', 'Translate my CV'], ['/entretien', 'Préparer un entretien', 'Prepare an interview'], ['/publications', 'Mes publications', 'My publications'], ['/dictionnaire', 'Dictionnaire CV', 'CV dictionary']]],
   ['Le site', 'This site', [['/suivi', 'Mon suivi', 'My tracker'], ['/metiers/', 'Métiers', 'Careers'], ['/methode', 'Méthode et auteur', 'Method and author'], ['/privacy', 'Confidentialité', 'Privacy'], ['/mentions-legales', 'Mentions légales', 'Legal notice']]],
   ['Du même auteur', 'By the same author', [['https://www.linkedin.com/newsletters/phd-to-industry-how-to-win%3F-7349495949863346176/', 'Academia to Industry', 'Academia to Industry'], ['https://lavalorisation.com/', 'La Valorisation', 'La Valorisation'], ['https://lavalorisation.com/cvlab', 'CVLab', 'CVLab']]],
 ];

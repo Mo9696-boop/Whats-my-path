@@ -514,9 +514,9 @@ describe('method page and visibility', () => {
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs.slice(0, 6)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/mentions-legales', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
-    expect(locs.slice(6, 10)).toEqual(['dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
+    expect(locs.slice(6, 12)).toEqual(['explorer', 'publications', 'dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(10)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(12)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
@@ -535,7 +535,7 @@ describe('one frame for every page', () => {
   });
 
   it('gives every page the menu, one stylesheet for the frame and no grid background', () => {
-    const pages = ['index', 'methode', 'privacy', '404', 'offre', 'cv', 'entretien', 'suivi', 'dictionnaire', 'outils/index', 'metiers/index', 'metiers/data-scientist'];
+    const pages = ['index', 'methode', 'privacy', '404', 'offre', 'cv', 'entretien', 'suivi', 'dictionnaire', 'explorer', 'publications', 'outils/index', 'metiers/index', 'metiers/data-scientist'];
     for (const p of pages) {
       const h = readFileSync(`public/${p}.html`, 'utf8');
       expect(h.match(/<header class="hd">/g), p).toHaveLength(1);

@@ -1,0 +1,19 @@
+{
+  "about": "Made-up answers in the shape of the real services, for tests only. Never shown on the site.",
+  "employers": [
+    { "siren": "000000001", "nom_complet": "ENTREPRISE FICTIVE", "nature_juridique": "5710", "tranche_effectif_salarie": "12", "date_creation": "2001-02-03", "siege": { "libelle_commune": "PARIS" }, "matching_etablissements": [{ "libelle_commune": "LYON", "code_postal": "69003" }], "dirigeants": [{ "nom": "PERSONNE FICTIVE" }] },
+    { "siren": "000000002", "nom_complet": "UNIVERSITE FICTIVE", "nature_juridique": "7383", "siege": {} },
+    { "siren": "180089013", "nom_complet": "ORGANISME PUBLIC DE RECHERCHE", "nature_juridique": "7389", "siege": {} },
+    { "siren": "../autre", "nom_complet": "IDENTIFIANT INVALIDE", "nature_juridique": "5710", "siege": {} }
+  ],
+  "course": { "intitule_formation": "Formation fictive", "nom_of": "ORGANISME FICTIF", "nb_session_a_distance": 1, "nombre_heures_total_mean": 0, "frais_ttc_tot_min": 0, "code_rncp": "-1", "code_inventaire": "-1" },
+  "degree": { "intitule_long": "MASTER FICTIF", "intitule_rco": "Master fictif", "rncp_code": "RNCP99999", "onisep_url": "javascript:alert(1)", "date_debut": ["2027-09-01T00:00:00.000Z"] },
+  "hal": { "title_s": ["Un titre fictif ?"], "authFullName_s": ["Ada Fictive", "Bo Fictif"], "journalTitle_s": "Revue fictive", "producedDateY_i": 2024, "volume_s": "12", "issue_s": ["3"], "page_s": "4-9", "doiId_s": "10.5555/fictif", "uri_s": "https://hal.science/hal-00000000" },
+  "orcid": { "work-summary": [{ "title": { "title": { "value": "A made-up title" } }, "external-ids": { "external-id": [] }, "publication-date": null, "journal-title": null, "url": null }] },
+  "crossref": { "title": ["A <i>made-up</i> title"], "author": [{ "given": "Ada", "family": "Fictive" }, { "name": "Fictive Consortium" }], "issued": { "date-parts": [[2023]] }, "container-title": [], "DOI": "10.5555/fictif" },
+  "offers": { "resultats": [
+    { "id": "000FICT", "intitule": "Offre fictive", "description": "Texte fictif", "dateCreation": "2026-12-20T10:00:00.000Z", "lieuTravail": { "libelle": "69 - LYON" }, "entreprise": { "nom": "ENTREPRISE FICTIVE" }, "typeContrat": "CDI", "typeContratLibelle": "CDI", "experienceLibelle": "2 ans", "salaire": {} },
+    { "id": "../bad", "intitule": "Identifiant invalide" },
+    { "id": "001FICT", "intitule": "Offre sans détail" }
+  ] }
+}

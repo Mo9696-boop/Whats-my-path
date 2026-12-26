@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, unlink
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, NB, esc, jsonForScript, head, header, footer, langScript } from './page-chrome.mjs';
+import { jobLinks } from './job-links.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -44,23 +45,6 @@ const fieldsText = (c, l) => {
   if (f.includes('any')) return l === 'fr' ? 'toutes les disciplines' : 'all fields';
   return f.map((id) => fieldLabel.get(id)?.[l] ?? id).join(', ');
 };
-
-/** Prefilled job searches. ABG has no keyword parameter in its links: the reader types the title there. */
-function jobLinks(p) {
-  const q = encodeURIComponent(p.search);
-  // France Travail wants every word in the ad: a long search finds nothing there, a job title does
-  const long = p.search.split(' ').length > 3 && !p.titles.some((t) => t.toLowerCase() === p.search.toLowerCase());
-  const ft = encodeURIComponent(long ? p.titles[0] : p.search);
-  const links = [
-    { name: 'APEC', url: `https://www.apec.fr/candidat/recherche-emploi.html/emploi?q=${q}` },
-    { name: 'France Travail', url: `https://candidat.francetravail.fr/offres/recherche?motsCles=${ft}` },
-    { name: 'Welcome to the Jungle', url: `https://www.welcometothejungle.com/fr/jobs?query=${q}` },
-    { name: 'LinkedIn', url: `https://www.linkedin.com/jobs/search/?keywords=${q}&location=France` },
-    { name: 'ABG', url: 'https://emploi.abg.asso.fr/fr/candidatOffres', abg: true },
-  ];
-  if (p.research) links.push({ name: 'EURAXESS', url: `https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=keywords%3A${q}` });
-  return links;
-}
 
 // ── labels ──────────────────────────────────────────
 const L = {
@@ -104,6 +88,7 @@ const L = {
     abgHint: "ABG (tapez l'intitulé dans la recherche)",
     related: 'Métiers proches',
     prep: "Préparer l'entretien pour ce métier",
+    explore: 'Compétences officielles, régions, employeurs, formations',
     check: "Vérifier une offre avec mon profil",
     soon: 'fiche bientôt',
     cta: 'Faire le diagnostic',
@@ -153,6 +138,7 @@ const L = {
     abgHint: 'ABG (type the job title in the search)',
     related: 'Related careers',
     prep: 'Prepare the interview for this career',
+    explore: 'Official skills, regions, employers, training',
     check: 'Check a job ad against my profile',
     soon: 'page coming soon',
     cta: 'Take the assessment',
@@ -306,6 +292,7 @@ ${jobs}
 <ul class="jobs apply">
 <li><a href="/offre">${T.check}</a></li>
 <li><a href="/entretien?metier=${p.id}">${T.prep}</a></li>
+<li><a href="/explorer?metier=${p.id}">${T.explore}</a></li>
 </ul>
 
 <h2>${T.related}</h2>
@@ -594,6 +581,7 @@ function sitemap() {
     [`${SITE}/mentions-legales`, prevMod.get(`${SITE}/mentions-legales`) ?? latest],
     [`${SITE}/metiers/`, latest],
     [`${SITE}/outils/`, prevMod.get(`${SITE}/outils/`) ?? '2026-12-25'],
+    ...['explorer', 'publications'].map((k) => [`${SITE}/${k}`, prevMod.get(`${SITE}/${k}`) ?? '2026-12-26']),
     [`${SITE}/dictionnaire`, prevMod.get(`${SITE}/dictionnaire`) ?? '2026-12-20'],
     ...['offre', 'cv', 'entretien'].map((k) => [`${SITE}/${k}`, prevMod.get(`${SITE}/${k}`) ?? '2026-12-23']),
     ...[...pages].sort((a, b) => a.slug.localeCompare(b.slug)).map((p) => [`${SITE}/metiers/${p.slug}`, p.updated]),
