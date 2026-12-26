@@ -260,14 +260,14 @@ describe('generated files', () => {
   it('makes /dictionnaire an indexable French page with every term in both languages', () => {
     const html = readFileSync('public/dictionnaire.html', 'utf8');
     expect(html).toMatch(/^<html lang="fr">$/m);
-    expect(html).toContain('<link rel="canonical" href="https://apres-these.pages.dev/dictionnaire">');
+    expect(html).toContain('<link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/dictionnaire">');
     expect(html).toContain('"@type":"DefinedTermSet"');
     expect(html).not.toContain('noindex');
     const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     for (const l of ['fr', 'en'] as const) for (const e of Object.values(text[l].dict.entries) as { academic: string }[]) expect(html).toContain(esc(e.academic));
     expect(html).toContain('<div id="fr" lang="fr">');
     expect(html).toContain('<div id="en" lang="en">');
-    expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://apres-these.pages.dev/dictionnaire</loc>');
+    expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://www.xn--laprs-thse-26ae.fr/dictionnaire</loc>');
   });
 
   it('links « Dictionnaire CV » from every footer', () => {

@@ -158,9 +158,9 @@ describe('generated career pages', () => {
       const c = read(`content/careers/${f}`);
       expect(pages[c.id]).toBe(c.slug);
       const html = readFileSync(new URL(`public/metiers/${c.slug}.html`, root), 'utf8');
-      expect(html).toContain(`<link rel="canonical" href="https://apres-these.pages.dev/metiers/${c.slug}">`);
+      expect(html).toContain(`<link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/metiers/${c.slug}">`);
       expect(html).toContain('"@type":"Occupation"');
-      expect(html).toContain('https://apres-these.pages.dev/img/og.png');
+      expect(html).toContain('https://www.xn--laprs-thse-26ae.fr/img/og.png');
     }
   });
 
@@ -168,8 +168,8 @@ describe('generated career pages', () => {
     const index = readFileSync(new URL('public/metiers/index.html', root), 'utf8');
     for (const id of published) expect(index, id).toContain(`data-id="${id}"`);
     const sitemap = readFileSync(new URL('public/sitemap.xml', root), 'utf8');
-    expect(sitemap).toContain('<loc>https://apres-these.pages.dev/metiers/</loc>');
-    for (const slug of Object.values(pages)) expect(sitemap).toContain(`<loc>https://apres-these.pages.dev/metiers/${slug}</loc>`);
+    expect(sitemap).toContain('<loc>https://www.xn--laprs-thse-26ae.fr/metiers/</loc>');
+    for (const slug of Object.values(pages)) expect(sitemap).toContain(`<loc>https://www.xn--laprs-thse-26ae.fr/metiers/${slug}</loc>`);
     // no page left behind for a career that left the catalogue
     const html = readdirSync(new URL('public/metiers/', root)).filter((f) => f.endsWith('.html') && f !== 'index.html');
     expect(html.sort()).toEqual(Object.values(pages).map((s) => `${s}.html`).sort());

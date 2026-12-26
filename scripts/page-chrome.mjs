@@ -1,5 +1,5 @@
 // Shared chrome of the static pages (career pages, /metiers, /dictionnaire): CSS, <head>, top bar, footer, language script.
-export const SITE = 'https://apres-these.pages.dev';
+export const SITE = 'https://www.xn--laprs-thse-26ae.fr';
 export const OG_IMAGE = `${SITE}/img/og.png`;
 export const NB = '\u00a0';
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

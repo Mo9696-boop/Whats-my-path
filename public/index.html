@@ -9,18 +9,18 @@
 <meta property="og:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta property="og:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié plus de deux cents. Sept minutes pour savoir lesquels vous correspondent.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://apres-these.pages.dev/">
+<meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
-<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">
+<meta property="og:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit pour les chercheurs.">
+<meta property="og:image:alt" content="L'Après-Thèse : le prisme du logo et la promesse du site, un diagnostic de carrière gratuit, du master au postdoc.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://apres-these.pages.dev/img/og.png">
+<meta name="twitter:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">
 <meta name="twitter:title" content="L'Après-Thèse · Diagnostic de carrière pour les chercheurs">
 <meta name="twitter:description" content="La plupart des chercheurs ne connaissent que trois débouchés. J'en ai cartographié plus de deux cents.">
-<link rel="canonical" href="https://apres-these.pages.dev/">
+<link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts/fonts.css?v=2">
 <link rel="stylesheet" href="/app/site.css">
@@ -1480,7 +1480,7 @@ function pdfData(){
       haveText:have.length?`${t('skHave')}${colon()} ${names(have)}`:'',missText:miss.length?`${t(j.skills?'pdfMiss':'pdfAsked')}${colon()} ${names(miss)}`:'',missShort:miss.length?`${t(j.skills?'pdfMiss':'pdfAsked')}${colon()} ${names(miss.slice(0,2))}${miss.length>2?'…':''}`:''};
   };
   const target=all.find(j=>j.id===planTarget())||all[0];
-  return{brand:"L'Après-Thèse",site:'apres-these.pages.dev',title:`L'Après-Thèse, ${tx(first[0]?.title)}`,
+  return{brand:"L'Après-Thèse",site:'www.laprès-thèse.fr',title:`L'Après-Thèse, ${tx(first[0]?.title)}`,
     labels:{result:t('resT'),lead:t('leadFirst'),why:t('whyH'),limits:t('limitH'),limit:t('limitH')+colon(),alts:t('altH',first.length-1),careers:t('pdfCareers',all.length),careersSub:counted?t('pdfDots'):'',plan:t('rmBadge')},
     lead:first[0]&&row(first[0]),alts:first.slice(1).map(row),careers:all.map(row),
     templates:P.templates.map(x=>({title:x.title,text:x.paragraphs.join('\n')})),templatesTitle:P.templatesTitle,why:[`${t('planFor')}${colon()} ${tx(target?.title)}. ${P.title}.`,...P.why].join(' '),weeks:P.weeks.map(w=>({title:w.title,goal:w.goal,notes:w.micro?[w.micro.title,...w.micro.items]:[],blocks:w.blocks.map(b=>({title:b.title,items:b.items.map((text,i)=>({text,done:done.has(`${b.id}:${i}`)}))}))}))};

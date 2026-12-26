@@ -5,7 +5,7 @@ import { clean, LOGO, resultPdf, textWidth, wrap } from '../public/outils/pdf.js
 
 const career = (n: number, extra = {}) => ({ n, title: `Métier n° ${n} (d'études)`, level: 'Accessible', line: 'Accessible, envie forte', task: 'Une tâche. '.repeat(6), why: ['Vous aimez : le Bâtisseur'], limits: ['Deux ans', 'Effort : un an'], have: n % 9, total: 8, count: `${n % 9} compétences sur 8`, haveText: 'Acquis : Français', missText: 'À acquérir : SQL', missShort: 'À acquérir : SQL', ...extra });
 const data = {
-  brand: "L'Après-Thèse", site: 'apres-these.pages.dev', title: 'Diagnostic',
+  brand: "L'Après-Thèse", site: 'www.laprès-thèse.fr', title: 'Diagnostic',
   templatesTitle: 'Messages', templates: [{ title: 'Modèle 1', text: 'Bonjour,\n\nMerci.' }],
   labels: { result: 'Votre résultat', lead: 'En premier', why: 'Pour', limits: 'Contre', limit: 'Contre :', alts: 'Deux autres pistes', careers: 'Pistes', careersSub: 'Points', plan: 'Plan' },
   lead: career(1), alts: [career(2), career(3)],

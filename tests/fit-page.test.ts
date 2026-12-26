@@ -84,7 +84,7 @@ describe.each(['fr', 'en'] as const)('does it help (%s)', (lang) => {
   const page = (kept: object, count = true) => {
     const c = pageFor(lang, { careers: [] });
     const sent: unknown[] = [];
-    Object.assign(c, { canCount: () => count, ev: (n: unknown) => sent.push(n), location: { origin: 'https://apres-these.pages.dev' } });
+    Object.assign(c, { canCount: () => count, ev: (n: unknown) => sent.push(n), location: { origin: 'https://www.xn--laprs-thse-26ae.fr' } });
     (vm.runInContext('Store', c) as { write(p: object): void }).write({ key: 'k', ...kept });
     return { c, sent, html: () => vm.runInContext('afterHTML()', c) as string };
   };
@@ -112,7 +112,7 @@ describe.each(['fr', 'en'] as const)('does it help (%s)', (lang) => {
     for (const l of ics.split('\r\n')) expect(Buffer.byteLength(l), l).toBeLessThanOrEqual(75);
     const text = ics.replace(/\r\n /g, '');
     expect(text).not.toMatch(/[^\r]\n|undefined|#k=|#r=/);
-    for (const x of ['DTSTART;VALUE=DATE:20270326', 'DTEND;VALUE=DATE:20270327', 'URL:https://apres-these.pages.dev/bilan', 'TRIGGER:PT9H']) expect(text).toContain(x);
+    for (const x of ['DTSTART;VALUE=DATE:20270326', 'DTEND;VALUE=DATE:20270327', 'URL:https://www.xn--laprs-thse-26ae.fr/bilan', 'TRIGGER:PT9H']) expect(text).toContain(x);
     expect(text.trim()).toMatch(/^BEGIN:VCALENDAR[^]*END:VCALENDAR$/);
   });
 });

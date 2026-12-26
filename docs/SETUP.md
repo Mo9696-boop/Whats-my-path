@@ -73,7 +73,7 @@ Why the keep-alive worker matters: Supabase pauses free projects after about a w
 
 ## 5. The old GitHub Pages address
 
-The old address (`mo9696-boop.github.io/Whats-my-path/`) now serves only `index.html` at the repository root, which redirects visitors to `https://apres-these.pages.dev/`, so old shared links keep working. If you ever move to your own domain, change the address in that file. To switch the old address off entirely instead: GitHub repository **Settings > Pages > Source: None**.
+The old address (`mo9696-boop.github.io/Whats-my-path/`) now serves only `index.html` at the repository root, which redirects visitors to `https://www.xn--laprs-thse-26ae.fr/`, so old shared links keep working. If you ever move to your own domain, change the address in that file. To switch the old address off entirely instead: GitHub repository **Settings > Pages > Source: None**.
 
 ## 6. Where to see your data
 

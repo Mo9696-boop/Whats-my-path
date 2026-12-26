@@ -310,7 +310,7 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(en.match(/<h2>/g)).toHaveLength(10);
     expect(fr).toMatch(/gratuit et sans compte/);
     expect(fr.replace(/<[^>]+>/g, ' ')).not.toMatch(/ [:;?!»]|·|\bnous\b/i);
-    expect(html).toContain('<link rel="canonical" href="https://apres-these.pages.dev/conditions">');
+    expect(html).toContain('<link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/conditions">');
     expect(html).not.toMatch(/Mentions légales ·|Legal notice ·/);
     for (const f of ['index', 'metiers/index', 'offre', 'explorer', 'privacy']) expect(readFileSync(`public/${f}.html`, 'utf8'), f).toContain('href="/conditions"');
   });
@@ -337,7 +337,7 @@ describe('language and copy (French by default, FR/EN switch)', () => {
     expect(uiPart('fr')).not.toContain('quatre-vingts');
     expect(uiPart('fr')).not.toContain('cinquante');
     expect(uiPart('en')).toContain('I mapped [[more than 200]].');
-    expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://apres-these.pages.dev/">');
+    expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/">');
   });
 
   it('writes French without the point médian', () => {
@@ -488,7 +488,7 @@ describe('results page and trust signals (phase 1, task 3)', () => {
   });
 
   it('declares a 1200×630 og:image and a large Twitter card', () => {
-    expect(html).toContain('<meta property="og:image" content="https://apres-these.pages.dev/img/og.png">');
+    expect(html).toContain('<meta property="og:image" content="https://www.xn--laprs-thse-26ae.fr/img/og.png">');
     expect(html).toContain('<meta property="og:image:width" content="1200">');
     expect(html).toContain('<meta property="og:image:height" content="630">');
     expect(html).toMatch(/<meta property="og:image:alt" content="[^"]+">/);
@@ -515,20 +515,20 @@ describe('method page and visibility', () => {
     expect(en).not.toMatch(/\b(we|our|us)\b/i);
     // French typography: no plain space before high punctuation or inside guillemets
     expect(fr.replace(/<[^>]+>/g, '')).not.toMatch(/ [:;?!»]|« /);
-    for (const tag of ['<meta name="referrer" content="strict-origin-when-cross-origin">', '/fonts/fonts.css?v=2', 'href="/favicon.svg"', '<link rel="canonical" href="https://apres-these.pages.dev/methode">']) {
+    for (const tag of ['<meta name="referrer" content="strict-origin-when-cross-origin">', '/fonts/fonts.css?v=2', 'href="/favicon.svg"', '<link rel="canonical" href="https://www.xn--laprs-thse-26ae.fr/methode">']) {
       expect(methode).toContain(tag);
     }
   });
 
   it('serves a real robots.txt and a sitemap of the home, method, privacy, dictionary, application tools and career pages', () => {
     const robots = readFileSync('public/robots.txt', 'utf8');
-    expect(robots).toContain('Sitemap: https://apres-these.pages.dev/sitemap.xml');
+    expect(robots).toContain('Sitemap: https://www.xn--laprs-thse-26ae.fr/sitemap.xml');
     expect(robots).toContain('Disallow: /api/');
     const locs = [...readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.slice(0, 7)).toEqual(['https://apres-these.pages.dev/', 'https://apres-these.pages.dev/methode', 'https://apres-these.pages.dev/privacy', 'https://apres-these.pages.dev/mentions-legales', 'https://apres-these.pages.dev/conditions', 'https://apres-these.pages.dev/metiers/', 'https://apres-these.pages.dev/outils/']);
-    expect(locs.slice(7, 13)).toEqual(['explorer', 'publications', 'dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://apres-these.pages.dev/${k}`));
+    expect(locs.slice(0, 7)).toEqual(['https://www.xn--laprs-thse-26ae.fr/', 'https://www.xn--laprs-thse-26ae.fr/methode', 'https://www.xn--laprs-thse-26ae.fr/privacy', 'https://www.xn--laprs-thse-26ae.fr/mentions-legales', 'https://www.xn--laprs-thse-26ae.fr/conditions', 'https://www.xn--laprs-thse-26ae.fr/metiers/', 'https://www.xn--laprs-thse-26ae.fr/outils/']);
+    expect(locs.slice(7, 13)).toEqual(['explorer', 'publications', 'dictionnaire', 'offre', 'cv', 'entretien'].map((k) => `https://www.xn--laprs-thse-26ae.fr/${k}`));
     // the rest are the generated career pages (scripts/build-career-pages.mjs)
-    for (const loc of locs.slice(13)) expect(loc).toMatch(/^https:\/\/apres-these\.pages\.dev\/metiers\/[a-z0-9-]+$/);
+    for (const loc of locs.slice(13)) expect(loc).toMatch(/^https:\/\/www\.xn--laprs-thse-26ae\.fr\/metiers\/[a-z0-9-]+$/);
     expect(readFileSync('public/privacy.html', 'utf8')).not.toContain('noindex');
   });
 
