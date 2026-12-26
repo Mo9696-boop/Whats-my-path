@@ -22,6 +22,7 @@ describe('GET /api/content/:quiz', () => {
     const body = await jbody(res);
     expect(body.quiz.questions).toHaveLength(18);
     expect(body.careers).toHaveLength(208);
+    expect(body.specialties.chemistry).toContain('orgchem');
     expect(body.countries).toEqual(loadCountries());
     expect(typeof body.careers[0].title).toBe('string');
     expect(typeof body.categories[0].label).toBe('string');

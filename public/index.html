@@ -140,6 +140,7 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .kn{gap:8px;margin-top:12px}
 .kn .chip{font-size:16px;padding:9px 14px;min-height:44px;text-align:left}
 .kn .chip[aria-pressed="true"]{border-color:var(--route);background:var(--route);color:#fff}
+.opt-tag{font-weight:400;color:var(--ink2)}
 .kn .chip[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
 .chip:not([aria-pressed="true"]):hover{border-color:var(--route);background:var(--route-soft)}
 .intro-note{font-size:14px;color:var(--ink2);margin-top:14px}
@@ -472,7 +473,7 @@ const VALUES=[{id:'intellectual',l:"Intellectual freedom",d:"Curiosity-driven wo
 const WORKSTYLE=[{id:'independent',l:"Independently",d:"Deep focus, minimal interruption - I do my best work alone"},{id:'small_team',l:"In a small, close-knit team",d:"Tight collaboration, shared ownership of outcomes"},{id:'stakeholders',l:"With lots of external interaction",d:"Clients, partners, stakeholders - I enjoy that complexity"},{id:'leading',l:"Leading and coordinating",d:"I want to orchestrate people and resources"},{id:'flexible',l:"Flexibly - whatever it takes",d:"I adapt to whatever the role or phase requires"}];
 const RISK=[{id:'stable',l:"Clear paths, proven trajectories",d:"I prefer knowing what's coming with a roadmap in hand"},{id:'moderate',l:"Moderate uncertainty is fine",d:"I can handle ambiguity when the direction feels right"},{id:'ambiguity',l:"Ambiguity genuinely energizes me",d:"I make it up as I go - and I thrive doing that"},{id:'bigswings',l:"Big swings only",d:"High risk, high reward - the only mode I find interesting"}];
 const FREE_STEP=10,RESULT_STEP=11; // steps 0-9: the 10 screens (workstyle and risk share the last); 10: optional free text; 11: results
-function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,know:new Set(),exp:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,freeText:'',dir:1,loading:false,
+function freshState(){return{step:-1,location:null,country:null,edu:null,timeline:null,field:null,know:new Set(),exp:null,goals:new Set(),cats:new Set(),values:new Set(),workstyle:null,risk:null,follow:{},freeText:'',dir:1,loading:false,
   view:null,result:null,saveError:false,publicToken:null,deleteToken:null,answers:null,target:null,fbMsg:'',cmpOpen:false,refineOpen:false,refineMsg:'',clarity:null,t0:0,analysis:null,analysisSource:'template',texts:{},tab:'paths',lead:null,map:{sel:-1,learn:new Set()},plan:{week:0,done:null},aiAvailable:false,aiBusy:false,aiMsg:'',moreOpen:false,tools:{open:null,status:null,q:'',cat:'mine'}};}
 let state=freshState();
 
@@ -518,7 +519,7 @@ fr:{
     end:{type:'end',id:'end',eyebrow:'',text:'Cet outil est [[fait pour vous]].',sub:'Répondez à 10 questions, plus 1 facultative. Vous verrez les métiers qui vous correspondent, ce qui vous manque pour y entrer et un plan sur 90 jours.'}
   },
   qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question facultative',
-  back:'← Retour',next:'Continuer',lastQ:'Dernière question',
+  optTag:'(facultatif)',back:'← Retour',next:'Continuer',lastQ:'Dernière question',
   draftNote:'Vos réponses restent dans ce navigateur.',draftClear:'Tout effacer',draftH:n=>`Diagnostic commencé, question ${n} sur 10.`,draftGo:'Reprendre',
   pickOne:'Choisissez au moins une réponse pour continuer.',
   nSelected:n=>`${n} sélectionnée${n>1?'s':''}`,capReached:m=>`C'est le maximum (${m}) : retirez un choix pour en sélectionner un autre.`,
@@ -606,7 +607,7 @@ en:{
     end:{type:'end',id:'end',eyebrow:'',text:'This tool is [[made for you]].',sub:'Answer 10 questions, plus 1 optional. See the careers that fit you, what you still need to enter them and a 90-day plan.'}
   },
   qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Optional question',
-  back:'← Back',next:'Continue',lastQ:'Last question',
+  optTag:'(optional)',back:'← Back',next:'Continue',lastQ:'Last question',
   draftNote:'Your answers stay in this browser.',draftClear:'Erase everything',draftH:n=>`Assessment started, question ${n} of 10.`,draftGo:'Continue',
   pickOne:'Select at least one to continue.',
   nSelected:n=>`${n} selected`,capReached:m=>`That is the maximum (${m}): remove one to pick another.`,
@@ -729,7 +730,38 @@ function countryOptions(){
 }
 const locationReady=()=>!!state.location&&(state.location!=='other'||!!state.country);
 
-function answers(){return{location:LOC_CODES[state.location]||state.country,edu:state.edu,...(state.timeline?{timeline:state.timeline}:{}),field:state.field,...(state.know.size?{know:[...state.know]}:{}),...(state.exp?{exp:state.exp}:{}),goals:[...state.goals],cats:[...state.cats],values:[...state.values],workstyle:state.workstyle,risk:state.risk};}
+// Follow-ups: asked on the screen they belong to, only when the answer above makes them matter. Always optional.
+const FOLLOW={
+  french:{on:'location',when:()=>state.location==='france'||state.location==='other'&&state.country==='FR'},
+  prep:{on:'timeline',when:()=>state.timeline==='lt6'||state.timeline==='done'},
+  spec:{on:'field',multi:true,items:()=>{const ids=content?.specialties?.[state.field]||[];return ids.length?opts('spec',[]).filter(o=>o.id==='none'||ids.includes(o.id)):[];}},
+  lead:{on:'exp',when:()=>state.exp==='y2_5'||state.exp==='gt5'}
+};
+const followItems=id=>{const f=FOLLOW[id];return f.when&&!f.when()?[]:f.items?f.items():opts(id,[]);};
+/** What was answered and is still asked: changing the answer above takes the follow-up away. */
+function followAnswers(){
+  const out={};
+  for(const id of Object.keys(FOLLOW)){
+    const v=state.follow[id];if(!v)continue;
+    if(!content){out[id]=v;continue;}
+    const ids=followItems(id).map(o=>o.id);
+    if(FOLLOW[id].multi){const kept=v.filter(x=>ids.includes(x));if(kept.length)out[id]=kept;}else if(ids.includes(v))out[id]=v;
+  }
+  return out;
+}
+function followHTML(step){
+  return Object.keys(FOLLOW).filter(id=>FOLLOW[id].on===step).map(id=>{
+    const items=followItems(id),cur=[].concat(state.follow[id]||[]);if(!items.length)return'';
+    return`<h2 class="group-h" id="fo-${id}">${esc(tx(qText(id,'p')))} <span class="opt-tag">${tt('optTag')}</span></h2>
+  <div class="chips kn" role="group" aria-labelledby="fo-${id}">${items.map(o=>`<button type="button" class="chip" aria-pressed="${cur.includes(o.id)}" data-follow="${id}" data-v="${esc(o.id)}" data-focus="fo-${id}-${esc(o.id)}">${esc(tx(o.l))}</button>`).join('')}</div>`;}).join('');
+}
+function setFollow(id,v){
+  const cur=state.follow[id];
+  if(!FOLLOW[id].multi)state.follow[id]=cur===v?null:v;
+  else{const had=(cur||[]).includes(v),rest=(cur||[]).filter(x=>x!==v&&(v==='none'?false:x!=='none'));state.follow[id]=had?rest:[...rest,v];if(!state.follow[id].length)state.follow[id]=null;}
+}
+
+function answers(){return{location:LOC_CODES[state.location]||state.country,edu:state.edu,...(state.timeline?{timeline:state.timeline}:{}),field:state.field,...(state.know.size?{know:[...state.know]}:{}),...(state.exp?{exp:state.exp}:{}),goals:[...state.goals],cats:[...state.cats],values:[...state.values],workstyle:state.workstyle,risk:state.risk,...followAnswers()};}
 
 async function submitResult(){
   const ft=state.freeText.trim();
@@ -779,13 +811,13 @@ function locationHTML(){
   return`<section class="qs">${qHead('location')}
   <div class="opts" role="group" aria-labelledby="qh">${LOCS.map(loc=>`<button type="button" class="opt" aria-pressed="${state.location===loc.id}" data-loc="${loc.id}" data-focus="loc-${loc.id}"><span class="opt-flag" aria-hidden="true">${loc.flag}</span><span class="opt-body"><span class="opt-title">${esc(loc.code?regionName(loc.code):t('otherCountry'))}</span></span></button>`).join('')}</div>
   ${other?`<label class="field-lbl" for="loc-other-select">${tt('countryLabel')}</label>
-  <select id="loc-other-select" data-focus="loc-select"><option value="">${content?tt('chooseCountry'):tt('loadingCountries')}</option>${countryOptions().map(o=>`<option value="${esc(o.code)}"${state.country===o.code?' selected':''}>${esc(o.name)}</option>`).join('')}</select>`:''}
+  <select id="loc-other-select" data-focus="loc-select"><option value="">${content?tt('chooseCountry'):tt('loadingCountries')}</option>${countryOptions().map(o=>`<option value="${esc(o.code)}"${state.country===o.code?' selected':''}>${esc(o.name)}</option>`).join('')}</select>`:''}${followHTML('location')}
   </section>
   ${footHTML(locationReady(),null,false)}`;}
 
 function singleHTML(id,set,fallback,key,sel){
   const items=opts(set,fallback);
-  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,false,'qh')}</section>${footHTML(!!sel)}`;}
+  return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,false,'qh')}${followHTML(id)}</section>${footHTML(!!sel)}`;}
 function multiHTML(id,items,key,sel,nextLabel){
   const max=maxOf(id);
   return`<section class="qs">${qHead(id)}${optButtons(items,key,sel,true,'qh',sel.size>=max)}${selCount(sel.size,max)}</section>${footHTML(sel.size>0,nextLabel)}`;}
@@ -1568,6 +1600,7 @@ function bind(){
   document.querySelectorAll('[data-field]').forEach(el=>el.addEventListener('click',()=>{state.field=el.dataset.field;render();}));
   document.querySelectorAll('[data-know]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.know,el.dataset.know,'know');render();}));
   document.querySelectorAll('[data-exp]').forEach(el=>el.addEventListener('click',()=>{state.exp=el.dataset.exp;render();}));
+  document.querySelectorAll('[data-follow]').forEach(el=>el.addEventListener('click',()=>{setFollow(el.dataset.follow,el.dataset.v);render();}));
   document.querySelectorAll('[data-goal]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.goals,el.dataset.goal,'goals');render();}));
   document.querySelectorAll('[data-cat]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.cats,el.dataset.cat,'cats');render();}));
   document.querySelectorAll('[data-val]').forEach(el=>el.addEventListener('click',()=>{toggleCapped(state.values,el.dataset.val,'values');render();}));

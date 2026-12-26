@@ -25,6 +25,8 @@ const RISK_POINTS = 7;
 export const ACCESS_POINTS = { ready: 8, unknown: 4, prepare: 3, longer: -12 } as const;
 /** A named speciality nobody has confirmed: the broad field is right, the degree may well not be. Confirmed, it is a strong sign. */
 const SPECIALTY_POINTS = { true: 6, false: 0, null: -12 } as const;
+/** In France without working French, a career spent writing or talking with people: out of reach for now, whatever else fits. */
+const LANGUAGE_PENALTY = 12;
 /** Extra cost of what remains to learn for someone who needs a job now, or within three months. */
 const HURRY: Record<string, Record<Readiness['effort'], number>> = { now: { low: 0, medium: 6, high: 14 }, m3: { low: 0, medium: 2, high: 8 } };
 /** At most this many longer-term careers among the first three, when others are worth showing. */
@@ -127,7 +129,7 @@ export function rankCareers(a: Answers, careers: Career[]): RankedCareer[] {
         way: st + rs + vb,
         field: fieldTerm(a.field, m.fields),
         skills: skillTerm(a.know, m.skills),
-        access: ACCESS_POINTS[readiness.status] + specialtyPoints(readiness) - (HURRY[a.prep ?? '']?.[readiness.effort] ?? 0) - over,
+        access: ACCESS_POINTS[readiness.status] + specialtyPoints(readiness) - (HURRY[a.prep ?? '']?.[readiness.effort] ?? 0) - (readiness.requirements.some((x) => x.kind === 'french') ? LANGUAGE_PENALTY : 0) - over,
       };
       const total = Object.values(parts).reduce((n, p) => n + p, 0);
       return { id: j.id, score: Math.round(total * 10) / 10, matchedCategories: mc, goalMatch, valueBonus: vb, order, readiness, parts };

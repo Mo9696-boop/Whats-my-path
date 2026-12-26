@@ -547,3 +547,40 @@ describe('one frame for every page', () => {
     }
   });
 });
+
+describe('follow-up questions of the diagnostic', () => {
+  const block = page.slice(page.indexOf('const FOLLOW={'), page.indexOf('function answers(){'));
+  const run = (state: Record<string, unknown>, code: string) => {
+    const c = vm.createContext({
+      state: { location: null, country: null, timeline: null, field: null, exp: null, follow: {}, ...state },
+      content: { specialties: { chemistry: ['orgchem', 'tox'] } },
+      opts: (id: string) => (id === 'spec' ? ['orgchem', 'tox', 'optics', 'none'] : id === 'french' ? ['pro', 'basic'] : id === 'prep' ? ['now', 'm3', 'm12'] : ['team', 'none']).map((x) => ({ id: x, l: x })),
+      esc: (x: string) => x, tx: (x: string) => x, tt: (x: string) => x, qText: (x: string) => x,
+    });
+    return vm.runInContext(`${block};${code}`, c);
+  };
+  it('asks only when the answer above makes it matter', () => {
+    expect(run({ location: 'germany' }, "followHTML('location')")).toBe('');
+    expect(run({ location: 'germany', country: 'FR' }, "followHTML('location')")).toBe('');
+    expect(run({ location: 'france' }, "followHTML('location')")).toContain('data-follow="french"');
+    expect(run({ timeline: 'gt18' }, "followHTML('timeline')")).toBe('');
+    expect(run({ timeline: 'lt6' }, "followHTML('timeline')")).toContain('data-v="now"');
+    expect(run({ exp: 'lt2' }, "followHTML('exp')")).toBe('');
+    expect(run({ exp: 'gt5' }, "followHTML('exp')")).toContain('data-follow="lead"');
+    expect(run({ field: 'law' }, "followHTML('field')")).toBe('');
+    const chem = run({ field: 'chemistry' }, "followHTML('field')");
+    expect(chem).toContain('data-v="orgchem"');
+    expect(chem).toContain('data-v="none"');
+    expect(chem).not.toContain('optics');
+  });
+  it('drops a follow-up when the answer above no longer asks for it', () => {
+    const f = { french: 'basic', prep: 'now', spec: ['orgchem', 'optics'], lead: 'team' };
+    expect({ ...run({ follow: f, location: 'france', timeline: 'done', field: 'chemistry', exp: 'gt5' }, 'followAnswers()') }).toEqual({ french: 'basic', prep: 'now', spec: ['orgchem'], lead: 'team' });
+    expect({ ...run({ follow: f, location: 'uk', timeline: 'gt18', field: 'law', exp: 'none' }, 'followAnswers()') }).toEqual({});
+  });
+  it('« none of these » and a speciality exclude each other', () => {
+    expect([...run({ field: 'chemistry' }, "setFollow('spec','orgchem');setFollow('spec','none');state.follow.spec")]).toEqual(['none']);
+    expect([...run({ field: 'chemistry' }, "setFollow('spec','none');setFollow('spec','orgchem');setFollow('spec','tox');state.follow.spec")]).toEqual(['orgchem', 'tox']);
+    expect(run({ exp: 'gt5' }, "setFollow('lead','team');setFollow('lead','team');state.follow.lead")).toBeNull();
+  });
+});

@@ -191,6 +191,19 @@ export function readinessOf(a: Answers, c: Career): Readiness {
   return { status: final, effort: months <= 3 ? 'low' : months < 12 ? 'medium' : 'high', requirements: req };
 }
 
+/**
+ * The specialities worth asking about in each field: those that at least one published career of the field names.
+ * A field with a single one, itself marginal, is not asked (law).
+ */
+export function specialtiesByField(careers: Career[], fields: string[]): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  for (const f of fields) {
+    const ids = new Set(careers.filter((c) => c.published && fieldRating(f, matchOf(c).fields) > 0).flatMap((c) => accessOf(c).specialty ?? []));
+    if (ids.size > 1) out[f] = [...ids];
+  }
+  return out;
+}
+
 /** Granted by an authority once hired, not studied for: it says nothing against applying. */
 const NOT_A_DIPLOMA = new Set(['security-clearance']);
 /** The post rests on a diploma the person has not said they hold: no adviser would name it first. */

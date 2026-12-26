@@ -218,7 +218,7 @@ async function openOwner(key,refine){
 }
 function restoreAnswers(a){
   const loc=Object.entries(LOC_CODES).find(([,c])=>c===a.location);
-  Object.assign(state,{location:loc?loc[0]:'other',country:loc?null:a.location,edu:a.edu,timeline:a.timeline||null,field:a.field,know:new Set(a.know||[]),exp:a.exp||null,goals:new Set(a.goals),cats:new Set(a.cats),values:new Set(a.values),workstyle:a.workstyle,risk:a.risk});
+  Object.assign(state,{location:loc?loc[0]:'other',country:loc?null:a.location,edu:a.edu,timeline:a.timeline||null,field:a.field,know:new Set(a.know||[]),exp:a.exp||null,goals:new Set(a.goals),cats:new Set(a.cats),values:new Set(a.values),workstyle:a.workstyle,risk:a.risk,follow:{french:a.french,prep:a.prep,spec:a.spec,lead:a.lead}});
 }
 const ownerLink=()=>`${location.origin}/#k=${state.deleteToken}`;
 function linkBoxHTML(){

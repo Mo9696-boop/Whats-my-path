@@ -49,6 +49,18 @@ beginner ads on Apec for people in France.
 
 A new career needs an entry in `career-access.json` too: the tests fail without it.
 
+## Follow-up questions
+
+Four answers decide what is within reach and are asked on the screen they belong to, only when they matter, always optional:
+working French (people in France), time to train (studies or contract over within six months), speciality (fields where two or
+more are named by a career, `specialtiesByField`), team managed (two years outside academia or more). Changing the answer above
+drops the follow-up. The panel « Préciser mon résultat » keeps them, with diplomas and mobility.
+
+In France without working French, a career spent mostly writing or talking with people (`cats` writing, communication or
+partnerships at 3) loses 12 points (`LANGUAGE_PENALTY`). This is a judgement, not a figure read in the ads.
+
+Career breaks are not asked: nothing in the ranking or the plan would use the answer.
+
 ## What does not change the ranking
 
 Country (French resources, a warning outside France), mobility (a warning on the card) and the free text. The deadline sets the

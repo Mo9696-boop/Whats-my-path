@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import accessSeed from '../../content/seed/career-access.json';
-import { accessOf, lacksDiploma, readinessOf, type CareerAccess } from '../../src/engine/access';
+import { accessOf, lacksDiploma, readinessOf, specialtiesByField, type CareerAccess } from '../../src/engine/access';
 import { buildResult } from '../../src/engine/result';
 import type { Answers } from '../../src/engine/types';
 import { loadSeedContent } from '../helpers/content';
@@ -176,5 +176,29 @@ describe('missing experience', () => {
     const exp = (edu: 'pg' | 'pd') => readinessOf({ ...base, edu, exp: 'none' }, chem).requirements.find((r) => r.kind === 'exp' && r.ok === false);
     expect(exp('pd')).toBeUndefined();
     expect(exp('pg')).toBeDefined();
+  });
+});
+
+describe('answers that decide access', () => {
+  const chemist: Partial<Answers> = { edu: 'pg', timeline: 'done', field: 'chemistry', know: ['lab-chem', 'lab-analytic'], goals: ['rd'], cats: ['bench'], workstyle: 'small_team', risk: 'stable' };
+  it('puts medicinal chemistry first for an organic chemist, and not without the speciality', () => {
+    expect(run({ ...chemist, spec: ['orgchem'] })[0].id).toBe('medicinal-chemist');
+    expect(run(chemist).slice(0, 3).map((c) => c.id)).not.toContain('medicinal-chemist');
+  });
+  it('offers each field only the specialities one of its careers names', () => {
+    const by = specialtiesByField(content.careers, content.options.field.map((o) => o.id));
+    expect(by.chemistry).toContain('orgchem');
+    expect(by.life_sci).not.toContain('orgchem');
+    expect(by.law).toBeUndefined();
+    const known = new Set(content.options.spec.map((o) => o.id));
+    for (const ids of Object.values(by)) for (const id of ids) expect(known.has(id), id).toBe(true);
+  });
+  it('lowers careers held in French for someone in France who does not work in French, and only there', () => {
+    const talker: Partial<Answers> = { cats: ['writing', 'communication'], goals: ['scicomm'] };
+    const inFrench = (a: Partial<Answers>) => run({ ...talker, ...a }).slice(0, 3).filter((c) => c.fit!.requirements.some((r) => r.kind === 'french')).length;
+    const ids = (a: Partial<Answers>) => run({ ...talker, ...a }).slice(0, 3).map((c) => c.id);
+    expect(ids({ french: 'basic' })).not.toEqual(ids({ french: 'pro' }));
+    expect(inFrench({ french: 'basic' })).toBeLessThan(3);
+    expect(ids({ french: 'basic', location: 'DE' })).toEqual(ids({ location: 'DE' }));
   });
 });
