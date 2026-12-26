@@ -1,4 +1,7 @@
 // Shared chrome of the static pages (career pages, /metiers, /dictionnaire): CSS, <head>, top bar, footer, language script.
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
 export const SITE = 'https://www.xn--laprs-thse-26ae.fr';
 export const OG_IMAGE = `${SITE}/img/og.png`;
 export const NB = '\u00a0';
@@ -118,6 +121,9 @@ ${FOOT.map(([fr, en, links]) => `  <div><h2 data-fr="${fr}" data-en="${en}">${fr
  * Without JavaScript both languages show. [data-fr]/[data-en] elements get their text swapped;
  * pages with #fr/#en sections show one of them; onLang(l) lets a page add its own updates.
  */
+/** A script of public/, with a version that changes when the file does. */
+export const scriptTag = (f) => `<script src="${f}?v=${createHash('sha256').update(readFileSync(new URL(`../public${f}`, import.meta.url))).digest('hex').slice(0, 8)}"></script>`;
+
 export const langScript = (titles, extra = '') => `<script>
 (function(){
   var lang='fr';try{if(localStorage.getItem('lang')==='en')lang='en';}catch(e){}

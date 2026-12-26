@@ -25,6 +25,9 @@ describe('application pages', () => {
   it('gives every published career a data sheet and an interview entry, nothing more', () => {
     expect(readdirSync('public/metiers/data').sort()).toEqual(published.map((c: { id: string }) => `${c.id}.json`).sort());
     for (const c of published) expect(pages.entretien).toContain(`<option value="${c.id}"`);
+    // suggestions while typing, set up after the page's own script has read the address
+    expect(pages.entretien).toContain('<select id="career" name="career" data-combo>');
+    expect(pages.entretien.indexOf('/app/combo.js')).toBeGreaterThan(pages.entretien.indexOf('/outils/postuler.js'));
   });
   it('has the same interview questions in both languages', () => {
     const [fr, en] = ['fr', 'en'].map((l) => JSON.parse(read(`content/text/${l}/interview.json`)));

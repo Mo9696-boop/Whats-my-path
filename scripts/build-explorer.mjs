@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync } from 
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, jsonForScript } from './page-chrome.mjs';
-import { both, page, nb } from './build-apply.mjs';
+import { both, otherTitles, page, nb } from './build-apply.mjs';
 import { readMapping } from './refresh-data.mjs';
 import { adWords, jobLinks } from './job-links.mjs';
 
@@ -38,8 +38,8 @@ export function careerRef(m, r, asks) {
 /** Words /api/offers sends to France Travail for each career. */
 export const offerWords = (r) => Object.fromEntries(r.mapping.map((m) => [m.id, adWords(readJson(`content/careers/${m.id}.json`))]));
 
-const select = (id, label, options) => `<div class="field"><label for="${id}">${label}</label><select id="${id}">${options}</select></div>`;
-const opt = (v, fr, en) => `<option value="${esc(v)}" data-fr="${esc(nb(fr))}" data-en="${esc(en)}">${esc(nb(fr))}</option>`;
+const select = (id, label, options, attr = '') => `<div class="field"><label for="${id}">${label}</label><select id="${id}"${attr}>${options}</select></div>`;
+const opt = (v, fr, en, attr = '') => `<option value="${esc(v)}" data-fr="${esc(nb(fr))}" data-en="${esc(en)}"${attr}>${esc(nb(fr))}</option>`;
 
 const CSS = `<style>
 .x-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 20px}
@@ -84,18 +84,18 @@ const block = (id, fr, en, dfr, den) => `<details class="x" id="${id}"><summary>
 export function explorerPage(r) {
   const list = careers(), sectors = readJson('content/seed/sectors.json');
   const groups = sectors.map((s) => [s, list.filter((c) => c.sector === s.id).sort((a, b) => a.title.fr.localeCompare(b.title.fr, 'fr'))]).filter(([, l]) => l.length)
-    .map(([s, l]) => `<optgroup label="${esc(s.label.fr)}" data-lfr="${esc(s.label.fr)}" data-len="${esc(s.label.en)}">${l.map((c) => opt(c.id, c.title.fr, c.title.en)).join('')}</optgroup>`).join('\n');
+    .map(([s, l]) => `<optgroup label="${esc(s.label.fr)}" data-lfr="${esc(s.label.fr)}" data-len="${esc(s.label.en)}">${l.map((c) => opt(c.id, c.title.fr, c.title.en, otherTitles(c.id))).join('')}</optgroup>`).join('\n');
   const deps = Object.entries(r.bmo.departments).sort(([, a], [, b]) => a.name.localeCompare(b.name, 'fr'));
   return page({
     key: 'explorer',
-    scripts: ['/app/store.js', '/app/sources.js', '/app/explorer.js'],
+    scripts: ['/app/store.js', '/app/sources.js', '/app/explorer.js', '/app/combo.js'],
     title: { fr: "Passer à l'action sur un métier · L'Après-Thèse", en: "Take action on a career · L'Après-Thèse" },
     description: "Pour chaque métier : compétences officielles, régions qui recrutent, employeurs à contacter, offres et formations. Données publiques, sources datées, sans compte.",
     body: `${CSS}
 <h1>${both("Passer à l'action sur un métier", 'Take action on a career')}</h1>
 <p class="lead">${both('Choisissez un métier, puis ouvrez ce qui vous sert aujourd\'hui.', 'Choose a career, then open what helps you today.')}</p>
-<div class="x-top">${select('career', both('Le métier', 'The career'), `${opt('', 'Choisir un métier', 'Choose a career')}\n${groups}`)}
-${select('dep', both('Votre département', 'Your département'), `${opt('', 'Toute la France', 'All of France')}${deps.map(([code, d]) => `<option value="${code}" data-region="${esc(d.region)}">${esc(d.name)} (${code})</option>`).join('')}`)}</div>
+<div class="x-top">${select('career', both('Le métier', 'The career'), `${opt('', 'Choisir un métier', 'Choose a career')}\n${groups}`, ' data-combo')}
+${select('dep', both('Votre département', 'Your département'), `${opt('', 'Toute la France', 'All of France')}${deps.map(([code, d]) => `<option value="${code}" data-region="${esc(d.region)}">${esc(d.name)} (${code})</option>`).join('')}`, ' data-combo')}</div>
 <div id="x-all" hidden>
 <p id="x-links" class="act"></p>
 ${block('competences', 'Mes compétences', 'My skills', 'Ce que le métier demande, et ce que vous pouvez déjà prouver.', 'What the job requires, and what you can already prove.')}

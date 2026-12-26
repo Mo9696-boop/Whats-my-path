@@ -67,6 +67,8 @@ describe('pages', () => {
       for (const [, id] of html.matchAll(/<(?:textarea|input|select)[^>]*\bid="([^"]+)"/g)) expect(html, id).toContain(`<label for="${id}">`);
     }
     for (const id of published) expect(pages.explorer).toContain(`<option value="${id}"`);
+    for (const id of ['career', 'dep']) expect(pages.explorer).toContain(`<select id="${id}" data-combo>`);
+    expect(pages.explorer.indexOf('/app/combo.js')).toBeGreaterThan(pages.explorer.indexOf('/app/explorer.js'));
   });
   it('have the same texts in both languages and credit their sources', () => {
     for (const f of ['explorer', 'publications']) {

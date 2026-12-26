@@ -2,15 +2,17 @@
 // Behaviour: public/outils/postuler.js. Common interview questions: content/text/{fr,en}/interview.json.
 // Usage: node scripts/build-apply.mjs (after scripts/build-career-pages.mjs, which writes the career data they load).
 import { readFileSync, writeFileSync } from 'node:fs';
-import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE, esc, head, header, footer, langScript } from './page-chrome.mjs';
+import { SITE, esc, head, header, footer, langScript, scriptTag } from './page-chrome.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 /** French typography: no-break space before ; : ! ? » and after «. */
 export const nb = (s) => String(s).replace(/ ([;:!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+
+/** The other titles of a career, found by the suggestions of public/app/combo.js. */
+export const otherTitles = (id) => ` data-t="${esc(readJson(`content/careers/${id}.json`).titles.join('|'))}"`;
 
 /** One text in both languages; CSS shows the current one. */
 export const both = (fr, en) => `<span data-l="fr" lang="fr">${esc(nb(fr))}</span><span data-l="en" lang="en">${esc(en)}</span>`;
@@ -86,7 +88,6 @@ function area({ id, name, rows, max, fr, en, hintFr, hintEn, optional }) {
 }
 
 export function page({ key, title, description, body, scripts = ['/outils/postuler.js'] }) {
-  const version = (f) => createHash('sha256').update(readFileSync(join(ROOT, 'public', f))).digest('hex').slice(0, 8);
   const titles = { fr: nb(title.fr), en: title.en };
   return `${head({ title: titles.fr, description: nb(description), canonical: `${SITE}/${key}`, type: 'website', extraCss: CSS })}
 <body>
@@ -96,7 +97,7 @@ ${body}
 ${['outils/', 'bilan', 'explorer', 'publications'].includes(key) ? '' : next(key)}
 </main>
 ${footer}
-${scripts.map((f) => `<script src="${f}?v=${version(f)}"></script>`).join('\n')}
+${scripts.map(scriptTag).join('\n')}
 ${langScript(titles)}
 </body>
 </html>
@@ -154,7 +155,7 @@ export function interviewPage() {
   const groups = sectors
     .map((s) => [s, careers.filter((c) => c.sector === s.id).sort((a, b) => a.title.fr.localeCompare(b.title.fr, 'fr'))])
     .filter(([, list]) => list.length)
-    .map(([s, list]) => `<optgroup label="${esc(s.label.fr)}" data-lfr="${esc(s.label.fr)}" data-len="${esc(s.label.en)}">${list.map((c) => `<option value="${c.id}" data-fr="${esc(c.title.fr)}" data-en="${esc(c.title.en)}">${esc(c.title.fr)}</option>`).join('')}</optgroup>`)
+    .map(([s, list]) => `<optgroup label="${esc(s.label.fr)}" data-lfr="${esc(s.label.fr)}" data-len="${esc(s.label.en)}">${list.map((c) => `<option value="${c.id}" data-fr="${esc(c.title.fr)}" data-en="${esc(c.title.en)}"${otherTitles(c.id)}>${esc(c.title.fr)}</option>`).join('')}</optgroup>`)
     .join('\n');
   const fr = readJson('content/text/fr/interview.json');
   const en = readJson('content/text/en/interview.json');
@@ -166,6 +167,7 @@ export function interviewPage() {
     .join('\n');
   return page({
     key: 'entretien',
+    scripts: ['/outils/postuler.js', '/app/combo.js'],
     title: { fr: "Préparer un entretien d'embauche après un master ou une thèse · L'Après-Thèse", en: "Prepare a job interview after a master's or a PhD · L'Après-Thèse" },
     description: `Préparez votre entretien hors recherche : les questions les plus posées, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
     body: `<h1>${both("Préparer l'entretien", 'Prepare the interview')}</h1>
@@ -174,7 +176,7 @@ export function interviewPage() {
       'Choose the career: the preparation starts from what real job ads ask for. The questions nearly everyone coming from research gets are further down.',
     )}</p>
 <div class="field"><label for="career">${both('Le métier', 'The career')}</label>
-<select id="career" name="career"><option value="" data-fr="Choisir un métier" data-en="Choose a career">Choisir un métier</option>
+<select id="career" name="career" data-combo><option value="" data-fr="Choisir un métier" data-en="Choose a career">Choisir un métier</option>
 ${groups}</select></div>
 <div id="sheet" aria-live="polite"></div>
 <form id="tool" data-tool="entretien" novalidate hidden>

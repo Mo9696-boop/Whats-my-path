@@ -175,7 +175,8 @@ describe('generated career pages', () => {
     expect(html.sort()).toEqual(Object.values(pages).map((s) => `${s}.html`).sort());
     expect(index).toContain('id="f-q"');
     // every filter keeps its real list of options: the suggestions are read from it
-    for (const id of ['f-level', 'f-sector', 'f-field']) expect(index).toMatch(new RegExp(`<label for="${id}">[\\s\\S]*?</label><select id="${id}"><option value=""`));
+    for (const id of ['f-level', 'f-sector', 'f-field']) expect(index).toMatch(new RegExp(`<label for="${id}">[\\s\\S]*?</label><select id="${id}" data-combo><option value=""`));
+    expect(index).toMatch(/<script src="\/app\/combo\.js\?v=[0-9a-f]{8}"><\/script>/);
     // titles used in ads are searchable too ("Aussi appelé")
     expect(index).toContain('Data engineer');
     expect(index.match(/ data-t="/g)?.length).toBeGreaterThan(200);
