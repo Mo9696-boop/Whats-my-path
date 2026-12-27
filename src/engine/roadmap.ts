@@ -72,6 +72,7 @@ interface RoadmapText {
   resume_items: Item[];
   tracker_items: Item[];
   resources: Item[];
+  thank_you_note: string;
   templates: { cold: Item[]; followup: Item[]; referral: Item[]; thank_you: Item[] };
   sections: { eyebrow: string; title: string }[];
   headings: ByKey<string>;
@@ -107,8 +108,6 @@ const slug = (s: string) =>
 export interface RoadmapContext {
   careers: string[];
   gaps: string[];
-  /** The first missing technical skill of the career the messages are about: something one can ask a stranger about. */
-  askGap?: string;
   /** The first career is a longer-term one: the easier career to go through first. */
   step?: string;
   /** The careers the plan works on, from their sourced pages: the one it aims at first. */
@@ -172,11 +171,8 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: Roa
   // inside a sentence sent to a real person: no « (e) » left over from the career title, no capital, no brackets of examples
   const inSentence = (s: string) => (/^\p{Lu}\p{Ll}/u.test(s) && !/^Python|^.+\p{Lu}\p{Ll}/u.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
   vars.role = aim ? inSentence(aim.replace(/\(\p{Ll}{1,5}\)/gu, '')) : vars.targetRoles;
+  vars.de_role = lang === 'en' ? `of ${vars.role}` : /^([aeiouàâéèêîôûœ]|hydr)/i.test(vars.role) ? `d'${vars.role}` : `de ${vars.role}`;
   vars.field_msg = R.field_labels[a.field] ? R.field_labels[a.field].toLowerCase().replace(' & ', ' and ') : R.field_msg_default;
-  vars.gap_msg = ctx.askGap ? inSentence(ctx.askGap.replace(/ \([^)]*\)$/, '')) : '';
-  vars.gap_end = ctx.askGap ? '.' : '';
-  // the shortest task of the career page that holds in quotes
-  vars.task = [...(ctx.plans?.[0]?.missions ?? [])].filter((m) => !/[«»“”"]/.test(m)).sort((x, y) => x.length - y.length)[0]?.replace(/\.$/, '') ?? '';
   vars.careers = [...new Set([...(ctx.step ? [ctx.step] : []), ...ctx.careers])].slice(0, NAMED_CAREERS).map(quoted).join(', ') || fill(R.careers_default);
   vars.career1 = ctx.careers[0] ?? '';
   vars.step = ctx.step ?? '';
@@ -266,7 +262,7 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: Roa
   part(5);
   const T = R.templates;
   [T.cold, T.followup, T.referral, T.thank_you].forEach((msg, i) =>
-    add(`template-${i + 1}`, R.template_labels[i], pick(msg)),
+    add(`template-${i + 1}`, R.template_labels[i], pick(msg), msg === T.thank_you ? [R.thank_you_note] : []),
   );
 
   return { sections };

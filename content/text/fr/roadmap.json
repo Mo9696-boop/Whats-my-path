@@ -245,47 +245,28 @@
   "templates": {
     "cold": [
       "Bonjour [Prénom],",
-      "{who} et je regarde de près votre métier. Je vous écris à vous parce que [ce que vous avez vu sur son profil : un poste, un projet, un départ de la recherche].",
-      {
-        "any": [
-          "Une question, si vous voulez bien. Parmi les missions du poste, je lis : « {task} ». Dans une semaine normale, ça vous prend deux heures ou trois jours ?",
-          "Une question, si vous voulez bien. Qu'est-ce qui vous prend le plus de temps dans une semaine normale, et que les annonces ne disent pas ?"
-        ]
-      },
-      "Deux lignes ici me vont très bien. Et si vous préférez en parler, je vous appelle 15 minutes quand ça vous arrange.",
-      "Merci,\n[Votre nom]"
+      "J'ai découvert votre parcours chez [Entreprise], notamment votre travail sur [projet ou domaine précis]. {who}, je réfléchis actuellement à une évolution vers le métier {de_role}.",
+      "J'aimerais échanger avec des professionnels qui exercent ce métier pour mieux comprendre leur quotidien, découvrir leur parcours et recueillir leurs conseils pour accéder au domaine.",
+      "Votre expérience m'intéresse. Auriez-vous quelques minutes pour échanger dans les prochaines semaines ?",
+      "Merci et bonne journée,\n[Votre nom]"
     ],
     "followup": [
       "Bonjour [Prénom],",
-      {
-        "any": [
-          "Je reviens vers vous avec une question plus courte. Pour un poste comme le vôtre, il me manque ceci : {gap_msg}. À votre avis, il faut l'apprendre avant de postuler, ou ça s'apprend en poste ?",
-          "Je reviens vers vous avec une question plus courte. Si vous deviez recruter quelqu'un qui sort de la recherche, que regarderiez-vous en premier dans son CV ?"
-        ]
-      },
-      {
-        "any": [
-          "Un simple « avant » ou « en poste » me suffit{gap_end}",
-          "Une ligne me suffit."
-        ]
-      },
-      "Si le moment est mal choisi, aucun souci : je n'insisterai pas.",
-      "Merci,\n[Votre nom]"
+      "Je reviens vers vous à la suite de mon précédent message. J'aimerais toujours échanger avec vous sur votre parcours et votre métier.",
+      "Si vous avez peu de temps pour un appel, je peux aussi vous envoyer deux ou trois questions par écrit, si cela vous convient mieux.",
+      "Merci pour votre temps et bonne journée,\n[Votre nom]"
     ],
     "referral": [
       "Bonjour [Prénom],",
-      "Je prépare la suite, en dehors de la recherche académique, et je voudrais parler à quelqu'un qui fait ce métier : {role}. Est-ce que vous voyez quelqu'un, chez [Entreprise] ou ailleurs ?",
-      "Pour que ça ne vous coûte rien, voici un texte à transférer tel quel :",
-      "« {who} et je m'intéresse à ce métier : {role}. J'aimerais poser trois questions à quelqu'un qui l'exerce. Quinze minutes au téléphone, et je ne demande pas de poste. [Votre nom], [votre e-mail] »",
-      "Personne ne vous vient à l'esprit ? Dites-le-moi, je chercherai ailleurs sans me vexer.",
-      "Merci,\n[Votre nom]"
+      "Je me permets de vous contacter car je m'intéresse au travail que vous faites chez [Entreprise], notamment dans le domaine de [domaine précis].",
+      "{who}, j'aimerais mieux comprendre les possibilités d'évolution vers le métier {de_role}. Pour cela, je cherche à échanger avec des professionnels qui exercent ce métier.",
+      "Seriez-vous disponible pour un court échange ? Si quelqu'un de votre entourage professionnel vous semble mieux placé pour répondre à mes questions, une mise en relation avec cette personne me serait également très utile.",
+      "Merci et bonne journée,\n[Votre nom]"
     ],
     "thank_you": [
-      "Bonjour [Prénom, ou Madame / Monsieur et le nom],",
-      "Merci pour l'échange de [jour]. Je repense à ce que vous avez dit sur [un problème de l'équipe, avec ses mots].",
-      "J'ai connu un cas voisin dans mes recherches : [la situation, en une ligne]. Ce qui a marché : [ce que vous avez fait].",
-      "Je n'y ai pensé qu'en sortant, comme souvent. S'il reste un point flou dans ma candidature, posez-moi la question, je vous réponds dans la journée.",
-      "Bien cordialement,\n[Votre nom]"
+      "Bonjour [Prénom],",
+      "Merci pour le temps que vous m'avez accordé. J'ai beaucoup apprécié notre échange et les précisions que vous m'avez apportées sur le poste.",
+      "Bonne journée,\n[Votre nom]"
     ]
   },
   "sections": [
@@ -1811,15 +1792,7 @@
               "ps"
             ]
           },
-          "text": "Je prépare une thèse en {field_msg}"
-        },
-        {
-          "when": {
-            "edu": [
-              "pg"
-            ]
-          },
-          "text": "J'ai un doctorat en {field_msg}"
+          "text": "Actuellement en thèse en {field_msg}"
         },
         {
           "when": {
@@ -1827,10 +1800,10 @@
               "pd"
             ]
           },
-          "text": "Je suis postdoc en {field_msg}"
+          "text": "Postdoc en {field_msg}"
         }
       ],
-      "fallback": "Je viens de la recherche"
+      "fallback": "Docteur en {field_msg}"
     }
   },
   "careers_default": "des postes de type {targetRoles}",
@@ -1843,5 +1816,6 @@
     "french": "Le poste de {job} se fait surtout en français. Inscrivez-vous à un cours de français professionnel dès cette semaine.",
     "field": "Votre domaine n'est pas le plus courant pour {job}. Écrivez une phrase qui fait le lien, et placez-la en haut de votre CV."
   },
-  "closed_ad": "Si l'offre citée est fermée, prenez-en une semblable."
+  "closed_ad": "Si l'offre citée est fermée, prenez-en une semblable.",
+  "thank_you_note": "À adapter selon le déroulement de l'entretien, les sujets abordés et ce que vous en avez retenu. Voici une version pour un échange bref."
 }

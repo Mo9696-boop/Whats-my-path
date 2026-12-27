@@ -12,38 +12,34 @@ const answers: Answers = {
 };
 const messages = (lang: Lang, ctx?: RoadmapContext, a = answers) =>
   buildRoadmap(a, 'deep_scientist', lang, ctx).sections.filter((s) => /^template-\d$/.test(s.id)).map((s) => s.paragraphs.join('\n\n'));
-const ctxOf = (id: string, title: string, lang: Lang, askGap?: string): RoadmapContext => ({
-  careers: [title], gaps: [], plans: [careerPlan(id, title, lang)!], ...(askGap ? { askGap } : {}),
+const ctxOf = (id: string, title: string, lang: Lang): RoadmapContext => ({
+  careers: [title], gaps: [], plans: [careerPlan(id, title, lang)!]
 });
 
 describe('messages to copy', () => {
-  it('quotes a real task of every career, and leaves no form marks in a sentence sent to a person', () => {
+  it('names the career in a clean sentence for every career', () => {
     for (const lang of ['fr', 'en'] as const) {
       for (const c of careers) {
         const m = messages(lang, ctxOf(c.id, c.title[lang], lang));
-        const missions = careerPlan(c.id, '', lang)!.missions;
-        const quoted = /[«“]\u00a0?(.+?)\u00a0?[»”]/.exec(m[0])?.[1];
-        expect(missions, c.id).toContain(`${quoted}.`);
-        expect(m.join(' '), c.id).not.toMatch(/\((e|ne|trice|euse|se)\)/);
-        expect(m.join(' '), c.id).not.toMatch(/\{\w+\}/);
+        expect(m, c.id).toHaveLength(4);
+        for (const i of [0, 2]) expect(m[i], c.id).toMatch(lang === 'fr' ? /vers le métier (de |d')\S/ : /into the role of \S/);
+        expect(m.join(' '), c.id).not.toMatch(/\((e|ne|trice|euse|se)\)|\{\w+\}| de [aeiouéèœ]|d'[^aeiouàâéèêîôûœh\s]/i);
       }
     }
   });
 
-  it('asks about the skill the person lacks, or something else when none is known', () => {
-    const c = careers.find((x) => x.id === 'bioproduction-engineer')!;
-    const gap = messages('fr', ctxOf(c.id, c.title.fr, 'fr', 'Techniques analytiques (chromatographie, spectrométrie)'))[1];
-    expect(gap).toContain('il me manque ceci\u00a0: techniques analytiques. ');
-    expect(gap).toContain('«\u00a0avant\u00a0»');
-    const none = messages('fr', ctxOf(c.id, c.title.fr, 'fr'))[1];
-    expect(none).toContain('que regarderiez-vous en premier');
-    expect(none).not.toContain('«\u00a0avant\u00a0»');
+  it('presents the person by their own stage, and works without any career', () => {
+    const first = (edu: Answers['edu']) => messages('fr', undefined, { ...answers, edu })[0];
+    expect(first('ps')).toContain('Actuellement en thèse en sciences de la vie, je réfléchis');
+    expect(first('pg')).toContain('Docteur en sciences de la vie, je réfléchis');
+    expect(first('pd')).toContain('Postdoc en sciences de la vie, je réfléchis');
+    expect(messages('en')[0]).toContain('With a PhD in life sciences, I am');
+    expect(messages('en')).toHaveLength(4);
   });
 
-  it('presents the person by their own stage, and works without any career', () => {
-    expect(messages('fr', undefined, { ...answers, edu: 'ps' })[0]).toContain('Je prépare une thèse en sciences de la vie et');
-    expect(messages('fr', undefined, { ...answers, edu: 'pd' })[0]).toContain('Je suis postdoc en sciences de la vie et');
-    expect(messages('en')[0]).toContain('I have a PhD in life sciences and');
-    expect(messages('en')).toHaveLength(4);
+  it('keeps the advice on the thank-you note out of the text to copy', () => {
+    const s = buildRoadmap(answers, 'deep_scientist', 'fr').sections.find((x) => x.id === 'template-4')!;
+    expect(s.items[0]).toContain('À adapter');
+    expect(s.paragraphs.join(' ')).not.toContain('À adapter');
   });
 });

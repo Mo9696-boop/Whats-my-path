@@ -38,11 +38,7 @@ export function roadmapContext(a: Answers, all: ResultSnapshot['careers'], conte
     const plan = known && careerPlan(id, t(known.title, lang), lang);
     return plan ? [plan] : [];
   });
-  // the missing skills belong to the first career: with an easier career to go through first, the messages are not about it
-  const ask = step ? undefined : (careers[0]?.skills?.missing ?? []).find((id) => /^(lab|eng|data|study|q)-/.test(id));
-  const askGap = ask && skill(ask);
   return {
-    ...(askGap ? { askGap: t(askGap.label, lang) } : {}),
     careers: careers.map(title),
     plans: plans.slice(0, 3),
     ...(aim ? { needs: planNeeds(a, aim, lang) } : {}),

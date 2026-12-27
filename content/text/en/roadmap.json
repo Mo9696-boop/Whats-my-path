@@ -245,47 +245,28 @@
   "templates": {
     "cold": [
       "Hi [Name],",
-      "{who} and I'm taking a close look at your line of work. I'm writing to you in particular because [what you saw on their profile: a job, a project, a move out of research].",
-      {
-        "any": [
-          "One question, if you don't mind. Among the tasks of the job, I read: “{task}”. In a normal week, does that take you two hours or three days?",
-          "One question, if you don't mind. What takes up most of your time in a normal week that the job ads never mention?"
-        ]
-      },
-      "Two lines here would be perfect. And if you'd rather talk, I can call you for 15 minutes whenever it suits you.",
-      "Thank you,\n[Your name]"
+      "I came across your career at [Company], in particular your work on [specific project or field]. {who}, I am currently considering a move into the role {de_role}.",
+      "I would like to talk with people who do this job, to understand their day-to-day work, learn about their career and hear their advice on getting into the field.",
+      "Your experience interests me. Would you have a few minutes to talk in the coming weeks?",
+      "Thank you, and have a good day,\n[Your name]"
     ],
     "followup": [
       "Hi [Name],",
-      {
-        "any": [
-          "I'm back with a shorter question. For a job like yours, here's what I'm missing: {gap_msg}. In your view, should I learn it before applying, or do people pick it up on the job?",
-          "I'm back with a shorter question. If you were hiring someone coming out of research, what would you look at first in their CV?"
-        ]
-      },
-      {
-        "any": [
-          "A simple “before” or “on the job” is enough{gap_end}",
-          "One line is enough."
-        ]
-      },
-      "If the timing is bad, no problem: I won't insist.",
-      "Thank you,\n[Your name]"
+      "I am following up on my earlier message. I would still like to talk with you about your career and your job.",
+      "If you have little time for a call, I can also send you two or three questions in writing, if that suits you better.",
+      "Thank you for your time, and have a good day,\n[Your name]"
     ],
     "referral": [
       "Hi [Name],",
-      "I'm working out what comes next, outside academic research, and I'd like to talk to someone who does this job: {role}. Does anyone come to mind, at [Company] or elsewhere?",
-      "So that it costs you nothing, here's a text you can forward as is:",
-      "“{who} and I'm interested in this job: {role}. I'd like to ask someone who does it three questions. Fifteen minutes on the phone, and I'm not asking for a position. [Your name], [your email]”",
-      "Nobody comes to mind? Just tell me, I'll look elsewhere, no hard feelings.",
-      "Thank you,\n[Your name]"
+      "I am contacting you because I am interested in the work you do at [Company], in particular in [specific field].",
+      "{who}, I would like to understand better how to move into the role {de_role}. To do so, I am looking to talk with people who do this job.",
+      "Would you be available for a short conversation? If someone you work with seems better placed to answer my questions, an introduction to them would also be very helpful.",
+      "Thank you, and have a good day,\n[Your name]"
     ],
     "thank_you": [
-      "Hi [first name, or Ms / Mr and surname],",
-      "Thank you for the conversation on [day]. I keep thinking about what you said on [a problem the team has, in their words].",
-      "I had a similar case in my research: [the situation, in one line]. What worked: [what you did].",
-      "I only thought of it on the way out, as usual. If anything in my application is still unclear, just ask, I'll reply the same day.",
-      "Best regards,\n[Your name]"
+      "Hi [Name],",
+      "Thank you for the time you gave me. I really appreciated our conversation and what you told me about the position.",
+      "Have a good day,\n[Your name]"
     ]
   },
   "sections": [
@@ -1811,15 +1792,7 @@
               "ps"
             ]
           },
-          "text": "I'm doing a PhD in {field_msg}"
-        },
-        {
-          "when": {
-            "edu": [
-              "pg"
-            ]
-          },
-          "text": "I have a PhD in {field_msg}"
+          "text": "As a PhD student in {field_msg}"
         },
         {
           "when": {
@@ -1827,10 +1800,10 @@
               "pd"
             ]
           },
-          "text": "I'm a postdoc in {field_msg}"
+          "text": "As a postdoc in {field_msg}"
         }
       ],
-      "fallback": "I come from research"
+      "fallback": "With a PhD in {field_msg}"
     }
   },
   "careers_default": "roles such as {targetRoles}",
@@ -1843,5 +1816,6 @@
     "french": "The {job} post is mostly done in French. Sign up for a professional French course this week.",
     "field": "Your field is not the most common one for {job}. Write one sentence that makes the link, and put it at the top of your CV."
   },
-  "closed_ad": "If the ad named here is closed, take a similar one."
+  "closed_ad": "If the ad named here is closed, take a similar one.",
+  "thank_you_note": "Adapt it to how the interview went, the topics you covered and what you took away. This version suits a short conversation."
 }

@@ -1489,7 +1489,7 @@ function planHTML(sections){
   <div class="trail" id="trail">${P.weeks.map((w,i)=>`<button type="button" class="stop" data-week="${i}" aria-pressed="${i===cur}" aria-label="${rich(w.title).replace(/<\/?strong>/g,'')}">${i+1}</button>`).join('')}</div>
   ${P.weeks.map((w,i)=>`<div class="wk" data-wk="${i}"${i===cur?'':' hidden'}>${weekHTML(w)}</div>`).join('')}
   ${P.before.length?`<details class="fold"><summary>${rich(P.beforeTitle)}</summary>${P.before.map(s=>`<p class="wk-bt">${rich(s.title)}</p>${s.items.map((x,i)=>tickHTML(`${s.id}:${i}`,x.replace(/^✓ /,''))).join('')}`).join('')}</details>`:''}
-  ${P.templates.length?`<details class="fold"><summary>${rich(P.templatesTitle)}</summary>${P.templates.map(s=>`<div class="tpl"><p class="wk-bt">${rich(s.title)}</p><div class="tpl-t">${rich(s.paragraphs.join('\n\n'))}</div><button type="button" class="btn btn-ghost btn-sm" data-copy>${tt('copyText')}</button></div>`).join('')}</details>`:''}`;
+  ${P.templates.length?`<details class="fold"><summary>${rich(P.templatesTitle)}</summary>${P.templates.map(s=>`<div class="tpl"><p class="wk-bt">${rich(s.title)}</p>${s.items.map(x=>`<p>${rich(x)}</p>`).join('')}<div class="tpl-t">${rich(s.paragraphs.join('\n\n'))}</div><button type="button" class="btn btn-ghost btn-sm" data-copy>${tt('copyText')}</button></div>`).join('')}</details>`:''}`;
 }
 /** The one thing to do now: the first action of the weeks that is not ticked. */
 function nextStep(P,done){
