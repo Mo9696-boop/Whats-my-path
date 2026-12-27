@@ -318,11 +318,11 @@ function downloadReminder(){
 // ── PLAN FOR ONE CAREER ──────────────────────────────────
 const planTarget=()=>state.target||shownSnap()?.careers?.[0]?.id;
 async function aimAt(id){
-  if(id===planTarget()){setTab('plan',true);return;}
+  if(id===planTarget()){pushTab('plan');setTab('plan',true);return;}
   const mine=!!state.deleteToken;
   const r=mine?await api('POST','/api/owner',{key:state.deleteToken,action:'open',lang:LANG,target:id}):await api('GET',`/api/results/${encodeURIComponent(state.publicToken)}?lang=${LANG}&target=${encodeURIComponent(id)}`);
   if(r.status!==200){const m=document.getElementById(state.tab==='plan'?'plan-msg':'fb-msg');if(m)m.textContent=t('planFail');return;}
-  state.target=id;state.texts={};state.plan={week:0,done:null};state.tab='plan';keepTexts(r.data);if(mine)Store.write({target:id});
+  pushTab('plan');state.target=id;state.texts={};state.plan={week:0,done:null};state.tab='plan';keepTexts(r.data);if(mine)Store.write({target:id});
   render();document.getElementById('aim-sel')?.focus({preventScroll:true});showTabs();
 }
 function planHeadHTML(careers){

@@ -612,3 +612,38 @@ describe('follow-up questions of the diagnostic', () => {
     expect(run({ exp: 'gt5' }, "setFollow('lead','team');setFollow('lead','team');state.follow.lead")).toBeNull();
   });
 });
+
+describe('Back button on the result', () => {
+  type Entry = Record<string, unknown> | null;
+  /** The tab and Back code of the page, with a small browser history. */
+  function result(tab = 'paths') {
+    const entries: Entry[] = [{ step: 11, back: true, saved: true }];
+    const c = vm.createContext({
+      RESULT_STEP: 11, state: { tab, step: 11, deleteToken: 'k', result: {}, view: null },
+      history: { get state() { return entries[entries.length - 1]; }, pushState: (e: Entry) => entries.push(e), replaceState: (e: Entry) => { entries[entries.length - 1] = e; } },
+      opened: [] as string[], Store: { read: () => ({ key: 'k' }) }, introStop: () => {}, placeResult: () => {},
+      openOwner: (key: string) => { c.opened.push(key); return Promise.resolve(); },
+    });
+    vm.runInContext(['pushTab', 'reopenResult'].map((n) => fnSource(page, n)).join('\n'), c);
+    return { c, entries };
+  }
+
+  it('makes each opened tab a step, and the same tab none', () => {
+    const { c, entries } = result();
+    vm.runInContext("pushTab('plan')", c);
+    expect(entries.map((e) => e?.tab)).toEqual(['paths', 'plan']);
+    c.state.tab = 'plan';
+    vm.runInContext("pushTab('plan')", c);
+    expect(entries).toHaveLength(2);
+  });
+
+  it('opens the saved result again, and nothing for a question or a result that was not saved', () => {
+    const { c } = result();
+    expect(vm.runInContext('reopenResult({step:11,saved:true})', c)).toBe(true);
+    expect(c.opened).toEqual(['k']);
+    expect(vm.runInContext('reopenResult({step:4,back:true})', c)).toBe(false);
+    expect(vm.runInContext('reopenResult({step:11})', c)).toBe(false);
+    expect(vm.runInContext('reopenResult(null)', c)).toBe(false);
+    expect(c.opened).toHaveLength(1);
+  });
+});

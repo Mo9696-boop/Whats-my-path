@@ -916,7 +916,7 @@ function introShow(){
     <div class="intro-foot">${st.type==='end'?'<span></span>':`<button type="button" class="link-btn" id="intro-skip">${tt('skipIntro')} →</button>`}
       <div class="dots" aria-hidden="true">${intro.path.map((_,k)=>`<i class="${k===intro.i?'on':''}"></i>`).join('')}</div></div>
   </section>`;
-  const rb=document.getElementById('resume-btn');if(rb)rb.onclick=()=>{introStop();history.pushState({step:RESULT_STEP},'');openOwner(Store.read().key);};
+  const rb=document.getElementById('resume-btn');if(rb)rb.onclick=()=>{introStop();history.pushState({step:RESULT_STEP,saved:true},'');openOwner(Store.read().key);};
   const dg=document.getElementById('draft-go');if(dg)dg.onclick=()=>{const d=draft();state.step=d.step;pushStep();resumeDraft();};
   const dc=document.getElementById('draft-clear');if(dc)dc.onclick=clearDraft;
   document.querySelectorAll('[data-chip]').forEach(b=>b.addEventListener('click',()=>{
@@ -958,9 +958,31 @@ function draft(){const d=Store.read().draft;return d&&d.a&&Number.isInteger(d.st
 function resumeDraft(step){const d=draft();introStop();restoreAnswers(d.a);if(!locationReady()){state.location=null;step=0;}state.t0=0;state.step=step??d.step;render();refreshLabels();}
 function clearDraft(){Store.write({draft:null});restart();}
 function goBack(){if(history.state?.back)history.back();else{go(-1);history.replaceState({step:state.step},'');}}
+// Leaving the result for a page of the site, then Back: the result opens again on the same tab, at the same place.
+function reopenResult(at){
+  const key=Store.read().key;if(at?.step!==RESULT_STEP||!at.saved||!key)return false;
+  introStop();openOwner(key).then(()=>placeResult(at));return true;
+}
+function placeResult(at){
+  if(!at||!state.result||state.view)return;
+  if(at.more&&!state.moreOpen){state.moreOpen=true;render();}
+  if(TABS.includes(at.tab))setTab(at.tab);
+  if(at.y)requestAnimationFrame(()=>window.scrollTo(0,at.y));
+}
+document.addEventListener('click',e=>{
+  if(e.target?.closest?.('a[href]')&&state.result&&state.step===RESULT_STEP&&!state.view)history.replaceState({...history.state,step:RESULT_STEP,saved:!!state.deleteToken,tab:state.tab,more:state.moreOpen,y:Math.round(window.scrollY)},'');
+},true);
 addEventListener('popstate',e=>{
-  if(location.hash||state.loading)return;
+  if(state.loading)return;
+  // the tabs of a result are steps of the history too, on a shared link (#r=) as well
+  if(state.result&&state.step===RESULT_STEP&&!state.view&&(location.hash||e.state?.step===RESULT_STEP)){
+    if(location.hash&&location.hash!==`#r=${encodeURIComponent(state.publicToken)}`)return;
+    setTab(TABS.includes(e.state?.tab)?e.state.tab:'paths');return;
+  }
+  if(location.hash)return;
   let s=Number.isInteger(e.state?.step)?e.state.step:-1;
+  if(s===RESULT_STEP&&!state.result&&reopenResult(e.state))return;
+  if(s===RESULT_STEP&&state.result&&TABS.includes(e.state.tab))state.tab=e.state.tab;
   if(s===RESULT_STEP&&!state.result||s>0&&s<RESULT_STEP&&!locationReady())s=-1;
   state.view=null;state.saveError=false;state.dir=s<state.step?-1:1;state.step=s;render();
   if(s<0)introSkip();
@@ -1006,6 +1028,7 @@ async function startLoading(){
   if(saved){
     state.deleteToken=saved.delete_token||null;state.answers=answers();state.saveError=false;state.lead=null;state.target=null;state.tab='paths';state.plan={week:0,done:null};takeResult(saved);rememberResult();Store.write({draft:null,measure:state.clarity?{b:state.clarity}:null});
     const min=state.t0?(Date.now()-state.t0)/60000:0;if(min)ev(min<5?'done_short':min<=10?'done_medium':'done_long');
+    history.replaceState({...history.state,saved:true},'');
     await readLoading(since);
   }else{state.result=null;state.saveError=true;}
   loadingRun=false;state.loading=false;render();
@@ -1415,6 +1438,12 @@ function moveMap(){if(state.tab==='skills')requestAnimationFrame(()=>requestAnim
 
 // ── TABS OF THE RESULT ───────────────────────────────────
 const TABS=['paths','plan','skills','apply'];
+/** A tab the person opens is a step of the browser history: Back returns to the tab they came from. */
+function pushTab(id){
+  if(id===state.tab)return;
+  history.replaceState({...history.state,step:RESULT_STEP,saved:!!state.deleteToken,tab:state.tab},'');
+  history.pushState({step:RESULT_STEP,saved:!!state.deleteToken,tab:id},'');
+}
 function setTab(id,jump){
   state.tab=id;
   TABS.forEach(k=>{const b=document.getElementById('t-'+k),p=document.getElementById('p-'+k);if(!b||!p)return;b.setAttribute('aria-selected',String(k===id));b.tabIndex=k===id?0:-1;p.hidden=k!==id;});
@@ -1427,7 +1456,7 @@ const showTabs=()=>document.getElementById('res-tabs')?.scrollIntoView({behavior
 document.addEventListener('keydown',e=>{
   const b=e.target?.closest?.('[role="tab"]'),d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!b||!d)return;
   const all=[...b.parentElement.children],n=all[(all.indexOf(b)+d+all.length)%all.length];
-  e.preventDefault();setTab(n.dataset.tab);n.focus({preventScroll:true});
+  e.preventDefault();pushTab(n.dataset.tab);setTab(n.dataset.tab);n.focus({preventScroll:true});
 });
 
 // ── 90-DAY PLAN ──────────────────────────────────────────
@@ -1511,7 +1540,7 @@ const firstSentence=s=>{const m=/^.+?[.!?…](?=\s|$)/.exec(String(s).trim());re
 
 document.addEventListener('click',e=>{
   const b=e.target instanceof Element?e.target.closest('button'):null;if(!b)return;
-  if(b.dataset.tab)setTab(b.dataset.tab,b.getAttribute('role')!=='tab');
+  if(b.dataset.tab){pushTab(b.dataset.tab);setTab(b.dataset.tab,b.getAttribute('role')!=='tab');}
   else if(b.dataset.bub!==undefined){const i=+b.dataset.bub;state.map.sel=state.map.sel===i?-1:i;refreshMap();}
   else if(b.dataset.learn!==undefined){const l=state.map.learn,id=b.dataset.learn;if(!l.delete(id))l.add(id);refreshMap();}
   else if(b.dataset.week!==undefined){state.plan.week=+b.dataset.week;refreshTrail();}
@@ -1653,14 +1682,14 @@ renderChrome();
 function openFromAddress(){
   const h=new URLSearchParams(location.hash.slice(1)),old=new URLSearchParams(location.search).get('r');
   const key=h.get('k'),tok=h.get('r')??old;
-  if(key!==null){history.replaceState(null,'',location.pathname);openOwner(key,h.has('preciser'));return true;}
+  if(key!==null){history.replaceState({step:RESULT_STEP,saved:true},'',location.pathname);openOwner(key,h.has('preciser'));return true;}
   if(tok===null)return false;
   if(old!==null)history.replaceState(null,'',`${location.pathname}#r=${encodeURIComponent(tok)}`);
-  openResult(tok);return true;
+  const at=history.state;openResult(tok).then(()=>placeResult(at));return true;
 }
 addEventListener('hashchange',()=>{if(/^#[rk]=/.test(location.hash)){state=freshState();lastKey=null;openFromAddress();}});
 // a page reloaded in the middle of the questions opens where it was
-if(!openFromAddress()){const at=history.state?.step;if(draft()&&Number.isInteger(at)&&at>=0&&at<=FREE_STEP)resumeDraft(at);else render();}
+if(!openFromAddress()){const at=history.state?.step;if(at===RESULT_STEP&&!draft()&&reopenResult(history.state));else if(draft()&&Number.isInteger(at)&&at>=0&&at<=FREE_STEP)resumeDraft(at);else render();}
 // Labels and countries in the current language; re-render a question screen once they arrive.
 refreshLabels();
 </script>
