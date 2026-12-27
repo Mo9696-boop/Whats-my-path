@@ -323,8 +323,8 @@ describe('language and copy (French by default, FR/EN switch)', () => {
   it('speaks in the first person singular: no author "nous" / "we" in the UI strings', () => {
     expect(uiPart('fr')).not.toMatch(/\b(nous|nos|notre|nôtre|nôtres)\b/i);
     expect(uiPart('en')).not.toMatch(/\b(we|our|ours|us)\b|\blet'?s\b/i);
-    expect(ui.fr.intro.no1.text).toContain("J'en ai cartographié");
-    expect(ui.en.intro.no1.text).toContain('I mapped');
+    expect(ui.fr.intro.no1.text).toContain('Il y en a [[208]]');
+    expect(ui.en.intro.no1.text).toContain('There are [[208]]');
   });
 
   it('says 208 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
@@ -333,10 +333,10 @@ describe('language and copy (French by default, FR/EN switch)', () => {
       expect(t, f).not.toContain('80+');
       expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
     }
-    expect(uiPart('fr')).toContain('cartographié [[208]]');
+    expect(uiPart('fr')).toContain('Il y en a [[208]]');
     expect(uiPart('fr')).not.toContain('quatre-vingts');
     expect(uiPart('fr')).not.toContain('cinquante');
-    expect(uiPart('en')).toContain('I mapped [[208]] of them');
+    expect(uiPart('en')).toContain('There are [[208]] to explore');
     expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/">');
   });
 
