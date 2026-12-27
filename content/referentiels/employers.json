@@ -1,1 +1,2756 @@
-{}
+{
+ "analytical-development-chemist": {
+  "employers": [
+   {
+    "name": "HTL Biotechnology",
+    "fr": "acide hyaluronique et biopolymères pour la santé, à Javené",
+    "en": "hyaluronic acid and biopolymers for healthcare, in Javené",
+    "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/ingenieur-developpement-analytique-3384e1",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Développement Analytique, permanent, Javené, company job page, posted 23 Jan 2026; master's or PhD, five years' experience.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Delpharm",
+    "fr": "fabrication de médicaments pour d'autres laboratoires, à Reims",
+    "en": "manufacture of medicines for other companies, in Reims",
+    "url": "https://freehire.me/jobs/charge-de-projet-developpement-analytique-ensemble-anticipons-l-avenir-h-f-delpharm-y3pi7eax",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Chargé de Projet Développement Analytique, Reims, posted 6 Dec 2026; a talent-pool call for the site's analytical development team. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SGS",
+    "fr": "analyses et contrôle qualité pharmaceutique, à Villeneuve-la-Garenne",
+    "en": "pharmaceutical testing and quality control, in Villeneuve-la-Garenne",
+    "url": "https://jobs.smartrecruiters.com/SGS/743999773721128-cdi-chef-de-projet-developpement-analytique-h-f-",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Chef de projet développement analytique, permanent, Villeneuve-la-Garenne, company job page, no date shown; validation and transfer protocols.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ATV Technologies",
+    "fr": "développement de procédés en chimie et biotechnologie, à Venette",
+    "en": "process development in chemistry and biotechnology, in Venette",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86802597.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur(e) en développement analytique, permanent, Venette (60); develops and optimises analytical methods for client projects.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Servier",
+    "fr": "médicaments, laboratoire pharmaceutique, à Suresnes",
+    "en": "medicines, pharmaceutical company, in Suresnes",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84838861.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "MSAT Analytical Technologies Expert, permanent, Suresnes; method development, validation and transfer for commercial products; six to ten years' experience.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Elanco",
+    "fr": "médicaments pour animaux, à Huningue",
+    "en": "medicines for animals, in Huningue",
+    "url": "https://freehire.me/jobs/chef-de-projets-analytiques-h-f-elanco-wglb6j2f",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Chef de projets analytiques, Huningue, posted 27 Nov 2026; method transfer, validation and optimisation within quality control. Aggregator copy, shown closed 16 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "biomaterials-implants-engineer": {
+  "employers": [
+   {
+    "name": "Evolutis",
+    "fr": "implants orthopédiques, à Roanne",
+    "en": "orthopaedic implants, in Roanne",
+    "url": "https://www.evolutis-group.com/recrutement/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Company careers page lists 'Ingénieur biomécanique Orthopédie', dated 15 Nov 2026, in the R&D team, to develop new orthopaedic implants; accepts biomechanics, materials or biomedical engineering degrees. Page gives Roanne addresses.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Lépine",
+    "fr": "prothèses orthopédiques et greffons osseux, à Genay",
+    "en": "orthopaedic prostheses and bone grafts, in Genay",
+    "url": "https://freehire.me/jobs/stage-ingenieur-be-validation-preclinique-et-essais-mecaniques-d-implants-f-h-lepine-7iihtzmn",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad, internship level, 30 Nov 2026, Genay: preclinical validation and mechanical testing of implants (wear, material interactions) in a design office of about a dozen people.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Newclip Technics",
+    "fr": "implants d'ostéosynthèse, à Haute-Goulaine près de Nantes",
+    "en": "osteosynthesis implants, in Haute-Goulaine near Nantes",
+    "url": "https://freehire.me/jobs/ingenieur-design-control-f-h-fr-newclip-technics-lyb7icio",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur Design Control', 13 Nov 2026, Haute-Goulaine: design files for implants, within the R&D product development engineering team. Closest to the design-file part of the job.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Amplitude",
+    "fr": "prothèses de hanche et de genou, à Valence",
+    "en": "hip and knee prostheses, in Valence",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/directeur-rd-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad 'Directeur R&D', Auvergne-Rhône-Alpes: leads the team of engineers developing orthopaedic implants, founded in Valence. Shows the function, at director level.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "clinical-development-manager": {
+  "employers": [
+   {
+    "name": "Innate Pharma",
+    "fr": "anticorps contre le cancer, à Marseille",
+    "en": "antibodies against cancer, in Marseille",
+    "url": "https://www.innate-pharma.com/clinical-development-director-f/m",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Clinical Development Director F/M', full time, Marseille, reference ClinicalDev2023. Seeks an oncologist.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Oncodesign Precision Medicine",
+    "fr": "médicaments de précision contre les cancers résistants, à Dijon",
+    "en": "precision medicines against resistant cancers, in Dijon",
+    "url": "https://www.oncodesign.com/about-us/management/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Management page lists a Clinical Development Director, a pharmacist who joined in May 2023. Dijon address on the company's contact page.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Coave Therapeutics",
+    "fr": "thérapies géniques pour les maladies de l'œil, à Paris",
+    "en": "gene therapies for eye diseases, in Paris",
+    "url": "https://coavetx.com/coave-therapeutics-strengthens-leadership-team-to-advance-lead-gene-therapy-program-into-the-clinic/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Press release, Paris, 16 September 2026: appoints a Vice President of Clinical Development (a physician). Headquartered in Paris.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "clinical-project-manager": {
+  "employers": [
+   {
+    "name": "Excelya",
+    "fr": "société de recherche clinique sous contrat, siège à Paris",
+    "en": "contract clinical research company, headquartered in Paris",
+    "url": "https://apply.workable.com/excelya/jobs/view/A2E744CA86.md",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Clinical Project Manager', Boulogne-Billancourt, posted 2026-12-10: leads international studies, timelines, budgets and vendors.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ICTA",
+    "fr": "société de recherche clinique sous contrat, à Fontaine-lès-Dijon",
+    "en": "contract clinical research company, in Fontaine-lès-Dijon",
+    "url": "https://www.icta.fr/services/project-management/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Company page: each study is assigned to an experienced project manager. Headquarters in Fontaine-lès-Dijon shown on the ICTA home page (icta.fr).",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Medpace",
+    "fr": "société de recherche clinique sous contrat, avec une équipe à Lyon",
+    "en": "contract clinical research company, with a team in Lyon",
+    "url": "https://www.afcros.com/offres-emploi/associate-clinical-trial-manager-phd/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Associate Clinical Trial Manager (PhD)', permanent, office-based in Lyon, published 19 March 2025; open to recent PhD graduates. Entry-level version of the post.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "IQVIA",
+    "fr": "recherche clinique et données de santé, postes à distance en France",
+    "en": "clinical research and health data, remote posts in France",
+    "url": "https://jobs.iqvia.com/fr/jobs/R1560940-5",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Senior Clinical Project Manager' (renal, obesity, MASH), dated 2026-11-02; Paris, home-based, is one of the listed locations.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "clinical-specialist-medtech": {
+  "employers": [
+   {
+    "name": "Philips",
+    "fr": "imagerie médicale et échographie, à Suresnes",
+    "en": "medical imaging and ultrasound, in Suresnes",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Suresnes/Clinical-Application-Specialist-Ultrasound_591977-1",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Clinical Application Specialist Ultrasound', Suresnes, 24 Nov 2026: trains and advises doctors in French hospitals.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Edwards Lifesciences",
+    "fr": "valves cardiaques, postes de terrain en France",
+    "en": "heart valves, field-based posts in France",
+    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/France-Ile-de-France-Remote/Field-Clinical-Specialist--m-f-d--France_Req-52663",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Field Clinical Specialist France', field-based in France, 2 Dec 2026: proctoring, training and education of clinical teams.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Abbott",
+    "fr": "dispositifs de cardiologie, à Issy-les-Moulineaux et en région",
+    "en": "cardiology devices, in Issy-les-Moulineaux and the regions",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France---rennes/Ingnieur-d-Application-en-lectrophysiologie--Rennes--H-F_31169608",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Ingénieur d'Application en électrophysiologie', Rennes, 14 Dec 2026, Abbott Medical France: clinical and technical support.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "EDAP TMS",
+    "fr": "robot de traitement par ultrasons, à Vaulx-en-Velin",
+    "en": "ultrasound treatment robot, in Vaulx-en-Velin",
+    "url": "https://freehire.me/jobs/specialiste-application-clinique-robotique-hifu-clinical-application-specialist-h-f-focal-one-ybjbgshc",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Spécialiste Application Clinique - Robotique HIFU', Vaulx-en-Velin, 10 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Koelis",
+    "fr": "imagerie et guidage pour la prostate, à Grenoble",
+    "en": "prostate imaging and guidance, in Grenoble",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/ingenieure-application-clinique-expert-tma-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad naming Koelis: 'Ingénieur(e) application clinique expert TMA', Auvergne-Rhône-Alpes: trains doctors and supports them in the operating theatre.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "FineHeart",
+    "fr": "pompe cardiaque implantable, à Pessac",
+    "en": "implantable heart pump, in Pessac",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/specialiste-clinique-f-h-6/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad 'Spécialiste Clinique', permanent, Nouvelle-Aquitaine (Pessac): clinical training and support for study sites.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Ambu",
+    "fr": "endoscopes à usage unique, postes de terrain en France",
+    "en": "single-use endoscopes, field-based posts in France",
+    "url": "https://freehire.me/jobs/specialiste-clinique-jobs-ambu-com-mejaqjax",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Spécialiste Clinique', Île-de-France sector, 7 Nov 2026: endoscopy range, hospitals and clinics.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "clinical-studies-project-lead": {
+  "employers": [
+   {
+    "name": "Diagnoly",
+    "fr": "logiciel d'aide à l'échographie de grossesse, à Lyon",
+    "en": "software supporting pregnancy ultrasound, in Lyon",
+    "url": "https://www.diagnoly.com/team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page, 'based in Lyon', lists a Clinical Project Manager.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Tissium",
+    "fr": "colles chirurgicales pour réparer les tissus, à Paris",
+    "en": "surgical polymers for repairing tissue, in Paris",
+    "url": "https://careers.tissium.com/jobs/8660606-senior-clinical-research-scientist-m-f-x",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Senior Clinical Research Scientist', Clinical Affairs, Paris: writes study protocols, clinical reports and clinical evaluation files.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Hemerion",
+    "fr": "technologie de traitement du glioblastome, un cancer du cerveau, à Villeneuve-d'Ascq",
+    "en": "technology to treat glioblastoma, a brain cancer, in Villeneuve-d'Ascq",
+    "url": "https://hemerion.com/expanding-the-limits-of-cancer-therapies/team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page: a Clinical Affairs department designs and organises the company's clinical studies, with a Director of Clinical Operations. Address in Villeneuve-d'Ascq.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "AZmed",
+    "fr": "logiciels d'analyse de radiographies, à Paris",
+    "en": "software for reading X-rays, in Paris",
+    "url": "https://www.azmed.co/about",
+    "kind": "company",
+    "closed": false,
+    "proof": "About page lists a Head of Clinical Affairs; headquarters in Paris.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Implicity",
+    "fr": "logiciel de suivi à distance des implants cardiaques, à Paris",
+    "en": "remote monitoring software for cardiac implants, in Paris",
+    "url": "https://implicity.com/about-us/",
+    "kind": "company",
+    "closed": false,
+    "proof": "About page lists a Head of Clinical Affairs; EU office in Paris on the contact page.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Centre Georges-François Leclerc",
+    "fr": "hôpital de lutte contre le cancer, à Dijon",
+    "en": "cancer hospital, in Dijon",
+    "url": "https://www.unicancer.fr/wp-content/uploads/2026/05/2026-05-chef-de-projet-en-promotion.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad (PDF, 19 May 2026) 'Chef de projet en promotion', Dijon: designs and manages the hospital's own clinical trials. Asks for a doctorate in science or pharmacy, plus clinical research experience.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "csr-esg-manager": {
+  "employers": [
+   {
+    "name": "Würth France",
+    "fr": "fixations et outillage pour les professionnels, à Erstein",
+    "en": "fasteners and tools for professionals, in Erstein",
+    "url": "https://freehire.me/jobs/responsable-rse-h-f-wurth-france-riek5ti7",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Responsable RSE H/F' at the Erstein head office, posted 2 Dec 2026 (relayed by freehire.me).",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Trenitalia France",
+    "fr": "trains à grande vitesse, à Paris",
+    "en": "high-speed trains, in Paris",
+    "url": "https://freehire.me/jobs/responsable-rse-esg-h-f-trenitalia-france-pwoq36gs",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Responsable RSE & ESG (H/F)', Paris, posted 20 Nov 2026; covers CSRD reporting and ESG indicators.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Palais des Thés",
+    "fr": "vente de thés en boutiques et en ligne, à Paris",
+    "en": "tea sold in shops and online, in Paris",
+    "url": "https://freehire.me/jobs/charge-de-missions-rse-h-f-palais-des-thes-4lvmgqlg",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Chargé de Missions RSE H/F', Paris, posted 9 Nov 2026; carbon footprint, CSR indicators and reporting.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ECO-ECO",
+    "fr": "conseil en responsabilité sociétale des entreprises, à Paris",
+    "en": "corporate social responsibility consulting, in Paris",
+    "url": "https://jobs.makesense.org/fr/jobs/eco-eco-consultante-rse-junior-cdi-iVfxQs1t2cw9YRbLViEq",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Consultant(e) RSE Junior' (permanent), Paris area, posted 22 Oct 2026; consulting side of the job.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Delabie",
+    "fr": "robinetterie et équipements sanitaires pour lieux publics, à Friville-Escarbotin",
+    "en": "taps and sanitary equipment for public places, in Friville-Escarbotin",
+    "url": "https://freehire.me/jobs/responsable-rse-h-f-delabie-fr-4gigpsld",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'Responsable RSE H/F', Friville-Escarbotin, posted 18 Nov 2026; page says closed 21 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SQLI",
+    "fr": "services numériques aux entreprises, à Levallois-Perret",
+    "en": "digital services for companies, in Levallois-Perret",
+    "url": "https://freehire.me/jobs/charge-e-de-mission-rse-f-h-sqli-ffl3sdid",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'Chargé(e) de mission RSE F/H', Levallois-Perret, posted 10 Dec 2026; page says closed 22 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "decarbonization-climate-transition-manager": {
+  "employers": [
+   {
+    "name": "BPCE",
+    "fr": "groupe bancaire, Banque Populaire et Caisse d'Epargne, à Paris",
+    "en": "banking group, Banque Populaire and Caisse d'Epargne, in Paris",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9510635",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Analyste Transition et Décarbonation Chef de Projet ESG', BPCE SA, Paris, updated 5 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Bureau Veritas",
+    "fr": "inspection, certification et conseil technique aux entreprises",
+    "en": "inspection, certification and technical advice for companies",
+    "url": "https://espace-emploi.agefiph.fr/jobs/22470053",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Global Industrial Decarbonization & Circularity Lead', France, permanent, about 24 days old when read in late December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Egis",
+    "fr": "ingénierie de la construction et de la ville, à Montreuil",
+    "en": "engineering for buildings and cities, in Montreuil",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/7237452",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Responsable du Pôle Conception Environnementale Climat & Décarbonation', Montreuil, updated 15 Oct 2026. Asks for more than 10 years of experience.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ALEC-MVE",
+    "fr": "agence locale de l'énergie et du climat, à Montreuil",
+    "en": "local energy and climate agency, in Montreuil",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9805847",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chef de projet stratégie énergie climat', permanent, Montreuil, updated 17 Dec 2026. Agency for the eastern Paris suburbs.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Conseil départemental d'Indre-et-Loire",
+    "fr": "collectivité départementale, politiques climat et énergie, à Tours",
+    "en": "county council, climate and energy policies, in Tours",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9637982",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chef du service transition énergétique', Tours, updated 14 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "digital-law-counsel": {
+  "employers": [
+   {
+    "name": "Groupe Apicil",
+    "fr": "assurance santé, prévoyance et épargne, à Lyon",
+    "en": "health, protection and savings insurance, in Lyon",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86596918.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Digital law lawyer, permanent, Lyon 3rd: IT contracts, data, AI and digital projects; published 17 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Matmut",
+    "fr": "assurance pour les particuliers et les professionnels, à Rouen",
+    "en": "insurance for individuals and businesses, in Rouen",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84753920.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Contract and new-technology lawyer, fixed-term, Rouen: IT contracts, GDPR and AI; published 23 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Guerbet",
+    "fr": "produits de contraste pour l'imagerie médicale, à Villepinte",
+    "en": "contrast agents for medical imaging, in Villepinte",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86374740.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Lawyer for contracts, IP, IT and GDPR; permanent, Villepinte (93), published 10 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Crédit Mutuel Arkéa",
+    "fr": "banque et assurance, à Brest",
+    "en": "banking and insurance, in Brest",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86733670.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Personal data protection lawyer, 7-month fixed-term, Brest; digital law master's expected; published 22 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Filigran",
+    "fr": "éditeur de logiciels de cybersécurité, à Paris",
+    "en": "cybersecurity software publisher, in Paris",
+    "url": "https://jobs.accel.com/companies/filigran-2-fb1214da-2ff2-42d3-b42e-ca556d1d4930/jobs/64609304-senior-legal-counsel",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Senior Legal Counsel, permanent, Paris or remote: SaaS and data processing agreements, privacy and AI compliance; dated January 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Citeo",
+    "fr": "éco-organisme du recyclage des emballages et papiers",
+    "en": "producer responsibility organisation for packaging and paper recycling",
+    "url": "https://www.emploi-environnement.com/offre/citeo-juriste-protection-donnees-conformite-numerique-cdi-h-f-345281.html",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Data protection, compliance and digital lawyer, permanent, Paris, published 4 September 2026; page says no longer available.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "360Learning",
+    "fr": "logiciel de formation en ligne pour les entreprises",
+    "en": "online training software for companies",
+    "url": "https://builtin.com/job/digital-data-compliance-specialist-it-contract-lawyer/8564113",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Digital and data compliance specialist / IT contract lawyer, Paris or remote: GDPR, AI Act, SaaS contracts; page says removed 18 March 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "digital-scientific-marketing-manager": {
+  "employers": [
+   {
+    "name": "Vetoquinol",
+    "fr": "médicaments et produits de santé animale, poste à Paris",
+    "en": "animal health medicines and products, post in Paris",
+    "url": "https://freehire.me/jobs/charge-de-projet-marketing-digital-groupe-h-f-vetoquinol-v4t6mdoz",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Chargé de Projet Marketing Digital Groupe, permanent, Paris, posted 27 Nov 2026; runs group digital campaigns and projects. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "bioMérieux",
+    "fr": "tests de diagnostic in vitro, à Marcy-l'Étoile",
+    "en": "in vitro diagnostic tests, in Marcy-l'Étoile",
+    "url": "https://freehire.me/jobs/mission-18-months-global-digital-marketing-manager-biomerieux-3gafowoa",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Global Digital Marketing Manager, 18-month assignment, Marcy-l'Étoile (69), posted 21 Nov 2026; SEO, email, social media, web campaigns with KPIs. Aggregator copy of the ad, shown closed 28 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Urgo Medical",
+    "fr": "pansements et soins des plaies, à Chenôve",
+    "en": "dressings and wound care, in Chenôve",
+    "url": "https://freehire.me/jobs/charge-de-marketing-digital-h-f-urgo-medical-france-l7lgk6iu",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Chargé de Marketing Digital, permanent, Chenôve, posted 23 Nov 2026; emailing, webinars, social media, websites. Junior-level title. Aggregator copy, shown closed 8 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Santen",
+    "fr": "médicaments pour les maladies de l'œil, à Paris",
+    "en": "medicines for eye diseases, in Paris",
+    "url": "https://freehire.me/jobs/digital-multichannel-marketing-manager-france-benelux-santen-pihnbwze",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Digital & Multichannel Marketing Manager, France & Benelux, Paris, posted 18 Nov 2026. Aggregator copy, shown closed 4 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "economist-consultant": {
+  "employers": [
+   {
+    "name": "Charles River Associates",
+    "fr": "conseil en économie de la concurrence, bureau à Paris",
+    "en": "competition economics consulting, office in Paris",
+    "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8205109",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for Senior Associate, Antitrust & Competition Economics, aimed at 2027 PhD graduates; Paris is one of the listed offices.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Compass Lexecon",
+    "fr": "conseil en économie de la concurrence et de la régulation, à Paris",
+    "en": "competition and regulation economics consulting, in Paris",
+    "url": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Analyst---Competition-Practice---Paris_JR261356",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Analyst | Competition Practice | Paris', posted 4 Nov 2026, valid until 31 Mar 2027.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Deloitte",
+    "fr": "audit et conseil, avec une équipe d'économistes à Paris",
+    "en": "audit and consulting, with a team of economists in Paris",
+    "url": "https://freehire.me/jobs/stage-economiste-impact-economic-advisory-f-h-deloitte-mb455bvg",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Internship ad 'Economiste Impact - Economic Advisory', Paris, posted 25 Oct 2026; describes a team of about forty economists and engineers, about ten with a PhD.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Oxera",
+    "fr": "conseil en économie et en finance, bureau à Paris",
+    "en": "economics and finance consulting, office in Paris",
+    "url": "https://www.oxera.com/wp-content/uploads/2023/03/Job-Vacancy_ENG.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Company job sheet 'Economic Consultants - all career levels', Paris among the locations, ongoing from 2023.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ACTeon",
+    "fr": "conseil en économie de l'environnement, à Colmar et Grenoble",
+    "en": "environmental economics consulting, in Colmar and Grenoble",
+    "url": "https://jobs.makesense.org/fr/jobs/acteon-economiste-de-lenvironnement-et-chef-de-projet-ipvYxARR1yLshZUSe3XK",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Économiste de l'environnement & chef de projet', Colmar or Grenoble, posted 13 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Frontier Economics",
+    "fr": "conseil en économie pour entreprises et pouvoirs publics, bureau à Paris",
+    "en": "economics consulting for companies and governments, office in Paris",
+    "url": "https://builtin.com/job/2026-economic-analyst-intern-paris/7309930",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Internship ad '2026 Economic Analyst Intern - Paris', posted Oct 2025, removed 17 Oct 2025; page lists Paris among the economists' offices.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "ecotoxicologist": {
+  "employers": [
+   {
+    "name": "EcoMundo",
+    "fr": "conseil en réglementation des produits chimiques, à Issy-les-Moulineaux",
+    "en": "consultancy on chemical regulations, in Issy-les-Moulineaux",
+    "url": "https://cdn.prod.website-files.com/644025ff6497dd0386cb0a6f/6aec898a0602862b3a3c28e4_Ecotoxicologist%20Officer_Offre%20novembre%202026.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Écotoxicologue Réglementaire', permanent, Issy-les-Moulineaux, November 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Eurofins",
+    "fr": "essais de laboratoire et de terrain sur les pesticides, dans le Gers",
+    "en": "laboratory and field testing of pesticides, in the Gers",
+    "url": "https://www.smartrecruiters.com/Eurofins/744000075013267",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Company ad 'Principal Investigator - Terrestrial Ecotoxicology', Fourcès (Gers), full-time, no date noted.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Anses",
+    "fr": "agence publique de sécurité sanitaire, à Maisons-Alfort",
+    "en": "public health and safety agency, in Maisons-Alfort",
+    "url": "https://www.onisep.fr/ressources/univers-metier/metiers/ecotoxicologue",
+    "kind": "body",
+    "closed": false,
+    "proof": "Official Onisep job sheet for ecotoxicologist names Anses among the employers. Location comes from a separate Anses ad (ref. 2026-2267756) that accepts a doctorate in (eco)toxicology.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Ineris",
+    "fr": "expertise publique sur les risques industriels, à Verneuil-en-Halatte",
+    "en": "public expertise on industrial risks, in Verneuil-en-Halatte",
+    "url": "https://taleez.com/apply/ingenieur-ecotoxicologue-evaluateur-de-risque-pour-les-ecosystemes-f-h-verneuil-en-halatte-ineris",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Own ad 'Ingénieur écotoxicologue évaluateur de risque pour les écosystèmes', Verneuil-en-Halatte, 18-month temporary post, recruitment closed. Unit of a dozen toxicologists and ecotoxicologists.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "environmental-legal-counsel": {
+  "employers": [
+   {
+    "name": "SUEZ",
+    "fr": "gestion de l'eau et des déchets, à Puteaux",
+    "en": "water and waste management, in Puteaux",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82357920.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Experienced environmental law lawyer, permanent, Puteaux (92), recycling and recovery division; published 18 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Apave",
+    "fr": "contrôle et conseil en maîtrise des risques",
+    "en": "inspection and advice on risk control",
+    "url": "https://www.emploi-environnement.com/offre/apave-consultant-juriste-specialise-environnement-securite-au-travail-h-f-334364.html",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Consultant lawyer in environment and safety at work, permanent, Saint-Denis (93), published 18 December 2025; no longer available.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Guyane Nature Environnement",
+    "fr": "fédération d'associations de protection de l'environnement, à Cayenne",
+    "en": "federation of environmental protection associations, in Cayenne",
+    "url": "https://graineguyane.org/offre-emploi/juriste-en-droit-de-lenvironnement/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Environmental law lawyer, permanent, Cayenne; the application deadline was 18 November 2025.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "eu-research-project-manager": {
+  "employers": [
+   {
+    "name": "LGI Sustainable Innovation",
+    "fr": "conseil en innovation durable et projets européens, à Paris",
+    "en": "sustainable innovation and EU project consulting, in Paris",
+    "url": "https://jobs.makesense.org/fr/jobs/lgi-sustainable-innovation-senior-project-manager-montage-de-projets-europeens-hf-aWOhOWItRh0a4p2RxgJj",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Senior Project Manager – Montage de projets européens (H/F)', Paris.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Aerospace Valley",
+    "fr": "pôle de compétitivité aéronautique, spatial et drones, à Toulouse et Bordeaux",
+    "en": "aerospace and drone industry cluster, in Toulouse and Bordeaux",
+    "url": "https://www.aerospace-valley.com/en/node/4047",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own page of 9 June 2026: recruiting a 'Chef.fe de Projet Européen', Bordeaux site, mainly Horizon Europe (maternity cover).",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CIMES",
+    "fr": "pôle de compétitivité des industries mécaniques et de la production",
+    "en": "mechanical and manufacturing industry cluster",
+    "url": "https://www.cimes-hub.com/sites/default/files/charge_de_projet_europeen-genesis.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own job sheet 'Chargé de projet européen', 12-month contract, Clermont-Ferrand, Grenoble, Saint-Étienne or Bordeaux; undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Axelera",
+    "fr": "pôle de compétitivité chimie et environnement, à Solaize",
+    "en": "chemistry and environment industry cluster, in Solaize",
+    "url": "https://www.axelera.org/files/2026/01/2026-01-Recrutement-CDD-EUROPE-vf.pdf",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Own job sheet 'chargé(e) de missions Europe', Solaize near Lyon, 12-month contract from March 2026 (start date passed).",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "field-application-scientist": {
+  "employers": [
+   {
+    "name": "Thermo Fisher Scientific",
+    "fr": "instruments et réactifs de laboratoire, poste dans le sud de la France",
+    "en": "laboratory instruments and reagents, post in the south of France",
+    "url": "https://workopia.io/jobs/d07a12be657be450260956baa734dc0e",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Field Application Specialist - South of France, dated 10 Sept 2026; ad text seeks a Field Applications Scientist for demos, applications support and training. Aggregator copy; listing validity ended 10 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Beckman Coulter Diagnostics",
+    "fr": "automates d'analyses médicales, poste dans l'ouest de la France",
+    "en": "medical laboratory analysers, post in western France",
+    "url": "https://workopia.io/jobs/9e7347f3d0f21a701acf6d5d3d41d417",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Field Applications Specialist based in France, listed at Le Mans, ideally Brittany or Normandy, dated 1 Sept 2026; installs systems, trains customers. Aggregator copy; listing validity ended 1 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Nova Biomedical",
+    "fr": "analyseurs pour la bioproduction, poste en télétravail depuis la France",
+    "en": "analysers for bioproduction, home-based post in France",
+    "url": "https://freehire.me/jobs/field-applications-scientist-process-analytical-technology-nova-biomedical-m36gsxpb",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Field Applications Scientist - Process Analytical Technology, home-based in France or Belgium, covers France, posted 17 Nov 2026; PhD among accepted degrees. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cytiva",
+    "fr": "filtration et équipements pour fabriquer des biomédicaments, poste à Paris",
+    "en": "filtration and equipment for making biologics, post in Paris",
+    "url": "https://workopia.io/jobs/4ac9afcbd79d795218b032ce5d283ff9",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Field Scientist - MSAT, Paris, dated 21 Sept 2026; pre- and post-sales technical support, customer training, bench-scale trials (same function, different title). Aggregator copy; listing validity ended 21 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Element Biosciences",
+    "fr": "séquenceurs d'ADN et outils de génomique, poste en France",
+    "en": "DNA sequencers and genomics tools, post in France",
+    "url": "https://jobs.venrock.com/companies/element-biosciences/jobs/94219976-field-application-scientist-france",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Field Application Scientist - France, remote, Paris preferred, posted 22 Sept 2026 on an investor's job board; page says no longer accepting applications.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "geopolitical-risk-analyst": {
+  "employers": [
+   {
+    "name": "Amarante International",
+    "fr": "sûreté et analyse des risques à l'étranger, à Paris",
+    "en": "security and risk analysis abroad, in Paris",
+    "url": "https://www.amarante.com/en/services/risk-analysis/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Own page: ARISE Geopolitical Analysis is a Paris-based centre whose analysts monitor and assess geo-security risks.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "DGSI",
+    "fr": "service de renseignement intérieur de l'État, en Île-de-France",
+    "en": "French domestic intelligence service, in the Paris region",
+    "url": "https://freehire.me/jobs/analyste-dans-le-domaine-de-la-securite-economique-h-f-ministere-interieur-7jrqwnmk",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ministry of the Interior ad 'Analyste dans le domaine de la sécurité économique', Hauts-de-Seine, open to contract staff, posted 21 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Thales",
+    "fr": "électronique de défense, aéronautique et cybersécurité, site de Mérignac",
+    "en": "defence electronics, aerospace and cybersecurity, Mérignac site",
+    "url": "https://freehire.me/jobs/stage-analyste-geopolitique-et-surete-de-defense-f-h-thales-cka4zajc",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Internship ad 'Analyste Géopolitique et Sûreté de Défense', Mérignac near Bordeaux, posted 3 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "glass-ceramics-engineer": {
+  "employers": [
+   {
+    "name": "TAMI Industries",
+    "fr": "membranes de filtration en céramique, à Nyons",
+    "en": "ceramic filtration membranes, in Nyons",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DFXV",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur R&D spécialisé en matériaux céramiques', Nyons, permanent, updated 23 Dec 2026. Asks for a doctorate in materials or an ENSCI degree.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Saint-Gobain",
+    "fr": "vitrages pour l'automobile et le bâtiment, à Thourotte",
+    "en": "glazing for cars and buildings, in Thourotte",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217WYHF",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur R&D matériaux/chimie', Thourotte, updated 22 Dec 2026. Enamels and ceramic inks for automotive glazing.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Corning",
+    "fr": "centre de recherche et développement sur le verre, à Avon",
+    "en": "research and development centre for glass, in Avon",
+    "url": "https://corningjobs.corning.com/job/Avon-Melting-equipment-engineer-%28FH%29-77215/1440434600/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Company careers page: 'Melting equipment engineer (F/H)', Avon, permanent, 12 Dec 2026. Glass melting equipment.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cerfav",
+    "fr": "centre technique du verre, à Vannes-le-Châtel près de Nancy",
+    "en": "technical centre for glass, in Vannes-le-Châtel near Nancy",
+    "url": "https://www.cerfav.fr/wp-content/uploads/2025/06/20250624-Offre-Ingenieur-Chimie-du-Verre.pdf",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Own ad 'Ingénieur(e) ou Docteur(e) en Chimie du verre', one-year contract, published 27 June 2025, deadline 13 July 2025, now passed.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "hr-studies-people-analytics-officer": {
+  "employers": [
+   {
+    "name": "Macif",
+    "fr": "assurance mutualiste, à Niort",
+    "en": "mutual insurance, in Niort",
+    "url": "https://macif-career.talent-soft.com/offre-de-emploi/emploi-charge-d-etudes-remuneration-et-avantages-sociaux-h-f_9667.aspx",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Chargé d'études rémunération et avantages sociaux H/F', Niort, permanent, published 10 Dec 2026, deadline 31 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Veolia",
+    "fr": "gestion de l'eau, des déchets et de l'énergie, poste à Saint-Maurice",
+    "en": "water, waste and energy management, post in Saint-Maurice",
+    "url": "https://freehire.me/jobs/data-analyst-rh-h-f-veoliaenvironnementsa-l62mtf2w",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Data Analyst RH - H/F', Saint-Maurice, posted 9 July 2026; HR dashboards and reporting.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Fiducial",
+    "fr": "services et expertise comptable pour entreprises, poste à Angers",
+    "en": "business services and accounting for companies, post in Angers",
+    "url": "https://freehire.me/jobs/charge-e-d-etudes-rh-h-f-fiducial-3r5lnb2y",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'Chargé(e) d'études RH H/F', Angers, permanent, posted 28 Oct 2026; page says closed 25 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Scalian",
+    "fr": "ingénierie et conseil numérique, poste à Toulouse",
+    "en": "engineering and digital consulting, post in Toulouse",
+    "url": "https://freehire.me/jobs/hr-data-analyst-corporate-people-analytics-f-h-scalian-zldozqto",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'HR Data Analyst Corporate / People Analytics (F/H)', Toulouse, posted 13 Nov 2026; page says closed 17 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Clarins",
+    "fr": "cosmétiques et soins de la peau, à Neuilly-sur-Seine",
+    "en": "cosmetics and skincare, in Neuilly-sur-Seine",
+    "url": "https://freehire.me/jobs/cdi-people-analytics-manager-h-f-x-careers-groupeclarins-com-scy6fddd",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'People analytics manager', permanent, Neuilly-sur-Seine, posted 31 Oct 2026; page says closed 20 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Qonto",
+    "fr": "comptes et outils financiers en ligne pour entreprises, à Paris",
+    "en": "online business accounts and finance tools, in Paris",
+    "url": "https://freehire.me/jobs/people-data-analyst-qonto-zyck3wkt",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for 'People Data Analyst', Paris, posted 19 Oct 2026; page says closed 8 Nov 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "hydrogen-fuel-cell-engineer": {
+  "employers": [
+   {
+    "name": "HDF Energy",
+    "fr": "centrales électriques à hydrogène et piles à combustible, à Blanquefort",
+    "en": "hydrogen power plants and fuel cells, in Blanquefort",
+    "url": "https://jobs.hdf-energy.com/jobs/7804106-ingenieur-systeme-pile-a-combustible-bop-h-f",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Company careers page: 'Ingénieur système pile à combustible (BOP)', Blanquefort, open when read on 27 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Vulcain Engineering",
+    "fr": "conseil en ingénierie pour l'énergie, à Paris",
+    "en": "engineering consultancy for the energy sector, in Paris",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8177072",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur R&D Procédés - Hydrogène', Paris, updated 22 Nov 2026. Consulting firm hiring for its process department; modelling of hydrogen production and storage.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Fluidexpert",
+    "fr": "équipements hydrauliques et solutions hydrogène, à Virey-le-Grand",
+    "en": "hydraulic equipment and hydrogen solutions, in Virey-le-Grand",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RRFV",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chef de projet hydrogène', Virey-le-Grand, updated 18 Dec 2026. Firm of 20 to 49 staff; electrolysis, storage and distribution. Project manager title.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "industrial-chemical-engineer": {
+  "employers": [
+   {
+    "name": "Arkema",
+    "fr": "chimie de spécialités et plastiques techniques, usine à Marseille",
+    "en": "speciality chemicals and technical plastics, plant in Marseille",
+    "url": "https://freehire.me/jobs/ingenieur-procedes-experimente-h-f-x-arkema-d4wivxao",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Procédés Expérimenté, permanent, Marseille plant, posted 12 Dec 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Syensqo",
+    "fr": "polymères de spécialités, usine à Tavaux",
+    "en": "speciality polymers, plant in Tavaux",
+    "url": "https://freehire.me/jobs/ingenieur-procedes-f-h-x-syensqo-z27zmfrw",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Procédés, Tavaux, process technology team, posted 7 Nov 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Bluestar Silicones",
+    "fr": "fabrication de silicones, à Saint-Fons",
+    "en": "manufacture of silicones, in Saint-Fons",
+    "url": "https://chimie.work/offre/r_6af5ea87dea92816850e676b",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur R&T Procédés, fixed-term, Saint-Fons, posted 12 Nov 2026; pilot and industrial trials.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Michelin",
+    "fr": "caoutchoucs synthétiques pour pneus, usine à Bassens",
+    "en": "synthetic rubbers for tyres, plant in Bassens",
+    "url": "https://workopia.io/jobs/ee79b6e95b41c854dc4b42d3a772c47a",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur expérimenté en procédés chimiques, Bassens near Bordeaux, dated 8 Sept 2026; pilots and process optimisation. Aggregator copy; listing validity ended 8 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Fareva La Vallée",
+    "fr": "principes actifs pharmaceutiques, à Saint-Germain-Laprade",
+    "en": "active pharmaceutical ingredients, in Saint-Germain-Laprade",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85555494.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Génie des Procédés, permanent, Saint-Germain-Laprade; transfer from R&D scale to industrial scale; one year's experience.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "PolyPeptide",
+    "fr": "fabrication de peptides pour les médicaments, à Strasbourg",
+    "en": "manufacture of peptides for medicines, in Strasbourg",
+    "url": "https://polypeptidestrasbourg.teamtailor.com/jobs/7355639-chimiste-projet-h-f-cdi",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Chimiste Projet, process development, permanent, Strasbourg, company job page, posted 9 March 2026; transfers processes to production; page says no longer available.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "industrial-property-attorney": {
+  "employers": [
+   {
+    "name": "Plasseraud IP",
+    "fr": "cabinet de conseil en propriété industrielle, présent dans plusieurs villes françaises",
+    "en": "industrial property firm with offices in several French cities",
+    "url": "https://www.plass.com/fr/emploi/ingenieur-brevets-generaliste-confirme-hf-france",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own site: experienced patent engineer, permanent, qualified CPI and/or European attorney; based in Paris, Lyon, Lille, Toulouse, Bordeaux, Angouleme, Grenoble or Rennes. No date shown.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Santarelli",
+    "fr": "cabinet de conseil en brevets, marques, dessins et modèles",
+    "en": "firm advising on patents, trade marks and designs",
+    "url": "https://www.santarelli.com/carrieres/offres-emplois-et-stages-propriete-intellectuelle/ingenieur-brevets-experimente-mecanique-aeronautique-h-f/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own site: experienced patent engineer, mechanics/aeronautics, addressed to patent CPIs and/or European patent attorneys; Paris, permanent, published 5 November 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "HGF",
+    "fr": "cabinet européen de propriété intellectuelle, à Paris et Rennes",
+    "en": "European intellectual property firm, in Paris and Rennes",
+    "url": "https://www.ceipi.edu/insertion-professionnelle/bourse-a-lemploi/novembre-2026/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "CEIPI job board, 27 November 2026: HGF recruits a French CPI and/or European patent attorney, mechanics; Paris or Rennes.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Camus Lebkiri",
+    "fr": "cabinet de conseil en propriété industrielle, à Paris et en région",
+    "en": "industrial property firm, in Paris and the French regions",
+    "url": "https://www.ceipi.edu/websites/ceipi/Documents/Bourse_a_l_emploi/2026/Offre_Camus_Lebkiri.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Firm of industrial property attorneys recruits a CEIPI-qualified engineer to draft patents and manage clients; permanent, Paris 9th or a regional office. Listed on the CEIPI board, September 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Regimbeau",
+    "fr": "cabinet de conseil en propriété intellectuelle, à Paris et Lyon notamment",
+    "en": "intellectual property firm, with offices including Paris and Lyon",
+    "url": "https://regimbeau.eu/offre-demplois/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own job page lists a patent engineer specialised in chemistry, permanent, Paris and Lyon, updated 10 September 2024.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "innovation-contracts-legal-counsel": {
+  "employers": [
+   {
+    "name": "Pasqal",
+    "fr": "ordinateurs quantiques et logiciels associés, à Palaiseau",
+    "en": "quantum computers and related software, in Palaiseau",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84733026.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Legal affairs lawyer, permanent, Palaiseau (91): helps prepare collaboration, research and development agreements, reviews IP and licence clauses; published 23 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Hôpital Fondation Rothschild",
+    "fr": "hôpital privé à but non lucratif, spécialiste tête et cou",
+    "en": "private non-profit hospital specialising in head and neck care",
+    "url": "https://www.fehap.fr/jcms/cadre-administratif/juriste-recherche-et-innovation-h/f-7366_OffreEmploi",
+    "kind": "ad",
+    "closed": false,
+    "proof": "FEHAP job board: research and innovation lawyer, permanent, Paris, handling contracts with academic and industrial partners; published 3 May 2024.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Ipsen",
+    "fr": "médicaments en cancérologie, maladies rares et neurosciences",
+    "en": "medicines for cancer, rare diseases and neuroscience",
+    "url": "https://builtin.com/job/head-legal-transactions/8014100",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Vice President of Legal, Transactions, Paris or London: R&D collaboration, option and licensing agreements; senior post, page says removed 16 June 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Bioptimus",
+    "fr": "intelligence artificielle pour la biologie, à Paris",
+    "en": "artificial intelligence for biology, in Paris",
+    "url": "https://builtin.com/job/head-legal/6949803",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Head of Legal, Paris: technology licensing, data partnerships and collaborations with pharma companies; page says removed 23 July 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "innovation-funding-consultant": {
+  "employers": [
+   {
+    "name": "ABGi",
+    "fr": "conseil en financement de l'innovation, à Lyon, Paris, Angers et Toulouse",
+    "en": "innovation funding consulting, in Lyon, Paris, Angers and Toulouse",
+    "url": "https://jobs.abgi-consulting.com/jobs/8918006-consultant-scientifique-en-innovation-specialisation-it-h-f",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant Scientifique en Innovation - Spécialisation IT', Paris office, 21 Dec 2026, research tax credit work; contract field says internship.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "EPSA Innovation",
+    "fr": "conseil en aides publiques à l'innovation, présent dans plusieurs villes",
+    "en": "public innovation funding consulting, with offices in several cities",
+    "url": "https://www.sogedev.com/recrutement-consultante-technique-cdi-6.php",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own page 'Consultant(e) Technique (CDI)': Issy-les-Moulineaux, Lyon, Nantes, Aix-en-Provence, Toulouse, Lille; page says Sogedev becomes EPSA Innovation. Undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Mood Conseil",
+    "fr": "conseil en financement de l'innovation, à Nantes",
+    "en": "innovation funding consulting, in Nantes",
+    "url": "https://mood-conseil.fr/nous-rejoindre/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own careers page: open posts for innovation funding consultant / IT expert and scientific writer, Nantes. Undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "EY",
+    "fr": "audit et conseil, équipe financement de l'innovation à Paris La Défense",
+    "en": "audit and consulting, with an innovation funding team, in Paris La Défense",
+    "url": "https://freehire.me/jobs/consultant-experimente-en-financement-de-l-innovation-it-f-h-paris-ey-53mjqv4t",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Consultant Expérimenté en Financement de l'Innovation IT F/H', Paris La Défense, posted 5 Dec 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "ip-legal-counsel": {
+  "employers": [
+   {
+    "name": "Lactalis",
+    "fr": "groupe laitier, dont le siège est à Laval",
+    "en": "dairy group headquartered in Laval",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86691261.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Intellectual property lawyer, permanent, Laval (53): portfolio defence, licences and assignments, litigation; published 21 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Guerbet",
+    "fr": "produits de contraste pour l'imagerie médicale, à Villepinte",
+    "en": "contrast agents for medical imaging, in Villepinte",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86374740.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Lawyer for contracts, IP, IT and GDPR in the intangible-assets legal team; permanent, Villepinte (93), published 10 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Santarelli",
+    "fr": "cabinet de conseil en marques, brevets et modèles, notamment à Bordeaux",
+    "en": "trade mark, patent and design firm, with an office in Bordeaux",
+    "url": "https://www.santarelli.com/carriere-propriete-intellectuelle-santarelli/juriste-senior/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Own site: interview with a senior IP lawyer based in Bordeaux, working on trade marks, designs, contracts and disputes.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cabinet Ardan",
+    "fr": "cabinet de propriété industrielle, à Paris, Lyon, Le Mans et Perpignan",
+    "en": "industrial property firm in Paris, Lyon, Le Mans and Perpignan",
+    "url": "https://www.ceipi.edu/websites/ceipi/Documents/Bourse_a_l_emploi/2026/Offre_Ardan.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Industrial property lawyer, trade marks, designs, domain names and copyright; fixed-term maternity cover, Paris. Listed on the CEIPI board 7 September 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Christian Dior Couture",
+    "fr": "maison de mode et de luxe, à Paris",
+    "en": "fashion and luxury house in Paris",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85926426.html",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Senior intellectual property lawyer (music), permanent, Paris; the page says the ad is no longer available.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "key-account-manager": {
+  "employers": [
+   {
+    "name": "Roche",
+    "fr": "médicaments et diagnostics, poste à Paris",
+    "en": "medicines and diagnostics, post in Paris",
+    "url": "https://workopia.io/jobs/dab8e2a1b3393c795ee7058f52f089a8",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Key Account Manager Comptes Publics - Paris / AP-HP, dated 2 Sept 2026. Aggregator copy; listing validity ended 2 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Theodo HealthTech",
+    "fr": "développement de dispositifs médicaux numériques, à Paris",
+    "en": "development of digital medical devices, in Paris",
+    "url": "https://jobs.lever.co/theodo/79076781-7100-4421-8dcf-d9903de67578",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Key Account Manager, permanent, Paris, company's own job page, dated 4 June 2026; strategic healthcare accounts.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Hublo",
+    "fr": "logiciel de gestion des remplacements à l'hôpital, à Paris",
+    "en": "software for managing hospital staff cover, in Paris",
+    "url": "https://freehire.me/jobs/key-account-manager-fullstack-public-sector-x-f-m-careers-hublo-com-2gi3eexp",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Key Account Manager - Public Sector, Paris, first posted 26 May 2025; platform for healthcare facilities. Aggregator copy, still listed.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Abbott",
+    "fr": "capteurs et lecteurs de glycémie pour les hôpitaux, à Rungis",
+    "en": "glucose sensors and meters for hospitals, in Rungis",
+    "url": "https://freehire.me/jobs/key-account-manager-adc-cdd-16-mois-region-parisienne-h-f-abbott-3xjwthxl",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Key Account Manager ADC (public hospitals), 16-month contract, Rungis, posted 9 July 2026. Aggregator copy, shown closed 24 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Asten Santé",
+    "fr": "soins et appareils médicaux à domicile, poste à Toulouse",
+    "en": "home healthcare and medical devices, post in Toulouse",
+    "url": "https://freehire.me/jobs/key-account-manager-domaine-sante-h-f-asten-sante-xztxdcnx",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Key Account Manager - Domaine santé (Parkinson and diabetes), permanent, Toulouse, posted 19 Nov 2026. Aggregator copy, shown closed 26 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cureety",
+    "fr": "suivi à distance des patients atteints de cancer",
+    "en": "remote monitoring of cancer patients",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/key-account-manager-healthtech-sante-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Key Account Manager Healthtech / Santé, permanent, Nouvelle-Aquitaine, field-based, on the Snitem job board; page says no longer online.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "AZmed",
+    "fr": "logiciels d'intelligence artificielle pour la radiologie, à Paris",
+    "en": "artificial intelligence software for radiology, in Paris",
+    "url": "https://jobs.techstars.com/companies/azmed/jobs/73136369-key-account-manager",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Key Account Manager, permanent, Paris, start 31 May 2026, on an investor's job board; page says no longer accepting applications.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "materiovigilance-specialist": {
+  "employers": [
+   {
+    "name": "Biocodex",
+    "fr": "médicaments, dispositifs médicaux et compléments alimentaires, à Gentilly",
+    "en": "medicines, medical devices and food supplements, in Gentilly",
+    "url": "https://freehire.me/jobs/charge-de-surveillance-tous-genres-biocodex-i76edn2t",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Chargé de Surveillance', Gentilly, 7 Dec 2026: includes periodic device vigilance reports.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Stryker",
+    "fr": "dispositifs médicaux et implants, poste à Lyon",
+    "en": "medical devices and implants, post in Lyon",
+    "url": "https://freehire.me/jobs/specialiste-qualite-reclamations-produits-stryker-ypikpzvj",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Spécialiste Qualité – Réclamations Produits', Lyon, 10 Nov 2026: investigates complaints and prepares vigilance reports to authorities.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Coloplast",
+    "fr": "dispositifs médicaux pour les soins intimes, à Fontenay-sous-Bois",
+    "en": "medical devices for intimate healthcare, in Fontenay-sous-Bois",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/chargee-daffaires-reglementaires-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad, six-month contract, quality and regulatory specialist, Fontenay-sous-Bois: records and follows complaints and device vigilance.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "medical-affairs-director": {
+  "employers": [
+   {
+    "name": "Abbott",
+    "fr": "tests de diagnostic et dispositifs médicaux, poste à Paris",
+    "en": "diagnostic tests and medical devices, post in Paris",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France---Paris/Head-of-Medical-Affairs--France_31170059",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Head of Medical Affairs, France', Paris, cancer diagnostics, dated 2026-12-18.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Edwards Lifesciences",
+    "fr": "valves cardiaques artificielles, filiale à Guyancourt",
+    "en": "artificial heart valves, French office in Guyancourt",
+    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/France-Guyancourt/Director-of-Medical-Affairs--France---Structural-Heart--Transcatheter-Mitral---Tricuspid-_Req-48866",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Director of Medical Affairs, France - Structural Heart', permanent, Guyancourt, dated 2026-07-16.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Curium",
+    "fr": "médicaments radioactifs pour la médecine nucléaire, à Saint-Beauzire",
+    "en": "radioactive medicines for nuclear medicine, in Saint-Beauzire",
+    "url": "https://careers.curiumpharma.com/job/Saint-Beauzire-Responsable-M%C3%A9dical-France-CDI-%28HF%29-63360/1355163657/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Responsable Médical France', permanent, Saint-Beauzire, dated 25 December 2026: defines and leads the French medical strategy.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Regeneron",
+    "fr": "médicaments issus des biotechnologies, filiale à Paris",
+    "en": "biotechnology medicines, French office in Paris",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Paris/Associate-Director--Medical-Affairs--Neurology--France_R53760",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Associate Director, Medical Affairs, Neurology, France', Paris, dated 2026-12-18; reports to the Country Medical Director, France.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Transgene",
+    "fr": "immunothérapies contre le cancer, à Illkirch-Graffenstaden",
+    "en": "cancer immunotherapies, in Illkirch-Graffenstaden",
+    "url": "https://www.transgene.com/en/about/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Management section lists a VP Medical Affairs & Chief Medical Officer, a physician in post since September 2024. Head office in Illkirch-Graffenstaden on the contact page (transgene.com/en/contact).",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "medical-device-rd-engineer": {
+  "employers": [
+   {
+    "name": "BD",
+    "fr": "seringues préremplissables et systèmes d'injection, à Pont-de-Claix",
+    "en": "prefillable syringes and injection systems, in Pont-de-Claix",
+    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_FRANCE/job/FRA-Le-Pont-de-Claix-Cedex/Ingnieur-Leader-R-D---Dveloppement-de-Dispositifs-Mdicaux-H-F_R-559917",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Ingénieur R&D Senior Expérimenté – Développement de Dispositifs Médicaux', Le Pont-de-Claix, 11 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Brightflow",
+    "fr": "pompe d'assistance pour le cœur droit, en Île-de-France",
+    "en": "support pump for the right heart, Paris region",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/mechanical-design-engineer-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad 'Mechanical Design Engineer', permanent, Île-de-France: designs parts of a class III implantable heart pump.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Robeauté",
+    "fr": "microrobots pour le cerveau, en Île-de-France",
+    "en": "microrobots for the brain, Paris region",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/ingenieur-mecanique-senior-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad 'Ingénieur mécanique senior', permanent, Île-de-France, development: from prototype to tests, verification and transfer to production.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Transluminal",
+    "fr": "dispositifs pour thérapies mini-invasives, à Pompey près de Nancy",
+    "en": "devices for minimally invasive therapies, in Pompey near Nancy",
+    "url": "https://freehire.me/jobs/chef-de-projet-r-d-h-f-transluminal-gliidbql",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Chef de projet R&D', Pompey, 24 Dec 2026: runs medical device development projects through to industrialisation.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "EFOR",
+    "fr": "conseil en sciences de la vie, poste à Montpellier",
+    "en": "life sciences consulting, post in Montpellier",
+    "url": "https://freehire.me/jobs/ingenieur-r-d-systeme-dispositif-medical-h-f-efor-tsazfusn",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur R&D Système Dispositif Médical', Montpellier, 20 Nov 2026; EFOR hires for its own team.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Koelis",
+    "fr": "imagerie et guidage pour la prostate, à Grenoble",
+    "en": "prostate imaging and guidance, in Grenoble",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/ingenieur-conception-echographie-medicale-acoustique-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad 'Ingénieur conception échographie médicale/acoustique', Auvergne-Rhône-Alpes, published Feb 2026, no longer online.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "medical-electronics-engineer": {
+  "employers": [
+   {
+    "name": "UroMems",
+    "fr": "implants pour les troubles urologiques, dans l'agglomération de Grenoble",
+    "en": "implants for urological disorders, in the Grenoble area",
+    "url": "https://freehire.me/jobs/ingenieur-electronique-lead-uromems-5ovrqcrs",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur Électronique Lead', Greater Grenoble, 16 Dec 2026: circuits for implantable medical devices.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CorWave",
+    "fr": "pompe cardiaque implantable, à Clichy",
+    "en": "implantable heart pump, in Clichy",
+    "url": "https://freehire.me/jobs/ingenieur-electronique-confirme-f-h-corwave-pzxdxc6j",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur Electronique Confirmé', Clichy, 11 Dec 2026: electronics of the heart pump, design and tests.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "GE HealthCare",
+    "fr": "systèmes d'imagerie médicale, à Buc",
+    "en": "medical imaging systems, in Buc",
+    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Buc/Ingnieur-e--Intgrateur-Electronique-Source-RX_R4048537-1",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Ingénieur(e) Intégrateur Electronique Source RX', Buc, 18 Nov 2026: power electronics for medical X-ray sources.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Sysnav",
+    "fr": "capteurs de mouvement, dont un dispositif médical, à Vernon",
+    "en": "motion sensors, including a medical device, in Vernon",
+    "url": "https://freehire.me/jobs/ingenieur-electronique-et-firmware-f-h-sysnav-3m2po4qu",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur électronique et firmware', Vernon, 5 Oct 2026: projects include a medical device measuring movement in neuromuscular patients; other projects are not medical.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "medical-writer": {
+  "employers": [
+   {
+    "name": "Horiana",
+    "fr": "études de santé en vie réelle et statistiques, en Gironde",
+    "en": "real-world health studies and statistics, in Gironde",
+    "url": "https://www.afcros.com/offres-emploi/senior-medical-writer_permanent-position/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Senior Medical Writer', permanent, Gironde, remote work, published 21 August 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SLB Pharma",
+    "fr": "recherche clinique sur les dispositifs médicaux et les nutraceutiques, à Rennes",
+    "en": "clinical research on medical devices and nutraceuticals, in Rennes",
+    "url": "https://www.afcros.com/offres-emploi/une-redacteurtrice-medicale-dispositifs-medicaux-evaluation-clinique/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Rédacteur(trice) Médical(e), Dispositifs Médicaux & Évaluation Clinique', permanent, Rennes, published 9 March 2026; two years' experience minimum.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ICON",
+    "fr": "société de recherche clinique sous contrat, postes en France",
+    "en": "contract clinical research company, posts in France",
+    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/France-Paris/Principal-Medical-Writer_JR165404",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Principal Medical Writer', Paris among the locations, start date shown 2026-12-03; also hires at Medical Writer 2 and Senior levels.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "IQVIA",
+    "fr": "recherche clinique et données de santé, postes à distance en France",
+    "en": "clinical research and health data, remote posts in France",
+    "url": "https://jobs.iqvia.com/en/jobs/R1577397-10",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Principal Medical Writer - FSP', Paris, home-based, posted 2026-12-15.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ICTA",
+    "fr": "société de recherche clinique sous contrat, à Fontaine-lès-Dijon",
+    "en": "contract clinical research company, in Fontaine-lès-Dijon",
+    "url": "https://www.icta.fr/services/medical-writing/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Company page describes its team of medical writers working with clinical operations and biometry. Headquarters in Fontaine-lès-Dijon.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "MultiHealth",
+    "fr": "études cliniques pour les industries de santé, à Vélizy-Villacoublay",
+    "en": "clinical studies for the health industries, in Vélizy-Villacoublay",
+    "url": "https://www.multihealthgroup.com/expertises/redaction-medicale-scientifique/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Company page: its medical writers cover protocols, reports and scientific articles. Address in Vélizy-Villacoublay.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "ngo-meal-officer": {
+  "employers": [
+   {
+    "name": "Solidarités International",
+    "fr": "aide humanitaire, eau et sécurité alimentaire, siège à Clichy",
+    "en": "humanitarian aid, water and food security, head office in Clichy",
+    "url": "https://yop.l-frii.com/recrutement-au-siege-de-long-humanitaire-solidarites-international-possibilite-de-teletravail/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Relayed ad SRH06610, MEAL technical adviser at the Clichy head office, permanent, start wanted 4 May 2026 (start date passed).",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Médecins du Monde",
+    "fr": "soins et accès à la santé en France et ailleurs, à Saint-Denis",
+    "en": "healthcare and access to health in France and abroad, in Saint-Denis",
+    "url": "https://www.eval.fr/ressources/offres-demplois/emploi/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Listed among past ads on eval.fr: 'Chargé de projet MEAL', Saint-Denis, six-month contract, 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Handicap International",
+    "fr": "aide aux personnes handicapées et vulnérables, siège à Lyon",
+    "en": "support for disabled and vulnerable people, head office in Lyon",
+    "url": "https://www.unjobnet.org/jobs/detail/hi-spcialiste-redevabilit-et-apprentissage-hfx-cdd-89354971",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad for head-office Accountability and Learning Specialist in the MEAL unit, Lyon or Brussels, fixed term; marked expired.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "FIDH",
+    "fr": "défense des droits humains dans le monde, à Paris",
+    "en": "defence of human rights worldwide, in Paris",
+    "url": "https://www.eval.fr/ressources/offres-demplois/emploi/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Listed among past ads on eval.fr: 'Chargé.e de mission SERA', Paris, 18-month contract, early 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "nuclear-decommissioning-manager": {
+  "employers": [
+   {
+    "name": "Graphitech",
+    "fr": "études pour démanteler les réacteurs nucléaires à technologie graphite, à Lyon",
+    "en": "studies for dismantling graphite nuclear reactors, in Lyon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8178729",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Responsable d'Equipe Démantèlement & Ingénierie Nucléaire', Lyon 6e, updated 11 Nov 2026. EDF-Veolia joint venture for dismantling graphite reactors.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CEA",
+    "fr": "organisme public de recherche nucléaire, réacteurs à démanteler à Saclay",
+    "en": "public nuclear research body, reactors to dismantle at Saclay",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/7193276",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur-e en Démantèlement Nucléaire', Saclay, updated 9 Dec 2026. Work prepares dismantling of the OSIRIS and ORPHÉE reactors. CEA is a public research body; the post is operational.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "PARLYM",
+    "fr": "ingénierie de projets industriels et nucléaires, à Fontenay-aux-Roses",
+    "en": "engineering of industrial and nuclear projects, in Fontenay-aux-Roses",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0046670",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chef de projet étude démantèlement - Nucléaire', Fontenay-aux-Roses, updated 24 Dec 2026. Engineering firm hiring under its own name.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "D&S Groupe",
+    "fr": "maîtrise des risques nucléaires et suivi de chantiers, à Bagnols-sur-Cèze",
+    "en": "nuclear risk control and site supervision, in Bagnols-sur-Cèze",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/7940586",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Démantèlement - Suivi de Travaux Nucléaire', Bagnols-sur-Cèze, updated 15 Oct 2026. D&S Ingénierie hiring for itself.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Assystem",
+    "fr": "ingénierie nucléaire pour les exploitants et l'État, à Romans-sur-Isère",
+    "en": "nuclear engineering for operators and the State, in Romans-sur-Isère",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9242941",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Démantèlement', Romans-sur-Isère, updated 27 Nov 2026. Technical support on dismantling inside a project-owner assistance team.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SOM Ortec",
+    "fr": "ingénierie, assainissement et démantèlement nucléaires, à Chusclan",
+    "en": "nuclear engineering, clean-up and dismantling, in Chusclan",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9816608",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Assainissement - Démantèlement', Chusclan, updated 16 Dec 2026. Employer shown as SOM Aix-en-Provence, engineering subsidiary of the Ortec group.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Veolia Nuclear Solutions France",
+    "fr": "chantiers d'assainissement et de démantèlement nucléaires, à Wissous",
+    "en": "nuclear clean-up and dismantling worksites, in Wissous",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/215GYNT",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chef de chantier assainissement & démantèlement nucléaire', Wissous, updated 24 Dec 2026. Site-manager level: prepares, runs and closes the worksites.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "nuclear-installation-operations-specialist": {
+  "employers": [
+   {
+    "name": "EDF",
+    "fr": "exploite les centrales nucléaires françaises, dont celle du Bugey",
+    "en": "operates French nuclear power plants, including Bugey",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9445489",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur exploitation nucléaire', Bugey plant, operations (Conduite) department, updated 3 Dec 2026. Posted through the Forums Talents Handicap job fair; EDF is named in the ad text.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Naval Group",
+    "fr": "construit et entretient des sous-marins à propulsion nucléaire, à Toulon",
+    "en": "builds and maintains nuclear-powered submarines, in Toulon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/7283656",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Responsable de Production IRP - Chef d'équipe exploitation et conduite d'installations', Toulon, updated 9 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CEA",
+    "fr": "organisme public, traitement des déchets radioactifs au centre de Valduc",
+    "en": "public body, radioactive waste treatment at its Valduc centre",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0065762",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Exploitation Déchets Solides et Correspondant Déchets', Valduc centre (Is-sur-Tille), updated 25 Dec 2026. The department operates waste-treatment processes. CEA is a public research body; the post is operational.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "nuclear-safety-engineer": {
+  "employers": [
+   {
+    "name": "Framatome",
+    "fr": "conçoit des équipements et combustibles pour les centrales nucléaires",
+    "en": "designs equipment and fuel for nuclear power plants",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9806239",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Sûreté Nucléaire Expérimenté', Saint-Paul-lès-Durance, updated 15 Dec 2026. Framatome named in the ad text.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Orano",
+    "fr": "fabrique du combustible nucléaire recyclé à l'usine Melox, près de Marcoule",
+    "en": "makes recycled nuclear fuel at the Melox plant, near Marcoule",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9214493",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur/Ingénieure de Sûreté d'Exploitation', Chusclan (Melox plant), updated 26 Nov 2026. Orano named in the ad text.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Naval Group",
+    "fr": "études et construction de sous-marins nucléaires, à Cherbourg",
+    "en": "design and construction of nuclear submarines, in Cherbourg",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9892576",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur d'Etudes Sûreté Nucléaire', Cherbourg-en-Cotentin, updated 18 Dec 2026, in the nuclear safety engineering department.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Assystem",
+    "fr": "ingénierie nucléaire pour les exploitants et l'État, à Salives",
+    "en": "nuclear engineering for operators and the State, in Salives",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9785754",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur confirmé sûreté nucléaire', Salives (Côte-d'Or), updated 23 Dec 2026. Writes and updates safety documents for a building renovation project.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Sector Group",
+    "fr": "petite société d'ingénierie en maîtrise des risques, à Cherbourg",
+    "en": "small engineering firm in risk control, in Cherbourg",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TCFT",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur sûreté nucléaire', Cherbourg-en-Cotentin, updated 18 Dec 2026. Independent French SME in risk control.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CEA",
+    "fr": "organisme public de recherche nucléaire et de défense, à Toulon",
+    "en": "public nuclear research and defence body, in Toulon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9501816",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Sûreté Nucléaire', Toulon, updated 5 Dec 2026, in a team of safety engineers of the military applications division. CEA is a public research body; the post is engineering.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "patent-advisory-manager": {
+  "employers": [
+   {
+    "name": "Ipsilon",
+    "fr": "cabinet de conseil en propriété industrielle, dans plusieurs villes françaises",
+    "en": "industrial property firm with offices in several French cities",
+    "url": "https://www.ipsilon-ip.com/en/careers",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own careers page: Chemistry Patent Manager to supervise a team of patent engineers, Paris; Biology Patent Manager also listed. No date shown.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Groupe SEB",
+    "fr": "petit électroménager et ustensiles de cuisine, à Écully",
+    "en": "small domestic appliances and cookware, in Ecully",
+    "url": "https://www.mondedesgrandesecoles.fr/la-propriete-intellectuelle-le-brevet-pour-une-carriere-experte-au-sein-du-groupe-seb-linterview-de-geraldine-guery-jacques/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Interview of 11 June 2024 with the director of the group's industrial property centre, a team of about twenty; page shows the Ecully campus.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Nemera",
+    "fr": "dispositifs d'administration de médicaments, à Lyon",
+    "en": "drug delivery devices, in Lyon",
+    "url": "https://simplify.jobs/p/bf3fd393-0703-4f34-b046-472abca42bf2/Industrial-Property-Global-Manager-FMX",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Industrial Property Global Manager, based in Lyon 7th, drives the company's intellectual property strategy. Copy of the ad on a job board.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Pulsalys",
+    "fr": "transfert de technologies issues des laboratoires, à Lyon et Saint-Étienne",
+    "en": "technology transfer from public laboratories, in Lyon and Saint-Etienne",
+    "url": "https://www.satt.fr/offre-demploi/adjoint-e-au-responsable-propriete-intellectuelle/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Deputy to the head of intellectual property, permanent, published 24 April 2026: protection strategy, portfolio, IP committee, licence negotiations.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "patent-engineer": {
+  "employers": [
+   {
+    "name": "Safran",
+    "fr": "moteurs et équipements pour l'aéronautique, l'espace et la défense",
+    "en": "engines and equipment for aerospace and defence",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85836543.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Patent engineer in the group IP centre (Villaroche and Saclay); permanent, Seine-et-Marne (77), published 25 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Airbus",
+    "fr": "avions, hélicoptères et systèmes spatiaux, à Toulouse",
+    "en": "aircraft, helicopters and space systems, in Toulouse",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84525024.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Patent attorney, mechanics, managing a patent portfolio in the IP department of Airbus Commercial; permanent, Toulouse, published 19 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Michelin",
+    "fr": "pneus et matériaux, à Clermont-Ferrand",
+    "en": "tyres and materials, in Clermont-Ferrand",
+    "url": "https://www.ceipi.edu/insertion-professionnelle/bourse-a-lemploi/septembre-2026/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "CEIPI job board, 18 September 2026: materials patent engineer, engineer or PhD background, CEIPI diploma; Clermont-Ferrand.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Mantle8",
+    "fr": "jeune entreprise d'exploration d'hydrogène naturel, à Grenoble",
+    "en": "start-up exploring for natural hydrogen, in Grenoble",
+    "url": "https://bevjobs.breakthroughenergy.org/companies/mantle8-2/jobs/90549364-ip-counsel",
+    "kind": "ad",
+    "closed": false,
+    "proof": "IP Counsel, Grenoble, reporting to the CTO: runs day-to-day IP strategy, follows filed patents, coordinates outside patent firms.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Ouest Valorisation",
+    "fr": "transfert de technologies issues des laboratoires publics, à Rennes",
+    "en": "technology transfer from public laboratories, in Rennes",
+    "url": "https://www.ceipi.edu/websites/ceipi/Documents/Bourse_a_l_emploi/2026/Offre_Ouest__Valorisation_Ingenieur_brevets_CDI.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Patent engineer (chemistry, materials, mechanics, physics, ICT), permanent, Rennes; listed on the CEIPI board 7 May 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "product-manager-biotech-medtech": {
+  "employers": [
+   {
+    "name": "Abbott",
+    "fr": "dispositifs de cardiologie, à Issy-les-Moulineaux",
+    "en": "cardiology devices, in Issy-les-Moulineaux",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France---Issy-les-Moulineaux/Senior-Product-Manager--CRM--Issy-Les-Moulineaux-H-F_31168824",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Senior Product Manager - CRM', Issy-les-Moulineaux, 2 Dec 2026: pacemakers and defibrillators.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "GE HealthCare",
+    "fr": "systèmes d'imagerie médicale, à Buc",
+    "en": "medical imaging systems, in Buc",
+    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Buc/Global-IGS-Product-Manager-Premium-IR---HOR---Responsable-Produit-Global-IGS---IR---HOR-Premium_R4049982-1",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Official ad 'Global IGS Product Manager', Buc: product strategy for interventional imaging; asks for a master's or PhD and long product experience.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Lépine",
+    "fr": "prothèses orthopédiques et greffons osseux, à Genay",
+    "en": "orthopaedic prostheses and bone grafts, in Genay",
+    "url": "https://freehire.me/jobs/chef-de-produit-f-h-lepine-lluewy4t",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Chef de produit', Genay, 22 Dec 2026: market analysis, launches, links with R&D and surgeons.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Urgo Medical",
+    "fr": "pansements et compression médicale, à Dijon",
+    "en": "wound dressings and medical compression, in Dijon",
+    "url": "https://freehire.me/jobs/chef-de-produit-cheffe-de-produit-urgo-medical-france-egt6nuz7",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Chef de produit', Dijon, 3 Dec 2026: compression range, permanent.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Medline",
+    "fr": "matériel médical et chirurgical, à Saint-Quentin-en-Yvelines",
+    "en": "medical and surgical supplies, in Saint-Quentin-en-Yvelines",
+    "url": "https://freehire.me/jobs/chef-de-produit-dispositifs-medicaux-champs-operatoires-et-protection-steriles-france-benelux-h-f-medline-emxrciwx",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Chef de Produit Dispositifs Médicaux', Saint-Quentin-en-Yvelines, 2 Oct 2026: surgical drapes, France and Benelux.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Koelis",
+    "fr": "imagerie et guidage pour la prostate, à Grenoble",
+    "en": "prostate imaging and guidance, in Grenoble",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/chef-de-produit-lancement-et-accessoires-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad 'Chef de produit lancement et accessoires', Auvergne-Rhône-Alpes, no longer online, updated 20 Aug 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Arthrex",
+    "fr": "matériel d'arthroscopie et d'orthopédie, en Auvergne-Rhône-Alpes",
+    "en": "arthroscopy and orthopaedic equipment, in Auvergne-Rhône-Alpes",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/chef-de-produit-genou-hanche-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad 'Chef de Produit Genou & Hanche', permanent, Auvergne-Rhône-Alpes, no longer online, updated 19 June 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "public-policy-evaluation-consultant": {
+  "employers": [
+   {
+    "name": "Edater",
+    "fr": "conseil et évaluation de politiques publiques, à Montpellier",
+    "en": "public policy consulting and evaluation, in Montpellier",
+    "url": "https://www.edater.fr/job/consultant-junior-evaluation-des-politiques-publiques/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant junior – Évaluation des politiques publiques', Montpellier; six-month internship, January 2027.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "KPMG France",
+    "fr": "audit et conseil, avec une équipe secteur public à Paris",
+    "en": "audit and consulting, with a public sector team in Paris",
+    "url": "https://www.wizbii.com/company/spl-paris-et-centre/job/consultant-junior-evaluation-des-politiques-publiques",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad for 'Consultant junior Evaluation des politiques publiques', permanent, Paris, KPMG public sector; undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Département de la Seine-Saint-Denis",
+    "fr": "collectivité territoriale, avec un pôle d'évaluation, à Saint-Denis",
+    "en": "local authority with an evaluation unit, in Saint-Denis",
+    "url": "https://emplois.seinesaintdenis.fr/_cd93/public_files/fiche-de-poste-charge-d-evaluation-jocelyne-francois.pdf",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own job sheet 'Chargé.e d'évaluation des politiques publiques', Saint-Denis, open to contract staff; undated. In-house, not consulting.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Agence Phare",
+    "fr": "études sociologiques et évaluation de politiques publiques, à Paris",
+    "en": "sociological studies and public policy evaluation, in Paris",
+    "url": "https://assets.ctfassets.net/a238ktfg7r23/60qTix6xzwYSiILbfu7tH9/5679e3604414c19c1a370bb62c74d790/Agence_Phare_Offre_d-emploi_charge-e_d-etudes.pdf",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Own ad 'Chargé-e d'études', permanent, Paris; offer valid until 20 Feb 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Pluricité",
+    "fr": "évaluation et conseil en politiques publiques, à Lyon, Paris et Bordeaux",
+    "en": "public policy evaluation and consulting, in Lyon, Paris and Bordeaux",
+    "url": "https://www.pluricite.fr/wp-content/uploads/2026/06/2026-Charge-detudes-PEFOP-Pluricite-Fiche-de-poste.pdf",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Own ad 'Chargé(e) d'études junior', permanent; evaluation missions; applications before 16 June 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Région Bretagne",
+    "fr": "collectivité régionale, qui évalue ses propres politiques, à Rennes",
+    "en": "regional authority that evaluates its own policies, in Rennes",
+    "url": "https://www.eval.fr/ressources/offres-demplois/emploi/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Listed among past ads on eval.fr: post in charge of monitoring and evaluating regional policies, Rennes, open to contract staff. In-house, not consulting.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "qara-engineer": {
+  "employers": [
+   {
+    "name": "Withings",
+    "fr": "balances, montres et tensiomètres connectés, à Issy-les-Moulineaux",
+    "en": "connected scales, watches and blood pressure monitors, in Issy-les-Moulineaux",
+    "url": "https://freehire.me/jobs/ingenieur-assurance-qualite-et-affaires-reglementaires-qara-h-f-withings-g55jxgt6",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur Assurance Qualité et Affaires Réglementaires (QARA)', Issy-les-Moulineaux, 1 June 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Zimmer Biomet",
+    "fr": "technologies médicales pour la mobilité, poste à Brognard",
+    "en": "medical technologies for mobility, post in Brognard",
+    "url": "https://freehire.me/jobs/qara-specialist-zimmer-biomet-6rvxe7kq",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'QARA Specialist', Brognard (Bourgogne-Franche-Comté), 10 Nov 2026: quality system and regulatory support.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Di&Care",
+    "fr": "thérapie numérique contre l'insomnie, à Lille",
+    "en": "digital therapy for insomnia, in Lille",
+    "url": "https://freehire.me/jobs/responsable-qualite-affaires-reglementaires-qara-therapies-numeriques-h-f-eurasante-65quatai",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad published by Eurasanté, naming Di&Care, Lille, 4 Dec 2026: first quality and regulatory (QARA) manager. Manager level.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Dassault Systèmes",
+    "fr": "logiciels de simulation et jumeaux numériques, en Île-de-France",
+    "en": "simulation software and digital twins, Paris region",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/responsable-assurance-qualite-et-affaires-reglementaires-f-h-10/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad, quality and regulatory lead for software classed as a medical device, Île-de-France, no longer online, updated 10 Sept 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "quality-assurance-specialist-gmp": {
+  "employers": [
+   {
+    "name": "Sanofi",
+    "fr": "médicaments et vaccins, dont le site de Val-de-Reuil",
+    "en": "medicines and vaccines, including the Val-de-Reuil site",
+    "url": "https://jobs.sanofi.com/en/job/val-de-reuil/qa-specialist/2649/47489414848",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'QA Specialist', operational quality assurance in a filling workshop, Val-de-Reuil, posted 4 December 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Viatris",
+    "fr": "médicaments génériques et de marque, à Châtillon-sur-Chalaronne",
+    "en": "generic and branded medicines, in Châtillon-sur-Chalaronne",
+    "url": "https://viatris.wd5.myworkdayjobs.com/External/job/Chatillon-sur-Chalaronne-Auvergne-Rhone-Alpes-France/Pharmacien-Assurance-Qualit-H-F---CDI---Chatillon-sur-Chalaronne--01-_R5672129",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Pharmacien Assurance Qualité', permanent, Châtillon-sur-Chalaronne, dated 2026-07-28: batch release, deviations, GMP. Requires a pharmacy doctorate.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Panpharma",
+    "fr": "médicaments injectables pour l'hôpital, à Luitré-Dompierre et Saint-Cloud",
+    "en": "injectable hospital medicines, in Luitré-Dompierre and Saint-Cloud",
+    "url": "https://carrieres.panpharma.eu/jobs/8488892-charge-assurance-qualite-operationnelle-h-f-cdi",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chargé assurance qualité opérationnelle', permanent, Luitré-Dompierre, posted 2 October 2026: batch record review and release under GMP.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "quality-systems-manager": {
+  "employers": [
+   {
+    "name": "Excelya",
+    "fr": "société de recherche clinique sous contrat, siège à Paris",
+    "en": "contract clinical research company, headquartered in Paris",
+    "url": "https://apply.workable.com/excelya/jobs/view/459D746707.md",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Global Quality Systems Manager', Suresnes, posted 2026-12-15; consultant post at a pharmaceutical client.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Guerbet",
+    "fr": "produits de contraste pour l'imagerie médicale, à Aulnay-sous-Bois",
+    "en": "contrast agents for medical imaging, in Aulnay-sous-Bois",
+    "url": "https://careers.guerbet.com/job/Aulnay-Sous-Bois-Ing%C3%A9nieur-Assurance-Qualit%C3%A9-Syst%C3%A8me-exp%C3%A9riment%C3%A9-FH/1468339733/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Assurance Qualité Système expérimenté', permanent, Aulnay-sous-Bois, 21 December 2026: strengthens and runs the quality management system.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Diagnoly",
+    "fr": "logiciel d'aide à l'échographie de grossesse, à Lyon",
+    "en": "software supporting pregnancy ultrasound, in Lyon",
+    "url": "https://www.diagnoly.com/team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page, 'based in Lyon', lists a Head of Quality and Regulatory Affairs and a RAQA Manager.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Implicity",
+    "fr": "logiciel de suivi à distance des implants cardiaques, à Paris",
+    "en": "remote monitoring software for cardiac implants, in Paris",
+    "url": "https://implicity.com/about-us/",
+    "kind": "company",
+    "closed": false,
+    "proof": "About page lists a Head of Quality & Regulatory Affairs; EU office in Paris on the contact page.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Therapixel",
+    "fr": "logiciel d'aide à la lecture des mammographies, à Nice et Paris",
+    "en": "software supporting mammogram reading, in Nice and Paris",
+    "url": "https://www.therapixel.com/team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page lists a Head of Quality Assurance & Regulatory Affairs; Paris and Nice offices on the contact page.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Stragen",
+    "fr": "médicaments de spécialité, avec une équipe à Lyon",
+    "en": "specialty medicines, with a team in Lyon",
+    "url": "https://builtin.com/job/quality-systems-manager/8159654",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Ad 'Quality Systems Manager', Lyon, fixed term of about 10 months, published via its investor Archimed; marked removed on 5 March 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "r-d-scientist": {
+  "employers": [
+   {
+    "name": "HTL Biotechnology",
+    "fr": "acide hyaluronique et biopolymères pour la santé, à Javené",
+    "en": "hyaluronic acid and biopolymers for healthcare, in Javené",
+    "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/ingenieur-rd-362782",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur R&D, permanent, Javené, company job page, posted 9 June 2026; asks for a PhD in chemistry, materials or polymers.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Sanofi",
+    "fr": "médicaments et vaccins, poste à Vitry-sur-Seine",
+    "en": "medicines and vaccines, post in Vitry-sur-Seine",
+    "url": "https://workopia.io/jobs/3b58d89763c9f79ace60a0327b032a1a",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Biocatalysis Senior Scientist, Vitry-sur-Seine, dated 1 Sept 2026. Aggregator copy; listing validity ended 1 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Medincell",
+    "fr": "médicaments injectables à action prolongée, à Jacou",
+    "en": "long-acting injectable medicines, in Jacou",
+    "url": "https://freehire.me/jobs/scientifique-recherche-innovation-en-materiaux-polymeres-h-f-medincell-s-a-6amofxkp",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Scientifique Recherche & Innovation en Matériaux Polymères, 12-month contract, Jacou near Montpellier, posted 9 Dec 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Mane",
+    "fr": "arômes et parfums, au Bar-sur-Loup",
+    "en": "flavours and fragrances, in Le Bar-sur-Loup",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85876301.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur de Recherche Arômes, permanent, Le Bar-sur-Loup; ideally a PhD in chemistry or related field.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SNF",
+    "fr": "polymères pour le traitement de l'eau, à Andrézieux-Bouthéon",
+    "en": "polymers for water treatment, in Andrézieux-Bouthéon",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86705956.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur R&D Chimie, permanent, Andrézieux-Bouthéon; new products for mining processes; engineering degree or PhD.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Groupe Roullier",
+    "fr": "engrais et nutrition des plantes, à Saint-Malo",
+    "en": "fertilisers and plant nutrition, in Saint-Malo",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84761185.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur de Recherche - Nutrition des Plantes, permanent, Saint-Malo, at the group's innovation centre.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "PolyPeptide",
+    "fr": "fabrication de peptides pour les médicaments, à Strasbourg",
+    "en": "manufacture of peptides for medicines, in Strasbourg",
+    "url": "https://polypeptidestrasbourg.teamtailor.com/jobs/7458615-innovation-scientist-h-f-cdi",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Innovation Scientist, permanent, Strasbourg, company job page, posted 25 March 2026; asks for a PhD; page says no longer available.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "radiation-protection-specialist": {
+  "employers": [
+   {
+    "name": "NUVIA",
+    "fr": "travaux et études pour les installations nucléaires, à Lyon",
+    "en": "works and studies for nuclear facilities, in Lyon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9391993",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Radioprotection Opérationnelle', Lyon 7e, updated 2 Dec 2026. Studies to limit worker exposure during maintenance.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cyclife Engineering",
+    "fr": "études de démantèlement et de gestion des déchets radioactifs, à Lyon",
+    "en": "studies on dismantling and radioactive waste management, in Lyon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9350993",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Expérimenté en Radioprotection', Lyon 6e, updated 2 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Naval Group",
+    "fr": "construit et entretient des navires militaires et sous-marins, à Nantes",
+    "en": "builds and maintains naval ships and submarines, in Nantes",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9785568",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur en Radioprotection - Adjoint-e au Conseiller en Radioprotection de l'Etablissement', Nantes, permanent, updated 15 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "CHU de Limoges",
+    "fr": "hôpital universitaire public, à Limoges",
+    "en": "public teaching hospital, in Limoges",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CFKH",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Conseiller(ère) en radioprotection', CHU Dupuytren Limoges, updated 16 Dec 2026. Protects staff exposed to ionising radiation.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Mirion Technologies",
+    "fr": "instruments de mesure des rayonnements, à Lamanon",
+    "en": "radiation measuring instruments, in Lamanon",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/7617234",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Conseiller en Radioprotection - Préventeur des Risques', permanent, Lamanon, updated 3 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SOCOTEC",
+    "fr": "contrôles et inspections techniques dans la santé et l'industrie, à Toulouse",
+    "en": "technical inspections for healthcare and industry, in Toulouse",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9523820",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chargé d'Affaires Radioprotection', Toulouse, updated 5 Dec 2026. Regulatory inspections and outsourced radiation protection adviser service.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Framatome",
+    "fr": "fabrique des équipements pour les centrales nucléaires, à Sully-sur-Loire",
+    "en": "makes equipment for nuclear power plants, in Sully-sur-Loire",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8083807",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Santé Sécurité Radioprotection', Sully-sur-Loire, updated 10 Dec 2026. The post combines health, safety and radiation protection.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "regional-sales-director": {
+  "employers": [
+   {
+    "name": "Johnson & Johnson MedTech",
+    "fr": "dispositifs médicaux, dont la cardiologie, à Issy-les-Moulineaux",
+    "en": "medical devices, including cardiology, in Issy-les-Moulineaux",
+    "url": "https://www.careers.jnj.com/en/jobs/r-116634/paris-ep-regional-sales-manager/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Paris EP Regional Sales Manager, people leader, Issy-les-Moulineaux, company page, posted 22 Dec 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Convatec",
+    "fr": "pansements et soins des plaies, poste basé à Lille",
+    "en": "dressings and wound care, post based in Lille",
+    "url": "https://freehire.me/jobs/directeur-regional-des-ventes-h-f-nord-lille-convatec-hknwauow",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Directeur Régional des Ventes - Nord, Lille, posted 24 Dec 2026; leads about ten sales reps. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Corin",
+    "fr": "implants orthopédiques, à Montbonnot-Saint-Martin",
+    "en": "orthopaedic implants, in Montbonnot-Saint-Martin",
+    "url": "https://freehire.me/jobs/sales-regional-director-corin-group-l4xbdg3y",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Directeur Régional des Ventes Ouest, permanent, Montbonnot-Saint-Martin, posted 9 Nov 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Cizeta Medicali France",
+    "fr": "bas de compression médicale et orthopédie",
+    "en": "medical compression stockings and orthopaedic products",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86375201.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Directeur Régional des Ventes, permanent, Île-de-France and Normandie; leads seven sales reps in north-west France.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Abbott",
+    "fr": "capteurs de glycémie pour le diabète, poste à Marseille",
+    "en": "glucose sensors for diabetes, post in Marseille",
+    "url": "https://workopia.io/jobs/a8ae02eecfcc31458e09c4c48980cfc2",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Directeur Régional des Ventes - Diabétologie, Marseille/Nice/Montpellier, dated 6 Oct 2026. Aggregator copy; listing validity ended 5 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Innothera",
+    "fr": "laboratoire familial de santé, poste itinérant en France",
+    "en": "family-owned health company, field-based post in France",
+    "url": "https://freehire.me/jobs/directeur-trice-regional-e-des-ventes-innothera-gp5nucj2",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Directeur(trice) Régional(e) des Ventes, field-based in France, posted 31 Oct 2026; manages health sales reps. Aggregator copy, shown closed 11 Nov 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Coloplast",
+    "fr": "soins des stomies et de la continence",
+    "en": "ostomy and continence care",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/directeur-regional-dispositif-medical-f-h-2/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Directeur Régional Dispositif Médical, permanent, Île-de-France, on the Snitem job board; page says no longer online.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "regulatory-affairs-specialist": {
+  "employers": [
+   {
+    "name": "Abbott",
+    "fr": "tests de diagnostic et dispositifs médicaux, à Issy-les-Moulineaux",
+    "en": "diagnostic tests and medical devices, in Issy-les-Moulineaux",
+    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France---Issy-les-Moulineaux/Junior-Regulatory-Affairs-Specialist---Issy-Les-Moulineaux--H-F_31168821",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Junior Regulatory Affairs Specialist', Issy-les-Moulineaux, dated 2026-12-03.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Panpharma",
+    "fr": "médicaments injectables pour l'hôpital, à Luitré-Dompierre et Saint-Cloud",
+    "en": "injectable hospital medicines, in Luitré-Dompierre and Saint-Cloud",
+    "url": "https://carrieres.panpharma.eu/jobs/8054094-charge-affaires-reglementaires-cmc-h-f-cdi",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Chargé affaires règlementaires CMC', permanent, Saint-Cloud, posted 10 July 2026; five years' experience minimum.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Curium",
+    "fr": "médicaments radioactifs pour la médecine nucléaire, à Saint-Beauzire",
+    "en": "radioactive medicines for nuclear medicine, in Saint-Beauzire",
+    "url": "https://careers.curiumpharma.com/job/Saint-Beauzire-Responsable-Affaires-R%C3%A8glementaires-CDI-Saint-Beauzire-%28HFX%29-63360/1375261357/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Responsable Affaires Règlementaires', permanent, Saint-Beauzire, 16 December 2026; the ad also says it builds a candidate pool.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Withings",
+    "fr": "balances, montres et tensiomètres connectés, à Issy-les-Moulineaux",
+    "en": "connected scales, watches and blood pressure monitors, in Issy-les-Moulineaux",
+    "url": "https://apply.workable.com/withings/jobs/view/2183D38723.md",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Ingénieur Assurance Qualité et Affaires Réglementaires', Issy-les-Moulineaux, posted 2026-06-01: writes CE marking and US files.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Newclip Technics",
+    "fr": "implants orthopédiques, à Haute-Goulaine",
+    "en": "orthopaedic implants, in Haute-Goulaine",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8402529",
+    "kind": "ad",
+    "closed": false,
+    "proof": "France Travail page titled 'Chargé(e) d'affaires cliniques et réglementaires CE - NEWCLIP TECHNICS', Haute-Goulaine. The page shows title, employer and place only, no description or date.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Excelya",
+    "fr": "société de recherche clinique sous contrat, siège à Paris",
+    "en": "contract clinical research company, headquartered in Paris",
+    "url": "https://apply.workable.com/excelya/jobs/view/984FB7F550.md",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ad 'Regulatory Affairs (Cosmetics)', Paris, posted 2026-11-25: registers cosmetics in international markets.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "regulatory-compliance-officer-prrc": {
+  "employers": [
+   {
+    "name": "MID",
+    "fr": "dispositifs pour la chirurgie de l'obésité, en Auvergne-Rhône-Alpes",
+    "en": "devices for obesity surgery, in Auvergne-Rhône-Alpes",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/responsable-affaires-reglementaires-prrc-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad 'Responsable Affaires Réglementaires / PRRC', Auvergne-Rhône-Alpes, names the Article 15 MDR function; no longer online, updated 2 Oct 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "VIDAL",
+    "fr": "logiciels et bases d'information sur le médicament, en Île-de-France",
+    "en": "drug information databases and software, Paris region",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/responsable-qualite-et-affaires-reglementaires-dispositifs-medicaux-logiciels-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad, quality and regulatory manager for medical device software, Île-de-France, states the person takes the PCVRR role; no longer online, updated 5 May 2025.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Imagine Eyes",
+    "fr": "imagerie de la rétine, à Orsay",
+    "en": "retinal imaging, in Orsay",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/responsable-qualite-et-affaires-reglementaires-dispositifs-medicaux-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad, quality and regulatory manager, Orsay, lists the PCVRR duty; no longer online, updated 15 July 2024.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "technical-sales-specialist": {
+  "employers": [
+   {
+    "name": "Imagine Optic",
+    "fr": "instruments de mesure optique et optique adaptative, à Orsay",
+    "en": "optical measurement instruments and adaptive optics, in Orsay",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84961653.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Technico-Commercial en Photonique, permanent, Orsay; sells optical metrology systems, does demonstrations.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Laboratoires Humeau",
+    "fr": "distribution de matériel de laboratoire, à Couëron",
+    "en": "distribution of laboratory equipment, in Couëron",
+    "url": "https://chimie.work/offre/i_acca6e1c82de81980fb8eaddaeeeb097",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Technico-Commercial Secteur Façade Ouest, permanent, Couëron, posted 23 Oct 2026; laboratory equipment sales, demos, training.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Endress+Hauser",
+    "fr": "instruments de mesure pour l'industrie, poste à Saint-Priest",
+    "en": "measuring instruments for industry, post in Saint-Priest",
+    "url": "https://freehire.me/jobs/ingenieur-technico-commercial-h-f-endress-hauser-uqrghgvw",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Technico-Commercial, Saint-Priest, posted 15 Dec 2026; full sales process from needs analysis to negotiation. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "PCB Piezotronics",
+    "fr": "capteurs de mesure physique et instrumentation",
+    "en": "physical measurement sensors and instrumentation",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85895004.html",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur Technico Commercial Capteurs & Instrumentation, permanent, Saint-Aubin (listed under department 39).",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "ABB",
+    "fr": "analyseurs de gaz et équipements industriels, poste à Metz ou Orsay",
+    "en": "gas analysers and industrial equipment, post in Metz or Orsay",
+    "url": "https://freehire.me/jobs/ingenieur-commercial-confirme-analyse-h-f-abb-solutions-inc-rpsyoden",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur commercial confirmé - Analyse, Metz, Orsay or home office, posted 4 Nov 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Fives Pillard",
+    "fr": "brûleurs industriels et analyseurs de combustion, à Marseille",
+    "en": "industrial burners and combustion analysers, in Marseille",
+    "url": "https://freehire.me/jobs/ingenieur-technico-commercial-international-f-h-career-fivesgroup-com-j4l7bzpz",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Ingénieur technico-commercial international, analysers and instruments, permanent, Marseille, posted 7 Nov 2026. Aggregator copy of the ad.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "technical-services-director": {
+  "employers": [
+   {
+    "name": "Koelis",
+    "fr": "imagerie et guidage pour la prostate, à Grenoble",
+    "en": "prostate imaging and guidance, in Grenoble",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/responsable-service-maintenance-support-technique-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Snitem ad naming Koelis: 'Responsable Service Maintenance & Support Technique', Auvergne-Rhône-Alpes: leads after-sales service, team of three, reports to the operations director. Manager level.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Gamida",
+    "fr": "dispositifs médicaux et leur maintenance, à Eaubonne",
+    "en": "medical devices and their maintenance, in Eaubonne",
+    "url": "https://freehire.me/jobs/responsable-sav-dispositifs-medicaux-h-f-gamida-n7kcpxqm",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Responsable SAV - Dispositifs Médicaux', Eaubonne, 28 Nov 2026: leads technicians, maintenance planning and subcontractors. Manager level.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Philips",
+    "fr": "imagerie médicale et échographie, à Suresnes",
+    "en": "medical imaging and ultrasound, in Suresnes",
+    "url": "https://freehire.me/jobs/responsable-technique-ultrasons-ile-de-france-h-f-philips-o7hsdt7i",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Responsable Technique Ultrasons - Île-de-France', Suresnes, 11 Sept 2026: technical lead reporting to the Île-de-France technical director, so the director function exists there; the ad itself is a lead post.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "technology-transfer-officer": {
+  "employers": [
+   {
+    "name": "Aquitaine Science Transfert",
+    "fr": "transfert de technologies issues des laboratoires publics, à Talence",
+    "en": "technology transfer from public laboratories, in Talence",
+    "url": "https://www.ast-innovations.com/decouvrez-ast/nous-rejoindre/emploi-business-developer-sante",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own site: health business developer, permanent, Talence (33), licences to industry or start-ups; PhD accepted; published 22 September 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Pulsalys",
+    "fr": "transfert de technologies issues des laboratoires, à Lyon et Saint-Étienne",
+    "en": "technology transfer from public laboratories, in Lyon and Saint-Etienne",
+    "url": "https://www.satt.fr/offre-demploi/directeur-trice-du-transfert-f-h/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Director of transfer, permanent: business development, licence and assignment agreements; published 21 September 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Conectus",
+    "fr": "transfert de technologies issues des laboratoires publics, en Alsace",
+    "en": "technology transfer from public laboratories, in Alsace",
+    "url": "https://www.satt.fr/offre-demploi/charge-e-daffaires-h-f/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Business manager, engineering sciences, permanent, Alsace: builds partnerships between laboratories and industry; published 9 January 2025.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Erganeo",
+    "fr": "transfert de technologies issues des laboratoires publics, en Île-de-France",
+    "en": "technology transfer from public laboratories, in the Paris region",
+    "url": "https://www.erganeo.com/equipe/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Own team page lists a health business developer, a business manager and innovation portfolio managers; address in La Plaine Saint-Denis.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Ouest Valorisation",
+    "fr": "transfert de technologies issues des laboratoires publics, en Bretagne notamment",
+    "en": "technology transfer from public laboratories, notably in Brittany",
+    "url": "https://www.ouest-valorisation.fr/notre-equipe/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Own team page lists partnership business managers and a director of innovative projects and technology transfer; Breton phone numbers.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "SATT Paris-Saclay",
+    "fr": "transfert de technologies issues des laboratoires de Paris-Saclay",
+    "en": "technology transfer from Paris-Saclay laboratories",
+    "url": "https://satt-paris-saclay.fr/wp-content/uploads/2026/01/Fiche-Poste_Chargee-Missions-Innovation_-Biotech_Medtech_Dec-2025.pdf",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Innovation officer, biotech and medtech, 24-month contract: advises on licensing, industrial partnerships or start-up creation; offer valid until 30 March 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "verification-validation-engineer": {
+  "employers": [
+   {
+    "name": "Median Technologies",
+    "fr": "logiciels d'imagerie médicale, à Valbonne",
+    "en": "medical imaging software, in Valbonne",
+    "url": "https://freehire.me/jobs/ingenieur-en-test-logiciel-f-h-median-technologies-3g7p5eag",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur en Test Logiciel', Valbonne, 28 Oct 2026: verification of medical device software, protocols and reports.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Caduceum",
+    "fr": "conseil pour les industries de santé, poste à Lyon",
+    "en": "consulting for the health industries, post in Lyon",
+    "url": "https://freehire.me/jobs/ingenieur-v-v-validation-verification-lyon-f-h-caduceum-sy2pk6tr",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur V&V (Validation & Vérification)', Lyon, 24 Dec 2026: two years in medical device V&V. Consulting firm hiring for itself.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Up Technologies",
+    "fr": "conseil en électronique et systèmes embarqués, poste à Lyon",
+    "en": "electronics and embedded systems consulting, post in Lyon",
+    "url": "https://freehire.me/jobs/ingenieur-e-test-et-validation-systeme-secteur-medical-up-technologies-dubm2r5m",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Relayed ad 'Ingénieur(e) Test et Validation système - Secteur médical', Lyon, 4 Dec 2026: permanent, assigned to a medical device client.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "AcuSurgical",
+    "fr": "robot pour la chirurgie de la rétine, à Montpellier",
+    "en": "robot for retinal surgery, in Montpellier",
+    "url": "https://www.snitem.fr/se-former-et-travailler-dans-le-dm/espace-emplois-et-stages/ingenieure-validation-f-h/",
+    "kind": "ad",
+    "closed": true,
+    "proof": "Snitem ad 'Ingénieur(e) Validation', Occitanie (Montpellier), published March 2026, no longer online.",
+    "checked": "2026-12-27"
+   }
+  ]
+ },
+ "working-conditions-consultant": {
+  "employers": [
+   {
+    "name": "Technologia",
+    "fr": "expertise en santé au travail auprès des CSE, à Paris",
+    "en": "occupational health expertise for works councils, in Paris",
+    "url": "https://taleez.com/apply/consultant-e-ergonome-cdi-paris-technologia-cdi",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant(e) Ergonome - CDI', Paris, posted 2 March 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Groupe LeGrand",
+    "fr": "expertise et conseil auprès des CSE, à Paris",
+    "en": "expertise and advice for works councils, in Paris",
+    "url": "https://www.groupe-legrand.com/recrutement/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own careers page: 'Consultant.e SSCT (H/F)' for its health, safety and working conditions unit; firm located in Paris.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Groupe 3E",
+    "fr": "expertise et conseil auprès des représentants du personnel, à Paris",
+    "en": "expertise and advice for staff representatives, in Paris",
+    "url": "https://www.groupe3e.fr/consultant_expert_ssct_experimente_cdi",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant(e) Expert SSCT Expérimenté(e)', permanent, 3E Acante, Paris; undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "2E CSE",
+    "fr": "expertise économique et santé au travail pour les CSE, à Vélizy-Villacoublay",
+    "en": "economic and occupational health expertise for works councils, in Vélizy-Villacoublay",
+    "url": "https://www.2e-cse.com/recrutement/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own careers page: recruiting a health, safety and working conditions consultant, permanent; address on the site's contact page; undated.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Qualisocial",
+    "fr": "prévention et santé mentale au travail, à Paris",
+    "en": "prevention and mental health at work, in Paris",
+    "url": "https://careers.werecruit.io/fr/qualisocial/offres/consultante-qvctrps---prevention-primaire--secondaire-f28fc1",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant(e) QVCT/RPS - Prévention Primaire & Secondaire', permanent, Paris, updated 28 April 2026.",
+    "checked": "2026-12-27"
+   },
+   {
+    "name": "Empreinte Humaine",
+    "fr": "prévention des risques psychosociaux et qualité de vie au travail, à Paris",
+    "en": "psychosocial risk prevention and quality of life at work, in Paris",
+    "url": "https://empreintehumaine.com/carrieres/consultante-psychologue-du-travail-junior-confirmee-h-f/",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Own ad 'Consultant(e) psychologue du travail H/F', permanent, Paris, posted 11 March 2026.",
+    "checked": "2026-12-27"
+   }
+  ]
+ }
+}

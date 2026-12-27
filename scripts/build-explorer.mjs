@@ -31,7 +31,7 @@ export function careerRef(m, r, asks) {
     rome: { code: m.rome, level: m.romeLevel, title: s.title, definition: sentences(s.definition), names: s.names, core: s.core, other: s.other, know: s.know, near },
     esco: m.esco && m.escoLevel !== 'r' ? { level: m.escoLevel, ...r.esco.occupations[m.esco] } : null,
     employers: m.employers.map((g) => ({ id: g, ...r.naf[g] })),
-    checked: (r.employers[m.id]?.employers ?? []).map(({ name, fr, en, url }) => ({ name, fr, en, url })),
+    checked: (r.employers[m.id]?.employers ?? []).map(({ name, fr, en, url, closed }) => ({ name, fr, en, ...(closed ? {} : { url }) })),
     links: jobLinks(p).map(({ name, url, abg }) => ({ name, url, ...(abg ? { abg } : {}) })),
   };
 }

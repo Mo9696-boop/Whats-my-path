@@ -28,6 +28,19 @@ describe('the plan built from the career pages', () => {
           }
   });
 
+  it('has at least three checked employers, complete, for each career that lists some', () => {
+    const published = new Set(read('content/seed/careers.json').filter((c: { published: boolean }) => c.published).map((c: { id: string }) => c.id));
+    for (const [id, { employers }] of Object.entries<{ employers: Record<string, string>[] }>(read('content/referentiels/employers.json'))) {
+      expect(published.has(id), id).toBe(true);
+      expect(employers.length, id).toBeGreaterThanOrEqual(3);
+      expect(new Set(employers.map((e) => e.name)).size, id).toBe(employers.length);
+      for (const e of employers) {
+        for (const k of ['name', 'fr', 'en', 'proof', 'checked']) expect(e[k], `${id} ${e.name} ${k}`).toBeTruthy();
+        expect(e.url, `${id} ${e.name}`).toMatch(/^https:\/\//);
+      }
+    }
+  });
+
   it('gives two people at the same stage mostly different actions', () => {
     for (const timeline of ['gt18', 'm6_18', 'lt6'] as const) {
       const lists = cases.map((c) => actions({ ...c.answers, timeline }, 'fr').flatMap((s) => s.items));
