@@ -170,7 +170,8 @@ export function buildRoadmap(a: Answers, profileId: string, lang: Lang, ctx: Roa
   vars.targetRoles = aim ? quoted(aim) : fill(byGoal(R.target_roles, R.target_roles_default));
   // inside a sentence sent to a real person: no « (e) » left over from the career title, no capital, no brackets of examples
   const inSentence = (s: string) => (/^\p{Lu}\p{Ll}/u.test(s) && !/^Python|^.+\p{Lu}\p{Ll}/u.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
-  vars.role = aim ? inSentence(aim.replace(/\(\p{Ll}{1,5}\)/gu, '')) : vars.targetRoles;
+  const title = aim?.replace(/\(\p{Ll}{1,5}\)/gu, '').replace(/ \([^)]*\)$/, '').split(' / ');
+  vars.role = title ? (lang === 'fr' ? title.map(inSentence).join(' ou ') : inSentence(title.join(' or '))) : vars.targetRoles;
   vars.de_role = lang === 'en' ? `of ${vars.role}` : /^([aeiouàâéèêîôûœ]|hydr)/i.test(vars.role) ? `d'${vars.role}` : `de ${vars.role}`;
   vars.field_msg = R.field_labels[a.field] ? R.field_labels[a.field].toLowerCase().replace(' & ', ' and ') : R.field_msg_default;
   vars.careers = [...new Set([...(ctx.step ? [ctx.step] : []), ...ctx.careers])].slice(0, NAMED_CAREERS).map(quoted).join(', ') || fill(R.careers_default);
