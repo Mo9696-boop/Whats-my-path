@@ -17,6 +17,7 @@
     "hum": "Literature, Languages, History & Arts"
   },
   "field_name_default": "your field",
+  "field_msg_default": "[your field]",
   "edu_names": {
     "ps": "PhD student",
     "pg": "PhD graduate",
@@ -242,10 +243,50 @@
     }
   ],
   "templates": {
-    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper], and it's very close to what I do: [1 sentence on your research area].\n\nI am a {eduName} in {fieldName}, looking at {targetRoles} roles. Would you have 15 minutes to tell me how you got into [their role], and what you wish you'd known beforehand?\n\nI can work around your schedule in the coming weeks.\n\nBest,\n[Your name]",
-    "followup": "Hi [Name],\n\nFollowing up on my message from last week; I imagine your inbox is overflowing.\n\nSince then, I've [1 specific achievement in plain language]. I'm still looking at {targetRoles} roles, and as you know [Company] from the inside, your view would help me a lot.\n\nA 10-minute call, or even a two-line reply here, would be great.\n\nThank you,\n[Your name]",
-    "referral": "Hi [Name],\n\nHope all is well with you. I'm aiming for {targetRoles} roles, and I have a favour to ask.\n\nDo you know anyone at [Company] or in [sector] who'd be up for a short conversation? I'm not asking you to vouch for me, just for an introduction, and only if it feels natural.\n\nI'd gladly do the same for you.\n\nThanks,\n[Your name]",
-    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today. I particularly enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nI came out of it even more interested in [specific aspect of the role / organization's challenge]. And from what you described, my background in [specific skill] could help with [their challenge].\n\nLooking forward to talking about what comes next.\n\nBest,\n[Your name]"
+    "cold": [
+      "Hi [Name],",
+      "{who} and I'm taking a close look at your line of work. I'm writing to you in particular because [what you saw on their profile: a job, a project, a move out of research].",
+      {
+        "any": [
+          "One question, if you don't mind. Among the tasks of the job, I read: “{task}”. In a normal week, does that take you two hours or three days?",
+          "One question, if you don't mind. What takes up most of your time in a normal week that the job ads never mention?"
+        ]
+      },
+      "Two lines here would be perfect. And if you'd rather talk, I can call you for 15 minutes whenever it suits you.",
+      "Thank you,\n[Your name]"
+    ],
+    "followup": [
+      "Hi [Name],",
+      {
+        "any": [
+          "I'm back with a shorter question. For a job like yours, here's what I'm missing: {gap_msg}. In your view, should I learn it before applying, or do people pick it up on the job?",
+          "I'm back with a shorter question. If you were hiring someone coming out of research, what would you look at first in their CV?"
+        ]
+      },
+      {
+        "any": [
+          "A simple “before” or “on the job” is enough{gap_end}",
+          "One line is enough."
+        ]
+      },
+      "If the timing is bad, no problem: I won't insist.",
+      "Thank you,\n[Your name]"
+    ],
+    "referral": [
+      "Hi [Name],",
+      "I'm working out what comes next, outside academic research, and I'd like to talk to someone who does this job: {role}. Does anyone come to mind, at [Company] or elsewhere?",
+      "So that it costs you nothing, here's a text you can forward as is:",
+      "“{who} and I'm interested in this job: {role}. I'd like to ask someone who does it three questions. Fifteen minutes on the phone, and I'm not asking for a position. [Your name], [your email]”",
+      "Nobody comes to mind? Just tell me, I'll look elsewhere, no hard feelings.",
+      "Thank you,\n[Your name]"
+    ],
+    "thank_you": [
+      "Hi [first name, or Ms / Mr and surname],",
+      "Thank you for the conversation on [day]. I keep thinking about what you said on [a problem the team has, in their words].",
+      "I had a similar case in my research: [the situation, in one line]. What worked: [what you did].",
+      "I only thought of it on the way out, as usual. If anything in my application is still unclear, just ask, I'll reply the same day.",
+      "Best regards,\n[Your name]"
+    ]
   },
   "sections": [
     {
@@ -1761,6 +1802,35 @@
     "peers": {
       "rules": [],
       "fallback": "PhDs"
+    },
+    "who": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps"
+            ]
+          },
+          "text": "I'm doing a PhD in {field_msg}"
+        },
+        {
+          "when": {
+            "edu": [
+              "pg"
+            ]
+          },
+          "text": "I have a PhD in {field_msg}"
+        },
+        {
+          "when": {
+            "edu": [
+              "pd"
+            ]
+          },
+          "text": "I'm a postdoc in {field_msg}"
+        }
+      ],
+      "fallback": "I come from research"
     }
   },
   "careers_default": "roles such as {targetRoles}",

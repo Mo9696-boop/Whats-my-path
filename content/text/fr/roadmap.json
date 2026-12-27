@@ -17,6 +17,7 @@
     "hum": "lettres, langues, histoire et arts"
   },
   "field_name_default": "votre domaine",
+  "field_msg_default": "[votre domaine]",
   "edu_names": {
     "ps": "en doctorat",
     "pg": "titulaire d'un doctorat",
@@ -242,10 +243,50 @@
     }
   ],
   "templates": {
-    "cold": "Bonjour [Prénom],\n\nJe suis tombé(e) sur votre travail sur [projet / post / article précis], et il touche de près à ce que je fais : [1 phrase sur votre domaine de recherche].\n\nJe suis {eduName} ({fieldName}) et je regarde du côté des postes de type {targetRoles}. Auriez-vous 15 minutes pour me raconter comment vous êtes arrivé(e) à [leur poste], et ce que vous auriez aimé savoir avant ?\n\nJe m'adapte à vos disponibilités dans les prochaines semaines.\n\nBien cordialement,\n[Votre nom]",
-    "followup": "Bonjour [Prénom],\n\nJe reviens vers vous après mon message de la semaine dernière ; j'imagine que votre boîte de réception déborde.\n\nDepuis, j'ai [1 réussite précise, en langage simple]. Je regarde toujours les postes de type {targetRoles}, et comme vous connaissez [Entreprise] de l'intérieur, votre avis m'aiderait beaucoup.\n\nUn appel de 10 minutes, ou même une réponse en deux lignes ici, m'irait très bien.\n\nMerci beaucoup,\n[Votre nom]",
-    "referral": "Bonjour [Prénom],\n\nJ'espère que tout va bien de votre côté. Je vise des postes de type {targetRoles} et j'ai un service à vous demander.\n\nConnaissez-vous quelqu'un chez [Entreprise] ou dans [secteur] qui accepterait un court échange ? Je ne vous demande pas de vous porter garant, juste une mise en relation, et seulement si cela vous semble naturel.\n\nÀ charge de revanche, bien sûr.\n\nMerci,\n[Votre nom]",
-    "thank_you": "Bonjour [Nom de la personne qui vous a reçu],\n\nMerci pour notre échange d'aujourd'hui. J'ai particulièrement aimé [moment précis : la discussion sur X / votre point de vue sur Y].\n\nJ'en suis sorti(e) avec encore plus d'intérêt pour [aspect précis du poste / enjeu de l'organisation]. Et d'après ce que vous m'avez décrit, mon expérience en [compétence précise] peut servir à [leur enjeu].\n\nAu plaisir de parler de la suite.\n\nBien cordialement,\n[Votre nom]"
+    "cold": [
+      "Bonjour [Prénom],",
+      "{who} et je regarde de près votre métier. Je vous écris à vous parce que [ce que vous avez vu sur son profil : un poste, un projet, un départ de la recherche].",
+      {
+        "any": [
+          "Une question, si vous voulez bien. Parmi les missions du poste, je lis : « {task} ». Dans une semaine normale, ça vous prend deux heures ou trois jours ?",
+          "Une question, si vous voulez bien. Qu'est-ce qui vous prend le plus de temps dans une semaine normale, et que les annonces ne disent pas ?"
+        ]
+      },
+      "Deux lignes ici me vont très bien. Et si vous préférez en parler, je vous appelle 15 minutes quand ça vous arrange.",
+      "Merci,\n[Votre nom]"
+    ],
+    "followup": [
+      "Bonjour [Prénom],",
+      {
+        "any": [
+          "Je reviens vers vous avec une question plus courte. Pour un poste comme le vôtre, il me manque ceci : {gap_msg}. À votre avis, il faut l'apprendre avant de postuler, ou ça s'apprend en poste ?",
+          "Je reviens vers vous avec une question plus courte. Si vous deviez recruter quelqu'un qui sort de la recherche, que regarderiez-vous en premier dans son CV ?"
+        ]
+      },
+      {
+        "any": [
+          "Un simple « avant » ou « en poste » me suffit{gap_end}",
+          "Une ligne me suffit."
+        ]
+      },
+      "Si le moment est mal choisi, aucun souci : je n'insisterai pas.",
+      "Merci,\n[Votre nom]"
+    ],
+    "referral": [
+      "Bonjour [Prénom],",
+      "Je prépare la suite, en dehors de la recherche académique, et je voudrais parler à quelqu'un qui fait ce métier : {role}. Est-ce que vous voyez quelqu'un, chez [Entreprise] ou ailleurs ?",
+      "Pour que ça ne vous coûte rien, voici un texte à transférer tel quel :",
+      "« {who} et je m'intéresse à ce métier : {role}. J'aimerais poser trois questions à quelqu'un qui l'exerce. Quinze minutes au téléphone, et je ne demande pas de poste. [Votre nom], [votre e-mail] »",
+      "Personne ne vous vient à l'esprit ? Dites-le-moi, je chercherai ailleurs sans me vexer.",
+      "Merci,\n[Votre nom]"
+    ],
+    "thank_you": [
+      "Bonjour [Prénom, ou Madame / Monsieur et le nom],",
+      "Merci pour l'échange de [jour]. Je repense à ce que vous avez dit sur [un problème de l'équipe, avec ses mots].",
+      "J'ai connu un cas voisin dans mes recherches : [la situation, en une ligne]. Ce qui a marché : [ce que vous avez fait].",
+      "Je n'y ai pensé qu'en sortant, comme souvent. S'il reste un point flou dans ma candidature, posez-moi la question, je vous réponds dans la journée.",
+      "Bien cordialement,\n[Votre nom]"
+    ]
   },
   "sections": [
     {
@@ -1761,6 +1802,35 @@
     "peers": {
       "rules": [],
       "fallback": "les docteurs de votre domaine"
+    },
+    "who": {
+      "rules": [
+        {
+          "when": {
+            "edu": [
+              "ps"
+            ]
+          },
+          "text": "Je prépare une thèse en {field_msg}"
+        },
+        {
+          "when": {
+            "edu": [
+              "pg"
+            ]
+          },
+          "text": "J'ai un doctorat en {field_msg}"
+        },
+        {
+          "when": {
+            "edu": [
+              "pd"
+            ]
+          },
+          "text": "Je suis postdoc en {field_msg}"
+        }
+      ],
+      "fallback": "Je viens de la recherche"
     }
   },
   "careers_default": "des postes de type {targetRoles}",
