@@ -60,11 +60,6 @@
       "industry": "Revue de projet, point d'étape annuel",
       "tip": "Utile en entretien pour montrer que vous savez rendre compte de l'avancement d'un projet à un comité et tenir compte de ses recommandations."
     },
-    "stage-m2": {
-      "academic": "Stage de master en laboratoire",
-      "industry": "Stage R&D",
-      "tip": "Présentez-le comme une expérience professionnelle courte : une mission, des méthodes, un résultat. Si le stage a eu lieu dans une entreprise, mettez son nom en avant."
-    },
     "sujet-these": {
       "academic": "Titre de la thèse",
       "industry": "Objet du projet, en une phrase compréhensible",
@@ -378,7 +373,7 @@
     "formation-en-premier": {
       "academic": "Formation en première rubrique",
       "industry": "Expérience en première rubrique",
-      "tip": "Pour un docteur, l'expérience (dont la thèse) passe avant les diplômes. Les étudiants en master peuvent garder la formation en tête."
+      "tip": "Pour un docteur, l'expérience (dont la thèse) passe avant les diplômes."
     },
     "titre-docteur": {
       "academic": "« Docteur en [discipline] » comme titre du CV",
@@ -414,7 +409,7 @@
     },
     "ex-encadrement": {
       "context": "Valoriser l'encadrement",
-      "before": "Encadrement de stagiaires de master.",
+      "before": "Encadrement de stagiaires.",
       "after": "Encadrement de [nombre] stagiaires : définition des objectifs, formation aux techniques, suivi hebdomadaire et évaluation finale."
     },
     "ex-congres": {

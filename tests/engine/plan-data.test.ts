@@ -38,9 +38,4 @@ describe('the plan built from the career pages', () => {
     }
   });
 
-  it('never speaks of a thesis to someone with a master\'s, whatever the careers', () => {
-    for (const { answers } of cases)
-      for (const [lang, phd] of [['fr', /(?<!\p{L})thèse|doctorat\b/iu], ['en', /\bthesis\b|your PhD/i]] as const)
-        for (const s of actions({ ...answers, edu: 'mg', timeline: 'done' }, lang)) for (const i of s.items) expect(i).not.toMatch(phd);
-  });
 });

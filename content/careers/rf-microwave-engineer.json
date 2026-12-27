@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur hyperfréquences ou RF conçoit des antennes, des filtres, des circuits imprimés haute fréquence et des chaînes radio pour le spatial, la défense ou l'instrumentation. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique ou en hyperfréquences, du jeune diplômé à cinq ans de conception, avec des outils de simulation électromagnétique et des instruments de mesure. Aucune ne cite le doctorat.",
+    "summary": "L'ingénieur hyperfréquences ou RF conçoit des antennes, des filtres, des circuits imprimés haute fréquence et des chaînes radio pour le spatial, la défense ou l'instrumentation. Les offres consultées demandent un diplôme d'ingénieur ou un niveau bac plus cinq en électronique ou en hyperfréquences, du jeune diplômé à cinq ans de conception, avec des outils de simulation électromagnétique et des instruments de mesure. Aucune ne cite le doctorat.",
     "week": [
       "Définir l'architecture d'une fonction RF à partir du besoin et du bilan de puissance.",
       "Simuler un filtre, un amplificateur faible bruit, une antenne ou un réseau d'antennes dans HFSS, CST ou ADS.",
@@ -87,7 +87,7 @@
     ],
     "routes": [
       "L'offre de Safran Data Systems à La Teste-de-Buch vise un jeune ingénieur RF avec une première expérience (stage long, alternance ou projet de fin d'études) en conception d'antennes ou de circuits imprimés haute fréquence, pour des antennes à balayage électronique.",
-      "L'offre d'Averna, à Voisins-le-Bretonneux, demande un diplôme d'école d'ingénieurs ou un niveau master en électronique ou hyperfréquences et de trois à cinq ans de conception de systèmes RF.",
+      "L'offre d'Averna, à Voisins-le-Bretonneux, demande un diplôme d'école d'ingénieurs ou un niveau bac plus cinq en électronique ou hyperfréquences et de trois à cinq ans de conception de systèmes RF.",
       "L'offre de Temporis, pour un client toulousain d'ingénierie et de systèmes électroniques, demande au moins deux ans, stages et alternance compris, avec une habilitation de défense.",
       "L'offre de Thales à Élancourt, aujourd'hui clôturée, portait sur des antennes actives de radar et demandait une solide expérience, sans nombre d'années, avec une procédure d'habilitation possible."
     ],
@@ -131,7 +131,7 @@
         "Mettre en place et mener les campagnes de mesure, puis appuyer l'industrialisation."
       ],
       "profile": [
-        "Diplôme d'école d'ingénieurs ou niveau master en électronique ou en hyperfréquences.",
+        "Diplôme d'école d'ingénieurs ou niveau bac plus cinq en électronique ou en hyperfréquences.",
         "De jeune diplômé à cinq ans de conception RF selon l'offre, stages et alternance compris dans l'une d'elles.",
         "Outils de simulation (ADS, Momentum, HFSS), analyseur de spectre et analyseur de réseau, Altium Designer.",
         "Anglais technique ; habilitation de défense et autorisations d'accès aux sites pour l'une des offres."
@@ -143,7 +143,7 @@
     }
   },
   "en": {
-    "summary": "The microwave or RF engineer designs antennas, filters, high-frequency printed circuits and radio chains for space, defence or instrumentation. The ads consulted ask for an engineering degree or a master's level in electronics or microwave engineering, from new graduate to five years of design, with electromagnetic simulation tools and measuring instruments. None mentions a PhD.",
+    "summary": "The microwave or RF engineer designs antennas, filters, high-frequency printed circuits and radio chains for space, defence or instrumentation. The ads consulted ask for an engineering degree or a five-year degree in electronics or microwave engineering, from new graduate to five years of design, with electromagnetic simulation tools and measuring instruments. None mentions a PhD.",
     "week": [
       "Define the architecture of an RF function from the need and the power budget.",
       "Simulate a filter, a low-noise amplifier, an antenna or an antenna array in HFSS, CST or ADS.",
@@ -183,7 +183,7 @@
     ],
     "routes": [
       "The Safran Data Systems ad in La Teste-de-Buch targets a young RF engineer with a first experience (long internship, work-study or final-year project) in antenna or high-frequency printed circuit design, for electronically scanned antennas.",
-      "The Averna ad, in Voisins-le-Bretonneux, asks for an engineering school degree or a master's level in electronics or microwave engineering and three to five years of RF system design.",
+      "The Averna ad, in Voisins-le-Bretonneux, asks for an engineering school degree or a five-year degree in electronics or microwave engineering and three to five years of RF system design.",
       "The Temporis ad, for a Toulouse client in engineering and electronic systems, asks for at least two years, internships and work-study included, with a defence clearance.",
       "The Thales ad in Élancourt, now closed, covered active radar antennas and asked for solid experience, with no number of years, with a clearance procedure possible."
     ],
@@ -227,7 +227,7 @@
         "Set up and run measurement campaigns, then support industrialisation."
       ],
       "profile": [
-        "Engineering school degree or master's level in electronics or microwave engineering.",
+        "Engineering school degree or five-year degree in electronics or microwave engineering.",
         "From new graduate to five years of RF design depending on the ad, internships and work-study included in one of them.",
         "Simulation tools (ADS, Momentum, HFSS), spectrum analyser and network analyser, Altium Designer.",
         "Technical English; defence clearance and site access authorisations for one of the ads."

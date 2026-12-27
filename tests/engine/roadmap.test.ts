@@ -131,7 +131,7 @@ describe('buildRoadmap', () => {
     for (const lang of LANGS) expect(readFileSync(`content/text/${lang}/roadmap.json`, 'utf8')).not.toMatch(/jeunes docteurs|\bCIR\b/);
     // every legal line names its source and the month it was checked
     for (const lang of LANGS) for (const r of (JSON.parse(readFileSync(`content/text/${lang}/roadmap.json`, 'utf8')) as { resources: { text: string }[] }).resources)
-      if (/ARE\b|après un master, la CIFRE|a CIFRE lets|création d'entreprise/.test(r.text)) expect(r.text).toMatch(/service-public\.gouv\.fr|anrt\.asso\.fr/);
+      if (/ARE\b|création d'entreprise/.test(r.text)) expect(r.text).toMatch(/service-public\.gouv\.fr|anrt\.asso\.fr/);
     // The residence permit is phrased conditionally: nationality is never asked.
     expect(roadmapToText(fr)).toContain('Si vous avez besoin d\'un titre de séjour');
   });
@@ -205,14 +205,6 @@ describe('roadmap copy', () => {
 
   it('speaks in the first person singular, never « nous »', () => {
     for (const s of allStrings(textFr)) expect(s, s).not.toMatch(/\b[Nn]ous (proposons|conseillons|recommandons)\b/);
-  });
-});
-
-describe('the plan of a master\'s student or graduate', () => {
-  it.each(['ms', 'mg'] as const)('%s: never speaks to a doctor, in any rhythm, in or out of France', (edu) => {
-    for (const set of sets) for (const timeline of TIMELINES) for (const location of ['FR', 'DE'])
-      for (const [lang, phd] of [['fr', /directeur de thèse|école doctorale|docteurs|votre thèse|après le doctorat|ABG/i], ['en', /your supervisor|doctoral school|\bPhDs\b|your thesis|after the PhD|\bABG\b/i]] as const)
-        for (const s of strings(build(set, { edu, timeline, location }, lang))) expect(s, s).not.toMatch(phd);
   });
 });
 

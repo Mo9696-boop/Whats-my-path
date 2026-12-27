@@ -86,10 +86,10 @@
       }
     ],
     "routes": [
-      "L'offre d'architecte capteurs MEMS de Thales à Valence demande un niveau master et/ou un doctorat en physique ou en électronique et plus de dix ans d'expérience en capteurs MEMS, avec Matlab et Simulink.",
+      "L'offre d'architecte capteurs MEMS de Thales à Valence demande un niveau bac plus cinq et/ou un doctorat en physique ou en électronique et plus de dix ans d'expérience en capteurs MEMS, avec Matlab et Simulink.",
       "L'offre de Safran à Magny-les-Hameaux pour des capteurs imprimés en aéronautique demande un doctorat en physique, chimie, électronique ou science des matériaux et plus de cinq ans d'expérience, avec les procédés d'impression directe.",
-      "L'offre d'iNGage, start-up de Grenoble, vise un ingénieur de développement de capteurs inertiels MEMS : master ou doctorat en génie électrique, mécanique ou instrumentation, au moins sept ans.",
-      "L'offre de Tronics Microsystems (groupe TDK) à Crolles vise un ingénieur de conception de capteurs MEMS de niveau master, avec une expérience confirmée en microsystèmes, sans nombre d'années affiché."
+      "L'offre d'iNGage, start-up de Grenoble, vise un ingénieur de développement de capteurs inertiels MEMS : bac plus cinq ou doctorat en génie électrique, mécanique ou instrumentation, au moins sept ans.",
+      "L'offre de Tronics Microsystems (groupe TDK) à Crolles vise un ingénieur de conception de capteurs MEMS de niveau bac plus cinq, avec une expérience confirmée en microsystèmes, sans nombre d'années affiché."
     ],
     "salary": {
       "items": [
@@ -133,7 +133,7 @@
         "Suivre le produit de la recherche et technologie à l'industrialisation et au support de production."
       ],
       "profile": [
-        "Niveau master (école d'ingénieur ou équivalent) et/ou doctorat ; le doctorat est parfois exigé.",
+        "Niveau bac plus cinq (école d'ingénieur ou équivalent) et/ou doctorat ; le doctorat est parfois exigé.",
         "Plus de dix ans pour un poste d'architecte, de cinq à sept ans ou plus pour un poste d'ingénieur de développement.",
         "Matlab et Simulink, modélisation des erreurs, caractérisation sur table vibrante, table rotative et enceinte climatique.",
         "Anglais à l'écrit et à l'oral ; courts déplacements en France et à l'étranger."
@@ -184,10 +184,10 @@
       }
     ],
     "routes": [
-      "The MEMS sensor architect ad from Thales in Valence asks for a master's level and/or a PhD in physics or electronics and more than ten years of experience in MEMS sensors, with Matlab and Simulink.",
+      "The MEMS sensor architect ad from Thales in Valence asks for a five-year degree and/or a PhD in physics or electronics and more than ten years of experience in MEMS sensors, with Matlab and Simulink.",
       "The Safran ad in Magny-les-Hameaux for printed sensors in aeronautics asks for a PhD in physics, chemistry, electronics or materials science and more than five years of experience, with direct printing processes.",
-      "The iNGage ad, a Grenoble start-up, targets an inertial MEMS sensor development engineer: master's or PhD in electrical engineering, mechanical engineering or instrumentation, at least seven years.",
-      "The Tronics Microsystems (TDK group) ad in Crolles targets a MEMS sensor design engineer at master's level, with confirmed experience in microsystems, no number of years shown."
+      "The iNGage ad, a Grenoble start-up, targets an inertial MEMS sensor development engineer: five-year degree or PhD in electrical engineering, mechanical engineering or instrumentation, at least seven years.",
+      "The Tronics Microsystems (TDK group) ad in Crolles targets a MEMS sensor design engineer at five-year degree level, with confirmed experience in microsystems, no number of years shown."
     ],
     "salary": {
       "items": [
@@ -231,7 +231,7 @@
         "Follow the product from research and technology through industrialisation and production support."
       ],
       "profile": [
-        "Master's level (engineering school or equivalent) and/or PhD; the PhD is sometimes required.",
+        "Five-year degree level (engineering school or equivalent) and/or PhD; the PhD is sometimes required.",
         "More than ten years for an architect post, five to seven years or more for a development engineer post.",
         "Matlab and Simulink, error modelling, characterisation on a vibration table, a rate table and in a climatic chamber.",
         "Written and spoken English; short business trips in France and abroad."

@@ -8,7 +8,8 @@ the recommendations. Passing these checks shows that the engine does what was de
 `npx tsx scripts/evaluate.mts` (add `--show-heldout` for the details of the held-out cases, `--json file` to save).
 Regression floors: `tests/eval/evaluate.test.ts`.
 
-- 16 working cases, 14 held-out cases (`tests/eval/cases-*.json`). Each has a story, the answers, the careers judged
+- 14 working cases, 11 held-out cases (16 and 14 until 27 December 2026, when the five cases of people with a
+  master's were taken out: the site serves PhD students, PhD graduates and postdocs; the figures below still count them) (`tests/eval/cases-*.json`). Each has a story, the answers, the careers judged
   suitable, those never to show, those not reachable yet and why. Expectations were written from the career pages and the job
   ads they quote, without looking at the engine's ratings.
 - The cases include conflicts: a beginner who wants to lead, no time to retrain, basic French, a region only, a skipped question.

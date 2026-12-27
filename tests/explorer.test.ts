@@ -79,7 +79,7 @@ describe('pages', () => {
     }
     const js = read('public/app/explorer.js');
     expect(js).toContain('This service uses the ESCO classification of the European Commission');
-    for (const s of ['ROME 4.0', "Besoins en Main-d'Œuvre", 'Insee', 'Caisse des Dépôts', 'Carif-Oref']) expect(js).toContain(s);
+    for (const s of ['ROME 4.0', "Besoins en Main-d'Œuvre", 'Insee', 'Caisse des Dépôts']) expect(js).toContain(s);
   });
   it('are reachable from the result, the career pages, the tools and the sitemap', () => {
     expect(read('public/app/fit.js')).toContain('/explorer?metier=');
@@ -97,16 +97,12 @@ describe('open services (fixtures)', () => {
   });
   it('shows what a course does not say as missing', () => {
     expect(Sources.course(fixture.course)).toMatchObject({ title: 'Formation fictive', hours: null, min: null, max: null, url: null, remote: true });
-    expect(Sources.degree(fixture.degree)).toMatchObject({ title: 'Master fictif', starts: ['2027-09-01'], url: 'https://www.francecompetences.fr/recherche/rncp/99999/' });
   });
-  it('cannot be tricked by quotes in a search, and looks for whole words', () => {
+  it("cannot be tricked by quotes in a search, and leaves out master's degrees", () => {
     const where = new URL(Sources.continuingUrl({ q: 'data" or 1=1 "', dep: '69" or "' })).searchParams.get('where')!;
     expect(where.match(/"/g)!.length % 2).toBe(0);
     expect(where).not.toContain('code_departement');
-    const q = JSON.parse(new URL(Sources.apprenticeshipUrl({ q: 'data.*', dep: '' })).searchParams.get('query')!);
-    const re = new RegExp(q.$or[0].$and[0].intitule_long.$regex);
-    expect(re.test('BIG DATA (MASTER)')).toBe(true);
-    expect(re.test('MANDATAIRE')).toBe(false);
+    expect(where).toContain('not search(intitule_certification,"master")');
   });
   it('recognises identifiers and refuses names', () => {
     expect(Sources.identify('https://doi.org/10.1038/nature12373')).toEqual({ kind: 'doi', id: '10.1038/nature12373' });

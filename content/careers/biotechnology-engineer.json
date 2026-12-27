@@ -72,8 +72,8 @@
       }
     ],
     "routes": [
-      "Avec un master et un doctorat, ou trois à cinq ans de recherche équivalente, plus au moins deux ans de laboratoire en entreprise : c'est le profil décrit dans une offre de développement de milieux de culture.",
-      "Avec un master ou un diplôme d'ingénieur en biologie moléculaire, biotechnologie ou biochimie et deux à cinq ans de développement de tests ou de vérification de produits, de préférence en dispositifs médicaux ou en diagnostic : c'est le profil d'une offre de diagnostic consultée.",
+      "Avec un bac plus cinq et un doctorat, ou trois à cinq ans de recherche équivalente, plus au moins deux ans de laboratoire en entreprise : c'est le profil décrit dans une offre de développement de milieux de culture.",
+      "Avec un bac plus cinq ou un diplôme d'ingénieur en biologie moléculaire, biotechnologie ou biochimie et deux à cinq ans de développement de tests ou de vérification de produits, de préférence en dispositifs médicaux ou en diagnostic : c'est le profil d'une offre de diagnostic consultée.",
       "Par un poste de laboratoire en entreprise de biotechnologies, où les offres demandent au moins deux ans, puis une évolution vers le développement de produits."
     ],
     "salary": {
@@ -117,7 +117,7 @@
         "Participer au transfert de technologie et aux livrables de réglementation et de propriété intellectuelle."
       ],
       "profile": [
-        "Un master en biologie cellulaire, moléculaire, biochimie ou biotechnologie, et un doctorat ou trois à cinq ans de recherche équivalente.",
+        "Un bac plus cinq en biologie cellulaire, moléculaire, biochimie ou biotechnologie, et un doctorat ou trois à cinq ans de recherche équivalente.",
         "Au moins deux ans de laboratoire en entreprise, en recherche ou en développement de procédés.",
         "Une pratique de la culture cellulaire de mammifères, de la cytométrie en flux, des immunodosages et de la biologie moléculaire ; le séquençage est un plus.",
         "Des outils d'analyse de données, comme FlowJo, RStudio, ImageJ ou Python.",
@@ -165,8 +165,8 @@
       }
     ],
     "routes": [
-      "With a master's and a PhD, or three to five years of equivalent research, plus at least two years of lab work in a company: this is the profile described in a culture media development ad.",
-      "With a master's or an engineering degree in molecular biology, biotechnology or biochemistry and two to five years of assay development or product verification, preferably in medical devices or diagnostics: this is the profile of a diagnostics ad consulted.",
+      "With a five-year degree and a PhD, or three to five years of equivalent research, plus at least two years of lab work in a company: this is the profile described in a culture media development ad.",
+      "With a five-year degree or an engineering degree in molecular biology, biotechnology or biochemistry and two to five years of assay development or product verification, preferably in medical devices or diagnostics: this is the profile of a diagnostics ad consulted.",
       "Through a lab post in a biotech company, where the ads ask for at least two years, then a move into product development."
     ],
     "salary": {
@@ -210,7 +210,7 @@
         "Take part in technology transfer and in regulatory and intellectual property deliverables."
       ],
       "profile": [
-        "A master's in cell biology, molecular biology, biochemistry or biotechnology, and a PhD or three to five years of equivalent research.",
+        "A five-year degree in cell biology, molecular biology, biochemistry or biotechnology, and a PhD or three to five years of equivalent research.",
         "At least two years of lab work in a company, in research or process development.",
         "Practice in mammalian cell culture, flow cytometry, immunoassays and molecular biology; sequencing is a plus.",
         "Data analysis tools, such as FlowJo, RStudio, ImageJ or Python.",

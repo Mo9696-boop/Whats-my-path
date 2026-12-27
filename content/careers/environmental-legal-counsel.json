@@ -101,9 +101,9 @@
       }
     ],
     "routes": [
-      "Il faut un diplôme de droit : l'Onisep indique un master en droit, et toutes les offres consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. SUEZ cite idéalement un master deux en droit de l'environnement, droit public ou droit de l'urbanisme ; Orano, un master deux en droit de l'environnement, droit minier ou droit de l'énergie ; Apave demande un bac plus cinq en droit avec une spécialisation environnement, santé et sécurité.",
+      "Il faut un diplôme de droit : l'Onisep indique un bac plus cinq en droit, et toutes les offres consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. SUEZ cite idéalement un bac plus cinq en droit de l'environnement, droit public ou droit de l'urbanisme ; Orano, un bac plus cinq en droit de l'environnement, droit minier ou droit de l'énergie ; Apave demande un bac plus cinq en droit avec une spécialisation environnement, santé et sécurité.",
       "Aucune des offres consultées n'est ouverte aux débutants : SUEZ demande au moins cinq ans d'expérience en droit de l'environnement, Orano une expérience sur un poste comparable ou en cabinet d'avocats, et Apave de trois à cinq ans, avec une réussite comme consultant ou juriste HSE. Les stages et l'alternance en entreprise sont le point de départ à construire.",
-      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un master en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni.",
+      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un bac plus cinq en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni.",
       "Docteur en droit et tenté par le barreau : si la thèse a été soutenue dans une université française au plus tard le trente et un décembre deux mille vingt-quatre, vous entrez à l'école d'avocats sans passer l'examen d'entrée. Pour une thèse soutenue ensuite, la dispense suppose en plus une compétence en droit français, prouvée par deux années d'enseignement du droit dans le supérieur public (au moins soixante heures par an), deux années comme juriste assistant ou assistant de justice, ou deux années d'activité de juriste (au moins sept cents heures par an). Dans les deux cas, il reste à suivre la formation et à obtenir le CAPA."
     ],
     "salary": {
@@ -150,7 +150,7 @@
         "Accompagner les contentieux, avec des avocats externes."
       ],
       "profile": [
-        "Master deux en droit de l'environnement, droit public, droit de l'urbanisme, droit minier ou de l'énergie, ou spécialisation environnement, santé et sécurité.",
+        "Bac plus cinq en droit de l'environnement, droit public, droit de l'urbanisme, droit minier ou de l'énergie, ou spécialisation environnement, santé et sécurité.",
         "Expérience confirmée en droit de l'environnement ou en HSE, en entreprise, en cabinet ou en conseil.",
         "Connaissance du droit des ICPE.",
         "Rigueur, autonomie et esprit de synthèse.",
@@ -206,9 +206,9 @@
       }
     ],
     "routes": [
-      "A law degree is required: Onisep states a master's in law, and every ad consulted asks for legal training. A doctorate in another discipline is not enough. SUEZ cites ideally a second-year master's in environmental, public or planning law; Orano, a second-year master's in environmental, mining or energy law; Apave asks for a five-year law degree specialised in environment, health and safety.",
+      "A law degree is required: Onisep states a five-year degree in law, and every ad consulted asks for legal training. A doctorate in another discipline is not enough. SUEZ cites ideally a five-year degree in environmental, public or planning law; Orano, a five-year degree in environmental, mining or energy law; Apave asks for a five-year law degree specialised in environment, health and safety.",
       "None of the ads consulted is open to beginners: SUEZ asks for at least five years' experience in environmental law, Orano for experience in a comparable post or a law firm, and Apave for three to five years, with success as an HSE consultant or legal officer. Internships and apprenticeships in a company are the starting point to build.",
-      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a master's in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished.",
+      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a five-year degree in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished.",
       "If you hold a law doctorate and are drawn to the bar: with a thesis defended at a French university no later than the thirty-first of December two thousand and twenty-four, you enter bar school without sitting the entrance exam. For a later thesis, the exemption also requires proof of competence in French law: two years of law teaching in public higher education (at least sixty hours a year), two years as a judicial assistant (juriste assistant or assistant de justice), or two years of legal work (at least seven hundred hours a year). In both cases you still have to complete the training and pass the CAPA."
     ],
     "salary": {
@@ -255,7 +255,7 @@
         "Support litigation with outside lawyers."
       ],
       "profile": [
-        "Second-year master's in environmental, public, planning, mining or energy law, or an environment, health and safety specialisation.",
+        "Five-year degree in environmental, public, planning, mining or energy law, or an environment, health and safety specialisation.",
         "Solid experience in environmental law or HSE, in a company, a law firm or consulting.",
         "Knowledge of ICPE law.",
         "Rigour, autonomy and ability to summarise.",

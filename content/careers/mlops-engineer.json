@@ -71,7 +71,7 @@
       }
     ],
     "routes": [
-      "Un diplôme d'école d'ingénieur ou un master en IA, science des données ou génie logiciel est demandé dans les annonces consultées ; un doctorat est accepté dans l'une d'elles.",
+      "Un diplôme d'école d'ingénieur ou un bac plus cinq en IA, science des données ou génie logiciel est demandé dans les annonces consultées ; un doctorat est accepté dans l'une d'elles.",
       "Les annonces consultées demandent de trois à cinq ans d'expérience, cinq ans ou plus pour un poste senior et plus de sept ans pour la plus ancienne : il n'y a pas de porte d'entrée directe depuis la thèse.",
       "Un poste de data engineer ou d'ingénieur ML sert de marchepied : on y apprend le déploiement et l'exploitation."
     ],
@@ -112,7 +112,7 @@
         "Soutenir l'équipe d'apprentissage automatique, accompagner des profils juniors et réduire la dette technique."
       ],
       "profile": [
-        "Un diplôme d'ingénieur ou un master en IA, science des données ou génie logiciel.",
+        "Un diplôme d'ingénieur ou un bac plus cinq en IA, science des données ou génie logiciel.",
         "Entre trois et cinq ans d'expérience, cinq ans ou plus pour un poste senior, en MLOps, en génie logiciel ou en ingénierie des données.",
         "Python solide, conteneurs, orchestration, déploiement automatisé et cloud.",
         "Outils de suivi de modèles et de supervision.",
@@ -161,7 +161,7 @@
       }
     ],
     "routes": [
-      "An engineering school degree or a master's in AI, data science or software engineering is asked for in the ads consulted; a doctorate is accepted in one of them.",
+      "An engineering school degree or a five-year degree in AI, data science or software engineering is asked for in the ads consulted; a doctorate is accepted in one of them.",
       "The ads consulted ask for three to five years of experience, five years or more for a senior post and over seven years for the oldest: there is no direct entry from the PhD.",
       "A data engineer or ML engineer post is a stepping stone: you learn deployment and operations there."
     ],
@@ -202,7 +202,7 @@
         "Support the machine learning team, mentor junior profiles and reduce technical debt."
       ],
       "profile": [
-        "An engineering degree or a master's in AI, data science or software engineering.",
+        "An engineering degree or a five-year degree in AI, data science or software engineering.",
         "Between three and five years of experience, five years or more for a senior post, in MLOps, software engineering or data engineering.",
         "Solid Python, containers, orchestration, automated deployment and cloud.",
         "Model tracking and monitoring tools.",

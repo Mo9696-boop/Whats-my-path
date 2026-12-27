@@ -89,7 +89,7 @@
     "routes": [
       "AIT satellites : l'offre d'ALTEN, diffusée par Engagement Jeunes, cherche plusieurs ingénieurs pour différents clients, avec un bac plus cinq ou une école d'ingénieurs et une première expérience en systèmes spatiaux, en mécanique, en méthodes industrielles ou en gestion de projet industriel ; l'en-tête affiche « tous niveaux ».",
       "Lanceur et moteur : l'offre d'ArianeGroup à Vernon (modélisation du système moteur Prometheus) accepte un bac plus cinq ou un doctorat en ingénierie, spécialité mécanique des fluides ou thermique, avec une première expérience réussie sur un poste similaire.",
-      "Scale-up : l'offre d'Exotrail à Massy, aujourd'hui clôturée, demandait au moins sept ans d'ingénierie système sur des systèmes spatiaux, un master en génie électrique ou aérospatial et la connaissance des normes ECSS et NASA ; elle montre ce qu'une start-up attend d'un ingénieur système.",
+      "Scale-up : l'offre d'Exotrail à Massy, aujourd'hui clôturée, demandait au moins sept ans d'ingénierie système sur des systèmes spatiaux, un bac plus cinq en génie électrique ou aérospatial et la connaissance des normes ECSS et NASA ; elle montre ce qu'une start-up attend d'un ingénieur système.",
       "Architecte système : l'offre de CTS en Île-de-France demande au moins sept ans d'expérience sur des systèmes de satellites complexes : c'est le palier suivant, pas l'entrée."
     ],
     "salary": {
@@ -132,7 +132,7 @@
         "Représenter la cohérence technique lors des revues majeures du projet."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master en aéronautique, spatial, ingénierie système ou génie électrique (bac plus cinq) ; l'offre d'ArianeGroup cite aussi le doctorat, en mécanique des fluides ou thermique.",
+        "Diplôme d'ingénieur ou bac plus cinq en aéronautique, spatial, ingénierie système ou génie électrique (bac plus cinq) ; l'offre d'ArianeGroup cite aussi le doctorat, en mécanique des fluides ou thermique.",
         "Expérience : une première expérience pour l'AIT et pour ArianeGroup ; au moins sept ans pour l'architecte système et pour l'ingénieur système de la scale-up.",
         "Maîtrise des exigences, du cycle en V, de la vérification et de la validation ; MBSE pour l'architecte ; normes ECSS et NASA.",
         "Outils de simulation système (PROOSIS ou AMESim), Python ou Fortran et gestion de configuration (GitLab) pour l'offre d'ArianeGroup.",
@@ -185,9 +185,9 @@
       }
     ],
     "routes": [
-      "Satellite AIT: the ALTEN ad, carried by Engagement Jeunes, looks for several engineers for different clients, with a master's or engineering school and a first experience in space systems, mechanics, industrial methods or industrial project management; the header shows \"all levels\".",
-      "Launcher and engine: the ArianeGroup ad in Vernon (system modelling of the Prometheus engine) accepts a master's or a doctorate in engineering, specialising in fluid mechanics or thermal science, with a first successful experience in a similar post.",
-      "Scale-up: the Exotrail ad in Massy, now closed, asked for at least seven years of systems engineering on space systems, a master's in electrical or aerospace engineering and knowledge of ECSS and NASA standards; it shows what a start-up expects of a systems engineer.",
+      "Satellite AIT: the ALTEN ad, carried by Engagement Jeunes, looks for several engineers for different clients, with a five-year degree or engineering school and a first experience in space systems, mechanics, industrial methods or industrial project management; the header shows \"all levels\".",
+      "Launcher and engine: the ArianeGroup ad in Vernon (system modelling of the Prometheus engine) accepts a five-year degree or a doctorate in engineering, specialising in fluid mechanics or thermal science, with a first successful experience in a similar post.",
+      "Scale-up: the Exotrail ad in Massy, now closed, asked for at least seven years of systems engineering on space systems, a five-year degree in electrical or aerospace engineering and knowledge of ECSS and NASA standards; it shows what a start-up expects of a systems engineer.",
       "System architect: the CTS ad in the Paris region asks for at least seven years of experience on complex satellite systems: it is the next step, not the entry."
     ],
     "salary": {
@@ -230,7 +230,7 @@
         "Represent technical consistency at the project's major reviews."
       ],
       "profile": [
-        "Engineering degree or master's in aeronautics, space, systems engineering or electrical engineering (master's level); the ArianeGroup ad also cites the doctorate, in fluid mechanics or thermal science.",
+        "Engineering degree or five-year degree in aeronautics, space, systems engineering or electrical engineering (five-year degree level); the ArianeGroup ad also cites the doctorate, in fluid mechanics or thermal science.",
         "Experience: a first experience for AIT and for ArianeGroup; at least seven years for the system architect and for the scale-up's systems engineer.",
         "Mastery of requirements, the V-model, verification and validation; MBSE for the architect; ECSS and NASA standards.",
         "System simulation tools (PROOSIS or AMESim), Python or Fortran and configuration management (GitLab) for the ArianeGroup ad.",

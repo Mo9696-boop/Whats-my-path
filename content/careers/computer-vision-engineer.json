@@ -76,7 +76,7 @@
       }
     ],
     "routes": [
-      "Un master ou un doctorat en ingénierie, informatique ou mathématiques est demandé dans les annonces de SkillCorner ; l'annonce de Vizzia demande bac plus cinq ou doctorat.",
+      "Un bac plus cinq ou un doctorat en ingénierie, informatique ou mathématiques est demandé dans les annonces de SkillCorner ; l'annonce de Vizzia demande bac plus cinq ou doctorat.",
       "Les annonces consultées demandent d'un an à trois ans d'expérience (Inbolt), environ trois ans (SkillCorner), quatre ans ou plus pour les postes seniors, cinq ans ou plus chez Vizzia. Un jeune diplômé remarquable est parfois accepté, et une ancienne annonce junior acceptait un projet personnel comme première expérience.",
       "Une thèse en imagerie (médicale, microscopie, télédétection) ou en traitement du signal donne la base ; complétez-la avec un projet de suivi ou de détection déployé."
     ],
@@ -117,7 +117,7 @@
         "Travailler avec les équipes robotique et opérations pour déployer chez les clients."
       ],
       "profile": [
-        "Un master ou un doctorat en ingénierie, informatique, mathématiques ou domaine proche.",
+        "Un bac plus cinq ou un doctorat en ingénierie, informatique, mathématiques ou domaine proche.",
         "Environ trois ans d'expérience en vision par ordinateur et en apprentissage profond en production ; les jeunes diplômés remarquables sont bienvenus.",
         "Expérience de chaînes de détection, de suivi ou de reconnaissance.",
         "Python solide, avec PyTorch ou TensorFlow et OpenCV.",
@@ -166,7 +166,7 @@
       }
     ],
     "routes": [
-      "A master's or a doctorate in engineering, computer science or mathematics is asked for in the SkillCorner ads; the Vizzia ad asks for a five-year degree or a doctorate.",
+      "A five-year degree or a doctorate in engineering, computer science or mathematics is asked for in the SkillCorner ads; the Vizzia ad asks for a five-year degree or a doctorate.",
       "The ads consulted ask for one to three years of experience (Inbolt), about three years (SkillCorner), four years or more for senior posts, five years or more at Vizzia. An outstanding recent graduate is sometimes accepted, and an older junior ad accepted a personal project as first experience.",
       "A thesis in imaging (medical, microscopy, remote sensing) or signal processing gives the base; complete it with a deployed tracking or detection project."
     ],
@@ -207,7 +207,7 @@
         "Work with robotics and operations teams to deploy at customers."
       ],
       "profile": [
-        "A master's or a doctorate in engineering, computer science, mathematics or a related field.",
+        "A five-year degree or a doctorate in engineering, computer science, mathematics or a related field.",
         "About three years of experience in computer vision and deep learning in production; outstanding recent graduates are welcome.",
         "Experience of detection, tracking or recognition pipelines.",
         "Solid Python, with PyTorch or TensorFlow and OpenCV.",

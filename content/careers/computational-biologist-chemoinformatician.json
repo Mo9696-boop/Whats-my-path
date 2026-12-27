@@ -70,7 +70,7 @@
       }
     ],
     "routes": [
-      "Un doctorat récent ou un master en bioinformatique, biologie computationnelle ou biostatistique est accepté dans l'annonce d'une start-up de thérapie génique, avec une à quatre années d'expérience en analyse de données biologiques.",
+      "Un doctorat récent ou un bac plus cinq en bioinformatique, biologie computationnelle ou biostatistique est accepté dans l'annonce d'une start-up de thérapie génique, avec une à quatre années d'expérience en analyse de données biologiques.",
       "Pour la chémo-informatique, l'annonce d'une deeptech de découverte de médicaments demande un doctorat en chimie, en chimie computationnelle ou en chémo-informatique et au moins quatre ans de pratique d'outils comme RDKit.",
       "Une thèse CIFRE ou un premier poste de scientifique junior dans une équipe de modélisation sert de passerelle quand votre thèse est surtout expérimentale."
     ],
@@ -110,7 +110,7 @@
         "Contribuer à la formulation d'hypothèses, au plan d'expériences et à la présentation des résultats à l'équipe."
       ],
       "profile": [
-        "Un doctorat récent ou un master en bioinformatique, biologie computationnelle, biostatistique ou domaine proche.",
+        "Un doctorat récent ou un bac plus cinq en bioinformatique, biologie computationnelle, biostatistique ou domaine proche.",
         "Une à quatre années d'expérience en analyse de données biologiques ; plusieurs années de chémo-informatique pour les postes de chimie.",
         "Python ou R, avec des bibliothèques comme Bioconductor, Scanpy, Seurat ou scikit-learn.",
         "Séquençage ARN monocellulaire, ATAC-seq et autres données de séquençage ; bases Ensembl, UniProt, NCBI.",
@@ -163,7 +163,7 @@
       }
     ],
     "routes": [
-      "A recent doctorate or a master's in bioinformatics, computational biology or biostatistics is accepted in a gene therapy start-up ad, with one to four years of experience in biological data analysis.",
+      "A recent doctorate or a five-year degree in bioinformatics, computational biology or biostatistics is accepted in a gene therapy start-up ad, with one to four years of experience in biological data analysis.",
       "For cheminformatics, a drug discovery deeptech ad asks for a doctorate in chemistry, computational chemistry or cheminformatics and at least four years of practice with tools like RDKit.",
       "A CIFRE PhD or a first junior scientist post in a modelling team is a bridge when your PhD was mostly experimental."
     ],
@@ -203,7 +203,7 @@
         "Contribute to hypothesis generation, experimental design and presenting results to the team."
       ],
       "profile": [
-        "A recent doctorate or a master's in bioinformatics, computational biology, biostatistics or a related field.",
+        "A recent doctorate or a five-year degree in bioinformatics, computational biology, biostatistics or a related field.",
         "One to four years of experience in biological data analysis; several years of cheminformatics for chemistry posts.",
         "Python or R, with libraries such as Bioconductor, Scanpy, Seurat or scikit-learn.",
         "Single-cell RNA sequencing, ATAC-seq and other sequencing data; Ensembl, UniProt, NCBI databases.",

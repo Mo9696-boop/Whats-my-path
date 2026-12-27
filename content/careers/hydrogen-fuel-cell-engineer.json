@@ -88,7 +88,7 @@
     ],
     "routes": [
       "L'offre d'ingénieur R&D en électrochimie lue demande un ingénieur ou un docteur en électrochimie, avec une expérience des piles à combustible, des assemblages membrane-électrodes et de l'électrolyse de l'eau ; l'annonce affiche un niveau d'expérience de cinq à dix ans.",
-      "L'offre de chef de projets R&D hydrogène lue vise un ingénieur de niveau master en mécanique, génie des procédés, énergie ou cryogénie, avec une expérience significative de l'hydrogène (nombre d'années non précisé) et une forte expertise sur l'hydrogène liquide.",
+      "L'offre de chef de projets R&D hydrogène lue vise un ingénieur de niveau bac plus cinq en mécanique, génie des procédés, énergie ou cryogénie, avec une expérience significative de l'hydrogène (nombre d'années non précisé) et une forte expertise sur l'hydrogène liquide.",
       "L'offre d'ingénieur système pile à combustible (BOP) d'un fabricant de systèmes, à Blanquefort, demande cinq à dix ans d'expérience en systèmes pile à combustible ou en systèmes fluidiques complexes et une connaissance approfondie des piles PEM ; sa liste d'offres contient aussi des postes de vérification et validation, de sûreté de fonctionnement et de test."
     ],
     "salary": {
@@ -119,7 +119,7 @@
       "Vous voulez rester en recherche fondamentale sur les matériaux sans passer au développement.",
       "Vous n'êtes pas à l'aise avec les contraintes de sécurité liées à l'hydrogène sous pression ou liquide."
     ],
-    "thisWeek": "Ouvrez l'offre « Ingénieur R&D en Électrochimie » sur Hellowork et reliez chaque technique citée (voltampérométrie cyclique, spectroscopie d'impédance, courbes de polarisation) à un résultat concret de votre thèse ou de votre master, puis formulez-le en une phrase.",
+    "thisWeek": "Ouvrez l'offre « Ingénieur R&D en Électrochimie » sur Hellowork et reliez chaque technique citée (voltampérométrie cyclique, spectroscopie d'impédance, courbes de polarisation) à un résultat concret de votre thèse, puis formulez-le en une phrase.",
     "jobAd": {
       "title": "Ingénieur(e) R&D hydrogène et piles à combustible",
       "employer": "Laboratoire d'innovation industriel, PME ou fabricant de systèmes à hydrogène",
@@ -134,7 +134,7 @@
         "Rendre compte régulièrement et encadrer en partie un technicien de R&D."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou doctorat en électrochimie pour le poste de caractérisation ; ingénieur de niveau master en mécanique, génie des procédés, énergie ou cryogénie pour le poste de conception.",
+        "Diplôme d'ingénieur ou doctorat en électrochimie pour le poste de caractérisation ; ingénieur de niveau bac plus cinq en mécanique, génie des procédés, énergie ou cryogénie pour le poste de conception.",
         "Expérience des piles à combustible, des électrolyseurs ou de l'hydrogène : de cinq à dix ans selon deux des annonces, « significative » dans la troisième.",
         "Maîtrise des techniques de caractérisation électrochimique pour le poste de laboratoire.",
         "Anglais écrit exigé ; aisance pour échanger avec des experts sur des sujets complexes.",
@@ -192,7 +192,7 @@
     ],
     "routes": [
       "The electrochemistry R&D engineer ad read asks for an engineer or a doctor in electrochemistry, with experience of fuel cells, membrane-electrode assemblies and water electrolysis; the ad shows an experience level of five to ten years.",
-      "The hydrogen R&D project lead ad read targets a master's-level engineer in mechanics, process engineering, energy or cryogenics, with significant hydrogen experience (number of years not stated) and strong expertise in liquid hydrogen.",
+      "The hydrogen R&D project lead ad read targets a five-year degree level engineer in mechanics, process engineering, energy or cryogenics, with significant hydrogen experience (number of years not stated) and strong expertise in liquid hydrogen.",
       "The fuel cell system (BOP) engineer ad from a systems manufacturer, in Blanquefort, asks for five to ten years of experience in fuel cell systems or complex fluid systems and in-depth knowledge of PEM fuel cells; its list of ads also holds verification and validation, dependability and test posts."
     ],
     "salary": {
@@ -223,7 +223,7 @@
       "You want to stay in fundamental materials research without moving on to development.",
       "You are not comfortable with the safety constraints of pressurised or liquid hydrogen."
     ],
-    "thisWeek": "Open the \"Ingénieur R&D en Électrochimie\" ad on Hellowork and link each technique it cites (cyclic voltammetry, impedance spectroscopy, polarisation curves) to a concrete result from your thesis or master's, then put it in one sentence.",
+    "thisWeek": "Open the \"Ingénieur R&D en Électrochimie\" ad on Hellowork and link each technique it cites (cyclic voltammetry, impedance spectroscopy, polarisation curves) to a concrete result from your thesis, then put it in one sentence.",
     "jobAd": {
       "title": "Hydrogen and fuel cell R&D engineer",
       "employer": "Industrial innovation lab, SME or manufacturer of hydrogen systems",
@@ -238,7 +238,7 @@
         "Report regularly and partly supervise an R&D technician."
       ],
       "profile": [
-        "Engineering degree or doctorate in electrochemistry for the characterisation post; master's-level engineer in mechanics, process engineering, energy or cryogenics for the design post.",
+        "Engineering degree or doctorate in electrochemistry for the characterisation post; five-year degree level engineer in mechanics, process engineering, energy or cryogenics for the design post.",
         "Experience of fuel cells, electrolysers or hydrogen: five to ten years according to two of the ads, \"significant\" in the third.",
         "Command of electrochemical characterisation techniques for the laboratory post.",
         "Written English required; ease in discussing complex topics with experts.",

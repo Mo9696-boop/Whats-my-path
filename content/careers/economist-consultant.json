@@ -78,7 +78,7 @@
     "routes": [
       "L'offre destinée aux docteurs demande un doctorat en économie en cours d'achèvement, avec une spécialisation appliquée : microéconométrie, économie industrielle, du travail, de la santé, comportementale ou publique. Le dossier comprend un article de recherche ou la thèse et des lettres de recommandation.",
       "L'offre junior de Deloitte cite les grandes écoles d'ingénieurs, d'économie ou de commerce, avec une formation solide en microéconomie, en économétrie et en analyse de données, la maîtrise de R et de Stata, et le français et l'anglais courants.",
-      "L'offre d'analyste de Compass Lexecon demande un master d'économie, idéalement avec de la microéconomie, de l'économie industrielle et de l'économétrie, le français et l'anglais courants, et passe par une étude de cas écrite."
+      "L'offre d'analyste de Compass Lexecon demande un bac plus cinq d'économie, idéalement avec de la microéconomie, de l'économie industrielle et de l'économétrie, le français et l'anglais courants, et passe par une étude de cas écrite."
     ],
     "salary": {
       "items": [],
@@ -118,7 +118,7 @@
         "Accompagner les membres plus juniors de l'équipe."
       ],
       "profile": [
-        "Master ou doctorat en économie, ou formation quantitative équivalente, avec de l'économétrie.",
+        "Bac plus cinq ou doctorat en économie, ou formation quantitative équivalente, avec de l'économétrie.",
         "Maîtrise de Stata ou de R ; Excel et Python sont des atouts.",
         "Français et anglais courants.",
         "Rigueur, rédaction claire et goût du travail en équipe."
@@ -172,7 +172,7 @@
     "routes": [
       "The ad aimed at PhDs asks for a doctorate in economics nearing completion, with an applied specialisation: microeconometrics, industrial organisation, labour, health, behavioural or public economics. The application includes a research paper or the dissertation, and recommendation letters.",
       "The Deloitte junior ad names engineering, economics or business schools, with solid training in microeconomics, econometrics and data analysis, command of R and Stata, and fluent French and English.",
-      "The Compass Lexecon analyst ad asks for a master's in economics, ideally with microeconomics, industrial organisation and econometrics, fluent French and English, and includes a written case study."
+      "The Compass Lexecon analyst ad asks for a five-year degree in economics, ideally with microeconomics, industrial organisation and econometrics, fluent French and English, and includes a written case study."
     ],
     "salary": {
       "items": [],
@@ -212,7 +212,7 @@
         "Support more junior team members."
       ],
       "profile": [
-        "Master's or doctorate in economics, or equivalent quantitative training, with econometrics.",
+        "Five-year degree or doctorate in economics, or equivalent quantitative training, with econometrics.",
         "Command of Stata or R; Excel and Python are assets.",
         "Fluent French and English.",
         "Rigour, clear writing and a taste for teamwork."

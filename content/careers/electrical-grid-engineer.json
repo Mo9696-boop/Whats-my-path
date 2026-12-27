@@ -92,7 +92,7 @@
       }
     ],
     "routes": [
-      "Les deux offres d'ingénieur réseaux électriques d'Enedis lues demandent un diplôme de niveau master d'ingénieur généraliste ou spécialisé en génie électrique ou électrotechnique, et acceptent des débutants.",
+      "Les deux offres d'ingénieur réseaux électriques d'Enedis lues demandent un diplôme de niveau bac plus cinq d'ingénieur généraliste ou spécialisé en génie électrique ou électrotechnique, et acceptent des débutants.",
       "Un parcours en bureau d'études, en R&D, en gestion de projets ou en dimensionnement de réseaux électriques est cité comme première expérience valorisée.",
       "L'offre d'ingénieur spécialiste HTA lue pour un site industriel demande une expertise confirmée en moyenne et basse tension et de solides connaissances en haute tension : c'est un palier au-dessus.",
       "Chez le gestionnaire du réseau de transport (RTE), l'offre lue est un stage de six mois, de fin d'études ou de césure, pour un bac plus cinq en génie électrique ou électrotechnique, à la direction chargée du pilotage du réseau en temps réel ; l'offre annonce une possibilité d'embauche ou d'alternance à l'issue."
@@ -140,7 +140,7 @@
         "Contribuer au pilotage des programmes de maintenance ou de renouvellement des réseaux."
       ],
       "profile": [
-        "Diplôme de niveau master d'ingénieur généraliste ou spécialisé en génie électrique ou électrotechnique.",
+        "Diplôme de niveau bac plus cinq d'ingénieur généraliste ou spécialisé en génie électrique ou électrotechnique.",
         "Débutant ou première expérience en bureau d'études, R&D, gestion de projets ou dimensionnement de réseaux.",
         "Bonnes compétences relationnelles et rédactionnelles, goût de la recherche de solutions.",
         "Bases en Python et en analyse de données sous Power BI, ou connaissance de Power Factory, appréciées.",
@@ -197,7 +197,7 @@
       }
     ],
     "routes": [
-      "The two Enedis electrical grid engineer ads read ask for a master's-level degree as a generalist engineer or one specialised in electrical engineering or electrotechnics, and accept beginners.",
+      "The two Enedis electrical grid engineer ads read ask for a five-year degree as a generalist engineer or one specialised in electrical engineering or electrotechnics, and accept beginners.",
       "A background in a design office, R&D, project management or electrical network sizing is cited as a valued first experience.",
       "The HTA specialist engineer ad read for an industrial site asks for confirmed medium and low voltage expertise and solid high voltage knowledge: this is a step up.",
       "At the transmission grid operator (RTE), the ad read is a six-month end-of-studies or gap-year internship for a five-year degree in electrical engineering or electrotechnics, in the department in charge of real-time grid operation; the ad announces a possible hire or work-study place afterwards."
@@ -245,7 +245,7 @@
         "Contribute to steering maintenance or network renewal programmes."
       ],
       "profile": [
-        "Master's-level degree as a generalist engineer or one specialised in electrical engineering or electrotechnics.",
+        "Five-year degree as a generalist engineer or one specialised in electrical engineering or electrotechnics.",
         "Beginner or first experience in a design office, R&D, project management or network sizing.",
         "Good interpersonal and writing skills, taste for finding solutions.",
         "Basics of Python and data analysis in Power BI, or knowledge of Power Factory, appreciated.",

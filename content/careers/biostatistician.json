@@ -83,7 +83,7 @@
     ],
     "routes": [
       "Niveau minimum bac plus cinq en statistique, mathématiques appliquées, biostatistique ou épidémiologie ; un doctorat en biostatistique correspond à bac plus huit, selon le CIDJ.",
-      "Après un doctorat en santé, en épidémiologie ou en biologie avec une vraie part de statistique : l'annonce d'une société d'enquêtes auprès de patients accepte une école d'ingénieur, un master ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
+      "Après un doctorat en santé, en épidémiologie ou en biologie avec une vraie part de statistique : l'annonce d'une société d'enquêtes auprès de patients accepte une école d'ingénieur, un bac plus cinq ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
       "Le CIDJ précise qu'une première expérience en recherche clinique est souvent exigée : un premier poste dans une société de recherche sous contrat sert de marchepied."
     ],
     "salary": {
@@ -132,7 +132,7 @@
         "Soutenir l'équipe sur les aspects techniques et méthodologiques, par exemple le développement en R et la formation des collègues."
       ],
       "profile": [
-        "Un master, une école d'ingénieur ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
+        "Un bac plus cinq, une école d'ingénieur ou un doctorat en statistique, biostatistique, mathématiques ou épidémiologie.",
         "De deux à quatre ans d'expérience en biostatistique ou en études en vie réelle, trois ans de statistique de santé dans l'autre annonce.",
         "Régression, modèles mixtes, analyse de survie, correction des tests multiples, appariement et pondération.",
         "R, Python et SQL de base, avec un code propre et reproductible.",
@@ -183,7 +183,7 @@
     ],
     "routes": [
       "Minimum bac plus five in statistics, applied mathematics, biostatistics or epidemiology; a doctorate in biostatistics corresponds to bac plus eight, according to the CIDJ.",
-      "After a doctorate in health, epidemiology or biology with a real share of statistics: a patient survey company ad accepts an engineering school, a master's or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
+      "After a doctorate in health, epidemiology or biology with a real share of statistics: a patient survey company ad accepts an engineering school, a five-year degree or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
       "The CIDJ points out that a first experience in clinical research is often required: a first post in a contract research organisation is a stepping stone."
     ],
     "salary": {
@@ -232,7 +232,7 @@
         "Support the team on technical and methodological aspects, for example R development and training colleagues."
       ],
       "profile": [
-        "A master's, an engineering degree or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
+        "A five-year degree, an engineering degree or a doctorate in statistics, biostatistics, mathematics or epidemiology.",
         "Two to four years of experience in biostatistics or real-world studies, three years of health statistics in the other ad.",
         "Regression, mixed models, survival analysis, multiple testing correction, matching and weighting.",
         "R, Python and basic SQL, with clean and reproducible code.",

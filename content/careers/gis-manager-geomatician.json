@@ -81,7 +81,7 @@
       }
     ],
     "routes": [
-      "Un diplôme supérieur en géomatique, de bac plus trois à bac plus cinq pour l'offre de la communauté de communes ; un bac plus cinq (master ou école d'ingénieur) en SIG, géomatique ou analyse de données spatiales pour l'entreprise spatiale.",
+      "Un diplôme supérieur en géomatique, de bac plus trois à bac plus cinq pour l'offre de la communauté de communes ; un bac plus cinq (diplôme universitaire ou école d'ingénieur) en SIG, géomatique ou analyse de données spatiales pour l'entreprise spatiale.",
       "Dans la fonction publique territoriale, les offres lues sont ouvertes en priorité aux fonctionnaires (grade d'ingénieur ou d'attaché) ; les contractuels y sont admis à titre dérogatoire, avec un contrat de trois ans renouvelable jusqu'à six ans selon la métropole.",
       "L'expérience demandée est d'un niveau confirmé : une fonction similaire (communauté de communes), un niveau confirmé (métropole et établissement public de la Dordogne), plus de trois ans (entreprise spatiale)."
     ],
@@ -136,7 +136,7 @@
     }
   },
   "en": {
-    "summary": "The geomatician collects, structures and analyses geographic data, administers spatial databases and produces the maps and mapping applications that a local authority's or a company's departments use. The ads read come mostly from local authorities and public bodies, where the post falls under a civil service framework, and from one space company. Employers ask for QGIS, PostgreSQL and a bachelor's to master's level in geomatics.",
+    "summary": "The geomatician collects, structures and analyses geographic data, administers spatial databases and produces the maps and mapping applications that a local authority's or a company's departments use. The ads read come mostly from local authorities and public bodies, where the post falls under a civil service framework, and from one space company. Employers ask for QGIS, PostgreSQL and a bachelor's to five-year degree level in geomatics.",
     "week": [
       "Update the plans of drinking water, wastewater and stormwater networks and the related data.",
       "Maintain the data sources used to review planning permits: urban planning documents, easements, cadastre.",
@@ -175,7 +175,7 @@
       }
     ],
     "routes": [
-      "A higher degree in geomatics, bachelor's to master's level for the intercommunal authority's ad; a master's level (master's or engineering school) in GIS, geomatics or spatial data analysis for the space company.",
+      "A higher degree in geomatics, bachelor's to five-year degree level for the intercommunal authority's ad; a five-year degree (university or engineering school) in GIS, geomatics or spatial data analysis for the space company.",
       "In the local civil service, the ads read are open first to civil servants (engineer or attaché grade); contract staff are admitted on an exceptional basis, with a three-year contract renewable up to six years according to the metropolitan authority.",
       "The experience asked for is at confirmed level: a similar position (intercommunal authority), a confirmed level (metropolitan authority and the Dordogne public body), more than three years (space company)."
     ],
@@ -216,7 +216,7 @@
         "Train and support users, produce documentation, keep watch on standards and software."
       ],
       "profile": [
-        "A higher degree in geomatics, bachelor's to master's level; master's level in GIS, geomatics or spatial data analysis for the space company; an engineering degree in GIS and geomatics required for the metropolitan authority's contract staff.",
+        "A higher degree in geomatics, bachelor's to five-year degree level; five-year degree level in GIS, geomatics or spatial data analysis for the space company; an engineering degree in GIS and geomatics required for the metropolitan authority's contract staff.",
         "Confirmed experience: a similar position, more than three years.",
         "Advanced QGIS, PostgreSQL and SQL; ArcGIS, FME, Python, GeoServer, Lizmap and a GNSS tool for field work depending on the ad.",
         "Teaching skill, initiative, autonomy, rigour and an analytical mind.",

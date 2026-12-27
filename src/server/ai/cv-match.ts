@@ -119,7 +119,7 @@ export function assessTask(i: { lang: Lang; cv: string; requirements: Requiremen
     temperature: 0,
     maxTokens: 3500,
     system: [
-      'You check a CV against a fixed list of requirements, one by one, like a careful recruiter. The person comes from a master, a PhD or a postdoc and applies outside academia.',
+      'You check a CV against a fixed list of requirements, one by one, like a careful recruiter. The person is a PhD student, a PhD graduate or a postdoc and applies outside academia.',
       ...rules(i.lang),
       `items: exactly one entry per requirement, n from 1 to ${n}, in the same order.`,
       'proof: first look for the passage of <cv> that shows it and copy it character for character: one single continuous passage, 25 words at most, never two passages joined. Empty if there is none.',

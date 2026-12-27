@@ -139,12 +139,8 @@ export function offerPage() {
     css: OFFER_CSS,
     scripts: ['/outils/score.js', '/outils/cv-file.js', '/outils/postuler.js'],
     title: { fr: "Comparer mon CV à une offre d'emploi · L'Après-Thèse", en: "Compare my CV with a job ad · L'Après-Thèse" },
-    description: "Collez une annonce et votre CV : voyez quelle part des exigences votre CV montre, avec la preuve pour chacune, ce qui manque et les mots à ajouter. Gratuit, sans compte, du master au postdoc.",
+    description: "Collez une annonce et votre CV : voyez quelle part des exigences votre CV montre, avec la preuve pour chacune, ce qui manque et les mots à ajouter. Gratuit, sans compte, pour doctorants, docteurs et postdocs.",
     body: `<h1>${both('Cette offre est-elle pour vous ?', 'Is this job for you?')}</h1>
-<p class="lead">${both(
-      "Donnez l'annonce et votre CV. Vous verrez, exigence par exigence, ce que votre CV montre et ce qui manque.",
-      'Give the ad and your CV. You will see, requirement by requirement, what your CV shows and what is missing.',
-    )}</p>
 <form id="tool" data-tool="offre" novalidate>
 ${area({ id: 'ad', name: 'ad', rows: 8, max: 6000, fr: "Le texte de l'annonce", en: 'The job ad', hintFr: "Copiez les missions et le profil recherché. L'adresse de la page ne suffit pas.", hintEn: 'Copy the responsibilities and the profile wanted. The page address is not enough.' })}
 <div class="field"><label for="file">${both('Votre CV en PDF ou Word', 'Your CV as a PDF or Word file')}</label>
@@ -169,7 +165,7 @@ export function cvPage() {
       'Paste a line of your CV as it is. You get two or three versions a recruiter outside research will understand. Figures missing from your text stay in [brackets] for you to fill in.',
     )}</p>
 <form id="tool" data-tool="cv" novalidate>
-${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Stage de master de six mois sur la résistance aux antibiotiques, analyse des données sous R », ou « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant de master ».", hintEn: "For example: 'Six-month master\'s placement on antibiotic resistance, data analysis in R', or 'Two-year postdoc on antibiotic resistance, supervision of one master's student'." })}
+${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant ».", hintEn: "For example: 'Two-year postdoc on antibiotic resistance, supervision of one student'." })}
 <div class="field"><label for="target">${both('Le poste visé (facultatif)', 'The job you are aiming for (optional)')}</label>
 <input type="text" id="target" name="target" maxlength="120" autocomplete="off"></div>
 ${submit('Traduire cette ligne', 'Translate this line')}
@@ -198,7 +194,7 @@ export function interviewPage() {
   return page({
     key: 'entretien',
     scripts: ['/outils/postuler.js', '/app/combo.js'],
-    title: { fr: "Préparer un entretien d'embauche après un master ou une thèse · L'Après-Thèse", en: "Prepare a job interview after a master's or a PhD · L'Après-Thèse" },
+    title: { fr: "Préparer un entretien d'embauche après une thèse · L'Après-Thèse", en: "Prepare a job interview after a PhD · L'Après-Thèse" },
     description: `Préparez votre entretien hors recherche : les questions les plus posées, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
     body: `<h1>${both("Préparer l'entretien", 'Prepare the interview')}</h1>
 <p class="lead">${both(
@@ -233,11 +229,11 @@ export function toolsPage() {
   ];
   return page({
     key: 'outils/',
-    title: { fr: "Outils pour candidater après un master ou une thèse · L'Après-Thèse", en: "Tools to apply after a master's or a PhD · L'Après-Thèse" },
+    title: { fr: "Outils pour candidater après une thèse · L'Après-Thèse", en: "Tools to apply after a PhD · L'Après-Thèse" },
     description: 'Sept outils gratuits pour passer de la recherche à la candidature : explorer un métier, vérifier une offre, traduire son CV, préparer un entretien, trouver le bon mot, suivre ses démarches.',
     scripts: [],
     body: `<h1>${both('Outils', 'Tools')}</h1>
-<p class="lead">${both('Gratuits, sans compte, du master au postdoc.', "Free, no account, from master's to postdoc.")}</p>
+<p class="lead">${both('Gratuits, sans compte, pour doctorants, docteurs et postdocs.', "Free, no account, for PhD students, PhD graduates and postdocs.")}</p>
 <ul class="tl">${rows.map(([href, fr, en, dfr, den]) => `<li><a href="${href}"><h2>${both(fr, en)}</h2><p>${both(dfr, den)}</p></a></li>`).join('')}</ul>`,
   });
 }
@@ -301,7 +297,7 @@ ${group(both('Depuis votre diagnostic, vous avez…', 'Since your assessment, yo
 ${group(both("Aujourd'hui, votre situation", 'Your situation today'), 'radio', 'now', [
       ['b_job', "J'ai un poste hors de la recherche académique", 'I have a job outside academic research'],
       ['b_search', 'Je cherche un poste', 'I am looking for a job'],
-      ['b_study', 'Je suis encore en master, en thèse ou en postdoc', "I am still in my master's, PhD or postdoc"],
+      ['b_study', 'Je suis encore en thèse ou en postdoc', "I am still in my PhD or postdoc"],
       ['b_academia', 'Je reste dans la recherche académique', 'I am staying in academic research'],
       ['b_other', 'Autre situation', 'Something else'],
     ])}

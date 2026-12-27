@@ -82,8 +82,8 @@
     ],
     "routes": [
       "Aéronautique et défense : l'offre de Safran Engineering Services, société d'ingénierie du groupe Safran, demande un bac plus cinq et plus de trois ans d'expérience pour des programmes militaires, avec la maîtrise d'Ansys Workbench obligatoire ; Ansys Mechanical, Abaqus et la thermomécanique sont des atouts.",
-      "Lanceurs : l'offre d'ArianeGroup à Vernon demande un diplôme d'ingénieur ou un master deuxième année orienté analyse thermique, avec cinq ans minimum en analyse thermique (études et exploitation de données d'essais).",
-      "Spatial : l'offre bordelaise de CTS Consulting & Technical Support, pour la propulsion de Nyx Earth, cite l'ingénieur, le master et le doctorat parmi les diplômes acceptés, avec une expérience de justification thermique de propulsion spatiale et la maîtrise de Thermal Desktop et SINDA/FLUINT."
+      "Lanceurs : l'offre d'ArianeGroup à Vernon demande un diplôme d'ingénieur ou un bac plus cinq orienté analyse thermique, avec cinq ans minimum en analyse thermique (études et exploitation de données d'essais).",
+      "Spatial : l'offre bordelaise de CTS Consulting & Technical Support, pour la propulsion de Nyx Earth, cite l'ingénieur, le bac plus cinq et le doctorat parmi les diplômes acceptés, avec une expérience de justification thermique de propulsion spatiale et la maîtrise de Thermal Desktop et SINDA/FLUINT."
     ],
     "salary": {
       "items": [
@@ -126,7 +126,7 @@
         "Rédiger les rapports techniques et contribuer aux revues de conception."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master orienté thermique ; le doctorat est cité parmi les diplômes acceptés pour l'offre spatiale.",
+        "Diplôme d'ingénieur ou bac plus cinq orienté thermique ; le doctorat est cité parmi les diplômes acceptés pour l'offre spatiale.",
         "Expérience : plus de trois ans pour l'offre aéronautique, cinq ans minimum pour l'offre lanceurs, expérience de justification thermique de propulsion spatiale pour l'offre spatiale.",
         "Ansys Workbench pour l'offre aéronautique ; Samcef, Simcenter, ESATAN ou Thermica pour les lanceurs ; Thermal Desktop et SINDA/FLUINT pour le spatial.",
         "Python, Matlab, parfois Fortran ; anglais courant.",
@@ -178,9 +178,9 @@
       }
     ],
     "routes": [
-      "Aerospace and defence: the Safran Engineering Services ad, an engineering company of the Safran group, asks for a master's level and more than three years of experience for military programmes, with Ansys Workbench mastery mandatory; Ansys Mechanical, Abaqus and thermomechanics are assets.",
-      "Launchers: the ArianeGroup ad in Vernon asks for an engineering degree or a second-year master's focused on thermal analysis, with at least five years in thermal analysis (studies and test data exploitation).",
-      "Space: the Bordeaux ad from CTS Consulting & Technical Support, for the propulsion of Nyx Earth, names engineer, master's and doctorate among accepted degrees, with experience in thermal justification of space propulsion and mastery of Thermal Desktop and SINDA/FLUINT."
+      "Aerospace and defence: the Safran Engineering Services ad, an engineering company of the Safran group, asks for a five-year degree and more than three years of experience for military programmes, with Ansys Workbench mastery mandatory; Ansys Mechanical, Abaqus and thermomechanics are assets.",
+      "Launchers: the ArianeGroup ad in Vernon asks for an engineering degree or a five-year degree focused on thermal analysis, with at least five years in thermal analysis (studies and test data exploitation).",
+      "Space: the Bordeaux ad from CTS Consulting & Technical Support, for the propulsion of Nyx Earth, names engineer, five-year degree and doctorate among accepted degrees, with experience in thermal justification of space propulsion and mastery of Thermal Desktop and SINDA/FLUINT."
     ],
     "salary": {
       "items": [
@@ -223,7 +223,7 @@
         "Write technical reports and contribute to design reviews."
       ],
       "profile": [
-        "Engineering degree or master's focused on thermal science; the doctorate is cited among accepted diplomas for the space ad.",
+        "Engineering degree or five-year degree focused on thermal science; the doctorate is cited among accepted diplomas for the space ad.",
         "Experience: more than three years for the aerospace ad, at least five years for the launcher ad, experience in thermal justification of space propulsion for the space ad.",
         "Ansys Workbench for the aerospace ad; Samcef, Simcenter, ESATAN or Thermica for launchers; Thermal Desktop and SINDA/FLUINT for space.",
         "Python, Matlab, sometimes Fortran; fluent English.",

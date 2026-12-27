@@ -87,7 +87,7 @@
     ],
     "routes": [
       "Les annonces lues demandent un diplôme d'ingénieur ou un bac plus cinq en informatique, en systèmes embarqués ou en électronique.",
-      "Primal et Hager demandent au moins cinq ans d'expérience, ELSYS Design une expérience significative (deux à cinq ans selon la fiche Hellowork) et Kaizen un profil confirmé à senior : aucune de ces annonces n'est un premier poste. Pour construire cette expérience, visez en master des stages ou une thèse CIFRE en entreprise, puis un poste de développeur embarqué.",
+      "Primal et Hager demandent au moins cinq ans d'expérience, ELSYS Design une expérience significative (deux à cinq ans selon la fiche Hellowork) et Kaizen un profil confirmé à senior : aucune de ces annonces n'est un premier poste. Pour construire cette expérience, visez des stages ou une thèse CIFRE en entreprise, puis un poste de développeur embarqué.",
       "Une thèse qui a demandé de programmer des instruments, des cartes ou des capteurs peut servir de preuve de pratique : montrez le code, les cartes utilisées et les mesures."
     ],
     "salary": {
@@ -186,8 +186,8 @@
       }
     ],
     "routes": [
-      "The ads read ask for an engineering degree or a master's level in computing, embedded systems or electronics.",
-      "Primal and Hager ask for at least five years of experience, ELSYS Design for significant experience (two to five years according to the Hellowork listing) and Kaizen for a confirmed to senior profile: none of these ads is a first post. To build that experience, aim for internships or a CIFRE industrial PhD during a master's, then an embedded developer post.",
+      "The ads read ask for an engineering degree or a five-year degree in computing, embedded systems or electronics.",
+      "Primal and Hager ask for at least five years of experience, ELSYS Design for significant experience (two to five years according to the Hellowork listing) and Kaizen for a confirmed to senior profile: none of these ads is a first post. To build that experience, aim for internships or a CIFRE industrial PhD, then an embedded developer post.",
       "A PhD that required programming instruments, boards or sensors can serve as proof of practice: show the code, the boards used and the measurements."
     ],
     "salary": {
@@ -231,7 +231,7 @@
         "Support pre-industrialisation at a manufacturer (certification, homologation, production tests)."
       ],
       "profile": [
-        "Engineering degree or master's level in computing, embedded systems or electronics.",
+        "Engineering degree or five-year degree in computing, embedded systems or electronics.",
         "At least five years (Primal, Hager), significant experience (ELSYS Design) or a confirmed to senior profile (Kaizen Solutions).",
         "C and C++ on microcontrollers (STM and ESP families, Nordic depending on the ad); RTOS such as Zephyr or FreeRTOS.",
         "CAN, UART, SPI; BLE, LoRa, LTE, Thread, Zigbee; schematic reading, oscilloscope, logic analyser.",

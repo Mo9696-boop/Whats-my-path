@@ -102,7 +102,7 @@ ${block('competences', 'Mes compétences', 'My skills', 'Ce que le métier deman
 ${block('regions', 'Où travailler ?', 'Where to work?', 'Les régions où les employeurs prévoient de recruter.', 'The regions where employers plan to hire.')}
 ${block('entreprises', 'Entreprises à explorer', 'Employers to explore', 'Des employeurs possibles près de chez vous, à contacter.', 'Possible employers near you, to contact.')}
 ${block('offres', 'Offres pour vous', 'Job offers for you', "Les postes ouverts aujourd'hui.", 'Positions open today.')}
-${block('formations', 'Trouver une formation', 'Find training', 'Pour combler un manque, avec ou sans alternance.', 'To fill a gap, with or without an apprenticeship.')}
+${block('formations', 'Trouver une formation', 'Find training', 'Pour combler un manque.', 'To fill a gap.')}
 <h2>${both('Préparer la candidature', 'Prepare your application')}</h2>
 <p class="act" id="x-next"></p>
 </div>

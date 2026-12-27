@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur analogicien conçoit, valide et dépanne les parties analogiques et d'alimentation d'une carte électronique : alimentations à découpage, interfaces de capteurs, filtrage, conversion. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique et de quatre à cinq ans d'expérience, plus de cinq ans chez Safran et dix ans pour un poste d'expert. Aucune ne cite le doctorat.",
+    "summary": "L'ingénieur analogicien conçoit, valide et dépanne les parties analogiques et d'alimentation d'une carte électronique : alimentations à découpage, interfaces de capteurs, filtrage, conversion. Les offres consultées demandent un diplôme d'ingénieur ou un niveau bac plus cinq en électronique et de quatre à cinq ans d'expérience, plus de cinq ans chez Safran et dix ans pour un poste d'expert. Aucune ne cite le doctorat.",
     "week": [
       "Lire un schéma et analyser le fonctionnement d'une carte pour remonter à l'origine d'une panne.",
       "Dimensionner une alimentation à découpage ou une chaîne de lecture de capteur, la simuler sous PSpice ou LTspice et choisir les composants.",
@@ -90,8 +90,8 @@
       }
     ],
     "routes": [
-      "L'offre de Step Up, société d'ingénierie, demande un diplôme d'ingénieur ou un niveau master en électronique et de quatre à cinq ans, idéalement en vie série ou en soutien à la production de cartes.",
-      "L'offre de Safran Electronics & Defense à Éragny demande un niveau master et plus de cinq ans en conception analogique, alimentations et circuits de puissance, avec la préparation de la mise en production.",
+      "L'offre de Step Up, société d'ingénierie, demande un diplôme d'ingénieur ou un niveau bac plus cinq en électronique et de quatre à cinq ans, idéalement en vie série ou en soutien à la production de cartes.",
+      "L'offre de Safran Electronics & Defense à Éragny demande un niveau bac plus cinq et plus de cinq ans en conception analogique, alimentations et circuits de puissance, avec la préparation de la mise en production.",
       "L'offre d'UroMems, dans l'agglomération grenobloise, vise un ingénieur électronique lead pour des dispositifs médicaux implantables : expérience confirmée, sans nombre d'années affiché.",
       "L'offre de Thales à Valence vise un ingénieur expérimenté en électronique analogique pour capteurs MEMS avioniques, avec au moins dix ans : c'est un poste d'expert, pas d'entrée."
     ],
@@ -136,7 +136,7 @@
         "Proposer et appuyer la mise en œuvre d'actions correctives, puis documenter."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou niveau master en électronique.",
+        "Diplôme d'ingénieur ou niveau bac plus cinq en électronique.",
         "De quatre à cinq ans, idéalement en vie série ou en soutien à la production de cartes.",
         "Solides bases d'électronique analogique et lecture de schémas.",
         "Rigueur, autonomie, esprit d'analyse."
@@ -148,7 +148,7 @@
     }
   },
   "en": {
-    "summary": "The analogue engineer designs, validates and troubleshoots the analogue and power-supply parts of an electronic board: switching power supplies, sensor interfaces, filtering, conversion. The ads consulted ask for an engineering degree or a master's level in electronics and four to five years of experience, more than five years at Safran and ten for an expert post. None mentions a PhD.",
+    "summary": "The analogue engineer designs, validates and troubleshoots the analogue and power-supply parts of an electronic board: switching power supplies, sensor interfaces, filtering, conversion. The ads consulted ask for an engineering degree or a five-year degree in electronics and four to five years of experience, more than five years at Safran and ten for an expert post. None mentions a PhD.",
     "week": [
       "Read a schematic and analyse how a board works to trace the origin of a fault.",
       "Size a switching power supply or a sensor read-out chain, simulate it in PSpice or LTspice and choose the components.",
@@ -191,8 +191,8 @@
       }
     ],
     "routes": [
-      "The Step Up ad, an engineering firm, asks for an engineering degree or master's level in electronics and four to five years, ideally in series life or board production support.",
-      "The Safran Electronics & Defense ad in Éragny asks for a master's level and more than five years in analogue design, power supplies and power circuits, including preparing production start.",
+      "The Step Up ad, an engineering firm, asks for an engineering degree or five-year degree in electronics and four to five years, ideally in series life or board production support.",
+      "The Safran Electronics & Defense ad in Éragny asks for a five-year degree and more than five years in analogue design, power supplies and power circuits, including preparing production start.",
       "The UroMems ad, in the Grenoble area, targets a lead electronics engineer for implantable medical devices: confirmed experience, no number of years shown.",
       "The Thales ad in Valence targets an experienced analogue engineer for avionic MEMS sensors, with at least ten years: it is an expert post, not an entry one."
     ],
@@ -237,7 +237,7 @@
         "Propose and support corrective actions, then document."
       ],
       "profile": [
-        "Engineering degree or master's level in electronics.",
+        "Engineering degree or five-year degree in electronics.",
         "Four to five years, ideally in series life or board production support.",
         "Solid bases in analogue electronics and schematic reading.",
         "Rigour, autonomy, analytical mind."

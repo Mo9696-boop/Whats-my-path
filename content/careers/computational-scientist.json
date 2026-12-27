@@ -89,7 +89,7 @@
     "routes": [
       "Méthodes et outils d'un motoriste : l'offre de Safran Aircraft Engines (Moissy-Cramayel) affiche un doctorat comme diplôme requis, avec plus de trois ans d'expérience en calcul et modélisation des composites ; le texte précise « bac plus cinq ou bac plus huit, thèse appréciée ». Le poste développe des méthodes de modélisation des composites dans Ansys Workbench et des bibliothèques Python internes. C'est la voie la plus directe pour un docteur.",
       "Calcul de structures aéronautiques : l'offre de NEXTGEN RH, cabinet de recrutement qui cherche pour un acteur aéronautique, vise des modèles globaux (GFEM) avec HyperMesh, Nastran et Isami, et des développements en VBA et Python.",
-      "Modélisation de systèmes dynamiques pour la défense : l'offre de Viveris accepte un ingénieur ou un master deuxième année en informatique, logiciel scientifique, mathématiques appliquées, mécanique, physique, automatique, aéronautique ou spatial, avec au moins six mois de développement logiciel appliqué à la simulation de systèmes physiques.",
+      "Modélisation de systèmes dynamiques pour la défense : l'offre de Viveris accepte un ingénieur ou un bac plus cinq en informatique, logiciel scientifique, mathématiques appliquées, mécanique, physique, automatique, aéronautique ou spatial, avec au moins six mois de développement logiciel appliqué à la simulation de systèmes physiques.",
       "Société de conseil en calcul : l'offre d'Alpee demande Ansys obligatoire, pour l'énergie, le nucléaire et les structures industrielles ; l'en-tête affiche un an, le texte cinq ans."
     ],
     "salary": {
@@ -150,7 +150,7 @@
     }
   },
   "en": {
-    "summary": "The simulation engineer predicts by calculation how a product behaves, and sometimes builds the methods and tools that design offices use. The ads read split between structural mechanics, an engine maker's simulation methods and the modelling of dynamic defence systems. This is one of the jobs in this family where the doctorate is named: the engine maker's methods and tools ad shows it as the required degree, while its text says master's or eight years of higher education, thesis appreciated.",
+    "summary": "The simulation engineer predicts by calculation how a product behaves, and sometimes builds the methods and tools that design offices use. The ads read split between structural mechanics, an engine maker's simulation methods and the modelling of dynamic defence systems. This is one of the jobs in this family where the doctorate is named: the engine maker's methods and tools ad shows it as the required degree, while its text accepts five or eight years of higher education and appreciates a thesis.",
     "week": [
       "Build a numerical model (finite elements or dynamic model), set its parameters and run it.",
       "Validate the model: mesh convergence, analytical check, comparison with a test.",
@@ -189,9 +189,9 @@
       }
     ],
     "routes": [
-      "An engine maker's methods and tools: the Safran Aircraft Engines ad (Moissy-Cramayel) shows a doctorate as the required degree, with more than three years in composites analysis and modelling; the text specifies \"master's or eight years of higher education, thesis appreciated\". The post develops composite modelling methods in Ansys Workbench and in-house Python libraries. It is the most direct route for a doctor.",
+      "An engine maker's methods and tools: the Safran Aircraft Engines ad (Moissy-Cramayel) shows a doctorate as the required degree, with more than three years in composites analysis and modelling; the text accepts five or eight years of higher education and appreciates a thesis. The post develops composite modelling methods in Ansys Workbench and in-house Python libraries. It is the most direct route for a doctor.",
       "Aerospace structural analysis: the NEXTGEN RH ad, a recruitment firm hiring for an aerospace player, targets global models (GFEM) with HyperMesh, Nastran and Isami, and developments in VBA and Python.",
-      "Modelling of dynamic systems for defence: the Viveris ad accepts an engineer or a second-year master's in computing, scientific software, applied mathematics, mechanics, physics, control, aeronautics or space, with at least six months of software development applied to simulating physical systems.",
+      "Modelling of dynamic systems for defence: the Viveris ad accepts an engineer or a five-year degree in computing, scientific software, applied mathematics, mechanics, physics, control, aeronautics or space, with at least six months of software development applied to simulating physical systems.",
       "Analysis consultancy: the Alpee ad requires Ansys, for energy, nuclear and industrial structures; the header shows one year, the text five years."
     ],
     "salary": {
@@ -237,7 +237,7 @@
         "Write the calculation notes or test reports and present progress to the project teams."
       ],
       "profile": [
-        "A doctorate as the required degree for the engine maker's methods and tools ad (text: master's or eight years of higher education, thesis appreciated); an engineering degree or master's in mechanics, aeronautics, structural analysis or scientific computing for the others.",
+        "A doctorate as the required degree for the engine maker's methods and tools ad (its text accepts five or eight years of higher education, thesis appreciated); an engineering degree or five-year degree in mechanics, aeronautics, structural analysis or scientific computing for the others.",
         "More than three years for the engine maker's ad; at least six months of simulation development for the defence ad; confirmed structural analysis experience for the Toulouse aerospace ad; five years for the Grenoble ad.",
         "Mastery of Ansys Workbench (or APDL), Nastran, HyperMesh and Isami depending on the ad, and of Python; C++ or Matlab/Simulink for the defence ad.",
         "Good understanding of the physical systems modelled: composites, structures, flight mechanics.",

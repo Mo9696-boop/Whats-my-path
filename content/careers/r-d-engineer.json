@@ -79,7 +79,7 @@
     "routes": [
       "Par un premier poste de laboratoire en entreprise : plusieurs offres consultées demandent une expérience industrielle en développement de tests ou de produits, que l'on acquiert en CDD ou en stage de fin d'études.",
       "Après une thèse CIFRE, qui se déroule dans une entreprise : le doctorant y est salarié et sa mission de recherche devient le sujet de la thèse, ce qui donne l'expérience industrielle que les offres demandent.",
-      "Par un poste de validation ou de documentation technique dans un groupe pharmaceutique : l'offre de Merck consultée ne fixait pas d'années d'expérience, mais demandait un master ou un diplôme d'ingénieur et l'habitude des normes de qualité exigeantes."
+      "Par un poste de validation ou de documentation technique dans un groupe pharmaceutique : l'offre de Merck consultée ne fixait pas d'années d'expérience, mais demandait un bac plus cinq ou un diplôme d'ingénieur et l'habitude des normes de qualité exigeantes."
     ],
     "salary": {
       "items": [
@@ -124,7 +124,7 @@
         "Participer à l'ingénierie de maintien des produits et aux activités après mise sur le marché."
       ],
       "profile": [
-        "Un master, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologies, biochimie ou domaine proche.",
+        "Un bac plus cinq, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologies, biochimie ou domaine proche.",
         "Une expérience en développement de tests, en développement de produits ou en vérification de systèmes, de deux à cinq ans dans l'offre de référence ; le diagnostic ou le dispositif médical est un plus.",
         "Une pratique concrète des techniques de biologie moléculaire, comme la PCR et le séquençage.",
         "Rigueur, esprit d'analyse et sens du dépannage, en autonomie comme en équipe.",
@@ -175,7 +175,7 @@
     "routes": [
       "Through a first lab post in a company: several ads consulted ask for industry experience in assay or product development, which you build in a fixed-term contract or a final-year internship.",
       "After a CIFRE PhD, which takes place in a company: the doctoral student is an employee there and the research assignment becomes the thesis subject, which gives the industry experience the ads ask for.",
-      "Through a validation or technical documentation post in a pharmaceutical group: the Merck ad consulted set no years of experience, but asked for a master's or an engineering degree and familiarity with demanding quality standards."
+      "Through a validation or technical documentation post in a pharmaceutical group: the Merck ad consulted set no years of experience, but asked for a five-year degree or an engineering degree and familiarity with demanding quality standards."
     ],
     "salary": {
       "items": [
@@ -220,7 +220,7 @@
         "Take part in sustaining engineering and post-market activities."
       ],
       "profile": [
-        "A master's, an engineering degree or a PhD in molecular biology, biotechnology, biochemistry or a related field.",
+        "A five-year degree, an engineering degree or a PhD in molecular biology, biotechnology, biochemistry or a related field.",
         "Experience in assay development, product development or system verification, two to five years in the reference ad; diagnostics or medical devices are a plus.",
         "Hands-on command of molecular biology techniques, such as PCR and sequencing.",
         "Rigour, analytical mind and a knack for troubleshooting, alone or in a team.",

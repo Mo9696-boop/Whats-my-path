@@ -96,7 +96,7 @@ export function fitOf(a: Answers, c: Career, s: RankedCareer, ranked: RankedCare
   const { status, effort, requirements } = s.readiness;
   const i = interestOf(s.parts);
   const first = ranked[0];
-  const task = mainTask(a, c.id);
+  const task = mainTask(c.id);
   const step = firstPost(a, c, status, requirements, byId);
   const gaps = (Object.keys(s.parts) as (keyof Parts)[]).map((k) => ({ k, d: first.parts[k] - s.parts[k] })).sort((x, y) => y.d - x.d);
   return {

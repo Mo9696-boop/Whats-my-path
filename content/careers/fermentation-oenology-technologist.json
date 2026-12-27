@@ -12,11 +12,7 @@
   ],
   "search": "œnologue",
   "research": false,
-  "related": [
-    "biotechnology-engineer",
-    "microbiologist",
-    "food-quality-safety-specialist"
-  ],
+  "related": ["biotechnology-engineer", "microbiologist", "agri-food-process-engineer"],
   "sources": [
     {
       "name": "CIDJ, fiche métier Œnologue (publiée le 30 novembre 2026)",
@@ -152,7 +148,7 @@
     }
   },
   "en": {
-    "summary": "This career has two branches: the oenologist follows wine from vine to bottle, the fermentation engineer develops or secures processes that use ferments, in the dairy industry for instance. According to the CIDJ, becoming an oenologist requires the national oenologist diploma (master's level), which a PhD does not replace; the fermentation ads read ask for an engineering or equivalent degree. The four ads read were published in November and December; none mentions a PhD.",
+    "summary": "This career has two branches: the oenologist follows wine from vine to bottle, the fermentation engineer develops or secures processes that use ferments, in the dairy industry for instance. According to the CIDJ, becoming an oenologist requires the national oenologist diploma (five-year degree level), which a PhD does not replace; the fermentation ads read ask for an engineering or equivalent degree. The four ads read were published in November and December; none mentions a PhD.",
     "week": [
       "Wine: organise and follow winemaking, blending and ageing, and taste at each stage.",
       "Wine: keep cellar traceability (registers, declarations) and manage the team.",
@@ -193,7 +189,7 @@
     "routes": [
       "Oenologist: the national oenologist diploma (DNO) is the diploma required according to the CIDJ; it is prepared in two years after a scientific bachelor's degree. The Sup Intérim ad, in Alsace, says it is mandatory and asks for at least two years of experience.",
       "Cellar master: the PMEJob ad, in Languedoc, asks for an agronomy engineer / DNO profile or equivalent and at least five years in a similar post.",
-      "Ferments R&D: the Eurial ad, in Pélussin, asks for an engineering degree or a master's level degree in microbiology, biotechnology or bio-industries and significant experience in industrial microbiology.",
+      "Ferments R&D: the Eurial ad, in Pélussin, asks for an engineering degree or a five-year degree in microbiology, biotechnology or bio-industries and significant experience in industrial microbiology.",
       "Processes: the Kali Group ad, in Marcq-en-Barœul, asks for an engineering or equivalent degree (process engineering, biotechnology, chemical engineering) and requires experience in industrial fermentation."
     ],
     "salary": {

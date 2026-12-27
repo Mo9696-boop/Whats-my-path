@@ -82,9 +82,9 @@
       }
     ],
     "routes": [
-      "L'annonce d'essais de propulsion spatiale à Bordeaux, publiée par CTS, accepte un diplôme d'ingénieur, un master ou un doctorat en aéronautique, spatial ou mécanique, avec trois ans d'expérience en essais de propulsion ou domaine connexe ; l'en-tête de l'Apec indique deux ans.",
+      "L'annonce d'essais de propulsion spatiale à Bordeaux, publiée par CTS, accepte un diplôme d'ingénieur, un bac plus cinq ou un doctorat en aéronautique, spatial ou mécanique, avec trois ans d'expérience en essais de propulsion ou domaine connexe ; l'en-tête de l'Apec indique deux ans.",
       "L'annonce d'essais mécaniques à Mazères, publiée par la société d'assistance technique Innobrac, demande une formation d'ingénieur mécanique ou généraliste et trois ans d'expérience industrielle en essais environnementaux, avec une habilitation à obtenir pour travailler dans la défense.",
-      "L'annonce de ThrustMe, entreprise de propulsion pour petits satellites à Verrières-le-Buisson, demande un master en mécanique ou en électronique et trois ans en chambre à vide, avec des plans et des scripts de test, manuels et automatisés, et la supervision de techniciens d'essai.",
+      "L'annonce de ThrustMe, entreprise de propulsion pour petits satellites à Verrières-le-Buisson, demande un bac plus cinq en mécanique ou en électronique et trois ans en chambre à vide, avec des plans et des scripts de test, manuels et automatisés, et la supervision de techniciens d'essai.",
       "Dans les trois cas, l'expérience d'essais est exigée : la thèse expérimentale est votre argument, à condition de la décrire en termes de banc, de mesure et de campagne d'essais."
     ],
     "salary": {
@@ -129,7 +129,7 @@
         "Superviser des techniciens d'essai et améliorer les procédures."
       ],
       "profile": [
-        "Diplôme d'ingénieur, master ou doctorat en aéronautique, spatial, mécanique ou domaine proche ; ingénieur mécanique ou généraliste pour les essais mécaniques.",
+        "Diplôme d'ingénieur, bac plus cinq ou doctorat en aéronautique, spatial, mécanique ou domaine proche ; ingénieur mécanique ou généraliste pour les essais mécaniques.",
         "Trois ans d'expérience en essais dans les trois annonces, en propulsion, en essais environnementaux ou en chambre à vide.",
         "Connaissances en propulsion, thermodynamique et mécanique des fluides, ou en vibrations et acoustique selon l'annonce.",
         "Python, outils de calcul de propulsion et logiciels de CAO (Siemens NX ou CATIA) appréciés dans l'annonce de propulsion.",
@@ -182,9 +182,9 @@
       }
     ],
     "routes": [
-      "The space propulsion test ad in Bordeaux, published by CTS, accepts an engineering degree, a master's or a doctorate in aeronautics, space or mechanics, with three years of experience in propulsion testing or a related field; the Apec header shows two years.",
+      "The space propulsion test ad in Bordeaux, published by CTS, accepts an engineering degree, a five-year degree or a doctorate in aeronautics, space or mechanics, with three years of experience in propulsion testing or a related field; the Apec header shows two years.",
       "The mechanical test ad in Mazères, published by the technical assistance firm Innobrac, asks for a mechanical or generalist engineering education and three years of industrial experience in environmental testing, with a clearance to obtain to work in defence.",
-      "The ThrustMe ad, a propulsion company for small satellites in Verrières-le-Buisson, asks for a master's in mechanics or electronics and three years in a vacuum chamber, with manual and automated test plans and scripts, and supervision of test technicians.",
+      "The ThrustMe ad, a propulsion company for small satellites in Verrières-le-Buisson, asks for a five-year degree in mechanics or electronics and three years in a vacuum chamber, with manual and automated test plans and scripts, and supervision of test technicians.",
       "In all three cases, test experience is required: the experimental thesis is your argument, provided you describe it in terms of bench, measurement and test campaign."
     ],
     "salary": {
@@ -229,7 +229,7 @@
         "Supervise test technicians and improve procedures."
       ],
       "profile": [
-        "Engineering degree, master's or doctorate in aerospace, space, mechanics or a related field; mechanical or generalist engineer for mechanical testing.",
+        "Engineering degree, five-year degree or doctorate in aerospace, space, mechanics or a related field; mechanical or generalist engineer for mechanical testing.",
         "Three years of testing experience in all three ads, in propulsion, environmental testing or vacuum chamber work.",
         "Knowledge of propulsion, thermodynamics and fluid mechanics, or of vibration and acoustics depending on the ad.",
         "Python, propulsion calculation tools and CAD software (Siemens NX or CATIA) appreciated in the propulsion ad.",

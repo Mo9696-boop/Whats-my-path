@@ -10,7 +10,6 @@ Everything is free, without a payment card, and none of these services can send 
 | BMO 2026 (France Travail) | /explorer, Où travailler ? | open file, no account | working, tested live |
 | Recherche d'entreprises (State) | /explorer, Entreprises à explorer | no key | working, tested live |
 | Mon Compte Formation (Caisse des Dépôts) | /explorer, Trouver une formation | no key | working, tested live |
-| Apprenticeship catalogue (Carif-Oref) | /explorer, Trouver une formation | no key | working, tested live |
 | HAL, Crossref | /publications | no key | working, tested live |
 | ORCID public API | /publications, optional | no key for public data | working, tested live |
 | France Travail job offers | /explorer, Offres pour vous | **approval required** | built, tested with made-up answers only, off |
@@ -29,7 +28,7 @@ Everything is free, without a payment card, and none of these services can send 
 
 ## The mapping, and what it is worth
 
-`content/referentiels/mapping.txt` links the 208 careers to a ROME sheet, an ESCO occupation, a BMO job family, types of
+`content/referentiels/mapping.txt` links the 199 careers to a ROME sheet, an ESCO occupation, a BMO job family, types of
 employer and a training keyword. No official table links ROME to ESCO, or was found linking ROME to the BMO families: **these
 links are the author's choice**, and the pages say so. Levels: `e` exact, `c` close, `r` to review.
 
@@ -53,7 +52,7 @@ published, shown from 50 plans up. State administrations are outside the survey.
 establishment in the chosen département, never the names of directors, and says that nothing proves the company is hiring.
 Universities, CNRS, Inserm, INRAE, Inria and Ined are removed: the site is about careers outside academic research.
 
-**Training.** The Carif-Oref catalogue covers **apprenticeships only**, and the page says so with the official age conditions.
+**Training.** Apprenticeships and master's degrees are not offered: the site serves PhD students, PhD graduates and postdocs.
 Continuing education comes from the Mon Compte Formation open data (Licence Ouverte 2.0, updated daily, 50,000 calls a day).
 Only bachelor's level and up, or short certified courses, are shown; at most two results per provider. No course has been assessed.
 

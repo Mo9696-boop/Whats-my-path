@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Les offres consultées demandent un diplôme d'ingénieur ou un niveau master en électronique et de deux à trois ans de conception pour les postes accessibles, plus de sept ans pour un poste de recherche et développement confirmé. Aucune ne cite le doctorat.",
+    "summary": "L'ingénieur de conception microélectronique décrit en langage matériel (VHDL, Verilog) un circuit intégré ou un composant programmable, le simule, le synthétise et le prépare à la fabrication. Les offres consultées demandent un diplôme d'ingénieur ou un niveau bac plus cinq en électronique et de deux à trois ans de conception pour les postes accessibles, plus de sept ans pour un poste de recherche et développement confirmé. Aucune ne cite le doctorat.",
     "week": [
       "Écrire en VHDL, Verilog ou SystemVerilog un bloc numérique ou un composant programmable.",
       "Simuler et vérifier le bloc avec un banc de test, parfois sous UVM.",
@@ -143,7 +143,7 @@
     }
   },
   "en": {
-    "summary": "The microelectronics design engineer describes an integrated circuit or a programmable component in a hardware language (VHDL, Verilog), simulates it, synthesises it and prepares it for manufacturing. The ads consulted ask for an engineering degree or a master's level in electronics and two to three years of design for the accessible posts, more than seven years for an experienced research and development post. None mentions a PhD.",
+    "summary": "The microelectronics design engineer describes an integrated circuit or a programmable component in a hardware language (VHDL, Verilog), simulates it, synthesises it and prepares it for manufacturing. The ads consulted ask for an engineering degree or a five-year degree in electronics and two to three years of design for the accessible posts, more than seven years for an experienced research and development post. None mentions a PhD.",
     "week": [
       "Write a digital block or a programmable component in VHDL, Verilog or SystemVerilog.",
       "Simulate and verify the block with a testbench, sometimes under UVM.",

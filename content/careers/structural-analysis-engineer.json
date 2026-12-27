@@ -48,7 +48,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur calcul de structures vérifie par le calcul qu'une pièce ou une structure tient sous charge, en fatigue et en vibration, puis rédige la note qui le démontre. Dans l'aéronautique, c'est un métier de certification : le calcul justifie une réparation ou une définition devant l'autorité. Les quatre offres lues demandent de trois à cinq ans de calcul ; l'une vise explicitement un master ou un doctorat en génie mécanique, aéronautique ou mécanique numérique.",
+    "summary": "L'ingénieur calcul de structures vérifie par le calcul qu'une pièce ou une structure tient sous charge, en fatigue et en vibration, puis rédige la note qui le démontre. Dans l'aéronautique, c'est un métier de certification : le calcul justifie une réparation ou une définition devant l'autorité. Les quatre offres lues demandent de trois à cinq ans de calcul ; l'une vise explicitement un bac plus cinq ou un doctorat en génie mécanique, aéronautique ou mécanique numérique.",
     "week": [
       "Construire ou mettre à jour un modèle éléments finis : import de la géométrie, maillage, matériaux, fixations, contacts, chargements et conditions aux limites.",
       "Lancer des calculs statiques, de fatigue, de flambage ou de tolérance aux dommages, et comparer au calcul analytique de résistance des matériaux.",
@@ -89,7 +89,7 @@
     "routes": [
       "Réparation et maintien en service des nacelles : l'offre de Safran Nacelles (Gonfreville-l'Orcher) demande un bac plus cinq, plus de trois ans de calcul de structures aéronautiques et un anglais courant ; l'annonce précise qu'elle cherche avant tout un profil expérimenté.",
       "Société de conseil sur un programme Airbus : l'offre de Portalliance Consulting, à Toulouse, demande trois ans de dimensionnement en fatigue et tolérance aux dommages sur ce programme, avec HyperMesh, Nastran, Isami, Damit et PyJoint.",
-      "Calcul par éléments finis non linéaire : l'offre diffusée sur l'Apec sous le nom de Hellowork, rédigée par la société d'ingénierie STEP UP, vise un master ou un doctorat en génie mécanique, aéronautique ou mécanique numérique, avec au moins trois ans de calcul et un langage de programmation.",
+      "Calcul par éléments finis non linéaire : l'offre diffusée sur l'Apec sous le nom de Hellowork, rédigée par la société d'ingénierie STEP UP, vise un bac plus cinq ou un doctorat en génie mécanique, aéronautique ou mécanique numérique, avec au moins trois ans de calcul et un langage de programmation.",
       "Experts Nastran : l'offre d'Estella Consulting demande cinq ans dans le texte, alors que l'en-tête de l'Apec affiche un an."
     ],
     "salary": {
@@ -134,7 +134,7 @@
         "Travailler avec la conception, les spécialistes de certification, les matériaux et les équipes d'exploitation."
       ],
       "profile": [
-        "Un diplôme d'ingénieur ou un master en mécanique, en structures ou en aéronautique ; une offre cite aussi le doctorat en mécanique numérique.",
+        "Un diplôme d'ingénieur ou un bac plus cinq en mécanique, en structures ou en aéronautique ; une offre cite aussi le doctorat en mécanique numérique.",
         "De trois à cinq ans de calcul de structures, selon l'offre ; une offre affiche un an à l'en-tête et cinq ans dans le texte.",
         "Maîtrise de Nastran et d'un préprocesseur (Patran, HyperMesh) ; Abaqus pour l'offre de calcul non linéaire.",
         "Connaissance de la fatigue et de la tolérance aux dommages pour les offres aéronautiques.",
@@ -149,7 +149,7 @@
     }
   },
   "en": {
-    "summary": "The structural analysis engineer checks by calculation that a part or structure withstands load, fatigue and vibration, then writes the note that proves it. In aerospace this is a certification job: the calculation justifies a repair or a definition before the authority. The four ads read ask for three to five years of analysis experience; one explicitly targets a master's or a doctorate in mechanical or aerospace engineering or computational mechanics.",
+    "summary": "The structural analysis engineer checks by calculation that a part or structure withstands load, fatigue and vibration, then writes the note that proves it. In aerospace this is a certification job: the calculation justifies a repair or a definition before the authority. The four ads read ask for three to five years of analysis experience; one explicitly targets a five-year degree or a doctorate in mechanical or aerospace engineering or computational mechanics.",
     "week": [
       "Build or update a finite element model: geometry import, meshing, materials, fasteners, contacts, loads and boundary conditions.",
       "Run static, fatigue, buckling or damage tolerance analyses, and compare with the analytical strength-of-materials calculation.",
@@ -188,9 +188,9 @@
       }
     ],
     "routes": [
-      "Repair and in-service support of nacelles: the Safran Nacelles ad (Gonfreville-l'Orcher) asks for a master's level, more than three years of aerospace structural analysis and fluent English; the ad states it is looking above all for an experienced profile.",
+      "Repair and in-service support of nacelles: the Safran Nacelles ad (Gonfreville-l'Orcher) asks for a five-year degree, more than three years of aerospace structural analysis and fluent English; the ad states it is looking above all for an experienced profile.",
       "Consulting firm on an Airbus programme: the Portalliance Consulting ad, in Toulouse, asks for three years of fatigue and damage-tolerance sizing on this programme, with HyperMesh, Nastran, Isami, Damit and PyJoint.",
-      "Non-linear finite-element analysis: the ad carried on Apec under the name Hellowork, written by the engineering firm STEP UP, targets a master's or doctorate in mechanical engineering, aeronautics or computational mechanics, with at least three years of analysis and a programming language.",
+      "Non-linear finite-element analysis: the ad carried on Apec under the name Hellowork, written by the engineering firm STEP UP, targets a five-year degree or doctorate in mechanical engineering, aeronautics or computational mechanics, with at least three years of analysis and a programming language.",
       "Nastran experts: the Estella Consulting ad asks for five years in its text, while the Apec header shows one year."
     ],
     "salary": {
@@ -235,7 +235,7 @@
         "Work with design, certification specialists, materials and operations teams."
       ],
       "profile": [
-        "An engineering degree or a master's in mechanics, structures or aerospace; one ad also cites the doctorate in computational mechanics.",
+        "An engineering degree or a five-year degree in mechanics, structures or aerospace; one ad also cites the doctorate in computational mechanics.",
         "Three to five years of structural analysis, depending on the ad; one ad shows one year in the header and five years in the text.",
         "Mastery of Nastran and a pre-processor (Patran, HyperMesh); Abaqus for the non-linear analysis ad.",
         "Knowledge of fatigue and damage tolerance for the aerospace ads.",

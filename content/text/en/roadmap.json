@@ -18,8 +18,6 @@
   },
   "field_name_default": "your field",
   "edu_names": {
-    "ms": "Master's student",
-    "mg": "Master's graduate",
     "ps": "PhD student",
     "pg": "PhD graduate",
     "pd": "Postdoc"
@@ -148,16 +146,6 @@
     },
     {
       "when": {
-        "fr": true,
-        "edu": [
-          "ms",
-          "mg"
-        ]
-      },
-      "text": "**Your university's careers office:** placement and first-job offers, CV reviews, alumni contacts."
-    },
-    {
-      "when": {
         "fr": true
       },
       "text": "**Apec:** free advice for professionals and recent graduates, plus salary studies. Source: apec.fr, checked in December 2026."
@@ -186,16 +174,6 @@
       "when": {
         "fr": true,
         "edu": [
-          "ms",
-          "mg"
-        ]
-      },
-      "text": "**CIFRE:** after a master's degree, a CIFRE lets you do a PhD as an employee of a company, which receives support from the ANRT. The application is prepared with the company and the lab. Source: anrt.asso.fr, checked in December 2026."
-    },
-    {
-      "when": {
-        "fr": true,
-        "edu": [
           "ps",
           "pg",
           "pd"
@@ -212,7 +190,7 @@
           "pd"
         ]
       },
-      "text": "**If you need a residence permit:** after a master's degree or a PhD, the “recherche d'emploi ou création d'entreprise” permit gives you one year to find a job. Apply at the préfecture within the 2 months before your student permit ends. Other rules apply to Algerian nationals and to the “talent-chercheur” permit. Source: service-public.gouv.fr, page F17319, checked in December 2026."
+      "text": "**If you need a residence permit:** after a PhD, the “recherche d'emploi ou création d'entreprise” permit gives you one year to find a job. Apply at the préfecture within the 2 months before your student permit ends. Other rules apply to Algerian nationals and to the “talent-chercheur” permit. Source: service-public.gouv.fr, page F17319, checked in December 2026."
     },
     {
       "when": {
@@ -1557,28 +1535,9 @@
       "rules": [
         {
           "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "Apec, Welcome to the Jungle and LinkedIn"
-        },
-        {
-          "when": {
             "fr": true
           },
           "text": "the ABG website (jobs for PhDs), Apec and LinkedIn"
-        },
-        {
-          "when": {
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "LinkedIn and organisations' careers pages"
         }
       ],
       "fallback": "EURAXESS, LinkedIn and organizations' career pages"
@@ -1607,28 +1566,9 @@
         },
         {
           "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "your university's job fairs and career workshops"
-        },
-        {
-          "when": {
             "fr": true
           },
           "text": "ABG events and those of your university's PhD network"
-        },
-        {
-          "when": {
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "your university's career workshops"
         }
       ],
       "fallback": "your university's career workshops and your country's PhD associations"
@@ -1646,16 +1586,6 @@
     },
     "company_sources": {
       "rules": [
-        {
-          "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "your master's partner companies, those that take placement students from your year, startups in your university's incubator"
-        },
         {
           "when": {
             "fr": true
@@ -1817,64 +1747,20 @@
       "fallback": "general industry"
     },
     "end_of": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "Your thesis or contract ends"
-        }
-      ],
-      "fallback": "Your master's or contract ends"
+      "rules": [],
+      "fallback": "Your thesis or contract ends"
     },
     "alumni": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "former members of your lab, PhDs from your doctoral school or university on LinkedIn"
-        }
-      ],
-      "fallback": "alumni of your master's, of the lab where you did your placement or of your university on LinkedIn"
+      "rules": [],
+      "fallback": "former members of your lab, PhDs from your doctoral school or university on LinkedIn"
     },
     "mentor": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "your supervisor or a former lab member"
-        }
-      ],
-      "fallback": "your master's director or placement supervisor"
+      "rules": [],
+      "fallback": "your supervisor or a former lab member"
     },
     "peers": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "PhDs"
-        }
-      ],
-      "fallback": "master's graduates"
+      "rules": [],
+      "fallback": "PhDs"
     }
   },
   "careers_default": "roles such as {targetRoles}",

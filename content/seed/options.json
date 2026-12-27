@@ -1,28 +1,6 @@
 {
   "edu": [
     {
-      "id": "ms",
-      "label": {
-        "en": "Master's student",
-        "fr": "En master"
-      },
-      "desc": {
-        "en": "In the thick of it right now",
-        "fr": "En plein dedans, en ce moment"
-      }
-    },
-    {
-      "id": "mg",
-      "label": {
-        "en": "Master's graduate",
-        "fr": "Titulaire d'un master"
-      },
-      "desc": {
-        "en": "Done - ready to figure out what's next",
-        "fr": "C'est fait : prêt à réfléchir à la suite"
-      }
-    },
-    {
       "id": "ps",
       "label": {
         "en": "PhD student",

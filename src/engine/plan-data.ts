@@ -29,21 +29,11 @@ export interface PlanNeeds {
 }
 
 const TITLES = 3;
-const FROM_PHD = /\bth[èe]se|doctora|\bdocteur|\bPhD|\bthes[ei]s/i;
 
-/** The pages speak of a thesis; someone with a master's has research work of their own to draw on. */
-function neutral(s: string, lang: Lang): string {
-  return lang === 'fr'
-    ? s.replace(/(?<![\p{L}])thèse/gu, 'recherche')
-    : s.replace(/your PhD(?= thesis)/g, 'your').replace(/\b(PhD|thesis)\b(?! holder)/g, 'research').replace(/research research/g, 'research');
-}
-
-export function careerPlan(a: Pick<Answers, 'edu'>, id: string, title: string, lang: Lang): CareerPlan | undefined {
+export function careerPlan(id: string, title: string, lang: Lang): CareerPlan | undefined {
   if (!Object.hasOwn(PLAN, id)) return undefined;
   const c = PLAN[id];
   const x = c[lang];
-  const master = a.edu === 'ms' || a.edu === 'mg';
-  const say = (s: string) => (master ? neutral(s, lang) : s);
   // « Ingénieur(e) en X » and « Ingénieur X » are one search
   const key = (s: string) => s.toLowerCase().replace(/\([^)]*\)|\b(en|de|des|du|d'|la|le)(?=[\s\p{L}])/gu, '').replace(/[^\p{L}]+/gu, ' ').trim();
   const seen = new Set([key(title)]);
@@ -51,17 +41,17 @@ export function careerPlan(a: Pick<Answers, 'edu'>, id: string, title: string, l
     title,
     titles: c.t.filter((s) => !seen.has(key(s)) && seen.add(key(s))).slice(0, TITLES),
     employers: x.e,
-    missions: x.m.map(say),
-    exercise: say(x.x),
+    missions: x.m,
+    exercise: x.x,
     paid: c.s === 1,
     usesAd: /\b(offres?|annonces?|ads?)\b/i.test(x.x),
-    mistake: master ? x.p.find((s) => !FROM_PHD.test(s)) : x.p[0],
+    mistake: x.p[0],
   };
 }
 
 /** What the job consists of, in one line of its page. */
-export function mainTask(a: Pick<Answers, 'edu'>, id: string): I18n | undefined {
-  const [fr, en] = (['fr', 'en'] as const).map((l) => careerPlan(a, id, '', l)?.missions[0]);
+export function mainTask(id: string): I18n | undefined {
+  const [fr, en] = (['fr', 'en'] as const).map((l) => careerPlan(id, '', l)?.missions[0]);
   return fr && en ? { fr, en } : undefined;
 }
 

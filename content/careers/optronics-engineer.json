@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur optronique associe optique, détecteurs et électronique pour concevoir ou intégrer des caméras, des lidars ou des chaînes de détection de charges utiles spatiales. Les offres consultées demandent un diplôme d'ingénieur ou un master (ou un doctorat chez Thales et YellowScan), de trois à cinq ans d'expérience (non chiffrée chez Astek), et souvent des tests, de l'intégration ou de l'architecture de système. Le doctorat est accepté mais jamais seul requis.",
+    "summary": "L'ingénieur optronique associe optique, détecteurs et électronique pour concevoir ou intégrer des caméras, des lidars ou des chaînes de détection de charges utiles spatiales. Les offres consultées demandent un diplôme d'ingénieur ou un bac plus cinq (ou un doctorat chez Thales et YellowScan), de trois à cinq ans d'expérience (non chiffrée chez Astek), et souvent des tests, de l'intégration ou de l'architecture de système. Le doctorat est accepté mais jamais seul requis.",
     "week": [
       "Aligner, intégrer et régler un système optique et optronique.",
       "Définir et exécuter des essais de caractérisation et de validation.",
@@ -83,9 +83,9 @@
     ],
     "routes": [
       "L'offre de Thales à Cannes (architecture d'une chaîne de détection pour charge utile optique) demande quatre à cinq ans en optronique, capteurs d'images ou caméras, avec un diplôme d'école d'ingénieurs, un doctorat ou un diplôme universitaire en optronique, optique ou semi-conducteurs ; une habilitation de défense est requise.",
-      "L'offre d'Astek à Aix-en-Provence demande un diplôme d'ingénieur ou un master en optique, photonique, optronique ou physique appliquée, avec une expérience prouvée de développement ou d'intégration de systèmes optiques, sans durée précisée.",
+      "L'offre d'Astek à Aix-en-Provence demande un diplôme d'ingénieur ou un bac plus cinq en optique, photonique, optronique ou physique appliquée, avec une expérience prouvée de développement ou d'intégration de systèmes optiques, sans durée précisée.",
       "L'offre d'ARIAL Industries à Massy demande trois ans au moins comme ingénieur système ou de vérification et validation sur des produits optroniques industriels, pour des projets de défense.",
-      "L'offre de YellowScan, près de Montpellier, aujourd'hui clôturée, acceptait un master, un doctorat ou une expérience équivalente, mais demandait cinq ans dans des postes similaires."
+      "L'offre de YellowScan, près de Montpellier, aujourd'hui clôturée, acceptait un bac plus cinq, un doctorat ou une expérience équivalente, mais demandait cinq ans dans des postes similaires."
     ],
     "salary": {
       "items": [
@@ -102,7 +102,7 @@
       "PME d'instruments optiques comme YellowScan, près de Montpellier."
     ],
     "edge": [
-      "Une thèse en optique, en physique des détecteurs ou en imagerie correspond aux diplômes cités par Thales (doctorat) et YellowScan (master ou doctorat).",
+      "Une thèse en optique, en physique des détecteurs ou en imagerie correspond aux diplômes cités par Thales (doctorat) et YellowScan (bac plus cinq ou doctorat).",
       "Une pratique des bancs de mesure, de la simulation optique et de la caractérisation de capteurs, citées par Astek et Thales."
     ],
     "pitfalls": [
@@ -126,7 +126,7 @@
         "Rédiger les documents techniques et les justifications, et contribuer aux réponses à appel d'offres (Astek)."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master en optique, photonique, optronique ou électronique ; un doctorat est accepté par YellowScan et Thales.",
+        "Diplôme d'ingénieur ou bac plus cinq en optique, photonique, optronique ou électronique ; un doctorat est accepté par YellowScan et Thales.",
         "Trois ans (ARIAL), quatre à cinq ans (Thales), cinq ans (YellowScan) ; durée non précisée chez Astek.",
         "Optique, simulation optique, caractérisation de capteurs, FPGA, outils de CAO, DOORS ou MBSE selon l'offre.",
         "Anglais requis ; habilitation de défense pour Thales."
@@ -140,7 +140,7 @@
     }
   },
   "en": {
-    "summary": "The optronics engineer combines optics, detectors and electronics to design or integrate cameras, lidars or space payload detection chains. The ads consulted ask for an engineering degree or a master's (or a PhD at Thales and YellowScan), three to five years of experience (not quantified at Astek), and often testing, integration or system architecture. A PhD is accepted but never required on its own.",
+    "summary": "The optronics engineer combines optics, detectors and electronics to design or integrate cameras, lidars or space payload detection chains. The ads consulted ask for an engineering degree or a five-year degree (or a PhD at Thales and YellowScan), three to five years of experience (not quantified at Astek), and often testing, integration or system architecture. A PhD is accepted but never required on its own.",
     "week": [
       "Align, integrate and adjust an optical and optronic system.",
       "Define and run characterisation and validation tests.",
@@ -176,7 +176,7 @@
     ],
     "routes": [
       "The Thales ad in Cannes (architecture of a detection chain for an optical payload) asks for four to five years in optronics, image sensors or cameras, with an engineering school degree, a PhD or a university degree in optronics, optics or semiconductors; a defence clearance is required.",
-      "The Astek ad in Aix-en-Provence asks for an engineering degree or a master's in optics, photonics, optronics or applied physics, with proven experience in developing or integrating optical systems, no duration stated.",
+      "The Astek ad in Aix-en-Provence asks for an engineering degree or a five-year degree in optics, photonics, optronics or applied physics, with proven experience in developing or integrating optical systems, no duration stated.",
       "The ARIAL Industries ad in Massy asks for at least three years as a systems or verification and validation engineer on industrial optronic products, for defence projects.",
       "The YellowScan ad near Montpellier, now closed, accepted a five-year degree, a PhD or equivalent experience, but asked for five years in similar posts."
     ],
@@ -219,7 +219,7 @@
         "Write technical documents and justifications, and contribute to tender responses (Astek)."
       ],
       "profile": [
-        "Engineering degree or master's in optics, photonics, optronics or electronics; a PhD is accepted by YellowScan and Thales.",
+        "Engineering degree or five-year degree in optics, photonics, optronics or electronics; a PhD is accepted by YellowScan and Thales.",
         "Three years (ARIAL), four to five years (Thales), five years (YellowScan); duration not stated at Astek.",
         "Optics, optical simulation, sensor characterisation, FPGA, CAD tools, DOORS or MBSE depending on the ad.",
         "English required; defence clearance for Thales."

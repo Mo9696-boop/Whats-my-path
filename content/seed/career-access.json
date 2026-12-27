@@ -100,7 +100,6 @@
   "quote": "Deux ans d'expérience minimum en formulation dans l'offre cosmétique",
   "mixed": true,
   "bridge": [
-   "cosmetic-formulator",
    "analytical-development-scientist"
   ]
  },
@@ -202,18 +201,6 @@
   "mixed": true,
   "bridge": [
    "analytical-development-scientist"
-  ]
- },
- "competitive-intelligence-analyst": {
-  "entry": "some",
-  "years": 2,
-  "degree": "master",
-  "quote": "Une première expérience en écoute des réseaux sociaux, en veille stratégique ou en analyse de marché, ou de cinq à huit ans pour les postes plus confirmés.",
-  "mixed": true,
-  "bridge": [
-   "business-development-manager-life-sciences",
-   "market-access-manager",
-   "innovation-manager"
   ]
  },
  "clinical-research-associate": {
@@ -463,7 +450,7 @@
   "entry": "some",
   "years": 2,
   "degree": "master",
-  "quote": "Les annonces lues demandent un master ou un diplôme d'ingénieur, pas un doctorat, et une expérience industrielle.",
+  "quote": "Les annonces lues demandent un bac plus cinq ou un diplôme d'ingénieur, pas un doctorat, et une expérience industrielle.",
   "mixed": true,
   "bridge": [
    "process-development-scientist"
@@ -712,30 +699,6 @@
    "analytical-development-scientist"
   ]
  },
- "cosmetic-formulator": {
-  "entry": "some",
-  "years": 1,
-  "degree": "bachelor",
-  "quote": "avec un à deux ans de formulation en cosmétique",
-  "mixed": true,
-  "bridge": [
-   "formulation-engineer",
-   "sensory-analyst",
-   "cosmetic-safety-assessor"
-  ]
- },
- "cosmetic-packaging-engineer": {
-  "entry": "some",
-  "years": 2,
-  "degree": "unstated",
-  "quote": "Au moins deux ans d'expérience, de préférence en cosmétique sur un poste similaire.",
-  "mixed": true,
-  "bridge": [
-   "composites-polymers-engineer",
-   "industrial-methods-engineer",
-   "cosmetic-formulator"
-  ]
- },
  "cosmetic-safety-assessor": {
   "entry": "some",
   "years": 3,
@@ -791,20 +754,8 @@
    }
   },
   "bridge": [
-   "food-quality-safety-specialist",
    "industrial-methods-engineer",
    "sensory-analyst"
-  ]
- },
- "food-quality-safety-specialist": {
-  "entry": "open",
-  "years": 0,
-  "degree": "bachelor",
-  "quote": "jeunes diplômés acceptés pour Prosol",
-  "mixed": true,
-  "bridge": [
-   "food-regulatory-affairs-specialist",
-   "agri-food-process-engineer"
   ]
  },
  "food-regulatory-affairs-specialist": {
@@ -815,20 +766,7 @@
   "mixed": true,
   "bridge": [
    "regulatory-affairs-specialist",
-   "food-quality-safety-specialist",
    "regulatory-toxicologist"
-  ]
- },
- "flavorist": {
-  "entry": "some",
-  "years": 1,
-  "degree": "master",
-  "quote": "avec une première expérience d'un à trois ans en aromatique",
-  "mixed": true,
-  "bridge": [
-   "cosmetic-formulator",
-   "sensory-analyst",
-   "agri-food-process-engineer"
   ]
  },
  "sensory-analyst": {
@@ -838,8 +776,6 @@
   "quote": "Expérience : au moins un an chez L'Oréal",
   "mixed": true,
   "bridge": [
-   "flavorist",
-   "cosmetic-formulator",
    "agri-food-process-engineer"
   ]
  },
@@ -865,7 +801,6 @@
   "quote": "idéalement de cinq à sept ans ou davantage",
   "bridge": [
    "agronomy-r-d-engineer",
-   "food-quality-safety-specialist",
    "formulation-engineer"
   ],
   "specialty": [
@@ -889,7 +824,6 @@
    }
   },
   "bridge": [
-   "food-quality-safety-specialist",
    "biotechnology-engineer",
    "microbiologist"
   ]
@@ -898,7 +832,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "l'annonce d'une start-up de thérapie génique accepte un doctorat récent ou un master pour un poste de biologie computationnelle d'entrée",
+  "quote": "l'annonce d'une start-up de thérapie génique accepte un doctorat récent ou un bac plus cinq pour un poste de biologie computationnelle d'entrée",
   "mixed": true,
   "bridge": [
    "computational-biologist-chemoinformatician",
@@ -1025,7 +959,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "L'annonce junior consultée (clôturée) acceptait un master ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
+  "quote": "L'annonce junior consultée (clôturée) acceptait un bac plus cinq ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
   "mixed": true,
   "bridge": [
    "ai-engineer",
@@ -1124,7 +1058,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "l'annonce de Quandela demande un doctorat en optique quantique, en optique ou en photonique, un master avec des réalisations remarquables pouvant être considéré",
+  "quote": "l'annonce de Quandela demande un doctorat en optique quantique, en optique ou en photonique, un bac plus cinq avec des réalisations remarquables pouvant être considéré",
   "mixed": true,
   "bridge": [
    "applied-mathematics-engineer",
@@ -1435,7 +1369,7 @@
   "entry": "some",
   "years": 2,
   "degree": "master",
-  "quote": "demande un niveau master ou ingénieur et de deux à cinq ans d'expérience",
+  "quote": "demande un niveau bac plus cinq ou ingénieur et de deux à cinq ans d'expérience",
   "mixed": true,
   "bridge": [
    "semiconductor-process-engineer",
@@ -2357,26 +2291,7 @@
   "quote": "Au moins dix ans de vente dans la santé, dont au moins cinq de management de managers",
   "manages": true,
   "bridge": [
-   "business-development-manager-life-sciences",
-   "hospital-pharmaceutical-sales-rep"
-  ]
- },
- "hospital-pharmaceutical-sales-rep": {
-  "entry": "some",
-  "years": 2,
-  "degree": "bachelor",
-  "quote": "Plus de deux ans d'expérience de vente ou de visite, idéalement dans le médical ou le paramédical.",
-  "credential": {
-   "id": "other",
-   "legal": true,
-   "always": false,
-   "label": {
-    "fr": "Titre de visiteur médical",
-    "en": "Medical sales representative qualification"
-   }
-  },
-  "bridge": [
-   "medical-science-liaison-msl"
+   "business-development-manager-life-sciences"
   ]
  },
  "technical-services-director": {
@@ -2502,7 +2417,7 @@
   "entry": "open",
   "years": 0,
   "degree": "master",
-  "quote": "Le poste junior consulté, chez ELDA, demande un master en TAL ou en linguistique",
+  "quote": "Le poste junior consulté, chez ELDA, demande un bac plus cinq en TAL ou en linguistique",
   "mixed": true,
   "bridge": [
    "machine-learning-engineer",
@@ -2581,7 +2496,6 @@
   "quote": "L'offre de Sahar demande une expérience en OSINT d'une à trois années",
   "mixed": true,
   "bridge": [
-   "competitive-intelligence-analyst",
    "foresight-strategic-planner",
    "public-affairs-consultant"
   ]
@@ -2668,8 +2582,7 @@
   "mixed": true,
   "bridge": [
    "ux-researcher",
-   "consumer-insights-manager",
-   "competitive-intelligence-analyst"
+   "consumer-insights-manager"
   ]
  },
  "ip-legal-counsel": {
@@ -2753,54 +2666,6 @@
    "environment-climate-consultant",
    "csr-esg-manager"
   ]
- },
- "localization-project-manager": {
-  "entry": "some",
-  "years": 2,
-  "degree": "bachelor",
-  "quote": "Raptrad souhaite deux à trois ans d’expérience",
-  "bridge": [
-   "computational-linguist",
-   "instructional-designer"
-  ],
-  "specialty": [
-   "translation"
-  ]
- },
- "publishing-editor": {
-  "entry": "some",
-  "years": 3,
-  "degree": "master",
-  "quote": "le poste audio de Gallimard Jeunesse, en CDD, en demande trois au minimum, alternance et stages compris",
-  "mixed": true,
-  "bridge": [
-   "instructional-designer",
-   "competitive-intelligence-analyst"
-  ],
-  "specialty": [
-   "publishing"
-  ]
- },
- "records-manager-archivist": {
-  "entry": "open",
-  "years": 0,
-  "degree": "bachelor",
-  "quote": "recrute un chef de projet titulaire d’un master en archivistique et accepte les débutants",
-  "mixed": true,
-  "bridge": [
-   "data-protection-officer-health",
-   "competitive-intelligence-analyst",
-   "preventive-archaeologist"
-  ],
-  "credential": {
-   "id": "archives-degree",
-   "legal": false,
-   "always": true,
-   "label": {
-    "fr": "Diplôme en archivistique ou en gestion de l'information",
-    "en": "Degree in archives or information management"
-   }
-  }
  },
  "exhibition-cultural-project-manager": {
   "entry": "some",

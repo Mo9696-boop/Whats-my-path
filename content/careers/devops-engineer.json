@@ -80,7 +80,7 @@
       }
     ],
     "routes": [
-      "Parmi les annonces consultées, l'une demande un master en informatique, en ingénierie ou en technologies de l'information ; les deux autres ne précisent pas de diplôme.",
+      "Parmi les annonces consultées, l'une demande un bac plus cinq en informatique, en ingénierie ou en technologies de l'information ; les deux autres ne précisent pas de diplôme.",
       "Les annonces demandent plus de quatre ou cinq ans d'expérience, acquis en société de services, en start-up ou en grande entreprise, pour l'une, plus de trois ans de cloud, de DevOps, de plateforme ou de fiabilité pour une autre, et ne précisent pas d'expérience pour la troisième : ce n'est pas un métier de premier poste direct.",
       "Une thèse qui vous a fait administrer un cluster de calcul sous Linux, écrire des scripts d'automatisation et déployer des conteneurs est une preuve de pratique : montrez-la avec du code et une infrastructure décrite en Terraform."
     ],
@@ -122,7 +122,7 @@
         "Documenter et partager les connaissances, et servir de lien entre infrastructure et développement."
       ],
       "profile": [
-        "Un master en informatique, en ingénierie ou en technologies de l'information pour l'une des annonces ; pas de diplôme précisé pour les autres.",
+        "Un bac plus cinq en informatique, en ingénierie ou en technologies de l'information pour l'une des annonces ; pas de diplôme précisé pour les autres.",
         "Plus de trois à plus de quatre ou cinq ans d'expérience selon l'annonce ; non précisé pour la troisième.",
         "Terraform ou un autre outil d'infrastructure comme code, Kubernetes, Docker, Ansible, un cloud (AWS, GCP ou Azure).",
         "Linux solide, scripts Python et Bash, GitLab CI/CD, supervision (Grafana, Prometheus, Datadog).",
@@ -180,7 +180,7 @@
       }
     ],
     "routes": [
-      "Among the ads consulted, one asks for a master's in computer science, engineering or information technology; the other two do not state a degree.",
+      "Among the ads consulted, one asks for a five-year degree in computer science, engineering or information technology; the other two do not state a degree.",
       "The ads ask for more than four or five years of experience, gained at an IT services firm, a start-up or a large company, for one, more than three years of cloud, DevOps, platform or reliability work for another, and state no experience for the third: this is not a direct first-post career.",
       "A PhD during which you administered a compute cluster on Linux, wrote automation scripts and deployed containers is proof of practice: show it with code and infrastructure described in Terraform."
     ],
@@ -222,7 +222,7 @@
         "Document and share knowledge, and act as the link between infrastructure and development."
       ],
       "profile": [
-        "A master's in computer science, engineering or information technology for one of the ads; no degree stated for the others.",
+        "A five-year degree in computer science, engineering or information technology for one of the ads; no degree stated for the others.",
         "More than three to more than four or five years of experience depending on the ad; not stated for the third.",
         "Terraform or another infrastructure-as-code tool, Kubernetes, Docker, Ansible, a cloud (AWS, GCP or Azure).",
         "Solid Linux, Python and Bash scripting, GitLab CI/CD, monitoring (Grafana, Prometheus, Datadog).",

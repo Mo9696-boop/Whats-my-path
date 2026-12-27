@@ -82,7 +82,7 @@
     ],
     "routes": [
       "Moteurs d'avion : l'offre de Safran Aircraft Engines, au bureau d'études Intégration des systèmes externes et de l'ensemble propulsif (Direction des systèmes propulsifs), est affichée ouverte à tous niveaux d'expérience, avec une spécialisation en conception mécanique et CATIA.",
-      "Essais de moteurs-fusées : l'offre bordelaise de CTS demande un diplôme d'ingénieur, un master ou un doctorat en aéronautique, spatial ou mécanique, avec au moins trois ans d'essais propulsion ou domaine connexe, de solides connaissances en propulsion, en chimie de la propulsion, en thermodynamique et en mécanique des fluides.",
+      "Essais de moteurs-fusées : l'offre bordelaise de CTS demande un diplôme d'ingénieur, un bac plus cinq ou un doctorat en aéronautique, spatial ou mécanique, avec au moins trois ans d'essais propulsion ou domaine connexe, de solides connaissances en propulsion, en chimie de la propulsion, en thermodynamique et en mécanique des fluides.",
       "Système propulsif d'avion : l'offre toulousaine de Michael Page, pour une entreprise aéronautique innovante, demande au moins huit ans d'expérience dans l'ingénierie des systèmes propulsifs alors que l'en-tête de l'Apec affiche « aucune expérience exigée » ; c'est un poste de pilotage, pas d'entrée."
     ],
     "salary": {
@@ -126,7 +126,7 @@
         "Rédiger les spécifications, suivre les fournisseurs et préparer les dossiers de certification."
       ],
       "profile": [
-        "Diplôme d'ingénieur en aéronautique, en mécanique des fluides ou équivalent ; master ou doctorat cités dans l'offre d'essais spatiaux.",
+        "Diplôme d'ingénieur en aéronautique, en mécanique des fluides ou équivalent ; bac plus cinq ou doctorat cités dans l'offre d'essais spatiaux.",
         "Expérience : huit ans minimum pour le système propulsif d'avion ; deux ans à l'en-tête et trois ans dans le texte de l'offre d'essais ; tous niveaux à l'en-tête pour l'intégration chez le motoriste.",
         "Connaissances en propulsion, chimie de la propulsion, thermodynamique, mécanique des fluides et turbomachines.",
         "CAO (CATIA, Siemens NX), maquette numérique, outils de calcul de propulsion, Python apprécié.",
@@ -180,7 +180,7 @@
     ],
     "routes": [
       "Aircraft engines: the Safran Aircraft Engines ad, in the design office Integration of external systems and the propulsion assembly (Propulsion Systems Division), is shown open to all experience levels, with a specialisation in mechanical design and CATIA.",
-      "Rocket engine testing: the Bordeaux ad from CTS asks for an engineering degree, a master's or a doctorate in aeronautics, space or mechanics, with at least three years of propulsion testing or a related field, solid knowledge of propulsion, propulsion chemistry, thermodynamics and fluid mechanics.",
+      "Rocket engine testing: the Bordeaux ad from CTS asks for an engineering degree, a five-year degree or a doctorate in aeronautics, space or mechanics, with at least three years of propulsion testing or a related field, solid knowledge of propulsion, propulsion chemistry, thermodynamics and fluid mechanics.",
       "Aircraft propulsion system: the Toulouse ad from Michael Page, for an innovative aerospace company, asks for at least eight years of experience in propulsion systems engineering while the Apec header shows \"no experience required\"; it is a leadership post, not an entry one."
     ],
     "salary": {
@@ -224,7 +224,7 @@
         "Write specifications, follow suppliers and prepare certification files."
       ],
       "profile": [
-        "Engineering degree in aeronautics, fluid mechanics or equivalent; master's or doctorate cited in the space test ad.",
+        "Engineering degree in aeronautics, fluid mechanics or equivalent; five-year degree or doctorate cited in the space test ad.",
         "Experience: eight years minimum for the aircraft propulsion system; two years in the header and three years in the text of the test ad; all levels in the header for integration at the engine maker.",
         "Knowledge of propulsion, propulsion chemistry, thermodynamics, fluid mechanics and turbomachinery.",
         "CAD (CATIA, Siemens NX), digital mock-up, propulsion calculation tools, Python appreciated.",

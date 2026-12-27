@@ -12,11 +12,7 @@
   ],
   "search": "ingénieur formulation",
   "research": false,
-  "related": [
-    "formulation-galenical-scientist",
-    "cosmetic-formulator",
-    "analytical-development-scientist"
-  ],
+  "related": ["formulation-galenical-scientist", "analytical-development-scientist", "agri-food-process-engineer"],
   "sources": [
     {
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
@@ -42,7 +38,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur formulation met au point la composition d'un produit : il choisit les ingrédients, règle leurs proportions et vérifie que le produit reste stable, compatible avec son conditionnement et fabricable. Le métier existe dans le médicament, mais les offres consultées sont surtout en cosmétique et en chimie industrielle, ce qui élargit les postes accessibles à un docteur ou à un master.",
+    "summary": "L'ingénieur formulation met au point la composition d'un produit : il choisit les ingrédients, règle leurs proportions et vérifie que le produit reste stable, compatible avec son conditionnement et fabricable. Le métier existe dans le médicament, mais les offres consultées sont surtout en cosmétique et en chimie industrielle, ce qui élargit les postes accessibles à un docteur ou à un bac plus cinq.",
     "week": [
       "Proposer et développer des formules à partir d'un brief ou d'un cahier des charges de performance.",
       "Mener des essais de laboratoire, des ajustements, des tests de stabilité et de compatibilité avec le conditionnement.",
@@ -77,7 +73,7 @@
       }
     ],
     "routes": [
-      "Avec un master en chimie ou en génie chimique et au moins quatre ans de formulation et d'industrialisation : c'est le profil de l'offre d'expert formulation d'une PME de chimie industrielle.",
+      "Avec un bac plus cinq en chimie ou en génie chimique et au moins quatre ans de formulation et d'industrialisation : c'est le profil de l'offre d'expert formulation d'une PME de chimie industrielle.",
       "Avec au moins deux ans d'expérience en formulation cosmétique : l'offre d'une marque de cosmétiques demande un niveau cadre et ne précise aucun diplôme.",
       "Par le médicament : l'offre d'un développeur de systèmes d'administration demande dix ans d'expérience de développement de produit médicamenteux, ce n'est donc pas une entrée directe.",
       "Après une thèse CIFRE dans une équipe de formulation, pour acquérir l'expérience industrielle que ces offres demandent."
@@ -125,7 +121,7 @@
       ],
       "profile": [
         "Deux ans d'expérience minimum en formulation dans l'offre cosmétique ; quatre ans de formulation et d'industrialisation en chimie dans l'offre de chimie industrielle.",
-        "Un master en chimie ou en génie chimique dans l'offre de chimie industrielle ; aucun diplôme précisé dans l'offre cosmétique.",
+        "Un bac plus cinq en chimie ou en génie chimique dans l'offre de chimie industrielle ; aucun diplôme précisé dans l'offre cosmétique.",
         "La pratique des essais de stabilité, des tests de compatibilité avec le conditionnement et des essais physiques, chimiques et mécaniques.",
         "Créativité, proactivité et coordination avec les autres équipes, selon l'offre cosmétique.",
         "L'anglais est un plus dans l'offre cosmétique."
@@ -138,7 +134,7 @@
     }
   },
   "en": {
-    "summary": "A formulation engineer works out the composition of a product: choosing the ingredients, adjusting their proportions and checking that the product stays stable, compatible with its packaging and manufacturable. The job exists in medicines, but the ads consulted are mostly in cosmetics and industrial chemistry, which widens the posts open to a PhD or a master's graduate.",
+    "summary": "A formulation engineer works out the composition of a product: choosing the ingredients, adjusting their proportions and checking that the product stays stable, compatible with its packaging and manufacturable. The job exists in medicines, but the ads consulted are mostly in cosmetics and industrial chemistry, which widens the posts open to a PhD or a five-year degree graduate.",
     "week": [
       "Propose and develop formulas from a brief or a performance specification.",
       "Run lab trials, adjustments, and stability and packaging compatibility tests.",
@@ -173,7 +169,7 @@
       }
     ],
     "routes": [
-      "With a master's in chemistry or chemical engineering and at least four years of formulation and industrialisation: this is the profile of an industrial chemistry SME's formulation expert ad.",
+      "With a five-year degree in chemistry or chemical engineering and at least four years of formulation and industrialisation: this is the profile of an industrial chemistry SME's formulation expert ad.",
       "With at least two years of experience in cosmetic formulation: a cosmetics brand's ad asks for manager level and states no degree.",
       "Through medicines: a drug delivery system developer's ad asks for ten years of drug product development, so it is not a direct entry.",
       "After a CIFRE PhD in a formulation team, to gain the industry experience these ads ask for."
@@ -221,7 +217,7 @@
       ],
       "profile": [
         "Two years of experience minimum in formulation in the cosmetics ad; four years of formulation and industrialisation in chemistry in the industrial chemistry ad.",
-        "A master's in chemistry or chemical engineering in the industrial chemistry ad; no degree stated in the cosmetics ad.",
+        "A five-year degree in chemistry or chemical engineering in the industrial chemistry ad; no degree stated in the cosmetics ad.",
         "Practice of stability trials, packaging compatibility tests and physical, chemical and mechanical tests.",
         "Creativity, proactivity and coordination with other teams, according to the cosmetics ad.",
         "English is a plus in the cosmetics ad."

@@ -1,6 +1,6 @@
 // Open services read directly by the visitor's browser: addresses to call and what is kept of each answer. No DOM here.
 //   employers    recherche-entreprises.api.gouv.fr
-//   training     opendata.caissedesdepots.fr (Mon Compte Formation), catalogue-apprentissage.intercariforef.org
+//   training     opendata.caissedesdepots.fr (Mon Compte Formation)
 //   publications api.hal.science, pub.orcid.org, api.crossref.org
 // A value the service does not give stays null, and the pages say so. Limits and terms: docs/integrations.md.
 const Sources=(()=>{
@@ -40,25 +40,15 @@ const Sources=(()=>{
   const MCF_FIELDS='intitule_formation,nom_of,intitule_certification,libelle_niveau_sortie_formation,type_referentiel,code_rncp,code_inventaire,nom_departement,nb_session_a_distance,nombre_heures_total_mean,frais_ttc_tot_min,frais_ttc_tot_max,date_extract';
   const rncp=c=>/^\d+$/.test(c||'')?`https://www.francecompetences.fr/recherche/rncp/${c}/`:null;
   const rs=c=>/^\d+$/.test(c||'')?`https://www.francecompetences.fr/recherche/rs/${c}/`:null;
-  // courses that lead to a level under the bachelor's degree are left out: the readers have more. Short ones give no level.
+  // levels under bac +3 and bac +5 university degrees are left out: the readers have more. Short courses give no level.
   const DEGREES=['BAC+3 ou 4 : licence, master 1, maîtrise (NIVEAU 6)','BAC+5 : grade master, DEA, DESS, ingénieur... (NIVEAU 7)','BAC+8 : doctorat... (NIVEAU 8)'];
   function continuingUrl({q,dep,short}){
     const s=String(q).replace(/["\\]/g,' ').trim();
-    return MCF+new URLSearchParams({where:`(search(intitule_formation,"${s}") or search(intitule_certification,"${s}")) and nb_session_active>0 and `+(short?'libelle_niveau_sortie_formation is null':`libelle_niveau_sortie_formation in (${DEGREES.map(x=>`"${x}"`).join(',')})`)+(/^(\d{2,3}|2[AB])$/.test(dep||'')?` and (code_departement="${dep}" or nb_session_a_distance>0)`:''),select:MCF_FIELDS,limit:'60'});
+    return MCF+new URLSearchParams({where:`(search(intitule_formation,"${s}") or search(intitule_certification,"${s}")) and nb_session_active>0 and `+(short?'libelle_niveau_sortie_formation is null':`libelle_niveau_sortie_formation in (${DEGREES.map(x=>`"${x}"`).join(',')}) and not search(intitule_certification,"master")`)+(/^(\d{2,3}|2[AB])$/.test(dep||'')?` and (code_departement="${dep}" or nb_session_a_distance>0)`:''),select:MCF_FIELDS,limit:'60'});
   }
-  const course=r=>({title:text(r.intitule_formation),provider:text(r.nom_of),place:text(r.nom_departement),remote:r.nb_session_a_distance>0,level:text(r.libelle_niveau_sortie_formation),certificate:text(r.intitule_certification),
+  const course=r=>({title:text(r.intitule_formation),provider:text(r.nom_of),place:text(r.nom_departement),remote:r.nb_session_a_distance>0,level:text(String(r.libelle_niveau_sortie_formation||'').split(' :')[0]),certificate:text(r.intitule_certification),
     hours:r.nombre_heures_total_mean>0?Math.round(r.nombre_heures_total_mean):null,min:r.frais_ttc_tot_min>0?Math.round(r.frais_ttc_tot_min):null,max:r.frais_ttc_tot_max>0?Math.round(r.frais_ttc_tot_max):null,url:rncp(r.code_rncp)||rs(r.code_inventaire),date:text(r.date_extract)});
   async function continuing(o){const d=await get(continuingUrl(o));return{total:d.total_count||0,items:(d.results||[]).map(course).filter(x=>x.title)};}
-  const LEVELS=['6 (Licence, BUT...)','7 (Master, titre ingénieur...)'];
-  // whole words: « data » must not find « mandataire »
-  const apprenticeshipUrl=({q,dep})=>'https://catalogue-apprentissage.intercariforef.org/api/v1/entity/formations?'+new URLSearchParams({
-    query:JSON.stringify({published:true,niveau:{$in:LEVELS},...(dep?{num_departement:dep}:{}),$or:[{$and:words(q).map(w=>whole('intitule_long',w))},{$and:accented(q).map(w=>whole('intitule_rco',w))}]}),limit:'60'});
-  // the long title is in capitals without accents, the other one is written normally
-  const accented=q=>String(q).match(/[\p{L}\p{N}]+/gu)||[];
-  const whole=(field,w)=>({[field]:{$regex:`(^|[^\\p{L}\\p{N}])${w}([^\\p{L}\\p{N}]|$)`,$options:'i'}});
-  const degree=r=>({title:text(r.intitule_rco)||text(r.intitule_long),provider:text(r.etablissement_formateur_entreprise_raison_sociale),place:text([r.localite,r.nom_departement].filter(Boolean).join(', ')),level:text(r.niveau),
-    url:web(r.onisep_url)||rncp(String(r.rncp_code||'').replace(/^RNCP/,'')),starts:[].concat(r.date_debut||[]).map(d=>String(d).slice(0,10)).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).sort(),date:String(r.last_update_at||'').slice(0,10)||null});
-  async function apprenticeship(o){if(!words(o.q).length)return{total:0,items:[]};const d=await get(apprenticeshipUrl(o));return{total:d.pagination?.total||0,items:(d.formations||[]).map(degree).filter(x=>x.title)};}
 
   // ── publications ──
   /** What the reader typed: a DOI, an ORCID iD, a HAL document or an idHAL. A name is refused: two people can share it. */
@@ -107,5 +97,5 @@ const Sources=(()=>{
       ?[p.authors.length?p.authors.join(', ')+(p.year?` (${p.year}).`:'.'):p.year?`(${p.year}).`:null,dot(title),at?at+'.':null,link].filter(Boolean).join(' ')
       :[dot(title),[p.where,p.year].filter(Boolean).join(', ')+(p.where||p.year?'.':''),link].filter(Boolean).join(' ');
   }
-  return{employersUrl,employer,employers,continuingUrl,course,continuing,apprenticeshipUrl,degree,apprenticeship,identify,halUrl,halDoc,crossrefDoc,orcidDoc,crossref,publications,varied,cite,HAL_ROWS,PER_PAGE};
+  return{employersUrl,employer,employers,continuingUrl,course,continuing,identify,halUrl,halDoc,crossrefDoc,orcidDoc,crossref,publications,varied,cite,HAL_ROWS,PER_PAGE};
 })();

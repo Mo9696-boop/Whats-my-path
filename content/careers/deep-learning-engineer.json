@@ -71,8 +71,8 @@
       }
     ],
     "routes": [
-      "Un master, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent est demandé dans l'annonce de santé numérique ; un doctorat est explicitement accepté.",
-      "Pour le poste senior consulté, cinq ans d'expérience pratique en data science sont demandés. L'annonce junior consultée (clôturée) acceptait un master ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
+      "Un bac plus cinq, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent est demandé dans l'annonce de santé numérique ; un doctorat est explicitement accepté.",
+      "Pour le poste senior consulté, cinq ans d'expérience pratique en data science sont demandés. L'annonce junior consultée (clôturée) acceptait un bac plus cinq ou un doctorat avec une première expérience du deep learning appliqué à l'image, y compris un projet personnel.",
       "Beaucoup d'annonces s'intitulent « computer vision scientist » ou « research engineer » : cherchez aussi sous ces titres."
     ],
     "salary": {
@@ -111,7 +111,7 @@
         "Co-signer des publications scientifiques."
       ],
       "profile": [
-        "Un master, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent.",
+        "Un bac plus cinq, un diplôme d'ingénieur ou un doctorat dans un domaine pertinent.",
         "Cinq ans d'expérience pratique en data science.",
         "Maîtrise de l'apprentissage automatique, d'un cadre d'apprentissage profond, de Python et de SQL.",
         "Français et anglais courants.",
@@ -160,8 +160,8 @@
       }
     ],
     "routes": [
-      "A master's, an engineering degree or a doctorate in a relevant field is asked for in the digital health ad; a doctorate is explicitly accepted.",
-      "For the senior post consulted, five years of hands-on data science are asked for. The junior ad consulted (closed) accepted a master's or a doctorate with a first experience of deep learning applied to images, a personal project included.",
+      "A five-year degree, an engineering degree or a doctorate in a relevant field is asked for in the digital health ad; a doctorate is explicitly accepted.",
+      "For the senior post consulted, five years of hands-on data science are asked for. The junior ad consulted (closed) accepted a five-year degree or a doctorate with a first experience of deep learning applied to images, a personal project included.",
       "Many ads are titled « computer vision scientist » or « research engineer »: search under those titles too."
     ],
     "salary": {
@@ -200,7 +200,7 @@
         "Co-author scientific publications."
       ],
       "profile": [
-        "A master's, an engineering degree or a doctorate in a relevant field.",
+        "A five-year degree, an engineering degree or a doctorate in a relevant field.",
         "Five years of hands-on data science experience.",
         "Command of machine learning, a deep learning framework, Python and SQL.",
         "Fluent French and English.",

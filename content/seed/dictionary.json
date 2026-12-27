@@ -131,17 +131,6 @@
       }
     },
     {
-      "id": "stage-m2",
-      "cat": "parcours",
-      "tags": {
-        "edu": [
-          "ms",
-          "mg"
-        ]
-      },
-      "core": true
-    },
-    {
       "id": "sujet-these",
       "cat": "parcours",
       "tags": {

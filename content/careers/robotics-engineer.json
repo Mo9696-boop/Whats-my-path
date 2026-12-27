@@ -188,9 +188,9 @@
       }
     ],
     "routes": [
-      "Industrial robotics: the Hays ad, for an industrial company in Chinon, asks for an engineering degree or a master's in robotics, automation or mechatronics, and industrial robotics experience; the Apec header shows three years.",
+      "Industrial robotics: the Hays ad, for an industrial company in Chinon, asks for an engineering degree or a five-year degree in robotics, automation or mechatronics, and industrial robotics experience; the Apec header shows three years.",
       "Robotics and automation: the FED Ingénierie ad, a recruitment firm hiring for an industrial client near Nantes, accepts two to five years of higher education, but requires four years in a similar robotics post, with good knowledge of automation as a must.",
-      "Robotics software and artificial intelligence: the ENGIT ad, an IT services company, targets a master's in computing, robotics, artificial intelligence or embedded systems, with Python, C++, ROS and PyTorch; the Apec header shows one year.",
+      "Robotics software and artificial intelligence: the ENGIT ad, an IT services company, targets a five-year degree in computing, robotics, artificial intelligence or embedded systems, with Python, C++, ROS and PyTorch; the Apec header shows one year.",
       "Systems engineering for military robotics: the Safran ad asks for an engineer with three to five years in systems engineering of complex systems, ideally in robotics or defence."
     ],
     "salary": {
@@ -235,7 +235,7 @@
         "Write the technical documentation and work with the automation, mechanical and software teams and suppliers."
       ],
       "profile": [
-        "An engineering degree or a master's in robotics, automation, mechatronics, computing or embedded systems; one ad accepts from a two-year degree to a master's level.",
+        "An engineering degree or a five-year degree in robotics, automation, mechatronics, computing or embedded systems; one ad accepts from a two-year degree to a five-year degree.",
         "One to four years of experience depending on the ad; the defence ad asks for three to five years in systems engineering.",
         "Mastery of one or more manufacturer environments (KUKA, FANUC, ABB, Stäubli, Yaskawa) and of industrial controllers for industrial robotics.",
         "Python, C++ and ROS for the robotics software posts; machine learning with PyTorch for one of them.",

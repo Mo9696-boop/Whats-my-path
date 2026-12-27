@@ -5,13 +5,15 @@ import { evaluate, type Case } from './evaluate';
 // Floors, not targets: the figures of docs/evaluation.md, so that a change to the engine or the ratings that makes the
 // recommendations worse on the independent cases is seen. The cases are written by an AI: provisional, not a validation.
 const load = (f: string) => JSON.parse(readFileSync(`tests/eval/${f}`, 'utf8')) as Case[];
+// 27 December 2026: the five cases of people with a master's were taken out with that audience (2 working, 3 held-out).
+// On the cases that remain, the figures before and after are the same.
 describe.each([
   // 16 until 25 December 2026: c05 (biology doctor who communicates) got « digital marketing » first, rated open to beginners
   // while its ads ask for two years. Seventeen such ratings were corrected; its new first career is off the adviser's list.
-  ['cases-working.json', { first: 15, three: 16, absurd: 0, ready: 4 }],
+  ['cases-working.json', { first: 13, three: 14, absurd: 0, ready: 4 }],
   // 13 until 24 December 2026: H14 (tempted by wine, no oenologist diploma) got « oenologist » first, which its own case
   // lists as not ready. A job resting on a missing diploma no longer comes first; its next career is off the adviser's list.
-  ['cases-heldout.json', { first: 12, three: 12, absurd: 0, ready: 2 }],
+  ['cases-heldout.json', { first: 10, three: 10, absurd: 0, ready: 2 }],
 ])('%s', (file, min) => {
   const t = evaluate(load(file)).totals;
   it('keeps the first careers suitable', () => {

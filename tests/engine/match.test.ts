@@ -20,7 +20,7 @@ function idealFor(c: Career): Answers {
   const m = matchOf(c);
   const x = accessOf(c);
   return {
-    location: 'FR', edu: (['ms', 'mg', 'ps', 'pg', 'pd'] as const)[Math.min(Math.max(c.min_stage, 3), c.max_stage ?? 4)], timeline: 'lt6',
+    location: 'FR', edu: (['ps', 'pg', 'pd'] as const)[Math.max(0, Math.min(Math.max(c.min_stage, 3), c.max_stage ?? 4) - 2)], timeline: 'lt6',
     field: strongest(m.fields, 1)[0], know: m.skills.map((s) => s.id), exp: 'gt5', lead: 'team', spec: x.specialty ?? ['none'], creds: x.credential ? [x.credential.id] : ['none'], goals: c.goals.slice(0, 3),
     cats: strongest(m.cats, 3), values: ['impact'], workstyle: strongest(m.style, 1)[0], risk: ['stable', 'moderate', 'ambiguity', 'bigswings'][m.risk - 1],
   };
@@ -71,9 +71,10 @@ describe('the ranking', () => {
       { workstyle: 'leading' }, { risk: 'bigswings' },
     ];
     for (const c of changes) expect(top({ ...a, ...c }), JSON.stringify(c)).not.toBe(top(a));
-    // the level of study only counts where the ads ask for a doctorate
+    // a thesis far from finished only counts where the ads ask for a doctorate
     const chemist = idealFor(byId.get('medicinal-chemist')!);
-    expect(top({ ...chemist, edu: 'mg' })).not.toBe(top(chemist));
+    const first = (x: Answers) => scoreCareers(x, content.careers).find((s) => s.id === 'medicinal-chemist')!.score;
+    expect(first({ ...chemist, edu: 'ps', timeline: 'gt18' })).toBeLessThan(first(chemist));
     // and says so for the ones that are not: mood, deadline and country
     const neutral: Partial<Answers>[] = [{ satisfaction: 'excited' }, { timeline: 'gt18' }, { location: 'BE' }];
     for (const c of neutral) expect(top({ ...a, ...c })).toBe(top(a));

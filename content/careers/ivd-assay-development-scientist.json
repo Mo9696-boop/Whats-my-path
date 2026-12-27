@@ -85,9 +85,9 @@
       }
     ],
     "routes": [
-      "Entrée directe : l'offre de Scientist de Bio-Rad à Marnes-la-Coquette demande un master ou un doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, avec de zéro à cinq ans d'expérience en industrie.",
-      "Premier poste dans une entreprise d'instruments ou de réactifs de recherche : l'offre de vérification et développement d'essais de Stilla Technologies acceptait un master ou un doctorat avec deux à cinq ans d'expérience, de préférence en dispositifs médicaux ou en diagnostic.",
-      "Autre point d'entrée : l'offre d'ingénieur R&D en développement d'essais de PCR digitale de Stilla, désormais clôturée, demandait un master en biologie moléculaire ou en biotechnologie et au moins deux ans d'expérience en développement d'essais ou de réactifs ; elle ne mentionnait pas le doctorat."
+      "Entrée directe : l'offre de Scientist de Bio-Rad à Marnes-la-Coquette demande un bac plus cinq ou un doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, avec de zéro à cinq ans d'expérience en industrie.",
+      "Premier poste dans une entreprise d'instruments ou de réactifs de recherche : l'offre de vérification et développement d'essais de Stilla Technologies acceptait un bac plus cinq ou un doctorat avec deux à cinq ans d'expérience, de préférence en dispositifs médicaux ou en diagnostic.",
+      "Autre point d'entrée : l'offre d'ingénieur R&D en développement d'essais de PCR digitale de Stilla, désormais clôturée, demandait un bac plus cinq en biologie moléculaire ou en biotechnologie et au moins deux ans d'expérience en développement d'essais ou de réactifs ; elle ne mentionnait pas le doctorat."
     ],
     "salary": {
       "items": [
@@ -131,7 +131,7 @@
         "Tenir un cahier de laboratoire rigoureux et rédiger rapports techniques, présentations et documents de développement."
       ],
       "profile": [
-        "Master ou doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, biotechnologie ou bio-ingénierie.",
+        "Bac plus cinq ou doctorat en biochimie, immunologie, biologie moléculaire ou cellulaire, biotechnologie ou bio-ingénierie.",
         "De zéro à cinq ans d'expérience en industrie (diagnostic, biotechnologie, sciences de la vie ou dispositifs médicaux).",
         "Connaissance des principes des immunoessais, des méthodes de développement de tests et des techniques analytiques.",
         "Conception d'expériences, analyse de données et résolution de problèmes scientifiques.",
@@ -187,9 +187,9 @@
       }
     ],
     "routes": [
-      "Direct entry: the Bio-Rad Scientist ad in Marnes-la-Coquette asks for a master's or a PhD in biochemistry, immunology, molecular or cell biology, with zero to five years of industry experience.",
-      "First post in a research instruments or reagents company: the Stilla Technologies verification and assay development ad accepted a master's or a PhD with two to five years of experience, preferably in medical devices or diagnostics.",
-      "Another entry point: the Stilla R&D engineer ad for digital PCR assay development, now closed, asked for a master's in molecular biology or biotechnology and at least two years of experience in assay or reagent development; it did not mention the PhD."
+      "Direct entry: the Bio-Rad Scientist ad in Marnes-la-Coquette asks for a five-year degree or a PhD in biochemistry, immunology, molecular or cell biology, with zero to five years of industry experience.",
+      "First post in a research instruments or reagents company: the Stilla Technologies verification and assay development ad accepted a five-year degree or a PhD with two to five years of experience, preferably in medical devices or diagnostics.",
+      "Another entry point: the Stilla R&D engineer ad for digital PCR assay development, now closed, asked for a five-year degree in molecular biology or biotechnology and at least two years of experience in assay or reagent development; it did not mention the PhD."
     ],
     "salary": {
       "items": [
@@ -233,7 +233,7 @@
         "Keep a rigorous lab notebook and write technical reports, presentations and development documents."
       ],
       "profile": [
-        "A master's or PhD in biochemistry, immunology, molecular or cell biology, biotechnology or bioengineering.",
+        "A five-year degree or PhD in biochemistry, immunology, molecular or cell biology, biotechnology or bioengineering.",
         "Zero to five years of industry experience (diagnostics, biotechnology, life sciences or medical devices).",
         "Knowledge of immunoassay principles, test development methods and analytical techniques.",
         "Experimental design, data analysis and scientific problem solving.",

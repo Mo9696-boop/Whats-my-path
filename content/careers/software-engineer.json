@@ -42,7 +42,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur logiciel conçoit, code, teste et fait évoluer des applications en équipe, avec des revues de code et des mises en production régulières. Les annonces consultées demandent un diplôme de niveau bac plus cinq et, selon le poste, une première expérience ou trois ans de pratique ; l'une d'elles vise explicitement des masters en mathématiques, physique ou sciences de la Terre.",
+    "summary": "L'ingénieur logiciel conçoit, code, teste et fait évoluer des applications en équipe, avec des revues de code et des mises en production régulières. Les annonces consultées demandent un diplôme de niveau bac plus cinq et, selon le poste, une première expérience ou trois ans de pratique ; l'une d'elles vise explicitement des diplômes universitaires en mathématiques, physique ou sciences de la Terre.",
     "week": [
       "Développer de nouvelles fonctionnalités en Python ou en TypeScript pour les utilisateurs du produit, avec l'appui d'un développeur senior.",
       "Faire relire son code et respecter les standards de l'équipe, tests automatiques compris.",
@@ -81,8 +81,8 @@
       }
     ],
     "routes": [
-      "Le CIDJ situe l'accès au métier de développeur entre bac plus deux et bac plus cinq, et note que les masters et les diplômes d'ingénieur sont de plus en plus attendus.",
-      "Les deux annonces consultées demandent un diplôme d'ingénieur ou un master (en informatique, mathématiques, physique ou sciences de la Terre pour l'une) : une première expérience du développement pour l'une, trois ans comme ingénieur logiciel ou data scientist, avec du mentorat, pour l'annonce senior.",
+      "Le CIDJ situe l'accès au métier de développeur entre bac plus deux et bac plus cinq, et note que les diplômes universitaires et les diplômes d'ingénieur sont de plus en plus attendus.",
+      "Les deux annonces consultées demandent un diplôme d'ingénieur ou un bac plus cinq (en informatique, mathématiques, physique ou sciences de la Terre pour l'une) : une première expérience du développement pour l'une, trois ans comme ingénieur logiciel ou data scientist, avec du mentorat, pour l'annonce senior.",
       "Après une thèse riche en code scientifique : visez les postes de moteur de calcul ou de modélisation chez les éditeurs et les assureurs technologiques, ou une thèse CIFRE chez un éditeur comme passerelle."
     ],
     "salary": {
@@ -131,7 +131,7 @@
         "Proposer ou discuter des choix d'architecture avec l'équipe produit ; pour le poste senior, encadrer un ou deux ingénieurs."
       ],
       "profile": [
-        "Un diplôme d'ingénieur ou un master en informatique, mathématiques, physique ou sciences de la Terre.",
+        "Un diplôme d'ingénieur ou un bac plus cinq en informatique, mathématiques, physique ou sciences de la Terre.",
         "Une première expérience du développement logiciel pour un poste, trois ans ou plus comme ingénieur logiciel ou data scientist pour le poste senior.",
         "Python, ainsi que TypeScript, PostgreSQL, Docker, Kubernetes et GitLab selon l'annonce.",
         "Pratique des tests automatiques, de l'intégration continue et des microservices.",
@@ -145,7 +145,7 @@
     }
   },
   "en": {
-    "summary": "A software engineer designs, codes, tests and evolves applications as part of a team, with code reviews and regular releases to production. The ads consulted ask for a degree at bac plus five level and, depending on the post, a first experience or three years of practice; one explicitly targets master's graduates in mathematics, physics or earth sciences.",
+    "summary": "A software engineer designs, codes, tests and evolves applications as part of a team, with code reviews and regular releases to production. The ads consulted ask for a degree at bac plus five level and, depending on the post, a first experience or three years of practice; one explicitly targets graduates with a university degree in mathematics, physics or earth sciences.",
     "week": [
       "Develop new features in Python or TypeScript for the product's users, with the support of a senior developer.",
       "Have code reviewed and follow the team's standards, automated tests included.",
@@ -184,8 +184,8 @@
       }
     ],
     "routes": [
-      "The CIDJ places entry to the developer profession between bac plus two and bac plus five, and notes that master's and engineering degrees are increasingly expected.",
-      "The two ads consulted ask for an engineering degree or a master's (in computing, mathematics, physics or earth sciences for one): a first experience of development for one, three years as a software engineer or data scientist, with mentoring, for the senior ad.",
+      "The CIDJ places entry to the developer profession between bac plus two and bac plus five, and notes that five-year degrees and engineering degrees are increasingly expected.",
+      "The two ads consulted ask for an engineering degree or a five-year degree (in computing, mathematics, physics or earth sciences for one): a first experience of development for one, three years as a software engineer or data scientist, with mentoring, for the senior ad.",
       "After a PhD rich in scientific code: target calculation-engine or modelling posts at software publishers and insurtech companies, or a CIFRE PhD at a publisher as a bridge."
     ],
     "salary": {
@@ -234,7 +234,7 @@
         "Propose or discuss architecture choices with the product team; for the senior post, mentor one or two engineers."
       ],
       "profile": [
-        "An engineering degree or a master's in computing, mathematics, physics or earth sciences.",
+        "An engineering degree or a five-year degree in computing, mathematics, physics or earth sciences.",
         "A first experience of software development for one post, three years or more as a software engineer or data scientist for the senior post.",
         "Python, plus TypeScript, PostgreSQL, Docker, Kubernetes and GitLab depending on the ad.",
         "Practice of automated testing, continuous integration and microservices.",

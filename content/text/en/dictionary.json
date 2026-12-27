@@ -60,11 +60,6 @@
       "industry": "Project review, yearly checkpoint",
       "tip": "Useful in interviews to show you can report a project's progress to a committee and act on its recommendations."
     },
-    "stage-m2": {
-      "academic": "Master's internship in a lab",
-      "industry": "R&D internship",
-      "tip": "Present it as a short professional experience: an assignment, methods, a result. If the internship was in a company, put its name forward."
-    },
     "sujet-these": {
       "academic": "Thesis title",
       "industry": "What the project was for, in one plain sentence",
@@ -378,7 +373,7 @@
     "formation-en-premier": {
       "academic": "Education as the first section",
       "industry": "Experience as the first section",
-      "tip": "For a PhD holder, experience (including the PhD) comes before degrees. Master's students can keep education at the top."
+      "tip": "For a PhD holder, experience (including the PhD) comes before degrees."
     },
     "titre-docteur": {
       "academic": "\"PhD in [field]\" as the CV title",
@@ -414,7 +409,7 @@
     },
     "ex-encadrement": {
       "context": "Showing supervision",
-      "before": "Supervised master's interns.",
+      "before": "Supervised interns.",
       "after": "Supervised [number] interns: set objectives, trained them on techniques, ran weekly follow-ups and a final assessment."
     },
     "ex-congres": {

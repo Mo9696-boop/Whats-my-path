@@ -92,8 +92,8 @@
       }
     ],
     "routes": [
-      "Le CIDJ demande un niveau bac plus cinq en électronique, automatisme, informatique industrielle ou robotique : master EEA, master d'informatique, ou diplôme d'ingénieur spécialisé en robotique ou en informatique industrielle.",
-      "Les annonces consultées demandent un diplôme d'ingénieur ou un master (informatique industrielle, automatisme, systèmes embarqués ou diplôme technique) : une première expérience en bureau d'études pour l'une, au moins deux ans d'automatisme pour la deuxième, plus de cinq ans de MES pour la troisième.",
+      "Le CIDJ demande un niveau bac plus cinq en électronique, automatisme, informatique industrielle ou robotique : diplôme universitaire EEA, diplôme universitaire d'informatique, ou diplôme d'ingénieur spécialisé en robotique ou en informatique industrielle.",
+      "Les annonces consultées demandent un diplôme d'ingénieur ou un bac plus cinq (informatique industrielle, automatisme, systèmes embarqués ou diplôme technique) : une première expérience en bureau d'études pour l'une, au moins deux ans d'automatisme pour la deuxième, plus de cinq ans de MES pour la troisième.",
       "Après une thèse en physique, en instrumentation ou en génie électrique avec de l'acquisition de données ou du contrôle-commande : visez d'abord le poste en société d'ingénierie qui accepte une première expérience, avant le conseil MES confirmé."
     ],
     "salary": {
@@ -147,7 +147,7 @@
         "Pour un poste MES, sécuriser les aspects techniques et fonctionnels du projet et conseiller les équipes du client."
       ],
       "profile": [
-        "Un diplôme d'ingénieur ou un master (bac plus cinq) en informatique industrielle, automatisme ou systèmes embarqués.",
+        "Un diplôme d'ingénieur ou un bac plus cinq en informatique industrielle, automatisme ou systèmes embarqués.",
         "Une première expérience en bureau d'études pour une annonce, au moins deux ans d'automatisme pour une autre, plus de cinq ans de MES pour le poste de consultant.",
         "Langages d'automates, bases de données et réseaux ; supervision type PCVue ou InTouch appréciée.",
         "Automates Schneider et Siemens, SCADA, OPC UA, Modbus, Profinet, MQTT ; programmation en C#, C++, Python ou Java.",
@@ -201,8 +201,8 @@
       }
     ],
     "routes": [
-      "The CIDJ asks for a bac plus five level in electronics, automation, industrial computing or robotics: an EEA master's, a computer science master's, or an engineering degree specialising in robotics or industrial computing.",
-      "The ads consulted ask for an engineering degree or a master's (industrial computing, automation, embedded systems or a technical degree): a first engineering-office experience for one, at least two years of automation for the second, more than five years of MES for the third.",
+      "The CIDJ asks for a bac plus five level in electronics, automation, industrial computing or robotics: an EEA university degree, a computer science university degree, or an engineering degree specialising in robotics or industrial computing.",
+      "The ads consulted ask for an engineering degree or a five-year degree (industrial computing, automation, embedded systems or a technical degree): a first engineering-office experience for one, at least two years of automation for the second, more than five years of MES for the third.",
       "After a PhD in physics, instrumentation or electrical engineering with data acquisition or control systems: aim first for the engineering-firm post that accepts a first experience, before the experienced MES consulting post."
     ],
     "salary": {
@@ -256,7 +256,7 @@
         "For an MES post, secure the technical and functional aspects of the project and advise the client's teams."
       ],
       "profile": [
-        "An engineering degree or a master's (bac plus five) in industrial computing, automation or embedded systems.",
+        "An engineering degree or a five-year degree in industrial computing, automation or embedded systems.",
         "A first engineering-office experience for one ad, at least two years of automation for another, more than five years of MES for the consultant post.",
         "PLC languages, databases and networks; supervision such as PCVue or InTouch appreciated.",
         "Schneider and Siemens PLCs, SCADA, OPC UA, Modbus, Profinet, MQTT; programming in C#, C++, Python or Java.",

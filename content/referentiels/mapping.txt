@@ -16,7 +16,6 @@ medicinal-chemist|H1206|c|chemist|c|N1X90|pharma,rdlife,chem|chimie
 molecular-cell-biologist|H1206|c|biologist|c|N1X90|rdlife,pharma|biologie moléculaire
 immunology-oncology-scientist|H1206|c|immunologist|c|N1X90|rdlife,pharma|immunologie
 microbiologist|H1206|c|microbiologist|e|N1X90|rdlife,food,test|microbiologie
-competitive-intelligence-analyst|M1407|e|business intelligence manager|r|R4X90|consult,pharma,rd|veille stratégique
 clinical-research-associate|H1211|e|clinical trial assistant|c|N0X70|rdlife,pharma,clin|recherche clinique
 clinical-research-coordinator|H1223|e|clinical trial assistant|c|N1X90|clin,rdlife,pharma|recherche clinique
 clinical-project-manager|H1219|e|-|r|N1X90|rdlife,pharma,clin|recherche clinique
@@ -56,14 +55,10 @@ gmp-quality-auditor|H1515|e|-|r|H1X93|pharma,test,consult|audit qualité
 capa-quality-risk-specialist|H1520|c|quality engineer|c|H1X93|pharma,med|gestion des risques qualité
 industrial-analysis-lab-director|H1501|e|-|r|N1X90|test,pharma|contrôle qualité
 ivd-assay-development-scientist|H1206|c|biochemical engineer|r|N1X90|ivd,rdlife|biologie médicale
-cosmetic-formulator|H1206|c|cosmetic chemist|e|N1X90|cosm|cosmétologie
-cosmetic-packaging-engineer|H1206|c|packaging production manager|r|N1X90|cosm|matériaux
 cosmetic-safety-assessor|H1206|r|toxicologist|c|N1X90|cosm,test|toxicologie
 agronomy-r-d-engineer|A1303|e|agronomist|c|A2X90|agro,rdlife|agronomie
 agri-food-process-engineer|H1402|c|food production engineer|e|H1X93|food|agroalimentaire
-food-quality-safety-specialist|H1310|c|food safety specialist|e|H1X93|food|sécurité des aliments
 food-regulatory-affairs-specialist|H1507|c|food regulatory advisor|e|H1X93|food|sécurité des aliments
-flavorist|H1505|c|fragrance chemist|c|-|aroma,cosm|formulation chimie
 sensory-analyst|H1505|c|sensory scientist|e|-|food,cosm,test|agroalimentaire
 plant-breeding-seed-scientist|A1303|c|agronomist|c|A2X90|agro|agronomie
 animal-nutrition-specialist|A1303|c|animal feed nutritionist|e|A2X90|feed|agronomie
@@ -176,7 +171,6 @@ business-development-manager-life-sciences|M1707|e|commercial director|r|R4X90|r
 key-account-manager|D1444|e|sales account manager|c|R4X90|labtrade,pharma,med|grands comptes
 product-manager-biotech-medtech|M1703|e|product manager|e|R4X90|med,pharma,ivd|chef de produit
 regional-sales-director|D1406|e|sales manager|c|R4X90|labtrade,med,pharma|management commercial
-hospital-pharmaceutical-sales-rep|D1412|e|medical sales representative|e|R4X91|pharma,med,medtrade|visite médicale
 technical-services-director|H1107|c|service manager|r|H1X92|med,labtrade,mech|maintenance
 digital-scientific-marketing-manager|M1716|c|digital marketing manager|e|R4X90|labtrade,med,commed|marketing digital
 business-engineer|H1102|e|sales engineer|c|R4X91|eng,itserv|ingénieur d'affaires
@@ -203,7 +197,4 @@ ip-legal-counsel|K1903|c|corporate lawyer|c|L5X91|ip,pharma,itdev|droit de la pr
 innovation-contracts-legal-counsel|K1903|c|corporate lawyer|c|L5X91|law,rd,pharma|droit des contrats
 digital-law-counsel|K1903|c|corporate lawyer|c|L5X91|law,itdev|droit du numérique
 environmental-legal-counsel|K1903|c|corporate lawyer|c|L5X91|law,energy,eng|droit de l'environnement
-localization-project-manager|E1120|e|localiser|c|U0X81|transl,itdev|traduction
-publishing-editor|E1105|e|book editor|e|U0X92|publish|métiers du livre
-records-manager-archivist|K1613|e|archivist|e|U0X91|archive,bank|archivage
 exhibition-cultural-project-manager|K1605|c|exhibition curator|c|-|museum,event|médiation culturelle

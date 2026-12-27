@@ -56,16 +56,13 @@ const L = {
     phd: 'acquis en recherche',
     entry: "Ce qu'il faut pour entrer",
     entryNote: "D'après l'annonce la plus accessible parmi celles que j'ai lues.",
-    degree: { label: 'Diplôme', bachelor: 'dès la licence (bac +3)', master: "master ou diplôme d'ingénieur (bac +5)", phd: 'doctorat', unstated: 'aucun niveau précis dans les annonces lues' },
+    degree: { label: 'Diplôme', bachelor: 'doctorat non exigé (ouvert dès bac +3)', master: 'doctorat non exigé (bac +5 au minimum)', phd: 'doctorat exigé', unstated: 'aucun niveau précis dans les annonces lues' },
     phdSome: 'certaines annonces exigent un doctorat',
-    withMaster: `Avec un master, regardez plutôt${NB}:`,
     exp: { label: 'Expérience', open: 'débutant accepté', years: (n) => `environ ${n} an${n > 1 ? 's' : ''} hors recherche universitaire`, mixed: 'davantage dans d’autres annonces'.replace('’', "'") },
-    withPhd: (e) => `${e} avec un doctorat`,
-    withMasterExp: (e) => `avec un master, ${e}`,
     first: `Étape possible avant${NB}:`,
     special: 'Titre particulier',
     specialSome: 'demandé dans des annonces lues',
-    card: { bachelor: 'Dès la licence', master: 'Dès le master', phd: 'Doctorat demandé', unstated: 'Diplôme non précisé', open: 'débutant accepté', some: 'première expérience', senior: 'poste confirmé' },
+    card: { bachelor: 'Ouvert dès bac +3', master: 'Doctorat non exigé', phd: 'Doctorat exigé', unstated: 'Diplôme non précisé', open: 'débutant accepté', some: 'première expérience', senior: 'poste confirmé' },
     titles: 'Intitulés à chercher',
     routes: 'Comment y entrer',
     salary: "Salaire d'embauche",
@@ -106,16 +103,13 @@ const L = {
     phd: 'from research',
     entry: 'What it takes to get in',
     entryNote: 'Based on the most accessible of the ads I read.',
-    degree: { label: 'Degree', bachelor: "from a bachelor's degree", master: "master's or engineering degree", phd: 'doctorate', unstated: 'no clear level in the ads read' },
+    degree: { label: 'Degree', bachelor: 'no doctorate required (open from three years of study)', master: 'no doctorate required (five-year degree at least)', phd: 'doctorate required', unstated: 'no clear level in the ads read' },
     phdSome: 'some ads require a doctorate',
-    withMaster: "With a master's, look instead at:",
     exp: { label: 'Experience', open: 'beginners accepted', years: (n) => `about ${n} year${n > 1 ? 's' : ''} outside academic research`, mixed: 'more in other ads' },
-    withPhd: (e) => `${e} with a doctorate`,
-    withMasterExp: (e) => `with a master's degree, ${e}`,
     first: 'Possible step before:',
     special: 'Specific qualification',
     specialSome: 'asked for in ads I read',
-    card: { bachelor: "From a bachelor's", master: "From a master's", phd: 'Doctorate required', unstated: 'Degree not stated', open: 'beginners accepted', some: 'some experience', senior: 'experienced post' },
+    card: { bachelor: 'Open from three years of study', master: 'No doctorate required', phd: 'Doctorate required', unstated: 'Degree not stated', open: 'beginners accepted', some: 'some experience', senior: 'experienced post' },
     titles: 'Job titles to search for',
     routes: 'How to get in',
     salary: 'Starting salary',
@@ -195,11 +189,8 @@ ${p.jobAdSources.map((s) => `<li>${esc(s.name)}, ${T.adConsulted} ${dayMonthYear
 </details>`;
 }
 
-/** « débutant accepté », or both answers when a doctorate opens the career sooner than a master's degree. */
-function experience(a, T, l) {
-  const own = a.entry === 'open' ? T.exp.open : T.exp.years(a.years);
-  if (!a.masterYears) return own;
-  return `${T.withPhd(own)}${l === 'fr' ? `${NB};` : ';'} ${T.withMasterExp(T.exp.years(a.masterYears))}`;
+function experience(a, T) {
+  return a.entry === 'open' ? T.exp.open : T.exp.years(a.years);
 }
 
 /** Degree and experience asked, from career-access.json: the same facts the assessment uses. */
@@ -208,16 +199,14 @@ function entryHTML(id, l) {
   const T = L[l];
   const col = l === 'fr' ? `${NB}:` : ':';
   const links = a.bridge
-    .filter((b) => a.degree !== 'phd' || access[b].degree !== 'phd')
     .map((b) => (pageById.has(b) ? `<a href="/metiers/${pageById.get(b).slug}">${esc(byId.get(b).title[l])}</a>` : esc(byId.get(b).title[l])))
     .join(', ');
   const rows = [
     `<strong>${T.degree.label}${col}</strong> ${esc(T.degree[a.degree])}${a.phdSome ? ` (${T.phdSome})` : ''}`,
-    `<strong>${T.exp.label}${col}</strong> ${esc(experience(a, T, l))}${a.mixed && !a.phdSome && !a.masterYears ? ` (${esc(T.exp.mixed)})` : ''}`,
+    `<strong>${T.exp.label}${col}</strong> ${esc(experience(a, T))}${a.mixed && !a.phdSome ? ` (${esc(T.exp.mixed)})` : ''}`,
   ];
   if (a.credential) rows.push(`<strong>${T.special}${col}</strong> ${esc(a.credential.label[l])}${a.credential.always ? '' : ` (${T.specialSome})`}`);
-  if (a.degree === 'phd') rows.push(`<strong>${T.withMaster}</strong> ${links}`);
-  else if (a.entry === 'senior') rows.push(`<strong>${T.first}</strong> ${links}`);
+  if (a.entry === 'senior') rows.push(`<strong>${T.first}</strong> ${links}`);
   return `<h2>${T.entry}</h2>
 <ul class="entry">
 ${rows.map((r) => `<li>${r}</li>`).join('\n')}
@@ -316,10 +305,10 @@ function careerPage(p) {
   const c = byId.get(p.id);
   const canonical = `${SITE}/metiers/${p.slug}`;
   const titles = {
-    fr: `${c.title.fr} : fiche métier après un master ou une thèse · L'Après-Thèse`.replace(' :', `${NB}:`),
-    en: `${c.title.en}: career guide after a master's or a PhD · L'Après-Thèse`,
+    fr: `${c.title.fr} : fiche métier après une thèse · L'Après-Thèse`.replace(' :', `${NB}:`),
+    en: `${c.title.en}: career guide after a PhD · L'Après-Thèse`,
   };
-  const description = `${p.fr.summary.split(/(?<=\.)\s/)[0]} Comment y entrer après un master ou une thèse, salaire, offres et pièges.`;
+  const description = `${p.fr.summary.split(/(?<=\.)\s/)[0]} Comment y entrer après une thèse, salaire, offres et pièges.`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Occupation',
@@ -369,17 +358,16 @@ function careerData(p) {
   return { id: p.id, slug: p.slug, search: p.search, fr: text('fr'), en: text('en') };
 }
 
-/** Filter « Mon niveau »: m = open to a master's degree, m0 and d0 = first posts for a master's or a doctorate. */
+/** Filter « Conditions d'accès »: d0 = first posts, p = a doctorate is required by all or part of the ads. */
 function levels(id) {
   const a = access[id];
-  const m = a.degree !== 'phd' && !a.credential?.always;
   const open = a.entry === 'open' && !a.credential?.always;
-  return [m && 'm', m && open && !a.masterYears && 'm0', open && 'd0'].filter(Boolean).join(' ');
+  return [open && 'd0', (a.degree === 'phd' || a.phdSome) && 'p'].filter(Boolean).join(' ');
 }
 const cardEntry = (id, l) => {
   const a = access[id];
   const T = L[l];
-  return `${T.card[a.degree]}, ${a.masterYears && a.entry === 'open' ? T.withPhd(T.card.open) : T.card[a.entry]}`;
+  return `${T.card[a.degree]}, ${T.card[a.entry]}`;
 };
 
 // ── index page with filters and comparator ──────────
@@ -416,7 +404,7 @@ ${cmp}
 
   const comparable = withPage.map((c) => c.id);
 
-  const titles = { fr: `Les métiers après un master ou une thèse · L'Après-Thèse`, en: `Careers after a master's or a PhD · L'Après-Thèse` };
+  const titles = { fr: `Les métiers après une thèse · L'Après-Thèse`, en: `Careers after a PhD · L'Après-Thèse` };
   const n = careers.length;
   const extraCss = `html.js[lang="fr"] [data-l="en"],html.js[lang="en"] [data-l="fr"]{display:none}
 html:not(.js) [data-l="en"]::before{content:' / '}
@@ -543,7 +531,7 @@ html:not(.js) [data-l="en"]::before{content:' / '}
 <body>
 ${header('/metiers/')}
 <main class="wide">
-<h1>${both('Les métiers après un master ou une thèse', "Careers after a master's or a PhD")}</h1>
+<h1>${both('Les métiers après une thèse', "Careers after a PhD")}</h1>
 <p class="lead">${both(
     `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche indique le diplôme et l'expérience demandés, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
     `The ${n} careers outside academia in the assessment catalogue, in companies and industry. Each page covers the degree and experience asked for, the salary when a reliable source exists, a typical job ad, job offers and pitfalls.`,
@@ -551,7 +539,7 @@ ${header('/metiers/')}
 
 <div class="filters" role="search">
   <div class="f"><label for="f-q">${both('Rechercher', 'Search')}</label><input type="search" id="f-q" autocomplete="off" data-ph-fr="Un intitulé, un mot-clé…" data-ph-en="A job title, a keyword…" placeholder="Un intitulé, un mot-clé…"></div>
-  <div class="f"><label for="f-level">${both('Mon niveau', 'My level')}</label><select id="f-level" data-combo>${[['', 'Tous les niveaux', 'All levels'], ['m', 'Master', "Master's"], ['m0', 'Master, sans expérience', "Master's, no experience"], ['d0', 'Doctorat, sans expérience', 'Doctorate, no experience']].map(([v, fr, en]) => `<option value="${v}" data-fr="${esc(fr)}" data-en="${esc(en)}">${esc(fr)}</option>`).join('')}</select></div>
+  <div class="f"><label for="f-level">${both("Conditions d'accès", 'What is asked')}</label><select id="f-level" data-combo>${[['', 'Toutes', 'All'], ['d0', 'Débutant accepté', 'Beginners accepted'], ['p', 'Doctorat demandé', 'Doctorate asked for']].map(([v, fr, en]) => `<option value="${v}" data-fr="${esc(fr)}" data-en="${esc(en)}">${esc(fr)}</option>`).join('')}</select></div>
   <div class="f"><label for="f-sector">${both('Secteur', 'Sector')}</label><select id="f-sector" data-combo><option value="" data-fr="Tous les secteurs" data-en="All sectors">Tous les secteurs</option>${sectorOpts}</select></div>
   <div class="f"><label for="f-field">${both('Discipline', 'Field')}</label><select id="f-field" data-combo><option value="" data-fr="Toutes les disciplines" data-en="All fields">Toutes les disciplines</option>${fieldOptsHTML}</select></div>
 </div>

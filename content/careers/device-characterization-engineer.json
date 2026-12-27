@@ -42,7 +42,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur en caractérisation mesure les performances électriques, optiques ou électro-optiques de composants pour savoir s'ils tiennent leurs spécifications. C'est l'un des métiers de ce secteur les plus proches d'une thèse expérimentale : les offres consultées citent un diplôme d'ingénieur, un master ou un doctorat en photonique, en optoélectronique ou en physique des semi-conducteurs, avec une expérience confirmée pour le poste de STMicroelectronics à Marcoussis.",
+    "summary": "L'ingénieur en caractérisation mesure les performances électriques, optiques ou électro-optiques de composants pour savoir s'ils tiennent leurs spécifications. C'est l'un des métiers de ce secteur les plus proches d'une thèse expérimentale : les offres consultées citent un diplôme d'ingénieur, un bac plus cinq ou un doctorat en photonique, en optoélectronique ou en physique des semi-conducteurs, avec une expérience confirmée pour le poste de STMicroelectronics à Marcoussis.",
     "week": [
       "Définir la stratégie de caractérisation électrique, optique ou électro-optique d'un composant en développement.",
       "Mettre au point des méthodes de mesure et conduire des campagnes sur des prototypes et des lots expérimentaux.",
@@ -77,7 +77,7 @@
       }
     ],
     "routes": [
-      "L'offre de caractérisation électro-optique de STMicroelectronics (poste à Marcoussis, en Île-de-France) cite un diplôme d'ingénieur, un master ou un doctorat en photonique, optoélectronique, physique des semi-conducteurs ou électronique, avec une expérience confirmée en caractérisation de composants laser, photoniques ou optoélectroniques.",
+      "L'offre de caractérisation électro-optique de STMicroelectronics (poste à Marcoussis, en Île-de-France) cite un diplôme d'ingénieur, un bac plus cinq ou un doctorat en photonique, optoélectronique, physique des semi-conducteurs ou électronique, avec une expérience confirmée en caractérisation de composants laser, photoniques ou optoélectroniques.",
       "L'offre de test et de caractérisation optique à la R&D technologie de STMicroelectronics à Crolles demande un diplôme d'ingénieur spécialisé en optique, physique appliquée ou électronique, la maîtrise de Python, de LabVIEW et du logiciel IGXL d'un testeur Teradyne, et un anglais technique.",
       "L'offre d'un fabricant de diodes laser à Nozay vise un ingénieur ou un docteur en optoélectronique, avec idéalement une première expérience des composants, pour concevoir et caractériser des diodes laser GaAs de forte puissance."
     ],
@@ -114,7 +114,7 @@
         "Documenter les méthodes et présenter les conclusions aux équipes projet."
       ],
       "profile": [
-        "Diplôme d'ingénieur, master ou doctorat en photonique, optoélectronique, physique des semi-conducteurs ou électronique.",
+        "Diplôme d'ingénieur, bac plus cinq ou doctorat en photonique, optoélectronique, physique des semi-conducteurs ou électronique.",
         "Expérience confirmée dans l'offre de caractérisation électro-optique ; première expérience souhaitée chez le fabricant de Nozay ; durée non précisée.",
         "Python, LabVIEW, testeur Teradyne et logiciel IGXL selon l'offre.",
         "Anglais technique ou professionnel."
@@ -126,7 +126,7 @@
     }
   },
   "en": {
-    "summary": "The characterisation engineer measures the electrical, optical or electro-optical performance of components to know whether they meet their specifications. It is one of the jobs in this sector closest to an experimental thesis: the ads consulted cite an engineering degree, a master's or a PhD in photonics, optoelectronics or semiconductor physics, with confirmed experience for the STMicroelectronics post in Marcoussis.",
+    "summary": "The characterisation engineer measures the electrical, optical or electro-optical performance of components to know whether they meet their specifications. It is one of the jobs in this sector closest to an experimental thesis: the ads consulted cite an engineering degree, a five-year degree or a PhD in photonics, optoelectronics or semiconductor physics, with confirmed experience for the STMicroelectronics post in Marcoussis.",
     "week": [
       "Define the electrical, optical or electro-optical characterisation strategy for a component in development.",
       "Develop measurement methods and run campaigns on prototypes and experimental lots.",
@@ -161,7 +161,7 @@
       }
     ],
     "routes": [
-      "The STMicroelectronics electro-optical characterisation ad (post in Marcoussis, Île-de-France) cites an engineering degree, a master's or a PhD in photonics, optoelectronics, semiconductor physics or electronics, with confirmed experience in characterising laser, photonic or optoelectronic components.",
+      "The STMicroelectronics electro-optical characterisation ad (post in Marcoussis, Île-de-France) cites an engineering degree, a five-year degree or a PhD in photonics, optoelectronics, semiconductor physics or electronics, with confirmed experience in characterising laser, photonic or optoelectronic components.",
       "The STMicroelectronics optical test and characterisation ad at the technology R&D in Crolles asks for an engineering degree specialised in optics, applied physics or electronics, mastery of Python, LabVIEW and the IGXL software of a Teradyne tester, and technical English.",
       "The ad from a laser diode maker in Nozay seeks an engineer or a doctor in optoelectronics, ideally with a first experience of components, to design and characterise high-power GaAs laser diodes."
     ],
@@ -198,7 +198,7 @@
         "Document the methods and present conclusions to the project teams."
       ],
       "profile": [
-        "Engineering degree, master's or PhD in photonics, optoelectronics, semiconductor physics or electronics.",
+        "Engineering degree, five-year degree or PhD in photonics, optoelectronics, semiconductor physics or electronics.",
         "Confirmed experience in the electro-optical characterisation ad; first experience desired at the Nozay maker; duration not stated.",
         "Python, LabVIEW, Teradyne tester and IGXL software depending on the ad.",
         "Technical or professional English."

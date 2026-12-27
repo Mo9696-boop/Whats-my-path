@@ -88,9 +88,9 @@
       }
     ],
     "routes": [
-      "L'offre d'ingénieur système bioprocédés de Merck accepte un master, un doctorat ou un diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie ; elle attend une pratique de la filtration et de la chromatographie, et cite plus de quatre ans d'expérience comme un atout.",
-      "L'offre de développement de produit de Takara Bio accepte un master ou un doctorat en sciences de la vie, avec au moins deux ans de paillasse en entreprise de biotechnologie, de pharmacie ou de sciences de la vie : un doctorat seul ne suffit pas, il faut montrer une expérience hors du laboratoire académique.",
-      "L'offre de Phagos demande un master et une expérience avérée de montée en échelle, sans doctorat exigé.",
+      "L'offre d'ingénieur système bioprocédés de Merck accepte un bac plus cinq, un doctorat ou un diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie ; elle attend une pratique de la filtration et de la chromatographie, et cite plus de quatre ans d'expérience comme un atout.",
+      "L'offre de développement de produit de Takara Bio accepte un bac plus cinq ou un doctorat en sciences de la vie, avec au moins deux ans de paillasse en entreprise de biotechnologie, de pharmacie ou de sciences de la vie : un doctorat seul ne suffit pas, il faut montrer une expérience hors du laboratoire académique.",
+      "L'offre de Phagos demande un bac plus cinq et une expérience avérée de montée en échelle, sans doctorat exigé.",
       "Une thèse en génie des procédés, en biochimie ou en biologie cellulaire qui comporte de la culture en bioréacteur ou de la purification est donc le meilleur argument ; elle doit être expliquée avec le vocabulaire du procédé (paramètres critiques, rendement, reproductibilité)."
     ],
     "salary": {
@@ -134,7 +134,7 @@
         "Contribuer aux formations, aux salons et aux lancements de produits quand le poste est tourné vers les clients."
       ],
       "profile": [
-        "Master, doctorat ou diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie.",
+        "Bac plus cinq, doctorat ou diplôme d'ingénieur en génie chimique ou biologique, bioprocédés, biotechnologie ou biochimie.",
         "Pratique concrète de procédés biotechnologiques : filtration et chromatographie, ou culture de cellules de mammifère ; deux ans de paillasse en industrie pour le poste de développement de produit.",
         "Bases solides en fermentation et en techniques analytiques, ou connaissance de la production de protéines recombinantes.",
         "Anglais écrit et oral excellent pour les postes internationaux.",
@@ -188,9 +188,9 @@
       }
     ],
     "routes": [
-      "The Merck bioprocess systems engineer ad accepts a master's, a doctorate or an engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry; it expects hands-on filtration and chromatography, and cites more than four years of experience as an asset.",
-      "The Takara Bio product development ad accepts a master's or a doctorate in life sciences, with at least two years of bench work in a biotech, pharma or life science company: a doctorate alone is not enough, you must show experience outside the academic lab.",
-      "The Phagos ad asks for a master's and proven scale-up experience, with no doctorate required.",
+      "The Merck bioprocess systems engineer ad accepts a five-year degree, a doctorate or an engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry; it expects hands-on filtration and chromatography, and cites more than four years of experience as an asset.",
+      "The Takara Bio product development ad accepts a five-year degree or a doctorate in life sciences, with at least two years of bench work in a biotech, pharma or life science company: a doctorate alone is not enough, you must show experience outside the academic lab.",
+      "The Phagos ad asks for a five-year degree and proven scale-up experience, with no doctorate required.",
       "A thesis in process engineering, biochemistry or cell biology that includes bioreactor culture or purification is therefore the best argument; it must be explained in process vocabulary (critical parameters, yield, reproducibility)."
     ],
     "salary": {
@@ -234,7 +234,7 @@
         "Contribute to training, trade shows and product launches when the post faces customers."
       ],
       "profile": [
-        "A master's, doctorate or engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry.",
+        "A five-year degree, doctorate or engineering degree in chemical or biological engineering, bioprocessing, biotechnology or biochemistry.",
         "Hands-on practice of biotech processes: filtration and chromatography, or mammalian cell culture; two years of bench work in industry for the product development post.",
         "Solid grounding in fermentation and analytical techniques, or knowledge of recombinant protein production.",
         "Excellent written and spoken English for international posts.",

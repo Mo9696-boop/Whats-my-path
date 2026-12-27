@@ -29,7 +29,7 @@ function reqText(r){
   const label=r.label&&(r.label[LANG]||r.label.fr);
   if(r.kind==='exp')return r.ok?t('rExpOk'):t('rExp',r.years)+(r.mixed?t('rMixed'):'');
   if(r.kind==='team')return t('rTeam');
-  if(r.kind==='degree')return t(r.degree==='phd'?'rPhd':'rMaster');
+  if(r.kind==='degree')return t('rPhd');
   if(r.kind==='credential')return t(r.always?'rCred':r.title?'rCredTitle':'rCredSome',tx(label),r.legal);
   if(r.kind==='field')return t(r.ok?'rFieldOk':'rFieldNo');
   if(r.kind==='specialty')return t('rSpec',r.ids.map(id=>low(lbl('spec',id))).join(t('or')));
@@ -226,7 +226,7 @@ async function openOwner(key,refine){
 }
 function restoreAnswers(a){
   const loc=Object.entries(LOC_CODES).find(([,c])=>c===a.location);
-  Object.assign(state,{location:loc?loc[0]:'other',country:loc?null:a.location,edu:a.edu,timeline:a.timeline||null,field:a.field,know:new Set(a.know||[]),exp:a.exp||null,goals:new Set(a.goals),cats:new Set(a.cats),values:new Set(a.values),workstyle:a.workstyle,risk:a.risk,follow:{french:a.french,prep:a.prep,spec:a.spec,lead:a.lead}});
+  Object.assign(state,{location:loc?loc[0]:'other',country:loc?null:a.location,edu:EDU.some(e=>e.id===a.edu)?a.edu:null,timeline:a.timeline||null,field:a.field,know:new Set(a.know||[]),exp:a.exp||null,goals:new Set(a.goals),cats:new Set(a.cats),values:new Set(a.values),workstyle:a.workstyle,risk:a.risk,follow:{french:a.french,prep:a.prep,spec:a.spec,lead:a.lead}});
 }
 const ownerLink=()=>`${location.origin}/#k=${state.deleteToken}`;
 function linkBoxHTML(){

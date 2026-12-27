@@ -88,8 +88,8 @@
       }
     ],
     "routes": [
-      "La fiche du Snitem cite plusieurs formations d'entrée : infirmier de bloc opératoire (IBODE), master à dominante scientifique, ingénieur biomédical ou pharmacien, avec deux ans d'expérience sur un poste similaire.",
-      "Les quatre offres lues ne demandent pas la même chose : un diplôme d'infirmier avec une formation de stomathérapeute et trois à cinq ans d'expérience (poste proposé par le cabinet Aster Développement) ; une formation commerciale d'au moins deux ans après le bac ou un diplôme d'infirmier, avec cinq ans dans la vente de dispositifs médicaux ou à l'hôpital (Ambu) ; un diplôme de niveau master, idéalement en optique ou en ingénierie biomédicale, avec trois à cinq ans dans un poste similaire du secteur de l'optique (Zeiss) ; un diplôme de niveau master de type école d'ingénieur, en biomédical ou commercial, avec au moins six mois de pratique de l'imagerie ultrasonore (Philips).",
+      "La fiche du Snitem cite plusieurs formations d'entrée : infirmier de bloc opératoire (IBODE), bac plus cinq à dominante scientifique, ingénieur biomédical ou pharmacien, avec deux ans d'expérience sur un poste similaire.",
+      "Les quatre offres lues ne demandent pas la même chose : un diplôme d'infirmier avec une formation de stomathérapeute et trois à cinq ans d'expérience (poste proposé par le cabinet Aster Développement) ; une formation commerciale d'au moins deux ans après le bac ou un diplôme d'infirmier, avec cinq ans dans la vente de dispositifs médicaux ou à l'hôpital (Ambu) ; un diplôme de niveau bac plus cinq, idéalement en optique ou en ingénierie biomédicale, avec trois à cinq ans dans un poste similaire du secteur de l'optique (Zeiss) ; un diplôme de niveau bac plus cinq de type école d'ingénieur, en biomédical ou commercial, avec au moins six mois de pratique de l'imagerie ultrasonore (Philips).",
       "Si votre thèse vous a donné la pratique d'une technique d'imagerie ou du milieu hospitalier, c'est l'argument à mettre en avant : c'est une lecture des offres, pas une règle écrite."
     ],
     "salary": {
@@ -132,7 +132,7 @@
         "Remonter les retours des utilisateurs et les incidents liés au dispositif."
       ],
       "profile": [
-        "Selon l'offre : diplôme d'infirmier, formation commerciale d'au moins deux ans après le bac ou diplôme de niveau master (biomédical, optique, commercial).",
+        "Selon l'offre : diplôme d'infirmier, formation commerciale d'au moins deux ans après le bac ou diplôme de niveau bac plus cinq (biomédical, optique, commercial).",
         "Expérience : de six mois de pratique de l'imagerie ultrasonore (Philips) à cinq ans dans la vente de dispositifs médicaux ou à l'hôpital (Ambu).",
         "Pédagogie, autonomie, aisance relationnelle et goût du terrain.",
         "Anglais demandé à des niveaux variés : courant (Philips), apprécié (Aster Développement), intermédiaire souhaité (Zeiss).",
@@ -188,8 +188,8 @@
       }
     ],
     "routes": [
-      "The Snitem sheet lists several entry qualifications: operating-room nurse (IBODE), a science-focused master's, biomedical engineer or pharmacist, with two years of experience in a similar post.",
-      "The four ads read do not ask for the same thing: a nursing diploma with stoma care training and three to five years of experience (a post offered through the recruiter Aster Développement); business training of at least two years or a nursing diploma, with five years in medical device sales or in hospitals (Ambu); a master's-level degree, ideally in optics or biomedical engineering, with three to five years in a similar post in the optical sector (Zeiss); a master's-level engineering-type degree, biomedical or business, with at least six months of hands-on ultrasound imaging (Philips).",
+      "The Snitem sheet lists several entry qualifications: operating-room nurse (IBODE), a science-focused five-year degree, biomedical engineer or pharmacist, with two years of experience in a similar post.",
+      "The four ads read do not ask for the same thing: a nursing diploma with stoma care training and three to five years of experience (a post offered through the recruiter Aster Développement); business training of at least two years or a nursing diploma, with five years in medical device sales or in hospitals (Ambu); a five-year degree, ideally in optics or biomedical engineering, with three to five years in a similar post in the optical sector (Zeiss); a five-year degree level engineering-type degree, biomedical or business, with at least six months of hands-on ultrasound imaging (Philips).",
       "If your PhD gave you practice with an imaging technique or with the hospital setting, that is the argument to put forward: this is a reading of the ads, not a written rule."
     ],
     "salary": {
@@ -232,7 +232,7 @@
         "Pass on user feedback and incidents linked to the device."
       ],
       "profile": [
-        "Depending on the ad: nursing diploma, business training of at least two years or a master's-level degree (biomedical, optics, business).",
+        "Depending on the ad: nursing diploma, business training of at least two years or a five-year degree (biomedical, optics, business).",
         "Experience: from six months of hands-on ultrasound imaging (Philips) to five years in medical device sales or in hospitals (Ambu).",
         "Teaching skills, autonomy, ease with people and a taste for fieldwork.",
         "English asked at varying levels: fluent (Philips), appreciated (Aster Développement), intermediate preferred (Zeiss).",

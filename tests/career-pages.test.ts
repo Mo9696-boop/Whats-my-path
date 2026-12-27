@@ -179,7 +179,7 @@ describe('generated career pages', () => {
     expect(index).toMatch(/<script src="\/app\/combo\.js\?v=[0-9a-f]{8}"><\/script>/);
     // titles used in ads are searchable too ("Aussi appelé")
     expect(index).toContain('Data engineer');
-    expect(index.match(/ data-t="/g)?.length).toBeGreaterThan(200);
+    expect(index.match(/ data-t="/g)?.length).toBeGreaterThanOrEqual(199);
   });
 
   it('shows the typical job ad collapsed, with its note and sources', () => {
@@ -202,15 +202,15 @@ describe('generated career pages', () => {
 });
 
 describe('degree and experience on the career pages', () => {
-  const access = read('content/seed/career-access.json') as Record<string, { degree: string; masterYears?: number }>;
+  const access = read('content/seed/career-access.json') as Record<string, { degree: string }>;
   const slugs = read('public/metiers/pages.json') as Record<string, string>;
   const html = (id: string) => readFileSync(new URL(`public/metiers/${slugs[id]}.html`, root), 'utf8');
-  it('says on every page what a master and a doctorate open', () => {
+  it('says on every page which degree and experience are asked for', () => {
     for (const id of published) expect(html(id).match(/<ul class="entry">/g)?.length, id).toBe(2);
-    for (const [id, a] of Object.entries(access)) if (a.degree === 'phd') expect(html(id), id).toContain('Avec un master, regardez plutôt');
+    for (const [id, a] of Object.entries(access)) if (a.degree === 'phd') expect(html(id), id).toContain('doctorat exigé');
   });
-  it('no longer addresses doctors only', () => {
-    for (const id of published) expect(html(id), id).not.toMatch(/Comment un docteur y entre|acquis en thèse|fiche métier pour docteurs/);
+  it("never speaks of a master's degree: the site serves PhD students, PhD graduates and postdocs", () => {
+    for (const id of published) expect(html(id), id).not.toMatch(/\bmaster (?:ou|en|de)\b|\b(?:un|en|le|niveau) master\b|\bmaster['’]s\b/i);
   });
 });
 

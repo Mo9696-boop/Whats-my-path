@@ -81,7 +81,7 @@
     "routes": [
       "Ingénieur d'exploitation chez EDF : bac plus cinq en école d'ingénieurs ou à l'université, avec une spécialité nucléaire pour l'offre lue ; la fiche métier EDF indique « débutant ou première expérience ».",
       "L'offre de Saint-Laurent prévoit une formation interne de deux ans, avec cours théoriques sur l'installation et simulateur, avant de tenir pleinement le poste.",
-      "Technicien d'exploitation, poste de niveau bac plus deux (EDF) ou opérateur de niveau bac professionnel à bac plus deux (Orano) : une voie d'entrée possible, mais d'un niveau inférieur à un master ou un doctorat.",
+      "Technicien d'exploitation, poste de niveau bac plus deux (EDF) ou opérateur de niveau bac professionnel à bac plus deux (Orano) : une voie d'entrée possible, mais d'un niveau inférieur à un bac plus cinq ou un doctorat.",
       "La fiche métier EDF cite comme évolutions possibles ingénieur sûreté, chef d'exploitation, formateur, management et projet."
     ],
     "salary": {
@@ -98,7 +98,7 @@
       "Orano, qui recrute des opérateurs d'exploitation en salle de conduite à La Hague, via sa business unit démantèlement et services (contrat temporaire dans l'offre lue)."
     ],
     "edge": [
-      "Une bonne connaissance du fonctionnement d'un réacteur : l'offre EDF de Saint-Laurent attend un master ou une école avec une spécialité nucléaire.",
+      "Une bonne connaissance du fonctionnement d'un réacteur : l'offre EDF de Saint-Laurent attend un bac plus cinq ou une école avec une spécialité nucléaire.",
       "Un premier contact avec le site : l'offre souhaite idéalement un stage ou une alternance.",
       "Montrer que vous acceptez le travail en trois-huit, en week-end compris, et le cadre procédural."
     ],
@@ -125,7 +125,7 @@
         "Suivre la formation interne : cours théoriques sur l'installation et entraînement sur simulateur."
       ],
       "profile": [
-        "Bac plus cinq en école d'ingénieurs ou master universitaire avec une spécialité dans le nucléaire.",
+        "Bac plus cinq en école d'ingénieurs ou diplôme universitaire avec une spécialité dans le nucléaire.",
         "Première expérience idéale : stage ou alternance ; l'offre affiche deux à cinq ans d'expérience dans son en-tête mais décrit un poste de débutant, et la fiche métier indique débutant ou première expérience.",
         "Bonne connaissance du fonctionnement d'un réacteur nucléaire et goût de la technique.",
         "Engagement, autonomie, rigueur, bon sens relationnel, capacité d'analyse et de synthèse.",
@@ -178,7 +178,7 @@
     "routes": [
       "Operations engineer at EDF: five-year degree from an engineering school or university, with a nuclear specialty in the ad read; the EDF job sheet indicates \"beginner or first experience\".",
       "The Saint-Laurent ad provides two years of internal training, with theory courses on the facility and a simulator, before holding the post fully.",
-      "Operations technician, a two-year-degree level post (EDF), or operator at vocational baccalaureate to two-year level (Orano): a possible way in, but at a level below a master's or a doctorate.",
+      "Operations technician, a two-year-degree level post (EDF), or operator at vocational baccalaureate to two-year level (Orano): a possible way in, but at a level below a five-year degree or a doctorate.",
       "The EDF job sheet cites nuclear safety engineer, operations manager, trainer, management and project as possible next steps."
     ],
     "salary": {
@@ -195,7 +195,7 @@
       "Orano, which hires operators for the control room at La Hague, through its decommissioning and services business unit (temporary contract in the ad read)."
     ],
     "edge": [
-      "Good knowledge of how a reactor works: the EDF Saint-Laurent ad expects a master's or engineering school with a nuclear specialty.",
+      "Good knowledge of how a reactor works: the EDF Saint-Laurent ad expects a five-year degree or engineering school with a nuclear specialty.",
       "A first contact with the site: the ad ideally wants an internship or a work-study period.",
       "Showing that you accept three-shift work, weekends included, and the procedural framework."
     ],
@@ -222,7 +222,7 @@
         "Follow the internal training: theory courses on the facility and simulator practice."
       ],
       "profile": [
-        "Five-year degree from an engineering school or a university master's with a nuclear specialty.",
+        "Five-year degree from an engineering school or a university university degree with a nuclear specialty.",
         "First experience ideally an internship or work-study period; the ad shows two to five years of experience in its header but describes a beginner post, and the job sheet indicates beginner or first experience.",
         "Good knowledge of how a nuclear reactor works and a taste for technical matters.",
         "Commitment, autonomy, rigour, good interpersonal skills, analytical and synthesis ability.",

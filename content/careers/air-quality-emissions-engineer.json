@@ -87,7 +87,7 @@
       }
     ],
     "routes": [
-      "Association agréée de surveillance de la qualité de l'air : l'offre lue, en CDD de douze mois, est ouverte à tous niveaux d'expérience et demande une formation scientifique de niveau master en sciences de l'atmosphère ou en environnement.",
+      "Association agréée de surveillance de la qualité de l'air : l'offre lue, en CDD de douze mois, est ouverte à tous niveaux d'expérience et demande une formation scientifique de niveau bac plus cinq en sciences de l'atmosphère ou en environnement.",
       "Bureau d'études en environnement : l'offre de Nice affiche deux ans minimum, décrit une première expérience dans l'une des trois thématiques (air, acoustique ou climat urbain) et précise qu'il n'est pas nécessaire de maîtriser les trois : les autres s'apprennent sur place.",
       "Le versant terrain : le poste de technicien de mesures de l'air d'Antea Group va du bac professionnel à la licence, avec une première expérience de préférence dans le texte (l'en-tête de l'offre affiche pourtant quatre ans minimum) ; c'est un métier voisin, pas un poste d'ingénieur."
     ],
@@ -137,7 +137,7 @@
         "Garantir la qualité technique et méthodologique des études et devenir référent de l'entreprise sur la thématique."
       ],
       "profile": [
-        "Formation scientifique de niveau master en sciences de l'atmosphère, en environnement ou équivalent.",
+        "Formation scientifique de niveau bac plus cinq en sciences de l'atmosphère, en environnement ou équivalent.",
         "Deux ans d'expérience demandés par le bureau d'études ; tous niveaux d'expérience acceptés par l'association.",
         "Bonne pratique de Python, de PostgreSQL et d'un outil de visualisation de données de type Power BI pour l'inventaire.",
         "Pratique d'un logiciel de modélisation de la dispersion pour le bureau d'études, ou d'un outil équivalent.",
@@ -191,7 +191,7 @@
       }
     ],
     "routes": [
-      "Accredited air quality monitoring association: the ad read, a twelve-month fixed-term contract, is open to all experience levels and asks for a science degree at master's level in atmospheric science or environment.",
+      "Accredited air quality monitoring association: the ad read, a twelve-month fixed-term contract, is open to all experience levels and asks for a science degree at five-year degree level in atmospheric science or environment.",
       "Environmental engineering consultancy: the Nice ad shows two years minimum, describes a first experience in one of the three themes (air, acoustics or urban climate) and states that mastering all three is not required: the others are learned on the job.",
       "The field side: Antea Group's air measurement technician post runs from the vocational baccalaureate to a bachelor's degree, with a first experience preferred in the text (the ad header nevertheless shows four years minimum); it is a neighbouring trade, not an engineer post."
     ],
@@ -241,7 +241,7 @@
         "Ensure the technical and methodological quality of studies and become the company's lead on the theme."
       ],
       "profile": [
-        "Science degree at master's level in atmospheric science, environment or equivalent.",
+        "Science degree at five-year degree level in atmospheric science, environment or equivalent.",
         "Two years of experience asked by the consultancy; all experience levels accepted by the association.",
         "Good practice of Python, PostgreSQL and a Power BI-type data visualisation tool for the inventory.",
         "Practice of a dispersion modelling software for the consultancy, or an equivalent tool.",

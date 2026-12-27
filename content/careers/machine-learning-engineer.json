@@ -71,7 +71,7 @@
       }
     ],
     "routes": [
-      "Un diplôme de niveau bac plus cinq (master ou école d'ingénieur) est demandé dans les annonces consultées.",
+      "Un diplôme de niveau bac plus cinq (diplôme universitaire ou école d'ingénieur) est demandé dans les annonces consultées.",
       "Les annonces consultées demandent de deux à trois ans d'expérience pour la plus accessible, cinq ans ou plus pour les postes seniors : ciblez d'abord un poste de data scientist ou un poste junior pour acquérir l'expérience de production.",
       "Les employeurs des annonces consultées sont des éditeurs de logiciels et des sociétés d'IA basés à Paris."
     ],
@@ -161,7 +161,7 @@
       }
     ],
     "routes": [
-      "A five-year degree level (master's or engineering school) is asked for in the ads consulted.",
+      "A five-year degree (university degree or engineering school) is asked for in the ads consulted.",
       "The ads consulted ask for two to three years of experience for the most accessible one, five years or more for senior posts: target a data scientist or junior post first to gain production experience.",
       "The employers in the ads consulted are software publishers and AI companies based in Paris."
     ],

@@ -82,7 +82,7 @@
       }
     ],
     "routes": [
-      "Aucune annonce lue ne décrit une porte d'entrée directe depuis la thèse : AXA demande au moins cinq ans en architecture de solutions data et IA, avec un diplôme d'ingénieur ou un master en informatique, data science ou équivalent.",
+      "Aucune annonce lue ne décrit une porte d'entrée directe depuis la thèse : AXA demande au moins cinq ans en architecture de solutions data et IA, avec un diplôme d'ingénieur ou un bac plus cinq en informatique, data science ou équivalent.",
       "Partez d'un poste de data engineer ou de data scientist qui touche aux plateformes, puis montez en responsabilité d'architecture.",
       "Les sociétés de conseil demandent elles aussi de l'ancienneté : au moins huit ans dans la data chez Coexya, et chez JEMS huit ans dans la data ou le digital, dont trois comme architecte confirmé."
     ],
@@ -130,7 +130,7 @@
       ],
       "profile": [
         "Une expérience significative en architecture de données : au moins cinq ans (AXA), huit ans dans la data (Coexya), huit ans dans la data ou le digital (JEMS).",
-        "Diplôme d'ingénieur ou master en informatique, data science ou équivalent (AXA) ; diplôme d'ingénieur ou parcours universitaire technique (JEMS).",
+        "Diplôme d'ingénieur ou bac plus cinq en informatique, data science ou équivalent (AXA) ; diplôme d'ingénieur ou parcours universitaire technique (JEMS).",
         "De solides compétences en modélisation des données et en architecture d'aide à la décision.",
         "Selon l'annonce : Kafka, Spark, Scala (Michael Page) ; Microsoft Azure, Fabric ou Snowflake (Coexya) ; IA générative et agentique (AXA).",
         "De la clarté dans la présentation de solutions à des publics variés."
@@ -179,7 +179,7 @@
       }
     ],
     "routes": [
-      "None of the ads read describes a direct way in from a PhD: AXA asks for at least five years in data and AI solution architecture, with an engineering degree or a master's in computer science, data science or equivalent.",
+      "None of the ads read describes a direct way in from a PhD: AXA asks for at least five years in data and AI solution architecture, with an engineering degree or a five-year degree in computer science, data science or equivalent.",
       "Start from a data engineer or data scientist post that touches platforms, then take on architecture responsibility.",
       "Consulting firms also ask for seniority: at least eight years in data at Coexya, and at JEMS eight years in data or digital, including three as a confirmed architect."
     ],
@@ -227,7 +227,7 @@
       ],
       "profile": [
         "Significant experience in data architecture: at least five years (AXA), eight years in data (Coexya), eight years in data or digital (JEMS).",
-        "Engineering degree or master's in computer science, data science or equivalent (AXA); engineering degree or technical university course (JEMS).",
+        "Engineering degree or five-year degree in computer science, data science or equivalent (AXA); engineering degree or technical university course (JEMS).",
         "Strong skills in data modelling and decision-support architecture.",
         "Depending on the ad: Kafka, Spark, Scala (Michael Page); Microsoft Azure, Fabric or Snowflake (Coexya); generative and agentic AI (AXA).",
         "Clarity in presenting solutions to varied audiences."

@@ -12,11 +12,7 @@
   ],
   "search": "analyste géopolitique",
   "research": false,
-  "related": [
-    "competitive-intelligence-analyst",
-    "foresight-strategic-planner",
-    "public-affairs-consultant"
-  ],
+  "related": ["foresight-strategic-planner", "public-affairs-consultant", "ngo-meal-officer"],
   "sources": [
     {
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
@@ -93,7 +89,7 @@
     ],
     "routes": [
       "L'offre de Sahar demande une expérience en OSINT d'une à trois années, l'anglais, et considère une langue rare (arabe, russe, chinois, persan) comme un atout majeur.",
-      "L'offre de VIGINUM demande un niveau master en science politique, géopolitique ou relations internationales, au moins un an sur un poste similaire, l'anglais et le russe, et la nationalité française.",
+      "L'offre de VIGINUM demande un niveau bac plus cinq en science politique, géopolitique ou relations internationales, au moins un an sur un poste similaire, l'anglais et le russe, et la nationalité française.",
       "L'offre junior de Grant Thornton associe conformité, intelligence économique et investigation, avec des recherches en sources ouvertes et des synthèses en français et en anglais ; l'offre de XMCO, plus technique, demande au moins trois à quatre ans d'expérience en cybersécurité."
     ],
     "salary": {
@@ -143,7 +139,7 @@
         "Appliquer les règles de sécurité des investigations."
       ],
       "profile": [
-        "Niveau master en science politique, géopolitique, relations internationales, économie ou intelligence économique.",
+        "Niveau bac plus cinq en science politique, géopolitique, relations internationales, économie ou intelligence économique.",
         "Une première expérience en investigation ou en analyse ; les postes les plus techniques demandent davantage.",
         "Anglais courant ; une autre langue de la zone est un avantage fort.",
         "Rigueur, discrétion et esprit d'initiative."
@@ -196,7 +192,7 @@
     ],
     "routes": [
       "The Sahar ad asks for one to three years of OSINT experience, English, and treats a rare language (Arabic, Russian, Chinese, Persian) as a major plus.",
-      "The VIGINUM ad asks for master's level in political science, geopolitics or international relations, at least one year in a similar post, English and Russian, and French nationality.",
+      "The VIGINUM ad asks for five-year degree level in political science, geopolitics or international relations, at least one year in a similar post, English and Russian, and French nationality.",
       "The Grant Thornton junior ad combines compliance, business intelligence and investigation, with open source research and summaries in French and English; the more technical XMCO ad asks for at least three to four years of cybersecurity experience."
     ],
     "salary": {
@@ -246,7 +242,7 @@
         "Apply investigation security rules."
       ],
       "profile": [
-        "Master's level in political science, geopolitics, international relations, economics or business intelligence.",
+        "Five-year degree level in political science, geopolitics, international relations, economics or business intelligence.",
         "A first experience in investigation or analysis; the most technical posts ask for more.",
         "Fluent English; another language of the area is a strong advantage.",
         "Rigour, discretion and initiative."

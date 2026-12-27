@@ -81,8 +81,8 @@
       }
     ],
     "routes": [
-      "Avec un master en sciences du vivant, un doctorat ou trois à cinq ans de recherche, plus au moins deux ans de laboratoire en entreprise : c'est le niveau d'une offre de développement de produits en cellules souches consultée.",
-      "Avec un master, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologie ou biochimie et deux à cinq ans d'expérience : c'est le niveau d'une offre de scientifique en développement de tests consultée.",
+      "Avec un bac plus cinq en sciences du vivant, un doctorat ou trois à cinq ans de recherche, plus au moins deux ans de laboratoire en entreprise : c'est le niveau d'une offre de développement de produits en cellules souches consultée.",
+      "Avec un bac plus cinq, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologie ou biochimie et deux à cinq ans d'expérience : c'est le niveau d'une offre de scientifique en développement de tests consultée.",
       "Vers la responsabilité d'un laboratoire, avec au moins sept ans d'expérience en industrie dont l'encadrement de techniciens, comme dans l'offre de responsable des opérations de laboratoire consultée."
     ],
     "salary": {
@@ -129,7 +129,7 @@
         "Soutenir le transfert de technologie vers l'exploitation et les livrables réglementaires."
       ],
       "profile": [
-        "Un master, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologie, biochimie ou science du vivant.",
+        "Un bac plus cinq, un diplôme d'ingénieur ou un doctorat en biologie moléculaire, biotechnologie, biochimie ou science du vivant.",
         "Au moins deux ans de laboratoire en entreprise, dont le développement de tests.",
         "Une pratique de la culture cellulaire, de la PCR, du séquençage ou de la cytométrie en flux.",
         "Une maîtrise d'outils d'analyse comme FlowJo, R Studio, ImageJ ou Python, selon l'offre.",
@@ -181,8 +181,8 @@
       }
     ],
     "routes": [
-      "With a master's in life sciences, a PhD or three to five years of research, plus at least two years of lab work in a company: this is the level of a stem cell product development ad consulted.",
-      "With a master's, an engineering degree or a PhD in molecular biology, biotechnology or biochemistry and two to five years of experience: this is the level of an assay development scientist ad consulted.",
+      "With a five-year degree in life sciences, a PhD or three to five years of research, plus at least two years of lab work in a company: this is the level of a stem cell product development ad consulted.",
+      "With a five-year degree, an engineering degree or a PhD in molecular biology, biotechnology or biochemistry and two to five years of experience: this is the level of an assay development scientist ad consulted.",
       "Towards running a laboratory, with at least seven years of industry experience including leading technicians, as in the laboratory operations head ad consulted."
     ],
     "salary": {
@@ -229,7 +229,7 @@
         "Support technology transfer to operations and regulatory deliverables."
       ],
       "profile": [
-        "A master's, an engineering degree or a PhD in molecular biology, biotechnology, biochemistry or a life science.",
+        "A five-year degree, an engineering degree or a PhD in molecular biology, biotechnology, biochemistry or a life science.",
         "At least two years of lab work in a company, including assay development.",
         "Practice in cell culture, PCR, sequencing or flow cytometry.",
         "Mastery of analysis tools like FlowJo, R Studio, ImageJ or Python, depending on the ad.",

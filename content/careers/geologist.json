@@ -144,7 +144,7 @@
     }
   },
   "en": {
-    "summary": "The geologist engineer at an engineering firm reads the ground to say where and why a slope, a rock face or a cavity may fail, then recommends the reinforcement. The three ads read deal with natural hazards (rockfall, slope instability, cavities). None requires or mentions a doctorate; the two that name a degree ask for a master's level or an engineering degree. The experience asked for runs from one to ten years.",
+    "summary": "The geologist engineer at an engineering firm reads the ground to say where and why a slope, a rock face or a cavity may fail, then recommends the reinforcement. The three ads read deal with natural hazards (rockfall, slope instability, cavities). None requires or mentions a doctorate; the two that name a degree ask for a five-year degree or an engineering degree. The experience asked for runs from one to ten years.",
     "week": [
       "Do a geological survey and diagnosis on a slope, a rock face or a collapse site, sometimes on rope.",
       "Model block trajectories with RocFall or RAMMS to size a reinforcement (nets, anchors).",
@@ -184,7 +184,7 @@
       }
     ],
     "routes": [
-      "The ads read ask for a master's level in geology or natural hazards (CVA), or an engineering degree or a master's level in geotechnics (Géolithe).",
+      "The ads read ask for a five-year degree in geology or natural hazards (CVA), or an engineering degree or a five-year degree in geotechnics (Géolithe).",
       "The experience asked for goes up in steps: one to three years for the BRGM ad in Reims, five years for the CVA ad, five to ten years for the Géolithe ad.",
       "Job titles change from one ad to another (geologist, geotechnician, natural hazards engineer): search on \"natural hazards\" as much as on \"geologist\"."
     ],
@@ -230,7 +230,7 @@
         "Draw up commercial proposals and quotes, and follow projects technically and financially (Géolithe)."
       ],
       "profile": [
-        "Master's level in geology or natural hazards (CVA), or an engineering degree or a master's level in geotechnics (Géolithe).",
+        "Five-year degree level in geology or natural hazards (CVA), or an engineering degree or a five-year degree in geotechnics (Géolithe).",
         "One to ten years of experience depending on the ad: one to three (BRGM), five (CVA), five to ten (Géolithe).",
         "Tools named: trajectory modelling (RAMMS and RocFall, spelled \"RokFall\" in the CVA ad), AutoCAD and QGIS (CVA); GIS and trajectory simulation (Géolithe); GIS (BRGM).",
         "Writing skills and good people skills; project management and supervision of juniors for the Géolithe post.",

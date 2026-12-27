@@ -71,7 +71,7 @@
       }
     ],
     "routes": [
-      "Un master ou un doctorat en informatique ou en science des données est demandé dans l'annonce de data scientist LLM ; un diplôme d'ingénieur dans celle du poste de lead.",
+      "Un bac plus cinq ou un doctorat en informatique ou en science des données est demandé dans l'annonce de data scientist LLM ; un diplôme d'ingénieur dans celle du poste de lead.",
       "Les trois annonces consultées demandent cinq ans d'expérience ou plus : il n'y a pas de passage direct depuis la thèse, ciblez d'abord un poste de data scientist ou d'ingénieur ML.",
       "Un projet public (recherche dans des documents, évaluation de modèles) est la meilleure façon de montrer votre pratique."
     ],
@@ -112,7 +112,7 @@
         "Faire connaître l'IA générative à l'équipe et améliorer la pile technique."
       ],
       "profile": [
-        "Un diplôme d'ingénieur, un master ou un doctorat en informatique ou en science des données.",
+        "Un diplôme d'ingénieur, un bac plus cinq ou un doctorat en informatique ou en science des données.",
         "Cinq ans ou plus de développement backend en Python sur de gros codes, avec une première expérience d'IA générative en production.",
         "Expérience de traitement du langage, de génération augmentée par la recherche et de PyTorch ou TensorFlow.",
         "Fort intérêt pour les problèmes métier et exigence de qualité.",
@@ -161,7 +161,7 @@
       }
     ],
     "routes": [
-      "A master's or a doctorate in computer science or data science is asked for in the LLM data scientist ad; an engineering degree in the lead post ad.",
+      "A five-year degree or a doctorate in computer science or data science is asked for in the LLM data scientist ad; an engineering degree in the lead post ad.",
       "The three ads consulted ask for five years of experience or more: there is no direct path from the PhD, target a data scientist or ML engineer post first.",
       "A public project (document search, model evaluation) is the best way to show your practice."
     ],
@@ -202,7 +202,7 @@
         "Spread generative AI practices to the team and improve the technical stack."
       ],
       "profile": [
-        "An engineering degree, a master's or a doctorate in computer science or data science.",
+        "An engineering degree, a five-year degree or a doctorate in computer science or data science.",
         "Five years or more of Python backend development on large codebases, with a first experience of generative AI in production.",
         "Experience of language processing, retrieval-augmented generation and PyTorch or TensorFlow.",
         "Strong interest in business problems and high quality standards.",

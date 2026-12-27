@@ -5,7 +5,7 @@ import { lacksDiploma, readinessOf, type Readiness } from './access';
 import { matchOf, type CareerMatch } from './match';
 
 /** Only used for posts meant for a lower level of study (max_stage). */
-const EDU_RANK: Record<string, number> = { ms: 0, mg: 1, ps: 2, pg: 3, pd: 4 };
+const EDU_RANK: Record<string, number> = { ps: 2, pg: 3, pd: 4 };
 export const RISK_RANK: Record<string, number> = { stable: 1, moderate: 2, ambiguity: 3, bigswings: 4 };
 
 /** Points when the week of the career is made of exactly what the user picked. */
@@ -145,7 +145,7 @@ export function rankCareers(a: Answers, careers: Career[]): RankedCareer[] {
   return reachableFirst(diversifyTop(sorted, (id) => sectorOf.get(id) ?? '')).map(({ id, score, matchedCategories, parts, readiness }) => ({ id, score, matchedCategories, parts, readiness }));
 }
 
-/** The person would first need a whole doctorate: not a career to put forward to a master's graduate. */
+/** The doctorate every ad asks for is not finished, and something else is missing: not a career to put forward now. */
 const needsDoctorate = (r: Readiness) => r.status === 'longer' && r.requirements.some((x) => x.kind === 'degree' && x.degree === 'phd' && !x.ok);
 
 /**

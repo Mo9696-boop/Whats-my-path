@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur filière ou intégration suit l'ensemble des étapes de fabrication d'un composant : il surveille le rendement, traque les dérives de fiabilité et coordonne les corrections entre les modules de procédé. Les offres consultées demandent un niveau master ou ingénieur en matériaux ou en semi-conducteurs, de deux à cinq ans d'expérience chez Lynred, une expérience significative en production chez Soitec, ou cinq ans (ou un doctorat suivi de deux ans) pour un poste d'intégration de procédés photoniques III-V.",
+    "summary": "L'ingénieur filière ou intégration suit l'ensemble des étapes de fabrication d'un composant : il surveille le rendement, traque les dérives de fiabilité et coordonne les corrections entre les modules de procédé. Les offres consultées demandent un niveau bac plus cinq ou ingénieur en matériaux ou en semi-conducteurs, de deux à cinq ans d'expérience chez Lynred, une expérience significative en production chez Soitec, ou cinq ans (ou un doctorat suivi de deux ans) pour un poste d'intégration de procédés photoniques III-V.",
     "week": [
       "Analyser le rendement et la capabilité de la production et repérer l'étape de fabrication responsable d'une perte.",
       "Suivre les dérives de rendement et de fiabilité et piloter les actions correctives et préventives avec les modules de procédé.",
@@ -82,10 +82,10 @@
       }
     ],
     "routes": [
-      "L'offre de Lynred à Veurey-Voroize (CDI, salle blanche) demande un niveau master ou ingénieur et de deux à cinq ans d'expérience, avec l'analyse statistique de données et les méthodes d'amélioration (DMAIC) ; JMP et les technologies semi-conducteurs sont un plus.",
-      "L'offre de Soitec à Bernin pour un ingénieur rendement demande un niveau master en science des matériaux ou en semi-conducteurs et une expérience significative en environnement de production, idéalement en microélectronique ; Six Sigma et JMP sont un plus.",
+      "L'offre de Lynred à Veurey-Voroize (CDI, salle blanche) demande un niveau bac plus cinq ou ingénieur et de deux à cinq ans d'expérience, avec l'analyse statistique de données et les méthodes d'amélioration (DMAIC) ; JMP et les technologies semi-conducteurs sont un plus.",
+      "L'offre de Soitec à Bernin pour un ingénieur rendement demande un niveau bac plus cinq en science des matériaux ou en semi-conducteurs et une expérience significative en environnement de production, idéalement en microélectronique ; Six Sigma et JMP sont un plus.",
       "L'offre de STMicroelectronics à Crolles, en CDD et aujourd'hui clôturée, cherchait un ingénieur matériaux ou un ingénieur physique ou électronique spécialisé en microélectronique, avec des notions d'optique, pour l'intégration de capteurs d'images.",
-      "L'offre d'ABGi pour un client de Grenoble, en intégration de procédés III-V pour la photonique, demande un master ou un doctorat en science des matériaux ou en physique des semi-conducteurs, avec au moins cinq ans d'intégration de procédés, ou un doctorat suivi de deux ans, et un anglais courant."
+      "L'offre d'ABGi pour un client de Grenoble, en intégration de procédés III-V pour la photonique, demande un bac plus cinq ou un doctorat en science des matériaux ou en physique des semi-conducteurs, avec au moins cinq ans d'intégration de procédés, ou un doctorat suivi de deux ans, et un anglais courant."
     ],
     "salary": {
       "items": [],
@@ -121,7 +121,7 @@
         "Participer aux jalons d'industrialisation des nouveaux produits et valider le passage en production."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master en matériaux, en physique ou en semi-conducteurs ; master ou doctorat pour l'offre d'ABGi.",
+        "Diplôme d'ingénieur ou bac plus cinq en matériaux, en physique ou en semi-conducteurs ; bac plus cinq ou doctorat pour l'offre d'ABGi.",
         "De deux à cinq ans d'expérience chez Lynred ; expérience significative en production chez Soitec ; au moins cinq ans, ou doctorat et deux ans, pour l'intégration III-V d'ABGi.",
         "Analyse statistique, méthodes DMAIC ; JMP et Six Sigma souhaités.",
         "Salle blanche ; anglais courant pour l'offre d'ABGi."
@@ -134,7 +134,7 @@
     }
   },
   "en": {
-    "summary": "The process integration or line engineer follows all the manufacturing steps of a component: they watch yield, hunt reliability drifts and coordinate corrections between process modules. The ads consulted ask for a master's or engineering level in materials or semiconductors, two to five years of experience at Lynred, significant production experience at Soitec, or five years (or a PhD followed by two years) for a III-V photonic process integration post.",
+    "summary": "The process integration or line engineer follows all the manufacturing steps of a component: they watch yield, hunt reliability drifts and coordinate corrections between process modules. The ads consulted ask for a five-year degree or engineering level in materials or semiconductors, two to five years of experience at Lynred, significant production experience at Soitec, or five years (or a PhD followed by two years) for a III-V photonic process integration post.",
     "week": [
       "Analyse the yield and capability of production and spot the manufacturing step responsible for a loss.",
       "Follow yield and reliability drifts and lead corrective and preventive actions with the process modules.",
@@ -169,10 +169,10 @@
       }
     ],
     "routes": [
-      "The Lynred ad in Veurey-Voroize (permanent contract, cleanroom) asks for a master's or engineering level and two to five years of experience, with statistical data analysis and improvement methods (DMAIC); JMP and semiconductor technologies are a plus.",
+      "The Lynred ad in Veurey-Voroize (permanent contract, cleanroom) asks for a five-year degree or engineering level and two to five years of experience, with statistical data analysis and improvement methods (DMAIC); JMP and semiconductor technologies are a plus.",
       "The Soitec ad in Bernin for a yield engineer asks for a five-year degree in materials science or semiconductors and significant experience in a production environment, ideally in microelectronics; Six Sigma and JMP are a plus.",
       "The STMicroelectronics ad in Crolles, a fixed-term contract now closed, sought a materials engineer or a physics or electronics engineer specialised in microelectronics, with some optics, for image sensor integration.",
-      "The ABGi ad for a Grenoble client, in III-V process integration for photonics, asks for a master's or a PhD in materials science or semiconductor physics, with at least five years of process integration, or a PhD followed by two years, and fluent English."
+      "The ABGi ad for a Grenoble client, in III-V process integration for photonics, asks for a five-year degree or a PhD in materials science or semiconductor physics, with at least five years of process integration, or a PhD followed by two years, and fluent English."
     ],
     "salary": {
       "items": [],
@@ -208,7 +208,7 @@
         "Take part in new product industrialisation milestones and validate the move to production."
       ],
       "profile": [
-        "Engineering degree or master's in materials, physics or semiconductors; master's or PhD for the ABGi ad.",
+        "Engineering degree or five-year degree in materials, physics or semiconductors; five-year degree or PhD for the ABGi ad.",
         "Two to five years of experience at Lynred; significant production experience at Soitec; at least five years, or PhD and two years, for the ABGi III-V integration.",
         "Statistical analysis, DMAIC methods; JMP and Six Sigma desired.",
         "Cleanroom; fluent English for the ABGi ad."

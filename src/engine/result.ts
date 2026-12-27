@@ -35,7 +35,7 @@ export function roadmapContext(a: Answers, all: ResultSnapshot['careers'], conte
   const ids = [...new Set([...(step ? [step.id] : []), ...careers.map((c) => c.id)])];
   const plans = ids.flatMap((id): CareerPlan[] => {
     const known = content.careers.find((x) => x.id === id);
-    const plan = known && careerPlan(a, id, t(known.title, lang), lang);
+    const plan = known && careerPlan(id, t(known.title, lang), lang);
     return plan ? [plan] : [];
   });
   return {

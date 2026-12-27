@@ -58,18 +58,11 @@ describe('readiness', () => {
     const skipped = careers.map((c) => readinessOf({ ...base, know: undefined }, c));
     for (const r of skipped) expect(r.status).not.toBe('ready');
   });
-  it('does not ask a master\'s student for a degree when a bachelor\'s is enough', () => {
-    const missing = (id: string) => readinessOf({ ...base, edu: 'ms' }, careers.find((c) => c.id === id)!).requirements.filter((r) => r.kind === 'degree' && !r.ok);
-    for (const [id, x] of Object.entries(seed)) if (x.degree === 'bachelor') expect(missing(id), id).toEqual([]);
-  });
-  it('asks a master for the years that a doctorate replaces', () => {
+  it('asks for the years that a doctorate replaces until the thesis is nearly finished', () => {
     const c = careers.find((x) => x.id === 'study-director-glp')!;
-    const years = (edu: 'mg' | 'pg') => readinessOf({ ...base, edu, exp: 'none' }, c).requirements.filter((r) => r.kind === 'exp');
+    const years = (edu: 'ps' | 'pg') => readinessOf({ ...base, edu, timeline: 'gt18', exp: 'none' }, c).requirements.filter((r) => r.kind === 'exp');
     expect(years('pg')).toEqual([]);
-    expect(years('mg')).toMatchObject([{ ok: false, years: 3 }]);
-  });
-  it('never calls ready, for a master\'s graduate, a career whose ads all ask for a doctorate', () => {
-    for (const c of careers) if (accessOf(c).degree === 'phd') expect(readinessOf({ ...base, edu: 'mg', exp: 'none' }, c).status, c.id).toBe('longer');
+    expect(years('ps')).toMatchObject([{ ok: false, years: 3 }]);
   });
   it('does not depend on what the person likes', () => {
     for (const c of careers) expect(readinessOf({ ...base, goals: ['policy'], cats: ['writing'], values: ['teaching'], risk: 'bigswings', workstyle: 'leading' }, c)).toEqual(readinessOf(base, c));
@@ -81,14 +74,9 @@ describe('readiness', () => {
 });
 
 describe('the first three careers', () => {
-  it('never put a career that requires a doctorate in front of a master\'s graduate', () => {
-    for (const field of content.options.field.map((o) => o.id))
-      for (const cats of [['bench'], ['data'], ['writing']])
-        for (const c of run({ field, edu: 'mg', timeline: 'done', cats }).slice(0, 3)) expect(accessOf(c).degree, `${field} ${cats} ${c.id}`).not.toBe('phd');
-  });
   it('start with one that is not a longer-term one, and hold at most one of those', () => {
     for (const field of ['life_sci', 'physics', 'math', 'law', 'psy'])
-      for (const edu of ['mg', 'pg', 'pd'] as const) {
+      for (const edu of ['ps', 'pg', 'pd'] as const) {
         const first = run({ field, edu }).slice(0, 3).map((c) => c.fit!.status);
         expect(first[0], `${field} ${edu}`).not.toBe('longer');
         expect(first.filter((s) => s === 'longer').length, `${field} ${edu}`).toBeLessThanOrEqual(1);
@@ -118,7 +106,7 @@ describe('the first three careers', () => {
 
 describe('a change of trade', () => {
   // seen on screen: one biology skill ticked, and « biomaterials engineer » (none of its key skills) announced in a few months
-  const a: Partial<Answers> = { edu: 'mg', timeline: 'm6_18', field: 'medicine', know: ['lab-bio'], exp: 'lt2', goals: ['industry'], cats: ['bench'], workstyle: 'small_team' };
+  const a: Partial<Answers> = { edu: 'pg', timeline: 'm6_18', field: 'medicine', know: ['lab-bio'], exp: 'lt2', goals: ['industry'], cats: ['bench'], workstyle: 'small_team' };
   it('is a longer-term path when none of the key skills are held outside one’s discipline', () => {
     const c = careers.find((x) => x.id === 'biomaterials-implants-engineer')!;
     expect(readinessOf({ ...base, ...a }, c)).toMatchObject({ status: 'longer', effort: 'high' });
@@ -137,7 +125,7 @@ describe('a job resting on a diploma', () => {
   it('is never the first career of someone who has not said they hold it', () => {
     for (const field of content.options.field.map((o) => o.id))
       for (const cats of content.categories.map((c) => [c.id]))
-        for (const edu of ['ms', 'mg', 'pg'] as const) {
+        for (const edu of ['ps', 'pg', 'pd'] as const) {
           const first = run({ ...bio, field, cats, edu })[0];
           if (first) expect(lacksDiploma(first.fit!), `${field} ${cats} ${edu} ${first.id}`).toBe(false);
         }
@@ -158,7 +146,7 @@ describe('a job resting on a diploma', () => {
 });
 
 describe('missing experience', () => {
-  const profiles: Partial<Answers>[] = [{}, { edu: 'mg', field: 'physics', know: ['data-python'], cats: ['data'] }, { edu: 'ms', field: 'psy', cats: ['writing'], goals: ['policy'] }, { edu: 'pg', field: 'chemistry', goals: ['industry'] }, { edu: 'pg', field: 'law', cats: ['writing'], goals: ['consulting'] }];
+  const profiles: Partial<Answers>[] = [{}, { edu: 'pg', field: 'physics', know: ['data-python'], cats: ['data'] }, { edu: 'ps', field: 'psy', cats: ['writing'], goals: ['policy'] }, { edu: 'pg', field: 'chemistry', goals: ['industry'] }, { edu: 'pg', field: 'law', cats: ['writing'], goals: ['consulting'] }];
   it('names a first job to look for whenever experience is what separates the person from the career', () => {
     let seen = 0;
     for (const a of profiles)

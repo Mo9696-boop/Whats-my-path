@@ -18,8 +18,6 @@
   },
   "field_name_default": "votre domaine",
   "edu_names": {
-    "ms": "en master",
-    "mg": "titulaire d'un master",
     "ps": "en doctorat",
     "pg": "titulaire d'un doctorat",
     "pd": "en postdoc"
@@ -148,16 +146,6 @@
     },
     {
       "when": {
-        "fr": true,
-        "edu": [
-          "ms",
-          "mg"
-        ]
-      },
-      "text": "**Le service d'insertion professionnelle de votre université** : offres de stage et de premier emploi, relecture de CV, contacts d'anciens."
-    },
-    {
-      "when": {
         "fr": true
       },
       "text": "**Apec** : un conseil gratuit pour les cadres et les jeunes diplômés, et des études de rémunération. Source : apec.fr, vérifié en décembre 2026."
@@ -186,16 +174,6 @@
       "when": {
         "fr": true,
         "edu": [
-          "ms",
-          "mg"
-        ]
-      },
-      "text": "**CIFRE** : après un master, la CIFRE permet de préparer un doctorat en étant salarié d'une entreprise, qui reçoit une aide de l'ANRT. Le dossier se monte avec l'entreprise et le laboratoire. Source : anrt.asso.fr, vérifié en décembre 2026."
-    },
-    {
-      "when": {
-        "fr": true,
-        "edu": [
           "ps",
           "pg",
           "pd"
@@ -212,7 +190,7 @@
           "pd"
         ]
       },
-      "text": "**Si vous avez besoin d'un titre de séjour** : après un master ou un doctorat, la carte « recherche d'emploi ou création d'entreprise » donne un an pour trouver un poste. Elle se demande en préfecture dans les 2 mois avant la fin du titre étudiant. Les règles diffèrent pour les ressortissants algériens et pour la carte « talent-chercheur ». Source : service-public.gouv.fr, fiche F17319, vérifié en décembre 2026."
+      "text": "**Si vous avez besoin d'un titre de séjour** : après un doctorat, la carte « recherche d'emploi ou création d'entreprise » donne un an pour trouver un poste. Elle se demande en préfecture dans les 2 mois avant la fin du titre étudiant. Les règles diffèrent pour les ressortissants algériens et pour la carte « talent-chercheur ». Source : service-public.gouv.fr, fiche F17319, vérifié en décembre 2026."
     },
     {
       "when": {
@@ -1557,28 +1535,9 @@
       "rules": [
         {
           "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "l'Apec, Welcome to the Jungle et LinkedIn"
-        },
-        {
-          "when": {
             "fr": true
           },
           "text": "le site de l'ABG (offres pour docteurs), l'Apec et LinkedIn"
-        },
-        {
-          "when": {
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "LinkedIn et les pages carrières des organisations"
         }
       ],
       "fallback": "EURAXESS, LinkedIn et les pages carrières des organisations"
@@ -1607,28 +1566,9 @@
         },
         {
           "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "les forums emploi et les ateliers carrière de votre université"
-        },
-        {
-          "when": {
             "fr": true
           },
           "text": "les événements de l'ABG et ceux du réseau des docteurs de votre université"
-        },
-        {
-          "when": {
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "les ateliers carrière de votre université"
         }
       ],
       "fallback": "les ateliers carrière de votre université et les associations de docteurs de votre pays"
@@ -1646,16 +1586,6 @@
     },
     "company_sources": {
       "rules": [
-        {
-          "when": {
-            "fr": true,
-            "edu": [
-              "ms",
-              "mg"
-            ]
-          },
-          "text": "les entreprises partenaires de votre master, celles qui prennent des stagiaires de votre promotion, les startups de l'incubateur de votre université"
-        },
         {
           "when": {
             "fr": true
@@ -1817,64 +1747,20 @@
       "fallback": "l'industrie en général"
     },
     "end_of": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "Votre thèse ou votre contrat se termine"
-        }
-      ],
-      "fallback": "Votre master ou votre contrat se termine"
+      "rules": [],
+      "fallback": "Votre thèse ou votre contrat se termine"
     },
     "alumni": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "anciens de votre laboratoire, docteurs de votre école doctorale ou de votre université sur LinkedIn"
-        }
-      ],
-      "fallback": "anciens de votre master, de votre laboratoire de stage ou de votre université sur LinkedIn"
+      "rules": [],
+      "fallback": "anciens de votre laboratoire, docteurs de votre école doctorale ou de votre université sur LinkedIn"
     },
     "mentor": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "votre directeur de thèse ou un ancien du laboratoire"
-        }
-      ],
-      "fallback": "votre responsable de master ou votre maître de stage"
+      "rules": [],
+      "fallback": "votre directeur de thèse ou un ancien du laboratoire"
     },
     "peers": {
-      "rules": [
-        {
-          "when": {
-            "edu": [
-              "ps",
-              "pg",
-              "pd"
-            ]
-          },
-          "text": "les docteurs de votre domaine"
-        }
-      ],
-      "fallback": "les diplômés de master de votre domaine"
+      "rules": [],
+      "fallback": "les docteurs de votre domaine"
     }
   },
   "careers_default": "des postes de type {targetRoles}",

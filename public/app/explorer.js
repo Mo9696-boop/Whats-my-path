@@ -20,9 +20,9 @@
       srcEmp: "Source : annuaire public des entreprises (Insee, via recherche-entreprises.api.gouv.fr), interrogé aujourd'hui par votre navigateur. Seuls le type d'employeur et le département sont envoyés. Universités et organismes de recherche publique sont retirés de la liste.",
       offNo: "Les offres ne s'affichent pas encore ici : France Travail doit d'abord autoriser ce site. En attendant, ces recherches sont déjà remplies pour ce métier et s'ouvrent dans un nouvel onglet.", offErr: "Les offres n'ont pas pu être chargées. Voici les recherches déjà remplies pour ce métier.", offAbg: 'à remplir vous-même', offThen: 'Une annonce vous plaît ?', offCheck: 'La comparer à mon profil', offAdd: 'La noter dans mon suivi', offNone: "Aucune offre pour ces critères aujourd'hui. Essayez toute la France, ou les recherches ci-dessous.", elsewhere: 'Chercher aussi ailleurs',
       exp: 'Expérience', exps: { '': 'Toutes', 1: "Moins d'un an", 2: 'De un à trois ans', 3: 'Plus de trois ans' }, con: 'Contrat', cons: { '': 'Tous', CDI: 'CDI', CDD: 'CDD', MIS: 'Intérim' }, offFound: [' offre trouvée', ' offres trouvées'], pub: 'publiée le ', pay: 'Salaire : ', payNo: 'salaire non précisé', noEmp: 'employeur non précisé', apply: "Voir l'offre et postuler", check: 'Comparer à mon profil', srcOff: "Source : France Travail, offres du ",
-      trLearn: 'Vous avez marqué « à apprendre » : ', trWord: 'Un mot de la compétence ou du métier', trKind: 'Type de formation', trKinds: { cpf: 'Diplôme ou titre, niveau licence et plus (CPF)', short: 'Formation courte certifiante (CPF)', app: 'Diplôme en apprentissage, niveau licence et plus' }, trFound: [' formation trouvée', ' formations trouvées'], trNone: 'Aucune formation trouvée avec ces mots. Essayez un seul mot, ou toute la France. Vous pouvez aussi chercher sur ces sites officiels.',
-      ageNote: "L'apprentissage est un contrat de travail : il faut avoir au plus 29 ans révolus, ou 35 dans certains cas, sauf exceptions. À vérifier avant de candidater.", ageLink: 'Les conditions officielles', cpfNote: "Le prix peut être payé en tout ou partie par votre compte formation. Vérifiez le contenu et les avis avant de vous inscrire : je n'ai évalué aucune de ces formations.",
-      remote: 'à distance', price: 'Prix : ', priceNo: 'prix non précisé', hours: ' heures', starts: 'prochaine rentrée : ', cert: 'Voir la certification', off: 'Voir la fiche officielle', srcCpf: 'Source : Caisse des Dépôts, offre de Mon Compte Formation, mise à jour le ', srcApp: "Source : catalogue des formations en apprentissage du réseau des Carif-Oref, interrogé aujourd'hui. Il ne couvre que l'apprentissage.", sent: ' Votre navigateur envoie seulement les mots et le département.', elsewhereTr: 'Autres sites officiels',
+      trLearn: 'Vous avez marqué « à apprendre » : ', trWord: 'Un mot de la compétence ou du métier', trKind: 'Type de formation', trKinds: { cpf: 'Diplôme ou titre professionnel (CPF)', short: 'Formation courte certifiante (CPF)' }, trFound: [' formation trouvée', ' formations trouvées'], trNone: 'Aucune formation trouvée avec ces mots. Essayez un seul mot, ou toute la France. Vous pouvez aussi chercher sur ces sites officiels.',
+      cpfNote: "Le prix peut être payé en tout ou partie par votre compte formation. Vérifiez le contenu et les avis avant de vous inscrire : je n'ai évalué aucune de ces formations.",
+      remote: 'à distance', price: 'Prix : ', priceNo: 'prix non précisé', hours: ' heures', cert: 'Voir la certification', srcCpf: 'Source : Caisse des Dépôts, offre de Mon Compte Formation, mise à jour le ', sent: ' Votre navigateur envoie seulement les mots et le département.', elsewhereTr: 'Autres sites officiels',
       busy: 'Trop de demandes en peu de temps. Attendez une minute, puis réessayez.', next: { offre: 'Vérifier une offre', cv: 'Traduire une ligne de CV', entretien: "Préparer l'entretien", publications: 'Importer mes publications', suivi: 'Mon suivi' }
     },
     en: {
@@ -41,9 +41,9 @@
       srcEmp: 'Source: public company register (Insee, through recherche-entreprises.api.gouv.fr), asked today by your browser. Only the type of employer and the département are sent. Universities and public research bodies are removed from the list.',
       offNo: 'Job ads are not shown here yet: France Travail must first authorise this site. Meanwhile, these searches are already filled in for this career and open in a new tab.', offErr: 'Job ads could not be loaded. Here are the searches already filled in for this career.', offAbg: 'to fill in yourself', offThen: 'Found an ad you like?', offCheck: 'Compare it with my profile', offAdd: 'Note it in my tracker', offNone: 'No ad for these criteria today. Try all of France, or the searches below.', elsewhere: 'Search elsewhere too',
       exp: 'Experience', exps: { '': 'Any', 1: 'Under one year', 2: 'One to three years', 3: 'Over three years' }, con: 'Contract', cons: { '': 'Any', CDI: 'Permanent (CDI)', CDD: 'Fixed-term (CDD)', MIS: 'Temporary agency' }, offFound: [' ad found', ' ads found'], pub: 'published on ', pay: 'Salary: ', payNo: 'salary not given', noEmp: 'employer not given', apply: 'See the ad and apply', check: 'Compare with my profile', srcOff: 'Source: France Travail, ads of ',
-      trLearn: 'You marked "to learn": ', trWord: 'One word of the skill or the job, in French', trKind: 'Type of training', trKinds: { cpf: "Degree or title, bachelor's level and up (CPF)", short: 'Short certified course (CPF)', app: "Degree by apprenticeship, bachelor's level and up" }, trFound: [' course found', ' courses found'], trNone: 'No training found with these words. Try a single word, or all of France. You can also search these official sites.',
-      ageNote: 'An apprenticeship is a job contract: you must be 29 or under, or 35 in some cases, with exceptions. Check before you apply.', ageLink: 'The official conditions (in French)', cpfNote: 'The price can be paid in full or in part by your training account (CPF). Check the content and the reviews before you sign up: I have assessed none of these courses.',
-      remote: 'online', price: 'Price: ', priceNo: 'price not given', hours: ' hours', starts: 'next start: ', cert: 'See the certification', off: 'See the official page', srcCpf: 'Source: Caisse des Dépôts, Mon Compte Formation catalogue, updated on ', srcApp: 'Source: apprenticeship catalogue of the Carif-Oref network, asked today. It covers apprenticeships only.', sent: ' Your browser sends only the words and the département.', elsewhereTr: 'Other official sites',
+      trLearn: 'You marked "to learn": ', trWord: 'One word of the skill or the job, in French', trKind: 'Type of training', trKinds: { cpf: 'Professional diploma or title (CPF)', short: 'Short certified course (CPF)' }, trFound: [' course found', ' courses found'], trNone: 'No training found with these words. Try a single word, or all of France. You can also search these official sites.',
+      cpfNote: 'The price can be paid in full or in part by your training account (CPF). Check the content and the reviews before you sign up: I have assessed none of these courses.',
+      remote: 'online', price: 'Price: ', priceNo: 'price not given', hours: ' hours', cert: 'See the certification', srcCpf: 'Source: Caisse des Dépôts, Mon Compte Formation catalogue, updated on ', sent: ' Your browser sends only the words and the département.', elsewhereTr: 'Other official sites',
       busy: 'Too many requests in a short time. Wait a minute, then try again.', next: { offre: 'Check a job ad', cv: 'Translate a CV line', entretien: 'Prepare the interview', publications: 'Import my publications', suivi: 'My tracker' }
     }
   };
@@ -67,7 +67,6 @@
   function num(n) { return n.toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB'); }
   function count(n, k) { return num(n) + t(k)[n > 1 || (n === 0 && lang === 'en') ? 1 : 0]; }
   function day(iso) { var d = new Date(String(iso).slice(0, 10) + 'T12:00:00'); return isNaN(d) ? '' : d.toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); }
-  function today() { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
   function title() { var o = careerSel.selectedOptions[0]; return o ? o.getAttribute('data-' + lang) : ''; }
   function region() { var o = depSel.selectedOptions[0]; return o ? o.getAttribute('data-region') || '' : ''; }
   function field(id, label, control) { var f = el('div', 'field'), l = el('label', '', label); l.htmlFor = id; control.id = id; return add(f, l, control); }
@@ -252,10 +251,9 @@
   // ── training ──
   function official() { var a = el('p', 'act'); OFFICIAL_TRAINING.forEach(function (x) { add(a, link(x[1], x[0], true)); }); return a; }
   function euros(x) { return num(x) + ' €'; }
-  function courseRow(c, app) {
+  function courseRow(c) {
     var facts = [c.provider, c.place, c.remote ? t('remote') : null, c.level, c.hours ? num(c.hours) + t('hours') : null].filter(Boolean).join(', ');
-    var next = (c.starts || []).filter(function (d) { return d > today(); })[0];
-    return add(el('li'), fr(el('p', 't', c.title)), fr(p(facts)), app ? (next ? p(t('starts') + day(next)) : null) : p(c.min ? t('price') + (c.max && c.max !== c.min ? euros(c.min) + (lang === 'fr' ? ' à ' : ' to ') + euros(c.max) : euros(c.min)) : t('priceNo')), c.url ? add(el('p', 'act'), link(c.url, t(app ? 'off' : 'cert'), true)) : null);
+    return add(el('li'), fr(el('p', 't', c.title)), fr(p(facts)), p(c.min ? t('price') + (c.max && c.max !== c.min ? euros(c.min) + (lang === 'fr' ? ' à ' : ' to ') + euros(c.max) : euros(c.min)) : t('priceNo')), c.url ? add(el('p', 'act'), link(c.url, t('cert'), true)) : null);
   }
   function training(box) {
     var learn = toLearn(), input = el('input'), kind = options(el('select'), t('trKinds'), form.kind), out = el('div'), f = el('form');
@@ -265,16 +263,16 @@
     add(f, add(el('div', 'x-f'), field('t-q', t('trWord'), input), field('t-kind', t('trKind'), kind)), b);
     f.addEventListener('submit', function (e) { e.preventDefault(); if (!input.value.trim()) { input.focus(); return; } form.q = input.value.trim(); form.kind = kind.value; search(); });
     function search() {
-      var app = form.kind === 'app', r = results(out, 'training');
-      Sources[app ? 'apprenticeship' : 'continuing']({ q: form.q || ref.training, dep: depSel.value, short: form.kind === 'short' }).then(function (d) {
+      var r = results(out, 'training');
+      Sources.continuing({ q: form.q || ref.training, dep: depSel.value, short: form.kind === 'short' }).then(function (d) {
         if (!r.live()) return;
         r.say(d.total ? count(d.total, 'trFound') + '.' : t('trNone'));
-        if (app) add(r.body, add(p(t('ageNote') + ' ', 'box'), link('https://www.service-public.gouv.fr/particuliers/vosdroits/F2918', t('ageLink'), true))); else if (d.total) add(r.body, p(t('cpfNote'), 'box'));
+        if (d.total) add(r.body, p(t('cpfNote'), 'box'));
         var ul = el('ul', 'rows'), more = Sources.varied(d.items, 60), n = 0;
-        var show = function () { more.slice(n, n + SHOWN).forEach(function (c) { add(ul, courseRow(c, app)); }); n += SHOWN; };
+        var show = function () { more.slice(n, n + SHOWN).forEach(function (c) { add(ul, courseRow(c)); }); n += SHOWN; };
         show(); add(r.body, ul); if (more.length > n) add(r.body, button(t('more'), function (b) { show(); if (n >= more.length) b.remove(); }));
         if (d.total) add(r.body, el('h3', '', t('elsewhereTr')));
-        add(r.body, official(), p((app ? t('srcApp') : d.items[0] && d.items[0].date ? t('srcCpf') + day(d.items[0].date) + '.' : t('srcCpf').split(',').slice(0, 2).join(',') + '.') + t('sent'), 'src'));
+        add(r.body, official(), p((d.items[0] && d.items[0].date ? t('srcCpf') + day(d.items[0].date) + '.' : t('srcCpf').split(',').slice(0, 2).join(',') + '.') + t('sent'), 'src'));
       }).catch(function (e) { if (r.live()) { failed(out, search, e); add(out, el('h3', '', t('elsewhereTr')), official()); } });
     }
     add(box, f, out); search();

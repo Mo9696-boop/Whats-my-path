@@ -63,8 +63,8 @@ const lifeSciPhd: Profile = {
     { title: 'Biostatisticien(ne)', sector: 'data-ai', cats: ['data'] },
   ],
 };
-const socialMaster: Profile = {
-  edu: 'ms', field: 'socio', cats: ['communication', 'synthesis', 'partnerships'], goals: ['policy', 'scicomm'],
+const socialPhd: Profile = {
+  edu: 'ps', field: 'socio', cats: ['communication', 'synthesis', 'partnerships'], goals: ['policy', 'scicomm'],
   values: ['impact', 'teaching'], workstyle: 'stakeholders', risk: 'moderate',
   careers: [
     { title: 'Chargé(e) de communication scientifique', sector: 'clinical', cats: ['communication'] },
@@ -84,7 +84,7 @@ describe('CV tools content', () => {
       expect(Object.keys(text[l].dict.entries).sort()).toEqual(dictMap.entries.map((e: { id: string }) => e.id).sort());
       expect(Object.keys(text[l].dict.examples).sort()).toEqual(dictMap.examples.map((e: { id: string }) => e.id).sort());
       expect(Object.keys(text[l].dict.categories)).toEqual(dictMap.categories);
-      expect(Object.keys(text[l].skills.work).sort()).toEqual(['master', 'phd', 'postdoc', 'unknown']);
+      expect(Object.keys(text[l].skills.work).sort()).toEqual(['phd', 'postdoc', 'unknown']);
     }
     expect(shape(text.en.skills)).toEqual(shape(text.fr.skills));
     expect(shape(text.en.dict)).toEqual(shape(text.fr.dict));
@@ -154,9 +154,9 @@ describe('CV tools content', () => {
 });
 
 describe('pickSkills (results page)', () => {
-  it('gives a life sciences PhD and a social science master different, relevant skills', () => {
+  it('gives a life sciences PhD and a social science PhD different, relevant skills', () => {
     const a = pickSkills(lifeSciPhd);
-    const b = pickSkills(socialMaster);
+    const b = pickSkills(socialPhd);
     const sa = ids(a), sb = ids(b);
     expect(sa).toContain('exp-life_sci');
     expect(sa).toContain('conception-etudes');
@@ -167,16 +167,13 @@ describe('pickSkills (results page)', () => {
     expect(sb).toContain('veille');
     expect(sb).toContain('parties-prenantes');
     expect(sb).not.toContain('exp-life_sci');
-    // a master's student is never credited with supervision, budgets or grant writing
-    for (const id of ['encadrement', 'budget', 'argumentation']) expect(sb).not.toContain(id);
     const diff = sa.filter((x) => !sb.includes(x)).length;
     expect(diff).toBeGreaterThanOrEqual(4);
   });
 
-  it('speaks of the thesis to a PhD and of the research dissertation to a master', () => {
+  it('speaks of the thesis to a PhD and of projects to a postdoc', () => {
     const proof = (g: Group[], id: string) => g.flatMap((x) => x.items).find((s) => s.id === id)?.proof ?? '';
     expect(proof(pickSkills(lifeSciPhd), 'conduite-projet')).toContain('votre thèse');
-    expect(proof(pickSkills(socialMaster), 'conduite-projet')).toContain('votre mémoire de recherche');
     expect(proof(pickSkills({ ...lifeSciPhd, edu: 'pd' }), 'conduite-projet')).toContain('vos projets de recherche');
     expect(proof(pickSkills(lifeSciPhd, 'en'), 'conduite-projet')).toContain('your PhD');
   });
@@ -230,20 +227,14 @@ describe('pickSkills (results page)', () => {
 describe('dictMine (dictionary highlights)', () => {
   const entry = (id: string) => dictMap.entries.find((e: { id: string }) => e.id === id);
   it('highlights terms of the reader field, categories and top-career sectors', () => {
-    expect(dictMine(entry('entretiens'), socialMaster)).toBe(true);
+    expect(dictMine(entry('entretiens'), socialPhd)).toBe(true);
     expect(dictMine(entry('entretiens'), lifeSciPhd)).toBe(false);
     expect(dictMine(entry('protocole'), lifeSciPhd)).toBe(true);
-    expect(dictMine(entry('valorisation'), socialMaster)).toBe(true); // a top career in technology transfer
+    expect(dictMine(entry('valorisation'), socialPhd)).toBe(true); // a top career in technology transfer
     expect(dictMine({ tags: {} }, lifeSciPhd)).toBe(false);
   });
-  it('never highlights a master-only term for a doctor, and the reverse', () => {
-    expect(dictMine(entry('stage-m2'), socialMaster)).toBe(true);
-    expect(dictMine(entry('stage-m2'), lifeSciPhd)).toBe(false);
-    expect(dictMine(entry('doctorat'), lifeSciPhd)).toBe(true);
-    for (const id of ['doctorat', 'mission-doctorale', 'ater-vacations', 'td', 'encadrement']) expect(dictMine(entry(id), socialMaster), id).toBe(false);
-  });
   it('highlights the core CV terms for everyone, and only unrestricted ones when the answers are unknown', () => {
-    expect(dictMine(entry('cv-long'), socialMaster)).toBe(true);
+    expect(dictMine(entry('cv-long'), socialPhd)).toBe(true);
     expect(dictMine(entry('cv-long'), fromLink)).toBe(true);
     expect(dictMine(entry('doctorat'), fromLink)).toBe(false);
     expect(dictMine(entry('scripts'), fromLink)).toBe(true);

@@ -52,7 +52,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur R&D dispositifs médicaux conçoit un produit de santé, de l'exigence de départ jusqu'aux essais, dans le cadre du règlement européen (MDR) et de la norme qualité du secteur. Les offres consultées demandent un niveau ingénieur ou master (bac plus cinq), souvent une première expérience dans les dispositifs médicaux, et la fiche Snitem du chef de projet R&D exige trois ans minimum. Aucune offre lue ne cite le doctorat ; une thèse en physique, en acoustique ou en biomécanique pèse quand le produit en dépend.",
+    "summary": "L'ingénieur R&D dispositifs médicaux conçoit un produit de santé, de l'exigence de départ jusqu'aux essais, dans le cadre du règlement européen (MDR) et de la norme qualité du secteur. Les offres consultées demandent un niveau ingénieur ou bac plus cinq, souvent une première expérience dans les dispositifs médicaux, et la fiche Snitem du chef de projet R&D exige trois ans minimum. Aucune offre lue ne cite le doctorat ; une thèse en physique, en acoustique ou en biomécanique pèse quand le produit en dépend.",
     "week": [
       "Traduire un besoin utilisateur en exigences techniques écrites, puis en spécifications.",
       "Concevoir ou faire évoluer une pièce, une carte ou un sous-ensemble et suivre le prototype.",
@@ -131,7 +131,7 @@
         "Suivre les fournisseurs et les laboratoires d'essais externes."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master (physique, acoustique, traitement du signal, génie biomédical, mécanique ou électronique selon le produit).",
+        "Diplôme d'ingénieur ou bac plus cinq (physique, acoustique, traitement du signal, génie biomédical, mécanique ou électronique selon le produit).",
         "Une première expérience dans les dispositifs médicaux ; de trois à cinq ans pour un poste de chef de projet.",
         "Connaissance du règlement européen sur les dispositifs médicaux et de la norme qualité du secteur.",
         "Anglais professionnel, écrit et oral."
@@ -144,7 +144,7 @@
     }
   },
   "en": {
-    "summary": "The medical device R&D engineer designs a health product, from the starting requirement to testing, within the European regulation (MDR) and the sector's quality standard. The ads consulted ask for an engineering or master's level (five years of higher education), often a first experience in medical devices, and the Snitem sheet for the R&D project lead requires three years minimum. No ad read mentions the doctorate; a PhD in physics, acoustics or biomechanics carries weight when the product depends on it.",
+    "summary": "The medical device R&D engineer designs a health product, from the starting requirement to testing, within the European regulation (MDR) and the sector's quality standard. The ads consulted ask for an engineering or five-year degree (five years of higher education), often a first experience in medical devices, and the Snitem sheet for the R&D project lead requires three years minimum. No ad read mentions the doctorate; a PhD in physics, acoustics or biomechanics carries weight when the product depends on it.",
     "week": [
       "Turn a user need into written technical requirements, then into specifications.",
       "Design or modify a part, a board or a subassembly and follow the prototype.",
@@ -223,7 +223,7 @@
         "Follow suppliers and external test laboratories."
       ],
       "profile": [
-        "Engineering degree or master's (physics, acoustics, signal processing, biomedical engineering, mechanics or electronics depending on the product).",
+        "Engineering degree or five-year degree (physics, acoustics, signal processing, biomedical engineering, mechanics or electronics depending on the product).",
         "A first experience in medical devices; three to five years for a project lead post.",
         "Knowledge of the European medical device regulation and of the sector's quality standard.",
         "Professional English, written and spoken."

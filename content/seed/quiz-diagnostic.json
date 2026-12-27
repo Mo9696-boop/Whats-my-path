@@ -31,8 +31,8 @@
         "fr": "Où en êtes-vous en ce moment ?"
       },
       "sub": {
-        "en": "Some posts ask for a completed doctorate, others are meant for a lower level of study.",
-        "fr": "Certains postes demandent un doctorat soutenu, d'autres sont prévus pour un niveau d'études inférieur."
+        "en": "Some posts ask for a completed doctorate.",
+        "fr": "Certains postes demandent un doctorat déjà soutenu."
       }
     },
     {
@@ -42,12 +42,12 @@
       "required": false,
       "step": 3,
       "prompt": {
-        "en": "When does your Master's, your PhD or your contract end?",
-        "fr": "Quand se termine votre master, votre thèse ou votre contrat ?"
+        "en": "When does your PhD or your contract end?",
+        "fr": "Quand se termine votre thèse ou votre contrat ?"
       },
       "sub": {
-        "en": "This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead. If you are a Master's student, answer for the end of your Master's.",
-        "fr": "Cela fixe le rythme de votre plan : on ne prépare pas une transition de la même façon à 18 mois ou à 3 mois de l'échéance. Si vous êtes en master, répondez pour la fin de votre master."
+        "en": "This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead.",
+        "fr": "Cela fixe le rythme de votre plan : on ne prépare pas une transition de la même façon à 18 mois ou à 3 mois de l'échéance."
       }
     },
     {

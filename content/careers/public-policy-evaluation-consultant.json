@@ -35,7 +35,7 @@
     }
   ],
   "fr": {
-    "summary": "Le consultant en évaluation des politiques publiques est chargé par une administration, une collectivité ou un autre acteur public d'établir ce qu'un dispositif produit réellement, et ce qu'il faudrait changer. Il travaille dans une agence d'études ou un cabinet spécialisé, par missions, souvent obtenues en répondant à des appels d'offres. L'une des offres consultées met le doctorat au même niveau que le master.",
+    "summary": "Le consultant en évaluation des politiques publiques est chargé par une administration, une collectivité ou un autre acteur public d'établir ce qu'un dispositif produit réellement, et ce qu'il faudrait changer. Il travaille dans une agence d'études ou un cabinet spécialisé, par missions, souvent obtenues en répondant à des appels d'offres. L'une des offres consultées met le doctorat au même niveau que le bac plus cinq.",
     "week": [
       "Mener des entretiens semi-directifs et des observations avec des agents, des élus, des partenaires et des bénéficiaires d'un dispositif.",
       "Construire et administrer un questionnaire, puis traiter la base obtenue sous R ou Stata.",
@@ -75,7 +75,7 @@
       }
     ],
     "routes": [
-      "L'offre de l'Agence Phare demande un master ou un doctorat, avec une forte valorisation des sciences humaines et sociales et de la science politique, et au moins une expérience en agence de conseil, bureau d'études ou laboratoire sur l'action publique.",
+      "L'offre de l'Agence Phare demande un bac plus cinq ou un doctorat, avec une forte valorisation des sciences humaines et sociales et de la science politique, et au moins une expérience en agence de conseil, bureau d'études ou laboratoire sur l'action publique.",
       "L'offre junior de Pluricité cite les sciences sociales, les sciences politiques, l'économie, l'intervention sociale ou une formation équivalente ; une première expérience, stage compris, est appréciée, et aucune expérience salariée n'est exigée.",
       "L'offre de Kyu demande un diplôme d'institut d'études politiques, d'école d'ingénieurs ou de commerce, ou une formation universitaire en sociologie ou en science politique, avec une à trois années d'expérience."
     ],
@@ -116,7 +116,7 @@
         "Contribuer aux réponses aux appels d'offres et au développement de l'activité."
       ],
       "profile": [
-        "Master ou doctorat, en particulier en sciences humaines et sociales ou en science politique.",
+        "Bac plus cinq ou doctorat, en particulier en sciences humaines et sociales ou en science politique.",
         "Une première expérience en lien avec l'action publique, en cabinet, bureau d'études ou laboratoire.",
         "Entretiens semi-directifs, questionnaires et traitement de données (R ou Stata).",
         "Aisance rédactionnelle, esprit d'analyse et de synthèse."
@@ -128,7 +128,7 @@
     }
   },
   "en": {
-    "summary": "A public policy evaluation consultant is engaged by a government body, local authority or other public player to establish what a scheme actually produces and what should change. You work in a research agency or specialist consultancy, on assignments often won through calls for tenders. One of the ads consulted puts the doctorate on the same level as the master's degree.",
+    "summary": "A public policy evaluation consultant is engaged by a government body, local authority or other public player to establish what a scheme actually produces and what should change. You work in a research agency or specialist consultancy, on assignments often won through calls for tenders. One of the ads consulted puts the doctorate on the same level as the five-year degree.",
     "week": [
       "Run semi-structured interviews and observations with officials, elected representatives, partners and beneficiaries of a scheme.",
       "Design and administer a questionnaire, then process the resulting dataset in R or Stata.",
@@ -168,7 +168,7 @@
       }
     ],
     "routes": [
-      "The Agence Phare ad asks for a master's degree or a doctorate, strongly values social sciences and political science, and expects at least one experience in a consultancy, study office or research lab on public action.",
+      "The Agence Phare ad asks for a five-year degree or a doctorate, strongly values social sciences and political science, and expects at least one experience in a consultancy, study office or research lab on public action.",
       "The Pluricité junior ad lists social sciences, political science, economics, social work or an equivalent degree; a first experience, internships included, is welcome, and no salaried experience is required.",
       "The Kyu ad asks for a degree from a political studies institute, engineering or business school, or a university degree in sociology or political science, with one to three years of experience."
     ],
@@ -209,7 +209,7 @@
         "Contribute to tender responses and business development."
       ],
       "profile": [
-        "Master's degree or doctorate, especially in social sciences or political science.",
+        "Five-year degree or doctorate, especially in social sciences or political science.",
         "A first experience related to public action, in a consultancy, study office or research lab.",
         "Semi-structured interviews, questionnaires and data processing (R or Stata).",
         "Strong writing, analysis and synthesis skills."

@@ -177,13 +177,13 @@ describe('levels', () => {
 
 describe('overqualification (max_stage)', () => {
   it('takes points from a technician role for each education rank above its max_stage', () => {
-    const tech = career({ max_stage: 1 });
+    const tech = career({ max_stage: 2 });
     const open = career({});
-    const ms = scoreCareers({ ...base, edu: 'mg' }, [tech, open]);
-    expect(ms[0].score).toBe(ms[1].score);
+    const ps = scoreCareers({ ...base, edu: 'ps' }, [tech, open]);
+    expect(ps[0].score).toBe(ps[1].score);
     const pg = scoreCareers({ ...base, edu: 'pg' }, [tech, open]);
     const by = Object.fromEntries(pg.map((c) => [c.id, c.score]));
-    expect(by[open.id] - by[tech.id]).toBe(2 * OVERQUALIFIED_PENALTY);
+    expect(by[open.id] - by[tech.id]).toBe(OVERQUALIFIED_PENALTY);
   });
 
   it('keeps technician roles out of the top 5 of the sample PhD profiles', () => {

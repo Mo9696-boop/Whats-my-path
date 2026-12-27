@@ -7,7 +7,7 @@ export type Timeline = 'lt6' | 'm6_18' | 'gt18' | 'done';
 
 export interface Answers {
   location: string; // ISO alpha-2, e.g. "FR"
-  edu: 'ms' | 'mg' | 'ps' | 'pg' | 'pd';
+  edu: 'ps' | 'pg' | 'pd';
   /** When the contract or thesis ends. Optional: submissions made before the question existed lack it (see timelineOf). */
   timeline?: Timeline;
   field: string;

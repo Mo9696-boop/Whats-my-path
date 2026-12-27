@@ -83,8 +83,8 @@
       }
     ],
     "routes": [
-      "La fiche du Snitem décrit un poste de responsable solutions digitales qui demande cinq ans d'expérience en gestion de projets, en lien direct ou indirect avec la santé, et trois ans de management, avec un master ou un diplôme d'ingénieur.",
-      "L'annonce du laboratoire pharmaceutique demande au moins trois ans de gestion de projets e-santé et cite parmi les formations un doctorat, une médecine, une pharmacie ou un master en sciences de la vie ; l'annonce d'un éditeur de télésurveillance exige au moins cinq ans dans le secteur de la santé.",
+      "La fiche du Snitem décrit un poste de responsable solutions digitales qui demande cinq ans d'expérience en gestion de projets, en lien direct ou indirect avec la santé, et trois ans de management, avec un bac plus cinq ou un diplôme d'ingénieur.",
+      "L'annonce du laboratoire pharmaceutique demande au moins trois ans de gestion de projets e-santé et cite parmi les formations un doctorat, une médecine, une pharmacie ou un bac plus cinq en sciences de la vie ; l'annonce d'un éditeur de télésurveillance exige au moins cinq ans dans le secteur de la santé.",
       "Un poste de chef de projet déploiement chez un éditeur de logiciel de santé, qui ne chiffre pas l'expérience, est le point d'entrée le plus accessible parmi les annonces consultées."
     ],
     "salary": {
@@ -97,7 +97,7 @@
       "Éditeurs de logiciels de santé, comme Tandem Health (assistant médical par IA qui réduit la documentation clinique), d'après son annonce."
     ],
     "edge": [
-      "Un doctorat ou un master en sciences de la vie : une annonce de laboratoire le cite parmi les formations attendues.",
+      "Un doctorat ou un bac plus cinq en sciences de la vie : une annonce de laboratoire le cite parmi les formations attendues.",
       "Une expérience du terrain hospitalier ou clinique qui rend les ateliers avec les soignants crédibles.",
       "Un projet mené avec des prestataires et des utilisateurs, avec des jalons et un budget."
     ],
@@ -124,7 +124,7 @@
         "Appuyer les équipes commerciales sur les besoins du client et le cadrage du contrat, et servir de premier contact technique, selon l'annonce."
       ],
       "profile": [
-        "Un diplôme de niveau master, doctorat, médecine ou pharmacie en sciences de la vie pour le poste du laboratoire.",
+        "Un diplôme de niveau bac plus cinq, doctorat, médecine ou pharmacie en sciences de la vie pour le poste du laboratoire.",
         "Au moins trois ans de gestion de projets e-santé pour le laboratoire ; au moins cinq ans dans la santé pour le responsable de déploiement régional ; sans durée chiffrée pour le chef de projet déploiement.",
         "Une expérience de dispositifs médicaux commercialisés et une certification de gestion de projet ou de product owner (PMI, Scrum, SAFe) citées dans l'annonce du laboratoire.",
         "Une expérience en environnement complexe avec de nombreux interlocuteurs et, pour le poste régional, un permis B (forte mobilité régionale).",
@@ -178,8 +178,8 @@
       }
     ],
     "routes": [
-      "The Snitem sheet describes a digital solutions manager post that asks for five years of project management experience, directly or indirectly linked to health, and three years of management, with a master's or engineering degree.",
-      "The pharmaceutical company's ad asks for at least three years of e-health project management and lists a doctorate, medicine, pharmacy or a life sciences master's among the qualifications; the remote monitoring publisher's ad requires at least five years in the health sector.",
+      "The Snitem sheet describes a digital solutions manager post that asks for five years of project management experience, directly or indirectly linked to health, and three years of management, with a five-year degree or engineering degree.",
+      "The pharmaceutical company's ad asks for at least three years of e-health project management and lists a doctorate, medicine, pharmacy or a five-year degree in life sciences among the qualifications; the remote monitoring publisher's ad requires at least five years in the health sector.",
       "A deployment project manager post at a health software publisher, which does not put a figure on experience, is the most accessible entry point among the ads consulted."
     ],
     "salary": {
@@ -192,7 +192,7 @@
       "Health software publishers, such as Tandem Health (an AI medical assistant that reduces clinical documentation), according to its ad."
     ],
     "edge": [
-      "A doctorate or a life sciences master's: a pharmaceutical company's ad lists it among the expected qualifications.",
+      "A doctorate or a five-year degree in life sciences: a pharmaceutical company's ad lists it among the expected qualifications.",
       "Hospital or clinical field experience that makes workshops with caregivers credible.",
       "A project run with vendors and users, with milestones and a budget."
     ],
@@ -219,7 +219,7 @@
         "Support sales on customer needs and contract scoping, and act as first technical contact, depending on the ad."
       ],
       "profile": [
-        "A master's, doctorate, medicine or pharmacy degree in life sciences for the pharmaceutical company's post.",
+        "A five-year degree, doctorate, medicine or pharmacy degree in life sciences for the pharmaceutical company's post.",
         "At least three years of e-health project management for the pharmaceutical company; at least five years in health for the regional deployment manager; no stated duration for the deployment project manager.",
         "Experience with marketed medical devices and a project management or product owner certification (PMI, Scrum, SAFe) cited in the pharmaceutical company's ad.",
         "Experience in complex environments with many stakeholders and, for the regional post, a category B driving licence (strong regional mobility).",

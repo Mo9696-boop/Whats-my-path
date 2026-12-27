@@ -13,11 +13,11 @@ export interface CareerAccess {
   /** Years outside academic research asked by the most accessible ads. */
   years: number;
   degree: 'bachelor' | 'master' | 'phd' | 'unstated';
-  /** Years asked with a master's degree, when a doctorate shortens or replaces them. */
+  /** Years asked before the thesis is finished, when a doctorate shortens or replaces them. */
   masterYears?: number;
   /** The years can be spent in academic research: a postdoc counts. */
   postdoc?: true;
-  /** Part of the ads require a doctorate, others take a master's degree. */
+  /** Part of the ads require a doctorate, others do not. */
   phdSome?: boolean;
   /** The ads disagree: some ask for much more. */
   mixed?: boolean;
@@ -49,7 +49,7 @@ export type Effort = 'low' | 'medium' | 'high';
 export type Requirement =
   | { kind: 'exp'; ok: boolean | null; years: number; mixed?: true }
   | { kind: 'team'; ok: boolean | null }
-  | { kind: 'degree'; ok: boolean; degree: 'master' | 'phd' }
+  | { kind: 'degree'; ok: boolean; degree: 'phd' }
   | { kind: 'credential'; ok: boolean | null; id: string; legal: boolean; label: I18n; always: boolean; title?: true }
   | { kind: 'specialty'; ok: boolean | null; ids: string[] }
   | { kind: 'field'; ok: boolean; core: boolean }
@@ -79,11 +79,9 @@ const NEW_TRADE_MIN_CORE = 2;
 /** Activities where nearly everything is written or said in the language of the country. */
 const LANGUAGE_CATS = ['writing', 'communication', 'partnerships'];
 
-function degreeOf(a: Answers): number {
-  // 1 master, 2 doctorate; a thesis or a master ending within six months counts, since that is when people apply
-  if (a.edu === 'pg' || a.edu === 'pd') return 2;
-  if (a.edu === 'ps') return a.timeline === 'lt6' || a.timeline === 'done' ? 2 : 1;
-  return a.edu === 'mg' || a.timeline === 'lt6' || a.timeline === 'done' ? 1 : 0;
+/** A thesis ending within six months counts, since that is when people apply. */
+function isDoctor(a: Answers): boolean {
+  return a.edu === 'pg' || a.edu === 'pd' || (a.edu === 'ps' && (a.timeline === 'lt6' || a.timeline === 'done'));
 }
 
 /** Interest never enters here: two people with the same background get the same answer whatever they like. */
@@ -101,7 +99,7 @@ export function readinessOf(a: Answers, c: Career): Readiness {
   };
 
   const have = a.exp === undefined ? null : YEARS[a.exp];
-  const years = degreeOf(a) < 2 ? (x.masterYears ?? x.years) : x.years;
+  const years = isDoctor(a) ? x.years : (x.masterYears ?? x.years);
   if (years > 0) {
     const gap = x.postdoc && a.edu === 'pd' ? 0 : have === null ? null : years - have;
     // some experience, even short, is what « one more year than you have » supposes
@@ -127,14 +125,13 @@ export function readinessOf(a: Answers, c: Career): Readiness {
     }
   }
 
-  const need = x.degree === 'phd' ? 2 : x.degree === 'bachelor' ? 0 : 1;
-  const has = degreeOf(a);
-  if (has < need || need === 2) req.push({ kind: 'degree', ok: has >= need, degree: need === 2 ? 'phd' : 'master' });
-  if (has < need) {
-    // someone preparing the degree will have it; a master's graduate would need a whole doctorate
-    const onTheWay = need - has === 1 && (a.edu === 'ps' || a.edu === 'ms');
-    worst(onTheWay ? 'prepare' : 'longer');
-    months += onTheWay ? 6 : 36;
+  if (x.degree === 'phd') {
+    const ok = isDoctor(a);
+    req.push({ kind: 'degree', ok, degree: 'phd' });
+    if (!ok) {
+      worst('prepare');
+      months += 6;
+    }
   }
 
   if (x.credential) {

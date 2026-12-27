@@ -40,7 +40,7 @@ describe('legacy harness', () => {
 
   it('exposes the legacy content arrays', () => {
     // The legacy in-browser fallback keeps its original careers minus the academic ones; careers.json now holds
-    // the 208 careers of the 2026-12-20 catalogue, then the retired careers (unpublished, kept so old ids resolve).
+    // the 199 published careers, then the retired careers (unpublished, kept so old ids resolve).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
   });
@@ -85,7 +85,7 @@ describe('legacy harness', () => {
       answerSets.map((s) => legacy.run(harness.stateLiteral(s), 'getProfileType().id')),
     );
     expect([...winners].sort()).toEqual([...PROFILE_IDS].sort());
-    expect(new Set(answerSets.map((s) => s.edu))).toEqual(new Set(['ms', 'mg', 'ps', 'pg', 'pd']));
+    expect(new Set(answerSets.map((s) => s.edu))).toEqual(new Set(['ps', 'pg', 'pd']));
     expect(answerSets.some((s) => s.goals.includes('open'))).toBe(true);
     expect(
       answerSets.some(
@@ -98,10 +98,10 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has the 208 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
+  it('careers.json has the 199 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
     const careers = readJson<{ id: string; published: boolean }[]>('content/seed/careers.json');
-    expect(careers.filter((c) => c.published)).toHaveLength(208);
-    expect(careers.slice(0, 208).every((c) => c.published)).toBe(true);
+    expect(careers.filter((c) => c.published)).toHaveLength(199);
+    expect(careers.slice(0, 199).every((c) => c.published)).toBe(true);
     expect(new Set(careers.map((c) => c.id)).size).toBe(careers.length);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
@@ -126,7 +126,7 @@ describe('extracted content', () => {
     ]);
     const options = readJson<Record<string, unknown[]>>('content/seed/options.json');
     expect(Object.fromEntries(Object.entries(options).map(([k, v]) => [k, v.length]))).toEqual({
-      edu: 5, timeline: 4, field: 14, know: 37, satisfaction: 5, goals: 7, values: 8, workstyle: 5, risk: 4,
+      edu: 3, timeline: 4, field: 14, know: 37, satisfaction: 5, goals: 7, values: 8, workstyle: 5, risk: 4,
       exp: 4, lead: 2, creds: 7, spec: 27, prep: 3, french: 2, mobility: 4,
     });
   });
@@ -158,6 +158,8 @@ describe('extracted content', () => {
     const golden = readJson<{ id: string; opening: string }[]>('tests/fixtures/legacy.json');
     for (const set of answerSets) {
       const g = golden.find((x) => x.id === set.id)!;
+      // recorded for a master's level, which the site no longer serves
+      if (['set-02', 'set-03', 'set-07', 'set-09'].includes(set.id)) continue;
       // phase 3 rewrote the two postdoc openings that pointed to a PI post
       if (['pd_uncertain', 'pd_clear'].includes(`${set.edu}_${set.satisfaction}`)) continue;
       expect(text.opening[`${set.edu}_${set.satisfaction}`] ?? text.opening_default).toBe(g.opening);

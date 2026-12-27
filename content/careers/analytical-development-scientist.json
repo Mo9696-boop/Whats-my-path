@@ -72,9 +72,9 @@
       }
     ],
     "routes": [
-      "Avec un doctorat en chimie analytique, pharmaceutique ou organique et au moins cinq ans d'expérience, ou avec un master et au moins sept ans en formes orales : c'est le profil de l'offre d'un groupe pharmaceutique.",
+      "Avec un doctorat en chimie analytique, pharmaceutique ou organique et au moins cinq ans d'expérience, ou avec un bac plus cinq et au moins sept ans en formes orales : c'est le profil de l'offre d'un groupe pharmaceutique.",
       "Après une thèse CIFRE dans un laboratoire d'analyse industriel, qui apporte une partie de l'expérience demandée.",
-      "Par une biotech de découverte : l'offre d'une jeune entreprise parisienne demandait un doctorat, ou un master ou un diplôme d'ingénieur avec plusieurs années d'expérience, plus de trois ans, et la maîtrise de l'Orbitrap et de la résonance magnétique nucléaire."
+      "Par une biotech de découverte : l'offre d'une jeune entreprise parisienne demandait un doctorat, ou un bac plus cinq ou un diplôme d'ingénieur avec plusieurs années d'expérience, plus de trois ans, et la maîtrise de l'Orbitrap et de la résonance magnétique nucléaire."
     ],
     "salary": {
       "items": [
@@ -119,7 +119,7 @@
         "Représenter la fonction analytique dans les réunions de projet et dans les réunions de site."
       ],
       "profile": [
-        "Un doctorat en chimie analytique, pharmaceutique ou organique avec au moins cinq ans d'expérience, ou un master avec au moins sept ans d'expérience en formes orales.",
+        "Un doctorat en chimie analytique, pharmaceutique ou organique avec au moins cinq ans d'expérience, ou un bac plus cinq avec au moins sept ans d'expérience en formes orales.",
         "Une pratique des techniques analytiques : état solide, caractérisation physique, dissolution du produit fini, dosage des nitrosamines.",
         "La connaissance des guides USP et ICH, de la stratégie de contrôle analytique et de statistiques de base avec Minitab ou JMP.",
         "Un bon anglais oral et écrit, et l'habitude de travailler avec des équipes de plusieurs sites."
@@ -166,9 +166,9 @@
       }
     ],
     "routes": [
-      "With a PhD in analytical, pharmaceutical or organic chemistry and at least five years of experience, or with a master's and at least seven years in oral dosage forms: this is the profile of a pharmaceutical group's ad.",
+      "With a PhD in analytical, pharmaceutical or organic chemistry and at least five years of experience, or with a five-year degree and at least seven years in oral dosage forms: this is the profile of a pharmaceutical group's ad.",
       "After a CIFRE PhD in an industrial analysis laboratory, which brings part of the experience asked for.",
-      "Through a discovery biotech: a young Paris company's ad asked for a PhD, or a master's or an engineering degree with several years of experience, more than three years, and command of Orbitrap and nuclear magnetic resonance."
+      "Through a discovery biotech: a young Paris company's ad asked for a PhD, or a five-year degree or an engineering degree with several years of experience, more than three years, and command of Orbitrap and nuclear magnetic resonance."
     ],
     "salary": {
       "items": [
@@ -213,7 +213,7 @@
         "Represent the analytical function in project meetings and site meetings."
       ],
       "profile": [
-        "A PhD in analytical, pharmaceutical or organic chemistry with at least five years of experience, or a master's with at least seven years of experience in oral dosage forms.",
+        "A PhD in analytical, pharmaceutical or organic chemistry with at least five years of experience, or a five-year degree with at least seven years of experience in oral dosage forms.",
         "Practice of analytical techniques: solid state, physical characterisation, finished product dissolution, nitrosamine assays.",
         "Knowledge of USP and ICH guidelines, of analytical control strategy and of basic statistics with Minitab or JMP.",
         "Good spoken and written English, and the habit of working with multi-site teams."

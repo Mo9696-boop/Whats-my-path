@@ -47,7 +47,7 @@
     }
   ],
   "fr": {
-    "summary": "L'ingénieur électronique médicale conçoit les cartes et circuits d'un dispositif de santé : implant, exosquelette, appareil connecté. Les offres consultées exigent un niveau ingénieur ou master en électronique et de l'expérience, de plus de trois ans à cinq ans minimum, avec de l'analogique, de la basse consommation, de la compatibilité électromagnétique et des essais en laboratoire. Aucune offre lue ne demande un doctorat ; il sert surtout à montrer la maîtrise de la mesure et de l'analyse de pannes.",
+    "summary": "L'ingénieur électronique médicale conçoit les cartes et circuits d'un dispositif de santé : implant, exosquelette, appareil connecté. Les offres consultées exigent un niveau ingénieur ou bac plus cinq en électronique et de l'expérience, de plus de trois ans à cinq ans minimum, avec de l'analogique, de la basse consommation, de la compatibilité électromagnétique et des essais en laboratoire. Aucune offre lue ne demande un doctorat ; il sert surtout à montrer la maîtrise de la mesure et de l'analyse de pannes.",
     "week": [
       "Concevoir ou modifier un schéma et une carte électronique à partir des exigences du système.",
       "Monter un banc de test avec cartes d'essai, instruments et mesures automatisées.",
@@ -126,7 +126,7 @@
         "Servir d'interface technique avec les sous-traitants de fabrication des cartes."
       ],
       "profile": [
-        "Diplôme d'ingénieur ou master en électronique.",
+        "Diplôme d'ingénieur ou bac plus cinq en électronique.",
         "Plusieurs années d'expérience en électronique, idéalement dans le biomédical ; cinq ans minimum dans l'offre d'Oticon Medical, plus de trois ans dans celle de Wandercraft.",
         "Analogique et mixte, basse consommation, compatibilité électromagnétique, instruments de laboratoire.",
         "Anglais professionnel écrit et oral."
@@ -138,7 +138,7 @@
     }
   },
   "en": {
-    "summary": "The medical electronics engineer designs the boards and circuits of a health device: implant, exoskeleton, connected appliance. The ads consulted require an engineering or master's level in electronics and experience, from more than three years to five years minimum, with analog design, low power consumption, electromagnetic compatibility and laboratory testing. No ad read asks for a doctorate; it mainly serves to show command of measurement and failure analysis.",
+    "summary": "The medical electronics engineer designs the boards and circuits of a health device: implant, exoskeleton, connected appliance. The ads consulted require an engineering or five-year degree in electronics and experience, from more than three years to five years minimum, with analog design, low power consumption, electromagnetic compatibility and laboratory testing. No ad read asks for a doctorate; it mainly serves to show command of measurement and failure analysis.",
     "week": [
       "Design or modify a schematic and an electronic board from the system requirements.",
       "Build a test bench with test boards, instruments and automated measurements.",
@@ -217,7 +217,7 @@
         "Act as the technical interface with board manufacturing subcontractors."
       ],
       "profile": [
-        "Engineering degree or master's in electronics.",
+        "Engineering degree or five-year degree in electronics.",
         "Several years of experience in electronics, ideally in biomedical work; five years minimum in the Oticon Medical ad, more than three years in the Wandercraft one.",
         "Analogue and mixed-signal, low power, electromagnetic compatibility, laboratory instruments.",
         "Professional English, written and spoken."

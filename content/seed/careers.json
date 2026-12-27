@@ -490,40 +490,6 @@
     "published": true
   },
   {
-    "id": "competitive-intelligence-analyst",
-    "sector": "pharma-rd",
-    "categories": [
-      "synthesis",
-      "data",
-      "writing",
-      "strategy"
-    ],
-    "goals": [
-      "industry",
-      "consulting"
-    ],
-    "fields": [
-      "life_sci",
-      "medicine",
-      "chemistry",
-      "physics",
-      "eng",
-      "cs_data",
-      "econ"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Scientific Watch & Intelligence Manager",
-      "fr": "Responsable de la veille scientifique et technique"
-    },
-    "description": {
-      "en": "Monitor publications, patents, clinical trials and competitor announcements, then turn this information into briefings for R&D teams and management. You work in an industrial group, a biotech or a consulting firm.",
-      "fr": "Surveillez les publications, les brevets, les essais cliniques et les annonces des concurrents, puis transformez cette information en synthèses utiles aux équipes R&D et à la direction. Vous travaillez au sein d'un groupe industriel, d'une biotech ou d'un cabinet de conseil."
-    },
-    "published": true
-  },
-  {
     "id": "clinical-research-associate",
     "sector": "clinical",
     "categories": [
@@ -1655,62 +1621,6 @@
     "published": true
   },
   {
-    "id": "cosmetic-formulator",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "bench",
-      "design"
-    ],
-    "goals": [
-      "rd"
-    ],
-    "fields": [
-      "chemistry",
-      "eng"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Cosmetic Formulator (Junior to Lead)",
-      "fr": "Formulateur(trice) cosmétique"
-    },
-    "description": {
-      "en": "Create the formulas of creams, serums, shampoos or make-up. You select raw materials, run lab trials, adjust texture, stability and sensory feel to the marketing brief and prepare scale-up at a brand, a contract manufacturer or an ingredient supplier.",
-      "fr": "Inventez la formule des crèmes, sérums, shampooings ou produits de maquillage. Vous sélectionnez les matières premières, réalisez les essais au laboratoire, ajustez la texture, la stabilité et la sensorialité selon le cahier des charges du marketing et préparez le passage à l'échelle industrielle, chez une marque, un façonnier ou un fournisseur d'ingrédients."
-    },
-    "published": true
-  },
-  {
-    "id": "cosmetic-packaging-engineer",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "design",
-      "ops",
-      "partnerships"
-    ],
-    "goals": [
-      "industry",
-      "rd"
-    ],
-    "fields": [
-      "chemistry",
-      "physics",
-      "eng",
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Cosmetic Packaging / Industrialization Engineer",
-      "fr": "Ingénieur(e) packaging / industrialisation cosmétique"
-    },
-    "description": {
-      "en": "Develop cosmetic packaging and make sure it can be produced at scale. You choose materials and suppliers, test compatibility with formulas, run line trials and build in eco-design requirements at a cosmetics brand or a packaging manufacturer.",
-      "fr": "Développez les emballages des produits cosmétiques et faites en sorte qu'ils puissent être produits en série. Vous choisissez les matériaux et les fournisseurs, testez la compatibilité avec les formules, conduisez les essais sur ligne et intégrez les exigences d'écoconception, chez une marque de cosmétiques ou un fabricant d'emballages."
-    },
-    "published": true
-  },
-  {
     "id": "cosmetic-safety-assessor",
     "sector": "diagnostics-cosmetics-agrifood",
     "categories": [
@@ -1795,36 +1705,6 @@
     "published": true
   },
   {
-    "id": "food-quality-safety-specialist",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "ops",
-      "writing",
-      "communication"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "medicine",
-      "chemistry",
-      "eng",
-      "env_sci"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Food Quality & Safety Specialist (HACCP)",
-      "fr": "Responsable qualité / sécurité sanitaire des aliments"
-    },
-    "description": {
-      "en": "Make sure the food your site produces is safe and compliant. You build and maintain the HACCP plan, follow test results, handle non-conformities and any product recalls, and prepare customer and certification audits at a food manufacturer, a retailer or a contract catering company.",
-      "fr": "Garantissez que les aliments produits sont sûrs et conformes. Vous construisez et faites vivre le plan HACCP, suivez les analyses, gérez les non-conformités et les éventuels retraits de produits, et préparez les audits des clients et de certification, chez un industriel de l'agroalimentaire, un distributeur ou une société de restauration collective."
-    },
-    "published": true
-  },
-  {
     "id": "food-regulatory-affairs-specialist",
     "sector": "diagnostics-cosmetics-agrifood",
     "categories": [
@@ -1851,33 +1731,6 @@
     "description": {
       "en": "Keep foods, food supplements and ingredients compliant with French and European rules. You check labels and claims, prepare authorisation files for novel ingredients and track changes in the law at a food manufacturer or an ingredient or supplement maker.",
       "fr": "Assurez la conformité des aliments, des compléments alimentaires et des ingrédients aux réglementations française et européenne. Vous validez les étiquettes et les allégations, préparez les dossiers d'autorisation des nouveaux ingrédients et suivez l'évolution des textes, chez un industriel de l'agroalimentaire, un fabricant d'ingrédients ou de compléments alimentaires."
-    },
-    "published": true
-  },
-  {
-    "id": "flavorist",
-    "sector": "diagnostics-cosmetics-agrifood",
-    "categories": [
-      "bench",
-      "design",
-      "partnerships"
-    ],
-    "goals": [
-      "rd"
-    ],
-    "fields": [
-      "life_sci",
-      "chemistry"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Flavorist",
-      "fr": "Aromaticien(ne)"
-    },
-    "description": {
-      "en": "Create the flavours that give drinks, dairy products, biscuits or ready meals their taste. You combine molecules and natural extracts, adjust formulas by tasting and work within process, cost and regulatory constraints at a flavour house. Entry often goes through specialised training.",
-      "fr": "Créez les arômes qui donnent leur goût aux boissons, aux produits laitiers, aux biscuits ou aux plats préparés. Vous associez molécules et extraits naturels, ajustez les formules par la dégustation et tenez compte des contraintes de procédé, de coût et de réglementation, chez un fabricant d'arômes. L'accès passe souvent par une formation spécialisée."
     },
     "published": true
   },
@@ -5105,32 +4958,6 @@
     "published": true
   },
   {
-    "id": "hospital-pharmaceutical-sales-rep",
-    "sector": "commercial-science",
-    "categories": [
-      "communication",
-      "partnerships"
-    ],
-    "goals": [
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "medicine"
-    ],
-    "min_stage": 0,
-    "max_stage": 4,
-    "title": {
-      "en": "Hospital / Pharmaceutical Sales Rep",
-      "fr": "Délégué(e) hospitalier(ère) / pharmaceutique"
-    },
-    "description": {
-      "en": "Present your company's medicines or devices to doctors, pharmacists and hospital teams, inform them on proper use and follow activity in your territory. You work for a pharmaceutical or medical device company, in the field most of the time.",
-      "fr": "Présentez les médicaments ou les dispositifs de votre entreprise aux médecins, pharmaciens et équipes hospitalières, informez-les sur leur bon usage et suivez l'activité de votre secteur. Vous travaillez pour une entreprise pharmaceutique ou de dispositifs médicaux, sur le terrain la majeure partie du temps."
-    },
-    "published": true
-  },
-  {
     "id": "technical-services-director",
     "sector": "commercial-science",
     "categories": [
@@ -5907,6 +5734,208 @@
     "published": true
   },
   {
+    "id": "exhibition-cultural-project-manager",
+    "sector": "studies-consulting-society",
+    "categories": [
+      "ops",
+      "partnerships",
+      "writing"
+    ],
+    "goals": [
+      "industry",
+      "scicomm"
+    ],
+    "fields": [
+      "econ",
+      "socio",
+      "hum"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Exhibition Production Officer",
+      "fr": "Chargé(e) de production d'expositions"
+    },
+    "description": {
+      "en": "Take exhibitions from idea to opening: timeline, budget, suppliers, contracts and installation. You work for a foundation, a memorial museum or another cultural venue.",
+      "fr": "Conduisez des expositions, de l'idée à l'ouverture : calendrier, budget, prestataires, contrats et montage. Vous travaillez dans une fondation, un musée de mémoire ou un autre lieu culturel."
+    },
+    "published": true
+  },
+  {
+    "id": "competitive-intelligence-analyst",
+    "sector": "pharma-rd",
+    "categories": [
+      "synthesis",
+      "data",
+      "writing",
+      "strategy"
+    ],
+    "goals": [
+      "industry",
+      "consulting"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "eng",
+      "cs_data",
+      "econ"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Scientific Watch & Intelligence Manager",
+      "fr": "Responsable de la veille scientifique et technique"
+    },
+    "description": {
+      "en": "Monitor publications, patents, clinical trials and competitor announcements, then turn this information into briefings for R&D teams and management. You work in an industrial group, a biotech or a consulting firm.",
+      "fr": "Surveillez les publications, les brevets, les essais cliniques et les annonces des concurrents, puis transformez cette information en synthèses utiles aux équipes R&D et à la direction. Vous travaillez au sein d'un groupe industriel, d'une biotech ou d'un cabinet de conseil."
+    },
+    "published": false
+  },
+  {
+    "id": "cosmetic-formulator",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "bench",
+      "design"
+    ],
+    "goals": [
+      "rd"
+    ],
+    "fields": [
+      "chemistry",
+      "eng"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Cosmetic Formulator (Junior to Lead)",
+      "fr": "Formulateur(trice) cosmétique"
+    },
+    "description": {
+      "en": "Create the formulas of creams, serums, shampoos or make-up. You select raw materials, run lab trials, adjust texture, stability and sensory feel to the marketing brief and prepare scale-up at a brand, a contract manufacturer or an ingredient supplier.",
+      "fr": "Inventez la formule des crèmes, sérums, shampooings ou produits de maquillage. Vous sélectionnez les matières premières, réalisez les essais au laboratoire, ajustez la texture, la stabilité et la sensorialité selon le cahier des charges du marketing et préparez le passage à l'échelle industrielle, chez une marque, un façonnier ou un fournisseur d'ingrédients."
+    },
+    "published": false
+  },
+  {
+    "id": "cosmetic-packaging-engineer",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "design",
+      "ops",
+      "partnerships"
+    ],
+    "goals": [
+      "industry",
+      "rd"
+    ],
+    "fields": [
+      "chemistry",
+      "physics",
+      "eng",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Cosmetic Packaging / Industrialization Engineer",
+      "fr": "Ingénieur(e) packaging / industrialisation cosmétique"
+    },
+    "description": {
+      "en": "Develop cosmetic packaging and make sure it can be produced at scale. You choose materials and suppliers, test compatibility with formulas, run line trials and build in eco-design requirements at a cosmetics brand or a packaging manufacturer.",
+      "fr": "Développez les emballages des produits cosmétiques et faites en sorte qu'ils puissent être produits en série. Vous choisissez les matériaux et les fournisseurs, testez la compatibilité avec les formules, conduisez les essais sur ligne et intégrez les exigences d'écoconception, chez une marque de cosmétiques ou un fabricant d'emballages."
+    },
+    "published": false
+  },
+  {
+    "id": "food-quality-safety-specialist",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "ops",
+      "writing",
+      "communication"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "eng",
+      "env_sci"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Food Quality & Safety Specialist (HACCP)",
+      "fr": "Responsable qualité / sécurité sanitaire des aliments"
+    },
+    "description": {
+      "en": "Make sure the food your site produces is safe and compliant. You build and maintain the HACCP plan, follow test results, handle non-conformities and any product recalls, and prepare customer and certification audits at a food manufacturer, a retailer or a contract catering company.",
+      "fr": "Garantissez que les aliments produits sont sûrs et conformes. Vous construisez et faites vivre le plan HACCP, suivez les analyses, gérez les non-conformités et les éventuels retraits de produits, et préparez les audits des clients et de certification, chez un industriel de l'agroalimentaire, un distributeur ou une société de restauration collective."
+    },
+    "published": false
+  },
+  {
+    "id": "flavorist",
+    "sector": "diagnostics-cosmetics-agrifood",
+    "categories": [
+      "bench",
+      "design",
+      "partnerships"
+    ],
+    "goals": [
+      "rd"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Flavorist",
+      "fr": "Aromaticien(ne)"
+    },
+    "description": {
+      "en": "Create the flavours that give drinks, dairy products, biscuits or ready meals their taste. You combine molecules and natural extracts, adjust formulas by tasting and work within process, cost and regulatory constraints at a flavour house. Entry often goes through specialised training.",
+      "fr": "Créez les arômes qui donnent leur goût aux boissons, aux produits laitiers, aux biscuits ou aux plats préparés. Vous associez molécules et extraits naturels, ajustez les formules par la dégustation et tenez compte des contraintes de procédé, de coût et de réglementation, chez un fabricant d'arômes. L'accès passe souvent par une formation spécialisée."
+    },
+    "published": false
+  },
+  {
+    "id": "hospital-pharmaceutical-sales-rep",
+    "sector": "commercial-science",
+    "categories": [
+      "communication",
+      "partnerships"
+    ],
+    "goals": [
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Hospital / Pharmaceutical Sales Rep",
+      "fr": "Délégué(e) hospitalier(ère) / pharmaceutique"
+    },
+    "description": {
+      "en": "Present your company's medicines or devices to doctors, pharmacists and hospital teams, inform them on proper use and follow activity in your territory. You work for a pharmaceutical or medical device company, in the field most of the time.",
+      "fr": "Présentez les médicaments ou les dispositifs de votre entreprise aux médecins, pharmaciens et équipes hospitalières, informez-les sur leur bon usage et suivez l'activité de votre secteur. Vous travaillez pour une entreprise pharmaceutique ou de dispositifs médicaux, sur le terrain la majeure partie du temps."
+    },
+    "published": false
+  },
+  {
     "id": "localization-project-manager",
     "sector": "studies-consulting-society",
     "categories": [
@@ -5930,7 +5959,7 @@
       "en": "Run multilingual orders from the client request to delivery: schedule, budget, translators and quality checks. You work for a translation or localisation agency, or for a company that adapts its own content.",
       "fr": "Pilotez des commandes multilingues, de la demande du client à la livraison : planning, budget, traducteurs et contrôle de la qualité. Vous travaillez dans une agence de traduction ou de localisation, ou dans une entreprise qui adapte ses propres contenus."
     },
-    "published": true
+    "published": false
   },
   {
     "id": "publishing-editor",
@@ -5959,7 +5988,7 @@
       "en": "Turn projects and manuscripts into books with authors and suppliers, keeping schedule and budget through to the pass for press. You work for a private publishing house, in school, professional or general publishing.",
       "fr": "Faites d'un projet ou d'un manuscrit un livre, avec les auteurs et les prestataires, en tenant planning et budget jusqu'au bon à tirer. Vous travaillez dans une maison d'édition privée, en scolaire, professionnel ou grand public."
     },
-    "published": true
+    "published": false
   },
   {
     "id": "records-manager-archivist",
@@ -5988,36 +6017,7 @@
       "en": "Organise paper and digital records: filing plans, description, retention periods and lawful disposal. You work for a company or an archiving service firm that sends you to its clients.",
       "fr": "Organisez les documents sur papier et en numérique : plans de classement, description, durées de conservation et éliminations réglementaires. Vous travaillez dans une entreprise ou chez un prestataire d'archivage qui vous envoie chez ses clients."
     },
-    "published": true
-  },
-  {
-    "id": "exhibition-cultural-project-manager",
-    "sector": "studies-consulting-society",
-    "categories": [
-      "ops",
-      "partnerships",
-      "writing"
-    ],
-    "goals": [
-      "industry",
-      "scicomm"
-    ],
-    "fields": [
-      "econ",
-      "socio",
-      "hum"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Exhibition Production Officer",
-      "fr": "Chargé(e) de production d'expositions"
-    },
-    "description": {
-      "en": "Take exhibitions from idea to opening: timeline, budget, suppliers, contracts and installation. You work for a foundation, a memorial museum or another cultural venue.",
-      "fr": "Conduisez des expositions, de l'idée à l'ouverture : calendrier, budget, prestataires, contrats et montage. Vous travaillez dans une fondation, un musée de mémoire ou un autre lieu culturel."
-    },
-    "published": true
+    "published": false
   },
   {
     "id": "pharmaceutical-studies-manager",
