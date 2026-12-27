@@ -12,12 +12,12 @@
       "required": true,
       "step": 1,
       "prompt": {
-        "en": "Where are you currently located?",
-        "fr": "Où vous trouvez-vous actuellement ?"
+        "en": "Which country do you live in?",
+        "fr": "Dans quel pays vivez-vous ?"
       },
       "sub": {
-        "en": "If you are in France, your plan points to French resources. Your country does not change the ranking of the careers.",
-        "fr": "Si vous êtes en France, votre plan cite des ressources françaises. Votre pays ne change pas le classement des métiers."
+        "en": "In France? Your plan will point to French resources. Elsewhere, don't worry: your country has no say in how the careers are ranked.",
+        "fr": "En France ? Votre plan citera des ressources françaises. Ailleurs, pas d'inquiétude : le pays ne joue pas sur le classement des métiers."
       }
     },
     {
@@ -31,8 +31,8 @@
         "fr": "Où en êtes-vous en ce moment ?"
       },
       "sub": {
-        "en": "Some posts ask for a completed doctorate.",
-        "fr": "Certains postes demandent un doctorat déjà soutenu."
+        "en": "Some posts want a finished doctorate. Finished, not “nearly”.",
+        "fr": "Certains postes exigent une thèse déjà soutenue. Soutenue, pas « presque »."
       }
     },
     {
@@ -46,8 +46,8 @@
         "fr": "Quand se termine votre thèse ou votre contrat ?"
       },
       "sub": {
-        "en": "This sets the pace of your plan: preparing a move 18 months ahead is not the same as 3 months ahead.",
-        "fr": "Cela fixe le rythme de votre plan : on ne prépare pas une transition de la même façon à 18 mois ou à 3 mois de l'échéance."
+        "en": "With 18 months left, there's time to feel your way around. With 3, a lot less, and your plan sets its pace to match.",
+        "fr": "À 18 mois de la fin, il reste du temps pour tâtonner. À 3 mois, beaucoup moins, et le rythme de votre plan s'y adapte."
       }
     },
     {
@@ -61,8 +61,8 @@
         "fr": "Quel est votre domaine de recherche ?"
       },
       "sub": {
-        "en": "Pick the closest one. Careers that recruit from your field move up, and those reserved for other fields move down.",
-        "fr": "Prenez le plus proche. Les métiers qui recrutent dans votre domaine montent, ceux qui sont réservés à d'autres domaines descendent."
+        "en": "None of them quite fits? Take the closest. Careers that hire from your field climb, those reserved for others drop.",
+        "fr": "Aucun ne colle tout à fait ? Prenez le plus proche. Les métiers qui recrutent dans votre domaine remontent, ceux réservés à d'autres redescendent."
       }
     },
     {
@@ -77,8 +77,8 @@
         "fr": "Que savez-vous déjà faire ?"
       },
       "sub": {
-        "en": "Tick what you could show in an interview, 15 at most. For each career you will see what you already have and what is missing. You can also skip this question.",
-        "fr": "Cochez ce que vous pourriez montrer en entretien, 15 au maximum. Pour chaque métier, vous verrez ce que vous avez déjà et ce qui vous manque. Vous pouvez aussi passer cette question."
+        "en": "Tick what you could back up in an interview (15 at most). Then you'll see, career by career, what you've already got and what's missing. Not in the mood? Skip it.",
+        "fr": "Cochez ce que vous sauriez prouver en entretien (15 choix au maximum). Vous verrez ensuite, métier par métier, ce que vous avez déjà et ce qui manque. Pas envie ? Passez."
       }
     },
     {
@@ -92,8 +92,8 @@
         "fr": "Quelle est votre expérience hors de la recherche académique ?"
       },
       "sub": {
-        "en": "Many job ads ask for a first experience in a company. Your answer tells what is within reach today and what needs a step in between.",
-        "fr": "Beaucoup d'annonces demandent une première expérience en entreprise. Votre réponse dit ce qui est accessible aujourd'hui et ce qui demande une étape."
+        "en": "This is often the sticking point: plenty of ads want some first experience in a company. Your answer separates what's open today from what takes a step in between.",
+        "fr": "C'est souvent là que ça coince : beaucoup d'annonces veulent une première expérience en entreprise. Votre réponse sépare ce qui s'ouvre aujourd'hui de ce qui demande une étape."
       }
     },
     {
@@ -104,12 +104,12 @@
       "max": 3,
       "step": 7,
       "prompt": {
-        "en": "What directions genuinely interest you?",
-        "fr": "Quelles directions vous intéressent vraiment ?"
+        "en": "Which directions tempt you?",
+        "fr": "Quelles directions vous tentent ?"
       },
       "sub": {
-        "en": "Choose 3 at most: making the trade-off is what makes the result precise.",
-        "fr": "Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."
+        "en": "Three at most. Annoying, yes, but ticking everything would say nothing at all.",
+        "fr": "Trois au maximum. Frustrant, oui, mais tout cocher reviendrait à ne rien dire."
       }
     },
     {
@@ -120,12 +120,12 @@
       "max": 3,
       "step": 8,
       "prompt": {
-        "en": "What genuinely energizes you?",
-        "fr": "Qu'est-ce qui vous donne vraiment de l'énergie ?"
+        "en": "What gives you energy?",
+        "fr": "Qu'est-ce qui vous donne de l'énergie ?"
       },
       "sub": {
-        "en": "Not what your CV says you are good at, but what you would choose to spend your time on if you were free to choose. Choose 3 at most: making the trade-off is what makes the result precise.",
-        "fr": "Non pas ce que votre CV dit de vos points forts, mais ce que vous choisiriez de faire de votre temps si vous étiez libre. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."
+        "en": "Not what your CV says. More what you would do with a free day and nobody to report to. Three choices at most.",
+        "fr": "Pas ce que raconte votre CV. Plutôt ce que vous feriez d'une journée libre, sans personne à qui rendre des comptes. Trois choix au maximum."
       }
     },
     {
@@ -140,8 +140,8 @@
         "fr": "Qu'est-ce qui compte le plus pour vous au travail ?"
       },
       "sub": {
-        "en": "Not what sounds admirable, but what you would actually trade for. Choose 3 at most: making the trade-off is what makes the result precise.",
-        "fr": "Pas ce qui sonne bien, mais ce pour quoi vous feriez vraiment des concessions. Choisissez-en 3 au maximum : c'est l'arbitrage qui rend le résultat précis."
+        "en": "Forget what sounds good. What would you give something up for, in practice? Three choices at most.",
+        "fr": "Oubliez ce qui sonne bien. Pour quoi feriez-vous des concessions, concrètement ? Trois choix au maximum."
       }
     },
     {
@@ -151,16 +151,16 @@
       "required": true,
       "step": 10,
       "title": {
-        "en": "Finally - how do you work and relate to risk?",
-        "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"
+        "en": "Finally, how do you work and how do you feel about risk?",
+        "fr": "Pour finir : votre façon de travailler, et le risque"
       },
       "prompt": {
         "en": "How do you work best?",
         "fr": "Comment travaillez-vous le mieux ?"
       },
       "sub": {
-        "en": "Two quick things. They count for the ranking of the careers.",
-        "fr": "Deux questions rapides. Elles comptent pour le classement des métiers."
+        "en": "Two quick ones and you're nearly done. They do count in the ranking.",
+        "fr": "Deux questions rapides et c'est presque fini. Elles comptent dans le classement."
       }
     },
     {
@@ -170,16 +170,16 @@
       "required": true,
       "step": 10,
       "title": {
-        "en": "Finally - how do you work and relate to risk?",
-        "fr": "Pour finir : comment travaillez-vous et quel est votre rapport au risque ?"
+        "en": "Finally, how do you work and how do you feel about risk?",
+        "fr": "Pour finir : votre façon de travailler, et le risque"
       },
       "prompt": {
-        "en": "Your relationship with uncertainty and risk?",
-        "fr": "Quel est votre rapport à l'incertitude et au risque ?"
+        "en": "And uncertainty, risk: how do you live with them?",
+        "fr": "Et l'incertitude, le risque, vous les vivez comment ?"
       },
       "sub": {
-        "en": "Two quick things. They count for the ranking of the careers.",
-        "fr": "Deux questions rapides. Elles comptent pour le classement des métiers."
+        "en": "Two quick ones and you're nearly done. They do count in the ranking.",
+        "fr": "Deux questions rapides et c'est presque fini. Elles comptent dans le classement."
       }
     },
     {

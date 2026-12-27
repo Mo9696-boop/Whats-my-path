@@ -80,7 +80,7 @@ describe('content completeness', () => {
       expect(Number.isInteger(q.step)).toBe(true);
     }
     expect(qs.map((q: { step: number }) => q.step)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 11, 11, 11, 11, 12]);
-    expect(qs[0].prompt).toBe('Où vous trouvez-vous actuellement\u00a0?'); // French is the default
+    expect(qs[0].prompt).toBe('Dans quel pays vivez-vous\u00a0?'); // French is the default
     expect(qs[9].title).toBe(qs[10].title);
     expect(qs[9].prompt).not.toBe(qs[10].prompt);
     // timeline is the optional question added after edu; the three multi questions are capped at 3
