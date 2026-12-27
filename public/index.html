@@ -194,6 +194,10 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .res-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 32px}
 .res-name{font-size:clamp(28px,4vw,36px)}
 .res-name:focus{outline:none}
+.prof{margin-top:20px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.prof-n{font-family:var(--serif);font-size:22px;font-weight:560;line-height:1.25}
+.prof-n span{color:var(--ink2)}
+.prof p{color:var(--ink2);margin-top:6px;max-width:62ch}
 .res-sub{color:var(--ink2);margin-top:8px;max-width:62ch}
 .pdf-row span:empty{display:none}
 .pdf-row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
@@ -1315,6 +1319,14 @@ function bindTools(){
 
 // Four tabs: the paths, the plan, the skills, the application tools. Below them, on every tab: keep, delete.
 // Snapshots saved before the paths were explained (no `fit`) keep the simple list of careers.
+// The profile names the answers; the line under it lists what the person chose, not a ready-made sentence that could contradict it.
+function profileHTML(p,cats){
+  const name=x=>{const c=x&&(content?.profileTypes||[]).find(y=>y&&y.id===x.id);return tx(c&&typeof c.name==='string'?c.name:x?.name);};
+  if(!name(p))return'';
+  const chose=(Array.isArray(cats)?cats:[]).map(id=>tx(catInfo(id).label)).filter(Boolean).map(low);
+  return`<div class="prof"><h2 class="prof-n"><span>${tt('profIs')}${colon()}</span> ${esc(name(p))}</h2>
+    ${chose.length?`<p>${tt('profFrom')}${colon()} ${esc(chose.join(', '))}.</p>`:''}${name(p.also)?`<p>${tt('profAlso')}${colon()} ${esc(name(p.also))}.</p>`:''}</div>`;
+}
 function resultsHTML(raw){
   const snap=localSnap(raw);
   const an=state.analysisSource==='ai'&&state.analysis?state.analysis:snap.analysis;
@@ -1335,6 +1347,7 @@ function resultsHTML(raw){
   <div class="res-hd"><div><h1 class="res-name" id="qh" tabindex="-1">${tt('resT')}</h1>
     <p class="res-sub">${tt('resSub')} <a href="/methode">${tt('methodLink')}</a></p></div>
     <div class="pdf-row"><button type="button" class="btn btn-ghost btn-sm" id="pdf-btn">${tt('pdfBtn')}</button><span id="pdf-msg" role="status"></span></div></div>
+  ${profileHTML(snap.profile,state.answers?.cats||[...new Set(all.flatMap(j=>Array.isArray(j.matchedCategories)?j.matchedCategories:[]))])}
   <div class="tabs" id="res-tabs" role="tablist" aria-label="${tt('resT')}">${tabs.map(k=>`<button type="button" role="tab" id="t-${k}" data-tab="${k}" aria-controls="p-${k}" aria-selected="${k===state.tab}" tabindex="${k===state.tab?0:-1}">${tk('tabs',k)}</button>`).join('')}</div>
   ${tabs.map(k=>`<div role="tabpanel" id="p-${k}" aria-labelledby="t-${k}"${k===state.tab?'':' hidden'}>${panes[k]}</div>`).join('')}
   <div class="res-ft">

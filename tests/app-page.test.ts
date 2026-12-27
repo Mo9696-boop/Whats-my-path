@@ -424,6 +424,22 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect(localSnap({ ...snap, lang: 'en' }).profile.name).toBe('Le Penseur des données');
   });
 
+  it('names the profile from the content, with the activities the person chose', () => {
+    const c = vm.createContext({
+      content: { profileTypes: [{ id: 'bridge_builder', name: 'The Bridge Builder' }] },
+      tx: (s: unknown) => String(s ?? ''), esc: (s: string) => s.replace(/</g, '&lt;'), low: (s: string) => s.toLowerCase(),
+      tt: (k: string) => k, colon: () => ':', catInfo: (id: string) => ({ label: `<${id}>` }),
+    });
+    vm.runInContext(fnSource(page, 'profileHTML'), c);
+    const html = vm.runInContext('profileHTML', c) as (p: unknown, cats?: string[]) => string;
+    const out = html({ id: 'bridge_builder', name: 'Le Bâtisseur de ponts', also: { id: 'x', name: 'Other' } }, ['writing', 'ops']);
+    expect(out).toContain('The Bridge Builder');
+    expect(out).toContain('&lt;writing>, &lt;ops>.');
+    expect(out).toContain('Other.');
+    expect(html({ id: 'old', name: 'Ancien' })).not.toContain('profFrom');
+    expect(html(undefined)).toBe('');
+  });
+
   it('counts the questions the same way everywhere: 10 questions plus 1 optional', () => {
     const quiz = JSON.parse(readFileSync('content/seed/quiz-diagnostic.json', 'utf8')) as { questions: unknown[] };
     // 11 questions on 10 screens (work style and risk share one), then the optional free text; the others are only
