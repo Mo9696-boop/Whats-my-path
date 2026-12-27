@@ -533,8 +533,8 @@ ${header('/metiers/')}
 <main class="wide">
 <h1>${both('Les métiers après une thèse', "Careers after a PhD")}</h1>
 <p class="lead">${both(
-    `Les ${n} métiers hors du monde académique du catalogue du diagnostic, en entreprise et dans l'industrie. Chaque fiche indique le diplôme et l'expérience demandés, le salaire quand une source fiable existe, une fiche de poste type, les offres et les pièges.`,
-    `The ${n} careers outside academia in the assessment catalogue, in companies and industry. Each page covers the degree and experience asked for, the salary when a reliable source exists, a typical job ad, job offers and pitfalls.`,
+    `Il y a une vie après le labo, et elle porte au moins ${n} noms. Pour chaque métier${NB}: le diplôme et l'expérience demandés, une fiche de poste type, les offres, les pièges. Et le salaire, quand une source fiable existe (ce n'est pas toujours le cas).`,
+    `There is life after the lab, and it goes by at least ${n} names. For each career: the degree and experience asked for, a typical job ad, job offers, pitfalls. And the salary, when a reliable source exists (not always, alas).`,
   )}</p>
 
 <div class="filters" role="search">
@@ -560,7 +560,7 @@ ${cards}
   <div><button type="button" class="btn" id="cmp-clear">${both('Effacer', 'Clear')}</button> <button type="button" class="btn btn-go" id="cmp-go" disabled>${both('Comparer', 'Compare')}</button></div>
 </div>
 
-<p>${both('Vous ne savez pas par où commencer ? Le diagnostic gratuit classe ces métiers selon votre profil.'.replace(' ?', `${NB}?`), 'Not sure where to start? The free assessment ranks these careers for your profile.')}</p>
+<p>${both('Trop de choix ? Le diagnostic gratuit classe ces métiers selon votre profil.'.replace(' ?', `${NB}?`), 'Too much choice? The free assessment ranks these careers for your profile.')}</p>
 <a class="cta" href="/">${both(L.fr.cta, L.en.cta)}</a>
 </main>
 ${footer}

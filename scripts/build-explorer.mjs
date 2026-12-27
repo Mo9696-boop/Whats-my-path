@@ -93,7 +93,7 @@ export function explorerPage(r) {
     description: "Pour chaque métier : compétences officielles, régions qui recrutent, employeurs à contacter, offres et formations. Données publiques, sources datées, sans compte.",
     body: `${CSS}
 <h1>${both("Passer à l'action sur un métier", 'Take action on a career')}</h1>
-<p class="lead">${both('Choisissez un métier, puis ouvrez ce qui vous sert aujourd\'hui.', 'Choose a career, then open what helps you today.')}</p>
+<p class="lead">${both('Choisissez un métier, puis ouvrez ce qui vous sert aujourd\'hui. Le reste peut attendre.', 'Choose a career, then open what helps you today. The rest can wait.')}</p>
 <div class="x-top">${select('career', both('Le métier', 'The career'), `${opt('', 'Choisir un métier', 'Choose a career')}\n${groups}`, ' data-combo')}
 ${select('dep', both('Votre département', 'Your département'), `${opt('', 'Toute la France', 'All of France')}${deps.map(([code, d]) => `<option value="${code}" data-region="${esc(d.region)}">${esc(d.name)} (${code})</option>`).join('')}`, ' data-combo')}</div>
 <div id="x-all" hidden>
@@ -121,10 +121,10 @@ export function publicationsPage() {
     description: 'Retrouvez vos publications par idHAL, ORCID ou DOI, choisissez les vôtres et copiez une liste prête pour votre CV.',
     body: `${CSS}
 <h1>${both('Importer mes publications', 'Import my publications')}</h1>
-<p class="lead">${both('Retrouvez vos articles, cochez les vôtres, copiez la liste dans votre CV.', 'Find your papers, tick yours, copy the list into your CV.')}</p>
+<p class="lead">${both('Vos articles sont déjà quelque part en ligne. Retrouvez-les, cochez, copiez : la liste est prête pour votre CV.', 'Your papers are already online somewhere. Find them, tick, copy: the list is ready for your CV.')}</p>
 <form id="p-form" novalidate>
 <div class="field"><label for="p-id">${both('Votre idHAL, votre identifiant ORCID ou un DOI', 'Your idHAL, your ORCID iD or a DOI')}</label>
-<p class="hint" id="p-h">${both('Par exemple prenom-nom, 0000-0002-1825-0097 ou 10.1038/nature12373. Un nom seul ne suffit pas : deux chercheurs peuvent porter le même.', 'For example first-last, 0000-0002-1825-0097 or 10.1038/nature12373. A name alone is not enough: two researchers can share it.')}</p>
+<p class="hint" id="p-h">${both('Par exemple prenom-nom, 0000-0002-1825-0097 ou 10.1038/nature12373. Un nom seul ne suffit pas : deux chercheurs peuvent porter le même, et ça arrive.', 'For example first-last, 0000-0002-1825-0097 or 10.1038/nature12373. A name alone is not enough: two researchers can share it, and it happens.')}</p>
 <input type="text" id="p-id" maxlength="200" autocomplete="off" spellcheck="false" aria-describedby="p-h"></div>
 <button type="submit" class="go" id="p-go">${both('Chercher', 'Search')}</button>
 </form>
@@ -135,7 +135,7 @@ export function publicationsPage() {
 ${select('p-style', both('Présentation', 'Format'), opt('short', 'Courte, pour un CV en entreprise', 'Short, for an industry CV') + opt('full', 'Complète, avec tous les auteurs', 'Full, with all authors'))}
 <div id="p-out"></div></section>
 <h2>${both("Combien en garder pour l'entreprise ?", 'How many to keep for industry?')}</h2>
-<p>${both("Mon conseil : deux ou trois, les plus proches du poste. Un titre d'article ne prouve pas une compétence : dites aussi ce que vous avez fait vous-même.", 'My advice: two or three, the closest to the job. A paper title does not prove a skill: also say what you did yourself.')} <a href="/cv">${both('Traduire une ligne de CV', 'Translate a CV line')}</a></p>
+<p>${both("Mon conseil : deux ou trois, les plus proches du poste. Oui, ça fait mal. Mais un titre d'article ne prouve pas une compétence, alors dites aussi ce que vous avez fait vous-même.", 'My advice: two or three, the closest to the job. Yes, it hurts. But a paper title does not prove a skill, so also say what you did yourself.')} <a href="/cv">${both('Traduire une ligne de CV', 'Translate a CV line')}</a></p>
 <noscript><p>Cette page a besoin de JavaScript. / This page needs JavaScript.</p></noscript>`,
   });
 }

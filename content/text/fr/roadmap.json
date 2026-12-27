@@ -47,10 +47,10 @@
   ],
   "target_roles_default": "transition de la recherche vers l'entreprise",
   "rhythm_why": {
-    "gt18": "{end_of} dans plus de 18 mois. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. C'est de savoir quels métiers vous attirent et d'avoir parlé à des personnes qui les exercent.",
-    "m6_18": "{end_of} dans 6 à 18 mois. Je vous propose donc le rythme Préparation : environ 4 h par semaine, en deux séances. C'est assez pour arriver à la fin de votre contrat avec une cible claire, un CV prêt et des contacts déjà noués, sans sacrifier la fin de votre recherche.",
-    "lt6": "{end_of} dans moins de 6 mois. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes, et il reste tenable à côté d'une fin d'études ou de contrat.",
-    "done": "Vous êtes disponible dès maintenant. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes. Si vous avez plus de temps, ajoutez d'abord des conversations, pas des candidatures."
+    "gt18": "{end_of} dans plus de 18 mois. Vous avez du temps, et c'est un luxe. Je vous propose donc le rythme Exploration : environ 2 h par semaine, en une seule séance, sans rien retirer à votre recherche. Le but de ces 90 jours n'est pas de décrocher une offre. Plutôt de savoir quels métiers vous attirent, après en avoir parlé avec des personnes qui les exercent.",
+    "m6_18": "{end_of} dans 6 à 18 mois. Ni urgence, ni excuse pour attendre. Je vous propose donc le rythme Préparation : environ 4 h par semaine, en deux séances. De quoi arriver à la fin de votre contrat avec une cible claire, un CV prêt et des contacts déjà noués, sans sacrifier la fin de votre recherche.",
+    "lt6": "{end_of} dans moins de 6 mois. C'est court, mais jouable. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. Le plus soutenu des trois, prévu pour tenir à côté d'une fin de thèse ou de contrat.",
+    "done": "Vous êtes disponible dès maintenant. Je vous propose donc le rythme Recherche active : environ 5 h par semaine, en séances d'une heure. C'est le plus soutenu des trois rythmes. Du temps en plus ? Ajoutez d'abord des conversations, pas des candidatures (la tentation inverse est forte, je sais)."
   },
   "linkedin_items": [
     "Réécrivez votre titre : **[Métier visé ou domaine d'expertise] | {fieldName} | [ce que vous savez faire, en une phrase]**",
@@ -242,10 +242,10 @@
     }
   ],
   "templates": {
-    "cold": "Bonjour [Prénom],\n\nJ'ai découvert votre travail sur [projet / post / article précis] et il rejoint directement ce sur quoi je travaille : [1 phrase sur votre domaine de recherche].\n\nJe suis {eduName} ({fieldName}) et j'explore des postes de type {targetRoles}. J'aimerais beaucoup échanger 15 minutes avec vous sur votre parcours jusqu'à [leur poste] et sur ce que vous auriez aimé savoir à l'époque.\n\nAuriez-vous un créneau dans les prochaines semaines ?\n\nBien cordialement,\n[Votre nom]",
-    "followup": "Bonjour [Prénom],\n\nJe me permets de revenir vers vous suite à mon message de la semaine dernière ; j'imagine que votre boîte de réception est bien remplie.\n\nAu cas où cela vous serait utile : j'ai récemment [1 réussite précise, en langage simple]. J'explore des postes de type {targetRoles}, et votre expérience chez [Entreprise] me semble être exactement le bon point de vue.\n\nUn appel de 10 minutes ou une question par message me conviennent très bien.\n\nMerci beaucoup,\n[Votre nom]",
-    "referral": "Bonjour [Prénom],\n\nJ'espère que tout va bien pour vous. Je cible des postes de type {targetRoles}, et votre aide me serait précieuse.\n\nConnaîtriez-vous quelqu'un chez [Entreprise] ou dans [secteur] qui serait ouvert à un court échange ? Je ne vous demande pas de vous porter garant pour moi, simplement une mise en relation si cela vous semble naturel.\n\nJe vous rendrai volontiers la pareille.\n\nMerci infiniment,\n[Votre nom]",
-    "thank_you": "Bonjour [Nom de la personne qui vous a reçu],\n\nMerci pour notre échange d'aujourd'hui ; j'ai sincèrement apprécié [moment précis : la discussion sur X / votre point de vue sur Y].\n\nCela a renforcé mon intérêt pour [aspect précis du poste / enjeu de l'organisation]. D'après ce que vous avez décrit, je pense que mon expérience en [compétence précise] répond directement à [leur enjeu].\n\nAu plaisir d'échanger sur la suite.\n\nBien cordialement,\n[Votre nom]"
+    "cold": "Bonjour [Prénom],\n\nJe suis tombé(e) sur votre travail sur [projet / post / article précis], et il touche de près à ce que je fais : [1 phrase sur votre domaine de recherche].\n\nJe suis {eduName} ({fieldName}) et je regarde du côté des postes de type {targetRoles}. Auriez-vous 15 minutes pour me raconter comment vous êtes arrivé(e) à [leur poste], et ce que vous auriez aimé savoir avant ?\n\nJe m'adapte à vos disponibilités dans les prochaines semaines.\n\nBien cordialement,\n[Votre nom]",
+    "followup": "Bonjour [Prénom],\n\nJe reviens vers vous après mon message de la semaine dernière ; j'imagine que votre boîte de réception déborde.\n\nDepuis, j'ai [1 réussite précise, en langage simple]. Je regarde toujours les postes de type {targetRoles}, et comme vous connaissez [Entreprise] de l'intérieur, votre avis m'aiderait beaucoup.\n\nUn appel de 10 minutes, ou même une réponse en deux lignes ici, m'irait très bien.\n\nMerci beaucoup,\n[Votre nom]",
+    "referral": "Bonjour [Prénom],\n\nJ'espère que tout va bien de votre côté. Je vise des postes de type {targetRoles} et j'ai un service à vous demander.\n\nConnaissez-vous quelqu'un chez [Entreprise] ou dans [secteur] qui accepterait un court échange ? Je ne vous demande pas de vous porter garant, juste une mise en relation, et seulement si cela vous semble naturel.\n\nÀ charge de revanche, bien sûr.\n\nMerci,\n[Votre nom]",
+    "thank_you": "Bonjour [Nom de la personne qui vous a reçu],\n\nMerci pour notre échange d'aujourd'hui. J'ai particulièrement aimé [moment précis : la discussion sur X / votre point de vue sur Y].\n\nJ'en suis sorti(e) avec encore plus d'intérêt pour [aspect précis du poste / enjeu de l'organisation]. Et d'après ce que vous m'avez décrit, mon expérience en [compétence précise] peut servir à [leur enjeu].\n\nAu plaisir de parler de la suite.\n\nBien cordialement,\n[Votre nom]"
   },
   "sections": [
     {
@@ -532,7 +532,7 @@
           "micro_prompts": false,
           "triggers": [
             "**Erreur fréquente pour {job1} :** {mistake}",
-            "Aucun métier ne vous attire → ce n'est pas un échec. Reprenez les 10 autres pistes de votre résultat et refaites la semaine 2 avec deux d'entre elles."
+            "Aucun métier ne vous attire ? Ce n'est pas un échec, et c'est même bon à savoir maintenant. Reprenez les 10 autres pistes de votre résultat, puis refaites la semaine 2 avec deux d'entre elles."
           ]
         },
         {
@@ -571,7 +571,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune réponse → c'est fréquent et ce n'est pas personnel. Écrivez à 2 autres personnes de votre liste, de préférence via un contact commun."
+            "Silence radio ? C'est fréquent, et ça n'a rien de personnel. Écrivez à 2 autres personnes de votre liste, de préférence via un contact commun."
           ]
         },
         {
@@ -611,7 +611,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune conversation à ce stade → demandez à {mentor} de vous présenter à une personne de son réseau."
+            "Toujours aucune conversation ? Demandez à {mentor} de vous présenter à une personne de son réseau. Une présentation passe mieux qu'un message à froid."
           ]
         },
         {
@@ -811,7 +811,7 @@
           "micro_prompts": false,
           "triggers": [
             "**Erreur fréquente pour {job1} :** {mistake}",
-            "Une famille de métiers ne vous attire plus → remplacez-la maintenant plutôt que de la traîner jusqu'au mois 3."
+            "Une famille de métiers ne vous dit plus rien ? Remplacez-la maintenant. La traîner jusqu'au mois 3 ne la rendra pas plus attirante."
           ]
         },
         {
@@ -925,7 +925,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune conversation à ce stade → passez par une mise en relation plutôt que par un message à froid, et demandez une piste à {mentor}."
+            "Aucune conversation à ce stade ? Laissez tomber les messages à froid, passez par une mise en relation, et demandez une piste à {mentor}."
           ]
         },
         {
@@ -1001,7 +1001,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucun retour sur vos candidatures tests → normal à ce stade. Faites relire votre CV par une personne du secteur avant d'en envoyer d'autres."
+            "Rien en retour de vos candidatures tests ? Normal à ce stade (désagréable, mais normal). Faites relire votre CV par une personne du secteur avant d'en envoyer d'autres."
           ]
         },
         {
@@ -1105,8 +1105,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Presque aucune réponse après une dizaine de messages → réécrivez votre accroche. Supprimez le jargon académique. Commencez par le problème que vous savez résoudre, pas par votre parcours.",
-            "Aucune offre qui vous correspond → essayez deux ou trois intitulés voisins avant de retoucher votre CV."
+            "Une dizaine de messages, presque aucune réponse ? L'accroche est à revoir. Sortez le jargon académique et commencez par le problème que vous savez résoudre, pas par votre parcours.",
+            "Aucune offre ne vous ressemble ? Ne touchez pas encore au CV. Essayez d'abord deux ou trois intitulés voisins."
           ]
         },
         {
@@ -1150,8 +1150,8 @@
           "micro_prompts": true,
           "triggers": [
             "**Erreur fréquente pour {job1} :** {mistake}",
-            "Presque aucune réponse → testez une accroche fondée sur un problème plutôt que sur un compliment.",
-            "Vous n'arrivez pas à terminer une candidature par séance → gardez le même CV et ne changez que les 3 premières lignes, avec les mots exacts de l'offre."
+            "Toujours presque aucune réponse ? Remplacez le compliment du début par un problème. C'est moins aimable, mais ça donne une raison de répondre.",
+            "Une candidature par séance, c'est trop ? Gardez le même CV et ne changez que les 3 premières lignes, avec les mots exacts de l'offre."
           ]
         },
         {
@@ -1193,8 +1193,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucun café réseau en vue → élargissez votre rayon géographique ou ciblez des organisations qui acceptent le télétravail.",
-            "Demandes de mise en relation sans réponse → reprenez d'abord contact simplement (un commentaire, une nouvelle) avant de demander."
+            "Aucun café réseau en vue ? Élargissez le périmètre : une autre ville, ou des organisations qui acceptent le télétravail.",
+            "Vos demandes de mise en relation restent sans réponse ? Reprenez d'abord contact, simplement (un commentaire, une nouvelle). La demande viendra après."
           ]
         },
         {
@@ -1254,8 +1254,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucun entretien après vos premières candidatures → arrêtez les candidatures à froid pendant une semaine. Faites passer chaque candidature par une conversation.",
-            "Peu de réponses, aux messages comme aux candidatures → réexaminez votre ciblage. Les postes visés correspondent-ils à votre profil ?"
+            "Des candidatures, et pas un seul entretien ? Arrêtez les candidatures à froid pendant une semaine. Chaque candidature doit d'abord passer par une conversation.",
+            "Peu de réponses partout, messages comme candidatures ? C'est peut-être la cible, pas vous. Les postes visés correspondent-ils à votre profil ?"
           ]
         },
         {
@@ -1292,7 +1292,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucun entretien obtenu pour l'instant → le problème vient d'abord de votre CV. Faites commencer le résumé par l'intitulé du poste visé, pas par votre parcours."
+            "Aucun entretien pour l'instant ? Regardez d'abord du côté du CV. Le résumé doit s'ouvrir sur l'intitulé du poste visé, pas sur votre parcours."
           ]
         },
         {
@@ -1335,8 +1335,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Des réponses mais pas d'entretien → vos messages fonctionnent mais votre CV ne convertit pas. Faites-le lire à une personne de votre secteur cible.",
-            "Réponses techniques faibles en entretien blanc → consacrez 20 minutes de chaque séance d'entraînement aux questions techniques."
+            "On vous répond, mais pas d'entretien ? Vos messages font leur travail, votre CV non. Donnez-le à lire à une personne de votre secteur cible.",
+            "Les questions techniques vous font trébucher en entretien blanc ? Gardez-leur 20 minutes à chaque séance d'entraînement."
           ]
         },
         {
@@ -1373,7 +1373,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Peu d'entretiens à la fin de la semaine 7 → passez l'essentiel de votre effort sur les candidatures appuyées par une mise en relation."
+            "Peu d'entretiens à la fin de la semaine 7 ? Mettez l'essentiel de votre effort sur les candidatures appuyées par une mise en relation."
           ]
         },
         {
@@ -1405,7 +1405,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Aucune offre en vue après 8 semaines → pas de panique, mais corrigez le tir. Planifiez 2 entretiens d'information d'ici deux semaines pour vérifier votre positionnement."
+            "Huit semaines et aucune offre en vue ? Pas de panique, mais il faut corriger le tir. Planifiez 2 entretiens d'information d'ici deux semaines pour vérifier votre positionnement."
           ]
         },
         {
@@ -1442,7 +1442,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Tentation de ralentir parce qu'« un processus se passe bien » → tant que vous n'avez pas d'offre écrite et signée, continuez."
+            "« Un processus se passe bien », donc vous ralentissez ? Mauvaise idée. Tant qu'il n'y a pas d'offre écrite et signée, continuez."
           ]
         },
         {
@@ -1474,7 +1474,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Offre reçue mais jugée basse → n'acceptez pas tout de suite. Dites : « Merci, cette offre m'intéresse beaucoup. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script."
+            "L'offre est là, mais elle est basse ? N'acceptez pas sur le moment. Dites : « Merci, cette offre m'intéresse beaucoup. Puis-je disposer de quelques jours pour l'étudier ? » Puis négociez avec votre script."
           ]
         },
         {
@@ -1500,8 +1500,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Pression pour accepter vite → demandez quelques jours de réflexion. Un employeur sérieux les accorde généralement ; un refus net est un signal à prendre au sérieux.",
-            "Négociation qui bloque sur le salaire → demandez : « Quelle marge existe-t-il sur [intitulé / date de début / jours de télétravail / prime d'arrivée] ? »"
+            "On vous presse d'accepter ? Demandez quelques jours de réflexion. Un employeur sérieux les accorde généralement, et un refus net en dit long.",
+            "Ça coince sur le salaire ? Déplacez la discussion : « Quelle marge existe-t-il sur [intitulé / date de début / jours de télétravail / prime d'arrivée] ? »"
           ]
         },
         {
@@ -1523,8 +1523,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Pas d'offre à la fin de la semaine 12 → ce n'est pas un échec, c'est une information. Quel canal a donné le plus de conversations ? Quels postes, le plus d'entretiens ? Gardez ce qui a marché et abandonnez le reste pour les 30 prochains jours.",
-            "Offre en dessous de vos attentes → servez-vous de la rétrospective pour savoir si le problème vient du ciblage, du positionnement ou du volume."
+            "Pas d'offre à la fin de la semaine 12 ? Décevant, oui, mais pas inutile. Quel canal a donné le plus de conversations ? Quels postes, le plus d'entretiens ? Gardez ce qui a marché et abandonnez le reste pour les 30 prochains jours.",
+            "L'offre est en dessous de ce que vous espériez ? Relisez votre bilan : il dira si le problème vient du ciblage, du positionnement ou du volume."
           ]
         }
       ]

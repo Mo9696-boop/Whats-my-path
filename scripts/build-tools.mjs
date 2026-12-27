@@ -23,7 +23,7 @@ const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
 const L = {
   fr: {
     h1: `Dictionnaire CV${NB}: de la recherche à l'entreprise`,
-    lead: (n) => `Les recruteurs d'entreprise ne parlent pas la langue des laboratoires. J'ai réuni ici ${n} expressions qui reviennent dans les CV de chercheurs, avec leur équivalent en entreprise et un conseil pour bien les utiliser.`,
+    lead: (n) => `« ATER », « UMR », « h-index » : en entreprise, ces mots tombent à plat. J'ai réuni ici ${n} expressions qui reviennent dans les CV de chercheurs, avec leur équivalent côté entreprise et un conseil pour ne pas en faire trop.`,
     diag: `Pour une version adaptée à votre profil (discipline, métiers visés) et une liste de vos compétences transférables prête à copier, faites le diagnostic gratuit${NB}: les deux outils se trouvent sur votre page de résultats.`,
     howH: "Comment s'en servir",
     how: [
@@ -52,7 +52,7 @@ const L = {
   },
   en: {
     h1: 'CV dictionary: from research to industry',
-    lead: (n) => `Company recruiters do not speak the language of labs. I gathered here ${n} expressions that keep coming up in researchers' CVs, with their industry equivalent and a tip on how to use them.`,
+    lead: (n) => `"ATER", "UMR", "h-index": in a company, these words fall flat. I gathered here ${n} expressions that keep coming up in researchers' CVs, with their industry equivalent and a tip so you don't overdo it.`,
     diag: 'For a version tailored to your profile (field, target careers) and a ready-to-copy list of your transferable skills, take the free assessment: both tools are on your results page.',
     howH: 'How to use it',
     how: [

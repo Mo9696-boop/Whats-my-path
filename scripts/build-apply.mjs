@@ -161,8 +161,8 @@ export function cvPage() {
     description: "Collez une ligne de votre CV de chercheur et recevez plusieurs versions lisibles par un recruteur d'entreprise, sans fait ni chiffre inventé. Gratuit et sans compte.",
     body: `<h1>${both("Votre ligne de CV, dite pour l'entreprise", 'Your CV line, written for industry')}</h1>
 <p class="lead">${both(
-      "Collez une ligne de votre CV telle qu'elle est. Vous recevez deux ou trois versions qu'un recruteur hors recherche comprend. Les chiffres absents de votre texte restent entre [crochets] : à vous de les compléter.",
-      'Paste a line of your CV as it is. You get two or three versions a recruiter outside research will understand. Figures missing from your text stay in [brackets] for you to fill in.',
+      "Collez une ligne de votre CV telle quelle, même bancale. Vous recevez deux ou trois versions qu'un recruteur hors recherche comprend du premier coup. S'il manque un chiffre, il reste entre [crochets] : à vous de le compléter, je ne l'invente pas.",
+      'Paste a line of your CV just as it is, clumsy or not. You get two or three versions a recruiter outside research will understand first time. If a figure is missing, it stays in [brackets] for you to fill in, I don\'t make it up.',
     )}</p>
 <form id="tool" data-tool="cv" novalidate>
 ${area({ id: 'line', name: 'line', rows: 4, max: 800, fr: 'La ligne à traduire', en: 'The line to translate', hintFr: "Par exemple : « Postdoctorat de deux ans sur la résistance aux antibiotiques, encadrement d'un étudiant ».", hintEn: "For example: 'Two-year postdoc on antibiotic resistance, supervision of one student'." })}
@@ -198,8 +198,8 @@ export function interviewPage() {
     description: `Préparez votre entretien hors recherche : les questions les plus posées, ce qu'elles vérifient, et une préparation pour chacun des ${careers.length} métiers du catalogue, tirée de vraies offres.`,
     body: `<h1>${both("Préparer l'entretien", 'Prepare the interview')}</h1>
 <p class="lead">${both(
-      'Choisissez le métier : la préparation part de ce que demandent de vraies offres. Les questions posées à presque tous ceux qui sortent de la recherche sont plus bas.',
-      'Choose the career: the preparation starts from what real job ads ask for. The questions nearly everyone coming from research gets are further down.',
+      'Choisissez le métier et la préparation part de ce que demandent de vraies offres. Plus bas, les grands classiques : les questions auxquelles presque personne n\'échappe en sortant de la recherche.',
+      'Choose the career, and the preparation starts from what real job ads ask for. Further down, the classics: the questions hardly anyone coming out of research escapes.',
     )}</p>
 <div class="field"><label for="career">${both('Le métier', 'The career')}</label>
 <select id="career" name="career" data-combo><option value="" data-fr="Choisir un métier" data-en="Choose a career">Choisir un métier</option>
@@ -207,7 +207,7 @@ ${groups}</select></div>
 <div id="sheet" aria-live="polite"></div>
 <form id="tool" data-tool="entretien" novalidate hidden>
 <h2>${both("S'entraîner sur des questions précises", 'Practise with specific questions')}</h2>
-${area({ id: 'profile', name: 'profile', rows: 5, max: 2000, optional: true, fr: 'Votre expérience (facultatif)', en: 'Your experience (optional)', hintFr: 'Avec quelques lignes de votre CV, les conseils partent de ce que vous avez vraiment fait.', hintEn: 'With a few lines from your CV, the advice starts from what you have really done.' })}
+${area({ id: 'profile', name: 'profile', rows: 5, max: 2000, optional: true, fr: 'Votre expérience (facultatif)', en: 'Your experience (optional)', hintFr: 'Avec quelques lignes de votre CV, les conseils partent de votre parcours, pas d\'un modèle.', hintEn: 'With a few lines from your CV, the advice starts from your own path, not a template.' })}
 ${submit('Proposer des questions pour ce métier', 'Suggest questions for this career')}
 </form>
 ${OUT}
@@ -233,7 +233,7 @@ export function toolsPage() {
     description: 'Sept outils gratuits pour passer de la recherche à la candidature : explorer un métier, vérifier une offre, traduire son CV, préparer un entretien, trouver le bon mot, suivre ses démarches.',
     scripts: [],
     body: `<h1>${both('Outils', 'Tools')}</h1>
-<p class="lead">${both('Gratuits, sans compte, pour doctorants, docteurs et postdocs.', "Free, no account, for PhD students, PhD graduates and postdocs.")}</p>
+<p class="lead">${both('Pour doctorants, docteurs et postdocs. Gratuits, sans compte, et sans piège.', "For PhD students, PhD graduates and postdocs. Free, no account, no catch.")}</p>
 <ul class="tl">${rows.map(([href, fr, en, dfr, den]) => `<li><a href="${href}"><h2>${both(fr, en)}</h2><p>${both(dfr, den)}</p></a></li>`).join('')}</ul>`,
   });
 }
@@ -252,7 +252,7 @@ export function trackerPage() {
 <h2>${both('Mon résultat', 'My result')}</h2><div id="s-result"></div>
 <h2>${both('Mes pistes', 'My paths')}</h2><div id="s-careers"></div>
 <section id="sec-skills" hidden><h2>${both('Compétences acquises depuis', 'Skills gained since')}</h2>
-<p>${both('Cochez ce que vous savez faire maintenant, puis recalculez votre résultat.', 'Tick what you can do now, then recalculate your result.')}</p>
+<p>${both('Du neuf depuis la dernière fois ? Cochez-le, puis recalculez votre résultat.', 'Anything new since last time? Tick it, then recalculate your result.')}</p>
 <div id="s-skills"></div><button type="button" class="go" id="s-update"></button></section>
 <p class="status" id="s-msg" role="status"></p>
 <h2>${both('Mes candidatures', 'My applications')}</h2><div id="s-apps"></div>
@@ -286,7 +286,7 @@ export function ninetyPage() {
     description: 'Trois questions anonymes, 90 jours après votre diagnostic.',
     body: `<style>.ask{border:0;margin:1.75rem 0}.ask legend{font-weight:700;color:var(--ink);margin-bottom:.4rem}.chk{display:flex;gap:12px;align-items:center;min-height:44px;color:var(--ink);cursor:pointer}.chk input{flex:none;width:20px;height:20px;accent-color:var(--route)}</style>
 <h1>${both('Où en êtes-vous ?', 'Where are you now?')}</h1>
-<p class="lead">${both('Trois questions, sans nom ni e-mail. Une mauvaise nouvelle compte autant qu\'une bonne.', 'Three questions, no name, no email. Bad news counts as much as good news.')}</p>
+<p class="lead">${both('Trois questions, sans nom ni e-mail. Ça n\'a pas marché ? Dites-le aussi, ça compte autant.', 'Three questions, no name, no email. It didn\'t work out? Say so too, it counts just as much.')}</p>
 <form id="bilan" novalidate>
 ${group(both('Depuis votre diagnostic, vous avez…', 'Since your assessment, you have…'), 'checkbox', 'did', [
       ['b_talk', "parlé à quelqu'un qui exerce un de ces métiers", 'talked to someone who does one of these jobs'],

@@ -47,10 +47,10 @@
   ],
   "target_roles_default": "researcher transitioning to industry",
   "rhythm_why": {
-    "gt18": "{end_of} in more than 18 months. So I suggest the Exploration rhythm: about 2 hours a week, in a single session, without taking anything away from your research. The goal of these 90 days is not to land an offer. It is to know which careers really draw you, and to have talked with people who do them.",
-    "m6_18": "{end_of} in 6 to 18 months. So I suggest the Preparation rhythm: about 4 hours a week, in two sessions. That is enough to reach the end of your contract with a clear target, a ready CV and contacts already made, without sacrificing the end of your research.",
-    "lt6": "{end_of} in less than 6 months. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms, and it stays manageable alongside the end of your studies or contract.",
-    "done": "You are available now. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms. If you have more time, add conversations first, not applications."
+    "gt18": "{end_of} in more than 18 months. You have time, and that's a luxury. So I suggest the Exploration rhythm: about 2 hours a week, in a single session, without taking anything away from your research. The goal of these 90 days isn't to land an offer. It's more to find out which careers draw you, after talking with people who do them.",
+    "m6_18": "{end_of} in 6 to 18 months. No emergency, but no excuse to wait either. So I suggest the Preparation rhythm: about 4 hours a week, in two sessions. Enough to reach the end of your contract with a clear target, a ready CV and contacts already made, without sacrificing the end of your research.",
+    "lt6": "{end_of} in less than 6 months. That's short, but doable. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. The most demanding of the three, meant to fit alongside the end of a PhD or a contract.",
+    "done": "You are available now. So I suggest the Active search rhythm: about 5 hours a week, in one-hour sessions. It is the most demanding of the three rhythms. Time to spare? Add conversations first, not applications (the opposite is tempting, I know)."
   },
   "linkedin_items": [
     "Rewrite your headline: **[Target role or area of expertise] | {fieldName} | [what you can do, in one sentence]**",
@@ -242,10 +242,10 @@
     }
   ],
   "templates": {
-    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper] and it connects directly to what I have been working on: [1 sentence on your research area].\n\nI am a {eduName} in {fieldName} exploring {targetRoles} roles. I would value a 15-minute conversation about your path into [their role] and what you wish you had known back then.\n\nWould you have time in the coming weeks?\n\nBest,\n[Your name]",
-    "followup": "Hi [Name],\n\nFollowing up on my message from last week; I imagine your inbox is busy.\n\nIn case it helps: I recently [1 specific achievement in plain language]. I am exploring {targetRoles} roles, and your experience at [Company] seems like exactly the right perspective.\n\nA 10-minute call or a question answered by message would suit me perfectly.\n\nThank you,\n[Your name]",
-    "referral": "Hi [Name],\n\nHope things are going well. I am targeting {targetRoles} roles, and your help would mean a lot.\n\nDo you know anyone at [Company] or in [sector] who might be open to a short conversation? I am not asking you to vouch for me, just an introduction if it feels natural.\n\nHappy to do the same for you.\n\nThanks so much,\n[Your name]",
-    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today; I genuinely enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nIt reinforced my interest in [specific aspect of the role / organization's challenge]. Based on what you described, I believe my background in [specific skill] directly addresses [their challenge].\n\nLooking forward to the next steps.\n\nBest,\n[Your name]"
+    "cold": "Hi [Name],\n\nI came across your work on [specific project / post / paper], and it's very close to what I do: [1 sentence on your research area].\n\nI am a {eduName} in {fieldName}, looking at {targetRoles} roles. Would you have 15 minutes to tell me how you got into [their role], and what you wish you'd known beforehand?\n\nI can work around your schedule in the coming weeks.\n\nBest,\n[Your name]",
+    "followup": "Hi [Name],\n\nFollowing up on my message from last week; I imagine your inbox is overflowing.\n\nSince then, I've [1 specific achievement in plain language]. I'm still looking at {targetRoles} roles, and as you know [Company] from the inside, your view would help me a lot.\n\nA 10-minute call, or even a two-line reply here, would be great.\n\nThank you,\n[Your name]",
+    "referral": "Hi [Name],\n\nHope all is well with you. I'm aiming for {targetRoles} roles, and I have a favour to ask.\n\nDo you know anyone at [Company] or in [sector] who'd be up for a short conversation? I'm not asking you to vouch for me, just for an introduction, and only if it feels natural.\n\nI'd gladly do the same for you.\n\nThanks,\n[Your name]",
+    "thank_you": "Hi [Interviewer name],\n\nThank you for the conversation today. I particularly enjoyed [specific moment: the discussion about X / your perspective on Y].\n\nI came out of it even more interested in [specific aspect of the role / organization's challenge]. And from what you described, my background in [specific skill] could help with [their challenge].\n\nLooking forward to talking about what comes next.\n\nBest,\n[Your name]"
   },
   "sections": [
     {
@@ -532,7 +532,7 @@
           "micro_prompts": false,
           "triggers": [
             "**Common mistake for {job1}:** {mistake}",
-            "None of the careers appeals to you → that is not a failure. Go back to the 10 other paths in your result and redo week 2 with two of them."
+            "None of the careers appeals to you? That's not a failure, and it's actually good to know now. Go back to the 10 other paths in your result, then redo week 2 with two of them."
           ]
         },
         {
@@ -571,7 +571,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No reply → this is common and not personal. Write to 2 other people on your list, preferably through a shared contact."
+            "Radio silence? It's common, and it isn't personal. Write to 2 other people on your list, preferably through a shared contact."
           ]
         },
         {
@@ -611,7 +611,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No conversation yet → ask {mentor} to introduce you to someone in their network."
+            "Still no conversation? Ask {mentor} to introduce you to someone in their network. An introduction goes down better than a cold message."
           ]
         },
         {
@@ -811,7 +811,7 @@
           "micro_prompts": false,
           "triggers": [
             "**Common mistake for {job1}:** {mistake}",
-            "One career family no longer appeals to you → replace it now rather than dragging it into month 3."
+            "One career family no longer speaks to you? Replace it now. Dragging it into month 3 won't make it any more appealing."
           ]
         },
         {
@@ -925,7 +925,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No conversation yet → go through an introduction rather than a cold message, and ask {mentor} who they know."
+            "No conversation yet? Drop the cold messages, go through an introduction, and ask {mentor} who they know."
           ]
         },
         {
@@ -1001,7 +1001,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No response to your test applications → normal at this stage. Have someone in the sector review your CV before sending more."
+            "Nothing back from your test applications? Normal at this stage (unpleasant, but normal). Have someone in the sector review your CV before you send more."
           ]
         },
         {
@@ -1105,8 +1105,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Almost no replies after about ten messages → rewrite your opening. Remove academic jargon. Start with the problem you can solve, not your background.",
-            "No job ad that suits you → try two or three neighboring job titles before touching your CV again."
+            "Ten messages or so, and almost no replies? Your opening needs work. Throw out the academic jargon and start with the problem you can solve, not your background.",
+            "No job ad looks like you? Leave the CV alone for now. Try two or three neighboring job titles first."
           ]
         },
         {
@@ -1150,8 +1150,8 @@
           "micro_prompts": true,
           "triggers": [
             "**Common mistake for {job1}:** {mistake}",
-            "Almost no replies → test an opening based on a problem rather than a compliment.",
-            "You cannot finish one application per session → keep the same CV and change only the top 3 lines, using the exact words of the job ad."
+            "Still almost no replies? Swap the opening compliment for a problem. Less charming, but it gives people a reason to answer.",
+            "One application per session is too much? Keep the same CV and change only the top 3 lines, using the exact words of the job ad."
           ]
         },
         {
@@ -1193,8 +1193,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No coffee chat in sight → widen your geographic radius or target organizations that allow remote work.",
-            "Introduction requests unanswered → reconnect simply first (a comment, some news) before asking."
+            "No coffee chat in sight? Widen the net: another city, or organizations that allow remote work.",
+            "Introduction requests going unanswered? Get back in touch first, nothing fancy (a comment, some news). The request can wait."
           ]
         },
         {
@@ -1254,8 +1254,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No interview after your first applications → stop cold applications for a week. Route every application through a conversation.",
-            "Few replies, to messages and applications alike → re-examine your targeting. Do the roles really match your profile?"
+            "Applications sent, and not a single interview? Stop cold applications for a week. Every application goes through a conversation first.",
+            "Few replies anywhere, messages and applications alike? It may be the target, not you. Do these roles match your profile?"
           ]
         },
         {
@@ -1292,7 +1292,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No interview yet → your CV is the bottleneck. Make the summary start with the target job title, not your background."
+            "No interview so far? Look at the CV first. The summary should open with the target job title, not your background."
           ]
         },
         {
@@ -1335,8 +1335,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Replies but no interviews → your messages work but your CV does not convert. Have someone in your target sector read it.",
-            "Weak technical answers in mock interviews → spend 20 minutes of every practice session on technical questions."
+            "People reply, but no interviews? Your messages are doing their job, your CV isn't. Have someone in your target sector read it.",
+            "Technical questions tripping you up in mock interviews? Set aside 20 minutes for them in every practice session."
           ]
         },
         {
@@ -1373,7 +1373,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Few interviews by the end of week 7 → put most of your effort into applications backed by an introduction."
+            "Few interviews by the end of week 7? Put most of your effort into applications backed by an introduction."
           ]
         },
         {
@@ -1405,7 +1405,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No offer in sight after 8 weeks → do not panic, but correct course. Schedule 2 informational interviews within two weeks to check your positioning."
+            "Eight weeks and no offer in sight? Don't panic, but do correct course. Schedule 2 informational interviews within two weeks to check your positioning."
           ]
         },
         {
@@ -1442,7 +1442,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Tempted to slow down because “one process is going well” → until you have a written, signed offer, keep going."
+            "“One process is going well”, so you ease off? Bad idea. Until there's a written, signed offer, keep going."
           ]
         },
         {
@@ -1474,7 +1474,7 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Offer received but it feels low → do not accept on the spot. Say: “Thank you, I am very interested in this offer. Could I have a few days to consider it?” Then negotiate with your script."
+            "The offer is here, but it's low? Don't accept on the spot. Say: “Thank you, I am very interested in this offer. Could I have a few days to consider it?” Then negotiate with your script."
           ]
         },
         {
@@ -1500,8 +1500,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "Pressure to accept quickly → ask for a few days to think. A serious employer usually grants them; a flat refusal is a signal to take seriously.",
-            "Negotiation stuck on salary → ask: “What flexibility is there on [title / start date / remote days / signing bonus]?”"
+            "Being rushed into a yes? Ask for a few days to think. A serious employer usually grants them, and a flat refusal tells you a lot.",
+            "Stuck on salary? Move the conversation: “What flexibility is there on [title / start date / remote days / signing bonus]?”"
           ]
         },
         {
@@ -1523,8 +1523,8 @@
           ],
           "micro_prompts": false,
           "triggers": [
-            "No offer by the end of week 12 → that is not a failure, it is information. Which channel produced the most conversations? Which roles, the most interviews? Keep what worked and drop the rest for the next 30 days.",
-            "Offer below your expectations → use the retrospective to tell whether the issue is targeting, positioning or volume."
+            "No offer by the end of week 12? Disappointing, yes, but not wasted. Which channel produced the most conversations? Which roles, the most interviews? Keep what worked and drop the rest for the next 30 days.",
+            "The offer is below what you hoped for? Go back to your retrospective: it'll tell you whether the issue is targeting, positioning or volume."
           ]
         }
       ]
