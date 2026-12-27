@@ -198,6 +198,7 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .prof-n{font-family:var(--serif);font-size:22px;font-weight:560;line-height:1.25}
 .prof-n span{color:var(--ink2)}
 .prof p{color:var(--ink2);margin-top:6px;max-width:62ch}
+.prof .prof-m{color:var(--ink);font-size:17px}
 .res-sub{color:var(--ink2);margin-top:8px;max-width:62ch}
 .pdf-row span:empty{display:none}
 .pdf-row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
@@ -525,7 +526,7 @@ fr:{
   },
   qOf:(n,tot)=>`Question ${n} sur ${tot}`,qOptional:'Question facultative',
   optTag:'(facultatif)',back:'← Retour',next:'Continuer',lastQ:'Dernière question',
-  draftNote:'Vos réponses restent dans ce navigateur.',draftClear:'Tout effacer',draftH:n=>`Diagnostic commencé, question ${n} sur 10.`,draftGo:'Reprendre',
+  draftNote:"Vos réponses restent dans ce navigateur jusqu'à votre résultat. Ensuite, elles sont enregistrées sans votre nom et servent aussi à des statistiques.",draftClear:'Tout effacer',draftH:n=>`Diagnostic commencé, question ${n} sur 10.`,draftGo:'Reprendre',
   pickOne:'Choisissez au moins une réponse pour continuer.',
   nSelected:n=>`${n} sélectionnée${n>1?'s':''}`,capReached:m=>`C'est le maximum (${m}) : retirez un choix pour en sélectionner un autre.`,
   pathsUnlocked:n=>`${n} métier${n>1?'s':''} concerné${n>1?'s':''}`,
@@ -613,7 +614,7 @@ en:{
   },
   qOf:(n,tot)=>`Question ${n} of ${tot}`,qOptional:'Optional question',
   optTag:'(optional)',back:'← Back',next:'Continue',lastQ:'Last question',
-  draftNote:'Your answers stay in this browser.',draftClear:'Erase everything',draftH:n=>`Assessment started, question ${n} of 10.`,draftGo:'Continue',
+  draftNote:'Your answers stay in this browser until your result. They are then saved without your name and also used for statistics.',draftClear:'Erase everything',draftH:n=>`Assessment started, question ${n} of 10.`,draftGo:'Continue',
   pickOne:'Select at least one to continue.',
   nSelected:n=>`${n} selected`,capReached:m=>`That is the maximum (${m}): remove one to pick another.`,
   pathsUnlocked:n=>`${n} career path${n>1?'s':''}`,
@@ -1344,10 +1345,11 @@ function bindTools(){
 // Snapshots saved before the paths were explained (no `fit`) keep the simple list of careers.
 // The profile names the answers; the line under it lists what the person chose, not a ready-made sentence that could contradict it.
 function profileHTML(p,cats){
-  const name=x=>{const c=x&&(content?.profileTypes||[]).find(y=>y&&y.id===x.id);return tx(c&&typeof c.name==='string'?c.name:x?.name);};
+  const part=(x,k)=>{const c=x&&(content?.profileTypes||[]).find(y=>y&&y.id===x.id);return tx(c&&typeof c[k]==='string'?c[k]:x?.[k]);},name=x=>part(x,'name');
   if(!name(p))return'';
   const chose=(Array.isArray(cats)?cats:[]).map(id=>tx(catInfo(id).label)).filter(Boolean).map(low);
   return`<div class="prof"><h2 class="prof-n"><span>${tt('profIs')}${colon()}</span> ${esc(name(p))}</h2>
+    ${part(p,'tagline')?`<p class="prof-m">${esc(part(p,'tagline'))}</p>`:''}
     ${chose.length?`<p>${tt('profFrom')}${colon()} ${esc(chose.join(', '))}.</p>`:''}${name(p.also)?`<p>${tt('profAlso')}${colon()} ${esc(name(p.also))}.</p>`:''}</div>`;
 }
 function resultsHTML(raw){

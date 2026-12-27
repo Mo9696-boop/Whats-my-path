@@ -565,7 +565,7 @@
             [
               {
                 "any": [
-                  "**Qui recrute :** {employer1a} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1a} Trouvez-y deux personnes à qui écrire.",
                   "Choisissez 3 personnes dans votre liste, en commençant par celles avec qui vous avez un point commun (laboratoire, école, ville)."
                 ]
               },
@@ -771,7 +771,7 @@
               "Listez une quinzaine de personnes à contacter dans les prochains mois : {alumni}, contacts industriels du laboratoire, intervenants de séminaires.",
               {
                 "any": [
-                  "**Qui recrute :** {employer1a} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1a} Trouvez-y deux personnes à qui écrire.",
                   "Notez pour chacune ce qui vous relie à elle."
                 ]
               }
@@ -845,7 +845,7 @@
               "Relancez avec le modèle 2 les personnes sans réponse depuis une semaine.",
               {
                 "any": [
-                  "**Qui recrute :** {employer1b} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1b} Trouvez-y deux personnes à qui écrire.",
                   "Envoyez 2 ou 3 nouveaux messages."
                 ]
               }
@@ -903,7 +903,7 @@
               "Renseignez-vous sur la manière de recruter dans vos métiers cibles : étapes, calendrier, épreuves (étude de cas, test technique, mise en situation).",
               {
                 "any": [
-                  "**Qui recrute :** {employer2a} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer2a} Trouvez-y deux personnes à qui écrire.",
                   "Envoyez 2 nouveaux messages."
                 ]
               }
@@ -984,7 +984,7 @@
             [
               {
                 "any": [
-                  "**Qui recrute :** {employer1c} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1c} Trouvez-y deux personnes à qui écrire.",
                   "Repérez 5 organisations qui pourraient vous recruter sans offre publiée, par exemple {company_sources}."
                 ]
               },
@@ -1139,7 +1139,7 @@
             [
               {
                 "any": [
-                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer1a}",
+                  "Écrivez à 10 personnes, en commençant par ces employeurs : {employer1a}",
                   "Envoyez 10 messages, chacun avec un détail propre à la personne : un projet, un article, un changement de poste."
                 ]
               },
@@ -1184,7 +1184,7 @@
             [
               {
                 "any": [
-                  "**Qui recrute :** {employer1b} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1b} Trouvez-y deux personnes à qui écrire.",
                   "Listez une dizaine d'organisations qui recrutent pour vos métiers cibles. Commencez par {company_sources}."
                 ]
               },
@@ -1325,7 +1325,7 @@
             [
               {
                 "any": [
-                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer2a}",
+                  "Écrivez à 10 personnes, en commençant par ces employeurs : {employer2a}",
                   "Écrivez à 10 personnes dans des organisations proches de votre domaine ({fieldName}). Citez un projet ou un article précis dans la moitié des messages."
                 ]
               },
@@ -1370,7 +1370,7 @@
               "Identifiez 5 personnes de votre réseau qui peuvent vous présenter à une organisation cible et écrivez-leur (modèle 3).",
               {
                 "any": [
-                  "**Qui recrute :** {employer1c} Trouvez-y deux personnes à qui écrire.",
+                  "**Exemples d'employeurs :** {employer1c} Trouvez-y deux personnes à qui écrire.",
                   "Contactez les personnes qu'on vous a recommandées pendant vos cafés réseau, en citant qui vous envoie."
                 ]
               }
@@ -1406,7 +1406,7 @@
             [
               {
                 "any": [
-                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer2b}",
+                  "Écrivez à 10 personnes, en commençant par ces employeurs : {employer2b}",
                   "Écrivez à 10 personnes, d'abord dans les organisations où vous avez une candidature en cours."
                 ]
               },
@@ -1475,7 +1475,7 @@
             [
               {
                 "any": [
-                  "Écrivez à 10 personnes, en commençant par ces recruteurs : {employer3a}",
+                  "Écrivez à 10 personnes, en commençant par ces employeurs : {employer3a}",
                   "Écrivez à 10 personnes dans vos 3 organisations prioritaires et chez leurs concurrents."
                 ]
               }

@@ -565,7 +565,7 @@
             [
               {
                 "any": [
-                  "**Who hires:** {employer1a} Find two people there to write to.",
+                  "**Examples of employers:** {employer1a} Find two people there to write to.",
                   "Choose 3 people from your list, starting with those you share something with (lab, school, city)."
                 ]
               },
@@ -771,7 +771,7 @@
               "List about fifteen people to contact in the coming months: {alumni}, the lab's industry contacts, seminar speakers.",
               {
                 "any": [
-                  "**Who hires:** {employer1a} Find two people there to write to.",
+                  "**Examples of employers:** {employer1a} Find two people there to write to.",
                   "Note for each what connects you to them."
                 ]
               }
@@ -845,7 +845,7 @@
               "Follow up with template 2 on anyone who has not replied for a week.",
               {
                 "any": [
-                  "**Who hires:** {employer1b} Find two people there to write to.",
+                  "**Examples of employers:** {employer1b} Find two people there to write to.",
                   "Send 2 or 3 new messages."
                 ]
               }
@@ -903,7 +903,7 @@
               "Find out how your target careers hire: steps, calendar, tests (case study, technical test, role play).",
               {
                 "any": [
-                  "**Who hires:** {employer2a} Find two people there to write to.",
+                  "**Examples of employers:** {employer2a} Find two people there to write to.",
                   "Send 2 new messages."
                 ]
               }
@@ -984,7 +984,7 @@
             [
               {
                 "any": [
-                  "**Who hires:** {employer1c} Find two people there to write to.",
+                  "**Examples of employers:** {employer1c} Find two people there to write to.",
                   "Find 5 organizations that could hire you without a posted job, for example {company_sources}."
                 ]
               },
@@ -1184,7 +1184,7 @@
             [
               {
                 "any": [
-                  "**Who hires:** {employer1b} Find two people there to write to.",
+                  "**Examples of employers:** {employer1b} Find two people there to write to.",
                   "List about ten organizations that hire for your target jobs. Start with {company_sources}."
                 ]
               },
@@ -1370,7 +1370,7 @@
               "Identify 5 people in your network who can introduce you to a target organization and write to them (template 3).",
               {
                 "any": [
-                  "**Who hires:** {employer1c} Find two people there to write to.",
+                  "**Examples of employers:** {employer1c} Find two people there to write to.",
                   "Contact the people recommended to you during your coffee chats, mentioning who sent you."
                 ]
               }

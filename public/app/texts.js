@@ -2,7 +2,7 @@
 // table of index.html, which merges them: « je » for the author, « vous » for the reader, both languages key for key.
 const UI_RESULT={
 fr:{
-  resT:'Votre résultat',profIs:'Votre profil',profFrom:'Vous avez choisi',profAlso:'Autre profil proche',resSub:"D'abord ce qui vous fait envie, ensuite ce qui vous est ouvert aujourd'hui. Le classement suit cet ordre.",
+  resT:'Votre résultat',profIs:'Ce qui vous attire',profFrom:'Vous avez choisi',profAlso:'Vous êtes aussi proche de',resSub:"D'abord ce qui vous fait envie, ensuite ce qui vous est ouvert aujourd'hui. Le classement suit cet ordre.",
   tabs:{paths:'Mes pistes',plan:'Mon plan',skills:'Mes compétences',apply:'Candidater'},leadFirst:'À regarder en premier',leadOther:'Autre piste possible',seePlan:'Voir mon plan pour ce métier',look:'Regarder cette piste',altH:n=>n===1?'Une autre piste':'Deux autres pistes',allPlan:'Voir tout mon plan',
   wayHave:(h,n)=>`${h} compétence${h>1?'s':''} sur ${n}.`,wayNext:x=>`La première à acquérir : ${x}.`,actH:"Passer à l'action sur ce métier",actSkills:'Mes compétences, face à la fiche officielle',actRegions:'Les régions qui recrutent',actEmployers:'Des entreprises à contacter',actOffers:"Les offres d'emploi",actTraining:'Trouver une formation',actCv:'Traduire une ligne de CV',actTalk:"Préparer l'entretien",planAct:'Employeurs, offres et formations pour ce métier',wayAll:'Vous avez toutes les compétences demandées.',wayAsk:n=>`Ce métier demande ${n} compétence${n>1?'s':''} :`,
   applyD:{applyCmp:'Semaine type, salaire, accès et pièges, côte à côte.',applyOffer:'Collez une annonce. Vous verrez ce que vous couvrez déjà, et ce qui manque.',applyCv:'Du français de laboratoire au français de recruteur.',applyItw:"Les questions qui tombent souvent, et ce qu'elles cherchent à savoir."},
@@ -43,7 +43,7 @@ fr:{
   track:'Mon suivi',resume:'Vous avez déjà un résultat ici.',resumeBtn:'Le reprendre',
 },
 en:{
-  resT:'Your result',profIs:'Your profile',profFrom:'You chose',profAlso:'Another close profile',resSub:'What you like comes first, what\'s open to you today comes second. The ranking follows that order.',
+  resT:'Your result',profIs:'What draws you',profFrom:'You chose',profAlso:'You are also close to',resSub:'What you like comes first, what\'s open to you today comes second. The ranking follows that order.',
   tabs:{paths:'My paths',plan:'My plan',skills:'My skills',apply:'Apply'},leadFirst:'Look at this one first',leadOther:'Another possible path',seePlan:'See my plan for this career',look:'Look at this path',altH:n=>n===1?'Another path':'Two other paths',allPlan:'See my whole plan',
   wayHave:(h,n)=>`${h} skill${h===1?'':'s'} out of ${n}.`,wayNext:x=>`The first one to acquire: ${x}.`,actH:'Take action on this career',actSkills:'My skills against the official sheet',actRegions:'The regions that hire',actEmployers:'Companies to contact',actOffers:'Job ads',actTraining:'Find training',actCv:'Translate a CV line',actTalk:'Prepare the interview',planAct:'Employers, job ads and training for this career',wayAll:'You have every skill it asks for.',wayAsk:n=>`This career asks for ${n} skill${n>1?'s':''}:`,
   applyD:{applyCmp:'Typical week, salary, how to get in and pitfalls, side by side.',applyOffer:'Paste an ad. You\'ll see what you already cover, and what\'s missing.',applyCv:'From lab English to recruiter English.',applyItw:'The questions that keep coming up, and what they\'re after.'},

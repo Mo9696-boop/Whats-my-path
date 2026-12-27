@@ -67,6 +67,7 @@ const L = {
     routes: 'Comment y entrer',
     salary: "Salaire d'embauche",
     employers: 'Employeurs types en France',
+    checked: `Vérifiés en décembre 2026${NB}: ils ont ce type de poste, pas forcément une offre ouverte.`,
     edge: 'Ce qui fait la différence au recrutement',
     pitfalls: 'Les pièges',
     notForYou: "Ce n'est pas pour vous si…",
@@ -114,6 +115,7 @@ const L = {
     routes: 'How to get in',
     salary: 'Starting salary',
     employers: 'Typical employers in France',
+    checked: 'Checked in December 2026: they have this kind of post, not necessarily an open position.',
     edge: 'What makes the difference when hiring',
     pitfalls: 'Pitfalls',
     notForYou: 'Not for you if…',
@@ -214,6 +216,13 @@ ${rows.map((r) => `<li>${r}</li>`).join('\n')}
 <p class="note">${T.entryNote}</p>`;
 }
 
+const CHECKED = readJson('content/referentiels/employers.json');
+/** Employers checked one by one for this career, each with the page that shows the post. */
+function checked(id, l) {
+  const list = CHECKED[id]?.employers ?? [];
+  return list.length ? `<p>${L[l].checked}</p>\n<ul>\n${list.map((e) => `<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a> (${esc(e[l])})</li>`).join('\n')}\n</ul>\n` : '';
+}
+
 function section(p, c, l) {
   const x = p[l];
   const T = L[l];
@@ -258,7 +267,7 @@ ${salaryItems}<p class="note">${esc(x.salary.note)}</p>
 
 <h2>${T.employers}</h2>
 ${ul(x.employers)}
-
+${checked(p.id, l)}
 <h2>${T.edge}</h2>
 ${ul(x.edge)}
 

@@ -15,7 +15,7 @@ const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const REF = 'content/referentiels';
 
 export function references() {
-  return { mapping: readMapping(readFileSync(join(ROOT, REF, 'mapping.txt'), 'utf8')), naf: readJson(`${REF}/naf.json`), rome: readJson(`${REF}/rome.json`), esco: readJson(`${REF}/esco.json`), bmo: readJson(`${REF}/bmo.json`) };
+  return { mapping: readMapping(readFileSync(join(ROOT, REF, 'mapping.txt'), 'utf8')), naf: readJson(`${REF}/naf.json`), employers: readJson(`${REF}/employers.json`), rome: readJson(`${REF}/rome.json`), esco: readJson(`${REF}/esco.json`), bmo: readJson(`${REF}/bmo.json`) };
 }
 const careers = () => readJson('content/seed/careers.json').filter((c) => c.published);
 
@@ -31,6 +31,7 @@ export function careerRef(m, r, asks) {
     rome: { code: m.rome, level: m.romeLevel, title: s.title, definition: sentences(s.definition), names: s.names, core: s.core, other: s.other, know: s.know, near },
     esco: m.esco && m.escoLevel !== 'r' ? { level: m.escoLevel, ...r.esco.occupations[m.esco] } : null,
     employers: m.employers.map((g) => ({ id: g, ...r.naf[g] })),
+    checked: (r.employers[m.id]?.employers ?? []).map(({ name, fr, en, url }) => ({ name, fr, en, url })),
     links: jobLinks(p).map(({ name, url, abg }) => ({ name, url, ...(abg ? { abg } : {}) })),
   };
 }

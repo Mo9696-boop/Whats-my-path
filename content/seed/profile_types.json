@@ -2,12 +2,12 @@
   {
     "id": "deep_scientist",
     "name": {
-      "en": "The Deep Scientist",
-      "fr": "Le Scientifique en profondeur"
+      "en": "Hands-on science",
+      "fr": "La science, les mains dedans"
     },
     "tagline": {
-      "en": "You prefer doing the research yourself",
-      "fr": "Vous préférez mener la recherche vous-même"
+      "en": "You can leave the university without leaving research.",
+      "fr": "Vous pouvez quitter l'université sans quitter la recherche."
     },
     "description": {
       "en": "Experimenting and understanding appeal to you more than managing or selling.",
@@ -18,12 +18,12 @@
   {
     "id": "data_thinker",
     "name": {
-      "en": "The Data Thinker",
-      "fr": "Le Penseur des données"
+      "en": "Making data speak",
+      "fr": "Faire parler les données"
     },
     "tagline": {
-      "en": "You prefer working with data",
-      "fr": "Vous préférez travailler sur les données"
+      "en": "Your method matters as much as your topic, and it travels with you.",
+      "fr": "Votre méthode compte autant que votre sujet, et elle s'emporte ailleurs."
     },
     "description": {
       "en": "Data analysis is the activity that stands out most in your answers.",
@@ -34,12 +34,12 @@
   {
     "id": "storyteller",
     "name": {
-      "en": "The Science Storyteller",
-      "fr": "Le Conteur de science"
+      "en": "Making science clear",
+      "fr": "Rendre la science claire"
     },
     "tagline": {
-      "en": "You prefer explaining science",
-      "fr": "Vous préférez expliquer la science"
+      "en": "Explaining a difficult subject is a job, not a side activity.",
+      "fr": "Expliquer un sujet difficile est un métier, pas un à-côté."
     },
     "description": {
       "en": "Writing and presenting stand out more than bench work in your answers.",
@@ -50,12 +50,12 @@
   {
     "id": "strategic_mind",
     "name": {
-      "en": "The Strategic Mind",
-      "fr": "L'Esprit stratégique"
+      "en": "Informing decisions",
+      "fr": "Éclairer les décisions"
     },
     "tagline": {
-      "en": "You prefer advising and deciding",
-      "fr": "Vous préférez conseiller et décider"
+      "en": "You know how to judge a piece of science. That is also what people expect from an adviser.",
+      "fr": "Vous savez juger une science. C'est aussi ce qu'on attend d'un conseil."
     },
     "description": {
       "en": "Market and strategy questions stand out in your answers.",
@@ -66,12 +66,12 @@
   {
     "id": "bridge_builder",
     "name": {
-      "en": "The Bridge Builder",
-      "fr": "Le Bâtisseur de ponts"
+      "en": "Linking the lab and the company",
+      "fr": "Relier le labo et l'entreprise"
     },
     "tagline": {
-      "en": "You prefer connecting people",
-      "fr": "Vous préférez mettre des gens en relation"
+      "en": "Between the two, someone has to speak both languages.",
+      "fr": "Entre les deux, il faut quelqu'un qui parle les deux langues."
     },
     "description": {
       "en": "Partnerships and relationships stand out in your answers.",
@@ -82,12 +82,12 @@
   {
     "id": "knowledge_architect",
     "name": {
-      "en": "The Knowledge Architect",
-      "fr": "L'Architecte du savoir"
+      "en": "Getting to what matters",
+      "fr": "Aller à l'essentiel"
     },
     "tagline": {
-      "en": "You prefer reading, linking and synthesizing",
-      "fr": "Vous préférez lire, relier et synthétiser"
+      "en": "Reading a hundred papers and turning them into one useful page: that is real work.",
+      "fr": "Lire cent articles et en tirer une page utile : c'est un vrai travail."
     },
     "description": {
       "en": "Synthesis and writing stand out in your answers.",
@@ -98,12 +98,12 @@
   {
     "id": "entrepreneur",
     "name": {
-      "en": "The Science Entrepreneur",
-      "fr": "L'Entrepreneur scientifique"
+      "en": "Building something new",
+      "fr": "Construire du neuf"
     },
     "tagline": {
-      "en": "You prefer building, and risk does not stop you",
-      "fr": "Vous préférez créer, et le risque ne vous arrête pas"
+      "en": "Your place is also something you can create.",
+      "fr": "Votre place, vous pouvez aussi la créer."
     },
     "description": {
       "en": "Building and accepting risk stand out in your answers.",
@@ -114,12 +114,12 @@
   {
     "id": "research_orchestrator",
     "name": {
-      "en": "The Research Orchestrator",
-      "fr": "Le Chef d'orchestre de la recherche"
+      "en": "Moving a team forward",
+      "fr": "Faire avancer une équipe"
     },
     "tagline": {
-      "en": "You prefer organizing and leading",
-      "fr": "Vous préférez organiser et encadrer"
+      "en": "Seeing a PhD through is already running a project.",
+      "fr": "Mener une thèse au bout, c'est déjà conduire un projet."
     },
     "description": {
       "en": "Coordinating people and projects stands out in your answers.",

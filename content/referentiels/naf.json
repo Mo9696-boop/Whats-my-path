@@ -34,7 +34,7 @@
  "energy": {"fr":"Production d'électricité","en":"Electricity generation","codes":["35.11Z"]},
  "grid": {"fr":"Transport et distribution d'électricité","en":"Electricity transmission and distribution","codes":["35.12Z","35.13Z"]},
  "gas": {"fr":"Gaz industriels","en":"Industrial gases","codes":["20.11Z"]},
- "nuc": {"fr":"Filière nucléaire","en":"Nuclear industry","codes":["20.13A","24.46Z","35.11Z"]},
+ "nuc": {"fr":"Filière nucléaire","en":"Nuclear industry","codes":["20.13A","24.46Z"]},
  "envir": {"fr":"Dépollution et gestion des déchets","en":"Remediation and waste management","codes":["39.00Z","38.22Z"]},
  "water": {"fr":"Eau et assainissement","en":"Water supply and sanitation","codes":["36.00Z","37.00Z"]},
  "quarry": {"fr":"Carrières et minéraux","en":"Quarrying and minerals","codes":["08.11Z","08.12Z","08.99Z"]},

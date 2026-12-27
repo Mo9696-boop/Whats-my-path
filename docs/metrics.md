@@ -27,5 +27,8 @@ the optional questions are not representative, there is no comparison group, and
 **Published.** `/api/measure` feeds « Est-ce que ça aide ? » on `/methode`: only the number of answers under 30, then every total,
 good or bad. `useful_yes` and `useful_no` were asked until 26 December 2026 and are no longer counted.
 
+**Responses.** `docs/analysis/totals.sql` gives the totals of the finished assessments, `docs/analysis/responses.sql` one row per
+assessment without link, free text or exact date. Publish totals only, never a group under 10 people (promised on `/privacy`).
+
 **Testing a change.** Write the expected effect and the counter first. Compare four full weeks before and after, one change at a
 time. A difference can come from the audience: treat it as a clue, not a proof.
