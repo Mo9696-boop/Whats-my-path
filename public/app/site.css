@@ -5,6 +5,9 @@ body{background:var(--paper);min-height:100vh;display:flex;flex-direction:column
 .hd-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);display:flex;align-items:center;gap:32px;min-height:68px}
 .brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:600 21px/1 'Fraunces',Georgia,serif;letter-spacing:-.2px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand img{height:25px;width:auto;display:block}
+/* the end of the address, in the colours leaving the logo, deepened so small text stays readable on white */
+.tld{margin-left:1px;font:600 14px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.2px;color:#2F62D9}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.tld{background:linear-gradient(90deg,#7C4FE0,#2F62D9 40%,#0A7A86 70%,#087A4D);-webkit-background-clip:text;background-clip:text;color:transparent}}
 .nav{display:flex;gap:28px;margin-left:auto}
 .nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:500;color:var(--ink2);text-decoration:none;border-bottom:3px solid transparent;border-top:3px solid transparent}
 .nav a:hover{color:var(--ink)}
@@ -34,4 +37,6 @@ body{background:var(--paper);min-height:100vh;display:flex;flex-direction:column
   .ft-in{grid-template-columns:1fr 1fr}.ft-in>div:first-child{grid-column:1/-1}
   .ft a{min-height:44px}
 }
+/* very small phones: name and language switch stay on one line */
+@media (max-width:359px){.hd-in{column-gap:8px}.brand{font-size:18px;gap:8px}.brand img{height:21px}.tld{font-size:12px}}
 @media print{.hd,.ft{display:none}}

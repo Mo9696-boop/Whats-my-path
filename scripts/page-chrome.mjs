@@ -94,7 +94,7 @@ const link = ([href, fr, en], attrs = '') => `<a href="${href}" data-fr="${esc(f
 
 /** Header of every page. `current` is the menu entry the page belongs to. */
 export const header = (current) => `<header class="hd"><div class="hd-in">
-  <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="40" height="25">L'Après-Thèse</a>
+  <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="40" height="25"><span>L'Après-Thèse<span class="tld">.fr</span></span></a>
   <nav class="nav" aria-label="Menu">${MENU.map((m) => link(m, m[0] === current ? ' aria-current="true"' : '')).join('')}</nav>
   <div class="lang" id="lang-group" role="group" aria-label="Langue / Language">
     <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
