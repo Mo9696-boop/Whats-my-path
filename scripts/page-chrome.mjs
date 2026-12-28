@@ -109,12 +109,13 @@ const FOOT = [
 ];
 const outside = (href) => (href.startsWith('https:') ? ' target="_blank" rel="noopener"' : '');
 
-/** Footer of every page. */
+/** Footer of every page, with the visit counter. */
 export const footer = `<footer class="ft"><div class="ft-in">
   <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
     <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question${NB}? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question${NB}? Écrivez-moi sur LinkedIn</a></div>
 ${FOOT.map(([fr, en, links]) => `  <div><h2 data-fr="${fr}" data-en="${en}">${fr}</h2><ul>${links.map((l) => `<li>${link(l, outside(l[0]))}</li>`).join('')}</ul></div>`).join('\n')}
-</div></footer>`;
+</div></footer>
+<script src="/app/visits.js" defer></script>`;
 
 /**
  * French by default; the choice is shared with the app and methode.html (localStorage key 'lang').

@@ -27,6 +27,10 @@ the optional questions are not representative, there is no comparison group, and
 **Published.** `/api/measure` feeds « Est-ce que ça aide ? » on `/methode`: only the number of answers under 30, then every total,
 good or bad. `useful_yes` and `useful_no` were asked until 26 December 2026 and are no longer counted.
 
+**Visits.** `public/app/visits.js` sends one page view per page to GoatCounter (dashboard: https://apres-these.goatcounter.com):
+public path, referring site, screen width. Never the address bar, which can hold a private link. To tell posts apart, share
+`/?utm_campaign=linkedin-january` (lower case letters, digits, dashes).
+
 **Responses.** `docs/analysis/totals.sql` gives the totals of the finished assessments, `docs/analysis/responses.sql` one row per
 assessment without link, free text or exact date. Publish totals only, never a group under 10 people (promised on `/privacy`).
 
