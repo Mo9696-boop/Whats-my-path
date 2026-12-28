@@ -36,12 +36,15 @@ body{background-color:#F6F8F3;background-image:linear-gradient(#E2EADF 1px,trans
 .logo{width:400px;height:auto;flex:none}
 .txt{flex:1;min-width:0}
 .name{font-family:'Fraunces',serif;font-variation-settings:'opsz' 144,'SOFT' 50;font-weight:600;font-size:74px;letter-spacing:-1.5px;line-height:1.02}
+.name{white-space:nowrap}
+/* same colours as .tld in public/app/site.css */
+.tld{margin-left:4px;font:700 48px/1 'DM Sans',sans-serif;letter-spacing:.5px;background:linear-gradient(90deg,#7C4FE0,#2F62D9 40%,#0A7A86 70%,#087A4D);-webkit-background-clip:text;background-clip:text;color:transparent}
 .promise{font-family:'Fraunces',serif;font-variation-settings:'opsz' 72;font-weight:500;font-size:36px;line-height:1.22;margin-top:26px;letter-spacing:-.4px}
 mark{background:linear-gradient(transparent 55%,#FFE066 55%,#FFE066 92%,transparent 92%);color:inherit;padding:0 .06em}
 .meta{font-size:24px;font-weight:500;color:#4A5B6B;margin-top:30px}
 .url{font-size:22px;font-weight:700;color:#087A4D;margin-top:10px}
 </style></head><body>${logo}<div class="txt">
-<div class="name">L'Après-Thèse</div>
+<div class="name">L'Après-Thèse<span class="tld">.fr</span></div>
 <div class="promise"><mark>199 métiers</mark> hors du monde académique. Voyez lesquels vous sont ouverts.</div>
 <div class="meta">Diagnostic de carrière gratuit, pour doctorants, docteurs et postdocs</div>
 <div class="url">www.laprès-thèse.fr</div>
