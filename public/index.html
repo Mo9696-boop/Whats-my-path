@@ -110,19 +110,19 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .counter{font-size:14px;color:var(--ink2);font-weight:600;white-space:nowrap}
 
 /* intro */
-/* Logo prism: the light (the thesis) goes in, the spectrum (the paths) comes out. Rays light up as the intro advances. */
+/* 3D logo: the light (the thesis) goes in, the spectrum (the paths) comes out. Beside the intro on wide screens, above it on small ones. */
+.logo3d{aspect-ratio:670/504;pointer-events:none}
+.logo3d canvas,.logo3d img{display:block;width:100%;height:auto}
 .prism{display:none}
 @media (min-width:1180px){
   main{position:relative}
-  .prism{display:block;position:absolute;top:50%;right:max(var(--pad),calc(50% - 532px));width:320px;transform:translateY(-55%);pointer-events:none;opacity:0;transition:opacity .5s}
-  body.in-intro .prism{opacity:1}
+  body.in-intro .prism{display:block;position:absolute;top:50%;right:max(0px,calc(50% - 600px));width:500px;transform:translateY(-55%)}
+  .intro-card,.intro-foot{max-width:560px}
 }
-.prism svg{width:100%;height:auto;display:block;overflow:visible}
-.prism .beam{transform-box:view-box;transform-origin:162px 596px;transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.prism.lit .beam{transform:scaleX(1)}
-.prism .ray{transform-box:view-box;transform-origin:806px 592px;transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1) .35s}
-.prism .ray.on{transform:scaleX(1)}
-@media (prefers-reduced-motion:reduce){.prism,.prism .beam,.prism .ray{transition:none}}
+@media (max-width:1179px){
+  body.in-intro .prism{display:block;width:min(300px,76%,34svh);margin:12px auto 0}
+  body.in-intro .intro{min-height:0;justify-content:flex-start;padding-top:12px}
+}
 .intro{min-height:max(420px,calc(100svh - 250px));display:flex;flex-direction:column;justify-content:center;padding:16px 0 8px}
 .intro-card{transition:opacity .3s,transform .3s}
 .intro-card.out{opacity:0;transform:translateY(-10px)}
@@ -157,26 +157,31 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 
 /* loading */
 .loading{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 0 40px}
-.pl{display:block;width:min(320px,70vw);height:auto;overflow:visible;margin:0 auto 14px}
-.pl .pl-beam{transform-box:view-box;transform-origin:162px 596px;animation:plBeam 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-spark{transform-box:view-box;transform-origin:162px 596px;animation:plSpark 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-flash{transform-box:fill-box;transform-origin:center;animation:plFlash 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(1){transform-box:view-box;transform-origin:806px 592px;animation:plRay0 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(2){transform-box:view-box;transform-origin:806px 592px;animation:plRay1 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(3){transform-box:view-box;transform-origin:806px 592px;animation:plRay2 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(4){transform-box:view-box;transform-origin:806px 592px;animation:plRay3 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(5){transform-box:view-box;transform-origin:806px 592px;animation:plRay4 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-.pl .pl-ray:nth-child(6){transform-box:view-box;transform-origin:806px 592px;animation:plRay5 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
-@keyframes plBeam{0%,6%{transform:scaleX(0)}40%,100%{transform:scaleX(1)}}
-@keyframes plSpark{0%,6%{transform:translateX(0);opacity:0}11%{opacity:1}40%{transform:translateX(644px);opacity:1}50%,100%{transform:translateX(644px);opacity:0}}
+#app>.loading{margin:0 auto}
+/* The 3D letter stays still; only the light moves: in, open, then back. */
+.pl{position:relative;overflow:hidden;width:min(380px,80vw);aspect-ratio:1005/756;margin:0 auto 10px}
+.pl>*{position:absolute;inset:0;width:100%;height:100%}
+.pl-beam,.pl-ray{background:url(/img/logo-3d-light.webp) 0 0/100% 100% no-repeat}
+.pl-beam{clip-path:inset(0 49.15% 0 0);animation:plBeam 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray{transform-origin:50.85% 54%}
+.pl-ray:nth-of-type(1){clip-path:polygon(50.8% 54%,155.8% -23.4%,165.6% 7.3%);animation:plRay0 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray:nth-of-type(2){clip-path:polygon(50.8% 54%,165.6% 7.3%,169.4% 29%);animation:plRay1 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray:nth-of-type(3){clip-path:polygon(50.8% 54%,169.4% 29%,170.8% 52.6%);animation:plRay2 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray:nth-of-type(4){clip-path:polygon(50.8% 54%,170.8% 52.6%,169.8% 74.8%);animation:plRay3 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray:nth-of-type(5){clip-path:polygon(50.8% 54%,169.8% 74.8%,166.3% 97.3%);animation:plRay4 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-ray:nth-of-type(6){clip-path:polygon(50.8% 54%,166.3% 97.3%,157.3% 127.6%);animation:plRay5 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-spark{background:radial-gradient(circle at 2.3% 55.7%,#fff 0,rgba(255,243,196,.8) 1%,rgba(255,243,196,0) 3%);animation:plSpark 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+.pl-flash{background:radial-gradient(circle at 50.85% 54%,#fff 0,rgba(255,243,196,.8) 3%,rgba(255,243,196,0) 8%);transform-origin:50.85% 54%;animation:plFlash 2.8s cubic-bezier(.45,0,.25,1) infinite alternate both}
+@keyframes plBeam{0%,6%{clip-path:inset(0 97.7% 0 0)}40%,100%{clip-path:inset(0 49.15% 0 0)}}
+@keyframes plSpark{0%,6%{transform:none;opacity:0}11%{opacity:1}40%{transform:translate(48.5%,-1.7%);opacity:1}50%,100%{transform:translate(48.5%,-1.7%);opacity:0}}
 @keyframes plFlash{0%,36%{transform:scale(0);opacity:0}50%{transform:scale(1.25);opacity:.85}62%,100%{transform:scale(1);opacity:.55}}
-@keyframes plRay0{0%,40%{transform:scaleX(0)}76%,100%{transform:scaleX(1)}}
-@keyframes plRay1{0%,44%{transform:scaleX(0)}80%,100%{transform:scaleX(1)}}
-@keyframes plRay2{0%,48%{transform:scaleX(0)}84%,100%{transform:scaleX(1)}}
-@keyframes plRay3{0%,52%{transform:scaleX(0)}88%,100%{transform:scaleX(1)}}
-@keyframes plRay4{0%,56%{transform:scaleX(0)}92%,100%{transform:scaleX(1)}}
-@keyframes plRay5{0%,60%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.pl *{animation:none!important}.pl .pl-spark{display:none}}
+@keyframes plRay0{0%,40%{transform:scale(0)}76%,100%{transform:scale(1)}}
+@keyframes plRay1{0%,44%{transform:scale(0)}80%,100%{transform:scale(1)}}
+@keyframes plRay2{0%,48%{transform:scale(0)}84%,100%{transform:scale(1)}}
+@keyframes plRay3{0%,52%{transform:scale(0)}88%,100%{transform:scale(1)}}
+@keyframes plRay4{0%,56%{transform:scale(0)}92%,100%{transform:scale(1)}}
+@keyframes plRay5{0%,60%{transform:scale(0)}96%,100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.pl *{animation:none!important}.pl-spark,.pl-flash{display:none}}
 .spinner{width:52px;height:52px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--route);animation:spin .9s linear infinite;margin-bottom:26px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .load-title{font-family:var(--serif);font-size:26px;font-weight:560;letter-spacing:-.4px}
@@ -431,7 +436,7 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
     <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
   </div>
 </div></header><!--/header-->
-<main id="main" tabindex="-1"><div class="prism" id="prism" aria-hidden="true"><svg viewBox="150 120 1240 760"><path class="beam" fill="#12263A" d="M162 587H757V605H162Z"/><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><path class="ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></svg></div><div id="progbar"></div><div id="app"></div><noscript><p>Le diagnostic a besoin de JavaScript, désactivé dans votre navigateur. Les <a href="/metiers/">199 fiches métiers</a> se lisent sans.</p><p lang="en">The assessment needs JavaScript, which is off in your browser. The <a href="/metiers/">199 career pages</a> can be read without it.</p></noscript></main>
+<main id="main" tabindex="-1"><div class="prism logo3d" id="prism" aria-hidden="true"></div><div id="progbar"></div><div id="app"></div><noscript><p>Le diagnostic a besoin de JavaScript, désactivé dans votre navigateur. Les <a href="/metiers/">199 fiches métiers</a> se lisent sans.</p><p lang="en">The assessment needs JavaScript, which is off in your browser. The <a href="/metiers/">199 career pages</a> can be read without it.</p></noscript></main>
 <!--footer--><footer class="ft"><div class="ft-in">
   <div><p><span data-fr="Un outil gratuit conçu par" data-en="A free tool by">Un outil gratuit conçu par</span> <a href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener">Mohamad AL HAJJ</a>, <span data-fr="docteur en oncologie" data-en="PhD in oncology">docteur en oncologie</span></p>
     <a class="li-btn" href="https://www.linkedin.com/in/mohamad-alhajj/" target="_blank" rel="noopener" data-fr="Une question ? Écrivez-moi sur LinkedIn" data-en="A question? Message me on LinkedIn">Une question ? Écrivez-moi sur LinkedIn</a></div>
@@ -442,7 +447,7 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
 <script src="/app/visits.js" defer></script><!--/footer-->
 <script src="/app/texts.js"></script>
 <script src="/app/store.js"></script>
-<script src="/app/fit.js"></script>
+<script src="/app/fit.js"></script><script src="/app/logo3d.js"></script>
 <script>
 const CPAL={bench:{bg:'#1D9E75',light:'#E1F5EE',text:'#085041',mid:'#9FE1CB'},design:{bg:'#378ADD',light:'#E6F1FB',text:'#0C447C',mid:'#B5D4F4'},data:{bg:'#7F77DD',light:'#EEEDFE',text:'#3C3489',mid:'#CECBF6'},synthesis:{bg:'#BA7517',light:'#FAEEDA',text:'#633806',mid:'#FAC775'},writing:{bg:'#D85A30',light:'#FAECE7',text:'#4A1B0C',mid:'#F5C4B3'},ops:{bg:'#639922',light:'#EAF3DE',text:'#173404',mid:'#C0DD97'},communication:{bg:'#D4537E',light:'#FBEAF0',text:'#4B1528',mid:'#F4C0D1'},partnerships:{bg:'#534AB7',light:'#EEEDFE',text:'#26215C',mid:'#AFA9EC'},strategy:{bg:'#888780',light:'#F1EFE8',text:'#2C2C2A',mid:'#D3D1C7'}};
 const CATS=[
@@ -894,10 +899,9 @@ function introActHTML(st){
     <p class="intro-by">${tt('introBy')} <strong>Mohamad AL HAJJ</strong>, ${tt('title')}</p>`;
 }
 function setPrism(){
-  const p=document.getElementById('prism');if(!p)return;
+  const first=!document.body.classList.contains('in-intro');
   document.body.classList.add('in-intro');
-  const n=intro.path.length,k=intro.path[intro.i].type==='end'?6:Math.max(1,Math.round(6*(intro.i+1)/n));
-  requestAnimationFrame(()=>{p.classList.add('lit');p.querySelectorAll('.ray').forEach((r,j)=>r.classList.toggle('on',j<k));});
+  if(first)Logo3D.play(document.getElementById('prism')); // once per visit to the intro, not at each sentence
 }
 function introShow(){
   introStop();setPrism();
@@ -993,11 +997,13 @@ addEventListener('popstate',e=>{
 function refreshLabels(){const had=content;loadContent().then(c=>{if(c&&c!==had&&!state.view&&!state.loading&&state.step>=0&&state.step<FREE_STEP)render();});}
 
 // ── LOADING ──────────────────────────────────────────────
-// Logo prism, animated in place (transparent; plays forward then smoothly back; static under reduced motion).
-const LOAD_PRISM='<svg class="pl" viewBox="150 120 1240 760" aria-hidden="true" focusable="false"><defs><radialGradient id="plGlow"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".35" stop-color="#FFF3C4" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient></defs><path class="pl-beam" fill="#12263A" d="M162 587H757V605H162Z"/><g><path class="pl-ray" fill="#A98BEE" d="M806 592L1342 401L1352 430Z"/><path class="pl-ray" fill="#6F97F0" d="M806 592L1362 470L1368 500Z"/><path class="pl-ray" fill="#4CC5D9" d="M806 592L1373 541L1375 572Z"/><path class="pl-ray" fill="#72C98C" d="M806 592L1375 613L1373 643Z"/><path class="pl-ray" fill="#E7C962" d="M806 592L1367 684L1362 714Z"/><path class="pl-ray" fill="#EF7E6C" d="M806 592L1352 754L1342 783Z"/></g><path fill="#12263A" d="M617 137H632L912 862H850L624 240L400 862H338Z"/><circle class="pl-flash" cx="806" cy="592" r="70" fill="url(#plGlow)"/><circle class="pl-spark" cx="162" cy="596" r="16" fill="url(#plGlow)"/></svg>';
-function loadVisual(){return LOAD_PRISM;}
+// The ray layers come first in the markup: nth-of-type counts them.
+const LOAD_LOGO=`<div class="pl" aria-hidden="true"><img src="/img/logo-3d-letter.webp" width="1005" height="756" alt="">${'<div class="pl-ray"></div>'.repeat(6)}<div class="pl-beam"></div><div class="pl-flash"></div><div class="pl-spark"></div></div>`;
+// Fetched during the questions, so the loading screen never starts empty.
+let loadLogoReady=false;
+function warmLoadLogo(){if(loadLogoReady)return;loadLogoReady=true;for(const n of['letter','light'])new Image().src=`/img/logo-3d-${n}.webp`;}
 function loadingHTML(){return`<div class="loading" role="status">
-  ${loadVisual()}
+  ${LOAD_LOGO}
   <h1 class="load-title" id="qh" tabindex="-1">${tt('loadTitle')}</h1>
   <ul class="ld">${loadFacts().map(([k,v],i)=>`<li style="--i:${i}"><span>${k}</span> ${esc(v)}</li>`).join('')}</ul>
 </div>`;}
@@ -1596,7 +1602,7 @@ function render(){
   const key=state.view?'v:'+state.view:state.loading?'loading':String(state.step);
   const changed=key!==lastKey;lastKey=key;
   if(!state.view&&state.step<0){document.body.classList.remove('in-quiz');if(changed)introStart();return;}
-  introStop();document.body.classList.remove('in-intro');
+  introStop();Logo3D.stop();warmLoadLogo();document.body.classList.remove('in-intro');
   document.body.classList.toggle('in-quiz',!state.view&&(state.loading||state.step<=FREE_STEP));
   renderProg();
   const a=document.getElementById('app');
