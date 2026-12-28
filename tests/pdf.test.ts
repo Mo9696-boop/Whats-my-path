@@ -43,6 +43,13 @@ describe('PDF export', () => {
     expect(resultPdf({ ...data, lead: undefined, alts: [], careers: [], weeks: [], templates: [] }).length).toBeGreaterThan(500);
   });
 
+  it('ends the site name with a small .fr, right after it and only once', () => {
+    const m = /BT \/B 15 Tf [^\n]*?\(L'Apr\xe8s-Th\xe8se\) Tj \/B ([\d.]+) Tf [\d. ]+rg \(\.\) Tj [\d. ]+rg \(f\) Tj [\d. ]+rg \(r\) Tj ET/g;
+    const found = [...text.matchAll(m)];
+    expect(found).toHaveLength(1);
+    expect(Number(found[0]![1])).toBeLessThan(15);
+  });
+
   it('opens with the logo of the site, in its colours', () => {
     const svg = readFileSync('public/img/logo.svg', 'utf8');
     expect(LOGO).toEqual([...svg.matchAll(/fill="(#\w+)" d="([^"]+)"/g)].map((m) => [m[1], m[2]]));

@@ -84,6 +84,11 @@ function writer() {
     mark: () => ops.length,
     under(at, op) { ops.splice(at, 0, op); },
     /** One line of text; y is the baseline. */
+    /** Site name, then a small « .fr » in the colours of the header; one text object, so the end follows the name exactly. */
+    name(s, x, y, size) {
+      const end = [['.', '#7C4FE0'], ['f', '#2F62D9'], ['r', '#0A7A86']].map(([c, color]) => `${rgb(color)} rg (${c}) Tj`).join(' ');
+      ops.push(`BT /B ${size} Tf ${rgb(INK)} rg ${n2(x)} ${n2(H - y)} Td (${literal(clean(s))}) Tj /B ${n2(size * 0.66)} Tf ${end} ET`);
+    },
     put(s, x, y, size, color = INK, bold = false) { ops.push(`BT /${bold ? 'B' : 'R'} ${size} Tf ${rgb(color)} rg ${n2(x)} ${n2(H - y)} Td (${literal(clean(s))}) Tj ET`); },
     /** A wrapped paragraph at the current height. */
     text(s, { x = M, size = 10.5, color = INK2, bold = false, width = W - M - x, lead = 1.42, after = 0 } = {}) {
@@ -127,7 +132,7 @@ export function resultPdf(d) {
   /** Small discs: filled for the skills held, then empty. */
   const discs = (c, x, y, on, off) => { for (let i = 0; i < c.total; i++) w.circle(x + 5 + i * 15, y, 4.2, i < c.have ? on : off, on); };
   w.logo(M, w.y - 8, 46);
-  w.put(d.brand, M + 55, w.y + 13, 15, INK, true);
+  w.name(d.brand, M + 55, w.y + 13, 15);
   w.y += 34;
   w.line(M, w.y, W - M, w.y, LINE);
   w.y += 12;
