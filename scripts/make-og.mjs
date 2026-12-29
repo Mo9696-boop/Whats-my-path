@@ -45,7 +45,7 @@ mark{background:linear-gradient(transparent 55%,#FFE066 55%,#FFE066 92%,transpar
 .url{font-size:22px;font-weight:700;color:#087A4D;margin-top:10px}
 </style></head><body>${logo}<div class="txt">
 <div class="name">L'Après-Thèse<span class="tld">.fr</span></div>
-<div class="promise"><mark>199 métiers</mark> hors du monde académique. Voyez lesquels vous sont ouverts.</div>
+<div class="promise"><mark>204 métiers</mark> hors du monde académique. Voyez lesquels vous sont ouverts.</div>
 <div class="meta">Diagnostic de carrière gratuit, pour doctorants, docteurs et postdocs</div>
 <div class="url">www.laprès-thèse.fr</div>
 </div></body></html>`;

@@ -24,6 +24,15 @@ Regression floors: `tests/eval/evaluate.test.ts`.
 | Longer-term career shown as ready | 1 | 0 | 2 | 0 |
 | Confirmed post in the first 3, under 2 years' experience | 4 | 0 | 2 | 0 |
 
+### 29 December 2026: five careers added (199 to 204)
+
+Research-based founder, start-up support, maturation, research partnerships and venture capital analyst. The adviser's lists
+were written before these careers existed. One rule was applied to every case, not only to the failing ones: where a list
+already accepted `technology-transfer-officer`, `research-partnerships-licensing-lead` was added for scientific and law
+profiles, and `maturation-project-manager` for scientific profiles (what their ads accept). The rule was written after seeing
+the ranking, so it is not blind. Without it, the held-out set has 9 first careers suitable out of 11 instead of 10 (case H12,
+a doctor of law shown research partnerships first); the working set has 13 out of 14 either way.
+
 ### Known limits
 
 - The held-out totals were looked at several times during tuning (not their details, until the end). They are no longer blind:

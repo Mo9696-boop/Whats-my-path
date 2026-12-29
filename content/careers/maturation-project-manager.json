@@ -1,0 +1,248 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "maturation-project-manager",
+  "slug": "charge-maturation-detection-innovation",
+  "updated": "2026-12-29",
+  "titles": [
+    "Chargé de maturation",
+    "Ingénieur maturation",
+    "Chef de projet maturation",
+    "Chargé de détection de l'innovation",
+    "Chargé de valorisation de la recherche",
+    "Technology maturation officer"
+  ],
+  "search": "maturation valorisation recherche",
+  "research": false,
+  "related": [
+    "technology-transfer-officer",
+    "startup-support-officer-incubator",
+    "research-partnerships-licensing-lead"
+  ],
+  "sources": [
+    {
+      "name": "Université Paris-Est Créteil (UPEC), offre Chargé de partenariats et valorisation de la recherche, novembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/charge-e-de-partenariats-et-valorisation-de-la-recherche-drv-universite-paris-est-creteil-upec-z7ncdgg4"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé(e) de détection et accélération de la valorisation de la recherche, CEA (institut IRIG), Freehire (offre ouverte, publiée le 9 décembre 2026)",
+      "url": "https://freehire.me/jobs/charge-e-de-detection-et-acceleration-de-la-valorisation-de-la-recherche-h-f-cea-oqq53oy4",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Ingénieur maturation, spécialisation intelligence artificielle, SATT Sayens, Freehire (offre ouverte, publiée le 17 novembre 2026)",
+      "url": "https://freehire.me/jobs/ingenieur-maturation-h-f-specialisation-intelligence-artificielle-f-h-satt-sayens-so4mg6jr",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Ingénieur, projet scientifique et valorisation deeptech, CNRS (ISMO), Freehire (offre ouverte, publiée le 9 novembre 2026)",
+      "url": "https://freehire.me/jobs/ingenieur-de-recherche-h-f-projet-scientifique-et-valorisation-deeptech-cnrs-wkvkzbbg",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Chargé(e) de partenariats et valorisation de la recherche, UPEC, Freehire (offre ouverte, publiée fin novembre 2026)",
+      "url": "https://freehire.me/jobs/charge-e-de-partenariats-et-valorisation-de-la-recherche-drv-universite-paris-est-creteil-upec-z7ncdgg4",
+      "consulted": "2026-12-29"
+    }
+  ],
+  "fr": {
+    "summary": "La maturation, c'est l'étape entre un résultat de laboratoire et une technologie qu'une entreprise peut reprendre. Selon le poste, vous repérez les résultats prometteurs dans les laboratoires, vous construisez leur plan de développement, ou vous réalisez vous-même les essais qui manquent. Les employeurs sont surtout les SATT, les organismes de recherche et les universités.",
+    "week": [
+      "Rencontrer des équipes de recherche pour repérer un résultat utile à une entreprise.",
+      "Évaluer la maturité d'une technologie et lister les preuves qui manquent.",
+      "Suivre les étapes, le budget et les livrables d'un projet de maturation.",
+      "Mener ou coordonner des essais et tenir un cahier de laboratoire.",
+      "Présenter un projet à un comité qui décide de le financer.",
+      "Sensibiliser des chercheurs à la protection et à la création d'entreprise."
+    ],
+    "skills": [
+      {
+        "text": "Compréhension rapide d'une technologie, de ses preuves et de ses limites",
+        "phd": true
+      },
+      {
+        "text": "Conduite d'essais et analyse de données",
+        "phd": true
+      },
+      {
+        "text": "Recherche dans les publications et les brevets",
+        "phd": true
+      },
+      {
+        "text": "Rédaction de rapports en français et en anglais",
+        "phd": true
+      },
+      {
+        "text": "Pilotage d'un budget, de jalons et de livrables",
+        "phd": false
+      },
+      {
+        "text": "Analyse d'un marché et de la valeur d'une technologie",
+        "phd": false
+      },
+      {
+        "text": "Notions de propriété intellectuelle",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Côté détection : le CEA, à Grenoble, dit pouvoir prendre de jeunes diplômés très motivés, avec un bac plus cinq en sciences ou en management de l'innovation. Un double cursus est idéal.",
+      "Côté technique : la SATT Sayens recrute un ingénieur en intelligence artificielle avec au moins un an d'expérience pour mener un projet jusqu'au démonstrateur.",
+      "À l'université : l'UPEC cite le doctorat parmi les niveaux acceptés, en ingénierie ou en valorisation de la recherche. L'annonce ne chiffre pas l'expérience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Offre UPEC, à Créteil : 1 900 à 2 800 € net par mois, le haut étant réservé aux agents expérimentés en fin de carrière.",
+          "source": 0
+        }
+      ],
+      "note": "Une seule offre publique affiche un salaire. Les SATT sont des sociétés privées et ne suivent pas ces grilles : posez la question dès le premier échange."
+    },
+    "employers": [
+      "SATT, les sociétés qui financent la maturation des résultats de la recherche publique, comme Sayens.",
+      "Organismes de recherche, comme le CEA et le CNRS.",
+      "Universités et leurs services de valorisation, comme l'UPEC."
+    ],
+    "edge": [
+      "Avoir déjà déposé une déclaration d'invention ou travaillé avec une structure de transfert.",
+      "Savoir dire clairement ce qui est prouvé et ce qui ne l'est pas encore.",
+      "Passer vite d'un sujet scientifique à un autre, qualité demandée par le CEA."
+    ],
+    "pitfalls": [
+      "Confondre maturation et recherche : ici, les essais servent à convaincre une entreprise, pas à publier.",
+      "Négliger la durée : le poste du CEA dure quatorze mois et celui de l'UPEC un an, renouvelable."
+    ],
+    "notForYou": [
+      "Vous voulez approfondir un seul sujet pendant des années.",
+      "Arrêter un projet prometteur faute de marché vous serait pénible."
+    ],
+    "thisWeek": "Prenez un résultat de votre laboratoire et écrivez une page : à qui il servirait, ce qui est prouvé, l'essai qui manque. Montrez-la à la structure de transfert de votre établissement.",
+    "jobAd": {
+      "title": "Chargé de détection et de maturation",
+      "employer": "Organisme de recherche ou société de transfert de technologies",
+      "context": "Le poste relie les laboratoires, les structures de transfert et les entreprises. Il s'agit de repérer les technologies qui peuvent sortir du laboratoire et de préparer leur développement.",
+      "missions": [
+        "Repérer les technologies valorisables, au besoin par des visites en laboratoire.",
+        "Proposer une stratégie de montée en maturité et les financements adaptés.",
+        "Suivre les jalons et les livrables des projets de maturation.",
+        "Construire la proposition de valeur et la liste des preuves à apporter.",
+        "Réaliser une veille scientifique, technologique et concurrentielle.",
+        "Présenter les projets aux comités de décision.",
+        "Tenir à jour les indicateurs et le suivi des brevets."
+      ],
+      "profile": [
+        "Bac plus cinq en sciences ou en management de l'innovation (CEA), ou doctorat cité par l'UPEC.",
+        "Capacité à comprendre vite un nouveau sujet et ses applications.",
+        "Aisance avec les bases de publications et de brevets.",
+        "Rédaction soignée et anglais courant.",
+        "Première expérience de maturation ou de transfert appréciée par le CNRS."
+      ],
+      "conditions": [
+        "CDD de quatorze mois à Grenoble, statut cadre (CEA) ; CDD de douze mois renouvelable à Créteil (UPEC).",
+        "Poste à Besançon pour la SATT Sayens."
+      ]
+    }
+  },
+  "en": {
+    "summary": "Maturation is the step between a laboratory result and a technology that a company can take over. Depending on the post, you spot promising results in laboratories, build their development plan, or run the missing tests yourself. Employers are mostly SATTs, research organisations and universities.",
+    "week": [
+      "Meet research teams to spot a result that could be useful to a company.",
+      "Assess how mature a technology is and list the proofs that are missing.",
+      "Follow the steps, budget and deliverables of a maturation project.",
+      "Run or coordinate tests and keep a laboratory notebook.",
+      "Present a project to a committee that decides on its funding.",
+      "Raise researchers' awareness of protection and company creation."
+    ],
+    "skills": [
+      {
+        "text": "Quickly understanding a technology, its evidence and its limits",
+        "phd": true
+      },
+      {
+        "text": "Running tests and analysing data",
+        "phd": true
+      },
+      {
+        "text": "Searching publications and patents",
+        "phd": true
+      },
+      {
+        "text": "Writing reports in French and in English",
+        "phd": true
+      },
+      {
+        "text": "Managing a budget, milestones and deliverables",
+        "phd": false
+      },
+      {
+        "text": "Analysing a market and the value of a technology",
+        "phd": false
+      },
+      {
+        "text": "Basics of intellectual property",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "On the detection side: CEA, in Grenoble, says it may take highly motivated recent graduates, with five years of higher education in science or innovation management. A double degree is ideal.",
+      "On the technical side: the SATT Sayens is hiring an artificial intelligence engineer with at least one year of experience to take a project to a demonstrator.",
+      "At a university: UPEC names the doctorate among the accepted levels, in engineering or research valorisation. The ad gives no number of years of experience."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "UPEC ad, in Créteil: €1,900 to €2,800 net a month, the top being for experienced staff at the end of their career.",
+          "source": 0
+        }
+      ],
+      "note": "Only one public ad shows a salary. SATTs are private companies and do not follow these scales: ask in the first conversation."
+    },
+    "employers": [
+      "SATTs, the companies that fund the maturation of public research results, such as Sayens.",
+      "Research organisations, such as CEA and CNRS.",
+      "Universities and their valorisation offices, such as UPEC."
+    ],
+    "edge": [
+      "Having already filed an invention disclosure or worked with a transfer body.",
+      "Being able to say clearly what is proven and what is not yet.",
+      "Moving quickly from one scientific subject to another, a quality CEA asks for."
+    ],
+    "pitfalls": [
+      "Confusing maturation with research: here, tests are meant to convince a company, not to be published.",
+      "Overlooking the length: the CEA post lasts fourteen months and the UPEC one a year, renewable."
+    ],
+    "notForYou": [
+      "You want to go deeper into a single subject for years.",
+      "Stopping a promising project because there is no market would be painful for you."
+    ],
+    "thisWeek": "Take a result from your laboratory and write one page: who it would serve, what is proven, which test is missing. Show it to your institution's transfer body.",
+    "jobAd": {
+      "title": "Technology detection and maturation officer",
+      "employer": "Research organisation or technology transfer company",
+      "context": "The post connects laboratories, transfer bodies and companies. The aim is to spot technologies that can leave the laboratory and prepare their development.",
+      "missions": [
+        "Spot technologies with potential, visiting laboratories when needed.",
+        "Propose a maturation strategy and suitable funding.",
+        "Follow the milestones and deliverables of maturation projects.",
+        "Build the value proposition and the list of proofs to provide.",
+        "Keep a scientific, technological and competitive watch.",
+        "Present projects to decision committees.",
+        "Keep indicators and patent follow-up up to date."
+      ],
+      "profile": [
+        "Five years of higher education in science or innovation management (CEA), or a doctorate, named by UPEC.",
+        "Ability to understand a new subject and its applications quickly.",
+        "At ease with publication and patent databases.",
+        "Careful writing and fluent English.",
+        "First experience of maturation or transfer welcomed by CNRS."
+      ],
+      "conditions": [
+        "Fourteen-month fixed-term contract in Grenoble, managerial status (CEA); twelve-month renewable fixed-term contract in Créteil (UPEC).",
+        "Post in Besançon for the SATT Sayens."
+      ]
+    }
+  }
+}

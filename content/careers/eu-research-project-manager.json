@@ -2,23 +2,42 @@
   "$schema": "./career.schema.json",
   "id": "eu-research-project-manager",
   "slug": "charge-affaires-europe-financement-innovation",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "titles": [
     "Chargé d’affaires Europe",
     "Chargé de projets européens",
     "Consultant financements européens",
-    "Ingénieur projets européens",
+    "Chargé de montage de projets ANR et Europe",
     "European funding consultant",
     "EU project manager"
   ],
   "search": "chargé de projets européens",
   "research": false,
-  "related": ["innovation-funding-consultant", "innovation-manager", "technology-transfer-officer"],
+  "related": [
+    "innovation-funding-consultant",
+    "innovation-manager",
+    "technology-transfer-officer"
+  ],
   "sources": [
     {
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
       "year": 2026,
       "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Nantes Université, offre Chargé de projets européens en santé, 27 novembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/charge-e-de-projets-europeens-en-sante-nantes-universite-hv6skpot"
+    },
+    {
+      "name": "UPEC, offre Chargé d'appui aux projets de la recherche, 30 novembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/charge-e-d-appui-aux-projets-de-la-recherche-drv-universite-paris-est-creteil-upec-dpiscjuy"
+    },
+    {
+      "name": "Grenoble INP, offre Chargé de projets, innovation et valorisation du projet Unite!, Choisir le service public",
+      "year": 2026,
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-projets---innovation-et-valorisation-du-projet-unite-hf-reference-2026-2426260/"
     }
   ],
   "jobAdSources": [
@@ -36,10 +55,15 @@
       "name": "Offre Senior Project Manager – Montage de projets européens, LGI Sustainable Innovation (cabinet de conseil), makesense jobs (offre publiée le 1er décembre 2026)",
       "url": "https://jobs.makesense.org/fr/jobs/lgi-sustainable-innovation-senior-project-manager-montage-de-projets-europeens-hf-aWOhOWItRh0a4p2RxgJj",
       "consulted": "2026-12-22"
+    },
+    {
+      "name": "Offre Chargé de montage de projets, Inserm (délégation régionale Paris), Freehire (offre ouverte, publiée le 2 novembre 2026)",
+      "url": "https://freehire.me/jobs/charge-de-montage-de-projets-h-f-inserm-delegation-regionale-paris-11-pv5msnvb",
+      "consulted": "2026-12-29"
     }
   ],
   "fr": {
-    "summary": "Le chargé d'affaires Europe repère les appels à projets européens, aide à construire le consortium et le dossier, puis suit la partie administrative et financière des projets retenus. On le trouve dans des cabinets de conseil en financement de l'innovation, où il vend aussi son offre. Un bac plus cinq ou un doctorat scientifique est demandé par deux des trois offres relevées, et toutes demandent plusieurs années d'expérience.",
+    "summary": "Le chargé de projets Europe et ANR repère les appels à projets, aide à construire le consortium, le budget et le dossier, puis suit la partie administrative et financière des projets retenus. Il travaille soit dans un cabinet de conseil, où il vend aussi son offre, soit dans une université ou un organisme de recherche, au service des laboratoires. Les cabinets demandent plusieurs années d'expérience ; le secteur public est plus ouvert.",
     "week": [
       "Analyser un projet de R&D d'un client et choisir le programme le mieux adapté : Horizon Europe, Fonds pour l'innovation, LIFE, le Mécanisme pour l'interconnexion en Europe ou dispositif national.",
       "Interviewer dirigeants, chercheurs et ingénieurs pour recueillir ce qui nourrira les parties excellence, impact et mise en œuvre d'une proposition.",
@@ -78,15 +102,26 @@
       }
     ],
     "routes": [
+      "Université ou organisme de recherche : Nantes Université accepte du bac plus cinq au doctorat, en affaires européennes, en droit ou en sciences, et précise que deux à cinq ans d'expérience sont bienvenus. L'Inserm, à Paris, et l'UPEC, à Créteil, recrutent pour accompagner les laboratoires sur les appels de l'ANR, de l'Europe et des régions.",
       "Cabinet de conseil en financement de l'innovation (offre d'un consultant sénior, Paris) : bac plus cinq ou doctorat scientifique, d'ingénierie, d'économie ou d'innovation, avec plusieurs années en financements européens, en conseil en innovation ou en montage de projets de R&D.",
       "Cabinet de conseil parisien, société à mission (offre de senior project manager en montage de projets européens) : ingénieur, bac plus cinq ou doctorat dans une discipline scientifique ou technique, cinq à dix ans d'expérience, avec Horizon Europe, le Fonds pour l'innovation, Euratom et LIFE.",
       "Création d'un pôle financements européens dans un cabinet de conseil indépendant (offre de Lille) : bac plus cinq, cinq ans d'expérience confirmée visés, pratique de Horizon Europe en plus, avec la vente comme priorité du poste."
     ],
     "salary": {
-      "items": [],
-      "note": "Je n'ai pas trouvé de source publique fiable pour ce métier. Les fourchettes affichées dans les trois offres relevées sont citées dans la fiche de poste type."
+      "items": [
+        {
+          "text": "Offre UPEC, à Créteil : 1 900 à 2 800 € net par mois, le haut étant réservé aux agents expérimentés en fin de carrière.",
+          "source": 2
+        },
+        {
+          "text": "Offre Grenoble INP, sur un projet européen : 29 550 à 36 638 € brut par an.",
+          "source": 3
+        }
+      ],
+      "note": "Ce sont deux offres publiques, pas une moyenne. Les cabinets paient plus : leurs fourchettes sont citées dans la fiche de poste type."
     },
     "employers": [
+      "Universités et organismes de recherche, dans les services d'appui aux projets : Nantes Université, Inserm, UPEC, Collège de France.",
       "Cabinets de conseil en financement de l'innovation : l'offre de Paris émane d'un cabinet se présentant comme l'un des leaders européens du secteur, celle de Lille d'un cabinet indépendant spécialisé dans le CIR, le CII, le statut de jeune entreprise innovante et l'IP Box.",
       "Cabinet de conseil en innovation durable de Paris, société à mission, qui monte des propositions Horizon Europe, Fonds pour l'innovation, Euratom et LIFE pour l'énergie, l'industrie, la mobilité et les territoires."
     ],
@@ -97,7 +132,7 @@
     ],
     "pitfalls": [
       "Postuler à un poste de cabinet sans penser vente : les offres de Lille et de Paris associent le poste au développement commercial, et c'est la priorité du poste à Lille.",
-      "Viser un premier poste dans ce métier : les trois offres demandent plusieurs années, cinq ans idéalement à Lille et cinq à dix ans pour le senior project manager."
+      "Viser un cabinet pour un premier poste : les trois offres de conseil demandent plusieurs années, cinq ans idéalement à Lille et cinq à dix ans pour le senior project manager. Commencez plutôt par une université ou un organisme."
     ],
     "notForYou": [
       "Vous voulez que votre travail ne dépende pas d'échéances de dépôt serrées.",
@@ -106,7 +141,7 @@
     "thisWeek": "Ouvrez le portail européen des financements, lisez le texte d'un appel proche de votre domaine et notez ses critères d'évaluation, puis dites en trois lignes comment votre thèse y répondrait.",
     "jobAd": {
       "title": "Chargé(e) d'affaires Europe / consultant(e) financements européens",
-      "employer": "Cabinet de conseil en financement de l'innovation ou en innovation durable",
+      "employer": "Cabinet de conseil en financement de l'innovation, ou service d'appui aux projets d'un organisme de recherche",
       "context": "Le cabinet veut accroître ses financements européens : il recherche quelqu'un qui repère les opportunités, bâtit les candidatures et les fait aboutir.",
       "missions": [
         "Piloter l'élaboration de candidatures européennes complexes : Horizon Europe (EIC Accelerator, EIC Pathfinder, appels collaboratifs), Fonds pour l'innovation, LIFE, Mécanisme pour l'interconnexion en Europe, Euratom.",
@@ -114,7 +149,8 @@
         "Coordonner les contributions des partenaires du consortium, les budgets, les échéances et les revues de qualité, jusqu'à la rédaction de la partie B.",
         "Suivre la vie des projets obtenus : reportings, justification, audits, conseil au coordinateur.",
         "Prospecter, qualifier les besoins et vendre l'offre auprès des dirigeants.",
-        "Relire et améliorer les propositions rédigées par d'autres consultants, et accompagner les consultants juniors."
+        "Relire et améliorer les propositions rédigées par d'autres consultants, et accompagner les consultants juniors.",
+        "Dans un organisme public, accompagner les laboratoires sur les appels de l'ANR et de l'ERC, du budget à la convention de financement (Inserm)."
       ],
       "profile": [
         "Bac plus cinq : diplôme universitaire ou doctorat scientifique, d'ingénierie, d'économie ou d'innovation, ou école d'ingénieurs, de commerce ou université.",
@@ -125,14 +161,14 @@
       ],
       "conditions": [
         "CDI en cabinet à Paris et à Lille ; début prévu au premier semestre pour le poste de Lille.",
-        "Fourchette annoncée de 55 à 70 k€ brut annuel pour le poste de consultant sénior à Paris (offre Consultant sénior en financements européens, Apec, consultée en décembre 2026).",
-        "Fourchette annoncée de 50 à 60 k€ brut annuel fixe, plus une part variable, pour le poste de Lille (offre Consultant financement Europe, Apec, consultée en décembre 2026).",
-        "Fourchette annoncée de 45 à 55 k€ brut annuel pour le senior project manager à Paris (offre Senior Project Manager – Montage de projets européens, makesense jobs, consultée en décembre 2026)."
+        "Fourchette annoncée de 55 à 70 k€ brut annuel pour le poste de consultant sénior à Paris (offre Consultant sénior en financements européens, Apec, consultée en décembre 2026).",
+        "Fourchette annoncée de 50 à 60 k€ brut annuel fixe, plus une part variable, pour le poste de Lille (offre Consultant financement Europe, Apec, consultée en décembre 2026).",
+        "Fourchette annoncée de 45 à 55 k€ brut annuel pour le senior project manager à Paris (offre Senior Project Manager – Montage de projets européens, makesense jobs, consultée en décembre 2026)."
       ]
     }
   },
   "en": {
-    "summary": "The EU business manager spots European calls for proposals, helps build the consortium and the application, then handles the administrative and financial side of the funded projects. They are found in innovation-funding consulting firms, where they also sell their offer. A scientific five-year degree or doctorate is asked for by two of the three ads found, and all ask for several years of experience.",
+    "summary": "The European and ANR project officer spots calls for proposals, helps build the consortium, the budget and the application, then handles the administrative and financial side of the funded projects. They work either in a consulting firm, where they also sell their offer, or in a university or research organisation, serving the laboratories. Consulting firms ask for several years of experience; the public sector is more open.",
     "week": [
       "Analyse a client's R&D project and choose the best-suited programme: Horizon Europe, the Innovation Fund, LIFE, the Connecting Europe Facility or a national scheme.",
       "Interview executives, researchers and engineers to collect what will feed the excellence, impact and implementation parts of a proposal.",
@@ -171,15 +207,26 @@
       }
     ],
     "routes": [
+      "University or research organisation: Nantes Université accepts from five years of higher education to a doctorate, in European affairs, law or science, and says that two to five years of experience are welcome. Inserm, in Paris, and UPEC, in Créteil, are hiring to support laboratories on ANR, European and regional calls.",
       "Innovation-funding consulting firm (senior consultant ad, Paris): a scientific, engineering, economics or innovation five-year degree or doctorate, with several years in European funding, innovation consulting or R&D project building.",
       "Paris consulting firm, mission-driven company (senior project manager in European project building ad): engineer, five-year degree or doctorate in a scientific or technical discipline, five to ten years of experience, with Horizon Europe, the Innovation Fund, Euratom and LIFE.",
       "Setting up a European funding unit in an independent consulting firm (Lille ad): a five-year degree, five years of proven experience targeted, Horizon Europe practice as a plus, with selling as the post's priority."
     ],
     "salary": {
-      "items": [],
-      "note": "I have not found a reliable public source for this job. The ranges shown in the three ads found are quoted in the typical job ad."
+      "items": [
+        {
+          "text": "UPEC ad, in Créteil: €1,900 to €2,800 net a month, the top being for experienced staff at the end of their career.",
+          "source": 2
+        },
+        {
+          "text": "Grenoble INP ad, on a European project: €29,550 to €36,638 gross a year.",
+          "source": 3
+        }
+      ],
+      "note": "These are two public ads, not an average. Consulting firms pay more: their ranges are quoted in the typical job ad."
     },
     "employers": [
+      "Universities and research organisations, in project support offices: Nantes Université, Inserm, UPEC, Collège de France.",
       "Innovation-funding consulting firms: the Paris ad comes from a firm presenting itself as one of Europe's leaders in the sector, the Lille ad from an independent firm specialised in the CIR, the CII, the young innovative company status and the IP Box.",
       "A Paris sustainable-innovation consulting firm, a mission-driven company, which builds Horizon Europe, Innovation Fund, Euratom and LIFE proposals for energy, industry, mobility and territories."
     ],
@@ -190,7 +237,7 @@
     ],
     "pitfalls": [
       "Applying for a firm's post without thinking about sales: the Lille and Paris ads tie the post to business development, and it is the post's priority in Lille.",
-      "Aiming at a first post in this job: all three ads ask for several years, ideally five in Lille and five to ten for the senior project manager."
+      "Aiming for a consulting firm as a first job: the three consulting ads ask for several years, ideally five in Lille and five to ten for the senior project manager. Start with a university or a research organisation instead."
     ],
     "notForYou": [
       "You want your work not to depend on tight submission deadlines.",
@@ -199,7 +246,7 @@
     "thisWeek": "Open the European funding portal, read the text of a call close to your field and note its evaluation criteria, then say in three lines how your thesis would answer them.",
     "jobAd": {
       "title": "European affairs officer / European funding consultant",
-      "employer": "Innovation-funding or sustainable-innovation consulting firm",
+      "employer": "Innovation-funding consulting firm, or project support office of a research organisation",
       "context": "The firm wants to grow its European funding: it looks for someone who spots opportunities, builds applications and gets them funded.",
       "missions": [
         "Lead the preparation of complex European applications: Horizon Europe (EIC Accelerator, EIC Pathfinder, collaborative calls), the Innovation Fund, LIFE, the Connecting Europe Facility, Euratom.",
@@ -207,7 +254,8 @@
         "Coordinate consortium partners' contributions, budgets, deadlines and quality reviews, through to writing part B.",
         "Follow the life of funded projects: reporting, justification, audits, advice to the coordinator.",
         "Prospect, qualify needs and sell the offer to executives.",
-        "Review and improve proposals written by other consultants, and coach junior consultants."
+        "Review and improve proposals written by other consultants, and coach junior consultants.",
+        "In a public body, support laboratories on ANR and ERC calls, from the budget to the funding agreement (Inserm)."
       ],
       "profile": [
         "Five-year degree: a scientific, engineering, economics or innovation university degree or doctorate, or an engineering school, business school or university.",

@@ -28,7 +28,7 @@ Everything is free, without a payment card, and none of these services can send 
 
 ## The mapping, and what it is worth
 
-`content/referentiels/mapping.txt` links the 199 careers to a ROME sheet, an ESCO occupation, a BMO job family, types of
+`content/referentiels/mapping.txt` links the 204 careers to a ROME sheet, an ESCO occupation, a BMO job family, types of
 employer and a training keyword. No official table links ROME to ESCO, or was found linking ROME to the BMO families: **these
 links are the author's choice**, and the pages say so. Levels: `e` exact, `c` close, `r` to review.
 

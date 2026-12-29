@@ -25433,6 +25433,150 @@
      "fr": "prévoir les besoins futurs d’un réseau TIC"
     }
    ]
+  },
+  "venture capitalist": {
+   "uri": "http://data.europa.eu/esco/occupation/659b0ffd-337c-4a1f-82e3-2730812279de",
+   "code": "2412.11",
+   "title": {
+    "en": "venture capitalist",
+    "fr": "investisseur en capital risque/investisseuse en capital risque"
+   },
+   "names": {
+    "en": [
+     "investor",
+     "seed capital investor",
+     "financier",
+     "angel investor"
+    ],
+    "fr": [
+     "investisseuse en capital risque",
+     "investisseur en capital risque"
+    ]
+   },
+   "essential": [
+    {
+     "en": "investment analysis",
+     "fr": "analyse de l’investissement"
+    },
+    {
+     "en": "funding methods",
+     "fr": "modes de financement"
+    },
+    {
+     "en": "business valuation techniques",
+     "fr": "techniques d’évaluation des entreprises"
+    },
+    {
+     "en": "assess financial viability",
+     "fr": "évaluer la viabilité financière"
+    },
+    {
+     "en": "decide on providing funds",
+     "fr": "prendre des décisions sur l’octroi de fonds"
+    },
+    {
+     "en": "business analysis",
+     "fr": "analyse commerciale"
+    },
+    {
+     "en": "perform business analysis",
+     "fr": "effectuer l'analyse d'une entreprise"
+    },
+    {
+     "en": "analyse financial risk",
+     "fr": "analyser le risque financier"
+    },
+    {
+     "en": "management consulting",
+     "fr": "conseil en gestion"
+    },
+    {
+     "en": "make strategic business decisions",
+     "fr": "prendre des décisions commerciales stratégiques"
+    },
+    {
+     "en": "analyse financial performance of a company",
+     "fr": "analyser les performances financières d’une entreprise"
+    },
+    {
+     "en": "build business relationships",
+     "fr": "établir des relations d'affaires"
+    },
+    {
+     "en": "apply technical communication skills",
+     "fr": "appliquer des compétences de communication technique"
+    },
+    {
+     "en": "analyse business plans",
+     "fr": "analyser des plans d’entreprise"
+    },
+    {
+     "en": "create a financial plan",
+     "fr": "élaborer un plan financier"
+    }
+   ],
+   "optional": [
+    {
+     "en": "maintain client debt records",
+     "fr": "Conserver des titres de créances de clients"
+    },
+    {
+     "en": "financial forecasting",
+     "fr": "prévision financière"
+    },
+    {
+     "en": "manage contracts",
+     "fr": "gérer des contrats"
+    },
+    {
+     "en": "apply credit risk policy",
+     "fr": "appliquer la politique relative au risque de crédit"
+    },
+    {
+     "en": "review investment portfolios",
+     "fr": "examiner des portefeuilles de placement"
+    },
+    {
+     "en": "make investment decisions",
+     "fr": "prendre des décisions en matière d’investissement"
+    },
+    {
+     "en": "debt systems",
+     "fr": "systèmes de dette"
+    },
+    {
+     "en": "develop investment portfolio",
+     "fr": "développer un portefeuille d’investissement"
+    },
+    {
+     "en": "credit control processes",
+     "fr": "processus de contrôle du crédit"
+    },
+    {
+     "en": "international business",
+     "fr": "affaires internationales"
+    },
+    {
+     "en": "budget for financial needs",
+     "fr": "établir un budget en fonction de besoins financiers"
+    },
+    {
+     "en": "holding company activities",
+     "fr": "activités des sociétés holding"
+    },
+    {
+     "en": "modern portfolio theory",
+     "fr": "théorie moderne du portefeuille"
+    },
+    {
+     "en": "investment banking",
+     "fr": "banque d’investissement"
+    },
+    {
+     "en": "foreign languages for international careers",
+     "fr": "langues étrangères pour carrières internationales"
+    }
+   ]
   }
  }
 }

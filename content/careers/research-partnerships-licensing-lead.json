@@ -1,0 +1,261 @@
+{
+  "$schema": "./career.schema.json",
+  "id": "research-partnerships-licensing-lead",
+  "slug": "charge-partenariats-recherche-entreprises",
+  "updated": "2026-12-29",
+  "titles": [
+    "Chargé de partenariats de recherche",
+    "Chargé d'affaires partenariat et valorisation",
+    "Chargé d'affaires partenariats industriels",
+    "Chargé du partenariat et de la valorisation",
+    "Responsable partenariats et licences",
+    "Research partnerships officer"
+  ],
+  "search": "partenariat valorisation recherche",
+  "research": false,
+  "related": [
+    "technology-transfer-officer",
+    "innovation-contracts-legal-counsel",
+    "maturation-project-manager"
+  ],
+  "sources": [
+    {
+      "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
+      "year": 2026,
+      "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Valodeck, offres d'emploi de la valorisation de la recherche (Réseau C.U.R.I.E.), consultées en décembre 2026",
+      "year": 2026,
+      "url": "https://valodeck.fr/offres"
+    }
+  ],
+  "jobAdSources": [
+    {
+      "name": "Offre Chargé d'affaires partenariat et valorisation de la recherche, CNRS Occitanie Est, Freehire (offre ouverte, publiée le 18 décembre 2026)",
+      "url": "https://freehire.me/jobs/charge-d-affaires-partenariat-et-valorisation-de-la-recherche-h-f-cnrs-it23l2ta",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Chargé des partenariats et de la valorisation, ONERA, Freehire (offre ouverte, publiée le 2 décembre 2026)",
+      "url": "https://freehire.me/jobs/charge-des-partenariats-et-de-la-valorisation-h-f-onera-7txwbqa7",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Chargé d'affaires, partenariats industriels, CEA-List, Freehire (offre ouverte, publiée le 9 décembre 2026)",
+      "url": "https://freehire.me/jobs/charge-d-affaires-partenariats-industriels-cdi-saclay-h-f-cea-t2fv4fta",
+      "consulted": "2026-12-29"
+    },
+    {
+      "name": "Offre Chargé(e) du partenariat et de la valorisation de la recherche, Université d'Angers, Freehire (offre ouverte, publiée le 2 décembre 2026)",
+      "url": "https://freehire.me/jobs/charge-e-du-partenariat-et-de-la-valorisation-de-la-recherche-universite-d-angers-bwqr5shg",
+      "consulted": "2026-12-29"
+    }
+  ],
+  "fr": {
+    "summary": "La personne chargée de partenariats relie des laboratoires et des entreprises : trouver le bon partenaire, monter le projet, puis négocier et rédiger les contrats, de l'accord de confidentialité à la licence. Les organismes de recherche et les universités recrutent. Une partie des postes est très juridique, une autre très commerciale.",
+    "week": [
+      "Écouter une équipe de recherche qui veut travailler avec une entreprise et choisir le bon contrat.",
+      "Négocier un accord de confidentialité, de collaboration ou de consortium.",
+      "Prospecter des industriels lors d'un salon ou d'une visite de laboratoire.",
+      "Construire une offre technique et financière.",
+      "Suivre les signatures, les financements et les délais.",
+      "Conseiller des chercheurs sur la protection de leurs résultats."
+    ],
+    "skills": [
+      {
+        "text": "Dialogue d'égal à égal avec des équipes de recherche",
+        "phd": true
+      },
+      {
+        "text": "Rédaction précise et synthèse",
+        "phd": true
+      },
+      {
+        "text": "Anglais professionnel écrit et oral",
+        "phd": true
+      },
+      {
+        "text": "Négociation avec des entreprises",
+        "phd": false
+      },
+      {
+        "text": "Droit des contrats et propriété intellectuelle",
+        "phd": false
+      },
+      {
+        "text": "Chiffrage et montage financier d'un projet",
+        "phd": false
+      },
+      {
+        "text": "Suivi de nombreux dossiers à la fois",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "Avec un profil scientifique : le CNRS, à Montpellier, accepte un profil scientifique ou juridique et annonce une formation sur les points qui manquent. L'annonce ne chiffre pas l'expérience.",
+      "Avec une première expérience : l'ONERA souhaite au moins deux ans en valorisation de la recherche publique et en propriété intellectuelle.",
+      "Côté commercial : le CEA-List demande cinq à dix ans en développement d'affaires, en montage de projets ou en environnement technologique."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Offre Université d'Angers : 33 à 37 k€ brut par an (Valodeck, décembre 2026).",
+          "source": 1
+        },
+        {
+          "text": "Famille Apec « ingénierie d'affaires », qui comprend le chargé d'affaires : médiane de 55 k€ brut par an ; 80 % gagnent entre 40 et 80 k€ (édition 2026).",
+          "source": 0
+        }
+      ],
+      "note": "La famille Apec couvre surtout des entreprises privées et des cadres de tous âges. Les postes publics se situent souvent plus bas, comme le montre l'offre d'Angers."
+    },
+    "employers": [
+      "Organismes de recherche, comme le CNRS, le CEA, l'ONERA et l'IRD.",
+      "Universités et leurs directions de la recherche, comme celle d'Angers.",
+      "SATT et filiales de transfert, qui négocient aussi les licences."
+    ],
+    "edge": [
+      "Avoir vécu une collaboration entre un laboratoire et une entreprise, par exemple pendant une thèse CIFRE.",
+      "Une formation courte en propriété intellectuelle ou en droit des contrats.",
+      "Savoir traduire un besoin industriel en question de recherche."
+    ],
+    "pitfalls": [
+      "Sous-estimer la part de contrats : à Angers, elle occupe la moitié du poste.",
+      "Prendre toujours le parti du laboratoire : il faut aussi comprendre les contraintes de l'entreprise."
+    ],
+    "notForYou": [
+      "Lire et corriger des contrats vous ennuie.",
+      "Vous voulez garder une activité expérimentale."
+    ],
+    "thisWeek": "Demandez à votre laboratoire un modèle d'accord de confidentialité ou de collaboration, lisez-le en entier et notez les trois clauses que vous ne comprenez pas.",
+    "jobAd": {
+      "title": "Chargé d'affaires partenariat et valorisation",
+      "employer": "Organisme public de recherche",
+      "context": "Le service est à l'interface entre les laboratoires et le monde économique. Il aide les équipes à travailler avec des entreprises tout en protégeant leurs résultats et les intérêts de l'établissement.",
+      "missions": [
+        "Conseiller les chercheurs sur le contrat et le financement adaptés à leur projet.",
+        "Négocier et rédiger les accords de confidentialité, de collaboration, de prestation et de consortium.",
+        "Participer à la négociation des licences avec la direction juridique.",
+        "Prospecter des industriels et enrichir le portefeuille de partenaires.",
+        "Conseiller sur la protection des résultats.",
+        "Organiser des actions de sensibilisation dans les laboratoires.",
+        "Suivre l'exécution des contrats et les indicateurs."
+      ],
+      "profile": [
+        "Profil scientifique ou juridique, bac plus cinq de préférence (CNRS) ou exigé (ONERA).",
+        "Connaissances en droit des contrats et en propriété intellectuelle.",
+        "Sens de la négociation, pédagogie et rigueur.",
+        "Connaissance scientifique d'un domaine de l'employeur (ONERA, CEA-List).",
+        "Anglais écrit et oral."
+      ],
+      "conditions": [
+        "CDI à Saclay, statut cadre (CEA-List) ; CDD à Palaiseau (ONERA) et à Angers (Université d'Angers) ; poste à Montpellier (CNRS).",
+        "Salaire à négocier à l'ONERA."
+      ]
+    }
+  },
+  "en": {
+    "summary": "The research partnerships officer connects laboratories and companies: finding the right partner, setting up the project, then negotiating and drafting the contracts, from the confidentiality agreement to the licence. Research organisations and universities are hiring. Some posts are very legal, others very commercial.",
+    "week": [
+      "Listen to a research team that wants to work with a company and choose the right contract.",
+      "Negotiate a confidentiality, collaboration or consortium agreement.",
+      "Approach industrial companies at a trade fair or a laboratory visit.",
+      "Build a technical and financial offer.",
+      "Follow signatures, funding and deadlines.",
+      "Advise researchers on protecting their results."
+    ],
+    "skills": [
+      {
+        "text": "Dialogue on equal terms with research teams",
+        "phd": true
+      },
+      {
+        "text": "Precise writing and summarising",
+        "phd": true
+      },
+      {
+        "text": "Professional written and spoken English",
+        "phd": true
+      },
+      {
+        "text": "Negotiating with companies",
+        "phd": false
+      },
+      {
+        "text": "Contract law and intellectual property",
+        "phd": false
+      },
+      {
+        "text": "Costing and financing a project",
+        "phd": false
+      },
+      {
+        "text": "Following many files at once",
+        "phd": false
+      }
+    ],
+    "routes": [
+      "With a scientific profile: CNRS, in Montpellier, accepts a scientific or legal profile and offers training on the points that are missing. The ad gives no number of years of experience.",
+      "With a first experience: ONERA would like at least two years in public research valorisation and intellectual property.",
+      "On the commercial side: CEA-List asks for five to ten years in business development, project set-up or a technological environment."
+    ],
+    "salary": {
+      "items": [
+        {
+          "text": "Université d'Angers ad: €33,000 to €37,000 gross a year (Valodeck, December 2026).",
+          "source": 1
+        },
+        {
+          "text": "Apec family \"business engineering\", which includes the business manager: median of €55,000 gross a year; 80% earn between €40,000 and €80,000 (2026 edition).",
+          "source": 0
+        }
+      ],
+      "note": "The Apec family mostly covers private companies and managers of all ages. Public posts are often lower, as the Angers ad shows."
+    },
+    "employers": [
+      "Research organisations, such as CNRS, CEA, ONERA and IRD.",
+      "Universities and their research offices, such as Angers.",
+      "SATTs and transfer subsidiaries, which also negotiate licences."
+    ],
+    "edge": [
+      "Having lived through a collaboration between a laboratory and a company, for example during a CIFRE thesis.",
+      "A short course in intellectual property or contract law.",
+      "Being able to turn an industrial need into a research question."
+    ],
+    "pitfalls": [
+      "Underestimating the share of contracts: in Angers, it takes up half of the post.",
+      "Always siding with the laboratory: you also have to understand the company's constraints."
+    ],
+    "notForYou": [
+      "Reading and correcting contracts bores you.",
+      "You want to keep an experimental activity."
+    ],
+    "thisWeek": "Ask your laboratory for a template confidentiality or collaboration agreement, read it in full and note the three clauses you do not understand.",
+    "jobAd": {
+      "title": "Partnership and valorisation officer",
+      "employer": "Public research organisation",
+      "context": "The office sits between laboratories and the business world. It helps teams work with companies while protecting their results and the institution's interests.",
+      "missions": [
+        "Advise researchers on the contract and funding that suit their project.",
+        "Negotiate and draft confidentiality, collaboration, service and consortium agreements.",
+        "Take part in licence negotiations with the legal department.",
+        "Approach industrial companies and expand the partner portfolio.",
+        "Advise on protecting results.",
+        "Organise awareness sessions in laboratories.",
+        "Follow contract performance and indicators."
+      ],
+      "profile": [
+        "Scientific or legal profile, five years of higher education preferred (CNRS) or required (ONERA).",
+        "Knowledge of contract law and intellectual property.",
+        "Negotiation, teaching skills and rigour.",
+        "Scientific knowledge of one of the employer's fields (ONERA, CEA-List).",
+        "Written and spoken English."
+      ],
+      "conditions": [
+        "Permanent contract in Saclay, managerial status (CEA-List); fixed-term contracts in Palaiseau (ONERA) and Angers (Université d'Angers); post in Montpellier (CNRS).",
+        "Pay to be negotiated at ONERA."
+      ]
+    }
+  }
+}

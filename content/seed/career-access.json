@@ -2196,10 +2196,11 @@
   ]
  },
  "eu-research-project-manager": {
-  "entry": "senior",
-  "years": 5,
+  "entry": "some",
+  "years": 2,
   "degree": "master",
-  "quote": "toutes demandent plusieurs années d'expérience",
+  "quote": "précise que deux à cinq ans d'expérience sont bienvenus",
+  "mixed": true,
   "bridge": [
    "innovation-funding-consultant",
    "innovation-manager",
@@ -2677,6 +2678,61 @@
    "instructional-designer",
    "preventive-archaeologist",
    "public-affairs-consultant"
+  ]
+ },
+ "startup-founder-co-founder": {
+  "entry": "open",
+  "years": 0,
+  "degree": "unstated",
+  "quote": "HARMOS cherche un profil de recherche avec un doctorat en cours, terminé, ou une expérience équivalente.",
+  "mixed": true,
+  "bridge": [
+   "startup-support-officer-incubator",
+   "maturation-project-manager"
+  ]
+ },
+ "startup-support-officer-incubator": {
+  "entry": "some",
+  "years": 3,
+  "degree": "master",
+  "quote": "CentraleSupélec demande au moins trois ans en développement commercial",
+  "mixed": true,
+  "bridge": [
+   "innovation-funding-consultant",
+   "maturation-project-manager"
+  ]
+ },
+ "maturation-project-manager": {
+  "entry": "some",
+  "years": 1,
+  "degree": "master",
+  "quote": "avec au moins un an d'expérience pour mener un projet jusqu'au démonstrateur",
+  "mixed": true,
+  "bridge": [
+   "technology-transfer-officer",
+   "innovation-funding-consultant"
+  ]
+ },
+ "research-partnerships-licensing-lead": {
+  "entry": "some",
+  "years": 2,
+  "degree": "master",
+  "quote": "l'ONERA souhaite au moins deux ans en valorisation de la recherche publique",
+  "mixed": true,
+  "bridge": [
+   "technology-transfer-officer",
+   "maturation-project-manager"
+  ]
+ },
+ "venture-capital-analyst": {
+  "entry": "senior",
+  "years": 8,
+  "degree": "master",
+  "quote": "demande au moins huit ans dans l'investissement",
+  "bridge": [
+   "startup-support-officer-incubator",
+   "maturation-project-manager",
+   "innovation-funding-consultant"
   ]
  }
 }

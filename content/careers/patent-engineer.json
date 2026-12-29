@@ -2,7 +2,7 @@
   "$schema": "./career.schema.json",
   "id": "patent-engineer",
   "slug": "ingenieur-brevets",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "titles": [
     "Ingénieur brevets",
     "Ingénieur(e) brevets confirmé(e)",
@@ -23,6 +23,11 @@
       "name": "Apec, Les rémunérations des cadres dans 111 familles de métiers, édition 2026",
       "year": 2026,
       "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%20ed%202026.pdf"
+    },
+    {
+      "name": "Valodeck, offres d'emploi de la valorisation de la recherche (Réseau C.U.R.I.E.), consultées en décembre 2026",
+      "year": 2026,
+      "url": "https://valodeck.fr/offres"
     }
   ],
   "jobAdSources": [
@@ -90,8 +95,12 @@
     "salary": {
       "items": [
         {
-          "text": "Famille Apec « les métiers des brevets et affaires réglementaires », qui inclut l'ingénieur brevets : médiane de 55 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 77 k€ (édition 2026).",
+          "text": "Famille Apec « les métiers des brevets et affaires réglementaires », qui inclut l'ingénieur brevets : médiane de 55 k€ brut annuel chez les cadres du privé ; 80 % gagnent entre 40 et 77 k€ (édition 2026).",
           "source": 0
+        },
+        {
+          "text": "Offre d'ingénieur brevet de l'Institut Curie, à Paris, en CDI : 45 à 60 k€ brut par an (Valodeck, décembre 2026).",
+          "source": 1
         }
       ],
       "note": "Cette famille regroupe aussi les affaires réglementaires et des cadres déjà en poste, tous âges confondus : ce n'est pas un salaire d'embauche. Les quatre offres relevées n'affichent aucun chiffre."
@@ -100,7 +109,8 @@
       "Services propriété intellectuelle de groupes industriels, comme celui d'Air Liquide dans l'offre lue.",
       "Sociétés biopharmaceutiques : Genfit recrute un ingénieur brevets pour son portefeuille et ses études de liberté d'exploitation.",
       "Sociétés d'accélération du transfert de technologies (SATT, sociétés par actions) : la SATT Paris-Saclay et Ouest Valorisation recrutent des ingénieurs brevets qui travaillent avec les chefs de projet.",
-      "Cabinets de conseil en propriété industrielle, cités comme lieu d'expérience dans les offres lues."
+      "Cabinets de conseil en propriété industrielle, cités comme lieu d'expérience dans les offres lues.",
+      "Centres de recherche et leurs services de valorisation : l'Institut Curie recrute un ingénieur brevet à Paris."
     ],
     "edge": [
       "Le diplôme du CEIPI, demandé dans les quatre offres : le passer en parallèle d'un premier poste ou avant de candidater change votre profil.",
@@ -189,6 +199,10 @@
         {
           "text": "Apec family \"patents and regulatory affairs jobs\", which includes the patent engineer: median €55k gross per year among private-sector managers; 80% earn between €40k and €77k (2026 edition).",
           "source": 0
+        },
+        {
+          "text": "Institut Curie patent engineer ad, in Paris, permanent contract: €45,000 to €60,000 gross a year (Valodeck, December 2026).",
+          "source": 1
         }
       ],
       "note": "This family also covers regulatory affairs and managers already in post, all ages together: it is not a starting salary. The four ads found show no figure."
@@ -197,7 +211,8 @@
       "IP departments of industrial groups, such as Air Liquide's in the ad read.",
       "Biopharmaceutical companies: Genfit recruits a patent engineer for its portfolio and freedom-to-operate studies.",
       "Technology transfer acceleration companies (SATTs, companies limited by shares): SATT Paris-Saclay and Ouest Valorisation hire patent engineers who work with the project managers.",
-      "IP counsel firms, cited as a place to gain experience in the ads read."
+      "IP counsel firms, cited as a place to gain experience in the ads read.",
+      "Research centres and their technology transfer offices: Institut Curie is hiring a patent engineer in Paris."
     ],
     "edge": [
       "The CEIPI diploma, asked for in all four ads: taking it alongside a first post or before applying changes your profile.",

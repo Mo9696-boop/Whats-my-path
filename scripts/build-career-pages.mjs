@@ -237,7 +237,7 @@ function section(p, c, l) {
     .join('\n');
   return `<section id="${l}" lang="${l}">
 <p class="kicker">${esc(sectorName(c.sector, l))}</p>
-<h1>${esc(c.title[l])}</h1>
+<h1>${esc(c.title[l]).replace(/start-up/gi, '<span style="white-space:nowrap">$&</span>')}</h1>
 <p class="meta"><strong>${T.open}</strong> ${esc(fieldsText(c, l))}</p>
 <p class="lead">${esc(c.description[l])}</p>
 

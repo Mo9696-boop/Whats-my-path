@@ -704,6 +704,26 @@
  "eu-research-project-manager": {
   "employers": [
    {
+    "name": "Nantes Université",
+    "fr": "projets européens en santé, à Nantes",
+    "en": "European health projects, in Nantes",
+    "url": "https://freehire.me/jobs/charge-e-de-projets-europeens-en-sante-nantes-universite-hv6skpot",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Five years of higher education to doctorate, two to five years welcome, published 27 November 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Inserm",
+    "fr": "montage de projets ANR et ERC, à Paris",
+    "en": "ANR and ERC project set-up, in Paris",
+    "url": "https://freehire.me/jobs/charge-de-montage-de-projets-h-f-inserm-delegation-regionale-paris-11-pv5msnvb",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Project set-up officer, published 2 November 2026.",
+    "checked": "2026-12-29"
+   },
+   {
     "name": "LGI Sustainable Innovation",
     "fr": "conseil en innovation durable et projets européens, à Paris",
     "en": "sustainable innovation and EU project consulting, in Paris",
@@ -1095,6 +1115,26 @@
  },
  "innovation-contracts-legal-counsel": {
   "employers": [
+   {
+    "name": "UPEC",
+    "fr": "contrats de recherche, à Créteil",
+    "en": "research contracts, in Créteil",
+    "url": "https://freehire.me/jobs/juriste-en-droit-des-contrats-de-recherche-et-innovation-drv-universite-paris-est-creteil-upec-etabfwcc",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Research contracts, doctorate accepted, published 30 November 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Inria Saclay",
+    "fr": "propriété intellectuelle et contrats, à Saclay",
+    "en": "intellectual property and contracts, in Saclay",
+    "url": "https://freehire.me/jobs/juriste-propriete-intellectuelle-et-contrats-h-f-inria-saclay-ile-de-france-7l5mjj6m",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Legal officer, intellectual property and ICT law, published 18 December 2026.",
+    "checked": "2026-12-29"
+   },
    {
     "name": "Pasqal",
     "fr": "ordinateurs quantiques et logiciels associés, à Palaiseau",
@@ -2780,6 +2820,172 @@
     "closed": false,
     "proof": "Own ad 'Consultant(e) psychologue du travail H/F', permanent, Paris, posted 11 March 2026.",
     "checked": "2026-12-27"
+   }
+  ]
+ },
+ "startup-support-officer-incubator": {
+  "employers": [
+   {
+    "name": "Normandie Université",
+    "fr": "accompagnement de projets deeptech, à Caen",
+    "en": "support for deeptech projects, in Caen",
+    "url": "https://freehire.me/jobs/charge-e-d-entrepreneuriat-deeptech-normandie-universite-hjvafjv2",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Deeptech entrepreneurship officer, fixed-term, published 3 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "IMT Mines Albi",
+    "fr": "valorisation et accompagnement deeptech d'une école d'ingénieurs, à Albi",
+    "en": "deeptech support in an engineering school, in Albi",
+    "url": "https://freehire.me/jobs/responsable-de-la-valorisation-accompagnement-deeptech-cdi-institutminestelecom-mro2wus2",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Permanent post, published 25 November 2026, applications until 7 January 2027, five years of experience.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Eurobiomed",
+    "fr": "pôle de compétitivité en santé, à Marseille",
+    "en": "health industry cluster, in Marseille",
+    "url": "https://freehire.me/jobs/charge-e-de-mission-en-financement-eurobiomed-3fsfe3l3",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Funding support officer for health companies, permanent, published 23 December 2026.",
+    "checked": "2026-12-29"
+   }
+  ]
+ },
+ "maturation-project-manager": {
+  "employers": [
+   {
+    "name": "CEA",
+    "fr": "détection et valorisation de la recherche, à Grenoble",
+    "en": "detection and transfer of research, in Grenoble",
+    "url": "https://freehire.me/jobs/charge-e-de-detection-et-acceleration-de-la-valorisation-de-la-recherche-h-f-cea-oqq53oy4",
+    "kind": "ad",
+    "closed": false,
+    "proof": "14-month contract, open to recent graduates, published 9 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "SATT Sayens",
+    "fr": "maturation de technologies issues des laboratoires, poste à Besançon",
+    "en": "maturation of laboratory technologies, post in Besançon",
+    "url": "https://freehire.me/jobs/ingenieur-maturation-h-f-specialisation-intelligence-artificielle-f-h-satt-sayens-so4mg6jr",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Maturation engineer in AI, one year of experience, published 17 November 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "UPEC",
+    "fr": "service de valorisation d'une université, à Créteil",
+    "en": "technology transfer office of a university, in Créteil",
+    "url": "https://freehire.me/jobs/charge-e-de-partenariats-et-valorisation-de-la-recherche-drv-universite-paris-est-creteil-upec-z7ncdgg4",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Partnerships and valorisation officer, prematuration and maturation programmes, doctorate accepted, published late November 2026.",
+    "checked": "2026-12-29"
+   }
+  ]
+ },
+ "research-partnerships-licensing-lead": {
+  "employers": [
+   {
+    "name": "CNRS",
+    "fr": "partenariats de laboratoires, à Montpellier",
+    "en": "laboratory partnerships, in Montpellier",
+    "url": "https://freehire.me/jobs/charge-d-affaires-partenariat-et-valorisation-de-la-recherche-h-f-cnrs-it23l2ta",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Partnership officer, scientific or legal profile, training provided, published 18 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "ONERA",
+    "fr": "recherche aérospatiale, à Palaiseau",
+    "en": "aerospace research, in Palaiseau",
+    "url": "https://freehire.me/jobs/charge-des-partenariats-et-de-la-valorisation-h-f-onera-7txwbqa7",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Partnerships and valorisation officer, fixed-term, published 2 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "CEA-List",
+    "fr": "systèmes numériques, à Saclay",
+    "en": "digital systems, in Saclay",
+    "url": "https://freehire.me/jobs/charge-d-affaires-partenariats-industriels-cdi-saclay-h-f-cea-t2fv4fta",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Industrial partnerships, permanent, five to ten years of experience, published 9 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Université d'Angers",
+    "fr": "contrats de recherche et valorisation, à Angers",
+    "en": "research contracts and technology transfer, in Angers",
+    "url": "https://freehire.me/jobs/charge-e-du-partenariat-et-de-la-valorisation-de-la-recherche-universite-d-angers-bwqr5shg",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Partnership and valorisation officer, fixed-term, published 2 December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "IRD",
+    "fr": "recherche pour le développement, à Marseille",
+    "en": "research for development, in Marseille",
+    "url": "https://freehire.me/jobs/charge-du-partenariat-et-contrats-de-recherche-institut-de-recherche-pour-le-developpement-ird-ari2t4i7",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Partnership and research contracts officer, published 8 December 2026.",
+    "checked": "2026-12-29"
+   }
+  ]
+ },
+ "venture-capital-analyst": {
+  "employers": [
+   {
+    "name": "Bpifrance",
+    "fr": "fonds InnoBio, jeunes entreprises de biotechnologie, à Paris",
+    "en": "InnoBio funds, young biotechnology companies, in Paris",
+    "url": "https://venturecapitalcareers.com/companies/bpifrance/jobs/analyste-biotech-stage-innobio",
+    "kind": "ad",
+    "closed": false,
+    "proof": "Biotech analyst internship, six months, names PharmD or PhD profiles; listed December 2026.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Supernova Invest",
+    "fr": "fonds deeptech",
+    "en": "deeptech fund",
+    "url": "https://supernovainvest.com/team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page read: partners include a PhD graduate.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Quantonation",
+    "fr": "fonds spécialisé en technologies quantiques",
+    "en": "fund specialised in quantum technologies",
+    "url": "https://www.quantonation.com/team",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page read: a managing partner with a PhD, associates and an analyst.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Kurma Partners",
+    "fr": "fonds en santé et biotechnologie, à Paris",
+    "en": "health and biotechnology fund, in Paris",
+    "url": "https://www.kurmapartners.com/en/team",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page read: associates and an analyst, Paris.",
+    "checked": "2026-12-29"
    }
   ]
  }

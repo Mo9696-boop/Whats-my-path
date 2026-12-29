@@ -17469,6 +17469,293 @@
     }
    ]
   },
+  "K1802": {
+   "title": "Chargé / Chargée de développement économique et local",
+   "definition": "Le Chargé de développement économique et local dynamise et valorise le territoire en stimulant l'activité économique. Identifie et prospecte en démarchant des entreprises susceptibles de s'implanter ou d'investir Favorise la création d'entreprises et soutient les initiatives d'innovation et de croissance locales Collabore avec les acteurs locaux et les porteurs de projet pour promouvoir le développement économique Analyse les besoins du territoire et propose des opportunités adaptées Organise des événements et des rencontres de professionnelles et partenaires pour installer des collaborations et synergies dans le réseau local Assure le suivi avec des indicateurs et mesure l'impact des actions et des projets de développement économique",
+   "access": "Cet emploi est accessible un diplôme de niveau Bac +3 à Bac +5 dans le domaine du génie de l'aménagement et de l'environnement. La pratique d'une langue étrangère est un atout.",
+   "names": [
+    "Agent / Agente de développement économique",
+    "Agent / Agente de développement local",
+    "Agent / Agente de développement rural",
+    "Agent / Agente de pays",
+    "Animateur / Animatrice de charte de pays",
+    "Animateur / Animatrice de développement local",
+    "Animateur / Animatrice de développement territorial",
+    "Animateur / Animatrice de pays",
+    "Assistant(e) de charte intercommunale ou de contrat de pays",
+    "Assistant / Assistante de développement local",
+    "Assistant / Assistante technique de pays",
+    "Chargé / Chargée de développement économique",
+    "Chargé / Chargée de développement local",
+    "Chargé(e) de mission développement de zones d'activités",
+    "Chargé / Chargée de mission développement local",
+    "Chargé / Chargée de mission développement urbain",
+    "Chargé / Chargée de projet en gestion urbaine de proximité",
+    "Chef / Cheffe de projet contrat de ville",
+    "Conseiller / Conseillère en développement local",
+    "Développeur / Développeuse économique"
+   ],
+   "core": [
+    {
+     "id": 505007,
+     "t": "Coordonner des projets de développement économique"
+    },
+    {
+     "id": 404536,
+     "t": "Représenter sa structure ou son service lors d'un événement ou auprès d'instances de décision"
+    },
+    {
+     "id": 505004,
+     "t": "Analyser les besoins économiques d'une région"
+    },
+    {
+     "id": 300456,
+     "t": "Analyser une situation et produire un diagnostic"
+    },
+    {
+     "id": 503374,
+     "t": "Gérer l'aménagement du territoire"
+    },
+    {
+     "id": 124377,
+     "t": "Assurer la gestion administrative d'une activité"
+    },
+    {
+     "id": 300628,
+     "t": "Rédiger, lancer et gérer un appel à projets"
+    },
+    {
+     "id": 300323,
+     "t": "Elaborer, suivre et piloter un budget"
+    },
+    {
+     "id": 400787,
+     "t": "Réaliser un diagnostic territorial"
+    },
+    {
+     "id": 113624,
+     "t": "Définir ou promouvoir une stratégie de développement local"
+    },
+    {
+     "id": 484820,
+     "t": "Développer des partenariats avec des acteurs locaux"
+    },
+    {
+     "id": 118941,
+     "t": "Evaluer un projet"
+    },
+    {
+     "id": 300388,
+     "t": "Rechercher des financements, des investisseurs"
+    },
+    {
+     "id": 505005,
+     "t": "Promouvoir le territoire pour attirer des investisseurs"
+    }
+   ],
+   "other": [
+    {
+     "id": 300440,
+     "t": "Animer, coordonner une équipe"
+    },
+    {
+     "id": 400766,
+     "t": "Développer et animer un réseau de partenaires et de prestataires"
+    },
+    {
+     "id": 505008,
+     "t": "Superviser la mise en œuvre de projets économiques"
+    },
+    {
+     "id": 486093,
+     "t": "Faciliter la communication interne et externe"
+    },
+    {
+     "id": 505006,
+     "t": "Organiser des forums économiques locaux"
+    },
+    {
+     "id": 505737,
+     "t": "Organiser des événements de networking professionnel"
+    },
+    {
+     "id": 484426,
+     "t": "Promouvoir l'utilisation de technologies émergentes"
+    },
+    {
+     "id": 505009,
+     "t": "Faciliter les démarches administratives pour les entreprises"
+    },
+    {
+     "id": 500990,
+     "t": "Préparer les dossiers de financement"
+    },
+    {
+     "id": 300332,
+     "t": "Monter et décisionner un dossier de financement"
+    },
+    {
+     "id": 300404,
+     "t": "Définir et déployer une politique de développement durable"
+    },
+    {
+     "id": 300591,
+     "t": "Concevoir un dispositif de gouvernance de l'action publique"
+    },
+    {
+     "id": 122299,
+     "t": "Elaborer une stratégie de marketing digital"
+    },
+    {
+     "id": 118949,
+     "t": "Collaborer avec des partenaires institutionnels"
+    },
+    {
+     "id": 300488,
+     "t": "Concevoir et gérer un projet"
+    },
+    {
+     "id": 122277,
+     "t": "Conduire un projet de développement"
+    },
+    {
+     "id": 300391,
+     "t": "Elaborer une stratégie de développement d'activité"
+    },
+    {
+     "id": 504016,
+     "t": "Mobiliser et fédérer les acteurs locaux autour de projets communs"
+    },
+    {
+     "id": 505010,
+     "t": "Soutenir les initiatives d'entrepreneuriat local"
+    },
+    {
+     "id": 118943,
+     "t": "Défendre un projet devant un comité de pilotage, des collaborateurs ou des partenaires"
+    },
+    {
+     "id": 520947,
+     "t": "Mettre en œuvre des dispositifs éducatifs en impliquant les apprenants dans des démarches participatives et collaboratives"
+    },
+    {
+     "id": 300469,
+     "t": "Préparer et animer une réunion, un groupe de travail, un atelier"
+    },
+    {
+     "id": 400415,
+     "t": "Sensibiliser à l'environnement et promouvoir le développement durable"
+    },
+    {
+     "id": 300470,
+     "t": "Travailler en groupe, en réseau"
+    },
+    {
+     "id": 503999,
+     "t": "Faciliter la communication entre les différents services de l'Etat"
+    }
+   ],
+   "know": [
+    {
+     "id": 124885,
+     "t": "Economie sociale"
+    },
+    {
+     "id": 108039,
+     "t": "Développement économique"
+    },
+    {
+     "id": 492928,
+     "t": "Connaissance des institutions publiques"
+    },
+    {
+     "id": 108302,
+     "t": "Economie"
+    },
+    {
+     "id": 115914,
+     "t": "Economie du développement durable"
+    },
+    {
+     "id": 117762,
+     "t": "Politiques publiques"
+    },
+    {
+     "id": 116903,
+     "t": "Stratégies de communication externe"
+    },
+    {
+     "id": 496714,
+     "t": "Planification urbaine et rurale"
+    },
+    {
+     "id": 511050,
+     "t": "Environnement territorial, enjeux, évolutions et cadre réglementaire des politiques publiques"
+    },
+    {
+     "id": 121030,
+     "t": "Outils et méthodes de gestion de projet"
+    },
+    {
+     "id": 118945,
+     "t": "Droit et fonctionnement des collectivités locales"
+    },
+    {
+     "id": 494622,
+     "t": "Gestion budgétaire et recherche de financements"
+    },
+    {
+     "id": 126089,
+     "t": "Procédures d'appels d'offres"
+    },
+    {
+     "id": 401026,
+     "t": "Financements publics et règles d'attribution"
+    },
+    {
+     "id": 477934,
+     "t": "Connaissance des réglementations locales"
+    }
+   ],
+   "near": [
+    {
+     "code": "K1805",
+     "title": "Chargé / Chargée de développement social"
+    },
+    {
+     "code": "K1809",
+     "title": "Responsable de développement territorial"
+    },
+    {
+     "code": "K1808",
+     "title": "Chargé / Chargée de développement culturel"
+    },
+    {
+     "code": "K1811",
+     "title": "Chargé / Chargée de projet en aménagement du territoire"
+    },
+    {
+     "code": "K1806",
+     "title": "Chargé / Chargée de développement social et urbain"
+    },
+    {
+     "code": "K1803",
+     "title": "Animateur / Animatrice de développement régional"
+    },
+    {
+     "code": "K1911",
+     "title": "Fiscaliste"
+    },
+    {
+     "code": "K1412",
+     "title": "Chargé / Chargée de mission aux relations internationales"
+    },
+    {
+     "code": "M1427",
+     "title": "Animateur / Animatrice de réseau d'entreprises"
+    }
+   ]
+  },
   "K1807": {
    "title": "Urbaniste",
    "definition": "L' Urbaniste gère la conception et l'aménagement des espaces urbains à travers des projets de développement durable. Analyse les besoins des populations et les contraintes environnementales pour optimiser une organisation spatiale des villes Collabore avec des acteurs professionnels (architectes, ingénieurs, élus) pour la mise en œuvre des projets en collectant des données économiques, démographiques et sociologiques Réalise des études d'impact et des diagnostics territoriaux pour anticiper les évolutions urbaines Participe à la rédaction des documents d'urbanisme réglementaires (PLU, SCOT) en veillant au respect des réglementations et des politiques Conseille les décideurs locaux dans les choix d'aménagement et de politique urbaine",
@@ -20333,6 +20620,314 @@
     {
      "code": "C1302",
      "title": "Gestionnaire des opérations sur les marchés financiers"
+    }
+   ]
+  },
+  "M1302": {
+   "title": "Responsable de Petite ou Moyenne Entreprise -PME-",
+   "definition": "Le responsable de Petite ou Moyenne Entreprise -PME- orchestre le développement et la gestion quotidienne de son entreprise. Dirige et coordonne les activités de l'entreprise pour assurer sa rentabilité et son développement Définit les stratégies commerciales et supervise leur mise en œuvre Gère les ressources humaines, financières et matérielles de l'entreprise Assure la conformité de l'entreprise aux réglementations en vigueur Développe et entretient des relations avec les partenaires, fournisseurs et clients Identifie les opportunités de croissance et les risques potentiels pour l'entreprise",
+   "access": "Cet emploi est accessible avec un diplôme de niveau Bac+2 à Bac+5 en gestion d'entreprise, économie ou commerce ou une expérience confirmée dans un domaine d'activité spécifique.",
+   "names": [
+    "Cadre dirigeant(e) d'entreprise des transports",
+    "Chef / Cheffe d'agence commerciale",
+    "Chef / Cheffe d'agence de voyages",
+    "Chef(fe) d'entreprise de l'industrie",
+    "Directeur / Directrice de centre de profit",
+    "Directeur adjoint / Directrice adjointe de PME-PMI",
+    "Dirigeant(e) de Société Coop Ouvrière de Prod (SCOP)",
+    "Responsable d'agence commerciale",
+    "Responsable d'agence de placement",
+    "Responsable d'agence de travail temporaire",
+    "Responsable de centre de profit",
+    "Responsable d'entreprise de nettoyage",
+    "Responsable d'entreprise d'insertion par l'économie"
+   ],
+   "core": [
+    {
+     "id": 300440,
+     "t": "Animer, coordonner une équipe"
+    },
+    {
+     "id": 403505,
+     "t": "Superviser et gérer les moyens organisationnels, techniques, humains, financiers, logistiques et de communication pour réaliser les objectifs"
+    },
+    {
+     "id": 403009,
+     "t": "Gérer les ressources humaines"
+    },
+    {
+     "id": 300249,
+     "t": "Analyser la qualité d'un service"
+    },
+    {
+     "id": 124377,
+     "t": "Assurer la gestion administrative d'une activité"
+    },
+    {
+     "id": 300323,
+     "t": "Elaborer, suivre et piloter un budget"
+    },
+    {
+     "id": 300379,
+     "t": "Développer et fidéliser la relation client"
+    },
+    {
+     "id": 506067,
+     "t": "Développer des stratégies de croissance"
+    },
+    {
+     "id": 300311,
+     "t": "Piloter la performance et la rentabilité d'une activité ou d'un projet"
+    }
+   ],
+   "other": [
+    {
+     "id": 482809,
+     "t": "Encourager l'innovation au sein des équipes"
+    },
+    {
+     "id": 300438,
+     "t": "Favoriser et mesurer la performance d'une équipe"
+    },
+    {
+     "id": 516975,
+     "t": "Promouvoir des pratiques écologiques dans des projets"
+    },
+    {
+     "id": 121149,
+     "t": "Accompagner le changement auprès des collaborateurs"
+    },
+    {
+     "id": 116384,
+     "t": "Assurer les relations avec les différentes instances du personnel"
+    },
+    {
+     "id": 300006,
+     "t": "Concevoir et mettre en oeuvre un plan de développement des compétences"
+    },
+    {
+     "id": 109565,
+     "t": "Analyser les besoins de l'entreprise en formation, en recrutement et en mobilité professionnelle"
+    },
+    {
+     "id": 486093,
+     "t": "Faciliter la communication interne et externe"
+    },
+    {
+     "id": 300110,
+     "t": "Mettre en oeuvre des actions de communication"
+    },
+    {
+     "id": 506206,
+     "t": "Proposer des innovations dans les produits ou services"
+    },
+    {
+     "id": 400367,
+     "t": "Analyser des données pour prendre des décisions stratégiques"
+    },
+    {
+     "id": 490091,
+     "t": "Faire preuve d'appétence pour l'utilisation de logiciels numériques et de nouvelles technologies"
+    },
+    {
+     "id": 400476,
+     "t": "Renseigner et tenir à jour des outils de suivi de l'activité (tableaux de bord de production, relevés d'incidents, qualité...)"
+    },
+    {
+     "id": 404729,
+     "t": "Planifier la gestion des locaux et des équipements"
+    },
+    {
+     "id": 505537,
+     "t": "Gérer les crises et les imprévus"
+    },
+    {
+     "id": 483886,
+     "t": "Superviser les opérations quotidiennes"
+    },
+    {
+     "id": 482338,
+     "t": "Concevoir des stratégies pour améliorer la qualité des services"
+    },
+    {
+     "id": 300408,
+     "t": "Rédiger un rapport, un compte rendu d'activité"
+    },
+    {
+     "id": 502871,
+     "t": "Gérer les relations avec les clients et les fournisseurs"
+    },
+    {
+     "id": 507047,
+     "t": "Optimiser la gestion des ressources financières"
+    },
+    {
+     "id": 123044,
+     "t": "Evaluer des risques financiers"
+    },
+    {
+     "id": 300318,
+     "t": "Réaliser des opérations comptables"
+    },
+    {
+     "id": 300350,
+     "t": "Négocier un contrat"
+    },
+    {
+     "id": 300404,
+     "t": "Définir et déployer une politique de développement durable"
+    },
+    {
+     "id": 300376,
+     "t": "Mettre en oeuvre des actions commerciales et promotionnelles"
+    },
+    {
+     "id": 300383,
+     "t": "Réaliser une veille de marché, une veille concurrentielle"
+    },
+    {
+     "id": 500957,
+     "t": "Analyser les données de performance de l'entreprise"
+    },
+    {
+     "id": 403853,
+     "t": "Déterminer des objectifs de performance, suivre les réalisations et identifier les actions correctives"
+    },
+    {
+     "id": 484820,
+     "t": "Développer des partenariats avec des acteurs locaux"
+    },
+    {
+     "id": 405184,
+     "t": "Développer la politique sociale et environnementale de la structure"
+    },
+    {
+     "id": 122509,
+     "t": "Mettre en place des partenariats stratégiques"
+    },
+    {
+     "id": 500958,
+     "t": "Optimiser les processus opérationnels"
+    },
+    {
+     "id": 121521,
+     "t": "Communiquer les résultats aux parties prenantes"
+    },
+    {
+     "id": 522876,
+     "t": "Créer un environnement de travail propice à l'innovation"
+    },
+    {
+     "id": 300463,
+     "t": "Développer et gérer des relations interpersonnelles"
+    },
+    {
+     "id": 300469,
+     "t": "Préparer et animer une réunion, un groupe de travail, un atelier"
+    },
+    {
+     "id": 300451,
+     "t": "Relayer de l'information"
+    }
+   ],
+   "know": [
+    {
+     "id": 499411,
+     "t": "Utilisation d'outils de planification"
+    },
+    {
+     "id": 119494,
+     "t": "Management stratégique"
+    },
+    {
+     "id": 476954,
+     "t": "Gestion des ressources humaines"
+    },
+    {
+     "id": 497535,
+     "t": "Stratégies de développement d'entreprise"
+    },
+    {
+     "id": 403122,
+     "t": "Maîtrise des outils informatiques et numériques métier"
+    },
+    {
+     "id": 121470,
+     "t": "Techniques de négociation avancées"
+    },
+    {
+     "id": 122552,
+     "t": "Prospection commerciale"
+    },
+    {
+     "id": 124885,
+     "t": "Economie sociale"
+    },
+    {
+     "id": 101360,
+     "t": "Comptabilité générale"
+    },
+    {
+     "id": 100343,
+     "t": "Législation sociale"
+    },
+    {
+     "id": 477699,
+     "t": "Techniques de communication"
+    },
+    {
+     "id": 121706,
+     "t": "Techniques commerciales"
+    },
+    {
+     "id": 492638,
+     "t": "Conduite du changement"
+    },
+    {
+     "id": 477141,
+     "t": "Techniques de motivation d'équipe"
+    }
+   ],
+   "near": [
+    {
+     "code": "M1304",
+     "title": "Directeur / Directrice d'unité de services au public"
+    },
+    {
+     "code": "M1205",
+     "title": "Directeur administratif et financier / Directrice administrative et financière (DAF)"
+    },
+    {
+     "code": "M1503",
+     "title": "Directeur / Directrice des Ressources Humaines (DRH)"
+    },
+    {
+     "code": "M1701",
+     "title": "Responsable de l'administration des ventes"
+    },
+    {
+     "code": "M1707",
+     "title": "Responsable du développement commercial"
+    },
+    {
+     "code": "K1802",
+     "title": "Chargé / Chargée de développement économique et local"
+    },
+    {
+     "code": "G1403",
+     "title": "Responsable de service en établissement touristique"
+    },
+    {
+     "code": "D1504",
+     "title": "Directeur / Directrice de magasin de grande distribution"
+    },
+    {
+     "code": "K1409",
+     "title": "Chef / Cheffe de service socioéducatif"
+    },
+    {
+     "code": "M1303",
+     "title": "Directeur / Directrice de filiale"
     }
    ]
   },

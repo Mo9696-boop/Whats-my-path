@@ -179,7 +179,7 @@ describe('generated career pages', () => {
     expect(index).toMatch(/<script src="\/app\/combo\.js\?v=[0-9a-f]{8}"><\/script>/);
     // titles used in ads are searchable too ("Aussi appelé")
     expect(index).toContain('Data engineer');
-    expect(index.match(/ data-t="/g)?.length).toBeGreaterThanOrEqual(199);
+    expect(index.match(/ data-t="/g)?.length).toBeGreaterThanOrEqual(204);
   });
 
   it('shows the typical job ad collapsed, with its note and sources', () => {

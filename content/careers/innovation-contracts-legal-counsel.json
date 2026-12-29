@@ -2,13 +2,14 @@
   "$schema": "./career.schema.json",
   "id": "innovation-contracts-legal-counsel",
   "slug": "juriste-contrats-innovation",
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "titles": [
     "Juriste contrats",
     "Juriste contrats industriels",
     "Juriste d'affaires",
     "Juriste contrats IT",
-    "Contract manager juridique"
+    "Contract manager juridique",
+    "Juriste contrats de recherche"
   ],
   "search": "juriste contrats R&D partenariats",
   "research": false,
@@ -42,6 +43,21 @@
       "name": "Conseil national des barreaux, Vademecum de l'exercice du droit, édition d'octobre 2026 (titre d'avocat, juriste d'entreprise)",
       "year": 2026,
       "url": "https://cnb.avocat.fr/medias/file/vademecum---l-exercice-du-droit---2026-6ad648b13fc736.93807795.pdf"
+    },
+    {
+      "name": "UPEC, offre Juriste en droit des contrats de recherche et innovation, 30 novembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/juriste-en-droit-des-contrats-de-recherche-et-innovation-drv-universite-paris-est-creteil-upec-etabfwcc"
+    },
+    {
+      "name": "Inria Saclay, offre Juriste propriété intellectuelle et contrats, 18 décembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/juriste-propriete-intellectuelle-et-contrats-h-f-inria-saclay-ile-de-france-7l5mjj6m"
+    },
+    {
+      "name": "Nîmes Université, offre Juriste chargé de contrats de recherche, 9 novembre 2026",
+      "year": 2026,
+      "url": "https://freehire.me/jobs/juriste-charge-e-de-contrats-de-recherche-h-f-nimes-universite-v2gw4dra"
     }
   ],
   "jobAdSources": [
@@ -59,10 +75,15 @@
       "name": "Offre Juriste Propriété Intellectuelle, Safran (publiée le 11 juillet 2026, offre clôturée)",
       "url": "https://www.welcometothejungle.com/fr/companies/safran/jobs/juriste-propriete-intellectuelle-f-h_chateaufort",
       "consulted": "2026-12-23"
+    },
+    {
+      "name": "Offre Juriste en droit des contrats de recherche et innovation, UPEC, Freehire (offre ouverte, publiée le 30 novembre 2026)",
+      "url": "https://freehire.me/jobs/juriste-en-droit-des-contrats-de-recherche-et-innovation-drv-universite-paris-est-creteil-upec-etabfwcc",
+      "consulted": "2026-12-29"
     }
   ],
   "fr": {
-    "summary": "Le juriste contrats et innovation écrit et négocie les accords qui encadrent la recherche et le développement d'une entreprise : collaboration, consortium, co-développement, licence, confidentialité, prestations. Il travaille en direction juridique, au contact des ingénieurs et des commerciaux. Aucune des offres consultées ne demande de doctorat, et un diplôme de droit est indispensable.",
+    "summary": "Le juriste contrats et innovation écrit et négocie les accords qui encadrent la recherche et le développement d'une entreprise ou d'un établissement public : collaboration, consortium, co-développement, licence, confidentialité, prestations. Il travaille en direction juridique ou dans le service de valorisation d'une université. En entreprise, un diplôme de droit est indispensable. Dans le public, une offre de l'UPEC accepte un doctorat en ingénierie ou en valorisation de la recherche.",
     "week": [
       "Rédiger un accord de confidentialité ou un contrat de collaboration de recherche.",
       "Négocier un accord de consortium : rôles, gouvernance, partage des risques, propriété des résultats, sortie.",
@@ -102,10 +123,10 @@
       }
     ],
     "routes": [
-      "Il faut un diplôme de droit : l'Onisep indique un bac plus cinq en droit, et toutes les offres consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. Les offres citent un bac plus cinq en droit des contrats, des affaires, international ou de la propriété intellectuelle.",
+      "En entreprise, il faut un diplôme de droit : l'Onisep indique un bac plus cinq en droit, et toutes les offres d'entreprise consultées demandent une formation juridique. Un doctorat dans une autre discipline ne suffit pas. Les offres citent un bac plus cinq en droit des contrats, des affaires, international ou de la propriété intellectuelle.",
+      "Dans la recherche publique : l'UPEC recrute un juriste en contrats de recherche avec un bac plus cinq ou un doctorat, en ingénierie, en innovation ou en valorisation de la recherche, et des notions de propriété intellectuelle. C'est l'exception : Nîmes Université et Inria Saclay cherchent des juristes confirmés dans leur matière.",
       "L'expérience pèse lourd : l'offre de Kalea Conseil demande au moins huit ans, celle de Fed Legal au moins sept, sur des contrats industriels et commerciaux. Le poste de Safran, tourné vers la recherche, parle idéalement d'une première expérience en entreprise ou en cabinet.",
-      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un bac plus cinq en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni.",
-      "Docteur en droit et tenté par le barreau : si la thèse a été soutenue dans une université française au plus tard le trente et un décembre deux mille vingt-quatre, vous entrez à l'école d'avocats sans passer l'examen d'entrée. Pour une thèse soutenue ensuite, la dispense suppose en plus une compétence en droit français, prouvée par deux années d'enseignement du droit dans le supérieur public (au moins soixante heures par an), deux années comme juriste assistant ou assistant de justice, ou deux années d'activité de juriste (au moins sept cents heures par an). Dans les deux cas, il reste à suivre la formation et à obtenir le CAPA."
+      "Le juriste n'est pas un avocat : il est le salarié d'une entreprise, et son titre n'est pas réglementé. Le titre d'avocat suppose en principe un bac plus cinq en droit ou un équivalent (le doctorat en droit en est un), le certificat d'aptitude à la profession d'avocat (CAPA) et une inscription au barreau ; l'utiliser sans remplir ces conditions est puni. Docteur en droit et tenté par le barreau : si la thèse a été soutenue dans une université française au plus tard le trente et un décembre deux mille vingt-quatre, vous entrez à l'école d'avocats sans passer l'examen d'entrée. Pour une thèse soutenue ensuite, la dispense suppose en plus une compétence en droit français, prouvée par deux années d'enseignement du droit dans le supérieur public (au moins soixante heures par an), deux années comme juriste assistant ou assistant de justice, ou deux années d'activité de juriste (au moins sept cents heures par an). Dans les deux cas, il reste à suivre la formation et à obtenir le CAPA."
     ],
     "salary": {
       "items": [
@@ -114,8 +135,12 @@
           "source": 0
         },
         {
-          "text": "Offre Kalea Conseil de juriste senior en contrats industriels : de 60 à 75 k€ brut par an, plus une part variable, pour au moins huit ans d'expérience.",
+          "text": "Offre Kalea Conseil de juriste senior en contrats industriels : de 60 à 75 k€ brut par an, plus une part variable, pour au moins huit ans d'expérience.",
           "source": 1
+        },
+        {
+          "text": "Offre UPEC, à Créteil : 1 900 à 2 800 € net par mois, le haut étant réservé aux agents expérimentés en fin de carrière.",
+          "source": 5
         }
       ],
       "note": "Ces chiffres portent sur des cadres déjà en poste, tous âges confondus, et sur l'ensemble des métiers juridiques, avocats et notaires compris ; ce ne sont pas des salaires d'embauche. L'offre citée vise un profil confirmé, pas un début de carrière."
@@ -123,7 +148,8 @@
     "employers": [
       "Groupes industriels, comme Safran pour les contrats de son centre de recherche et technologie.",
       "Acteurs industriels de la transition énergétique, par exemple le client d'une offre de Kalea Conseil.",
-      "Groupes industriels et technologiques à activité internationale, comme le client d'une offre de Fed Legal."
+      "Groupes industriels et technologiques à activité internationale, comme le client d'une offre de Fed Legal.",
+      "Universités et organismes de recherche, comme l'UPEC, Nîmes Université, Inria et le Collège de France."
     ],
     "edge": [
       "Avoir vécu un projet collaboratif pendant la thèse : consortium, convention de financement, résultats à partager.",
@@ -142,7 +168,7 @@
     "thisWeek": "Cette semaine, reprenez un accord de confidentialité ou de consortium que vous avez signé ou croisé, annotez les clauses de propriété et de sortie, puis demandez à un juriste contrats d'entreprise ce qu'il aurait négocié autrement.",
     "jobAd": {
       "title": "Juriste contrats et innovation",
-      "employer": "Direction juridique d'un groupe industriel ou technologique",
+      "employer": "Direction juridique d'un groupe industriel ou technologique, ou service de valorisation d'une université",
       "context": "Vous accompagnez les équipes de recherche, d'ingénierie et commerciales sur les contrats qui portent l'innovation.",
       "missions": [
         "Rédiger et négocier les contrats de partenariat, de co-développement, de recherche et de prestations.",
@@ -153,20 +179,20 @@
         "Contribuer aux formations internes et aux outils juridiques."
       ],
       "profile": [
-        "Bac plus cinq en droit des contrats, des affaires, international ou de la propriété intellectuelle.",
+        "Bac plus cinq en droit des contrats, des affaires, international ou de la propriété intellectuelle ; doctorat en ingénierie ou en valorisation accepté à l'UPEC.",
         "Expérience en entreprise ou en cabinet, longue sur les postes seniors.",
         "Solide maîtrise de la rédaction et de la négociation contractuelles.",
         "Anglais professionnel à l'écrit et à l'oral.",
         "Autonomie et sens pratique."
       ],
       "conditions": [
-        "Contrat à durée indéterminée, statut cadre.",
+        "Contrat à durée indéterminée et statut cadre en entreprise ; CDD de douze mois renouvelable à l'UPEC.",
         "De 60 à 75 k€ par an (offre Juriste Senior Contrats Industriels, Kalea Conseil via Hellowork, consultée en décembre 2026)."
       ]
     }
   },
   "en": {
-    "summary": "An innovation and contracts legal counsel writes and negotiates the agreements framing a company's research and development: collaboration, consortium, co-development, licence, confidentiality, services. You work in a legal department, alongside engineers and sales teams. None of the ads consulted asks for a doctorate, and a law degree is essential.",
+    "summary": "An innovation and contracts legal counsel writes and negotiates the agreements framing the research and development of a company or a public institution: collaboration, consortium, co-development, licence, confidentiality, services. You work in a legal department or in a university's technology transfer office. In a company, a law degree is essential. In the public sector, one UPEC ad accepts a doctorate in engineering or research valorisation.",
     "week": [
       "Draft a confidentiality agreement or a research collaboration contract.",
       "Negotiate a consortium agreement: roles, governance, risk sharing, ownership of results, exit.",
@@ -206,10 +232,10 @@
       }
     ],
     "routes": [
-      "A law degree is required: Onisep states a five-year degree in law, and every ad consulted asks for legal training. A doctorate in another discipline is not enough. The ads cite a five-year degree in contract, business, international or intellectual property law.",
+      "In a company, a law degree is required: Onisep states a five-year degree in law, and every company ad consulted asks for legal training. A doctorate in another discipline is not enough. The ads cite a five-year degree in contract, business, international or intellectual property law.",
+      "In public research: UPEC is hiring a research contracts officer with five years of higher education or a doctorate, in engineering, innovation or research valorisation, and basic intellectual property knowledge. It is the exception: Nîmes Université and Inria Saclay are looking for people with solid legal expertise.",
       "Experience weighs heavily: the Kalea Conseil ad asks for at least eight years and the Fed Legal ad for at least seven, on industrial and commercial contracts. The research-oriented Safran post speaks ideally of a first experience in a company or a law firm.",
-      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a five-year degree in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished.",
-      "If you hold a law doctorate and are drawn to the bar: with a thesis defended at a French university no later than the thirty-first of December two thousand and twenty-four, you enter bar school without sitting the entrance exam. For a later thesis, the exemption also requires proof of competence in French law: two years of law teaching in public higher education (at least sixty hours a year), two years as a judicial assistant (juriste assistant or assistant de justice), or two years of legal work (at least seven hundred hours a year). In both cases you still have to complete the training and pass the CAPA."
+      "A juriste is not an avocat (the French title for a lawyer admitted to the bar): you are a company's employee and your title is not regulated. The avocat title requires in principle a five-year degree in law or an equivalent (a law doctorate counts), the bar school certificate (CAPA) and admission to a bar; using it without meeting these conditions is punished. If you hold a law doctorate and are drawn to the bar: with a thesis defended at a French university no later than the thirty-first of December two thousand and twenty-four, you enter bar school without sitting the entrance exam. For a later thesis, the exemption also requires proof of competence in French law: two years of law teaching in public higher education (at least sixty hours a year), two years as a judicial assistant (juriste assistant or assistant de justice), or two years of legal work (at least seven hundred hours a year). In both cases you still have to complete the training and pass the CAPA."
     ],
     "salary": {
       "items": [
@@ -220,6 +246,10 @@
         {
           "text": "Kalea Conseil ad for a senior industrial contracts counsel: €60k to €75k gross a year, plus variable pay, for at least eight years' experience.",
           "source": 1
+        },
+        {
+          "text": "UPEC ad, in Créteil: €1,900 to €2,800 net a month, the top being for experienced staff at the end of their career.",
+          "source": 5
         }
       ],
       "note": "These figures cover managers already in post, all ages together, and all legal jobs, lawyers and notaries included; they are not starting salaries. The ad quoted targets an experienced profile, not an entry post."
@@ -227,7 +257,8 @@
     "employers": [
       "Industrial groups, such as Safran for the contracts of its research and technology centre.",
       "Industrial players in the energy transition, for example the client of a Kalea Conseil ad.",
-      "Industrial and technology groups operating internationally, such as the client of a Fed Legal ad."
+      "Industrial and technology groups operating internationally, such as the client of a Fed Legal ad.",
+      "Universities and research organisations, such as UPEC, Nîmes Université, Inria and Collège de France."
     ],
     "edge": [
       "Having lived through a collaborative project during your doctorate: consortium, funding agreement, results to share.",
@@ -246,7 +277,7 @@
     "thisWeek": "This week, take a confidentiality or consortium agreement you have signed or come across, annotate the ownership and exit clauses, then ask a company contracts counsel what they would have negotiated differently.",
     "jobAd": {
       "title": "Innovation and contracts legal counsel",
-      "employer": "Legal department of an industrial or technology group",
+      "employer": "Legal department of an industrial or technology group, or technology transfer office of a university",
       "context": "You support research, engineering and sales teams on the contracts that carry innovation.",
       "missions": [
         "Draft and negotiate partnership, co-development, research and service contracts.",
@@ -257,14 +288,14 @@
         "Contribute to internal training and legal tools."
       ],
       "profile": [
-        "Five-year degree in contract, business, international or intellectual property law.",
+        "Five-year degree in contract, business, international or intellectual property law; doctorate in engineering or research valorisation accepted at UPEC.",
         "Company or law firm experience, long for senior posts.",
         "Strong contract drafting and negotiation.",
         "Professional English, written and spoken.",
         "Autonomy and practical sense."
       ],
       "conditions": [
-        "Permanent contract, manager status.",
+        "Permanent contract and managerial status in companies; twelve-month renewable fixed-term contract at UPEC.",
         "€60k to €75k a year (Juriste Senior Contrats Industriels ad, Kalea Conseil via Hellowork, consulted December 2026)."
       ]
     }

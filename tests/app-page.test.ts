@@ -323,20 +323,20 @@ describe('language and copy (French by default, FR/EN switch)', () => {
   it('speaks in the first person singular: no author "nous" / "we" in the UI strings', () => {
     expect(uiPart('fr')).not.toMatch(/\b(nous|nos|notre|nôtre|nôtres)\b/i);
     expect(uiPart('en')).not.toMatch(/\b(we|our|ours|us)\b|\blet'?s\b/i);
-    expect(ui.fr.intro.no1.text).toContain('Il y en a [[199]]');
-    expect(ui.en.intro.no1.text).toContain('There are [[199]]');
+    expect(ui.fr.intro.no1.text).toContain('Il y en a [[204]]');
+    expect(ui.en.intro.no1.text).toContain('There are [[204]]');
   });
 
-  it('says 199 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
+  it('says 204 careers, never "80+", and has no placeholder URLs or Claude teaser left', () => {
     for (const f of ['public/index.html', 'public/privacy.html']) {
       const t = readFileSync(f, 'utf8');
       expect(t, f).not.toContain('80+');
       expect(t, f).not.toMatch(/yourusername|github\.io|Claude will/);
     }
-    expect(uiPart('fr')).toContain('Il y en a [[199]]');
+    expect(uiPart('fr')).toContain('Il y en a [[204]]');
     expect(uiPart('fr')).not.toContain('quatre-vingts');
     expect(uiPart('fr')).not.toContain('cinquante');
-    expect(uiPart('en')).toContain('There are [[199]] to explore');
+    expect(uiPart('en')).toContain('There are [[204]] to explore');
     expect(readFileSync('public/index.html', 'utf8')).toContain('<meta property="og:url" content="https://www.xn--laprs-thse-26ae.fr/">');
   });
 
@@ -367,8 +367,8 @@ describe('results page and trust signals (phase 1, task 3)', () => {
   });
 
   it('lists only the answers given while loading', () => {
-    const run = (state: object) => vm.runInNewContext(`(${fnSource(page, 'loadFacts')})()`, { LANG: 'fr', UI: ui, EDU: [{ id: 'pg', l: 'pg' }], state, content: { careers: Array(199).fill({}) }, optLabel: (_: string, id: string) => id });
-    expect(run({ field: 'law', edu: 'pg', know: new Set(), exp: null, goals: new Set(['rd']) }).map((x: string[]) => x[1])).toEqual(['199 métiers à comparer', 'law', 'pg', 'rd']);
+    const run = (state: object) => vm.runInNewContext(`(${fnSource(page, 'loadFacts')})()`, { LANG: 'fr', UI: ui, EDU: [{ id: 'pg', l: 'pg' }], state, content: { careers: Array(204).fill({}) }, optLabel: (_: string, id: string) => id });
+    expect(run({ field: 'law', edu: 'pg', know: new Set(), exp: null, goals: new Set(['rd']) }).map((x: string[]) => x[1])).toEqual(['204 métiers à comparer', 'law', 'pg', 'rd']);
     expect(run({ field: 'law', edu: 'pg', know: new Set(['a', 'b']), exp: 'none', goals: new Set(['rd']) })).toHaveLength(6);
   });
 
@@ -460,14 +460,14 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     }
   });
 
-  it('says 199 careers and has exactly 199 published careers', () => {
+  it('says 204 careers and has exactly 204 published careers', () => {
     const careers = JSON.parse(readFileSync('content/seed/careers.json', 'utf8')) as { published: boolean }[];
-    expect(careers.filter((c) => c.published)).toHaveLength(199);
-    expect(ui.fr.introStats[0][0]).toBe('199');
-    expect(ui.en.introStats[0][0]).toBe('199');
+    expect(careers.filter((c) => c.published)).toHaveLength(204);
+    expect(ui.fr.introStats[0][0]).toBe('204');
+    expect(ui.en.introStats[0][0]).toBe('204');
     const methode = readFileSync('public/methode.html', 'utf8');
-    expect(methode).toContain('199 métiers');
-    expect(methode).toContain('the 199 careers');
+    expect(methode).toContain('204 métiers');
+    expect(methode).toContain('the 204 careers');
     expect(methode).not.toMatch(/quatre-vingts|\b80 careers/);
   });
 

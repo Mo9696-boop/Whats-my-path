@@ -40,7 +40,7 @@ describe('legacy harness', () => {
 
   it('exposes the legacy content arrays', () => {
     // The legacy in-browser fallback keeps its original careers minus the academic ones; careers.json now holds
-    // the 199 published careers, then the retired careers (unpublished, kept so old ids resolve).
+    // the 204 published careers, then the retired careers (unpublished, kept so old ids resolve).
     expect(legacy.run('null', 'JOBS.length')).toBe(50);
     expect(legacy.run('null', 'CATS.length')).toBe(9);
   });
@@ -98,10 +98,10 @@ describe('legacy harness', () => {
 });
 
 describe('extracted content', () => {
-  it('careers.json has the 199 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
+  it('careers.json has the 204 published careers of the catalogue first, then the retired ones, with unique slug ids', () => {
     const careers = readJson<{ id: string; published: boolean }[]>('content/seed/careers.json');
-    expect(careers.filter((c) => c.published)).toHaveLength(199);
-    expect(careers.slice(0, 199).every((c) => c.published)).toBe(true);
+    expect(careers.filter((c) => c.published)).toHaveLength(204);
+    expect(careers.slice(0, 204).every((c) => c.published)).toBe(true);
     expect(new Set(careers.map((c) => c.id)).size).toBe(careers.length);
     for (const c of careers) expect(c.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });

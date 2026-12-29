@@ -4718,8 +4718,8 @@
       "fr": "Chargé(e) d'affaires Europe / financement de l'innovation"
     },
     "description": {
-      "en": "Spot European and national calls for proposals, build consortia, write the applications, then handle the administrative and financial follow-up of funded projects. You work at a consultancy, an innovative company, an innovation cluster or an innovation agency.",
-      "fr": "Repérez les appels à projets européens et nationaux, montez les consortiums, rédigez les dossiers de candidature, puis assurez le suivi administratif et financier des projets retenus. Vous travaillez en cabinet de conseil, dans une entreprise innovante, un pôle de compétitivité ou une agence d'innovation."
+      "en": "Spot European and national calls for proposals, build consortia, write the applications, then handle the administrative and financial follow-up of funded projects. You work at a consultancy, a university, a research organisation, an innovation cluster or an innovation agency.",
+      "fr": "Repérez les appels à projets européens et nationaux, montez les consortiums, rédigez les dossiers de candidature, puis assurez le suivi administratif et financier des projets retenus. Vous travaillez en cabinet de conseil, dans une université, un organisme de recherche, un pôle de compétitivité ou une agence d'innovation."
     },
     "published": true
   },
@@ -5674,8 +5674,8 @@
       "fr": "Juriste contrats et innovation"
     },
     "description": {
-      "en": "Draft and negotiate the research, partnership, consortium, licence and service contracts that frame a company's projects. You advise engineering and sales teams within a legal department, with a law degree.",
-      "fr": "Rédigez et négociez les contrats de recherche, de partenariat, de consortium, de licence et de prestations qui encadrent les projets d'une entreprise. Vous conseillez les équipes d'ingénierie et commerciales au sein d'une direction juridique, avec un diplôme de droit."
+      "en": "Draft and negotiate the research, partnership, consortium, licence and service contracts that frame the projects of a company or a research institution. You advise engineering and sales teams within a legal department, most often with a law degree.",
+      "fr": "Rédigez et négociez les contrats de recherche, de partenariat, de consortium, de licence et de prestations qui encadrent les projets d'une entreprise ou d'un établissement de recherche. Vous conseillez les équipes d'ingénierie et commerciales au sein d'une direction juridique, le plus souvent avec un diplôme de droit."
     },
     "published": true
   },
@@ -5759,6 +5759,173 @@
     "description": {
       "en": "Take exhibitions from idea to opening: timeline, budget, suppliers, contracts and installation. You work for a foundation, a memorial museum or another cultural venue.",
       "fr": "Conduisez des expositions, de l'idée à l'ouverture : calendrier, budget, prestataires, contrats et montage. Vous travaillez dans une fondation, un musée de mémoire ou un autre lieu culturel."
+    },
+    "published": true
+  },
+  {
+    "id": "startup-founder-co-founder",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "strategy",
+      "partnerships",
+      "communication"
+    ],
+    "goals": [
+      "startup"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "chemistry",
+      "physics",
+      "eng",
+      "cs_data",
+      "env_sci",
+      "math",
+      "econ"
+    ],
+    "min_stage": 0,
+    "max_stage": 4,
+    "title": {
+      "en": "Founder of a research-based start-up",
+      "fr": "Fondateur(trice) de start-up issue de la recherche"
+    },
+    "description": {
+      "en": "Turn a research result into a product, customers and a company, from your own work or by joining a project that is looking for a partner. You share the decisions, the risk and the capital, with the support of a transfer body or an incubator.",
+      "fr": "Transformez un résultat de recherche en produit, en clients et en entreprise, à partir de vos travaux ou en rejoignant un projet qui cherche un associé. Vous partagez les décisions, le risque et le capital, avec l'appui d'une structure de transfert ou d'un incubateur."
+    },
+    "published": true
+  },
+  {
+    "id": "startup-support-officer-incubator",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "partnerships",
+      "strategy",
+      "communication"
+    ],
+    "goals": [
+      "startup",
+      "consulting",
+      "industry"
+    ],
+    "fields": [
+      "any"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Start-up support officer / incubator",
+      "fr": "Chargé(e) d'accompagnement de start-up / incubateur"
+    },
+    "description": {
+      "en": "Help researchers and entrepreneurs move from an idea to a company: checking the need, building the team, finding funding. You work in an incubator, a university, an engineering school or an industry cluster.",
+      "fr": "Aidez des chercheurs et des entrepreneurs à passer d'une idée à une entreprise : valider le besoin, construire l'équipe, trouver les financements. Vous travaillez dans un incubateur, une université, une école d'ingénieurs ou un pôle de compétitivité."
+    },
+    "published": true
+  },
+  {
+    "id": "maturation-project-manager",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "strategy",
+      "ops",
+      "synthesis"
+    ],
+    "goals": [
+      "startup",
+      "industry"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics",
+      "eng",
+      "cs_data",
+      "medicine",
+      "env_sci",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Technology maturation and detection officer",
+      "fr": "Chargé(e) de maturation et de détection de l'innovation"
+    },
+    "description": {
+      "en": "Spot laboratory results that could be useful to a company, then organise their development up to proof of concept. You work in a SATT, a research organisation or a university.",
+      "fr": "Repérez les résultats de laboratoire qui peuvent servir à une entreprise, puis organisez leur développement jusqu'à la preuve de concept. Vous travaillez dans une SATT, un organisme de recherche ou une université."
+    },
+    "published": true
+  },
+  {
+    "id": "research-partnerships-licensing-lead",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "partnerships",
+      "writing",
+      "strategy"
+    ],
+    "goals": [
+      "industry",
+      "startup",
+      "policy"
+    ],
+    "fields": [
+      "life_sci",
+      "chemistry",
+      "physics",
+      "eng",
+      "cs_data",
+      "law",
+      "medicine",
+      "env_sci",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Research and industry partnerships officer",
+      "fr": "Chargé(e) de partenariats entre recherche et entreprises"
+    },
+    "description": {
+      "en": "Connect laboratories and companies: find the partner, set up the project, negotiate and draft the contracts, from confidentiality to licensing. You work in a research organisation, a university or a transfer body.",
+      "fr": "Reliez des laboratoires et des entreprises : trouver le partenaire, monter le projet, négocier et rédiger les contrats, de la confidentialité à la licence. Vous travaillez dans un organisme de recherche, une université ou une structure de transfert."
+    },
+    "published": true
+  },
+  {
+    "id": "venture-capital-analyst",
+    "sector": "innovation-ip-funding",
+    "categories": [
+      "strategy",
+      "synthesis",
+      "partnerships"
+    ],
+    "goals": [
+      "startup",
+      "consulting"
+    ],
+    "fields": [
+      "life_sci",
+      "medicine",
+      "eng",
+      "cs_data",
+      "physics",
+      "econ",
+      "chemistry",
+      "env_sci",
+      "math"
+    ],
+    "min_stage": 1,
+    "max_stage": 4,
+    "title": {
+      "en": "Venture capital analyst",
+      "fr": "Analyste en capital-risque"
+    },
+    "description": {
+      "en": "Spot start-ups, study their technology, market and team, then help a fund decide whether to invest. You work in a specialised fund, a public fund or a group's investment arm.",
+      "fr": "Repérez des start-up, étudiez leur technologie, leur marché et leur équipe, puis aidez un fonds à décider d'investir. Vous travaillez dans un fonds spécialisé, un fonds public ou la filiale d'investissement d'un groupe."
     },
     "published": true
   },
@@ -7700,59 +7867,6 @@
     "published": false
   },
   {
-    "id": "maturation-project-manager",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "ops",
-      "strategy",
-      "partnerships"
-    ],
-    "goals": [
-      "startup",
-      "industry"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Maturation / Proof-of-Concept Project Manager",
-      "fr": "Chef(fe) de projet maturation"
-    },
-    "description": {
-      "en": "Steer a research-born technology towards proof of concept, managing budget, schedule, contractors and protection milestones. You prepare its transfer to a licensee or a start-up, within a technology transfer company.",
-      "fr": "Pilotez le développement d'une technologie issue de la recherche jusqu'à la preuve de concept, en gérant le budget, le calendrier, les prestataires et les étapes de protection. Vous préparez son transfert vers une licence ou une start-up, au sein d'une société de transfert de technologies."
-    },
-    "published": false
-  },
-  {
-    "id": "research-partnerships-licensing-lead",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "partnerships",
-      "strategy"
-    ],
-    "goals": [
-      "industry",
-      "startup"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 3,
-    "max_stage": 4,
-    "title": {
-      "en": "Research Partnerships & Licensing Lead",
-      "fr": "Responsable partenariats de recherche / licensing"
-    },
-    "description": {
-      "en": "Build and negotiate research partnerships, collaboration contracts and licence agreements between a company and its scientific partners. You work in a pharmaceutical, technology or industrial company, at the crossroads of R&D, legal and business development.",
-      "fr": "Construisez et négociez des partenariats de recherche, des contrats de collaboration et des accords de licence entre une entreprise et ses partenaires scientifiques. Vous travaillez dans une entreprise pharmaceutique, technologique ou industrielle, à l'interface entre la R&D, le juridique et le développement commercial."
-    },
-    "published": false
-  },
-  {
     "id": "venture-associate",
     "sector": "innovation-ip-funding",
     "categories": [
@@ -7776,33 +7890,6 @@
     "description": {
       "en": "Source and analyse deeptech or biotech start-ups, assess their technology, market and team, then take part in investment decisions and portfolio follow-up. You work at a venture capital fund or the corporate venture arm of an industrial group.",
       "fr": "Repérez et analysez des start-up deeptech ou biotech, évaluez leur technologie, leur marché et leur équipe, puis participez aux décisions d'investissement et au suivi des participations. Vous travaillez dans un fonds de capital-risque ou la branche d'investissement d'un groupe industriel."
-    },
-    "published": false
-  },
-  {
-    "id": "startup-support-officer-incubator",
-    "sector": "innovation-ip-funding",
-    "categories": [
-      "partnerships",
-      "strategy",
-      "communication"
-    ],
-    "goals": [
-      "startup",
-      "consulting"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 1,
-    "max_stage": 4,
-    "title": {
-      "en": "Startup Incubator / Venture Builder Manager",
-      "fr": "Responsable accompagnement start-up / incubation"
-    },
-    "description": {
-      "en": "Support founders and young innovative companies, from idea validation to fundraising, by organising mentoring, training and introductions. You work at an incubator, an accelerator or a venture studio.",
-      "fr": "Accompagnez des porteurs de projets et de jeunes entreprises innovantes, de la validation de leur idée à la levée de fonds, en organisant mentorat, formations et mises en relation. Vous travaillez dans un incubateur, un accélérateur ou un studio de création de start-up."
     },
     "published": false
   },
@@ -8389,40 +8476,6 @@
     "max_stage": 4
   },
   {
-    "id": "venture-capital-analyst",
-    "sector": "Finance & VC",
-    "categories": [
-      "strategy",
-      "data",
-      "synthesis"
-    ],
-    "goals": [
-      "startup",
-      "industry"
-    ],
-    "fields": [
-      "life_sci",
-      "medicine",
-      "chemistry",
-      "physics",
-      "eng",
-      "cs_data",
-      "env_sci",
-      "math"
-    ],
-    "min_stage": 2,
-    "title": {
-      "en": "Venture Capital Analyst",
-      "fr": "Analyste capital-risque"
-    },
-    "description": {
-      "en": "Evaluate biotech and life science investment opportunities - conducting due diligence, building models, and assessing scientific and commercial merit. You fund tomorrow's breakthroughs.",
-      "fr": "Évaluez des opportunités d'investissement en biotechnologies et sciences du vivant : due diligence, construction de modèles et analyse de la valeur scientifique et commerciale. Vous financez les percées de demain."
-    },
-    "published": false,
-    "max_stage": 4
-  },
-  {
     "id": "research-director",
     "sector": "Academia",
     "categories": [
@@ -8471,32 +8524,6 @@
     "description": {
       "en": "Inform public policy with scientific evidence - advising government, parliamentary bodies, or intergovernmental organizations. Research that matters beyond the lab.",
       "fr": "Éclairez l'action publique par les connaissances scientifiques, en conseillant un gouvernement, des instances parlementaires ou des organisations intergouvernementales. Une recherche qui compte au-delà du laboratoire."
-    },
-    "published": false,
-    "max_stage": 4
-  },
-  {
-    "id": "startup-founder-co-founder",
-    "sector": "Industry",
-    "categories": [
-      "strategy",
-      "partnerships",
-      "communication"
-    ],
-    "goals": [
-      "startup"
-    ],
-    "fields": [
-      "any"
-    ],
-    "min_stage": 0,
-    "title": {
-      "en": "Startup Founder / Co-founder",
-      "fr": "Fondateur / Cofondateur de start-up"
-    },
-    "description": {
-      "en": "Build a company from a scientific or technological idea - validating the market, assembling a team, and raising funding. Demands resilience, vision, and a tolerance for uncertainty.",
-      "fr": "Créez une entreprise à partir d'une idée scientifique ou technologique : valider le marché, constituer une équipe et lever des fonds. Cela demande de la résilience, de la vision et une bonne tolérance à l'incertitude."
     },
     "published": false,
     "max_stage": 4

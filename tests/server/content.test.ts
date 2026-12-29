@@ -15,13 +15,13 @@ const get = (path: string) => new Request(`http://x${path}`);
 const jbody = async (r: Response | Promise<Response>): Promise<any> => (await r).json();
 
 describe('GET /api/content/:quiz', () => {
-  it('returns the diagnostic quiz with its 18 questions, 199 published careers and countries', async () => {
+  it('returns the diagnostic quiz with its 18 questions, 204 published careers and countries', async () => {
     const res = await content(get('/api/content/diagnostic'), depsWith(), { quiz: 'diagnostic' });
     expect(res.status).toBe(200);
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const body = await jbody(res);
     expect(body.quiz.questions).toHaveLength(18);
-    expect(body.careers).toHaveLength(199);
+    expect(body.careers).toHaveLength(204);
     expect(body.specialties.chemistry).toContain('orgchem');
     expect(body.countries).toEqual(loadCountries());
     expect(typeof body.careers[0].title).toBe('string');
@@ -60,7 +60,7 @@ describe('GET /api/content/:quiz', () => {
   it('omits unpublished careers', async () => {
     const id = loadSeedContent().careers[0].id;
     const body = await jbody(content(get('/api/content/diagnostic'), depsWith(id), { quiz: 'diagnostic' }));
-    expect(body.careers).toHaveLength(198);
+    expect(body.careers).toHaveLength(203);
     expect(body.careers.some((c: { id: string }) => c.id === id)).toBe(false);
   });
 });
@@ -116,7 +116,7 @@ describe('GET /api/careers', () => {
     const res = await careersList(get('/api/careers'), depsWith(id), {});
     expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
     const list = await jbody(res);
-    expect(list).toHaveLength(198);
+    expect(list).toHaveLength(203);
     expect(Object.keys(list[0]).sort()).toEqual(['description', 'id', 'sector', 'title']);
     expect(list.some((c: { id: string }) => c.id === id)).toBe(false);
   });
