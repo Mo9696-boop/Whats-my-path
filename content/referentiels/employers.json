@@ -7,9 +7,9 @@
     "en": "hyaluronic acid and biopolymers for healthcare, in Javené",
     "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/ingenieur-developpement-analytique-3384e1",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Ingénieur Développement Analytique, permanent, Javené, company job page, posted 23 Jan 2026; master's or PhD, five years' experience.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Delpharm",
@@ -27,9 +27,9 @@
     "en": "pharmaceutical testing and quality control, in Villeneuve-la-Garenne",
     "url": "https://jobs.smartrecruiters.com/SGS/743999773721128-cdi-chef-de-projet-developpement-analytique-h-f-",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Chef de projet développement analytique, permanent, Villeneuve-la-Garenne, company job page, no date shown; validation and transfer protocols.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "ATV Technologies",
@@ -479,9 +479,9 @@
     "en": "banking and insurance, in Brest",
     "url": "https://www.hellowork.com/fr-fr/emplois/86733670.html",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Personal data protection lawyer, 7-month fixed-term, Brest; digital law master's expected; published 22 December 2026.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Filigran",
@@ -489,9 +489,9 @@
     "en": "cybersecurity software publisher, in Paris",
     "url": "https://jobs.accel.com/companies/filigran-2-fb1214da-2ff2-42d3-b42e-ca556d1d4930/jobs/64609304-senior-legal-counsel",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Senior Legal Counsel, permanent, Paris or remote: SaaS and data processing agreements, privacy and AI compliance; dated January 2026.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Citeo",
@@ -523,9 +523,9 @@
     "en": "animal health medicines and products, post in Paris",
     "url": "https://freehire.me/jobs/charge-de-projet-marketing-digital-groupe-h-f-vetoquinol-v4t6mdoz",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Chargé de Projet Marketing Digital Groupe, permanent, Paris, posted 27 Nov 2026; runs group digital campaigns and projects. Aggregator copy of the ad.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "bioMérieux",
@@ -641,9 +641,9 @@
     "en": "laboratory and field testing of pesticides, in the Gers",
     "url": "https://www.smartrecruiters.com/Eurofins/744000075013267",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Company ad 'Principal Investigator - Terrestrial Ecotoxicology', Fourcès (Gers), full-time, no date noted.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Anses",
@@ -827,9 +827,9 @@
     "en": "defence electronics, aerospace and cybersecurity, Mérignac site",
     "url": "https://freehire.me/jobs/stage-analyste-geopolitique-et-surete-de-defense-f-h-thales-cka4zajc",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Internship ad 'Analyste Géopolitique et Sûreté de Défense', Mérignac near Bordeaux, posted 3 Dec 2026.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    }
   ]
  },
@@ -1572,6 +1572,16 @@
  "ngo-meal-officer": {
   "employers": [
    {
+    "name": "Groupe URD",
+    "fr": "évaluation et amélioration de l'aide humanitaire, à Plaisians dans la Drôme",
+    "en": "evaluation and improvement of humanitarian aid, in Plaisians, south-east France",
+    "url": "https://www.urd.org/fr/le-groupe-urd/equipe/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page: about ten research and evaluation officers, one of them lead on quality and accountability. Head office in Plaisians on the contact page.",
+    "checked": "2026-12-29"
+   },
+   {
     "name": "Solidarités International",
     "fr": "aide humanitaire, eau et sécurité alimentaire, siège à Clichy",
     "en": "humanitarian aid, water and food security, head office in Clichy",
@@ -1867,9 +1877,9 @@
     "en": "start-up exploring for natural hydrogen, in Grenoble",
     "url": "https://bevjobs.breakthroughenergy.org/companies/mantle8-2/jobs/90549364-ip-counsel",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "IP Counsel, Grenoble, reporting to the CTO: runs day-to-day IP strategy, follows filed patents, coordinates outside patent firms.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Ouest Valorisation",
@@ -2171,9 +2181,9 @@
     "en": "hyaluronic acid and biopolymers for healthcare, in Javené",
     "url": "https://careers.werecruit.io/fr/htl-biotechnology/offres/ingenieur-rd-362782",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Ingénieur R&D, permanent, Javené, company job page, posted 9 June 2026; asks for a PhD in chemistry, materials or polymers.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Sanofi",
@@ -2452,6 +2462,26 @@
  "regulatory-compliance-officer-prrc": {
   "employers": [
    {
+    "name": "BOYDSense",
+    "fr": "suivi du diabète par l'analyse du souffle, à Toulouse",
+    "en": "diabetes monitoring through breath analysis, in Toulouse",
+    "url": "https://boydsense.com/our-team/",
+    "kind": "company",
+    "closed": false,
+    "proof": "Team page: the Head of Quality Assurance & Regulatory Affairs, a pharmacist, is the PRRC. BOYDSense SAS address in Toulouse in the site footer.",
+    "checked": "2026-12-29"
+   },
+   {
+    "name": "Eurofins Medical Device Consulting",
+    "fr": "conformité réglementaire pour les fabricants de dispositifs médicaux",
+    "en": "regulatory compliance for medical device manufacturers",
+    "url": "https://www.eurofins.com/fr-fr/services-biopharmaceutiques/services-pour-dispositifs-medicaux/conseil/gestion-qara-et-prrc/",
+    "kind": "company",
+    "closed": false,
+    "proof": "French company page: provides PRRC services to manufacturers without an in-house PRRC, carried out by its own regulatory professionals. No city stated.",
+    "checked": "2026-12-29"
+   },
+   {
     "name": "MID",
     "fr": "dispositifs pour la chirurgie de l'obésité, en Auvergne-Rhône-Alpes",
     "en": "devices for obesity surgery, in Auvergne-Rhône-Alpes",
@@ -2521,9 +2551,9 @@
     "en": "physical measurement sensors and instrumentation",
     "url": "https://www.hellowork.com/fr-fr/emplois/85895004.html",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Ingénieur Technico Commercial Capteurs & Instrumentation, permanent, Saint-Aubin (listed under department 39).",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "ABB",
@@ -2737,9 +2767,9 @@
     "en": "prevention and mental health at work, in Paris",
     "url": "https://careers.werecruit.io/fr/qualisocial/offres/consultante-qvctrps---prevention-primaire--secondaire-f28fc1",
     "kind": "ad",
-    "closed": false,
+    "closed": true,
     "proof": "Own ad 'Consultant(e) QVCT/RPS - Prévention Primaire & Secondaire', permanent, Paris, updated 28 April 2026.",
-    "checked": "2026-12-27"
+    "checked": "2026-12-29"
    },
    {
     "name": "Empreinte Humaine",
