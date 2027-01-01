@@ -542,8 +542,8 @@ ${header('/metiers/')}
 <main class="wide">
 <h1>${both('Les métiers après une thèse', "Careers after a PhD")}</h1>
 <p class="lead">${both(
-    `Il y a une vie après le labo, et elle porte au moins ${n} noms. Pour chaque métier${NB}: le diplôme et l'expérience demandés, une fiche de poste type, les offres, les pièges. Et le salaire, quand une source fiable existe (ce n'est pas toujours le cas).`,
-    `There is life after the lab, and it goes by at least ${n} names. For each career: the degree and experience asked for, a typical job ad, job offers, pitfalls. And the salary, when a reliable source exists (not always, alas).`,
+    `Ce que vous avez appris en recherche sert aussi ailleurs, dans au moins ${n} métiers. Pour chaque métier${NB}: le diplôme et l'expérience demandés, une fiche de poste type, les offres, les pièges. Et le salaire, quand une source fiable existe (ce n'est pas toujours le cas).`,
+    `What you learned in research is useful elsewhere too, in at least ${n} careers. For each career: the degree and experience asked for, a typical job ad, job offers, pitfalls. And the salary, when a reliable source exists (not always, alas).`,
   )}</p>
 
 <div class="filters" role="search">
