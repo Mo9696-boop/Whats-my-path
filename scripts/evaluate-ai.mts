@@ -11,7 +11,7 @@ const LANES = 7;
 const MODEL = '@cf/openai/gpt-oss-120b';
 const arg = (k: string) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : undefined);
 const { env, dispose } = await getPlatformProxy<{ AI: AiBinding }>();
-const ai = makeWorkersAiProvider(env.AI, MODEL);
+const ai = makeWorkersAiProvider(env.AI, MODEL, 40_000);
 const cases = aiCases(JSON.parse(readFileSync('public/metiers/data/ai-engineer.json', 'utf8'))).filter((c) => !arg('--only') || c.id.startsWith(arg('--only')!));
 const rows = await Promise.all(
   [0, 1, 2, 3, 4, 5, 6].map(async (lane) => {

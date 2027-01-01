@@ -2,7 +2,7 @@ import { z } from 'zod';
 import type { AnalysisSections } from '../../engine/types';
 import type { AiInput, AiProvider } from './provider';
 import { buildPrompt } from './prompt';
-import { sectionsSchema } from './gemini';
+import { sectionsIn } from './gemini';
 import type { AiTask, AiTaskResult, TaskRunner } from './task';
 
 export const MISTRAL_TIMEOUT_MS = 25_000;
@@ -26,7 +26,7 @@ export const MISTRAL_SCHEMA = {
 /** The personal analysis as a generic structured task. */
 export function analysisTask(input: AiInput): AiTask<AnalysisSections> {
   const { system, user } = buildPrompt(input);
-  return { name: 'analysis', system, user, schema: MISTRAL_SCHEMA, parse: sectionsSchema, temperature: 0.7, maxTokens: 4096 };
+  return { name: 'analysis', system, user, schema: MISTRAL_SCHEMA, parse: sectionsIn(input.lang), temperature: 0.7, maxTokens: 4096 };
 }
 
 const envelopeSchema = z.object({

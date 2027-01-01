@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { Lang } from '../../engine/types';
+import { isIn } from './language';
 import { list, obj, str, type AiTask, type TaskRunner } from './task';
 import { block, fold, rules, text } from './tool-tasks';
 
@@ -107,7 +108,8 @@ export function readAdTask(i: { lang: Lang; ad: string }): AiTask<AdReading> {
         return { role: o.role, isAd: o.is_ad, scam: o.scam, requirements: o.is_ad ? requirements.slice(0, MAX_REQUIREMENTS) : [], keywords: o.is_ad ? [...keywords.values()].slice(0, 12) : [] };
       })
       // an ad that yields nothing usable is a failed answer: the next model is tried
-      .refine((o) => !o.isAd || o.scam || o.requirements.length > 0),
+      .refine((o) => !o.isAd || o.scam || o.requirements.length > 0)
+      .refine((o) => isIn(i.lang, o.requirements.map((r) => r.label).join(' ; '))),
   };
 }
 
@@ -154,7 +156,7 @@ export function assessTask(i: { lang: Lang; cv: string; requirements: Requiremen
           const claimed = x!.status !== 'absent';
           const proof = claimed ? findQuote(x!.proof, i.cv) : null;
           const status = proof === null ? 'absent' : x!.status;
-          return { status, proof: proof ?? '', unproved: claimed && proof === null, gap: status === 'partial' ? text(800).safeParse(x!.gap).data ?? '' : '' };
+          return { status, proof: proof ?? '', unproved: claimed && proof === null, gap: status === 'partial' && isIn(i.lang, x!.gap) ? text(800).safeParse(x!.gap).data ?? '' : '' };
         }),
       ),
   };

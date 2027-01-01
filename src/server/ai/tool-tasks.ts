@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import type { Lang } from '../../engine/types';
 import type { CareerSheet } from '../career-sheet';
+import { isIn } from './language';
 import { escapeUserText } from './prompt';
 import { list, obj, str, type AiTask } from './task';
 import cvTerms from '../../../content/seed/cv-terms.json';
@@ -8,7 +9,8 @@ import dictFr from '../../../content/text/fr/dictionary.json';
 import dictEn from '../../../content/text/en/dictionary.json';
 
 // The structured tasks behind /cv and /entretien (those of /offre are in cv-match.ts). What a prompt asks for is also checked here in code:
-// a number must be in the original CV line.
+// a number must be in the original CV line, and the answer must be in the reader's language. Examples given to the model are in that
+// language only: a French example in an English request makes it answer in French.
 
 /** Lowercase, no accents, straight apostrophes, single spaces. */
 export function fold(s: string): string {
@@ -90,9 +92,9 @@ export function cvLineTask(i: { lang: Lang; line: string; target: string }): AiT
       'You rewrite one passage of an academic CV so that a company recruiter outside research understands it.',
       ...rules(i.lang, ''),
       'versions: 2 or 3 different rewrites of the same passage, each one or two CV lines at most, starting with an action noun or verb. Each covers the main facts of the passage but puts a different one first. angle: what that version puts first, in two to four words.',
-      'Rephrase, never add. Every element of a version must restate something written in the original. Do not list tasks the person probably did (planning experiments, validating data, coordinating partners, writing protocols) unless the original says so: propose those under "missing" instead. No concluding clause about what it shows ("demonstrating...", "démontrant...", "garantissant...").',
-      ' Where a figure or result would make the line stronger but is absent, put a placeholder in square brackets that names it, such as [nombre de personnes] or [number of people]. Never write a number that is not in the original.',
-      'Translate, do not only reorder: a recruiter must understand without knowing the university. Say what kind of contract or project it was, what was studied in plain words, and turn academic nouns into the company wording of the glossary when one is given. A bare "thèse", "PhD" or "postdoc" may appear once at most, never as the main verb of the line. In French, start with a noun (Conduite, Analyse, Encadrement, Rédaction), not an infinitive. No pronoun ("je", "vous", "I", "you").',
+      `Rephrase, never add. Every element of a version must restate something written in the original. Do not list tasks the person probably did (planning experiments, validating data, coordinating partners, writing protocols) unless the original says so: propose those under "missing" instead. No concluding clause about what it shows (${i.lang === 'fr' ? '"démontrant...", "garantissant..."' : '"demonstrating...", "ensuring..."'}).`,
+      `Where a figure or result would make the line stronger but is absent, put a placeholder in square brackets that names it, such as ${i.lang === 'fr' ? '[nombre de personnes]' : '[number of people]'}. Never write a number that is not in the original.`,
+      `Translate, do not only reorder: a recruiter must understand without knowing the university. Say what kind of contract or project it was, what was studied in plain words, and turn academic nouns into the company wording of the glossary when one is given. A bare "thèse", "PhD" or "postdoc" may appear once at most, never as the main verb of the line. ${i.lang === 'fr' ? 'Start with a noun (Conduite, Analyse, Encadrement, Rédaction), not an infinitive. No pronoun ("je", "vous").' : 'No pronoun ("I", "you").'}`,
       'Example of the limit. Original: "Supervision of an intern". Right: "Supervised one intern in [topic]". Wrong: "Supervised one intern: set goals, weekly follow-up, final review", because the original says none of that.',
       'Do not inflate: a contribution stays a contribution, one supervised student is not a managed team, a postdoc is a fixed-term research contract. When the glossary would overstate the original, keep the plain wording.',
       'missing: up to 4 precise facts linked to this passage that would help a recruiter, for the person to add if true, each a few words.',
@@ -109,9 +111,9 @@ export function cvLineTask(i: { lang: Lang; line: string; target: string }): AiT
         missing: z.array(text(300)).max(10),
       })
       .transform((o) => ({
-        versions: o.versions.filter((v) => numbersComeFrom(v.line, i.line) && !/(^|[^\p{L}])(vous|je|j['’]ai|nous|votre|vos)(?!\p{L})/iu.test(v.line)).slice(0, 3),
+        versions: o.versions.filter((v) => numbersComeFrom(v.line, i.line) && isIn(i.lang, `${v.line} ${v.angle}`) && !/(^|[^\p{L}])(vous|je|j['’]ai|nous|votre|vos)(?!\p{L})/iu.test(v.line)).slice(0, 3),
         terms,
-        missing: o.missing.slice(0, 4).map((m) => m.replace(/^\[|\]$/g, '')),
+        missing: o.missing.filter((m) => isIn(i.lang, m)).slice(0, 4).map((m) => m.replace(/^\[|\]$/g, '')),
       }))
       .refine((o) => o.versions.length > 0, 'no usable version'),
   };
@@ -169,7 +171,7 @@ export function interviewTask(i: { lang: Lang; sheet: CareerSheet; profile: stri
       'No question that would fit any job ("your strengths and weaknesses", "tell me about yourself", "why do you want to leave research").',
       'A question must not presume the person has already done the tasks of this job: ask how they would do it, or ask for a comparable experience.',
       'question: as it would be asked aloud. why: one sentence on what the interviewer checks. prepare: two sentences at most on what to prepare: which kind of real experience to pick and what to say about it.',
-      'If <user_text> is given, connect "prepare" to what it says. If it is not given, you know nothing about the person: word "prepare" as a search in their experience (in French "Cherchez dans votre parcours…", "Si vous n\'avez pas…"), never as something they did ("votre projet", "que vous avez automatisé"), and say what to answer when they have never done it.',
+      `If <user_text> is given, connect "prepare" to what it says. If it is not given, you know nothing about the person: word "prepare" as a search in their experience (${i.lang === 'fr' ? '"Cherchez dans votre parcours…", "Si vous n\'avez pas…"' : '"Look in your experience for…", "If you have never…"'}), never as something they did (${i.lang === 'fr' ? '"votre projet", "que vous avez automatisé"' : '"your project", "the tool you automated"'}), and say what to answer when they have never done it.`,
     ].join('\n'),
     user: [
       `Career: ${c.title}`,
@@ -179,10 +181,13 @@ export function interviewTask(i: { lang: Lang; sheet: CareerSheet; profile: stri
       part('Skills and tools', c.skills.map((s) => s.text)),
       part('Pitfalls for researchers', c.pitfalls),
       i.profile ? `\n${block('user_text', i.profile)}` : '',
+      i.lang === 'fr' ? '\nquestion, why et prepare : tout en français.' : '\nquestion, why and prepare: all three entirely in English, even if the text above is in another language.',
     ].join('\n'),
     schema: obj({ questions: list(obj({ question: str, why: str, prepare: str })) }),
     parse: z
-      .object({ questions: z.array(z.object({ question: text(500), why: text(600), prepare: text(900) })).min(4).max(12) })
-      .transform((o) => ({ questions: o.questions.slice(0, 6) })),
+      .object({ questions: z.array(z.object({ question: text(500), why: text(600), prepare: text(900) })).max(12) })
+      // a question with a part in the other language is dropped; too few left and the next model is tried
+      .transform((o) => ({ questions: o.questions.filter((q) => [q.question, q.why, q.prepare].every((s) => isIn(i.lang, s))).slice(0, 6) }))
+      .refine((o) => o.questions.length >= 4),
   };
 }

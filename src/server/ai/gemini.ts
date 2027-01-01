@@ -1,6 +1,7 @@
 import { z } from 'zod';
-import type { AnalysisSections } from '../../engine/types';
+import type { AnalysisSections, Lang } from '../../engine/types';
 import type { AiInput, AiProvider } from './provider';
+import { isIn } from './language';
 import { buildPrompt } from './prompt';
 
 const RETRY_PAUSE_MS = 1_500;
@@ -21,6 +22,10 @@ export const sectionsSchema = z.object({
   challenge: section,
   nextSteps: z.array(section).min(1).max(8),
 }) satisfies z.ZodType<AnalysisSections>;
+
+/** The same, refused when a section is in the other language: the next model is tried. */
+export const sectionsIn = (lang: Lang) =>
+  sectionsSchema.refine((o) => [o.opening, o.strengths, o.careerFit, o.challenge, ...o.nextSteps].every((s) => isIn(lang, s)));
 
 const envelopeSchema = z.object({
   candidates: z
@@ -153,7 +158,7 @@ export function makeGeminiProvider(apiKey: string, model: string, timeoutMs = GE
       } catch {
         return fail('model output is not JSON');
       }
-      const sections = sectionsSchema.safeParse(parsed);
+      const sections = sectionsIn(input.lang).safeParse(parsed);
       if (!sections.success) return fail('model output does not match the analysis schema');
 
       return {

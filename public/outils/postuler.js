@@ -5,7 +5,7 @@
   var T = {
     fr: {
       wait: { offre: "Comparaison en cours. Cela peut prendre jusqu'à une minute.", cv: 'Traduction en cours…', entretien: 'Préparation des questions…' },
-      done: 'Voici le résultat.',
+      done: 'Voici le résultat.', redo: 'La réponse est en anglais. Relancez la demande pour l’avoir en français.',
       short: { ad: "Collez le texte de l'annonce : il faut au moins 200 caractères.", cv: 'Joignez votre CV ou collez son texte : il faut au moins 200 caractères.', line: 'Collez une ligne de CV, au moins 15 caractères.', career: 'Choisissez un métier.' },
       long: { ad: "L'annonce est trop longue : gardez les missions et le profil recherché.", cv: 'Votre CV est trop long : 10 000 caractères au maximum. Retirez par exemple la liste de publications.' },
       rate: "Vous avez atteint la limite de demandes pour cette heure. Réessayez dans une heure.",
@@ -37,7 +37,7 @@
     },
     en: {
       wait: { offre: 'Comparing. This can take up to a minute.', cv: 'Translating…', entretien: 'Preparing the questions…' },
-      done: 'Here is the result.',
+      done: 'Here is the result.', redo: 'The answer is in French. Run it again to get it in English.',
       short: { ad: 'Paste the text of the ad: at least 200 characters are needed.', cv: 'Attach your CV or paste its text: at least 200 characters are needed.', line: 'Paste a CV line, at least 15 characters.', career: 'Choose a career.' },
       long: { ad: 'The ad is too long: keep the responsibilities and the profile wanted.', cv: 'Your CV is too long: 10,000 characters at most. Remove the list of publications, for example.' },
       rate: 'You have reached the limit of requests for this hour. Try again in an hour.',
@@ -73,6 +73,7 @@
   var tool = form.getAttribute('data-tool'), select = document.getElementById('career'), sheetEl = document.getElementById('sheet');
   var busy = false, sheet = null, wanted = '';
   var MIN = { ad: 200, cv: 200, line: 15 };
+  var shown = null; // language of the answer on the page
   var last = null; // /offre: the last ad compared, its reading and its score before any correction by hand
 
   function nb(s, l) { s = String(s); return (l || lang) === 'fr' ? s.replace(/ ([;:!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : s; }
@@ -200,16 +201,20 @@
     var button = form.querySelector('.go'), ctl = new AbortController(), timer = setTimeout(function () { ctl.abort(); }, 90000);
     var askedCareer = body.career, again = last && last.ad === body.ad && last.lang === lang ? last : null;
     if (again) body.reading = again.reading; // same ad: the same list of requirements, so the two scores compare
-    busy = true; button.setAttribute('aria-disabled', 'true'); out.hidden = true; say(T[lang].wait[tool]);
+    busy = true; button.setAttribute('aria-disabled', 'true'); shown = null; out.hidden = true; say(T[lang].wait[tool]);
     fetch('/api/tools/' + tool, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: ctl.signal })
       .then(function (res) { return res.json().then(function (d) { return { status: res.status, d: d }; }); })
       .then(function (r) {
         if (r.status === 200 && r.d.result) {
           if (select && select.value !== askedCareer) { say(''); return; } // another career was chosen meanwhile
+          // everything around the answer is in the language it was asked in, even if the reader switched meanwhile
+          var now = lang; lang = shown = body.lang;
           out.textContent = ''; out.lang = lang;
           var n = RENDER[tool](r.d.result, again ? again.score : null);
           last = tool === 'offre' && typeof n === 'number' ? { ad: body.ad, lang: body.lang, reading: r.d.reading, score: n } : null;
           add(out, el('p', 'hint', T[lang][tool === 'offre' ? 'aiOffer' : 'ai']));
+          lang = now;
+          if (lang !== shown) { say(T[lang].redo); return; } // kept hidden: switching back shows it
           out.hidden = false; say(T[lang].done);
           out.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
           out.focus({ preventScroll: true });
@@ -235,7 +240,7 @@
       el('h2', '', T[lang].ask), bullets(c.notForYou));
   }
   function choose(id) {
-    wanted = id; sheet = null; out.hidden = true; say(''); form.hidden = !id; renderSheet();
+    wanted = id; sheet = null; shown = null; out.hidden = true; say(''); form.hidden = !id; renderSheet();
     try { history.replaceState(null, '', id ? '?metier=' + encodeURIComponent(id) : location.pathname); } catch (e) { /* ignored */ }
     if (!id) return;
     fetch('/metiers/data/' + encodeURIComponent(id) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); })
@@ -245,7 +250,8 @@
 
   // called by the page's language script, once at load and at each switch
   window.onLang = function (l) {
-    lang = l; meters(); if (!busy) say('');
+    lang = l; meters(); if (!busy) say(shown && shown !== l ? T[l].redo : '');
+    if (shown) out.hidden = shown !== l; // an answer stays in its language: never under titles in the other
     var gs = document.querySelectorAll('optgroup');
     for (var i = 0; i < gs.length; i++) gs[i].label = gs[i].getAttribute('data-l' + l);
     if (select) renderSheet();

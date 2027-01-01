@@ -51,6 +51,7 @@ function userText(input: AiInput): string {
     OPEN,
     escapeUserText(input.freeText),
     CLOSE,
+    input.lang === 'fr' ? 'Écris les cinq sections en français.' : 'Write the five sections in English, even if the text above is in another language.',
   ].join('\n');
 }
 
