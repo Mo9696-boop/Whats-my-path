@@ -163,7 +163,7 @@ export function dictionaryPage(data) {
   };
   const extraCss = `.filters{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:1.75rem 0 .5rem}
 .filters label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--ink);gap:4px}
-.filters input,.filters select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.filters input,.filters select{font:inherit;font-size:16px;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
 .filters input{width:280px}
 .count{font-size:14px;margin:.25rem 0 .5rem}
 .dcat[hidden],.term[hidden]{display:none}

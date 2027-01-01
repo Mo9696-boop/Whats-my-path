@@ -412,6 +412,11 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
   .now{grid-template-columns:1fr}.now .link-btn{grid-column:1;grid-row:auto;justify-self:start}
   .trail{grid-template-columns:repeat(6,1fr)}
   .map-b{grid-template-columns:1fr 56px;gap:4px 14px;padding:12px 0}.map-t{grid-column:1/-1;grid-row:2}
+  /* the way forward stays in sight under a long list of answers */
+  .foot{position:sticky;bottom:0;z-index:5;margin:20px calc(var(--pad)*-1) 0;padding:10px var(--pad);background:#FAFBF8;border-top:1px solid var(--line)}
+  .foot:has(#skip-btn){gap:8px 12px}.foot:has(#skip-btn) .foot-r{display:contents}.foot:has(#skip-btn) .btn-ghost{min-height:44px;padding-block:8px}.foot:has(#skip-btn) #nxt{width:100%}
+  body:has(#free-text:focus) .foot{position:static}
+  html:has(body.in-quiz){scroll-padding-bottom:90px}
 }
 
 @media (max-width:560px){
@@ -419,6 +424,10 @@ main noscript{display:block;padding:48px 0;max-width:60ch}main noscript p+p{marg
   .intro{min-height:max(380px,calc(100svh - 230px))}
   .intro-stats{gap:22px}
   .opt{padding:12px 13px;gap:11px}
+  .tabs{gap:14px}
+  .tabs:has(#t-paths[aria-selected="true"]),.tabs:has(#t-plan[aria-selected="true"]){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0003);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0003)}
+  .scale-r{display:grid;grid-template-columns:repeat(5,1fr)}.scale-b{width:100%;grid-row:1}
+  .scale-r span:first-child{grid-row:2;grid-column:1/4}.scale-r span:last-child{grid-row:2;grid-column:4/6;text-align:right}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -1625,6 +1634,7 @@ function render(){
   if(!state.view&&!state.loading&&state.step<=FREE_STEP&&state.location){
     saveDraft();html+=`<p class="draft">${tt('draftNote')} <button type="button" class="link-btn" id="draft-clear">${tt('draftClear')}</button></p>`;
   }
+  const hadFollow=!!a.querySelector('[data-follow]');
   a.innerHTML=html.replace(/—/g,' - ');
   bind();
   if(state.loading)startLoading();
@@ -1635,6 +1645,11 @@ function render(){
   }else if(fk){
     const el=a.querySelector(`[data-focus="${CSS.escape(fk)}"]`);if(el)el.focus({preventScroll:true});
   }else if(wasQh){const h=document.getElementById('qh');if(h)h.focus({preventScroll:true});}
+  if(!changed){ // not tied to the focus: a tap on an iPhone does not focus a button
+    // a choice opened a second question below: bring it into view, or it stays unseen on a phone
+    const f=hadFollow?null:a.querySelector('[data-follow]')?.closest('[role="group"]');
+    if(f&&f.getBoundingClientRect().bottom>innerHeight-90)f.previousElementSibling.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'});
+  }
 }
 
 // The result is computed by the server only. When it cannot answer, the answers stay in memory for another try.
