@@ -89,11 +89,29 @@ describe('pages', () => {
 });
 
 describe('open services (fixtures)', () => {
-  const kept = fixture.employers.map(Sources.employer);
+  const kept = fixture.employers.map((e: object) => Sources.employer(e, '69'));
   it('keeps the establishment that matches, and drops universities and public research bodies', () => {
     expect(kept[0]).toMatchObject({ name: 'ENTREPRISE FICTIVE', city: 'LYON', size: [20, 49], url: 'https://annuaire-entreprises.data.gouv.fr/entreprise/000000001' });
+    expect(kept[0]).toMatchObject({ siteSize: [10, 19], hq: 'PARIS', sizeYear: '2024' });
     expect(kept.slice(1)).toEqual([null, null, null]);
     expect(JSON.stringify(kept)).not.toContain('PERSONNE FICTIVE');
+  });
+  it('leaves out a company whose site in the département is closed or has no staff', () => {
+    const [e] = fixture.employers, closed = { ...e, matching_etablissements: [e.matching_etablissements[0]] };
+    expect(Sources.employer(closed, '69')).toBeNull();
+    expect(Sources.employer({ ...e, matching_etablissements: [{ ...e.matching_etablissements[1], tranche_effectif_salarie: '00' }] }, '69')).toBeNull();
+    expect(Sources.employer({ ...e, etat_administratif: 'C' }, '69')).toBeNull();
+    const masked = { ...e.matching_etablissements[1], libelle_commune: '[PROTÉGÉ]', code_postal: '[NON-DIFFUSIBLE]' };
+    expect(Sources.employer({ ...e, matching_etablissements: [masked] }, '69')).toMatchObject({ city: null, postcode: null });
+    expect(Sources.employer({ ...e, matching_etablissements: [masked, e.matching_etablissements[1]] }, '69')).toMatchObject({ city: 'LYON' });
+    expect(Sources.employer(closed, '')).toMatchObject({ city: 'PARIS', hq: null, siteSize: null });
+  });
+  it('removes companies in liquidation and flags the other court procedures', () => {
+    const rec = (s: string, nature: string, more = '') => ({ registre: [s], dateparution: '2026-12-04', url_complete: 'https://www.bodacc.fr/x', jugement: JSON.stringify({ nature, complementJugement: more }) });
+    const n = Sources.notices([rec('000000001', "Jugement d'ouverture d'une procédure de sauvegarde"), rec('000000002', 'Jugement arrêtant un plan de cession'), rec('000000003', 'Autre jugement', 'conversion en liquidation judiciaire'), rec('000000004', "Jugement d'interdiction de gérer"), { registre: ['000000005'], jugement: '{' }]);
+    expect(n['000000001']).toMatchObject({ gone: false, what: "Jugement d'ouverture d'une procédure de sauvegarde", date: '2026-12-04' });
+    expect([n['000000002'].gone, n['000000003'].gone]).toEqual([true, true]);
+    expect(Object.keys(n)).toHaveLength(3);
   });
   it('shows what a course does not say as missing', () => {
     expect(Sources.course(fixture.course)).toMatchObject({ title: 'Formation fictive', hours: null, min: null, max: null, url: null, remote: true });

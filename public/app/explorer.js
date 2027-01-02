@@ -14,10 +14,10 @@
       esco: 'Vocabulaire européen, pour un CV en anglais', escoC: 'Métier européen le plus proche : ', escoE: 'Métier européen : ', escoAlso: 'Aussi appelé : ', escoKw: 'Mots-clés de compétences', escoTip: 'Reprenez seulement ce qui est vrai pour vous.', copy: 'Copier la liste', copyText: 'Copier le texte', few: 'trop peu de projets', copied: 'Copié',
       srcRome: 'Source : France Travail, ROME 4.0, version ', srcOf: ' du ', srcEsco: "Ce service utilise la classification ESCO de la Commission européenne, version ", srcEsco2: '. Le rapprochement avec ce métier est mon choix.', srcMap: ' Le rapprochement avec ce métier est mon choix.',
       fam: 'Famille de métiers de l\'enquête : ', famNote: 'Cette famille est plus large que votre métier : les chiffres montrent où le secteur recrute, pas le nombre de postes pour vous.', regH: ['Région', 'Projets de recrutement', 'Jugés difficiles'], depH: ['Département', 'Projets de recrutement', 'Jugés difficiles'], hiddenN: 'non publié', tot: 'France entière',
-      regNote: ' est une enquête annuelle : des intentions d\'embauche déclarées par les employeurs, pas des postes ouverts aujourd\'hui.', regHide: 'Les petits nombres sont masqués par France Travail : les totaux sont donc des minimums. « Jugés difficiles » : part des projets que les employeurs pensent avoir du mal à pourvoir ; une chance pour vous. Hors administrations de l\'État.', srcBmo: "Source : France Travail, enquête Besoins en Main-d'Œuvre ", method: 'Méthode', regDeps: 'Dans votre région : ',
-      empNote: "Cette recherche se fait par activité officielle : certaines entreprises n'auront aucun rapport avec le métier. Et rien ne dit qu'elles recrutent en ce moment.", chkH: 'Employeurs vérifiés pour ce métier', chkNote: "Chacun a ce type de poste, d'après une page consultée en décembre 2026. Cela ne veut pas dire qu'une offre est ouverte aujourd'hui.", chkMore: 'Chercher près de chez vous', group: "Type d'employeur", groupMine: 'Pour ce métier', groupAll: 'Autres', small: 'Inclure les entreprises de moins de 10 salariés', find: 'Chercher', found: [' entreprise trouvée', ' entreprises trouvées'], empNone: "Aucune entreprise trouvée. Essayez un autre type d'employeur ou un département voisin.",
+      regNote: ' est une enquête annuelle : des intentions d\'embauche déclarées par les employeurs, pas des postes ouverts aujourd\'hui.', regHide: 'Les petits nombres sont masqués par France Travail : les totaux sont donc des minimums. « Jugés difficiles » : part des projets que les employeurs pensent avoir du mal à pourvoir ; une chance pour vous. Hors administrations de l\'État.', srcBmo: "Source : France Travail, enquête Besoins en Main-d'Œuvre ", method: 'Méthode', regMine: 'Votre département : ', regHires: [' projet de recrutement déclaré', ' projets de recrutement déclarés'], regHard: ' % jugés difficiles', regNone: 'Aucun chiffre publié ici pour cette famille de métiers.', regDeps: 'Les départements de votre région : ',
+      empNote: "Cette recherche se fait par activité officielle : certaines entreprises n'auront aucun rapport avec le métier. Vérifiez sur leur site qu'elles ont ce type de poste. Rien ne dit qu'elles recrutent en ce moment.", chkH: 'Employeurs vérifiés pour ce métier', chkNote: "Chacun a ce type de poste, d'après une page consultée en décembre 2026. Cela ne veut pas dire qu'une offre est ouverte aujourd'hui.", chkMore: 'Chercher près de chez vous', group: "Type d'employeur", groupMine: 'Pour ce métier', groupAll: 'Autres', small: 'Inclure les entreprises de 1 à 9 salariés', find: 'Chercher', found: [' entreprise : ', ' entreprises : '], foundMore: [' première entreprise : ', ' premières entreprises : '], onSite: ' sur ce site', inAll: ' au total', inYear: ' en ', hq: 'siège à ', notice: 'Procédure collective. Dernier avis publié le ', noticeSee: "Lire l'avis officiel", noBodacc: "Je n'ai pas pu vérifier au Bodacc si ces entreprises sont en difficulté. Regardez leur fiche officielle avant d'écrire.", empNone: "Aucune entreprise trouvée. Essayez un autre type d'employeur ou un département voisin.",
       size: ' salariés', sizeOne: ' salarié', sizeUp: ' salariés et plus', sizeNo: 'effectif non précisé', since: 'créée en ', record: 'Fiche officielle', track: 'Ajouter à mon suivi', tracked: 'Ajouté à votre suivi', noStore: "Votre navigateur refuse d'enregistrer. Rien n'a été ajouté.", spont: 'Candidature spontanée : ', write: 'Écrire une candidature spontanée', hideW: 'Fermer le modèle', letterP: 'Un point de départ, à compléter entre [crochets]. Adressez-le à une personne de l\'équipe, pas à une adresse générale.',
-      srcEmp: "Source : annuaire public des entreprises (Insee, via recherche-entreprises.api.gouv.fr), interrogé aujourd'hui par votre navigateur. Seuls le type d'employeur et le département sont envoyés. Universités et organismes de recherche publique sont retirés de la liste.",
+      srcEmp: "Source : annuaire public des entreprises (Insee, via recherche-entreprises.api.gouv.fr), interrogé aujourd'hui par votre navigateur. Seuls le type d'employeur et le département sont envoyés. Je ne garde que les entreprises qui ont un site ouvert à l'endroit choisi. Liquidations judiciaires retirées d'après le Bodacc (DILA). Les universités et des organismes de recherche publique comme le CNRS sont retirés.",
       offNo: "Les offres ne s'affichent pas encore ici : France Travail doit d'abord autoriser ce site. En attendant, ces recherches sont déjà remplies pour ce métier et s'ouvrent dans un nouvel onglet.", offErr: "Les offres n'ont pas pu être chargées. Voici les recherches déjà remplies pour ce métier.", offAbg: 'à remplir vous-même', offThen: 'Une annonce vous plaît ?', offCheck: 'La comparer à mon profil', offAdd: 'La noter dans mon suivi', offNone: "Aucune offre pour ces critères aujourd'hui. Essayez toute la France, ou les recherches ci-dessous.", elsewhere: 'Chercher aussi ailleurs',
       exp: 'Expérience', exps: { '': 'Toutes', 1: "Moins d'un an", 2: 'De un à trois ans', 3: 'Plus de trois ans' }, con: 'Contrat', cons: { '': 'Tous', CDI: 'CDI', CDD: 'CDD', MIS: 'Intérim' }, offFound: [' offre trouvée', ' offres trouvées'], pub: 'publiée le ', pay: 'Salaire : ', payNo: 'salaire non précisé', noEmp: 'employeur non précisé', apply: "Voir l'offre et postuler", check: 'Comparer à mon profil', srcOff: "Source : France Travail, offres du ",
       trLearn: 'Vous avez marqué « à apprendre » : ', trWord: 'Un mot de la compétence ou du métier', trKind: 'Type de formation', trKinds: { cpf: 'Diplôme ou titre professionnel (CPF)', short: 'Formation courte certifiante (CPF)' }, trFound: [' formation trouvée', ' formations trouvées'], trNone: 'Aucune formation trouvée avec ces mots. Essayez un seul mot, ou toute la France. Vous pouvez aussi chercher sur ces sites officiels.',
@@ -35,10 +35,10 @@
       esco: 'European vocabulary, for a CV in English', escoC: 'Closest European occupation: ', escoE: 'European occupation: ', escoAlso: 'Also called: ', escoKw: 'Skill keywords', escoTip: 'Use only what is true for you.', copy: 'Copy the list', copyText: 'Copy the text', few: 'too few plans', copied: 'Copied',
       srcRome: 'Source: France Travail, ROME 4.0, version ', srcOf: ' of ', srcEsco: 'This service uses the ESCO classification of the European Commission, version ', srcEsco2: '. The match with this career is my choice.', srcMap: ' The match with this career is my choice.',
       fam: 'Job family in the survey: ', famNote: 'This family is wider than your career: the figures show where the field hires, not the number of jobs for you.', regH: ['Region', 'Planned hires', 'Seen as difficult'], depH: ['Département', 'Planned hires', 'Seen as difficult'], hiddenN: 'not published', tot: 'All of France',
-      regNote: ' is a yearly survey: hiring plans declared by employers, not positions open today.', regHide: 'Small numbers are hidden by France Travail, so totals are minimums. "Seen as difficult": share of plans employers expect to struggle to fill, which is good news for you. State administrations are not included.', srcBmo: "Source: France Travail, Besoins en Main-d'Œuvre survey ", method: 'Method', regDeps: 'In your region: ',
-      empNote: 'This search goes by official activity: some companies will have nothing to do with the career. And nothing says they are hiring now.', chkH: 'Employers checked for this career', chkNote: 'Each one has this kind of post, according to a page consulted in December 2026. It does not mean a position is open today.', chkMore: 'Search near you', group: 'Type of employer', groupMine: 'For this career', groupAll: 'Others', small: 'Include companies with fewer than 10 employees', find: 'Search', found: [' company found', ' companies found'], empNone: 'No company found. Try another type of employer or a neighbouring département.',
+      regNote: ' is a yearly survey: hiring plans declared by employers, not positions open today.', regHide: 'Small numbers are hidden by France Travail, so totals are minimums. "Seen as difficult": share of plans employers expect to struggle to fill, which is good news for you. State administrations are not included.', srcBmo: "Source: France Travail, Besoins en Main-d'Œuvre survey ", method: 'Method', regMine: 'Your département: ', regHires: [' planned hire', ' planned hires'], regHard: '% seen as difficult', regNone: 'No figure published here for this job family.', regDeps: 'The départements of your region: ',
+      empNote: 'This search goes by official activity: some companies will have nothing to do with the career. Check on their website that they have this kind of post. Nothing says they are hiring now.', chkH: 'Employers checked for this career', chkNote: 'Each one has this kind of post, according to a page consulted in December 2026. It does not mean a position is open today.', chkMore: 'Search near you', group: 'Type of employer', groupMine: 'For this career', groupAll: 'Others', small: 'Include companies with 1 to 9 employees', find: 'Search', found: [' company: ', ' companies: '], foundMore: [' first company: ', ' first companies: '], onSite: ' at this site', inAll: ' in total', inYear: ' in ', hq: 'head office in ', notice: 'Insolvency procedure. Latest notice published on ', noticeSee: 'Read the official notice', noBodacc: 'I could not check the official gazette (Bodacc) for companies in difficulty. Look at their official record before writing.', empNone: 'No company found. Try another type of employer or a neighbouring département.',
       size: ' employees', sizeOne: ' employee', sizeUp: ' employees or more', sizeNo: 'size not given', since: 'created in ', record: 'Official record', track: 'Add to my tracker', tracked: 'Added to your tracker', noStore: 'Your browser refuses to save. Nothing was added.', spont: 'Speculative application: ', write: 'Write a speculative application', hideW: 'Close the template', letterP: 'A starting point, to complete between [brackets]. Send it to a person in the team, not to a general address. Write in French unless the company works in English.',
-      srcEmp: 'Source: public company register (Insee, through recherche-entreprises.api.gouv.fr), asked today by your browser. Only the type of employer and the département are sent. Universities and public research bodies are removed from the list.',
+      srcEmp: 'Source: public company register (Insee, through recherche-entreprises.api.gouv.fr), asked today by your browser. Only the type of employer and the département are sent. I keep only companies with an open site in the place chosen. Companies in liquidation are removed, based on the Bodacc (DILA). Universities and public research bodies such as the CNRS are removed.',
       offNo: 'Job ads are not shown here yet: France Travail must first authorise this site. Meanwhile, these searches are already filled in for this career and open in a new tab.', offErr: 'Job ads could not be loaded. Here are the searches already filled in for this career.', offAbg: 'to fill in yourself', offThen: 'Found an ad you like?', offCheck: 'Compare it with my profile', offAdd: 'Note it in my tracker', offNone: 'No ad for these criteria today. Try all of France, or the searches below.', elsewhere: 'Search elsewhere too',
       exp: 'Experience', exps: { '': 'Any', 1: 'Under one year', 2: 'One to three years', 3: 'Over three years' }, con: 'Contract', cons: { '': 'Any', CDI: 'Permanent (CDI)', CDD: 'Fixed-term (CDD)', MIS: 'Temporary agency' }, offFound: [' ad found', ' ads found'], pub: 'published on ', pay: 'Salary: ', payNo: 'salary not given', noEmp: 'employer not given', apply: 'See the ad and apply', check: 'Compare with my profile', srcOff: 'Source: France Travail, ads of ',
       trLearn: 'You marked "to learn": ', trWord: 'One word of the skill or the job, in French', trKind: 'Type of training', trKinds: { cpf: 'Professional diploma or title (CPF)', short: 'Short certified course (CPF)' }, trFound: [' course found', ' courses found'], trNone: 'No training found with these words. Try a single word, or all of France. You can also search these official sites.',
@@ -162,9 +162,11 @@
       box.textContent = '';
       add(box, p("BMO " + SRC.bmo.year + t('regNote'), 'box'), add(p(t('fam')), fr(el('strong', '', f.name)), document.createTextNode('. ' + nb(t('famNote')))));
       var rows = byN(f.regions), me = region(); rows.forEach(function (r) { r.me = r.name === me; });
-      if (me && f.regions[me]) {
-        var deps = byN(f.regions[me].departments), mine = depSel.selectedOptions[0].textContent.replace(/ \(.*$/, ''); deps.forEach(function (r) { r.me = r.name === mine; });
-        add(box, el('h3', '', t('regDeps') + me), demand(t('depH'), deps, deps[0].a.n));
+      if (me) {
+        var mine = depSel.selectedOptions[0].textContent.replace(/ \(.*$/, ''), deps = f.regions[me] ? byN(f.regions[me].departments) : [], own = null;
+        deps.forEach(function (r) { r.me = r.name === mine; if (r.me) own = r.a; });
+        add(box, el('h3', '', t('regMine') + mine), p(own && own.n ? count(own.n, 'regHires') + (own.base >= MIN_BASE ? ', ' + Math.round(100 * own.hard / own.base) + t('regHard') : '') + '.' : t('regNone')));
+        if (deps.length > 1 || (deps.length && !own)) add(box, el('h3', '', t('regDeps') + me), demand(t('depH'), deps, deps[0].a.n));
       }
       add(box, el('h3', '', t('tot')), demand(t('regH'), rows.concat({ name: t('tot'), a: f.all, me: false }), rows[0].a.n), p(t('regHide'), 'hint'));
       add(box, add(p(t('srcBmo') + SRC.bmo.year + '.' + t('srcMap') + ' ', 'src'), link(SRC.bmo.method, t('method'), true)));
@@ -179,7 +181,7 @@
   function sizeText(x) { return !x ? t('sizeNo') : x[1] === null ? num(x[0]) + t('sizeUp') : x[1] === 0 ? '0' + t('sizeOne') : num(x[0]) + (lang === 'fr' ? ' à ' : ' to ') + num(x[1]) + t('size'); }
   function employerRow(c) {
     var li = el('li'), name = el('p', 't', c.name), letter = null;
-    var facts = [c.city ? c.city + (c.postcode ? ' (' + c.postcode + ')' : '') : null, sizeText(c.size), c.since ? t('since') + c.since.slice(0, 4) : null].filter(Boolean).join(', ');
+    var facts = [c.city ? c.city + (c.postcode ? ' (' + c.postcode + ')' : '') : null, c.siteSize ? sizeText(c.siteSize) + t('onSite') : null, sizeText(c.size) + (c.hq ? t('inAll') : '') + (c.size && c.sizeYear ? t('inYear') + c.sizeYear : ''), c.hq ? t('hq') + c.hq : null, c.since ? t('since') + c.since.slice(0, 4) : null].filter(Boolean).join(', ');
     var acts = add(el('p', 'act'), link(c.url, t('record'), true),
       button(t('track'), function (b) { track(b, { t: t('spont') + title(), c: c.name, u: c.url, k: 'spont' }); }, c.name),
       button(t('write'), function (b) {
@@ -187,7 +189,9 @@
         var text = LETTER[lang](c.name, title()); letter = add(el('div'), p(t('letterP')), el('pre', 'mail', text), copyButton(nb(text), 'copyText'));
         add(li, letter); b.textContent = nb(t('hideW')); b.setAttribute('aria-expanded', 'true');
       }, c.name));
-    return add(li, name, p(facts), acts);
+    var flag = c.notice ? add(p(t('notice') + day(c.notice.date) + (lang === 'fr' ? ' : ' : ': '), 'box'), fr(el('span', '', '« ' + c.notice.what + ' »'))) : null;
+    if (flag && c.notice.url) add(flag, document.createTextNode('. '), link(c.notice.url, t('noticeSee'), true));
+    return add(li, name, p(facts), flag, acts);
   }
   function employers(box) {
     var ids = ref.employers.map(function (g) { return g.id; }); if (!NAF[form.group]) form.group = ids[0];
@@ -198,18 +202,23 @@
     var chk = document.createElement('input'); chk.type = 'checkbox'; chk.checked = form.small;
     var out = el('div'), f = el('form');
     add(f, add(el('div', 'x-f'), field('e-group', t('group'), add(sel, mine, others))), add(el('label', 'pub'), chk, el('span', '', t('small'))), (function () { var b = el('button', 'go', t('find')); b.type = 'submit'; return b; })());
-    f.addEventListener('submit', function (e) { e.preventDefault(); form.group = sel.value; form.small = chk.checked; search(1); });
-    function search(page) {
-      var r = results(out, 'employers');
-      Sources.employers({ codes: NAF[form.group].codes, dep: depSel.value, small: form.small, page: page }).then(function (d) {
+    f.addEventListener('submit', function (e) { e.preventDefault(); form.group = sel.value; form.small = chk.checked; search(); });
+    function search() {
+      var r = results(out, 'employers'), ul = el('ul', 'rows'), warn = null, ask = { codes: NAF[form.group].codes, dep: depSel.value, small: form.small, page: 1 }, where = depSel.value ? depSel.selectedOptions[0].textContent : t('allFrance'), group = NAF[form.group][lang];
+      function show(d) {
+        d.items.forEach(function (c) { add(ul, employerRow(c)); });
+        var n = ul.children.length; r.say(n || d.next ? count(n, d.next ? 'foundMore' : 'found') + group + ', ' + where + '.' : t('empNone'));
+        if (!d.checked && !warn) { warn = p(t('noBodacc'), 'box'); r.body.insertBefore(warn, ul); }
+        ask.page = d.next;
+      }
+      Sources.employers(ask).then(function (d) {
         if (!r.live()) return;
-        r.say(d.total ? count(d.total, 'found') + ', ' + (depSel.value ? depSel.selectedOptions[0].textContent : t('allFrance')) + '.' : t('empNone'));
-        var ul = el('ul', 'rows'); d.items.forEach(function (c) { add(ul, employerRow(c)); }); add(r.body, ul);
-        var next = page; if (d.pages > next) add(r.body, button(t('more'), function (b) {
+        add(r.body, ul); show(d);
+        if (d.next) add(r.body, button(t('more'), function (b) {
           b.disabled = true;
-          Sources.employers({ codes: NAF[form.group].codes, dep: depSel.value, small: form.small, page: ++next }).then(function (d2) { if (!r.live()) return; d2.items.forEach(function (c) { add(ul, employerRow(c)); }); b.disabled = false; if (next >= d2.pages) b.remove(); }, function (e) { next--; b.disabled = false; r.say(t(e.status === 429 ? 'busy' : 'load')); });
+          Sources.employers(ask).then(function (d2) { if (!r.live()) return; show(d2); b.disabled = false; if (!d2.next) b.remove(); }, function (e) { b.disabled = false; r.say(t(e.status === 429 ? 'busy' : 'load')); });
         }));
-      }).catch(function (e) { if (r.live()) failed(out, function () { search(page); }, e); });
+      }).catch(function (e) { if (r.live()) failed(out, search, e); });
     }
     if (ref.checked.length) {
       var known = el('ul', 'rows');
@@ -217,7 +226,7 @@
       add(box, el('h3', '', t('chkH')), p(t('chkNote')), known, el('h3', '', t('chkMore')));
     }
     add(box, p(t('empNote'), 'box'), f, out, p(t('srcEmp'), 'src'));
-    search(1);
+    search();
   }
 
   // ── offers ──

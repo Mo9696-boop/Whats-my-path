@@ -357,6 +357,23 @@ describe('results page and trust signals (phase 1, task 3)', () => {
     expect([...at].sort((a, b) => a - b)).toEqual(at);
   });
 
+  it('says when no career shown is within reach, instead of « look at this one first »', () => {
+    const c = vm.createContext({}), from = fitJs.indexOf('const allFar=');
+    vm.runInContext(fitJs.slice(from, fitJs.indexOf('\n', from)).replace('const ', 'var '), c);
+    const far = (...s: string[]) => vm.runInContext('allFar', c)(s.map((status) => ({ fit: { status } })));
+    expect([far('longer', 'longer'), far('longer', 'prepare'), far()]).toEqual([true, false, false]);
+    expect(fnSource(fitJs, 'pathsHTML')).toContain("tt('farNote')");
+    expect(fnSource(fitJs, 'leadHTML')).toContain("far?'leadFar'");
+  });
+
+  it('asks before erasing the answers', () => {
+    for (const ok of [true, false]) {
+      const done: string[] = [];
+      vm.runInNewContext(`(${fnSource(page, 'clearDraft')})()`, { confirm: () => ok, t: (x: string) => x, Store: { write: () => done.push('erased') }, restart: () => done.push('restart') });
+      expect(done).toEqual(ok ? ['erased', 'restart'] : []);
+    }
+  });
+
   it('leaves five seconds at most to read what is compared, and none after a failed save', () => {
     const ms = [...page.matchAll(/LOAD_(?:READ|KEPT)_MS=(\d+)/g)].map((m) => Number(m[1]));
     expect(ms).toHaveLength(2);

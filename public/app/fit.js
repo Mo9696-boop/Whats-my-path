@@ -90,12 +90,14 @@ function actHTML(j){
   const id=encodeURIComponent(j.id);
   return`<details class="fold act"><summary>${tt('actH')}</summary><ul class="act-l">${ACTS.map(([h,k])=>`<li><a href="/explorer?metier=${id}#${h}">${tt(k)}</a></li>`).join('')}<li><a href="/cv">${tt('actCv')}</a></li><li><a href="/entretien?metier=${id}">${tt('actTalk')}</a></li></ul></details>`;
 }
+/** Nothing within reach among the careers shown: say so, rather than « look at this one first ». */
+const allFar=all=>all.length>0&&all.every(j=>j.fit?.status==='longer');
 /** The path being looked at: the first one, or the alternative the reader opened. */
-function leadHTML(j,first){
+function leadHTML(j,first,far){
   const f=j.fit,task=f.task&&(f.task[LANG]||f.task.fr),page=pageOf(j.id),next=nextHTML(j);
   return`<article class="lead" aria-labelledby="lead-t">
     <div class="lead-g"><div>
-      <p class="lead-k">${tt(first?'leadFirst':'leadOther')}</p>
+      <p class="lead-k">${tt(!first?'leadOther':far?'leadFar':'leadFirst')}</p>
       <h2 class="lead-t" id="lead-t">${esc(tx(j.title))}</h2>
       <ul class="lead-f"><li>${tk('status',statusOf(f))}</li><li>${tk('interest',f.interest)}</li></ul>
       ${task?`<p class="lead-task">${esc(tx(task))}</p>`:''}
@@ -136,8 +138,8 @@ function compareHTML(js){
   ${row('cmpMiss',miss)}${row('limitH',j=>esc(limitText(j.fit)))}</tbody></table></div>`;
 }
 function pathsHTML(all){
-  const{first,aside}=splitCareers(all),lead=first.find(j=>j.id===state.lead)||first[0],alts=first.filter(j=>j!==lead);
-  return`${lead?leadHTML(lead,lead===first[0]):''}
+  const{first,aside}=splitCareers(all),lead=first.find(j=>j.id===state.lead)||first[0],alts=first.filter(j=>j!==lead),far=allFar(all);
+  return`${far?`<p class="notice info" id="far">${tt('farNote')} <button type="button" class="link-btn" data-restart>${tt('restart')}</button></p>`:''}${lead?leadHTML(lead,lead===first[0],far):''}
   <p class="fb-msg" id="fb-msg" role="status">${state.fbMsg?tk('fbSaved',state.fbMsg):''}</p>
   ${aside.length?`<p class="aside"><strong>${tt('fbAside')}${colon()}</strong> ${aside.map(j=>`${esc(tx(j.title))} <button type="button" class="link-btn" data-undo="${esc(j.id)}">${tt('undo')}<span class="sr-only"> ${esc(tx(j.title))}</span></button>`).join(' ')}</p>`:''}
   ${lead?`<details class="fold"><summary>${tt('detail')}</summary>${detailHTML(lead)}</details>`:''}

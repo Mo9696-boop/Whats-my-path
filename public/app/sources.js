@@ -1,5 +1,5 @@
 // Open services read directly by the visitor's browser: addresses to call and what is kept of each answer. No DOM here.
-//   employers    recherche-entreprises.api.gouv.fr
+//   employers    recherche-entreprises.api.gouv.fr, bodacc-datadila.opendatasoft.com
 //   training     opendata.caissedesdepots.fr (Mon Compte Formation)
 //   publications api.hal.science, pub.orcid.org, api.crossref.org
 // A value the service does not give stays null, and the pages say so. Limits and terms: docs/integrations.md.
@@ -19,20 +19,60 @@ const Sources=(()=>{
   const words=q=>plain(q).toUpperCase().match(/[A-Z0-9]+/g)||[];
 
   // ── employers ──
-  const PER_PAGE=10,TEN_OR_MORE='11,12,21,22,31,32,41,42,51,52,53';
-  const SIZES={'00':[0,0],'01':[1,2],'02':[3,5],'03':[6,9],'11':[10,19],'12':[20,49],'21':[50,99],'22':[100,199],'31':[200,249],'32':[250,499],'41':[500,999],'42':[1000,1999],'51':[2000,4999],'52':[5000,9999],'53':[10000,null]};
+  // The register filters on the company, not on its local site: a company still open can have closed its site here years
+  // ago. So every result is checked: an open site, in the département asked, with staff. The Bodacc (official gazette)
+  // then removes companies in liquidation and flags the other insolvency procedures.
+  const PER_PAGE=25,ENOUGH=10,MAX_PAGES=4,TEN_OR_MORE='11,12,21,22,31,32,41,42,51,52,53',ONE_TO_NINE='01,02,03,';
+  const SIZES={'01':[1,2],'02':[3,5],'03':[6,9],'11':[10,19],'12':[20,49],'21':[50,99],'22':[100,199],'31':[200,249],'32':[250,499],'41':[500,999],'42':[1000,1999],'51':[2000,4999],'52':[5000,9999],'53':[10000,null]};
   // universities, and the public bodies whose jobs are academic research: this site is about careers outside it
-  const ACADEMIC=['7383','7384'],ACADEMIC_SIREN=['180089013','180036048','180070039','180089047','180037020'];
-  const employersUrl=({codes,dep,small,page})=>'https://recherche-entreprises.api.gouv.fr/search?'+new URLSearchParams({activite_principale:codes.join(','),etat_administratif:'A',...(dep?{departement:dep}:{}),...(small?{}:{tranche_effectif_salarie:TEN_OR_MORE}),limite_matching_etablissements:'1',per_page:String(PER_PAGE),page:String(page||1)});
-  function employer(r){
-    const e=(r.matching_etablissements||[])[0]||r.siege||{},siren=/^\d{9}$/.test(r.siren||'')?r.siren:null;
-    if(!siren||ACADEMIC.includes(r.nature_juridique)||ACADEMIC_SIREN.includes(siren))return null;
-    return{siren,name:text(r.nom_complet),city:text(e.libelle_commune),postcode:text(e.code_postal),naf:text(r.activite_principale),
-      size:SIZES[r.tranche_effectif_salarie]||null,sizeYear:text(r.annee_tranche_effectif_salarie),since:text(r.date_creation),url:`https://annuaire-entreprises.data.gouv.fr/entreprise/${siren}`};
+  const ACADEMIC=['7383','7384'],ACADEMIC_SIREN=['180089013','180036048','180070039','180089047','180037020','331596270','330715368'];
+  const employersUrl=({codes,dep,small,page})=>'https://recherche-entreprises.api.gouv.fr/search?'+new URLSearchParams({activite_principale:codes.join(','),etat_administratif:'A',...(dep?{departement:dep}:{}),tranche_effectif_salarie:(small?ONE_TO_NINE:'')+TEN_OR_MORE,limite_matching_etablissements:'10',per_page:String(PER_PAGE),page:String(page||1)});
+  const open=e=>e&&e.etat_administratif==='A'&&!e.date_fermeture&&e.tranche_effectif_salarie!=='00';
+  /** The register masks some names and addresses: « [NON-DIFFUSIBLE] », « [PROTÉGÉ] ». */
+  const clear=v=>{const s=text(v);return s&&!/^\[.*\]$/.test(s)?s:null;};
+  const staff=e=>SIZES[e.tranche_effectif_salarie]?.[0]||0;
+  function employer(r,dep){
+    const hq=r.siege||{},siren=/^\d{9}$/.test(r.siren||'')?r.siren:null;
+    if(!siren||r.etat_administratif!=='A'||ACADEMIC.includes(r.nature_juridique)||ACADEMIC_SIREN.includes(siren))return null;
+    const here=dep?(r.matching_etablissements||[]).filter(open):[hq].filter(open);
+    const e=here.find(x=>x.est_siege)||here.sort((a,b)=>!!clear(b.libelle_commune)-!!clear(a.libelle_commune)||staff(b)-staff(a))[0];
+    if(!e)return null;
+    const away=!!dep&&!e.est_siege;
+    return{siren,name:clear(r.nom_raison_sociale)||clear(r.nom_complet),city:clear(e.libelle_commune),postcode:clear(e.code_postal),naf:text(r.activite_principale),
+      size:SIZES[r.tranche_effectif_salarie]||null,sizeYear:text(r.annee_tranche_effectif_salarie),
+      hq:away?clear(hq.libelle_commune):null,siteSize:away?SIZES[e.tranche_effectif_salarie]||null:null,
+      since:text(r.date_creation),notice:null,url:`https://annuaire-entreprises.data.gouv.fr/entreprise/${siren}`};
   }
+  const NOTICE_YEARS=5,GONE=/liquidation judiciaire|insuffisance d.actif|plan de cession/i,PERSONAL=/interdiction|faillite personnelle/i;
+  function noticesUrl(sirens,today){
+    const from=new Date(today);from.setFullYear(from.getFullYear()-NOTICE_YEARS);
+    return'https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records?'+new URLSearchParams({where:`familleavis="collective" and dateparution>=date'${from.toISOString().slice(0,10)}' and (${sirens.map(s=>`registre="${s}"`).join(' or ')})`,select:'registre,dateparution,jugement,url_complete',order_by:'dateparution desc',limit:'100'});
+  }
+  /** Per company: « gone » once a liquidation or a sale of the business was published, otherwise the latest notice. */
+  function notices(records){
+    const out={};
+    for(const r of records){
+      let j;try{j=JSON.parse(r.jugement||'{}');}catch{continue;}
+      const siren=(r.registre||[]).find(x=>/^\d{9}$/.test(x)),what=text(j.nature)||text(j.famille);
+      if(!siren||!what||PERSONAL.test(what))continue;
+      const n=out[siren]||={gone:false,what,date:text(r.dateparution),url:web(r.url_complete)};
+      if(GONE.test(what+' '+(j.complementJugement||'')))n.gone=true;
+    }
+    return out;
+  }
+  /** At least ten checked companies when there are that many. « next » is the page to ask for afterwards, null at the end. */
   async function employers(o){
-    const d=await get(employersUrl(o));
-    return{total:d.total_results||0,pages:d.total_pages||0,items:(d.results||[]).map(employer).filter(x=>x&&x.name)};
+    const items=[];let page=o.page||1,pages=1,checked=true;
+    for(let n=0;n<MAX_PAGES&&items.length<ENOUGH&&(!n||page<=pages);n++,page++){
+      const d=await get(employersUrl({...o,page}));pages=d.total_pages||0;
+      const kept=(d.results||[]).map(r=>employer(r,o.dep)).filter(x=>x&&x.name);
+      if(!kept.length)continue;
+      try{
+        const found=notices((await get(noticesUrl(kept.map(c=>c.siren),Date.now()))).results||[]);
+        for(const c of kept){c.notice=found[c.siren]||null;if(!c.notice?.gone)items.push(c);}
+      }catch{checked=false;items.push(...kept);}
+    }
+    return{items,next:page<=pages?page:null,checked};
   }
 
   // ── training ──
@@ -97,5 +137,5 @@ const Sources=(()=>{
       ?[p.authors.length?p.authors.join(', ')+(p.year?` (${p.year}).`:'.'):p.year?`(${p.year}).`:null,dot(title),at?at+'.':null,link].filter(Boolean).join(' ')
       :[dot(title),[p.where,p.year].filter(Boolean).join(', ')+(p.where||p.year?'.':''),link].filter(Boolean).join(' ');
   }
-  return{employersUrl,employer,employers,continuingUrl,course,continuing,identify,halUrl,halDoc,crossrefDoc,orcidDoc,crossref,publications,varied,cite,HAL_ROWS,PER_PAGE};
+  return{employersUrl,employer,noticesUrl,notices,employers,continuingUrl,course,continuing,identify,halUrl,halDoc,crossrefDoc,orcidDoc,crossref,publications,varied,cite,HAL_ROWS,PER_PAGE};
 })();
